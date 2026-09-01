@@ -76,10 +76,17 @@ def _read_line(img):
 def control():
     """Render a known line and read it back. Returns (passed, what_it_said)."""
     from PIL import Image, ImageDraw, ImageFont
-    try:
-        f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf", 64)
-    except Exception:
-        f = None
+    # The original control used a Linux font path; on Windows that falls back
+    # to PIL's ~11px bitmap font and the control fails for the wrong reason.
+    # A real serif face at real size, on whichever platform is running.
+    f = None
+    for candidate in ("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+                      "C:/Windows/Fonts/arial.ttf"):
+        try:
+            f = ImageFont.truetype(candidate, 64)
+            break
+        except Exception:
+            continue
     im = Image.new("RGB", (1150, 110), "white")
     ImageDraw.Draw(im).text((10, 15), CONTROL_TEXT, fill="black", font=f)
     got = _read_line(im)

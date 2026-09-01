@@ -34,9 +34,38 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DEPLOY = os.path.join(os.path.dirname(ROOT), "deploy", "main")
+# The flat bootstrap workspace keeps media inside it; the older layout kept the
+# workspace in a subdir. Search both, workspace layout first.
+BASES = (os.path.join(ROOT, "deploy", "main"),
+         os.path.join(ROOT, "snap", "main"),
+         os.path.join(os.path.dirname(ROOT), "deploy", "main"))
+
+
+def find_image(rel):
+    for b in BASES:
+        p = os.path.join(b, rel)
+        if os.path.exists(p):
+            return p
+    return None
+
+
+def tesseract_cmd():
+    """TESSERACT_EXE wins, then a copy bundled in the workspace, then PATH."""
+    env = os.environ.get("TESSERACT_EXE")
+    if env and os.path.exists(env):
+        return env
+    bundled = os.path.join(ROOT, "tesseract", "tesseract.exe")
+    if os.path.exists(bundled):
+        return bundled
+    for cand in ("tesseract", "tesseract.exe"):
+        from shutil import which
+        if which(cand):
+            return cand
+    sys.exit("ocrcheck.py: no tesseract found. Set TESSERACT_EXE, put a copy in "
+             "<workspace>/tesseract/tesseract.exe, or install it on PATH.")
 
 
 def ocr(path):
@@ -45,9 +74,9 @@ def ocr(path):
     if im.width < 1200:
         im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS)
     im = ImageOps.autocontrast(im).filter(ImageFilter.SHARPEN)
-    tmp = "/tmp/_ocrcheck.png"
+    tmp = os.path.join(tempfile.gettempdir(), "_ocrcheck.png")
     im.save(tmp)
-    r = subprocess.run(["tesseract", tmp, "stdout", "--psm", "6"],
+    r = subprocess.run([tesseract_cmd(), tmp, "stdout", "--psm", "6"],
                        capture_output=True, text=True)
     return " ".join((r.stdout or "").split())
 
@@ -64,8 +93,8 @@ def check(source):
     img = source.get("image")
     if not img:
         return None
-    p = os.path.join(DEPLOY, img)
-    if not os.path.exists(p):
+    p = find_image(img)
+    if not p:
         return None
     tr = source.get("transcription") or source.get("caption") or ""
     if len(tr) < 40:
