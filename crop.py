@@ -35,6 +35,13 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 READS = os.path.join(ROOT, "record", "readings.json")
+# Where a published image may live. The flat bootstrap workspace keeps media in
+# snap/main/ and deploy/main/ INSIDE the workspace; the older layout kept them
+# beside it. Both are searched, workspace layout first.
+BASES = (os.path.join(ROOT, "deploy", "main"),
+         os.path.join(ROOT, "snap", "main"),
+         os.path.join(os.path.dirname(ROOT), "deploy", "main"),
+         ROOT)
 
 
 def _load():
@@ -52,7 +59,7 @@ def record(image, box, scale, text, reading_id, note=None):
     text      exactly what was read
     """
     src = None
-    for base in (os.path.join(os.path.dirname(ROOT), "deploy", "main"), ROOT):
+    for base in BASES:
         p = os.path.join(base, image)
         if os.path.exists(p):
             src = p
@@ -75,15 +82,18 @@ def record(image, box, scale, text, reading_id, note=None):
     return rows[-1]
 
 
-def regenerate(reading_id, out="/tmp/recheck.png"):
+def regenerate(reading_id, out=None):
     """Rebuild the exact crop a reading came from, so it can be looked at again."""
+    import tempfile
+    if out is None:
+        out = os.path.join(tempfile.gettempdir(), "recheck.png")
     from PIL import Image, ImageOps, ImageFilter
     rows = {r["reading_id"]: r for r in _load()}
     if reading_id not in rows:
         raise SystemExit(f"crop.py: no reading called {reading_id}")
     r = rows[reading_id]
     src = None
-    for base in (os.path.join(os.path.dirname(ROOT), "deploy", "main"), ROOT):
+    for base in BASES:
         p = os.path.join(base, r["image"])
         if os.path.exists(p):
             src = p

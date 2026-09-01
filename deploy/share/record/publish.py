@@ -656,7 +656,9 @@ if os.path.exists(_readpath):
     _missing_here = []
     for _r in _reads:
         _img = None
-        for _b in (os.path.join(BUILD, "..", "deploy", "main"), BUILD):
+        for _b in (os.path.join(BUILD, "deploy", "main"),
+                   os.path.join(BUILD, "snap", "main"),
+                   os.path.join(BUILD, "..", "deploy", "main"), BUILD):
             _p = os.path.join(_b, _r["image"])
             if os.path.exists(_p):
                 _img = _p

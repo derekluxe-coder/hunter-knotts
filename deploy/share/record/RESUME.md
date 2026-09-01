@@ -85,7 +85,7 @@ house book. Every other volume in the parish says *Ja*.
 ## Where the work stands
 
 <!--SCORECARD-START-->
-138 people · 203 sourced events · 134 imaged documents · 45 conflicts · 17 logged negative searches. Chart carries ahn 1321; the deepest recorded slot is ahn 1321 (candidates kept off the chart, per the confidence policy). 12 image-pending debts.
+138 people · 203 sourced events · 134 imaged documents · 45 conflicts · 17 logged negative searches. Chart carries ahn 1321. 12 image-pending debts.
 
 Computed 2026-09-01 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
