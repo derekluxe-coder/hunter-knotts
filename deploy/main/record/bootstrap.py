@@ -40,7 +40,7 @@ RECORD_FILES = ["persons.json", "events.json", "sources.json", "conflicts.json",
 # missing, and the session would have looked clean while checking nothing.
 SCRIPTS = ["build.py", "verify.py", "publish.py", "bootstrap.py", "integrity.py",
            "completion.py", "audit.py", "generate.py", "harvest.py",
-           "look.py", "crop.py", "sweep.py", "ocrcheck.py", "htr.py", "glyph.py", "arith.py", "tworead.py", "netlify.py"]
+           "look.py", "crop.py", "sweep.py", "ocrcheck.py", "htr.py", "glyph.py", "arith.py", "tworead.py", "netlify.py", "view.py"]
 DATA_FILES = ["read_log.jsonl", "readings.json", "glyph_refs.json"]
 ARCHIVES = ["matricula_03160_frames.json", "matricula_03161_frames.json",
             "matricula_03168_frames.json"]

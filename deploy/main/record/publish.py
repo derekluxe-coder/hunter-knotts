@@ -79,7 +79,7 @@ def extract_P(html):
 # A session cannot report a round without this appearing. It exists because on
 # 31 Aug 2026 a session proposed fixing tools "silently"; the answer is that the
 # machine reports the changes whether the session mentions them or not.
-_tools = ["build.py", "publish.py", "integrity.py", "netlify.py",
+_tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
           "completion.py", "audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "prose.json"]
 _hf = os.path.join(BUILD, "record", ".tool_hashes.json")
 _prev = json.load(open(_hf)) if os.path.exists(_hf) else {}
@@ -127,7 +127,10 @@ for site in SITES:
     d = f"{DEPLOY}/{site}"
     os.makedirs(f"{d}/record", exist_ok=True)
     for f in os.listdir(f"{BUILD}/record"):
-        if f.endswith((".json", ".md")):
+        # .jsonl added 1 Sep 2026: read_log.jsonl is append-only and published to
+        # both sites, but this filter never copied it — so the first new log line
+        # (a view.py test) broke byte-identity between record/ and the trees.
+        if f.endswith((".json", ".md", ".jsonl")):
             shutil.copy(f"{BUILD}/record/{f}", f"{d}/record/{f}")
     if os.path.isdir(f"{BUILD}/record/archives"):
         os.makedirs(f"{d}/record/archives", exist_ok=True)
@@ -135,7 +138,7 @@ for site in SITES:
             shutil.copy(f"{BUILD}/record/archives/{f}", f"{d}/record/archives/{f}")
     for f in ("persons_joined.json", "hunter-knotts.ged", "VALIDATION.txt"):
         shutil.copy(f"{BUILD}/out/{f}", f"{d}/record/{f}")
-    for f in ("build.py", "verify.py", "publish.py", "bootstrap.py", "integrity.py", "netlify.py", "completion.py", "audit.py", "generate.py", "harvest.py"):
+    for f in ("build.py", "verify.py", "publish.py", "bootstrap.py", "integrity.py", "netlify.py", "view.py", "completion.py", "audit.py", "generate.py", "harvest.py"):
         if os.path.exists(f"{BUILD}/{f}"):
             shutil.copy(f"{BUILD}/{f}", f"{d}/record/{f}")
     shutil.copy(f"{BUILD}/out/index.html", f"{d}/database.html")

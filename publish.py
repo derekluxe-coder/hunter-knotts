@@ -127,7 +127,10 @@ for site in SITES:
     d = f"{DEPLOY}/{site}"
     os.makedirs(f"{d}/record", exist_ok=True)
     for f in os.listdir(f"{BUILD}/record"):
-        if f.endswith((".json", ".md")):
+        # .jsonl added 1 Sep 2026: read_log.jsonl is append-only and published to
+        # both sites, but this filter never copied it — so the first new log line
+        # (a view.py test) broke byte-identity between record/ and the trees.
+        if f.endswith((".json", ".md", ".jsonl")):
             shutil.copy(f"{BUILD}/record/{f}", f"{d}/record/{f}")
     if os.path.isdir(f"{BUILD}/record/archives"):
         os.makedirs(f"{d}/record/archives", exist_ok=True)

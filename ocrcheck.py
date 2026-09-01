@@ -96,7 +96,13 @@ def check(source):
     p = find_image(img)
     if not p:
         return None
-    tr = source.get("transcription") or source.get("caption") or ""
+    # A CAPTION IS NOT A TRANSCRIPTION. The first Windows run of this check
+    # compared OCR against captions for six certificates that have no
+    # transcription on file, and flagged them as disagreements. There was
+    # nothing to disagree WITH: the caption is a description, not a claim about
+    # the text on the page. The machine check applies to transcriptions only;
+    # missing transcriptions are a separate, already-tracked debt (sweep.py).
+    tr = source.get("transcription") or ""
     if len(tr) < 40:
         return None
     machine = ocr(p)
