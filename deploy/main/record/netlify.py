@@ -124,17 +124,26 @@ def deploy(tree, which, tok, dry_run=False):
     status, dep = call("POST", f"{API}/sites/{site_id}/deploys", tok,
                        {"files": files, "async": False})
     deploy_id = dep.get("id")
+    # The API's "required" array carries the SHA-1 DIGESTS of the files it
+    # wants, not their paths (the first live run assumed paths and died on
+    # "API asked for <40 hex chars>"). Invert the map to get back to paths.
+    inv = {}
+    for rel_path, sha in files.items():
+        inv.setdefault(sha, rel_path)
+    required = []
+    for r in dep.get("required") or []:
+        required.append(inv.get(r, r) if len(r) == 40 and inv.get(r) else r)
     print(f"    deploy {deploy_id} created: {len(files)} files, "
-          f"{len(dep.get('required') or [])} to upload")
+          f"{len(required)} to upload")
 
-    for i, rel in enumerate(dep.get("required") or [], 1):
+    for i, rel in enumerate(required, 1):
         path = os.path.join(tree, rel.replace("/", os.sep))
         if not os.path.exists(path):
             sys.exit(f"netlify.py: API asked for {rel} but it is not in the tree")
         call("PUT", f"{API}/deploys/{deploy_id}/files/{urllib.parse.quote(rel)}",
              tok, raw=open(path, "rb").read())
-        if i % 25 == 0 or i == len(dep["required"]):
-            print(f"      uploaded {i}/{len(dep['required'])}")
+        if i % 25 == 0 or i == len(required):
+            print(f"      uploaded {i}/{len(required)}")
 
     for _ in range(60):
         status, d = call("GET", f"{API}/deploys/{deploy_id}", tok)
