@@ -1,0 +1,152 @@
+{
+ "reviewed": "2026-09-04",
+ "ok_targets": 35,
+ "counts": {
+  "FILED": 17,
+  "NO-EVIDENCE": 11,
+  "LEAD-RECORDED": 1,
+  "CONSOLIDATED": 6
+ },
+ "targets": {
+  "audit2-E0001-field9": {
+   "disposition": "FILED",
+   "evidence": "verification_ledger audit_overrides E0001 (verified_two_ways)"
+  },
+  "audit2-E0011-windmuehle": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'TARGET: unresolvable' \u2014 sub-reader had no crop tools; re-run with tight crop"
+  },
+  "audit2-E0037-mary-age": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'Mary Hunter, age ?1 (4 or 5)' \u2014 tens digit unresolved; name/sex/VA readable, not a verification"
+  },
+  "audit2-E0047-hurter-hunter": {
+   "disposition": "FILED",
+   "evidence": "verification_ledger audit_overrides E0047"
+  },
+  "audit2-E0109-petrus-marriage": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable (full-page scan at thumbnail zoom)'"
+  },
+  "audit2-E0155-slevin-tipton-p185": {
+   "disposition": "FILED",
+   "evidence": "verification_ledger audit_overrides E0155"
+  },
+  "audit2-folio39-1776-entry": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable'"
+  },
+  "audit2-folio72-1801-page-content": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable' for the Werb/Br\u00fcnerin entries"
+  },
+  "audit2-folio97-1777-page-content": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: parents/godparent lines UNREADABLE at render"
+  },
+  "audit3-folio72-bride-line": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "crop is the witness clause, not the bride line ('Jacobus Buhlkeller ... et Joannes B[?]er'); C019 crop-aim context only"
+  },
+  "brunton-gilbert-1921-obit": {
+   "disposition": "FILED",
+   "evidence": "media/271, batch 8"
+  },
+  "c025-wlh-1936-birth-cert": {
+   "disposition": "FILED",
+   "evidence": "media/264, E0220, reading E0220-wlh-1936-cert, batch 6"
+  },
+  "c035-dec-08_0027-jan1779": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable' \u2014 sandbox blocked crops; C035 queue item stands (08_0027 fetched, unread)"
+  },
+  "c035-dec-08_0029-r3": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable'"
+  },
+  "c050-brunton-cert-1921": {
+   "disposition": "FILED",
+   "evidence": "Evaline Knotts 1989 cert = media/263, cited by E0091/E0093"
+  },
+  "c050a-brunton-cert-1921-own": {
+   "disposition": "FILED",
+   "evidence": "Gilbert Brunton 1921 cert = media/262, readings E0214-brunton-1921-cert, events E0214-E0217; wife-name question held on C047"
+  },
+  "c050b-may-mehling-1974-cert": {
+   "disposition": "FILED",
+   "evidence": "media/265, E0218/E0219, reading E0218-may-1974-cert, batch 6"
+  },
+  "c050c-harryN-stephens-1983-cert": {
+   "disposition": "FILED",
+   "evidence": "media/266, E0221/E0222, reading E0221-harryN-1983-cert, batch 6"
+  },
+  "e0210-anton-brnar-f45": {
+   "disposition": "LEAD-RECORDED",
+   "evidence": "negatives.json: folio-45 'Antonius der Brnar' machine-only lead, bounded; OK read ('Brnar', not Br\u00fcnner) consistent \u2014 no conflict"
+  },
+  "f0215-george-mehling-stone": {
+   "disposition": "FILED",
+   "evidence": "media/256; ledger override for E0210 (George Mehling death)"
+  },
+  "f0216-margaretha-mehling-stone": {
+   "disposition": "FILED",
+   "evidence": "stone read registered (3 photos, 3 prior VOIDs)"
+  },
+  "hunter-martha-1917-obit": {
+   "disposition": "FILED",
+   "evidence": "media/269, batch 8"
+  },
+  "hunter-thomas-1840-census-q1": {
+   "disposition": "CONSOLIDATED",
+   "evidence": "E0227 note: name-column scan unresolved at capture zoom"
+  },
+  "hunter-thomas-1840-census-q2": {
+   "disposition": "CONSOLIDATED",
+   "evidence": "E0227 note (portion = tally section, no name column)"
+  },
+  "hunter-thomas-1840-namecol": {
+   "disposition": "CONSOLIDATED",
+   "evidence": "E0227 note"
+  },
+  "hunter-thomas-1840-right-names": {
+   "disposition": "CONSOLIDATED",
+   "evidence": "E0227 note: right strip = female tally columns"
+  },
+  "hunter-thomas-1840-row23-name": {
+   "disposition": "CONSOLIDATED",
+   "evidence": "E0227 note: decisive row-23 read 'Thomas Renfro'"
+  },
+  "hunter-thomas-1840-row23-tallies": {
+   "disposition": "CONSOLIDATED",
+   "evidence": "E0227 note: tally digits honestly unresolved"
+  },
+  "knotts-evaline-1989-obit": {
+   "disposition": "FILED",
+   "evidence": "media/270, batch 8"
+  },
+  "mehling-may-1974-obit": {
+   "disposition": "FILED",
+   "evidence": "media/272, batch 8"
+  },
+  "stephens-harryN-1983-obit": {
+   "disposition": "FILED",
+   "evidence": "media/273, batch 8"
+  },
+  "tg-idx-0004-right-bru": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable' \u2014 03168 index Br- band; queue item 1's tight-crop route stands"
+  },
+  "walker-samuel-1944-cert-bottom": {
+   "disposition": "NO-EVIDENCE",
+   "evidence": "FINAL: 'unresolvable'; cert filed via top read (media/267, batch 7)"
+  },
+  "walker-samuel-1944-cert-top": {
+   "disposition": "FILED",
+   "evidence": "media/267, batch 7"
+  },
+  "walker-samuel-1944-obit": {
+   "disposition": "FILED",
+   "evidence": "media/268, batch 8"
+  }
+ }
+}
