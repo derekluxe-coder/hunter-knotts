@@ -86,8 +86,11 @@ only if Derek volunteers via SETUP_VAULT.cmd.
 
 ## DNA (creds ready — no Derek action required except browser-idle login)
 
-- FTDNA: authenticated pull PROVEN (kit B1292028; ~8,914 Family Finder
-  matches logged 28 Aug). Pull the match list through the engine path.
+- FTDNA: session RESTORED 4 Sep via scratch/ftdna_browser_login.py (browser
+  route, vault creds, dashboard reached). Cookie file ~/.zcode/sessions/
+  ftdna_cookies.txt is STALE (expired) — the live browser profile is the
+  session. Pull the match list through the live browser (worker agent
+  dispatched 4 Sep). If logged out again: re-run scratch/ftdna_browser_login.py.
 - GEDmatch: creds vaulted; ONE browser login (human-paced typing from vault,
   port 9333, browser idle) then merge its list. If captcha appears, that is
   the single drafted 2-minute action — nothing scripted.

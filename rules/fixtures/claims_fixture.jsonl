@@ -1,0 +1,4 @@
+{"id": "C-001", "claim": "FTDNA login works; kit B1292028 visible on the authenticated dashboard", "label": "CHECKED", "evidence": "ftdna_login_200.txt"}
+{"id": "C-002", "claim": "Derek's GEDmatch account signs in through Yahoo", "label": "CHECKED", "evidence": "yahoo_redirect_proof.txt"}
+{"id": "C-003", "claim": "GEDmatch's login page requires a captcha, so scripted login cannot proceed", "label": "CHECKED", "evidence": "gedmatch_captcha_400.txt"}
+{"id": "C-004", "claim": "Derek's 23andMe account survived the ownership transition with its relatives list intact", "label": "NOT_SURE", "evidence": ""}
