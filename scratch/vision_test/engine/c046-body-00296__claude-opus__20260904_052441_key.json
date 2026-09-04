@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Missouri",
+   "name": "missouri",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "November",
+   "name": "november",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a magnified band from an 1855 Missouri pension affidavit page (English cursive). The band should open the witnesses' affidavit, a line of the shape 'We Berry ... and M... H. ... residents of ... County ... declare ...'. Transcribe the opening TWO lines letter by letter where any NAME occurs. Then answer exactly: (1) the first witness's name as written; (2) the second witness's GIVEN name as written, letter by letter, with a stroke description of its first letter and of the letter between the initial and the surname initial (r/th); (3) the surname(s) as written. Do not normalize spellings. If the band does not open with a witness line, transcribe what is there and say so."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -190,12 +190,16 @@
   "person_id": "I362ECFD965",
   "ahn": 308,
   "name": "DISPUTED — Bybee father",
-  "status": "LEGACY — UNTRIAGED",
-  "block": 0,
-  "text": "GENERATION IX — A GENUINE DISPUTE, DELIBERATELY UNRESOLVED. Cornelius “Neilly” Bybee's father is claimed two ways, by sources of comparable weight, and this chart refuses to pick: (A) DAVID BYBEE (1735–1816) × Nancy Ann Giles — per Cornelius's own memorial and a Bybee DNA project, noting he came to Kentucky with or about the time his father David emigrated. (B) JOHN BYBEE JR (1739–1821) × Elizabeth McCann — per several independent compilations; John Jr. holds his own DAR number, A017929. David and John Jr. were BROTHERS, both sons of John Bybee Sr. × Jane Giles of Ballenger's Creek, Fluvanna County — so the grandfather is the same either way, but the father is not. Choosing one would be guessing, and guessing is the one thing forbidden here. THE TEST: the NARA pension file for Cornelius, and Fluvanna and Clark County deeds.",
+  "status": "TRIAGED — OPEN (bounded by W.8184)",
+  "block": 1,
+  "text": "GENERATION IX — A GENUINE DISPUTE, DELIBERATELY UNRESOLVED. Cornelius “Neilly” Bybee's father is claimed two ways, by sources of comparable weight, and this chart refuses to pick: (A) DAVID BYBEE (1735–1816) × Nancy Ann Giles — per Cornelius's own memorial and a Bybee DNA project, noting he came to Kentucky with or about the time his father David emigrated. (B) JOHN BYBEE JR (1739–1821) × Elizabeth McCann — per several independent compilations; John Jr. holds his own DAR number, A017929. David and John Jr. were BROTHERS, both sons of John Bybee Sr. × Jane Giles of Ballenger's Creek, Fluvanna County — so the grandfather is the same either way, but the father is not. Choosing one would be guessing, and guessing is the one thing forbidden here. || BOUNDED 4 SEP 2026 BY THE FILE ITSELF: NARA W.8184 (all 64 pages transcribed; 24 imaged in this record) NOWHERE names Neilly's parents or children, and expressly records that no relationship between the witnesses (Hargrove, Sims, the Tallys) and the soldier's family was stated (pages 00302-00304). The pension file CANNOT resolve this. The named lead inside the file: a SISTER living in Fluvanna County, Virginia in 1783, deceased by 1832, name never given — a Fluvanna record naming her could discriminate the two brothers' households.",
   "conflict_id": "L018",
-  "resolves_if": "Triage: this was auto-extracted from the old prose cards in the Stage-1 rebuild and has never been read by a person. Read the text, decide whether it is a genuine conflict, a note, or already resolved, then either restate it as a proper conflict with evidence and a route out, or close it and move the text to log.md.",
-  "origin": "Stage-1 extraction from the pre-30-Aug prose cards, 30 Aug 2026"
+  "resolves_if": "Fluvanna and Clark County deeds/probate naming Neilly (or his unnamed Fluvanna sister, 1783–1832) in a household of David or of John Jr.; alternatively a Biby/Bybee family record. The pension file is exhausted as a route (bounded 4 Sep 2026).",
+  "origin": "Stage-1 extraction from the pre-30-Aug prose cards, 30 Aug 2026",
+  "evidence": [
+   "derek:ftdna-familyfinder-B1292028"
+  ],
+  "note": " || 4 SEP 2026 — DNA BOUNDED, NOT RESOLVED: the FTDNA pull (E0231) shows a solid Biby cluster (55/33/31 cM) confirming the Bybee root in Derek's DNA, but because the two candidates are BROTHERS, matches through the common grandparents cannot separate them, and no cluster tree names an ancestor of either candidate's family. This conflict stays a documents question."
  },
  {
   "conflict_id": "C019",
@@ -833,7 +837,7 @@
  },
  {
   "conflict_id": "C043",
-  "status": "OPEN",
+  "status": "CLOSED",
   "severity": "low",
   "subject_ahn": 154,
   "subject_name": "Cornelius “Neilly” Bybee — how old was he in 1832?",
@@ -851,11 +855,15 @@
    }
   ],
   "evidence": [
-   "nara:RW-pension-W8184-Neilly-Bybee"
+   "nara:RW-pension-W8184-Neilly-Bybee",
+   "media/249_NARA_W8184_Neilly_Bybee_pension_page_00302.jpg",
+   "media/279_NARA_W8184_Neilly_Bybee_pension_page__0030.jpg"
   ],
   "note": "A two-year difference, and both statements sit in the same file. A man giving his age in his seventieth year may round or misremember; a clerk in 1940 may have read a different page. The range 1761-1763 covers both and nothing finer is asserted.",
   "resolves_if": "Read the remaining pages of W.8184 — the 1940 letter states its source, and the earlier pension roll entries usually repeat the age.",
-  "opened": "2026-08-31"
+  "opened": "2026-08-31",
+  "closed": "2026-09-04",
+  "resolution": "DISSOLVED — the two positions describe two DIFFERENT men, not one man two ways. The VA letter of 6 Mar 1940 (page 00302, media/249) reports the enquirer's description — 'Cornelius (or Benjamin) Bybee, from Culpeper County, Virginia, who received a pension in 1832, aged seventy-one years, Montgomery County, Kentucky' — and immediately answers that 'no claim for pension [was] found based upon service of a Benjamin or Cornelius Bybee.' The seventy-one-year-old is the man ASKED ABOUT, who never had a claim. The Bureau's summary of Neilly himself (page 00303, media/279, captured 4 Sep 2026) states: 'He gave his age then as sixty-nine years.' Sixty-nine (born 1762/63, E0194) stands, now on two agreeing routes: his own 1832 oath and the Bureau's summary. E0183's note that leaned on 'seventy-one' has been corrected in the same pass."
  },
  {
   "conflict_id": "C044",
@@ -910,7 +918,7 @@
  },
  {
   "conflict_id": "C046",
-  "status": "OPEN",
+  "status": "CLOSED",
   "severity": "low",
   "subject_ahn": 154,
   "subject_name": "Witnesses to Neilly Bybee's death, 1855 affidavits",
@@ -930,15 +938,25 @@
     "claim": "Henry Sims and William Hargrove",
     "support": "The basis text previously attached to the marriage/death/residence trio; their page has not been located among the saved images — they may be the witnesses of the MARRIAGE affidavit, a different page.",
     "type": "lead"
+   },
+   {
+    "claim": "Berry Tally and Martha H. Tally (x her mark)",
+    "support": "THREE further renderings, none by this record's engine: (a) NARA's crowd transcription of page 00296 itself — the SAME image the engine read — gives 'We Berry Gally and Martha H. Gally … Martha H. X Gally' (contributor BelleB, June 2026); (b) the bounty-land affidavit of 1 Oct 1855 (page 00301, media/278): 'Martha H Tally x her mark'; (c) the Bureau's 1940 letter (pages 00304/00303): 'Berry Tally and Martha H. Tally of Andrain County.'",
+    "type": "record"
    }
   ],
   "evidence": [
    "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg",
-   "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg"
+   "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg",
+   "media/277_NARA_W8184_Neilly_Bybee_pension_page__0029.jpg",
+   "media/278_NARA_W8184_Neilly_Bybee_pension_page__0030.jpg",
+   "media/280_NARA_W8184_Neilly_Bybee_pension_page__0030.jpg"
   ],
-  "note": "Two period documents disagree on one given name (Martin/Martha) — a clerk or transcriber erred somewhere, or two distinct affidavits exist. The death fact itself is not in question: both pages agree he died and both date it via the widow's declaration.",
-  "resolves_if": "A magnified letter-read of the second witness's given name on page 00296 (and location of the Sims/Hargrove page among the file's unsaved images) settles which name each document carries.",
-  "opened": "2026-09-03"
+  "note": "Two period documents disagree on one given name (Martin/Martha) — a clerk or transcriber erred somewhere, or two distinct affidavits exist. The death fact itself is not in question: both pages agree he died and both date it via the widow's declaration. || 4 SEP 2026 — the 'Martin' reading now stands ALONE against every other rendering of the name, including the crowd transcription of the very page the engine read (which however gives the surname 'Gally'). NOTE: the surname itself varies by reader (Talby engine / Gally BelleB / Tally taweisenburger / Tally court copy) on a hand that evidently blurs T/G. The GIVEN-NAME question (Martin vs Martha) is the load-bearing one. The pages that would settle it comparatively are now ALL imaged: 00296 (media/247), 00297 (media/277), 00301 (media/278).",
+  "resolves_if": "A tight-crop controlled engine read of the witness lines on page 00296 — both the body text ('We Berry … and Martha/Martin H. …') and the signature block — beside same-page exemplars, is the named route (rule 26c: new evidence = sharper crop + exemplars, one vote). If the re-read sustains 'Martin', the engine reading of the original outweighs three derivative renderings and the conflict is restated as original-vs-copies; if it reads 'Martha', the 3 Sep read was a misread and the conflict closes.",
+  "opened": "2026-09-03",
+  "closed": "2026-09-04",
+  "resolution": "RESOLVED — the second witness is MARTHA H. TALLY. The body text of page 00296 itself, re-read at native resolution on a tight band with same-page English controls (controls passed, opus, 4 Sep 2026 — reading c046-body-00296-witness-line), reads 'We Berry Tally and Martha H. Tally'. That vote agrees with THREE independent renderings: the Monroe County Court's certified copy (page 00297, 'Berry and Martha H Tally'), the bounty-land affidavit of 1 Oct 1855 (page 00301, 'Martha H Tally x her mark'), and the Bureau's 1940 letter (page 00304, 'Martha H. Tally'). The lone dissent — the 3 Sep page-level engine read 'Martin H. Talby' — was made at whole-page scale with German-Kurrent exemplar controls and is superseded by the same reader family at better evidence (rule 26c re-ask with sharper crop + style-matched controls). SURNAME SPELLING REMAINS VARIABLE BY HAND (Tally in the body text and court copy; 'Gally' per one crowd transcription; initial T/K ambiguous in the signature zone) — the chart publishes TALLY, the form carried by the certified court copy and the Bureau letter. Martha signed by mark on the bounty-land affidavit; she and Berry Tally of Audrain County were the widow's death witnesses; no relationship to the soldier's family was ever stated (pages 00302-00304)."
  },
  {
   "conflict_id": "C047",

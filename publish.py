@@ -80,7 +80,7 @@ def extract_P(html):
 # 31 Aug 2026 a session proposed fixing tools "silently"; the answer is that the
 # machine reports the changes whether the session mentions them or not.
 _tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
-          "completion.py", "audit.py", "no_guess_audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "prose.json"]
+          "completion.py", "audit.py", "no_guess_audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "rules_gate.py", "prose.json"]
 _hf = os.path.join(BUILD, "record", ".tool_hashes.json")
 _prev = json.load(open(_hf)) if os.path.exists(_hf) else {}
 _now, _changed = {}, []
@@ -176,6 +176,13 @@ for _l in _ng.stdout.splitlines():
     print("      " + _l)
 if _ng.returncode:
     fail("no-guess audit FAILED — a skip without proof is a guess; nothing publishes")
+
+# RULES GATE (RESUME rule 12, 4 Sep 2026): record/rules.json fully stamped
+# and the three fixture-proven checks fire + pass clean, or nothing publishes.
+_rg = subprocess.run([sys.executable, os.path.join(BUILD, "rules_gate.py")], capture_output=True, text=True)
+print(_rg.stdout, end="")
+if _rg.returncode:
+    fail("rules_gate FAILED — an unstamped rule is prose, and prose is not a rule")
 
 # VERIFICATION GATE (ironclad plan C0, 3 Sep 2026): a CONFIRMED event on a
 # single source must carry a reading_id into record/readings.json unless it

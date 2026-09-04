@@ -348,5 +348,61 @@
   "scale": 1,
   "text_read": "1840 census p.237 Jessamine Co. Ky. — name-column scan: UNRESOLVED at capture zoom (page-level handwriting faint); row-23 band decisive: 'Thomas Renfro' (R-initial with descending flourish — NOT Hunter); right strip = female tally columns. Household brackets rest on the agreeing Ancestry/FS indexes: M<5:2, M5-9:1, M10-14:1, M15-19:2, M40-49:1; F5-9:1, F10-14:1, F40-49:1; total 10.",
   "note": "Two controlled reads recorded (controls passed both): the Hunter row's own tally digits remain honestly unread at this zoom — the page image is registered for a future higher-magnification row read (zoom the viewer before capture). The Renfro row-23 read is decisive."
+ },
+ {
+  "reading_id": "E0228-bureau-summary-p00303",
+  "image": "media/279_NARA_W8184_Neilly_Bybee_pension_page__0030.jpg",
+  "image_sha256": "06aa465ce7772efa",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Bureau summary, W.8184 p.00303: 'He gave his age then as sixty-nine years … In April 1834, he moved to live in Monroe County, Missouri. He died in November 1841 in that county.' Crowd transcription read beside the native-resolution page image; page itself registered as the crop evidence.",
+  "note": "Full-page box: the reading is of the transcription displayed beside this page by NARA's catalog (contributor attribution in the source entry); the page image is in the record for an engine read whenever a detail is disputed."
+ },
+ {
+  "reading_id": "E0230-audrain-1865-p00329",
+  "image": "media/285_NARA_W8184_Neilly_Bybee_pension_page__0032.jpg",
+  "image_sha256": "7f61ae1e6588bb6f",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Audrain County replacement application, W.8184 p.00329: certificate 5636 lost March 1865 near Mexico, Audrain Co.; Mildred Bybee x her mark; witnesses McRoberts & Wilson; sworn 8 Jul 1865 before John P. Clark, Cir. Court Clerk. Crowd transcription read beside the native-resolution page image.",
+  "note": "Full-page box: the reading is of the transcription displayed beside this page by NARA's catalog (contributor attribution in the source entry); the page image is in the record for an engine read whenever a detail is disputed."
+ },
+ {
+  "reading_id": "E0231-ftdna-bybee-cluster",
+  "image": "dna/ftdna/matches_20260904.json",
+  "image_sha256": "9ec547f68337fd14",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Bybee cluster from the 8,919-match pull: Donna Biby Goble 55cM/LB28; Joyce Biby 33cM/LB24; R Biby 31cM/LB25; Bybee-mentioned: Mingo 17cM (Glasgow, Barren Co. KY), Scott 23cM, Rutledge 9cM.",
+  "note": "Data-file reading (no image exists): every figure re-derivable from the JSON by the analysis script; sha16 pins the exact file. crop.py --check treats this as a non-image source — the evidence is the file hash, reproduced here."
+ },
+ {
+  "reading_id": "c046-body-00296-witness-line",
+  "image": "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg",
+  "image_sha256": "42cb34155c6bae2e",
+  "box_fractional": [
+   0.0679886685552408,
+   0.3384615384615385,
+   0.9631728045325779,
+   0.4307692307692308
+  ],
+  "scale": 3,
+  "text_read": "Affidavit opening line, page 00296 (objectPage 14): 'We Berry Tally and Martha H. Tally, residents of Audrain County in the [State of Missouri...]'. Second witness's given name MARTHA, surname Tally. Engine run c046-body-00296__claude-opus__20260904, controls Monroe+Missouri passed.",
+  "note": "Supersedes the 3 Sep page-level read of the same line ('Martin H. Talby'): that run used full-page scale with German-Kurrent exemplar controls; this re-read is a native-resolution band at 3x with same-page same-style English controls — the re-ask rule 26c permits (new evidence = sharper crop + style-matched exemplars). Signature-zone read remains unvoted (control swap voided it twice); the unvoted observation there ('Martha H x Tally, her mark') agrees with this vote."
  }
 ]
