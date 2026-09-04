@@ -1,5 +1,15 @@
 # NEXT SESSION — read this first (rewritten 4 Sep PM by session 2; prior state archived in git history: commits cc5be46..f62cf9e)
 
+## ⚠ IN-FLIGHT — interactive session started 4 Sep 18:30 EDT (Derek-awake run)
+
+Working, in order: (1) newspapers.com clock batch FIRST (trial dies ~10 Sep):
+JJ 11 Dec 1908 Walker, Polly Walker obit Dec 1928/Jan 1929, Frank Stephens
+Contra Costa obit; (2) 1880 Stephens re-slice; (3) 1910/1920 Stephens; (4)
+C049 resolvers; (5) Thomas Hunter deeds/wills. Committing after every batch.
+**Scheduled 6-hour run: check `git log` + this line before starting any item —
+if the in-flight marker is fresh (<2h) skip items (1)-(3) and take from (4) down.**
+This marker will be removed at session close.
+
 ## 4 SEP PM SESSION — ONE BATCH LANDED, committed f62cf9e, deployed + live-verified
 
 Scorecard: 154 people · 244 events · 186 documents · 50 conflicts · 34 negatives
