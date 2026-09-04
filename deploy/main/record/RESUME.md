@@ -87,7 +87,7 @@ house book. Every other volume in the parish says *Ja*.
 <!--SCORECARD-START-->
 149 people · 227 sourced events · 155 imaged documents · 48 conflicts · 25 logged negative searches. Chart carries ahn 1321. 16 image-pending debts.
 
-Computed 2026-09-03 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
+Computed 2026-09-04 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
 
 **Next three targets, in order:**
@@ -96,11 +96,14 @@ Computed 2026-09-03 by publish.py. These lines are regenerated at every publish 
    the change falls between Feb 1777 and Jan 1780. Find Agnes Heinlein's burial
    in that window in the Mechenried death register, and Caspar's second marriage
    to Anna Bäumlein. Both are in 03160, reachable by folio. See C035.
-2. **C025 — the Brouse/Bouse question.** William Lawson Hunter (ahn 4) has
-   **zero documents attached**. His 1936 birth certificate no. 46323 and his 2017
-   death certificate are cited on the site but **no image exists in the record**.
-   This is the most important link on the chart and it is unbacked. Needs
-   Derek's authenticated Ancestry session.
+2. **C025 — the Brouse/Bouse spelling, and the 2017 death certificate.** The
+   Derek→William→Eldo link is SETTLED (3 Sep 2026): the 1936 birth certificate
+   no. 46323 is captured (media/264), read through the controlled engine, and
+   filed as E0220 with reading `E0220-wlh-1936-cert`. Still open, and only
+   this: the certificate writes BROUSE where the chart publishes Bouse
+   (position recorded on C025, not silently corrected), and the 2017 death
+   certificate (no. 020936) has no image — absent from Ancestry's 2012–2017
+   index; the Indiana State Department of Health paper original is the route.
 3. **The 60-odd people with no document at all**, mostly on American lines with
    free records. This is the largest and most reachable gap.
 

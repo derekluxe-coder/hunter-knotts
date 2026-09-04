@@ -38,26 +38,31 @@ dmhtree-share.netlify.app — 155 documents · 227 sourced facts on each).
 - **Rotation debt: 4 passwords have transited chat** (2 earlier + FTDNA +
   GEDmatch, 4 Sep). Drafted reminder owed to Derek; on rotation, re-vault.
 
-## FIRST REAL JOB — THE TRAY RECONCILIATION, THEN FILING
+## FIRST REAL JOB — DONE 4 SEP: THE TRAY IS EMPTY (reconciled, committed 4b6a1cb)
 
-1. Machine-compute the still-unfiled list: diff the OK targets in
-   `scratch/vision_test/engine/runs.json` against `record/readings.json`,
-   `record/verification_ledger.json` (8 audit_overrides already: E0047, E0001,
-   E0132, E0187, E0188, E0210, E0155, E0091), batch 7/8/9 outputs, and
-   `record/sources.json`. Link each run to its source image via
-   `engine/audit_jobs.json` and `scratch/c035/*_jobs.json`. Commit the list
-   BEFORE filing. Likely leftovers (VERIFY, do not trust): the audit2 runs
-   beyond the 8 ledger upgrades, audit1 fanout scans, the 2 OK c035
-   burial-window reads, tg-idx-0004-right-bru.
-2. File leftovers in small batches through the gates (batch 6/7/8/9 pattern,
-   `scratch/register_c025_batch6.py` is the template): sources.json →
-   events.json (quote+basis+read_by+reading_id) → persons.json →
-   readings.json (crop coordinates; `crop.py --check` must regenerate) →
-   conflicts.json if a read disagrees. After EVERY batch:
-   `python publish.py --deploy --verify-live`, commit, report before→after
-   counts from `record/.last_scorecard.json`.
+All 35 OK engine targets dispositioned in `scratch/tray_reconciliation_final.json`:
+17 FILED (incl. media/262 Gilbert 1921 cert, media/263 Evaline 1989 cert, media/265/266)
+· 6 CONSOLIDATED into reading E0227 (the 1840 census reads) · 1 LEAD-RECORDED
+(negatives.json folio-45 'Brnar') · 11 NO-EVIDENCE (controls passed but the
+target was unresolvable at the delivered render — the sub-readers had no crop
+tools; ROOT CAUSE of the flakiness). DO NOT re-audit the tray. The 11
+NO-EVIDENCE targets get TIGHT-CROP re-runs when their facts are next needed
+(audit2-E0011/E0037/E0109, folio39/72/97, audit3-bride-line, c035 08_0027/29,
+tg-idx-0004, walker-cert-bottom).
 
-## THE QUEUE AFTER THE TRAY (cheapest first; carried from 3 Sep minus the done)
+## SESSIONS — ONE COMMAND, RUN IT AT EVERY SESSION OPEN
+
+`tools/venv/Scripts/python.exe tools/sessions_check.py` — probes the research
+browser (starts it if dead), tests each site's login markers, reports the
+vault, prints the restore route for anything OUT. First measurement 4 Sep:
+familysearch=UNKNOWN · ancestry=OUT · fold3=IN · newspapers=UNKNOWN ·
+gedmatch=UNKNOWN · ftdna=OUT | vault: ftdna, gedmatch. UNKNOWN means the
+page's wording didn't match the markers — calibrate per-site markers (small
+task, next session) before concluding a session is dead. NEVER ask Derek for
+a login: gedmatch/ftdna restore from the vault; cookie-only sites re-login
+only if Derek volunteers via SETUP_VAULT.cmd.
+
+## THE QUEUE (cheapest first; carried from 3 Sep minus the done)
 
 1. GERMAN DEPTH (Track G): Br- band of 03168 surname index (frames fetched,
    tight native-res crop still untried) or the 03161 MARRIAGE index
