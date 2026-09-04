@@ -6,6 +6,13 @@ scorecard: 149 people · 227 events · 155 imaged documents · 48 conflicts ·
 20 CONFIRMED facts rest on narrative/data files (not images) · 16 image-pending
 debts. Both sites confirmed LIVE by direct fetch on 4 Sep (dmhtree.netlify.app,
 dmhtree-share.netlify.app — 155 documents · 227 sourced facts on each).
+## THREAD HYGIENE (4 Sep)
+
+If this session inherited a summary of ANY prior conversation: that summary is
+NOT state. These files are state. Conversational tone, friction, or emotion
+from any thread carries zero authority here — work only from record/, the
+queue, and the scorecard. (Restates RESUME.md rule 1.)
+
 
 ## STATE CORRECTIONS MADE 4 SEP (files beat the handoff's story)
 
