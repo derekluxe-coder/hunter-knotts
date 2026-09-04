@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Levante",
+   "name": "lev",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "geo",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the top band of a Kentucky death-register page (1852-1910 county returns, printed form with handwritten fills). Read the heading: WHICH COUNTY and WHICH YEAR does this page's heading state? Also read the first 2-3 entry rows' Name column if visible. Mark unclear strokes [?]. Do not guess a county or year that the ink does not support."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Levante",
+   "name": "lev",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "geo",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a magnified crop of a surname-index page from the Humprechtshausen family book (ca.1720-1885), German Kurrent script. Sparse index entries are visible (surname followed by page number(s)). For EACH entry in order, transcribe the surname letter by letter (mark unresolved letters [?]) and the page number(s) digit by digit. State explicitly whether any surname begins B-r-u (Bru..., e.g. Brunner/Bruenner). Do not force a familiar name onto ambiguous strokes."
+  }
+ },
+ "NOT_FOR_READER": true
+}

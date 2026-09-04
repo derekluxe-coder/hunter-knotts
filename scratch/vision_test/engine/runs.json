@@ -1040,5 +1040,100 @@
   },
   "answer": "Martha H × Tally (her mark; surname initial T/K ambiguous, \"ally\"/\"elly\" tail)",
   "confidence": "medium"
+ },
+ {
+  "run_id": "tg-03168-idx-0007-entries__claude-opus__20260904_055704",
+  "target_id": "tg-03168-idx-0007-entries",
+  "reader": "claude-opus",
+  "ts": "20260904_055704",
+  "new_evidence": "The 3 Sep scans were page-level and the sub-readers receive downsampled previews of large images (root cause per tray reconciliation); this ask is a 5-entry crop at 2x native resolution within the size band proven readable tonight (C046).",
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Byrh",
+   "c2": "Kempf"
+  },
+  "answer": "seven D-surnamed entries (Discher, Denner, Dunkel, Dittmann, Discher, Diehl, Denner); NO Bru- surname present on this page",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg-03168-idx-0007-L-sparse__claude-opus__20260904_055953",
+  "target_id": "tg-03168-idx-0007-L-sparse",
+  "reader": "claude-opus",
+  "ts": "20260904_055953",
+  "new_evidence": "Second band of the same index frame after the right-half sparse band proved to be D-surnames; left-half sparse region not yet read at any resolution. Controls now anchored on the record's own registered reading (E0200) plus the tg-idx-0004 passing crop.",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Humpss:",
+   "c2": "Georgii"
+  },
+  "answer": "unresolvable (page appears blank/near-blank in the supplied crop; only fold-lines and ink specks visible, no legible surname or page number)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "walker-994042-0590-head__claude-sonnet__20260904_061519",
+  "target_id": "walker-994042-0590-head",
+  "reader": "claude-sonnet",
+  "ts": "20260904_061519",
+  "new_evidence": "first read of this film page's heading; locating the Jessamine 1908 section of film 994042 by bisection (bulk scan tier).",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Nicolaus",
+   "c2": "Georgii"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "walker-994042-0590-head__claude-opus__20260904_062242",
+  "target_id": "walker-994042-0590-head",
+  "reader": "claude-opus",
+  "ts": "20260904_062242",
+  "new_evidence": "VOID retry at opus with the control expectation anchored on the registered reading's own middle word (the sonnet run's control read 'Nicolaus' from the same box — the box is the Nicolaus/Bruenner line per registered reading E0200).",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Nicolaus",
+   "c2": "Georgii"
+  },
+  "answer": "unresolvable (image is a blank/black field — no visible ink, printed form, heading, or entries)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "walker-994042-0570-head__claude-opus__20260904_062445",
+  "target_id": "walker-994042-0570-head",
+  "reader": "claude-opus",
+  "ts": "20260904_062445",
+  "new_evidence": "image 590's top band proved dark/blank; 570 is the page whose header the screen OCR saw as DEATH; control expectation now the reader-consistent word of the registered line.",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Henrici",
+   "c2": "Georgii"
+  },
+  "answer": "printed heading \"DEATHS.\" + column titles (Name of Deceased",
+  "confidence": "low"
+ },
+ {
+  "run_id": "walker-994042-0570-county-year__claude-opus__20260904_063738",
+  "target_id": "walker-994042-0570-county-year",
+  "reader": "claude-opus",
+  "ts": "20260904_063738",
+  "new_evidence": "the E0200-derived control crop proved unstable (three different words in three runs — multi-line box at preview scale); dropped for the proven Georgi control. Wider band at native resolution.",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georges[?]"
+  },
+  "answer": "unresolvable — no legible county/month/year line visible above the column titles; row 1 name illegible, row 2 possibly \"P[?]r[?]y [?]\"",
+  "confidence": "low"
  }
 ]

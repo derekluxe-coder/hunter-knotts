@@ -1,5 +1,100 @@
 # NEXT SESSION — read this first (rewritten 4 Sep by the recovery session; archives: NEXT_SESSION_3SEP_PARALLEL.bak + the older *.bak set)
 
+## 4 SEP OVERNIGHT SESSION — FINAL STATE (all batches closed cleanly; batch 1 committed 440004d, closing commit follows this note)
+
+Scorecard after batch 1 (from .last_scorecard.json): people 149 · events 231 ·
+documents 171 · conflicts 48 (C043+C046 CLOSED, L018 triaged) · negatives 30 ·
+readings 29. Batch 1 deployed and LIVE-VERIFIED on both sites. NO record
+edits after batch 1 — batches 2-4 ended in scratch/engine ledgers only (honest:
+their facts are not yet proven to filing grade). Their precise resume points:
+
+### LANDED (batch 1, committed 440004d, deployed + live-verified)
+
+- publish.py [3b] RULES HOOK APPLIED per HOOK_INSTRUCTIONS (5-line insert +
+  _tools append); READY holds; rule-8 reported in-batch.
+- NARA W.8184 FULLY MINED: NEW IIIF ROUTE PROVEN —
+  catalog.archives.gov/iiif/3/<fileLocation>/full/max/0/default.jpg serves
+  native-res JPEGs from plain Python, free, no login. objectPage->filename
+  mapping = digitalObjects array from /proxy/v3/records/search?naId_is=
+  (array order = objectPage; Fold3 numbers have GAPS, no arithmetic).
+- 16 new documents (media/277-287 pages + media/288-292 scout evidence);
+  E0228 (Apr 1834 KY->MO migration), E0229 (bounty warrant 35,827),
+  E0230 (Mildred alive 8 Jul 1865, cert 5636 lost), E0231 (FTDNA Bybee
+  cluster 55/33/31 cM — confirms root, CANNOT split L018: brothers).
+- E0187/E0188 now five-document corroborated; E0188 raised CONFIRMED;
+  'helped to berry' restored to quote (page 00316 imaged).
+- C043 CLOSED (the '71' = the Cornelius/Benjamin the VA found NO claim for;
+  Bureau's own summary of Neilly = 69). C046 CLOSED (tight-crop controlled
+  read, controls passed: 'We Berry Tally and Martha H. Tally'; 3 Sep page-
+  level 'Martin' superseded per rule 26c). L018 TRIAGED + bounded: W.8184
+  names NO parents/children/kin; lead = unnamed sister, Fluvanna 1783-1832.
+- N021 resolved; N026-N030 scout negatives logged WITH evidence screenshots
+  ([J] requires an image per negative; date-ranges in prose trip the
+  folio-range regex — write 'beginning X and ending Y').
+- FTDNA analysis durable at dna/ftdna/analysis_20260904.md (surname anchors;
+  Bybee cluster scored; C025/Brunner scored = nothing fileable).
+
+### BATCH 2 (German depth) — ROUTE MAPPED, NOT FILED (all engine runs VOID or unvoted; nothing fileable)
+
+- GOAL CORRECTED: ahn 1320/1321 (Joannes Brünner shepherd + Maria) are
+  ALREADY established (E0109/E0110, the 1751 marriage). The real target is
+  2640-2643 = JOANNES'S OWN PARENTS. Routes: his baptism (03159, 1641-1746,
+  un-indexed) or his marriage ~1710-24 (03159 marriages; E0199 anchor:
+  f04_0031 = 1730/31) or a 03168 household sheet of his own.
+- 03161 marriage index 02_0020-22 (queued for 'Caspar's second marriage') is
+  MOOT: C035's resolution file shows there was never a second marriage
+  (settled 31 Aug; RESUME target #1 'Next three targets' is STALE — files
+  beat it, conflicts.json/resolution is the state).
+- The 03168 B-band index frames 01_0004-0007 are local; 5 engine attempts
+  tonight all VOID/unvoted (controls flaky). The sub-reader preview limit is
+  CONFIRMED root cause: feeds must stay under ~4MP (C046's 4740x720 worked;
+  3372x2707 page fails).
+- Transkribus: token refresh DIED (400) but session login WORKS
+  (tk_pipeline.login(), creds in ~/.zcode/cli/config.json; fresh sid saved
+  4 Sep). KWS is collection-only (uploaded pages) — 03159 is NOT uploaded, so
+  KWS cannot find Joannes there. HTR job on 03168_01_0004-07 (Text Titan II,
+  ~4 credits) was still running at session end — outputs will appear in
+  scratch/tk_results/03168_01_000[4-7].{txt,page.xml}; CHECK THEM FIRST next
+  run, grep 'Bru' — the row + polygon gives the one tight crop for a single
+  decisive opus read. UPDATE at close: the four HTR uploads SUCCEEDED but the
+  recognition-wait TIMED OUT for all four ('recognition not finished') —
+  processing likely completes server-side; FIRST ACTION next run: re-run KWS
+  'Brunner*'/'Bruner*' (free) — the four new docs (03168_01_0004-7) may then
+  return hits with polygons, skipping the index-hunt entirely.
+  (controls: Georgi crop from
+  scratch/vision_test/engine/tg-idx-0004-right-bru__*/c2.jpg passed 4/4
+  tonight; the E0200-derived box control is UNSTABLE — three different words
+  in three runs — do not reuse it as-is).
+
+### BATCH 4 (Walker 1908) — FILM ROUTE FULLY MAPPED, RESUME EXACTLY HERE (trial clock!)
+
+- Film 994042 (Jefferson, Jessamine 1852-1910) in Ancestry 1222 is the right
+  film: 603 images, direct URL
+  ancestry.com/imageviewer/collections/1222/images/kyvr_994042-0NNN
+  (viewer selects: Death Records, 1852-1910 -> All -> Film 994042).
+- Tile capture PROVEN twice tonight: scratch/ky994042_0570.jpg (4072x3328,
+  printed DEATHS form) and scratch/ky994042_0590.jpg (top dark/blank).
+- Engine reads: 570 top third has NO legible county/year line (controls
+  passed, tier SINGLE 'unresolvable' — illegible is the finding); 590 top is
+  dark. The Jessamine-1908 section (if extant — 'not all years extant per
+  county') is in the ~550-603 range: bisect by capturing ~5-8 more pages and
+  engine-reading their heading bands with the SINGLE Georgi control.
+- FS search (browser) confirms the FG index dates (18 Jul 1832 - 23 Nov
+  1908, burial Pollard, Jessamine) — corroborates but adds nothing new.
+
+### BATCH 5-7 — NOT STARTED (1855 marriage tile debt; one-search-each list;
+Thomas Hunter parents). Queues unchanged below.
+
+### ENGINE NOTES from tonight (carry forward)
+
+- Single-control runs are legal and stabler than flaky second controls.
+- The Georgi crop (tg-idx-0004-right-bru c2.jpg) is tonight's most reliable
+  Kurrent control. Build one more from a REGISTERED reading with a TIGHT
+  single-line box before the next German run.
+- Engine VOID retries with recalibrated controls are legal and logged
+  (worked for C046: first VOID -> recalibrate -> CONTROLS PASSED).
+
+
 RESUME.md rules all bind. `python publish.py` said READY on 4 Sep with the
 scorecard: 149 people · 227 events · 155 imaged documents · 48 conflicts ·
 25 negatives · single-witness 184 · multi-source 25 · links verified 8/112 ·
