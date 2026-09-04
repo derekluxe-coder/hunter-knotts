@@ -1170,6 +1170,8 @@
   "father_id": "P0032",
   "mother_id": "P0033",
   "source_ids": [
+   "fs:1900-census-Levi-Hunter-MM16-TMP",
+   "fs:1910-census-Levi-Hunter-MKP9-S2S",
    "media/158_1948_Levi_L_Hunter_death_certificate.jpg",
    "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
    "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
@@ -1198,7 +1200,8 @@
    "TWO MORE ANSWERS FROM TODAY'S SWEEP, both negatives that protect the chart: the <b>Elsie A. Hunter (1898–1925) candidate is EXCLUDED</b> — her certificate belongs to Elsie (Hunter) Monnis, daughter of ANDREW and IDA, died Marion County; a different family entirely; our Elsie M. remains untraced. And <b>Inez (Hunter) Odon's death certificate is NOT FOUND</b> under Odon/Oden, born ~1905, keyword Hunter — logged as a negative so far (spellings and later dates remain to try).",
    "THE ELDEST SON: born <b>NOVEMBER 1881, Kentucky</b> — eleven months after the wedding. His name at this capture resolution reads \"Clery M.\" or possibly \"Elery\"; the index says \"Clery W.\" IT IS NOT YET SETTLED and is not asserted — but Nov 1881 + Kentucky pins him for a draft-card and marriage search whatever the spelling proves to be.",
    "ALIVE OCTOBER 1917, TIPTON COUNTY: he is the informant on his wife Martha's death certificate (image now on her card). His own death therefore falls AFTER October 1917 — the search window for his certificate is redirected, and the Kansas \"Levi Hunter 1860–1933\" remains a different man.",
-   "Born 18 Mar 1860 in JESSAMINE COUNTY, KENTUCKY — proven three independent ways (12 Aug 2026). (1) THE 1860 CENSUS, taken that June at Nicholasville: in Richmond and Polina Hunter's household, dwelling 375, the enumerator wrote an UNNAMED male infant, age 3/12 — dots where the name belongs, because at three months old he had not been named on paper yet. That baby is Levi. (2) His 1948 death certificate types the birthplace “Jammomine Co., Kentucky” — read letter by letter at full magnification. No such county exists: it is the funeral clerk's phonetic spelling of JESSAMINE, taken down from Levi's daughter. The “Colorado” birthplace in the online index is a transcription error — a machine reading the abbreviation “Co.” as a state and dropping “, Kentucky.” The certificate itself is correct. (3) The 1880 census places him, 20, in Richmond's Jessamine household. Race recorded W on every census 1860, 1880, 1900 and 1910, and White on the certificate. Married Martha in 1881 in Kentucky — both reported 19 years married in 1900 and 29 in 1910, and their eldest, Clery W., was born Nov 1881 in Kentucky. THE MIGRATION IS NOW DATED: son Dea M. was born in Kentucky Nov 1891, daughter Ada Z. in Indiana Feb 1893 — the family crossed between those two dates, not ~1889 as long assumed. Martha bore TEN children, NINE living in 1910. At 88 he fell at home 3 Aug 1948, fractured his left femur, and died of bronchopneumonia 5 Oct; buried 7 Oct, Salem Cemetery, Howard County, funeral by Howard W. Ellers of Kokomo. The informant on his certificate was his youngest daughter, Mrs. INEZ ODOM of Kokomo — the same Inez born in Indiana about 1905, under her married name."
+   "Born 18 Mar 1860 in JESSAMINE COUNTY, KENTUCKY — proven three independent ways (12 Aug 2026). (1) THE 1860 CENSUS, taken that June at Nicholasville: in Richmond and Polina Hunter's household, dwelling 375, the enumerator wrote an UNNAMED male infant, age 3/12 — dots where the name belongs, because at three months old he had not been named on paper yet. That baby is Levi. (2) His 1948 death certificate types the birthplace “Jammomine Co., Kentucky” — read letter by letter at full magnification. No such county exists: it is the funeral clerk's phonetic spelling of JESSAMINE, taken down from Levi's daughter. The “Colorado” birthplace in the online index is a transcription error — a machine reading the abbreviation “Co.” as a state and dropping “, Kentucky.” The certificate itself is correct. (3) The 1880 census places him, 20, in Richmond's Jessamine household. Race recorded W on every census 1860, 1880, 1900 and 1910, and White on the certificate. Married Martha in 1881 in Kentucky — both reported 19 years married in 1900 and 29 in 1910, and their eldest, Clery W., was born Nov 1881 in Kentucky. THE MIGRATION IS NOW DATED: son Dea M. was born in Kentucky Nov 1891, daughter Ada Z. in Indiana Feb 1893 — the family crossed between those two dates, not ~1889 as long assumed. Martha bore TEN children, NINE living in 1910. At 88 he fell at home 3 Aug 1948, fractured his left femur, and died of bronchopneumonia 5 Oct; buried 7 Oct, Salem Cemetery, Howard County, funeral by Howard W. Ellers of Kokomo. The informant on his certificate was his youngest daughter, Mrs. INEZ ODOM of Kokomo — the same Inez born in Indiana about 1905, under her married name.",
+   "4 SEP 2026 — Martha's ten children are now ALL NAMED across the held records: Clery W (b. KY ~1881), Clara L. (1886–1900, E0024), Allen G/Thurman (b. KY ~1889), Dea M. (b. KY 1891), Ada Zoner (1893–1918, E0028), Myrtie M. (~1895), Bessie (~1896), Elsie M. (~1899), Eldo K. (~1903), Inez (~1905; the 1940 census's 'Inez Odom'). THE ONE UNPLACED NAME IN THE OBIT IS 'WILLARD HUNTER OF MIAMI COUNTY' (E0007) — no Willard appears in the 1900 or 1910 households; he is either a post-1910 child (Martha was 49 in 1910), a previously-unnamed child who left home before 1900, or an obituary's error. The FS indexes (MM16-TMP, MKP9-S2S) now corroborate both households and carry no Willard. Route: the 1920 census (Jefferson Twp., Tipton Co. — FS result seen 4 Sep) and Miami-Co. records."
   ],
   "kin_raw": [
    [
@@ -1474,12 +1477,13 @@
     "date_precision": "month",
     "place": "Center Township, Howard County, Indiana",
     "source_ids": [
-     "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg"
+     "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+     "fs:1900-census-Levi-Hunter-MM16-TMP"
     ],
     "confidence": "CONFIRMED",
     "basis": "1900 US census, dwelling/family 20/21. Read at 6x.",
     "quote": "Hunter, Levi L. Head W M 1860 age 40 M 19 b.Kentucky | Martha E. Wife W F Aug 1860 age 39 M 19, 9 children born, 7 living, b.Kentucky | Clery W. Son W M Nov 188[1?] 18 b.Kentucky | [given name illegible] Son W M Aug 1889 10 b.Kentucky | Dea M. Son W M [month uncertain] 1891 8 b.Kentucky | Ada Z. Dau W F Feb 1893 7 b.Indiana | Myrtie M. Dau W F Jan 1895 5 b.Indiana",
-    "note": "MONTHS PARTLY WITHDRAWN 30 Aug 2026. I first read Dea's month as NOVEMBER; the existing prose record reads APRIL. Re-checked at 7x with sharpening: the glyph will not resolve in this capture and NEITHER reading is claimed. Clery's year reads 1881 to me and 1882 in the prose record — also not settled here. What IS secure and is what the event rests on: the YEARS, the ages, and the birthplace column. Clara had died three months before this enumeration and is correctly absent.",
+    "note": "MONTHS PARTLY WITHDRAWN 30 Aug 2026. I first read Dea's month as NOVEMBER; the existing prose record reads APRIL. Re-checked at 7x with sharpening: the glyph will not resolve in this capture and NEITHER reading is claimed. Clery's year reads 1881 to me and 1882 in the prose record — also not settled here. What IS secure and is what the event rests on: the YEARS, the ages, and the birthplace column. Clara had died three months before this enumeration and is correctly absent. || 4 SEP 2026 — the FamilySearch index of this same page (ark MM16-TMP) independently reads the roster and NAMES the 1889 son this image read left illegible: ALLEN G (11, KY). It agrees on Clery W (19), Dea M (9), Ada Z (7), Myrtie M (5), Bessie (4), Elsie M (1) and the marriage year 1881. Index fills gaps; the image remains the record of what the census taker wrote.",
     "person_id": "P0016"
    },
    {
@@ -1492,12 +1496,13 @@
     "date_precision": "year",
     "place": "Clay Township, Howard County, Indiana",
     "source_ids": [
-     "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg"
+     "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
+     "fs:1910-census-Levi-Hunter-MKP9-S2S"
     ],
     "confidence": "CONFIRMED",
     "basis": "1910 US census, dwelling/family 110/111. Read at 3.6x.",
     "quote": "Hunter, Levi L. Head M W 50 b.Kentucky | Martha E. Wife F W 49 M1 29 b.Kentucky | [A.] Thurman Son M W 2- b.Kentucky | Dea M. Son M W 18 b.Kentucky | Ada Z. Dau F W 17 b.Indiana | Myrtle M. Dau F W 15 b.Indiana | Jessie Dau F W 1- b.Indiana | Elsie M. Dau F W 9 b.Indiana",
-    "note": "Martha's children-borne and children-living figures are NOT LEGIBLE in this capture at any magnification it supports; tested to 11x, where the source degrades. Figures not claimed. Re-capture owed. Eldo appears on sheet 5B, captured separately.",
+    "note": "Martha's children-borne and children-living figures are NOT LEGIBLE in this capture at any magnification it supports; tested to 11x, where the source degrades. Figures not claimed. Re-capture owed. Eldo appears on sheet 5B, captured separately. || 4 SEP 2026 — the FamilySearch index of this same page (ark MKP9-S2S) reads: Allen THURMAN (21, KY) — full name, agreeing with the obit's 'Thurman of Clinton county' — plus Dea M (19), Ada Z (17), Myrtie M (15), Bessie (12), Elsie M (9), Eldo K (7), Inez (5). THE INDEX CARRIES NO 'JESSIE': the 'Jessie Dau 1-' row in this record's own image read is ABSENT from the index, which instead reads BESSIE (12) and INEZ (5). A J/B misread on one side or an indexing omission on the other — noted, not adjudicated; a higher-magnification re-capture of that row on media/161 is the named route.",
     "person_id": "P0016"
    },
    {

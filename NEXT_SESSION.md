@@ -82,8 +82,23 @@ their facts are not yet proven to filing grade). Their precise resume points:
 - FS search (browser) confirms the FG index dates (18 Jul 1832 - 23 Nov
   1908, burial Pollard, Jessamine) — corroborates but adds nothing new.
 
-### BATCH 5-7 — NOT STARTED (1855 marriage tile debt; one-search-each list;
-Thomas Hunter parents). Queues unchanged below.
+### BATCH 6 (one-search-each) — ONE ITEM FILED, deployed live (see closing commit)
+
+- Martha's ten children: ALL TEN NOW NAMED (Clery W ~1881, Clara L 1886-1900,
+  Allen G/Thurman ~1889, Dea M 1891, Ada Zoner 1893-1918, Myrtie M ~1895,
+  Bessie ~1896, Elsie M ~1899, Eldo K ~1903, Inez ~1905). FS census indexes
+  MM16-TMP (1900) + MKP9-S2S (1910) registered as image_pending corroborating
+  sources on E0031/E0034 (the census IMAGES were already held: media/159/161).
+  The index NAMES the son the image read left illegible (ALLEN G/THURMAN,
+  agreeing with the obit) and CARRIES NO 'JESSIE' vs the image read's
+  'Jessie Dau 1-' row (J/B question noted on E0034; re-capture of that row
+  is the named route). OPEN THREAD: the obit's 'WILLARD HUNTER OF MIAMI
+  COUNTY' appears in NO census held — 1920 Jefferson Twp. Tipton Co. census
+  (FS result seen 4 Sep) is the next route.
+- NOT STARTED: James Brunton search, Harry Stephens Sr.'s second family,
+  Frank Stephens, Samuel's sons. Queues unchanged below.
+
+### BATCH 5/7 — NOT STARTED (1855 marriage tile debt; Thomas Hunter parents).
 
 ### ENGINE NOTES from tonight (carry forward)
 
