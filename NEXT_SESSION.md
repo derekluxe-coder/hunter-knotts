@@ -60,6 +60,11 @@ their facts are not yet proven to filing grade). Their precise resume points:
   yr/frame. THE SHEPHERD'S MARRIAGE (1715-1730 window) = frames 04_0021-0030:
   read every page, every entry, tight crops, flag ANY Brünner/Brüner entry —
   it names BOTH parents' sets (fills 2640-2643 incl. Maria's maiden name).
+- SWEEP PROGRESS 4 Sep (2nd run): 04_0025 (1723) + 04_0026 (1724-25) READ,
+  negative, N031 logged. Band geometry PROVEN: x0/1550, y0/1230, 1550x1330
+  native per band (sub-2.4MP) resolves surnames AND parents. REMAINING:
+  04_0021-24 + 04_0027-30. One widow-lead on 04_0026Rl (Maria Catharina
+  Br[ü]en[??]in, father Ardinner — widow-not-daughter pattern, unresolved).
 - NEXT after that: Walker 1908 bisect (batch 4 notes below, trial clock);
   Willard Hunter 1920 census; 1855 marriage tile.
 

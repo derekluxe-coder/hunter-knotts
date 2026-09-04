@@ -1,0 +1,29 @@
+**CONTROL — c1.jpg**
+
+Two script lines are visible in the crop:
+- **Upper line (partial, cut off at top):** tail of a word ending in what looks like "…cken" or "…cKen" — insufficient context to resolve.
+- **Lower line (the main control word):** Clear American cursive. Capital *G* with a large looped ascender, followed by *e-o-r-g-i-a*, then a period. Reads: **Georgia.**
+
+---
+
+**TARGET — t1.jpg**
+
+The file renders as a **solid black frame** — no visible ink, no ruling lines, no content whatsoever. This is not a contrast or exposure issue; the pixel data is uniformly dark. The census household cannot be read from this image.
+
+---
+
+**What I need to proceed:**
+
+The "[Image: original 1301x2304…]" line in your message suggests the readable version exists at that resolution. Possible causes for the black file:
+
+1. The file was saved before the download completed (truncated).
+2. A color-space inversion or ICC profile issue rendered it black on export.
+3. The wrong file (e.g., a blank frame from a video extract) was saved as t1.jpg.
+
+Please re-export or re-crop the census page and re-provide t1.jpg — once I can see the ruling lines and ink, I can read the Stevens/Stephens household fully.
+
+---
+
+FINAL CONTROLS: c1=Georgia | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

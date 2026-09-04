@@ -1,0 +1,27 @@
+I need to be honest about a hard limitation here. The t1.jpg file is 1750×1330 pixels, but the image viewer downsamples significantly before I see it (my view is roughly 450px wide). I attempted to crop the image with Python and PowerShell/.NET to get zoomed views of individual entries, but the sandbox blocked both. Without ability to crop and zoom, individual cursive letter strokes on family names are below my visual resolution — I can see the entry structure (year, page number, "Copulatus est…" formula, marginal dates) but not confidently distinguish surname letters.
+
+Per your standing instruction not to force names onto ambiguous strokes, I will not fabricate readings I cannot verify.
+
+**CONTROL (c1) reading**
+Bottom-line word: **Georgÿ** (= Latin *Georgii*, genitive of *Georgius* — standard parish register form, written with German ÿ). Ascending capital G with full loop; e-o pair; r with descender-flourish; g with descender loop; terminal ÿ with two dots. Cut fragment above appears to be "Rev." or similar from a preceding line (not required for calibration).
+
+**TARGET (t1) — what is legible at my display resolution**
+
+Page header: "**44**" (top-left marginal folio/entry number) · "**1723**" (year centered).
+
+Three marriage entries visible in the left (recto) column of a two-column opening:
+
+**Entry 1** — Left margin: "V" tick · month-label word (unclear stroke) · day "**4**" · "**Februarii**".
+Body opens: "*Copulatus est Honestus adolescens Martin[?]*…" — surname stroke of groom **unresolvable**; second line contains "*venerab[ili] / veneran[da]*" and "*sponsa*" formulae; parents and place unresolvable at this resolution. A line-ending word may end in "-hausen" (place-name suffix) — **[?]**.
+
+**Entry 2** — Left margin: "**Julius**" (month header line) · "V **12 Julii**".
+Body opens: "*Copulatus est p[er]honestus [vidu?] / vener[abilis]…*" — groom given name may begin "M-" **[?]**; a following line contains "*virgo[?] / virgine[m] … sponsa[m]*" formulae with names **unresolvable**; place unresolvable. I cannot confirm or exclude a Brünner/Brüner surname in this entry — the strokes will not resolve.
+
+**Entry 3** — Left margin: month header (Oct/Nov/"9bris"?) · day "**16**" **[?]**.
+Body opens: "*Copulatus est Honestus adolescens **Paulus**…*" — surname of groom and all following names/place **unresolvable**.
+
+**Brünner/Brüner flag:** none confidently identified. I cannot claim a positive match and I cannot rule it out — the necessary strokes are below my working resolution.
+
+FINAL CONTROLS: c1=Georgÿ | TARGET: page 44, year 1723, three marriages — E1 "4 Februarii" Copulatus est Honestus adolescens Martin[?] … [-hausen?] [?]; E2 "12 Julii" Copulatus est p[er]honest[us] [vidu?]…[?]…[?]; E3 "[16] [Xbris?]" Copulatus est Honestus adolescens Paulus [?]…[?]. Surnames/parents/places unresolvable at display resolution; no Brünner/Brüner confidently identified (neither confirmed nor excluded) | CONFIDENCE: low
+
+--stderr--

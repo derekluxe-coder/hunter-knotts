@@ -1,0 +1,22 @@
+I've examined both images at the resolution the Read tool provides. I cannot invoke Python or .NET to crop/upscale further (write permissions denied, PowerShell blocks .NET, Bash blocks python). I'll report only what I can genuinely see and mark strokes I can't resolve.
+
+**Control read (c1.jpg):**
+The lower word is clearly Kurrent "Georgii" — I can read G-e-o-r-g-i-i (double-i genitive of Georg). The upper fragment is a partial cut of another word, not diagnostic.
+
+**Target read (t1.jpg) — letter-by-letter, honest:**
+
+At the resolution available to me, the target is a 3056×1000 crop rendered small. I can identify overall structure and some letters, but many strokes I would need to force to name. Where I can't be honest about a letter, I mark [?].
+
+(a) **After "p.t."**: I see a word starting **p-a-s-t-o-[?]-[?]** with a long descender/tail after the "t-o" cluster consistent with -ris. I cannot cleanly count the terminal minim(s) at this zoom. Best honest read: **pastor[?][?]** — cannot confirm whether the ending is -is (pastoris), -e (pastore), or plain -or.
+
+(b) **Place after "in"**: I clearly see **B-u-r-g-** at the start. What follows is a long word with multiple minim/hump strokes and what looks like a doubled letter mid-word, ending in what appears to be -ach. Letter by letter I honestly get **B-u-r-g-[?]-[?]-[?]-[?]-[?]-a-c-h**. I will not commit to "preppach" from this zoom — the internal letters are unresolvable to me.
+
+(c) **Groom's surname**: Between "Br" and the terminal "-er", I see **one clear vowel loop then a u-shaped stroke with a breve above** (the Kurrent u-hook), then **one nasal stroke** before the -er. That is the classical **e-u-n** sequence, not u-n-n (I do not see a second nasal minim) and not ü (no two dots visible over the u; the mark above the u reads as the standard u-breve, not an umlaut). Letter by letter: **B-r-e-u-n-e-r**. Vowels observed: **e-u diphthong**.
+
+(d) **Place after "ex [?]inach"**: I cannot locate a clean "ex [?]inach" cluster at my zoom — the third/fourth line has ex-clauses but I cannot resolve the letters after them well enough to identify which "ex" the prompt means, let alone the following place. **Unresolvable at available zoom.**
+
+Caveats: I could not crop or upscale the image (tool permissions blocked python, PowerShell .NET, and file writes), so (a), (b), and (d) are limited by render resolution — not by the manuscript. (c) is the only item where the pen-shapes were legible enough for me to be confident.
+
+FINAL CONTROLS: c1=Georgii | TARGET: (a) p.t. pastor[?][?] — probably pastoris but terminal not resolvable; (b) in Burg[?][?][?][?][?]ach — "Burg" clear, interior unresolvable, apparent -ach ending; (c) surname = B-r-e-u-n-e-r (e-u diphthong, no umlaut, single n) → BREUNER; (d) place after "ex [?]inach" = unresolvable | CONFIDENCE: low (medium only for c1 and item c)
+
+--stderr--

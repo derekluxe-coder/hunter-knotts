@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "georgi",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a native-resolution page of the 1880 U.S. census, New Albany, Floyd County, Indiana (Lower Seventh Street, dwelling 91). Find the household headed by Wm. H. Stephen(s), a ~50-year-old born in England. Transcribe its rows exactly: each person's name, relationship, age, birthplace, parents' birthplaces, occupation. Expected from the index: Wm. H. Stephen (50, England), Filinda (47, Ohio), U. S. Grant Stephen (16), C. P. Morten Stephen (13), Bessie (10), Harry (8). Report any DIFFERENCE, and give the parents' names EXACTLY as the enumerator wrote them. Mark illegible items [?]. If the described household is NOT inside this crop, answer exactly NOT HERE and nothing else."
+  }
+ },
+ "NOT_FOR_READER": true
+}

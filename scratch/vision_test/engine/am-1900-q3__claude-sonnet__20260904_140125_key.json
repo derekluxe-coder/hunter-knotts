@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "georgi",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a native-resolution page of the 1900 U.S. census, New Albany, Floyd County, Indiana (Ward 6, West 10th Street). Find the household headed by Harry Stephens (roll 371, page 6, dwelling 116, family 123). Transcribe its rows exactly: each person's name, relationship, race, sex, birth month/year, age, marital status, years married, birthplace, parents' birthplaces, occupation. Expected from the index: Harry Stephens (head), Rebecca A (wife), May (daughter), Harry N (son). Report any DIFFERENCE from that expectation, and transcribe the father/mother birthplace columns for Harry carefully (England? Pennsylvania?). Mark illegible items [?]. If the described household is NOT inside this crop, answer exactly NOT HERE and nothing else."
+  }
+ },
+ "NOT_FOR_READER": true
+}

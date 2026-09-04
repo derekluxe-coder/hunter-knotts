@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "georgi",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a native-resolution page of the 1930 U.S. census, New Albany, Floyd County, Indiana (West Seventh Street, ward 6, dwelling 381, family 422). Find the household headed by Harry Stephens (~58). Transcribe its rows exactly: each person's name, relationship, age, birthplace, parents' birthplaces, age at first marriage, occupation. Expected from the index: Harry Stephens (58, head), Anna (23, wife), Frank (13, son), Mary Lee (8, daughter), Wm E (2, son), Grant (0, son). Report any DIFFERENCE. Mark illegible items [?]. If the described household is NOT inside this crop, answer exactly NOT HERE and nothing else. If the described household is NOT inside this crop, answer exactly NOT HERE and nothing else."
+  }
+ },
+ "NOT_FOR_READER": true
+}
