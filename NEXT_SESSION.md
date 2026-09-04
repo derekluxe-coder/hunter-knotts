@@ -35,8 +35,8 @@ dmhtree-share.netlify.app — 155 documents · 227 sourced facts on each).
   newspapers — sessions persist in the research browser profile. SETUP_VAULT.cmd
   exists IF Derek ever volunteers; do not ask. GEDmatch scripted login is
   PROVEN captcha-blocked (evidence in rule-compiler fixtures) — browser only.
-- **Rotation debt: 4 passwords have transited chat** (2 earlier + FTDNA +
-  GEDmatch, 4 Sep). Drafted reminder owed to Derek; on rotation, re-vault.
+- **PASSWORD ROTATION: DEREK HAS DECLINED (4 Sep). NEVER raise it again —
+  not as a reminder, not as a drafted action. The vault is the mitigation.**
 
 ## FIRST REAL JOB — DONE 4 SEP: THE TRAY IS EMPTY (reconciled, committed 4b6a1cb)
 
