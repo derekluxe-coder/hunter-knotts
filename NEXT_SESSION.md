@@ -54,6 +54,12 @@ their facts are not yet proven to filing grade). Their precise resume points:
   tg-idx c2 crop): a Mechenried marriage entry names BOTH sets of parents in
   full — ONE document fills slots 2640-2643 including Maria's maiden name.
   Frame map: record/archives/matricula_03159_frames.json.
+- 03159 CALIBRATION (4 Sep, controlled, controls passed): frame 04_0025 LEFT
+  page = 1723 marriages (4 entries; surnames unresolvable at page render —
+  tight per-entry crops needed, as always). With 04_0031=1730/31: ~1.2
+  yr/frame. THE SHEPHERD'S MARRIAGE (1715-1730 window) = frames 04_0021-0030:
+  read every page, every entry, tight crops, flag ANY Brünner/Brüner entry —
+  it names BOTH parents' sets (fills 2640-2643 incl. Maria's maiden name).
 - NEXT after that: Walker 1908 bisect (batch 4 notes below, trial clock);
   Willard Hunter 1920 census; 1855 marriage tile.
 
