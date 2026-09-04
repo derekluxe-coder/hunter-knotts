@@ -2496,5 +2496,80 @@
   },
   "answer": "Stephens household present — Harry (M 58 Head Ind) / Anna (F 23 Wife Ind) / Frank (M 13 Son Ind) / Mary Lee (F 8 Dau Ind) / Wm E (M 2 Son Ind) / Grant (M 0 Son Ind); Harry's occ/industry and age-at-first-marriage fields unresolvable",
   "confidence": "low"
+ },
+ {
+  "run_id": "am-jj-obit-walker__claude-sonnet__20260904_141541",
+  "target_id": "am-jj-obit-walker",
+  "reader": "claude-sonnet",
+  "ts": "20260904_141541",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "unresolvable (death notice not in the visible crop — search match is a student spelling-champion entry \"Walker, K[?],\" not a death notice)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "am-1855-walker-murphy__claude-sonnet__20260904_141738",
+  "target_id": "am-1855-walker-murphy",
+  "reader": "claude-sonnet",
+  "ts": "20260904_141738",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "Wm Walker × Mary Murphy, age 24 / age 2[0?], date June [28] 1855 — remaining columns (birthplace, residence, parents, officiant, bondsman) unresolvable at current zoom",
+  "confidence": "low"
+ },
+ {
+  "run_id": "am-1880-brunton__claude-sonnet__20260904_141948",
+  "target_id": "am-1880-brunton",
+  "reader": "claude-sonnet",
+  "ts": "20260904_141948",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "Noah L. Brunton (52, Head, born [?]), Louisa (44, Wife, Ohio), James [F.] (21, Son, Ind, Farm laborer), Ada M. (14, Dau, Ind, At home), Gilbert A. (12, Son, Ind, At home) — James middle initial 'F' flagged; Noah birthplace unresolvable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "am-1910-samwalker__claude-sonnet__20260904_142200",
+  "target_id": "am-1910-samwalker",
+  "reader": "claude-sonnet",
+  "ts": "20260904_142200",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgen"
+  },
+  "answer": "Sam Walker hh confirmed — 8 members, names/ages match index; Sam's father's birthplace column [?] possibly Tennessee, unresolvable at image scale",
+  "confidence": "low"
+ },
+ {
+  "run_id": "am-1957-stephens-cert__claude-opus__20260904_143715",
+  "target_id": "am-1957-stephens-cert",
+  "reader": "claude-opus",
+  "ts": "20260904_143715",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "Harry Stephens, d. 14 Apr 1957 New Albany (St. Edward's Hospital), Floyd Co., IN; b. 1 Apr 187[?] New Albany, age 86; male, white, married; retired iron worker; father William Stephens, mother Unknown; informant Mrs. Margaret Stephens (wife), R.R. #2 New Albany; cause Uremia / Prostatism[?]; burial 17 Apr 1957 Fairview Cemetery, New Albany; Mullineaux Funeral Home; State File 11457, Local 164 — no contradictions with index",
+  "confidence": "medium"
  }
 ]

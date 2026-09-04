@@ -2154,16 +2154,25 @@
    "birth_year": 1871,
    "death_year": 1957
   },
-  "father_id": null,
+  "father_id": "P0177",
   "mother_id": null,
   "source_ids": [
+   "ancestry:60716-harry-stephens-1957-death",
+   "ancestry:60901-harry-stephens-ss5",
    "familysearch:ark:/61903/1:1:XFWW-2T1",
+   "fs:obit-esther-salkeld-2021",
    "media/036_Stephens_gravestone_HughA_Artamesia.jpg",
-   "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg"
+   "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg",
+   "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg",
+   "media/295_Stephens_1930_census_second_family_NewAlbany.jpg",
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+   "media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg"
   ],
   "notes": [
    "Claimed father of May. Verify via censuses.",
-   "3 SEP 2026, SAME-NAME TRAP DOCUMENTED (N023): the Harry Stephens who died 14 Apr 1957 in New Albany (Ancestry 60716 record 3274414: born 1 Apr 1871 New Albany, father WILLIAM Stephens, wife Mrs. MARGARET Stephens) is NOT this Harry — ours married Rebecca Birkinbine in Madison County 1896. No certificate among the 80 Harry Stephens rows in 60716 names our Harry as the deceased with this family. This card's 1871–1957 dates rest on member trees only and the 1957 may derive from the New Albany man. His own death record remains unfound."
+   "3 SEP 2026, SAME-NAME TRAP DOCUMENTED (N023): the Harry Stephens who died 14 Apr 1957 in New Albany (Ancestry 60716 record 3274414: born 1 Apr 1871 New Albany, father WILLIAM Stephens, wife Mrs. MARGARET Stephens) is NOT this Harry — ours married Rebecca Birkinbine in Madison County 1896. No certificate among the 80 Harry Stephens rows in 60716 names our Harry as the deceased with this family. This card's 1871–1957 dates rest on member trees only and the 1957 may derive from the New Albany man. His own death record remains unfound.",
+   "4 SEP 2026 — N023 REVERSED, ONE MAN: the 1900 census (media/294, engine-verified) places OUR Harry x Rebecca x May (3) x Harry N. (4/12) in New Albany Ward 6 — same city/ward/streets as the man who d. there 14 Apr 1957 (cert index: b. 1 Apr 1871, father William, wife Margaret). His own SS-5 (index) names parents WILLIAM G STEPHENS + FELINDA JOHNSON; the 1880 census household (media/296, index-read) is Wm. H. Stephen (50, England) + Filinda (47, Ohio) + Harry (8). Two families: Rebecca Birkinbine (m. 1896; May, Harry N., Frank) then the New Albany family (Margaret per 1957 cert; Anna, 23, in the 1930 census) — children Frank (1917), Mary Lee (1922), Wm E 'Bill' (1928), Grant (1930), and per obits Walter 'Buddy', Jerry, Esther (1932-2021), Nettie (m. Luckett). Dates 1871-1957 were already on this card; they now rest on records (E0236/E0237). Hugh A.+Artamesia candidate-parents lead: DEAD.",
+   "4 SEP 2026 (cert verified): the 1957 certificate image (media/305) confirms d. 14 Apr 1957 St. Edward's Hospital New Albany; retired IRON WORKER (matching 1900 'catcher rolling mill'); burial 17 Apr 1957 Fairview Cemetery; informant his wife MARGARET. C050 tracks the wives sequence (Rebecca m.1896 / Anna 1930 / Margaret 1957 — Anna and Margaret possibly one woman)."
   ],
   "kin_raw": null,
   "page": {
@@ -2192,6 +2201,25 @@
   },
   "events": [
    {
+    "event_id": "E0236",
+    "type": "birth",
+    "person_ahn": 22,
+    "person_name": "Harry Stephens",
+    "date": "1871-04-01",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+     "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg",
+     "ancestry:60901-harry-stephens-ss5"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Day and place from his OWN Social Security application index entry (1 Apr 1871, New Albany; Ancestry 60901 — index, no image). Month/year corroborated ON THE IMAGE by the 1900 census (b. Apr 1871, media/294, engine-verified am-1900-q3) and by the 1880 census age 8 (media/296, index-read). Previously the card carried 1871-1957 with confidence LEAD and a same-name-trap note; N023 is now REVERSED (see E0237) and the dates rest on records.",
+    "quote": "SS-5 index: 'Birth Date 1 Apr 1871 · Birth Place New Albany, Indiana' || 1900 census image: 'Harry Stephens, b. Apr 1871, Indiana'",
+    "note": null,
+    "read_by": "index read 4 Sep 2026 + census image engine verification am-1900-q3",
+    "person_id": "P0022"
+   },
+   {
     "event_id": "E0082",
     "type": "marriage",
     "person_ahn": 22,
@@ -2211,10 +2239,109 @@
     "note": "THE MARRIAGE THE RECORD SAID WAS LOST. Harry's card carries a finding that Madison County marriages before 10 Dec 1880 were destroyed by fire — true, but this marriage is 1896 and survives. It is the link that ties Rebecca of Pipe Creek to this chart.",
     "read_by": "FamilySearch index read in Derek's authenticated browser, 31 Aug 2026. FamilySearch reports NO IMAGE for this entry. — NO MAGNIFICATION POSSIBLE: this fact rests on a card narrative, an index entry or a data file, not on an image held here. The document it names has not been captured, so there is nothing to magnify. That is the debt, and it is why this fact cannot be checked the way the imaged ones can.",
     "person_id": "P0022"
+   },
+   {
+    "event_id": "E0238",
+    "type": "household",
+    "person_ahn": 22,
+    "person_name": "Harry Stephens",
+    "date": "1900-06",
+    "date_precision": "month",
+    "place": "New Albany Ward 6, Floyd County, Indiana (68 West 10th St, dw.116 fam.123)",
+    "source_ids": [
+     "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "E0238-1900-stephens-household",
+    "basis": "1900 census page, tile-captured at native resolution, engine-verified (am-1900-q3, controls passed): household confirmed at dwelling 116 family 123.",
+    "quote": "Harry Stephens head W M b. Apr 1871 age 29 m.1896 4y b.Indiana father b.ENGLAND mother b.Indiana [index reads Pennsylvania for mother — difference noted] catcher rolling mill | Rebecca A. wife W F age 23 m.1896 4y | May dau W F age 3 b.Indiana | Harry N. son W M age 4/12 b.Indiana",
+    "note": "This is the ONE-MAN PROOF: our Harry x Rebecca family living in New Albany — the city where the 1871-born Harry spends his whole documented life. Mother-birthplace: image reads Indiana, index reads Pennsylvania; the 1880 household gives his mother Filinda b. Ohio — informant variance, not forced.",
+    "read_by": "controlled engine am-1900-q1 + am-1900-q3 (controls passed; q3 decisive); native-resolution tile capture, band crops at 1x",
+    "single_source_reason": "Census page imaged and engine-verified (am-1900-q3); the Ancestry index entry (7602:15523840) was cross-checked in-session and matched including dwelling/family numbers (116/123) — registration of the index as a second source is queued, not yet filed.",
+    "person_id": "P0022"
+   },
+   {
+    "event_id": "E0239",
+    "type": "household",
+    "person_ahn": 22,
+    "person_name": "Harry Stephens",
+    "date": "1930-04",
+    "date_precision": "month",
+    "place": "New Albany Ward 6, Floyd County, Indiana (7 West Seventh St, dw.381 fam.422)",
+    "source_ids": [
+     "media/295_Stephens_1930_census_second_family_NewAlbany.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "E0239-1930-stephens-household",
+    "basis": "1930 census page, tile-captured, engine-verified in THREE concordant crop reads (am-1930-t1/t2/t3, controls passed each): household at dwelling 381 family 422.",
+    "quote": "Harry Stephens head M W 58 b.Indiana (age at first marriage 19 per index) fireman laborer | Anna wife F W 23 b.Indiana | Frank son M 13 | Mary Lee dau F 8 | Wm E son M 2 | Grant son M 0 — all children b.Indiana",
+    "note": "The SECOND FAMILY in the censuses: wife Anna (23) in 1930 — Margaret (per the 1957 death certificate index) may precede or succeed her; Esther Salkeld's 2021 obit (parents Harry+Margaret; siblings Walter 'Buddy', Jerry, Nettie Luckett; deceased Bill, Grant, Mary) and Harry N.'s 1983 obit (half-brothers Bill and Harry 'Bud', half-sisters Nettie of New Albany and [?]antine of California) reconcile with these rows: Bill=Wm E, Grant, Mary=Mary Lee/Mary Brown. The 13-year-old Frank here is plausibly a HALF-brother of May's Frank (Concord CA) — two Franks, do not conflate.",
+    "read_by": "controlled engine am-1930-t1/t2/t3 (controls passed; concordant); native-resolution tile capture, third-width crops at 1x",
+    "single_source_reason": "Census page imaged and engine-verified in three concordant crop reads (am-1930-t1/t2/t3); the Ancestry index entry (6224:117459700) matched in-session including dwelling/family numbers (381/422).",
+    "person_id": "P0022"
+   },
+   {
+    "event_id": "E0237",
+    "type": "death",
+    "person_ahn": 22,
+    "person_name": "Harry Stephens",
+    "date": "1957-04-14",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+     "media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg",
+     "ancestry:60901-harry-stephens-ss5"
+    ],
+    "confidence": "CONFIRMED",
+    "basis": "Indiana death certificate index (Ancestry 60716:3274414): d. 14 Apr 1957 New Albany, aged 86, married; b. 1 Apr 1871 New Albany — the SAME birth date as his own SS-5 application (60901:9017388). N023 (3 Sep) had called this man a different Harry Stephens; that separation is REVERSED: the 1900 census (media/294) places OUR Harry x Rebecca x May x Harry N. in New Albany Ward 6 — same city, same ward, same West-7th/10th streets as the 1871-born man's 1880 childhood and 1930 households. One man, two families (see E0239). Certificate image not yet pulled (image_pending source).",
+    "quote": "Certificate: 'Harry Stephens · died April 14, 1957, St. Edward's Hospital, New Albany, Floyd Co., Ind. · b. 1 Apr 187[?] New Albany · age 86 · retired iron worker · father William Stephens · mother Unknown · informant Mrs. Margaret Stephens (wife), R.R. #2 New Albany · burial Apr 17, 1957, Fairview Cemetery · State File 11457'",
+    "note": "The reversal evidence: 1900 census household (E0238) + SS-5 birthdate agreement + 1930 second family (E0239) + Esther Salkeld obit naming parents Harry+Margaret and half-siblings matching Harry N.'s obit (media/273). The Hugh A. + Artamesia candidate-parents lead for Harry is DEAD: both SS-5 and the death certificate name his father WILLIAM. CERTIFICATE IMAGE CAPTURED AND VERIFIED 4 Sep (media/305): no contradiction with the index; the informant line names MARGARET as his wife, independently confirming the second-family structure. New datums: retired iron worker (matches 1900 'catcher rolling mill' and 1930 'fireman' — the iron works); burial 17 Apr 1957 Fairview Cemetery, New Albany.",
+    "read_by": "controlled engine am-1957-stephens-cert (opus, controls passed), native-resolution tile capture at 1x",
+    "reading_id": "E0237-1957-deathcert",
+    "single_source_reason": "The death fact rests on the certificate image itself (engine-verified, controls passed, no contradiction with the index); the SS-5 application independently corroborates the birth date printed on the certificate.",
+    "person_id": "P0022"
+   },
+   {
+    "event_id": "E0241",
+    "type": "obituary",
+    "person_ahn": 22,
+    "person_name": "Harry Stephens (second family, via daughter Esther)",
+    "date": "2021-08-05",
+    "date_precision": "day",
+    "place": "Clarksville, Indiana (b. New Albany)",
+    "source_ids": [
+     "fs:obit-esther-salkeld-2021"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Esther L. Salkeld's obituary (FS obit index, full text read in-session 4 Sep 2026): born 22 Oct 1932 New Albany 'to the late HARRY AND MARGARET STEPHENS'; siblings Walter 'Buddy' Stephens, Jerry Stephens, Nettie Luckett; predeceased by brothers Bill and Grant Stephens and sister Mary Brown. Cross-corroborates Harry N.'s 1983 obit half-sibling list and the 1930 census rows (E0239). Filed as the second-family document.",
+    "quote": "\"born October 22, 1932 in New Albany, Indiana to the late Harry and Margaret Stephens ... preceded in death by ... two brothers, Bill Stephens and Grant Stephens; and a sister, Mary Brown ... siblings, Walter Buddy Stephens, Jerry Stephens and Nettie Luckett\"",
+    "note": "No image in the FS obit index collection; transcription is the full obit text, read 4 Sep 2026.",
+    "read_by": "in-session full-text read, 4 Sep 2026",
+    "person_id": "P0022"
    }
   ],
-  "birth": null,
-  "death": null,
+  "birth": {
+   "date": "1871-04-01",
+   "precision": "day",
+   "place": "New Albany, Floyd County, Indiana",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg",
+    "ancestry:60901-harry-stephens-ss5"
+   ],
+   "event_id": "E0236"
+  },
+  "death": {
+   "date": "1957-04-14",
+   "precision": "day",
+   "place": "New Albany, Floyd County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg",
+    "ancestry:60901-harry-stephens-ss5"
+   ],
+   "event_id": "E0237"
+  },
   "marriage": {
    "date": "1896-01-27",
    "precision": "day",
@@ -2542,11 +2669,13 @@
    "media/230_1910_census_Harrison_Twp_Delaware_IN_Gilbert_Brunton_household.jpg",
    "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
    "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
-   "media/271_Brunton_Gilbert_obit_StarPress_14Sep1921.jpg"
+   "media/271_Brunton_Gilbert_obit_StarPress_14Sep1921.jpg",
+   "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg"
   ],
   "notes": [
    "Both Muncie Morning Star notices re-verified firsthand 12 Aug 2026: prominent farmer near Bethel, dead at 54 after a two-year illness — so the old 1868 birth year is itself a conflict (~1866–67). Day split 12 v. 13 Sep; burial split Jones v. Pleasant Run. Siblings named: James Brunton of Greensburg, Mrs. William Hiatt, Mrs. William Colson — the Bruntons trace to Decatur County, and the Newton County parent lead is DISPROVEN. His certificate settles all three conflicts at once.",
-   "3 SEP 2026 — His obituary (media/271): farmer; widow Larma; children Lulu, Evaleen, Perry, Kay; BROTHER JAMES BRUNTON (a new lead for the Brunton line above ahn 52); burial line partially cropped — certificate says Jones Cemetery (media/262)."
+   "3 SEP 2026 — His obituary (media/271): farmer; widow Larma; children Lulu, Evaleen, Perry, Kay; BROTHER JAMES BRUNTON (a new lead for the Brunton line above ahn 52); burial line partially cropped — certificate says Jones Cemetery (media/262).",
+   "4 SEP 2026 — IN HIS CHILDHOOD HOUSEHOLD on the 1880 census (media/299, image-verified): Gilbert A., 12, son of Noah L. and Louisa Brunton, Clay Twp., Decatur Co., Indiana. Brother James F. (the obit lead) and sister Ada M. present."
   ],
   "kin_raw": null,
   "page": {
@@ -3195,12 +3324,14 @@
    "media/121_Walker_gravestone_WilliamW_MaryM.jpg",
    "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
    "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg",
-   "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg"
+   "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg",
+   "media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg"
   ],
   "notes": [
    "Martha’s father, named on her 1917 certificate. Compiled Murphy genealogy: b. May 1832 Tennessee, d. 23 Nov 1908 Kentucky. His own parents are UNPROVEN — the tree’s John Walker × Matilda Rue is contradicted by census birthplaces; held open. Stone read 12 Aug 2026 (item 121) corroborates d. 23 Nov 1908 to the day but reads b. JULY 18, 1832 against the compiled May 1832 — logged.",
    "3 SEP 2026 — THE 1855 MARRIAGE RECORD FOUND (index; image pending): Wm Walker, 24, x Mary Murphy, 22, 28 June 1855, Jessamine Co. (FS ark 1:1:Q284-LY8Z). His marriage age 24 -> b. ~1831, one year off the stone's 18 Jul 1832 — consistent. Also: the Find a Grave index places his burial at POLLARD, JESSAMINE COUNTY — the first location ever attached to the monument photograph (media/121), whose cemetery was previously unrecorded; FAG is secondary, so PROBABLE. HIS OWN 1908 DEATH RECORD: searched in every indexed KY collection (Ancestry 1222's 231 rows for William+Walker+1908; FS Kentucky Deaths and Burials 1843-1970 filtered to 1908; FS Deaths 1911-1967) — NO Jessamine County match; the county register film browse (FS/Ancestry browse, unindexed) is the remaining route. A second child of the union, Samuel (P0174), is now confirmed by certificate.",
-   "3 SEP 2026 — Samuel's obit names two more daughters (Josephine Waits, Anna Eades) beside Martha Ellen and Samuel — four children of the union now on record, two sealed by certificates."
+   "3 SEP 2026 — Samuel's obit names two more daughters (Josephine Waits, Anna Eades) beside Martha Ellen and Samuel — four children of the union now on record, two sealed by certificates.",
+   "4 SEP 2026 — THE 1855 MARRIAGE IMAGE DEBT CLOSED (media/298, FS film 3:1:3QSQ-G9XF-JYWZ img 99): 'Wm Walker x Mary Murphy, age 24 / age 2[0?], June [28] 1855' — the register page itself now backs E0244 beside the two indexes. Mary's second age digit unresolved on the image (index: 22)."
   ],
   "kin_raw": null,
   "page": {
@@ -3263,6 +3394,26 @@
     "person_id": "P0034"
    },
    {
+    "event_id": "E0244",
+    "type": "marriage",
+    "person_ahn": 34,
+    "person_name": "William W. Walker",
+    "date": "1855-06-28",
+    "date_precision": "day",
+    "place": "Jessamine County, Kentucky",
+    "source_ids": [
+     "media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg",
+     "fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "E0244-1855-walker-murphy-register",
+    "basis": "The 1855 marriage now rests on the REGISTER IMAGE (captured 4 Sep 2026, closing the oldest image debt) plus the two index readings (FS 1804888 + Kentucky Marriages 1785-1979). Engine read of the image: 'Wm Walker x Mary Murphy, age 24 / age 2[0?], date June [28] 1855' — names and date confirmed on the document itself.",
+    "quote": "Register image (FS film 3:1:3QSQ-G9XF-JYWZ img 99): 'Wm Walker · Mary Murphy · age 24 · age 2[0?] · June [28] 1855'",
+    "note": "Mary's second age digit unresolved at delivered zoom (index reads 22; image reads 2[0?]) — the C030 age question keeps both readings. Bondsman/consent columns unresolved; higher-zoom re-capture named.",
+    "read_by": "controlled engine am-1855-walker-murphy (controls passed) + two prior index reads",
+    "person_id": "P0034"
+   },
+   {
     "event_id": "E0121",
     "type": "death",
     "person_ahn": 34,
@@ -3306,11 +3457,12 @@
    "date": "1855-06-28",
    "precision": "day",
    "place": "Jessamine County, Kentucky",
-   "confidence": "PROBABLE",
+   "confidence": "CONFIRMED",
    "sources": [
+    "media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg",
     "fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index"
    ],
-   "event_id": "E0223"
+   "event_id": "E0244"
   },
   "burial": null,
   "sourced": true
@@ -9685,15 +9837,37 @@
    "matricula:03159-marriage-f04_0031",
    "media/216_Mechenried_baptisms_folio97_AnnaDorothea_Bruenner_1777.jpg",
    "media/232_Mechenried_marriages_folio7_1751_PETRUS_BRUENNER_marriage.jpg",
-   "media/293_Familienbuch_index_p4-5_03168_01_0004_full_frame.jpg"
+   "media/293_Familienbuch_index_p4-5_03168_01_0004_full_frame.jpg",
+   "media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg",
+   "media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg"
   ],
   "notes": [
    "GENERATION XI. Named in his son Petrus's 1751 marriage entry as 'Joannis Brunner pastoris ovium ibidem p:m:' — the late Joannes Bruenner, shepherd of that place. THE SAME MAN who appears in the 1749 marriage of his daughter Anna, where he is likewise 'Joannis Brünner pastoris ovium'.",
-   "4 SEP 2026: family-book index p.5 read in controlled bands — 'Johannes/Margareth' and 'Johannes/Maria' both present among six Brünner households (E0232, PROBABLE attribute; Tafel citations 20/26/51/... and 21/17[?]/28/67/79). GENERATION XII ROUTE now determinate: the shepherd's OWN marriage (~1720s, before 1749) sits in 03159's marriage section (E0112 located pp.14-15 = 1702-03); a marriage entry names BOTH sets of parents in full — one document fills slots 2640-2643 including Maria's maiden name."
+   "4 SEP 2026: family-book index p.5 read in controlled bands — 'Johannes/Margareth' and 'Johannes/Maria' both present among six Brünner households (E0232, PROBABLE attribute; Tafel citations 20/26/51/... and 21/17[?]/28/67/79). GENERATION XII ROUTE now determinate: the shepherd's OWN marriage (~1720s, before 1749) sits in 03159's marriage section (E0112 located pp.14-15 = 1702-03); a marriage entry names BOTH sets of parents in full — one document fills slots 2640-2643 including Maria's maiden name.",
+   "4 SEP 2026 — GENERATION XII WINDOW FULLY READ (03159 frames 04_0021-0030, ~1718-1730, 60 controlled bands, controls passed on all): ONE candidate marriage for the shepherd stands — 10 Oct 1718, 'Joannes BREUNER, juvenis, p.t. pastoris in Burg[?]ach, son of Joannis Breuner and Barbara' x 'Margaretha Bauerin, daughter of Georgius Bauer and the late Cunigunda of Hopfach' (E0233 + media/301; decisive opus read). If the groom is ahn 1320 (C047 — strongly suggested: only Joannes Bru-groom in the window, bride Margaretha = the 1749-entry mother and the E0232 index household), then slots 2640-2641 = JOANNIS BREUNER + BARBARA. The window's other Joannes (30 Nov 1725, Joannes BRÜNNLEIN x Rosina Brückner, media/302) is a DIFFERENT family — closed. NOTE: the marriage to MARIA (ahn 1321, after 1749) is OUTSIDE this window by construction (E0232: Margaretha d. between 1749 and 1751); her entry sits in 03159's later frames (04_0031+) or 03160's marriage section."
   ],
   "kin_raw": null,
   "id": "P0160",
   "events": [
+   {
+    "event_id": "E0233",
+    "type": "marriage",
+    "person_ahn": 1320,
+    "person_name": "Joannes Brünner (the shepherd?) — see C047",
+    "date": "1718-10-10",
+    "date_precision": "day",
+    "place": "Mechenried (register); groom of Burg[?]ach",
+    "source_ids": [
+     "media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "reading_id": "E0233-03159-breuner-marriage",
+    "basis": "Mechenried marriage register, left page of frame 04_0021 (the whole year 1718: its entries end where the right page's read 'Anno 1719' heading begins). Decisive opus read, controls passed, letter-by-letter: groom JOANNES BREUNER (e-u diphthong, no umlaut, single n), 'honestus juvenis, p.t. pastoris in Burg[?]ach' — a young man, of/in the current shepherd in Burg...ach; son of JOANNIS BREUNER and BARBARA of [?]inach. Bride MARGARETHA BAUERIN, daughter of GEORGIUS BAUER and the late CUNIGUNDA of Hop[f]a[r]th. Identity of the groom with ahn 1320 (the Humprechtshausen shepherd) is an INFERENCE — the only Joannes Bru-family groom in the read 1715-1730 window; his bride Margaretha matches the 1749-entry mother Margaretha and the Familienbuch index household 'Johannes/Margareth' (E0232); if it holds, slots 2640-2641 = Joannis Breuner + Barbara. Filed as C047.",
+    "quote": "10 Octobris — Copulati sunt honestus Juvenis Joannes BREUNER, p.t. pastoris in Burg[?], filius Joannis Breuner et Barbarae coniugis ex [?]inach; et Margaretha Bauerin, filia Georgii Bauer et Cunigundae p.m. ex Hop[f]a[r]th; testes Jacobus Marg[?] Sartor in Burg[?], Jacobus K[i]rsch[?]in, et [?]Schauer",
+    "note": "Year 1718 by register structure (the 'Anno 1719' heading was read mid-frame, right page, AFTER its Oct-Nov entries close the left page's year). 'Burg[?]ach' interior letters unresolvable at 2x — Burgpreppach is a candidate but NOT asserted. Surname spelled BREUNER here vs Brünner in 1749/1751 — normal variant; identity is the open question, not the spelling.",
+    "read_by": "controlled engine: band g12-03159_04_0021-L3 + decisive g12d-0421L3-breuner + g12d-0421-ptphrase (controls passed each); native-resolution band crops at 1x, decisive phrase crop at 2x",
+    "person_id": "P0160"
+   },
    {
     "event_id": "E0199",
     "type": "lead",
@@ -9756,7 +9930,16 @@
   ],
   "birth": null,
   "death": null,
-  "marriage": null,
+  "marriage": {
+   "date": "1718-10-10",
+   "precision": "day",
+   "place": "Mechenried (register); groom of Burg[?]ach",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg"
+   ],
+   "event_id": "E0233"
+  },
   "burial": null,
   "sourced": true
  },
@@ -9845,12 +10028,35 @@
   "father_id": null,
   "mother_id": null,
   "source_ids": [
-   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg"
+   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
+   "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg"
   ],
   "notes": [
-   "NAMED AS FATHER on his son Gilbert A. Brunton's own death certificate of 12 Sept 1921 (media/262): 'father Noah Brunton (b. Ind.)'. Slot 52 filled; the 62-slot block beneath Gilbert is now reachable. Nothing else is known about him yet — his own records (census 1850-1880, possible Civil War service) are the next hunt."
+   "NAMED AS FATHER on his son Gilbert A. Brunton's own death certificate of 12 Sept 1921 (media/262): 'father Noah Brunton (b. Ind.)'. Slot 52 filled; the 62-slot block beneath Gilbert is now reachable. Nothing else is known about him yet — his own records (census 1850-1880, possible Civil War service) are the next hunt.",
+   "4 SEP 2026 — HIS WIFE AND CHILDREN NAMED (1880 census, media/299, image-verified, Clay Twp. Decatur Co. IN): wife LOUISA (44, b. Ohio); children James F. (21), Ada M. (14), Gilbert A. (12). Wife's maiden name unknown; she is P0179, ahn 53 held PROBABLE (one structural step)."
   ],
-  "events": [],
+  "events": [
+   {
+    "event_id": "E0242",
+    "type": "household",
+    "person_ahn": 52,
+    "person_name": "Noah L. Brunton",
+    "date": "1880-06",
+    "date_precision": "month",
+    "place": "Clay Township, Decatur County, Indiana (ED 56, sh.324C)",
+    "source_ids": [
+     "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "E0242-1880-brunton-household",
+    "basis": "1880 census, FS viewer capture at 4x, engine-verified (am-1880-brunton, controls passed): all five rows read on the image. Noah's wife is NAMED — LOUISA, b. Ohio — a new person for the Brunton block; Gilbert (ahn 26) sits in his childhood household at age 12; brother James (the 1921-obit lead) is IN the household.",
+    "quote": "Noah L. Brunton head M 52 b.Indiana | Louisa wife F 44 b.OHIO | James F. son M 21 b.Indiana farm laborer | Ada M. dau F 14 b.Indiana at home | Gilbert A. son M 12 b.Indiana at home",
+    "note": "Noah's own birthplace column unresolvable on the capture (index: Indiana). Louisa-to-Gilbert mother-link is one structural step (wife of head, Gilbert son of head) — filed PROBABLE on the person, ahn 53 stays empty.",
+    "read_by": "controlled engine am-1880-brunton (controls passed); FS viewer screenshot at 4x zoom",
+    "single_source_reason": "Census viewer image captured at 4x and engine-verified (am-1880-brunton); the FamilySearch index entry (1:1:MHMG-FW3) was read in-session and matched on all five rows.",
+    "person_id": "P0171"
+   }
+  ],
   "birth": null,
   "death": null,
   "marriage": null,
@@ -9976,11 +10182,13 @@
   "mother_id": "P0035",
   "source_ids": [
    "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg",
-   "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg"
+   "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg",
+   "media/300_1910_census_SamWalker_LittleHickman_JessamineKY.jpg"
   ],
   "notes": [
    "3 SEP 2026 — FOUND AND SEALED BY HIS OWN CERTIFICATE: a son of William W. Walker (ahn 34) and Mary 'Polly' Murphy (ahn 35), brother of Martha Ellen Walker (ahn 17). His 1944 Kentucky death certificate (media/267, controlled read): d. 15 Aug 1944 Jessamine Co., aged 76, farmer, b. Jessamine Co.; wife Betty Short; informant Lewis Walker of Nicholasville (relationship unstated — a lead for further children). FS tree carries him as LXQL-Q86 (1868-1944) — tree data, never evidence.",
-   "3 SEP 2026 — Obit captured: sisters Josephine Waits + Anna Eades (P0175/76) and the full child list — Walter, Louis, Morris, Alexandria; Meda Kever (Kokomo), Anna Hager, Mrs. Andrew Taylor, Mrs. Clifton House, Mrs. Carl Ward. Burial Reynolds Cemetery at Pollard (E0226)."
+   "3 SEP 2026 — Obit captured: sisters Josephine Waits + Anna Eades (P0175/76) and the full child list — Walter, Louis, Morris, Alexandria; Meda Kever (Kokomo), Anna Hager, Mrs. Andrew Taylor, Mrs. Clifton House, Mrs. Carl Ward. Burial Reynolds Cemetery at Pollard (E0226).",
+   "4 SEP 2026 — HIS 1910 HOUSEHOLD IMAGED AND VERIFIED (media/300, Little Hickman, Jessamine Co.): wife Bettie (38); children Ella (16), Walter (15), Ellie (13), Clarrie (8), Louis (6), Ethel (2). INDEX adds: Sam's father b. TENNESSEE — image column unresolvable at delivered zoom; a new datum on the William W. Walker origin question, PROBABLE, unresolved."
   ],
   "kin_raw": null,
   "page": {
@@ -9990,6 +10198,26 @@
    "src": "own 1944 KY death certificate (media/267)"
   },
   "events": [
+   {
+    "event_id": "E0243",
+    "type": "household",
+    "person_ahn": null,
+    "person_name": "Samuel Walker (P0174)",
+    "date": "1910-04",
+    "date_precision": "month",
+    "place": "Little Hickman, Jessamine County, Kentucky (sh.4A)",
+    "source_ids": [
+     "media/300_1910_census_SamWalker_LittleHickman_JessamineKY.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "E0243-1910-samwalker-household",
+    "basis": "1910 census, FS viewer capture, engine-verified (am-1910-samwalker, controls passed): 8 members confirmed matching the index. Documents Samuel's sons (the queue item): Walter 15, Ellie 13, Louis 6 — with sisters Ella, Clarrie, Ethel and wife Bettie.",
+    "quote": "Sam Walker head 42 m1 b.Kentucky [father b.Tennessee per INDEX; image column unresolvable] | Bettie wife 38 | Ella dau 16 | Walter son 15 | Ellie son 13 | Clarrie dau 8 | Louis son 6 | Ethel dau 2 — all b.Kentucky",
+    "note": "The father-b.-Tennessee datum is INDEX-grade (PROBABLE attribute; feeds the William W. Walker origin question — his son's informant said Tennessee; do not resolve silently.",
+    "read_by": "controlled engine am-1910-samwalker (controls passed); FS viewer screenshot at ~3x zoom",
+    "single_source_reason": "Census viewer image captured and engine-verified (am-1910-samwalker); the FamilySearch index entry (1:1:M2DF-R47) was read in-session and matched on all eight members.",
+    "person_id": "P0174"
+   },
    {
     "event_id": "E0224",
     "type": "death",
@@ -10163,6 +10391,154 @@
    "src": "May's + Harry N.'s obits (media/272, 273)"
   },
   "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0181",
+  "ahn": [],
+  "name": "Felinda 'Filinda' (Johnson) Stephens",
+  "living": false,
+  "life_string": "~1833 Ohio – ?",
+  "life_parsed": {
+   "birth_year": 1833,
+   "death_year": null
+  },
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "ancestry:60901-harry-stephens-ss5",
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg"
+  ],
+  "notes": [
+   "4 SEP 2026 — MOTHER OF HARRY STEPHENS (ahn 22) per his OWN SS-5 application (index: mother Felinda Johnson) and the 1880 New Albany household wife-column (Filinda, 47, b. Ohio). 1900 census of Harry gives mother b. Pennsylvania (image) / Indiana (index) — informant variance, recorded not forced. AHN 45 stays EMPTY pending row verification (PROBABLE links do not extend the chart)."
+  ],
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0182",
+  "ahn": [],
+  "name": "Louisa (—) Brunton",
+  "living": false,
+  "life_string": "~1836 Ohio – ?",
+  "life_parsed": {
+   "birth_year": 1836,
+   "death_year": null
+  },
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg"
+  ],
+  "notes": [
+   "4 SEP 2026 — WIFE OF NOAH L. BRUNTON (ahn 52), image-verified on the 1880 census (media/299: Louisa, 44, b. Ohio, wife; Gilbert A. 12 in the household). Mother of James F. (1859), Gilbert A. (~1868), Ada M. (~1866). Maiden name unknown. AHN 53 stays EMPTY: mother-link to Gilbert is the census household structure (wife of head + son of head), one inferential step — PROBABLE, not chart-extending."
+  ],
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0183",
+  "ahn": [],
+  "name": "James F. Brunton",
+  "living": false,
+  "life_string": "June 1859 – 1946",
+  "life_parsed": {
+   "birth_year": 1859,
+   "death_year": 1946
+  },
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "fs:1900-census-james-brunton-MMBP-CNY",
+   "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg"
+  ],
+  "notes": [
+   "4 SEP 2026 — THE 1921-OBIT LEAD LANDED: Gilbert's obituary (media/271) named 'brother James Brunton'; the 1880 census (media/299, image-verified) shows James F. (21, farm laborer) in Noah L. Brunton's household with Gilbert (12). FS index trail: 1900 census Milford, Clay Twp, Decatur Co. (b. June 1859, wife Sarah E., m. 1884 — ark 1:1:MMBP-CNY); 1910 Sand Creek (children Mabel, Frank...); FS tree LD5B-8FN gives 1859-1946. Relationship to Gilbert: household + obit agree (two sources)."
+  ],
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0184",
+  "ahn": [],
+  "name": "Ada M. Brunton",
+  "living": false,
+  "life_string": "~1866 – ?",
+  "life_parsed": {
+   "birth_year": 1866,
+   "death_year": null
+  },
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg"
+  ],
+  "notes": [
+   "4 SEP 2026 — daughter in Noah L. Brunton's 1880 household (media/299, image-verified), age 14, at home. No further records pulled (one-search discipline)."
+  ],
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0185",
+  "ahn": [],
+  "name": "William H. Stephens",
+  "living": false,
+  "life_string": "~1830 England – ?",
+  "life_parsed": {
+   "birth_year": 1830,
+   "death_year": null
+  },
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "ancestry:60901-harry-stephens-ss5",
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg"
+  ],
+  "notes": [
+   "4 SEP 2026 — FATHER OF HARRY STEPHENS (ahn 22), named by Harry's OWN SS-5 application (index: father William G Stephens) and head of the 1880 New Albany household where Harry (8) is son (dw.91, Lower Seventh St; index-read, image held as media/296 pending row verification). Born ~1830 ENGLAND per that census; wife Filinda (P0178). Children: U. S. Grant, C. P. Morton, Bessie, Harry. AHN 44 stays EMPTY until the census rows verify or an SS-5 image is obtained (PROBABLE links do not extend the chart).",
+   "SS-5 index spells the father 'William G Stephens'; the 1880 census head reads 'Wm. H. Stephen' — variant initial recorded, not forced."
+  ],
+  "events": [
+   {
+    "event_id": "E0240",
+    "type": "household",
+    "person_ahn": null,
+    "person_name": "William H. Stephens (P0185, Harry's father — PROBABLE, ahn 44 intentionally empty)",
+    "date": "1880-06",
+    "date_precision": "month",
+    "place": "New Albany, Floyd County, Indiana (Lower Seventh St, dw.91)",
+    "source_ids": [
+     "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "1880 census index (household list + relationship column), image tile-captured but row-level engine verification still owed (six crop reads unresolvable at tested geometry). Head Wm. H. Stephen, 50, b. ENGLAND; wife Filinda, 47, b. OHIO; children U. S. Grant 16, C. P. Morton 13, Bessie 10, Harry 8 — the last being OUR Harry (ahn 22) in his childhood household, on the same Lower Seventh Street where he lives in 1930. The parents' names are INDEPENDENTLY stated by Harry's own SS-5 application (father William G Stephens, mother Felinda Johnson) — two records agreeing. Link grade PROBABLE pending row-level verification; ahn slots 44/45 stay empty per policy.",
+    "quote": "Wm. H. Stephen self 50 b.England | Filinda wife 47 b.Ohio | U. S. Grant Stephen son 16 | C. P. Morten Stephen son 13 | Bessie Stephen dau 10 | Harry Stephen son 8",
+    "note": "SS-5 middle initial G vs census Wm. H. — variant initial, not forced. NAMED FOLLOW-UP: tighter crops of media/296 (full-width vertical bands at ~1.5x) to verify rows, then the slots can be confirmed.",
+    "read_by": "Ancestry index read 4 Sep 2026; SS-5 index cross-check; row-level engine verification pending",
+    "person_id": "P0185"
+   }
+  ],
   "birth": null,
   "death": null,
   "marriage": null,

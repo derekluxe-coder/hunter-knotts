@@ -418,5 +418,117 @@
   "scale": 1,
   "text_read": "Band 3 (y1720-2676, right page = index p.5), LEFT column, six consecutive entries, all B-r-ü-n-n-e-r: 1. Johannes/Margareth — 20. 26. 51. 105. 132. 145. 156. / 37. 67. 76. 104. 105[?]. 143. 155. 158. 21. 2. Lorenz/Kunigunde Bäutle[in]/Susanna Appelt — 20. 51. it. 21. ff. 3. Nicolaus/Barbara Mohr — 20. 1. ff. 4. Nicolaus/Kath.Marg.Nöller/Magdal.Schmaus — 20. 156. item. 5. Johannes/Maria — 21. 17[?]. etc. 28. ff. 67. 79. 0[?]09[?]. 6. Joh.Peter/Marg.Nä[?]glein/A.Maria Kaiser — 21. Net[c?]. 20. ff. RIGHT column: B-entries, none B-r-u (Bayer, Burkhardt, Ba[?]nach, Bahl[?]eller, Bäutlein, Bayer).",
   "note": "Controlled read (Georgi word control passed; tier SINGLE — one opus vote, medium confidence). Bands 1-2 (y0-1760) contained Böhm/Brückner/Bäunlein/Barthel/Baunach/Brücker/Bauer entries — no further Brünner. Umlaut over u consistent in all six; surname stem legible every row; digits atop ruled lines marked [?]."
+ },
+ {
+  "reading_id": "E0233-03159-breuner-marriage",
+  "image": "media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg",
+  "image_sha256": "10443c08f8e2d36f",
+  "box_fractional": [
+   0.0,
+   0.6638,
+   0.5035,
+   0.9961
+  ],
+  "scale": 1,
+  "text_read": "10 Octobris — Copulati sunt honestus Juvenis Joannes BREUNER (letter-by-letter: B-r-e-u-n-e-r, e-u diphthong, single n), p.t. pastor[is?] in Burg[?]ach, filius Joannis Breuner et Barbarae coniugis ex [?]inach; et Margaretha Bauerin, filia Georgii Bauer et Cunigundae p.m. ex Hop[f]a[r]th; testes Jacobus Marg[?] Sartor in Burg[?], Jacobus K[i]rsch[?]in, et [?]Schauer.",
+  "note": "Band L3 (left page, y1702-2554) read at 1x (g12-03159_04_0021-L3) + decisive opus re-read (g12d-0421L3-breuner) + phrase-level 2x (g12d-0421-ptphrase: 'p.t. pastor[?][?]', 'Burg'+ach ending, BREUNER vowels confirmed). Controls passed in every run. Year 1718 by register structure (E0233 note)."
+ },
+ {
+  "reading_id": "E0234-03159-brunnlein-marriage",
+  "image": "media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg",
+  "image_sha256": "4e5ce35ef66ac699",
+  "box_fractional": [
+   0.0,
+   0.2349,
+   0.5,
+   0.5482
+  ],
+  "scale": 1,
+  "text_read": "30 9bris (last entry of 1725, immediately above the 1726 heading) — Copulatus est honestus adolescens Joannes Brünnlein, filius legit. praehon. viri Melchioris Brünnlein et Evae p.m. ex Beims[?], cum pudica virgine Rosina Brücknerin, filia legit. ven. Melchioris Brückner et Katharinae coniugum. Testes: Joannes Strobel (Beims[?]) et Joannes [K?/R?]itzinger.",
+  "note": "Cross-band crop (y600-1400) decisive opus read g12d-0427L1L2-joannes-full; controls passed."
+ },
+ {
+  "reading_id": "E0238-1900-stephens-household",
+  "image": "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg",
+  "image_sha256": "77a24327a6eaad17",
+  "box_fractional": [
+   0.0,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephens household confirmed at dwell.116 fam.123 — Harry head / Rebecca A wife / May dau / Harry N son; Harry b. Apr 1871 Indiana, father b. England, mother b. Indiana [index: Pennsylvania].",
+  "note": "Quadrant q3 (x0-1868, y1836-3672) decisive; q1 concordant fragments. Engine am-1900-q1/q3, controls passed."
+ },
+ {
+  "reading_id": "E0239-1930-stephens-household",
+  "image": "media/295_Stephens_1930_census_second_family_NewAlbany.jpg",
+  "image_sha256": "d2e162d1c9eca201",
+  "box_fractional": [
+   0.3334,
+   0.0,
+   0.6666,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephens household, dw.381 fam.422: Harry (M 58 head, Ind) / Anna (F 23 wife, Ind) / Frank (M 13 son) / Mary Lee (F 8 dau) / Wm E (M 2 son) / Grant (M 0 son). Occupation and Anna's parents unresolvable.",
+  "note": "Third t2 box recorded; t1 and t3 concordant (three crop reads, controls passed each)."
+ },
+ {
+  "reading_id": "E0242-1880-brunton-household",
+  "image": "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg",
+  "image_sha256": "7059dc57a7ec9932",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Noah L. Brunton (52, Head) | Louisa (44, Wife, Ohio) | James F. (21, Son, Ind, farm laborer) | Ada M. (14, Dau, Ind, at home) | Gilbert A. (12, Son, Ind, at home). Noah's birthplace column unresolvable on this capture.",
+  "note": "FS viewer screenshot at 4x; engine am-1880-brunton, controls passed, all five rows verified."
+ },
+ {
+  "reading_id": "E0243-1910-samwalker-household",
+  "image": "media/300_1910_census_SamWalker_LittleHickman_JessamineKY.jpg",
+  "image_sha256": "aaed012867013f3f",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Sam Walker household confirmed — 8 members, names/ages matching the index (Sam 42, Bettie 38, Ella 16, Walter 15, Ellie 13, Clarrie 8, Louis 6, Ethel 2). Sam's father-birthplace column possibly Tennessee, unresolvable at image scale.",
+  "note": "FS viewer screenshot; engine am-1910-samwalker, controls passed."
+ },
+ {
+  "reading_id": "E0244-1855-walker-murphy-register",
+  "image": "media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg",
+  "image_sha256": "58cdbcb78e3e84f5",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Wm Walker × Mary Murphy, age 24 / age 2[0?], date June [28] 1855. Remaining columns (birthplace, residence, parents, officiant, bondsman) unresolvable at current zoom.",
+  "note": "FS viewer screenshot at 3x; engine am-1855-walker-murphy, controls passed. Higher-zoom re-capture is the named route."
+ },
+ {
+  "reading_id": "E0237-1957-deathcert",
+  "image": "media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg",
+  "image_sha256": "ffc61cf3903f50e8",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Harry Stephens, d. 14 Apr 1957 New Albany (St. Edward's Hospital), Floyd Co., IN; b. 1 Apr 187[?] New Albany; age 86; male, white, married; retired iron worker; father William Stephens, mother Unknown; informant Mrs. Margaret Stephens (wife), R.R. #2 New Albany; cause Uremia / Prostatism[?]; burial 17 Apr 1957 Fairview Cemetery, New Albany; Mullineaux Funeral Home; State File 11457, Local 164.",
+  "note": "Controlled engine read am-1957-stephens-cert (opus, controls passed); full-certificate read at 1x native."
  }
 ]

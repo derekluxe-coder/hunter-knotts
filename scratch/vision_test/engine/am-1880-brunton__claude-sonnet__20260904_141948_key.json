@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "georgi",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a zoomed screenshot of the 1880 U.S. census, Clay Township, Decatur County, Indiana (ED 56, sheet 324C). Find the household headed by Noah L. Brunton (~52). Transcribe its rows exactly: names, relationships, ages, birthplaces (person + parents), occupations. Expected from the index: Noah L. Brunton (52, head), Louisa (44, wife, Ohio), James (21, son), Ada M. (14, daughter), Gilbert A. (12, son). Report any DIFFERENCE. Mark illegible items [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -723,23 +723,6 @@
   ]
  },
  {
-  "ahn": 23,
-  "name": "Rebecca Birkinbine",
-  "found": 1,
-  "negative": 2,
-  "todo": 8,
-  "missing": [
-   "birth",
-   "marriage",
-   "burial",
-   "obituary",
-   "state_census",
-   "draft_card",
-   "immigration",
-   "directory_or_news"
-  ]
- },
- {
   "ahn": 25,
   "name": "Lydia Lenora Black",
   "found": 2,
@@ -876,6 +859,23 @@
   ]
  },
  {
+  "ahn": 9999,
+  "name": "James F. Brunton",
+  "found": 0,
+  "negative": 0,
+  "todo": 8,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "obituary",
+   "immigration",
+   "directory_or_news",
+   "probate_or_land"
+  ]
+ },
+ {
   "ahn": 9,
   "name": "Hazel Bell Bouse",
   "found": 1,
@@ -892,17 +892,17 @@
   ]
  },
  {
-  "ahn": 22,
-  "name": "Harry Stephens",
+  "ahn": 23,
+  "name": "Rebecca Birkinbine",
   "found": 1,
-  "negative": 2,
+  "negative": 3,
   "todo": 7,
   "missing": [
-   "birth",
+   "marriage",
    "burial",
    "obituary",
-   "census",
    "state_census",
+   "draft_card",
    "immigration",
    "directory_or_news"
   ]
@@ -997,21 +997,6 @@
    "census",
    "state_census",
    "draft_card",
-   "immigration",
-   "directory_or_news"
-  ]
- },
- {
-  "ahn": 11,
-  "name": "May Philomena Stephens",
-  "found": 1,
-  "negative": 2,
-  "todo": 6,
-  "missing": [
-   "birth",
-   "marriage",
-   "burial",
-   "obituary",
    "immigration",
    "directory_or_news"
   ]
@@ -1663,21 +1648,6 @@
  },
  {
   "ahn": 9999,
-  "name": "Harry N. Stephens",
-  "found": 1,
-  "negative": 2,
-  "todo": 6,
-  "missing": [
-   "birth",
-   "marriage",
-   "burial",
-   "obituary",
-   "immigration",
-   "directory_or_news"
-  ]
- },
- {
-  "ahn": 9999,
   "name": "Josephine Waits (née Walker)",
   "found": 0,
   "negative": 0,
@@ -1708,7 +1678,37 @@
  },
  {
   "ahn": 9999,
-  "name": "Frank Stephens",
+  "name": "Felinda 'Filinda' (Johnson) Stephens",
+  "found": 0,
+  "negative": 0,
+  "todo": 6,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "immigration",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "Louisa (—) Brunton",
+  "found": 0,
+  "negative": 0,
+  "todo": 6,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "immigration",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "Ada M. Brunton",
   "found": 0,
   "negative": 0,
   "todo": 6,
@@ -2189,6 +2189,19 @@
  },
  {
   "ahn": 9999,
+  "name": "Frank Stephens",
+  "found": 0,
+  "negative": 2,
+  "todo": 4,
+  "missing": [
+   "birth",
+   "marriage",
+   "immigration",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
   "name": "How the 03161 death index is built — and where its Brüner rows sit",
   "found": 0,
   "negative": 2,
@@ -2214,6 +2227,30 @@
   ]
  },
  {
+  "ahn": 11,
+  "name": "May Philomena Stephens",
+  "found": 1,
+  "negative": 5,
+  "todo": 3,
+  "missing": [
+   "marriage",
+   "obituary",
+   "immigration"
+  ]
+ },
+ {
+  "ahn": 22,
+  "name": "Harry Stephens",
+  "found": 4,
+  "negative": 3,
+  "todo": 3,
+  "missing": [
+   "obituary",
+   "state_census",
+   "immigration"
+  ]
+ },
+ {
   "ahn": 154,
   "name": "Cornelius “Neilly” Bybee",
   "found": 4,
@@ -2223,6 +2260,30 @@
    "burial",
    "census",
    "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "Harry N. Stephens",
+  "found": 1,
+  "negative": 5,
+  "todo": 3,
+  "missing": [
+   "marriage",
+   "obituary",
+   "immigration"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "William H. Stephens",
+  "found": 0,
+  "negative": 3,
+  "todo": 3,
+  "missing": [
+   "marriage",
+   "burial",
+   "immigration"
   ]
  },
  {
@@ -2251,8 +2312,8 @@
  {
   "ahn": 1320,
   "name": "Joannes Brünner, shepherd of Humprechtshausen",
-  "found": 0,
-  "negative": 4,
+  "found": 1,
+  "negative": 3,
   "todo": 2,
   "missing": [
    "immigration",

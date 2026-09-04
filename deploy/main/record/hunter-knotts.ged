@@ -176,16 +176,27 @@
 0 @P0022@ INDI
 1 NAME Harry /Stephens/
 1 SEX M
+1 BIRT
+2 DATE 1 APR 1871
+2 PLAC New Albany, Floyd County, Indiana
+2 SOUR @S201@
+2 SOUR @S212@
+1 DEAT
+2 DATE 14 APR 1957
+2 PLAC New Albany, Floyd County, Indiana
+2 SOUR @S215@
+2 SOUR @S212@
+1 FAMC @F0022@
 1 FAMS @F0011@
 0 @P0023@ INDI
 1 NAME Rebecca /Birkinbine/
 1 SEX F
-1 FAMC @F0022@
+1 FAMC @F0023@
 1 FAMS @F0011@
 0 @P0024@ INDI
 1 NAME Grover C. /Knotts/
 1 SEX M
-1 FAMC @F0023@
+1 FAMC @F0024@
 1 FAMS @F0012@
 0 @P0025@ INDI
 1 NAME Lydia Lenora /Black/
@@ -194,7 +205,7 @@
 2 DATE 13 OCT 1949
 2 PLAC Jones Cemetery
 2 SOUR @S119@
-1 FAMC @F0024@
+1 FAMC @F0025@
 1 FAMS @F0012@
 0 @P0026@ INDI
 1 NAME Gilbert A. /Brunton/
@@ -212,42 +223,42 @@
 2 DATE 14 SEP 1921
 2 PLAC Jones Cemetery, Delaware County, Indiana
 2 SOUR @S165@
-1 FAMC @F0025@
+1 FAMC @F0026@
 1 FAMS @F0013@
 0 @P0027@ INDI
 1 NAME Larma /Hutson/
 1 SEX F
-1 FAMC @F0026@
+1 FAMC @F0027@
 1 FAMS @F0013@
 0 @P0028@ INDI
 1 NAME Elmer L. /Kilgore/
 1 SEX M
-1 FAMC @F0027@
+1 FAMC @F0028@
 1 FAMS @F0014@
 0 @P0029@ INDI
 1 NAME Hazel M. /Walker/
 1 SEX F
-1 FAMC @F0028@
+1 FAMC @F0029@
 1 FAMS @F0014@
 0 @P0030@ INDI
 1 NAME Herman W. /Hatton/
 1 SEX M
-1 FAMC @F0029@
+1 FAMC @F0030@
 1 FAMS @F0015@
 0 @P0031@ INDI
 1 NAME Myrtle /McDermott/
 1 SEX F
-1 FAMC @F0030@
+1 FAMC @F0031@
 1 FAMS @F0015@
 0 @P0032@ INDI
 1 NAME Richmond /Hunter/
 1 SEX M
-1 FAMC @F0031@
+1 FAMC @F0032@
 1 FAMS @F0016@
 0 @P0033@ INDI
 1 NAME Paulina /Reynolds/
 1 SEX F
-1 FAMC @F0032@
+1 FAMC @F0033@
 1 FAMS @F0016@
 0 @P0034@ INDI
 1 NAME William W. /Walker/
@@ -262,7 +273,7 @@
 0 @P0035@ INDI
 1 NAME Mary “Polly” /Murphy/
 1 SEX F
-1 FAMC @F0033@
+1 FAMC @F0034@
 1 FAMS @F0017@
 0 @P0036@ INDI
 1 NAME Sylvanus /Bouse/
@@ -271,7 +282,7 @@
 2 DATE 27 AUG 1909
 2 PLAC Jefferson Township, Indiana
 2 SOUR @S133@
-1 FAMC @F0034@
+1 FAMC @F0035@
 1 FAMS @F0018@
 0 @P0037@ INDI
 1 NAME Elizabeth /Vandevender/
@@ -284,7 +295,7 @@
 0 @P0038@ INDI
 1 NAME Thomas Bybee /Jones/
 1 SEX M
-1 FAMC @F0035@
+1 FAMC @F0036@
 1 FAMS @F0019@
 0 @P0039@ INDI
 1 NAME Ellen /Montgomery/
@@ -293,7 +304,7 @@
 2 DATE ABT 1923
 2 PLAC Kokomo, Indiana
 2 SOUR @S133@
-1 FAMC @F0036@
+1 FAMC @F0037@
 1 FAMS @F0019@
 0 @P0040@ INDI
 1 NAME George /Mehling/
@@ -321,7 +332,7 @@
 2 PLAC Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana
 2 SOUR @S160@
 2 SOUR @S162@
-1 FAMC @F0037@
+1 FAMC @F0038@
 1 FAMS @F0020@
 0 @P0042@ INDI
 1 NAME James W. /Moore/
@@ -334,15 +345,15 @@
 0 @P0044@ INDI
 1 NAME Joseph /Knott(s)/
 1 SEX M
-1 FAMS @F0023@
+1 FAMS @F0024@
 0 @P0045@ INDI
 1 NAME Susanna /Knott(s)/
 1 SEX F
-1 FAMS @F0023@
+1 FAMS @F0024@
 0 @P0046@ INDI
 1 NAME Enos /Hutson/
 1 SEX M
-1 FAMS @F0026@
+1 FAMS @F0027@
 0 @P0047@ INDI
 1 NAME Malvina /Garner/
 1 SEX F
@@ -350,36 +361,36 @@
 2 DATE 19 MAR 1906
 2 PLAC Jones Cemetery, Indiana
 2 SOUR @S133@
-1 FAMC @F0038@
-1 FAMS @F0026@
+1 FAMC @F0039@
+1 FAMS @F0027@
 0 @P0048@ INDI
 1 NAME Charles /Kilgore/
 1 SEX M
-1 FAMS @F0027@
+1 FAMS @F0028@
 0 @P0049@ INDI
 1 NAME Mary J. /Leer/
 1 SEX F
-1 FAMS @F0027@
+1 FAMS @F0028@
 0 @P0050@ INDI
 1 NAME A.J. “Andy” /Walker/
 1 SEX M
-1 FAMS @F0028@
+1 FAMS @F0029@
 0 @P0051@ INDI
 1 NAME Anna /Duncan/
 1 SEX F
-1 FAMS @F0028@
+1 FAMS @F0029@
 0 @P0052@ INDI
 1 NAME Eli /Hatton/
 1 SEX M
-1 FAMS @F0029@
+1 FAMS @F0030@
 0 @P0053@ INDI
 1 NAME Mattie /Ray/
 1 SEX F
-1 FAMS @F0029@
+1 FAMS @F0030@
 0 @P0054@ INDI
 1 NAME Myra /McDermott/
 1 SEX M
-1 FAMS @F0030@
+1 FAMS @F0031@
 0 @P0055@ INDI
 1 NAME Lucinda Ellen /Helm/
 1 SEX F
@@ -391,8 +402,8 @@
 2 DATE 26 JAN 1925
 2 PLAC New Eagle, Pennsylvania
 2 SOUR @S22@
-1 FAMC @F0039@
-1 FAMS @F0030@
+1 FAMC @F0040@
+1 FAMS @F0031@
 0 @P0056@ INDI
 1 NAME Thomas /Hunter/
 1 SEX M
@@ -401,7 +412,7 @@
 2 PLAC Kentucky
 2 SOUR @S33@
 2 SOUR @S180@
-1 FAMS @F0031@
+1 FAMS @F0032@
 0 @P0057@ INDI
 1 NAME Mary “Polly” /Rentfroe/
 1 SEX F
@@ -409,56 +420,56 @@
 2 DATE ABT 1799
 2 PLAC Virginia
 2 SOUR @S33@
-1 FAMC @F0040@
-1 FAMS @F0031@
+1 FAMC @F0041@
+1 FAMS @F0032@
 0 @P0058@ INDI
 1 NAME Willis /Reynolds/
 1 SEX M
-1 FAMC @F0041@
-1 FAMS @F0032@
+1 FAMC @F0042@
+1 FAMS @F0033@
 0 @P0059@ INDI
 1 NAME Mariah /Jones/
 1 SEX F
-1 FAMS @F0032@
+1 FAMS @F0033@
 0 @P0060@ INDI
 1 NAME John Murphy /Jr/
 1 SEX M
-1 FAMC @F0042@
-1 FAMS @F0033@
+1 FAMC @F0043@
+1 FAMS @F0034@
 0 @P0061@ INDI
 1 NAME Susannah /Stinnett/
 1 SEX F
-1 FAMS @F0033@
+1 FAMS @F0034@
 0 @P0062@ INDI
 1 NAME Adam /Bouse/
 1 SEX M
-1 FAMS @F0034@
+1 FAMS @F0035@
 0 @P0063@ INDI
 1 NAME Annis /Dolley/
 1 SEX F
-1 FAMC @F0043@
-1 FAMS @F0034@
+1 FAMC @F0044@
+1 FAMS @F0035@
 0 @P0064@ INDI
 1 NAME Thomas V. /Jones/
 1 SEX M
-1 FAMC @F0044@
-1 FAMS @F0035@
+1 FAMC @F0045@
+1 FAMS @F0036@
 0 @P0065@ INDI
 1 NAME Frances /Bybee/
 1 SEX F
-1 FAMC @F0045@
-1 FAMS @F0035@
+1 FAMC @F0046@
+1 FAMS @F0036@
 0 @P0066@ INDI
 1 NAME Archibald /Montgomery/
 1 SEX M
-1 FAMS @F0036@
+1 FAMS @F0037@
 0 @P0067@ INDI
 1 NAME Synthia /Montgomery/
 1 SEX F
 1 BURI
 2 DATE 10 JAN 1869
 2 SOUR @S8@
-1 FAMS @F0036@
+1 FAMS @F0037@
 0 @P0068@ INDI
 1 NAME Michael /Werb/
 1 SEX M
@@ -467,61 +478,61 @@
 2 PLAC in der Windmuehle, Humprechtshausen, Lower Franconia, Bavaria
 2 SOUR @S73@
 2 SOUR @S79@
-1 FAMC @F0046@
-1 FAMS @F0037@
+1 FAMC @F0047@
+1 FAMS @F0038@
 0 @P0069@ INDI
 1 NAME Maria Margaretha /Brünner/
 1 SEX F
-1 FAMC @F0047@
-1 FAMS @F0037@
+1 FAMC @F0048@
+1 FAMS @F0038@
 0 @P0070@ INDI
 1 NAME Vincent R. /Garner/
 1 SEX M
-1 FAMC @F0048@
-1 FAMS @F0038@
+1 FAMC @F0049@
+1 FAMS @F0039@
 0 @P0071@ INDI
 1 NAME Jacob /Helms/
 1 SEX M
-1 FAMS @F0039@
+1 FAMS @F0040@
 0 @P0072@ INDI
 1 NAME Matilda /Cartwright/
 1 SEX F
-1 FAMC @F0049@
-1 FAMS @F0039@
+1 FAMC @F0050@
+1 FAMS @F0040@
 0 @P0073@ INDI
 1 NAME Peter /Rentfroe/
 1 SEX M
-1 FAMC @F0050@
-1 FAMS @F0040@
+1 FAMC @F0051@
+1 FAMS @F0041@
 0 @P0074@ INDI
 1 NAME Hester /Rentfroe/
 1 SEX F
-1 FAMS @F0040@
+1 FAMS @F0041@
 0 @P0075@ INDI
 1 NAME Thomas /Reynolds/
 1 SEX M
-1 FAMS @F0041@
+1 FAMS @F0042@
 0 @P0076@ INDI
 1 NAME Catherine /Willis/
 1 SEX F
-1 FAMS @F0041@
+1 FAMS @F0042@
 0 @P0077@ INDI
 1 NAME John Murphey /Sr/
 1 SEX M
-1 FAMS @F0042@
+1 FAMS @F0043@
 0 @P0078@ INDI
 1 NAME Polly /Yarbrough/
 1 SEX F
-1 FAMS @F0042@
+1 FAMS @F0043@
 0 @P0079@ INDI
 1 NAME Johann “John Dolly” /Dahle/
 1 SEX M
-1 FAMC @F0051@
-1 FAMS @F0043@
+1 FAMC @F0052@
+1 FAMS @F0044@
 0 @P0080@ INDI
 1 NAME Mary /Shoulders/
 1 SEX F
-1 FAMS @F0043@
+1 FAMS @F0044@
 0 @P0081@ INDI
 1 NAME Matthew /Jones/
 1 SEX M
@@ -531,7 +542,7 @@
 1 DEAT
 2 DATE BET 1836 AND 1838
 2 SOUR @S7@
-1 FAMS @F0044@
+1 FAMS @F0045@
 0 @P0082@ INDI
 1 NAME Mary “Molly” /Crumpler/
 1 SEX F
@@ -541,7 +552,7 @@
 1 DEAT
 2 DATE BET 1826 AND 1828
 2 SOUR @S7@
-1 FAMS @F0044@
+1 FAMS @F0045@
 0 @P0083@ INDI
 1 NAME Cornelius “Neilly” /Bybee/
 1 SEX M
@@ -557,43 +568,43 @@
 2 SOUR @S186@
 2 SOUR @S183@
 2 SOUR @S187@
-1 FAMC @F0052@
-1 FAMS @F0045@
+1 FAMC @F0053@
+1 FAMS @F0046@
 0 @P0084@ INDI
 1 NAME Mary Lee /Norman/
 1 SEX F
-1 FAMS @F0045@
+1 FAMS @F0046@
 0 @P0085@ INDI
 1 NAME Valentin /Werb/
 1 SEX M
-1 FAMC @F0053@
-1 FAMS @F0046@
+1 FAMC @F0054@
+1 FAMS @F0047@
 0 @P0086@ INDI
 1 NAME Dorothea /Brünner/
 1 SEX F
-1 FAMC @F0054@
-1 FAMS @F0046@
+1 FAMC @F0055@
+1 FAMS @F0047@
 0 @P0087@ INDI
 1 NAME Jacob /Brünner/
 1 SEX M
-1 FAMS @F0047@
+1 FAMS @F0048@
 0 @P0088@ INDI
 1 NAME Maria Margaretha /Schmitt/
 1 SEX F
-1 FAMS @F0047@
+1 FAMS @F0048@
 0 @P0089@ INDI
 1 NAME Enoch /Garner/
 1 SEX M
-1 FAMS @F0048@
+1 FAMS @F0049@
 0 @P0090@ INDI
 1 NAME Elizabeth /Ratcliff/
 1 SEX F
-1 FAMC @F0055@
-1 FAMS @F0048@
+1 FAMC @F0056@
+1 FAMS @F0049@
 0 @P0091@ INDI
 1 NAME Thomas /Cartwright/
 1 SEX M
-1 FAMS @F0049@
+1 FAMS @F0050@
 0 @P0092@ INDI
 1 NAME Bathsheba /Cartwright/
 1 SEX F
@@ -601,44 +612,44 @@
 2 DATE 2 AUG 1878
 2 PLAC Vinson Cemetery
 2 SOUR @S133@
-1 FAMS @F0049@
+1 FAMS @F0050@
 0 @P0093@ INDI
 1 NAME William /Renfro/
 1 SEX M
-1 FAMS @F0050@
+1 FAMS @F0051@
 0 @P0094@ INDI
 1 NAME Elizabeth /Cheney/
 1 SEX F
-1 FAMS @F0050@
+1 FAMS @F0051@
 0 @P0095@ INDI
 1 NAME Guy Jerome /Dolly/
 1 SEX M
-1 FAMS @F0051@
+1 FAMS @F0052@
 0 @P0096@ INDI
 1 NAME DISPUTED — Bybee /father/
 1 SEX M
-1 FAMS @F0052@
+1 FAMS @F0053@
 0 @P0097@ INDI
 1 NAME Edom /Ratcliff/
 1 SEX M
-1 FAMS @F0055@
+1 FAMS @F0056@
 0 @P0098@ INDI
 1 NAME Rachel /Cashatt/
 1 SEX F
-1 FAMS @F0055@
+1 FAMS @F0056@
 0 @P0115@ INDI
 1 NAME Valentin Werb the /elder/
 1 SEX M
-1 FAMS @F0053@
+1 FAMS @F0054@
 0 @P0116@ INDI
 1 NAME Kunigunda /Ott/
 1 SEX F
-1 FAMS @F0053@
+1 FAMS @F0054@
 0 @P0117@ INDI
 1 NAME Caspar /Brünner/
 1 SEX M
-1 FAMC @F0056@
-1 FAMS @F0054@
+1 FAMC @F0057@
+1 FAMS @F0055@
 0 @P0139@ INDI
 1 NAME Laurentius /Brünner/
 1 SEX M
@@ -669,7 +680,7 @@
 2 DATE ABT 1849
 2 PLAC Indiana
 2 SOUR @S124@
-1 FAMS @F0022@
+1 FAMS @F0023@
 0 @P0148@ INDI
 1 NAME Margaret /Birkenbine/
 1 SEX F
@@ -677,7 +688,7 @@
 2 DATE ABT 1856
 2 PLAC North Carolina
 2 SOUR @S124@
-1 FAMS @F0022@
+1 FAMS @F0023@
 0 @P0149@ INDI
 1 NAME James /Black/
 1 SEX M
@@ -685,7 +696,7 @@
 2 DATE MAY 1843
 2 PLAC Indiana
 2 SOUR @S126@
-1 FAMS @F0024@
+1 FAMS @F0025@
 0 @P0150@ INDI
 1 NAME Emaline /Black/
 1 SEX F
@@ -693,7 +704,7 @@
 2 DATE JAN 1849
 2 PLAC Indiana
 2 SOUR @S126@
-1 FAMS @F0024@
+1 FAMS @F0025@
 0 @P0151@ INDI
 1 NAME Petrus /Brünner/
 1 SEX M
@@ -701,8 +712,8 @@
 2 DATE /1776
 2 PLAC Humprechtshausen
 2 SOUR @S125@
-1 FAMC @F0057@
-1 FAMS @F0056@
+1 FAMC @F0058@
+1 FAMS @F0057@
 0 @P0152@ INDI
 1 NAME Margaretha Brünner, née /Schäffer/
 1 SEX F
@@ -710,7 +721,7 @@
 2 DATE /1776
 2 PLAC Humprechtshausen
 2 SOUR @S125@
-1 FAMS @F0056@
+1 FAMS @F0057@
 0 @P0135@ INDI
 1 NAME Anna Brünner, née /Bäulein/
 1 SEX F
@@ -718,16 +729,16 @@
 2 DATE BET 1777-02-06 AND 1777-06
 2 PLAC Mechenried
 2 SOUR @S153@
-1 FAMC @F0058@
-1 FAMS @F0054@
+1 FAMC @F0059@
+1 FAMS @F0055@
 0 @P0153@ INDI
 1 NAME Sigismund /Bäumlein/
 1 SEX M
-1 FAMS @F0058@
+1 FAMS @F0059@
 0 @P0154@ INDI
 1 NAME Agatha Bäumlein, née /Schewing/
 1 SEX F
-1 FAMS @F0058@
+1 FAMS @F0059@
 0 @P0155@ INDI
 1 NAME Joannes Brünner, shepherd of /Humprechtshausen/
 1 SEX M
@@ -740,11 +751,11 @@
 0 @P0160@ INDI
 1 NAME Joannes Brünner, shepherd of /Humprechtshausen/
 1 SEX M
-1 FAMS @F0057@
+1 FAMS @F0058@
 0 @P0161@ INDI
 1 NAME Maria /Brünner/
 1 SEX F
-1 FAMS @F0057@
+1 FAMS @F0058@
 0 @P0163@ INDI
 1 NAME Mildred Bybee, née /Wright/
 1 SEX F
@@ -754,11 +765,11 @@
 0 @P0171@ INDI
 1 NAME Noah /Brunton/
 1 SEX M
-1 FAMS @F0025@
+1 FAMS @F0026@
 0 @P0172@ INDI
 1 NAME Louisa /Bently/
 1 SEX F
-1 FAMS @F0025@
+1 FAMS @F0026@
 0 @P0173@ INDI
 1 NAME Harry N. /Stephens/
 1 DEAT
@@ -789,6 +800,17 @@
 0 @P0177@ INDI
 1 NAME Frank /Stephens/
 1 FAMC @F0011@
+1 FAMS @F0022@
+0 @P0181@ INDI
+1 NAME Felinda 'Filinda' (Johnson) /Stephens/
+0 @P0182@ INDI
+1 NAME Louisa (—) /Brunton/
+0 @P0183@ INDI
+1 NAME James F. /Brunton/
+0 @P0184@ INDI
+1 NAME Ada M. /Brunton/
+0 @P0185@ INDI
+1 NAME William H. /Stephens/
 0 @P0126@ INDI
 1 NAME Ada Zoner /Hunter/
 1 BIRT
@@ -947,147 +969,150 @@
 1 WIFE @P0043@
 1 CHIL @P0021@
 0 @F0022@ FAM
+1 HUSB @P0177@
+1 CHIL @P0022@
+0 @F0023@ FAM
 1 HUSB @P0147@
 1 WIFE @P0148@
 1 CHIL @P0023@
-0 @F0023@ FAM
+0 @F0024@ FAM
 1 HUSB @P0044@
 1 WIFE @P0045@
 1 CHIL @P0024@
-0 @F0024@ FAM
+0 @F0025@ FAM
 1 HUSB @P0149@
 1 WIFE @P0150@
 1 CHIL @P0025@
-0 @F0025@ FAM
+0 @F0026@ FAM
 1 HUSB @P0171@
 1 WIFE @P0172@
 1 CHIL @P0026@
-0 @F0026@ FAM
+0 @F0027@ FAM
 1 HUSB @P0046@
 1 WIFE @P0047@
 1 CHIL @P0027@
-0 @F0027@ FAM
+0 @F0028@ FAM
 1 HUSB @P0048@
 1 WIFE @P0049@
 1 CHIL @P0028@
-0 @F0028@ FAM
+0 @F0029@ FAM
 1 HUSB @P0050@
 1 WIFE @P0051@
 1 CHIL @P0029@
-0 @F0029@ FAM
+0 @F0030@ FAM
 1 HUSB @P0052@
 1 WIFE @P0053@
 1 CHIL @P0030@
-0 @F0030@ FAM
+0 @F0031@ FAM
 1 HUSB @P0054@
 1 WIFE @P0055@
 1 CHIL @P0031@
-0 @F0031@ FAM
+0 @F0032@ FAM
 1 HUSB @P0056@
 1 WIFE @P0057@
 1 CHIL @P0032@
-0 @F0032@ FAM
+0 @F0033@ FAM
 1 HUSB @P0058@
 1 WIFE @P0059@
 1 CHIL @P0033@
-0 @F0033@ FAM
+0 @F0034@ FAM
 1 HUSB @P0060@
 1 WIFE @P0061@
 1 CHIL @P0035@
-0 @F0034@ FAM
+0 @F0035@ FAM
 1 HUSB @P0062@
 1 WIFE @P0063@
 1 CHIL @P0036@
-0 @F0035@ FAM
+0 @F0036@ FAM
 1 HUSB @P0064@
 1 WIFE @P0065@
 1 CHIL @P0038@
-0 @F0036@ FAM
+0 @F0037@ FAM
 1 HUSB @P0066@
 1 WIFE @P0067@
 1 CHIL @P0039@
-0 @F0037@ FAM
+0 @F0038@ FAM
 1 HUSB @P0068@
 1 WIFE @P0069@
 1 CHIL @P0041@
-0 @F0038@ FAM
+0 @F0039@ FAM
 1 HUSB @P0070@
 1 CHIL @P0047@
-0 @F0039@ FAM
+0 @F0040@ FAM
 1 HUSB @P0071@
 1 WIFE @P0072@
 1 CHIL @P0055@
-0 @F0040@ FAM
+0 @F0041@ FAM
 1 HUSB @P0073@
 1 WIFE @P0074@
 1 CHIL @P0057@
-0 @F0041@ FAM
+0 @F0042@ FAM
 1 HUSB @P0075@
 1 WIFE @P0076@
 1 CHIL @P0058@
-0 @F0042@ FAM
+0 @F0043@ FAM
 1 HUSB @P0077@
 1 WIFE @P0078@
 1 CHIL @P0060@
-0 @F0043@ FAM
+0 @F0044@ FAM
 1 HUSB @P0079@
 1 WIFE @P0080@
 1 CHIL @P0063@
-0 @F0044@ FAM
+0 @F0045@ FAM
 1 HUSB @P0081@
 1 WIFE @P0082@
 1 CHIL @P0064@
-0 @F0045@ FAM
+0 @F0046@ FAM
 1 HUSB @P0083@
 1 WIFE @P0084@
 1 CHIL @P0065@
-0 @F0046@ FAM
+0 @F0047@ FAM
 1 HUSB @P0085@
 1 WIFE @P0086@
 1 CHIL @P0068@
-0 @F0047@ FAM
+0 @F0048@ FAM
 1 HUSB @P0087@
 1 WIFE @P0088@
 1 CHIL @P0069@
-0 @F0048@ FAM
+0 @F0049@ FAM
 1 HUSB @P0089@
 1 WIFE @P0090@
 1 CHIL @P0070@
-0 @F0049@ FAM
+0 @F0050@ FAM
 1 HUSB @P0091@
 1 WIFE @P0092@
 1 CHIL @P0072@
-0 @F0050@ FAM
+0 @F0051@ FAM
 1 HUSB @P0093@
 1 WIFE @P0094@
 1 CHIL @P0073@
-0 @F0051@ FAM
+0 @F0052@ FAM
 1 HUSB @P0095@
 1 CHIL @P0079@
-0 @F0052@ FAM
+0 @F0053@ FAM
 1 HUSB @P0096@
 1 CHIL @P0083@
-0 @F0053@ FAM
+0 @F0054@ FAM
 1 HUSB @P0115@
 1 WIFE @P0116@
 1 CHIL @P0085@
-0 @F0054@ FAM
+0 @F0055@ FAM
 1 HUSB @P0117@
 1 WIFE @P0135@
 1 CHIL @P0086@
-0 @F0055@ FAM
+0 @F0056@ FAM
 1 HUSB @P0097@
 1 WIFE @P0098@
 1 CHIL @P0090@
-0 @F0056@ FAM
+0 @F0057@ FAM
 1 HUSB @P0151@
 1 WIFE @P0152@
 1 CHIL @P0117@
-0 @F0057@ FAM
+0 @F0058@ FAM
 1 HUSB @P0160@
 1 WIFE @P0161@
 1 CHIL @P0151@
-0 @F0058@ FAM
+0 @F0059@ FAM
 1 HUSB @P0153@
 1 WIFE @P0154@
 1 CHIL @P0135@
@@ -1891,4 +1916,64 @@
 1 TITL Humprechtshausen Familienbuch surname index, pp.4-5 (Matricula 03168 frame 01_0004; page calibration per E0075: index pp.1-48, household sheets from p.49). Page 5 (right half) read 4 Sep 2026 in…
 1 OBJE
 2 FILE media/293_Familienbuch_index_p4-5_03168_01_0004_full_frame.jpg
+0 @S201@ SOUR
+1 TITL 1900 U.S. census, New Albany Ward 6, Floyd Co., Indiana, 68 West 10th Street, dwelling 116 family 123 (roll 371, page 6, ED 71) — THE ONE-MAN PROOF: Harry Stephens (29, b. Apr 1871 Indiana, catcher…
+1 OBJE
+2 FILE media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg
+0 @S202@ SOUR
+1 TITL 1930 U.S. census, New Albany Ward 6, Floyd Co., Indiana, 7 West Seventh Street, dwelling 381 family 422 (page 18A, ED 15, film 2340322) — Harry Stephens (58, head) with second wife Anna (23) and…
+1 OBJE
+2 FILE media/295_Stephens_1930_census_second_family_NewAlbany.jpg
+0 @S203@ SOUR
+1 TITL 1880 U.S. census, New Albany, Lower Seventh Street, dwelling 91 (roll 277, page 377c, ED 76) — INDEX-READ, image held: Wm. H. Stephen (50, b. England, head), Filinda (47, b. Ohio, wife), children U.…
+1 OBJE
+2 FILE media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg
+0 @S204@ SOUR
+1 TITL The Jessamine Journal (Nicholasville, Ky.), Friday 4 Dec 1908, page 3 — the paper's ONLY 'Walker' hit in the two issues after W.W. Walker's 23 Nov 1908 death: a school spelling-champion list…
+1 OBJE
+2 FILE media/297_JessamineJournal_1908-12-04_p3_Walker_search_match.jpg
+0 @S205@ SOUR
+1 TITL Jessamine County marriage register page (FamilySearch film 3:1:3QSQ-G9XF-JYWZ, image 99 of 316): the entry 'Wm Walker × Mary Murphy', ages 24 / 2[0?], date June [28] 1855 — THE IMAGE THAT CLOSED THE…
+1 OBJE
+2 FILE media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg
+0 @S206@ SOUR
+1 TITL 1880 U.S. census, Clay Township, Decatur County, Indiana, ED 56, sheet 324C, household 6130051 — Noah L. Brunton (52, head, b. Indiana), Louisa (44, wife, b. OHIO), James F. (21, son, farm laborer),…
+1 OBJE
+2 FILE media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg
+0 @S207@ SOUR
+1 TITL 1910 U.S. census, Little Hickman, Jessamine County, Kentucky, sheet 4A — Sam Walker (42, head), Bettie (38), Ella (16), Walter (15), Ellie (13), Clarrie (8), Louis (6), Ethel (2). Index adds: Sam's…
+1 OBJE
+2 FILE media/300_1910_census_SamWalker_LittleHickman_JessamineKY.jpg
+0 @S208@ SOUR
+1 TITL Mechenried parish marriage register, Matricula 03159 frame 04_0021 (left page = one full year ending where the right page's 'Anno 1719' heading begins, i.e. 1718): the 10 October marriage of Joannes…
+1 OBJE
+2 FILE media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg
+0 @S209@ SOUR
+1 TITL Mechenried parish marriage register, Matricula 03159 frame 04_0027: the 30 Nov 1725 marriage (last entry of 1725, above the 1726 heading) of Joannes Brünnlein, filius Melchioris Brünnlein et Evae…
+1 OBJE
+2 FILE media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg
+0 @S210@ SOUR
+1 TITL Mechenried marriage register, 03159 frame 04_0022 (~1720-21): a Maius entry, groom Johannes Georgius, ludimagistri filius, surname UNRESOLVABLE at opus tier (first letter B or P; if B, possibly…
+1 OBJE
+2 FILE media/303_Mechenried_marriages_1720-21_03159_04_0022.jpg
+0 @S211@ SOUR
+1 TITL Mechenried marriage register, 03159 frame 04_0023 (~1721-22): 5 May 1721 Sebastianus Brüchner/Brückner × Barbara [R/W]ollingerin; and 29 Sept Henricus [G/B][al/ru]tner filius Jacobi × Margarita filia…
+1 OBJE
+2 FILE media/304_Mechenried_marriages_1721-22_03159_04_0023.jpg
+0 @S212@ SOUR
+1 TITL INDEX (image not in collection) · U.S., Social Security Applications and Claims Index, 1936-2007: Harry Stephens, b. 1 Apr 1871 New Albany, Indiana; father WILLIAM G STEPHENS; mother FELINDA JOHNSON;…
+1 OBJE
+2 FILE ancestry:60901-harry-stephens-ss5
+0 @S213@ SOUR
+1 TITL INDEX (certificate image not pulled this session) · Indiana death certificate 1957: Harry Stephens, d. 14 Apr 1957 New Albany, Floyd Co., aged 86, married; b. 1 Apr 1871 New Albany; father WILLIAM…
+1 OBJE
+2 FILE ancestry:60716-harry-stephens-1957-death
+0 @S214@ SOUR
+1 TITL OBITUARY TEXT (FS obit index, no image) · Esther L. Salkeld, b. 22 Oct 1932 New Albany, d. 5 Aug 2021 Clarksville Ind.; 'born ... to the late HARRY AND MARGARET STEPHENS'; survivors include siblings…
+1 OBJE
+2 FILE fs:obit-esther-salkeld-2021
+0 @S215@ SOUR
+1 TITL Indiana death certificate, State File 11457 / Local 164 (1957, roll 05): Harry Stephens, d. 14 Apr 1957 at St. Edward's Hospital, New Albany, Floyd Co.; b. 1 Apr 187[?] New Albany; age 86; retired…
+1 OBJE
+2 FILE media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg
 0 TRLR

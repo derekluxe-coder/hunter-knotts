@@ -1,0 +1,87 @@
+## Control Image (c1.jpg)
+
+Two lines of cursive handwriting are visible. The **bottom line** is the clear control word: **Georgi** — the terminal stroke curls up and back, consistent with either an abbreviated form or a decorative finish on the "i". The top line appears to be partial context from surrounding text, showing strokes resembling "eck en" or "ecken" — not the control word itself.
+
+**c1 reading: Georgi**
+
+---
+
+## Target Image (t1.jpg) — Full-Page Assessment
+
+This is a full-page screenshot of FamilySearch image 99 (Jessamine County, KY marriage register, 1854–1859). The zoom level shows ~40–50 rows across the entire page; individual characters are approximately 3–6 pixels wide. What follows is the maximum I can reliably extract at this resolution.
+
+---
+
+### Page Structure
+
+The register appears to have columns running left to right:
+`[Name — Groom?] | [Age] | [Status/Birthplace?] | [Name — Bride?] | [Age] | [Status/Birthplace?] | [Date?] | [Officiant?] | [Remarks/Bondsman?]`
+
+(The exact column headers are not legible at this zoom, but the layout is a paired-couple format per row, with right-side columns for metadata.)
+
+---
+
+### Walker–Murphy Entry (highlighted/starred row, ~60% down page)
+
+The FamilySearch sidebar confirms: **Wm Walker**, male, age 24, spouse **Mary Murphy**.
+
+Reading the highlighted row directly from the image pixels:
+
+| Column | Reading | Confidence |
+|--------|---------|------------|
+| Groom name | Wm Walker | confirmed (sidebar + visible strokes) |
+| Groom age | 24 | visible, medium |
+| Groom status/birthplace | *Do* [likely "do" = ditto, abbreviated]* | low — too small |
+| Bride name | Mary Murphy | confirmed (sidebar + visible strokes) |
+| Bride age | 2[0?] | low — pixel too compressed |
+| Bride status/birthplace | [?] | unresolvable at this zoom |
+| Date | [?] June 1855 | given in prompt; column strokes consistent |
+| Officiant | [?] | unresolvable |
+| Bondsman/consent | [?] | unresolvable |
+
+**Verdict on Walker-Murphy entry:** The names and approximate age (24) are confirmed. All remaining columns — birthplaces, residences, parents, officiant, bondsman — are **unresolvable at this zoom level**. A zoomed crop of this single row is required to transcribe those columns reliably.
+
+---
+
+### Other Couples on the Page (rough reads, left-to-right, top to bottom)
+
+These are partial reads from the name columns only — high error rate expected:
+
+1. [?] — [?] / Martha M [G/J]reens [?]
+2. [?] — Elizabeth [R/K]omes [?]
+3. [?] — Eliza A [H/M]ag[?]
+4. [?] — [?] [J] Neal / Heal
+5. [?] — Mary J [Ch]urch / [Cr]eek [?]
+6. [?] — Mary Teer
+7. [?] — Susan E [?]isher
+8. [?] — Susan [?]
+9. [?] — [?] (several rows illegible)
+10. [?] — Mich[?]lo Mur[?] (Mitchell Murphy? or similar)
+11. [?] — Susana [?]
+12. [?] — [?] Elmore
+13. [?] — Eliza [M/W]ard[?]
+14. [?] McMart[?] — Mary J [?]
+15. **[Wm Walker — Mary Murphy]** ← highlighted
+16. [?] — Mary A Fisher
+17. [?] — Mary [M/A] [M?]urphy [?] (another Murphy?)
+18. [?] — Mary [?] Philips / Marth[?] Philips
+19. [?] — Za[c]harine [S/G]e[?]ville
+20. [?] — Selia / Selma [W]illis
+21. [?] — [?] Bloomfield [?]
+22. [?] — Elizabeth H[o/a][R?]ell [?]
+23. [?] — Julitha [?]
+24. [?] — Jane C [?]isher
+
+All groom-side name columns in this rough read are below the threshold for reliable transcription at this resolution.
+
+---
+
+### Resolution Note
+
+This record is 19th-century American cursive (not German Kurrent despite the prompt framing). The methodology is the same — stroke-by-stroke, no forced readings — but the letterforms differ from Kurrent. At full-page zoom, character height is ~8–12 pixels; reliable letter-level reading requires the row to be at least 40–60 pixels tall. **A zoomed crop of the Walker-Murphy row is needed for a complete, column-by-column transcription.**
+
+---
+
+FINAL CONTROLS: c1=Georgi | TARGET: Wm Walker × Mary Murphy, age 24 / age 2[0?], date June [28] 1855 — remaining columns (birthplace, residence, parents, officiant, bondsman) unresolvable at current zoom | CONFIDENCE: low
+
+--stderr--

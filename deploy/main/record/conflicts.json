@@ -982,7 +982,7 @@
    "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
    "media/230_1910_census_Harrison_Twp_Delaware_IN_Gilbert_Brunton_household.jpg"
   ],
-  "note": "Two documents on the same family disagree — or the 1921 hand misread/miswrote. Note the certificate ALSO names his mother Louisa (Bently): a clerk or informant slip between wife and mother columns is plausible. NOT resolved here.",
+  "note": "Two documents on the same family disagree — or the 1921 hand misread/miswrote. Note the certificate ALSO names his mother Louisa (Bently): a clerk or informant slip between wife and mother columns is plausible. NOT resolved here. | 4 SEP 2026 pm: DISAMBIGUATING CONTEXT — Gilbert's MOTHER was LOUISA (1880 census, media/299 image-verified: Louisa, 44, b. Ohio, wife of Noah L. Brunton in Clay Twp. Decatur Co. IN). A 'Louisa'-looking reading in Gilbert's 1921 paperwork therefore has a plausible source in his mother's name; his WIFE remains Larma Hutson per every other record (E0242).",
   "resolves_if": "A magnified letter-read of the wife field on media/262, and/or Ray F. Bronton's death certificate (Ancestry 60716 record 602192665) naming his mother, settle it.",
   "opened": "2026-09-03"
  },
@@ -1011,5 +1011,51 @@
   ],
   "note": "Not resolved — both dates stand. The chart publishes the certificate date (registrar's record); the obit's Thursday may reflect when she was FOUND rather than the registered date of death.",
   "resolves_if": "The Tipton County registrar book page (the certificate register itself) or a funeral-home/cemetery record naming the date of burial would decide; until such a document is imaged, the certificate date (16 Oct) publishes and the obit Thursday (18 Oct) stands beside it."
+ },
+ {
+  "conflict_id": "C049",
+  "status": "OPEN — EVIDENCE FAVOURS YES",
+  "severity": "high",
+  "subject_ahn": 1320,
+  "subject_name": "The 10 Oct 1718 groom 'Joannes BREUNER' — is he the shepherd, ahn 1320?",
+  "question": "Mechenried's marriage register (frame 04_0021 left page, year 1718) records: 'Joannes BREUNER, honestus juvenis, p.t. pastoris in Burg[?]ach, son of Joannis Breuner and Barbara' x 'Margaretha Bauerin, daughter of Georgius Bauer and the late Cunigunda of Hopfach'. Is this groom the man later documented as Joannes Brünner, shepherd of Humprechtshausen, husband of Margaretha (d. 1749-51) then Maria (ahn 1321)?",
+  "positions": [
+   {
+    "claim": "Same man (groom = ahn 1320)",
+    "support": "(1) The ONLY Joannes Bru-family groom in the fully-read 1715-1730 window (60 controlled bands, 03159 frames 04_0021-0030; the other Joannes, 30 Nov 1725, is Brünnlein x Rosina Brückner — different family, closed). (2) His bride is MARGARETHA — matching the 1749 baptism's mother Margaretha and the Familienbuch index household 'Johannes/Margareth' (E0232). (3) The groom phrase 'p.t. pastoris' (shepherd) places him in the shepherd world at marriage. (4) 'juvenis' (~20s) fits a man fathering children into the 1750s. (5) If true, slots 2640-2641 fill with JOANNIS BREUNER + BARBARA.",
+    "type": "inference — structure, five agreeing strands, no document says 'same man' outright"
+   },
+   {
+    "claim": "Not established",
+    "support": "No document read so far says in words that the 1718 groom IS the Humprechtshausen shepherd; Burg[?]ach may be a different village (Burgpreppach? interior letters unresolved); Breuner/Brünner spelling differs (variant, not proof). The 1751 entry names his parents nowhere.",
+    "type": "record gap"
+   }
+  ],
+  "evidence": "E0233 + media/301 (decisive opus read, controls passed); E0232 (index households); E0187/E0188 (1749/1751 entries).",
+  "resolves_if": "The Humprechtshausen Familienbuch TAFEL behind the E0232 index entries (Tafel 20/21/26... cited under 'Johannes/Margareth') naming the household head's parents — Tafel-to-sheet mapping is the unsolved E0104 problem; OR the shepherd's burial entry in 03159/03160 deaths naming his parents; OR the (1749-51) Maria marriage entry naming his parents.",
+  "note": "The Margaretha marriage fills 2640-2641 (his parents) if this resolves YES. Maria's own parent names (2642-2643) require the post-1749 marriage entry, in 03159's frames from ~04_0031 onward or 03160's marriage section — a SEPARATE target from this window. NOTE: the scheduled run's N031 (04_0025-26, the 1723 pages) found no Brünner marriage on those two frames — consistent with the 1718 candidate standing alone."
+ },
+ {
+  "conflict_id": "C050",
+  "status": "OPEN — SEQUENCE OF HARRY'S MARRIAGES UNMAPPED",
+  "severity": "medium",
+  "subject_ahn": 22,
+  "subject_name": "Harry Stephens (1871-1957) — wives Rebecca, Anna, Margaret: order and overlap",
+  "question": "Rebecca A. (m. 1896; with Harry in the 1900 census; mother of May, Harry N., Frank) disappears from view; the 1930 census gives wife ANNA (23, b. ~1907); the 1957 death certificate's informant is Mrs. MARGARET STEPHENS (wife). Three women, one man, no divorce/death records for any transition yet read.",
+  "positions": [
+   {
+    "claim": "Rebecca then Anna then Margaret",
+    "support": "Ages and census order",
+    "type": "inference"
+   },
+   {
+    "claim": "Anna = Margaret Anna (one woman, two names)",
+    "support": "Anna (23 in 1930) would be ~50 in 1957; 'Mrs. Margaret Stephens (wife)' could be the same woman using a middle/other name — unproven",
+    "type": "inference"
+   }
+  ],
+  "evidence": "E0238 (1900 census), E0239 (1930 census), E0237 + media/305 (1957 certificate informant), E0241 (Esther obit: mother Margaret)",
+  "resolves_if": "The 1910/1920 censuses (household continuity 1900-1930); Rebecca's death record; a marriage record for Harry x Margaret or Harry x Anna.",
+  "note": "Logged to carry the two documented households (1900 Rebecca; 1930 Anna) without silently reconciling them. Esther's obit names her mother Margaret — Esther b. 1932, when Anna was ~25 by the 1930 census age: Anna and Margaret may be the SAME woman (Margaret Anna?) or sequential; not forced."
  }
 ]

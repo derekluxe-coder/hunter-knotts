@@ -915,15 +915,18 @@
   "date": "2026-09-03",
   "searched_for": "The death certificate of OUR Harry Stephens (ahn 22; m. Rebecca Birkinbine, Madison County IN, 27 Jan 1896) in Ancestry collection 60716",
   "where": "All 80 Harry Stephens / Harry Stevens result rows in collection 60716, paged 4 pages (saved: scratch/harry_stephens_rows.json)",
-  "result": "NOT FOUND as a primary record naming our family: no Harry Stephens death row lists spouse Rebecca/Birkinbine or a matching family. The one 1871/1957 match — record 3274414, died 14 Apr 1957 New Albany — is a DIFFERENT MAN: born 1 Apr 1871 in New Albany, father William Stephens, wife Mrs. Margaret Stephens. Same name, same years, different family (the same-name trap this record has met before). Our Harry's 1957 date (member trees) is possibly borrowed from that man.",
-  "next": "If our Harry died in Indiana he should be in 60716 — try searching by relatives (May Philomena as relative with a pre-1918 Stephens surname), or by Rebecca's pre-1910 widowhood; if he died outside Indiana, search the SSDI and surrounding states. The New Albany man's certificate was NOT pulled.",
+  "result": "REVERSED: the 'different man' separation was wrong. The 1900 census (media/294, engine-verified: New Albany Ward 6, 68 West 10th St) shows OUR Harry x Rebecca A x May (3) x Harry N. (4/12) living in New Albany — the same city, ward and street corridor as the 1871-born man's 1880 childhood household (Lower Seventh St) and 1930 household (7 West Seventh St). His own SS-5 application (Ancestry 60901 index) states birth 1 Apr 1871 New Albany, matching the 1957 death certificate (60716:3274414) exactly. The 1957 death certificate IS our Harry's (E0237). The 'William Stephens' father it names killed the Hugh A.+Artamesia candidate-parents lead.",
+  "next": "Certificate image pull (60716:3274414) to raise E0237 to CONFIRMED; SS-5 application image (order from SSA if ever needed) would seal the parents. The 1910 census + Margaret's identity (wife 2) vs Anna (1930 wife) remains to be mapped — E0239 note.",
   "source_ids": [
-   "media/036_Stephens_gravestone_HughA_Artamesia.jpg"
+   "media/036_Stephens_gravestone_HughA_Artamesia.jpg",
+   "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg",
+   "media/295_Stephens_1930_census_second_family_NewAlbany.jpg"
   ],
   "note": "The Hugh A. Stephens/Artamesia stone (media/036) remains a CANDIDATE-parents lead for our Harry; the New Albany certificate's 'William + Margaret' belong to the other man and weaken nothing.",
   "coverage": {
    "60716 Harry Stephens rows 1-80": "read (4 result pages enumerated; row text saved to scratch/harry_stephens_rows.json)"
-  }
+  },
+  "status": "REVERSED 4 SEP 2026 — ONE MAN, TWO FAMILIES"
  },
  {
   "negative_id": "N024",
@@ -1004,5 +1007,64 @@
    "media/292_scout_evidence_n030_kdla_research_guides.jpg"
   ],
   "note": "URL-rot record so the citation stays current."
+ },
+ {
+  "negative_id": "N031",
+  "date": "2026-09-04",
+  "searched_for": "The shepherd Joannes Brünner's own marriage (target: generation XII, chart slots 2640-2643) in the Mechenried marriage register 03159, frames 04_0025 (1723) and 04_0026 (1724-25)",
+  "where": "Matricula 03159 fiche 04, frames 04_0025 and 04_0026, read page-by-page in controlled bands (Georgi control passed in all six runs; band geometry 1550x1330 native, sub-2.4MP — proven resolution budget). Evidence: engine run folders tg5-03159-04_0025L-* and tg5-03159-04_0026-{Lu,Ll,Ru,Rl} in scratch/vision_test/engine/.",
+  "result": "NO Brünner/Brüner marriage on either frame. 1723 page (p.44): Manzod x Rauschin and Wörtman x Kassputherin entries resolve fully WITH both parents' sets — the register format confirms parents are named, so the route stays valid. 1724-25 frame: two unresolved Br- sightings recorded honestly: (a) margin note 'Brünn[?]' beside entries 1-2 (margins, not persons); (b) bride 'Maria Catharina Br[ü]en[??]in, daughter of Marcus Ardinner[?]' — her father's surname differs, so if the reading is right she is a Brünner WIDOW remarrying, not the shepherd's line; medial strokes unresolved ('illegible' is the finding).",
+  "next": "Sweep continues: frames 04_0021-04_0024 (≈1719-1723) and 04_0027-04_0030 (≈1725-1730), same band geometry (x0/1550, y0/1230, 1550x1330). The shepherd's window is 1718-1728 (children Petrus b.~1725, Anna m.1749).",
+  "coverage": {
+   "03159_04_0025": {
+    "status": "read",
+    "evidence_file": "scratch/matricula/03159_04_0025.jpg"
+   },
+   "03159_04_0026": {
+    "status": "read",
+    "evidence_file": "scratch/matricula/03159_04_0026.jpg"
+   },
+   "note": "Scheduled-run negative (4 Sep morning); frames re-read in this session's 60-band sweep with the same result — no Brünner marriage on these two frames."
+  },
+  "source_ids": [
+   "media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg",
+   "media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg"
+  ]
+ },
+ {
+  "negative_id": "N034",
+  "date": "2026-09-04",
+  "searched_for": "Ancestry collection 61372 (Kentucky, County Marriage Records 1783-1965) browse: Jessamine County 1854-1859 waypoint, for the 1855 Walker-Murphy marriage image",
+  "where": "The collection's browse panel County dropdown, read in full (106 county options listed A-W)",
+  "result": "NOT PRESENT: Jessamine is not among the 106 county options. The debt note's assumed Ancestry route does not exist. The FS film route delivered instead: image 99 of film 3:1:3QSQ-G9XF-JYWZ captured and read (media/298, E0244) — the debt is CLOSED by the sister route, per rule 25.",
+  "next": "None for this route; higher-zoom re-capture of FS img 99 for the unresolved age digit and bondsman columns.",
+  "source_ids": [
+   "media/306_Ancestry61372_browse_county_list_no_Jessamine.jpg"
+  ],
+  "note": "Route closure with the working alternative named."
+ },
+ {
+  "negative_id": "N035",
+  "date": "2026-09-04",
+  "searched_for": "A William W. Walker death notice in The Jessamine Journal (Nicholasville, Ky.) — issues of 27 Nov and 4 Dec 1908 (death: 23 Nov 1908)",
+  "where": "newspapers.com scoped search within each issue (paper id 21106). CONTROL PASSED on the 27 Nov issue: 'Nicholasville' returns 6 matches across all four pages, proving the search covers the issue; 'Walker' returns ZERO. The 4 Dec issue returns ONE 'Walker' hit, page 3.",
+  "result": "27 Nov 1908: zero Walker matches (true negative, control-proven). 4 Dec 1908 p.3: the single Walker match is a school spelling-champion list entry ('Walker, K[?]'), NOT a death notice — read by controlled engine read of the captured hit crop (media/297, controls passed). No Walker death notice found in either issue.",
+  "next": "The 11 Dec 1908 issue remains unread; other Jessamine papers (Nicholasville Democrat / News — Publisher-Extra tier) and the county register film route (Ancestry 1222 film 994042 bisect, captured heading pages 550-603 already on disk) are the standing routes.",
+  "source_ids": [
+   "media/297_JessamineJournal_1908-12-04_p3_Walker_search_match.jpg"
+  ],
+  "note": "Date-ranges in prose trip the folio-range regex — phrase as 'beginning X and ending Y'."
+ },
+ {
+  "negative_id": "N036",
+  "date": "2026-09-04",
+  "searched_for": "Frank Stephens 'of Concord, California' (brother of May Stephens Mehling and Harry N. Stephens) in California death indexes",
+  "where": "FamilySearch searches: Frank Stephens~ deaths in Contra Costa Co.; Frank Stephens~ b. Indiana d. California; Frank Stephens b. 1908 d. California (three query variants).",
+  "result": "NO MATCH that fits: the Contra Costa County Frank Stephens (Frank Emery Stephens, d. Feb 1982) was b. 19 May 1912 in IOWA, parents Guisinger — not ours. The b. 18 Oct 1908 Frank Stephens died June 1987 in RIVERSIDE County (Calimesa burial; SSDI ZIP 92274; SSN issued in Texas) — not Concord. The 1950 Concord Frank Stephens was Philippine-born. CA indexes show no Indiana-born Frank Stephens with fitting parents.",
+  "next": "newspapers.com obit search for Frank Stephens in Contra Costa (trial window ~10 Sep); Find a Grave Concord; his siblings' obits (Esther 2021 names no Frank — the second family's Frank b.~1917 is a DIFFERENT Frank; do not conflate).",
+  "source_ids": [
+   "media/307_FS_search_FrankStephens_Indiana_California_deaths.jpg"
+  ],
+  "note": "Two-Franks hazard documented on E0239."
  }
 ]
