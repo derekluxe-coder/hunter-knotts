@@ -1,0 +1,747 @@
+{
+  "note": "RULES INVENTORY — the complete corpus of record/RESUME.md and record/CONFIDENCE_POLICY.md converted to machine-stamped checks, 4 Sep 2026, on Derek's instruction. Compiled from the staged rule-compiler (3 Sep) plus a full pass over both rule files. Every normative rule appears exactly once here; nothing is omitted. Stamps (proof.status): ENFORCED (check exists and FIRED on an injected violation, then passed clean — fixtures under rules/fixtures/), ENFORCED-EXISTING (check verified present in the live pipeline by grep this session; test names the script + check), TYPE-H (only Derek can satisfy it), UNENFORCED (reason stated in proof.test — per RESUME rule 12(b) an unenforced rule must say so and why). Gate: rules_gate.py loads this file, refuses any entry without a proof stamp, re-runs the three fixture-proven checks, and exits non-zero otherwise. It never touches record data beyond reading this file.",
+  "entries": [
+    {
+      "id": "PRE-1",
+      "source": "record/RESUME.md preamble",
+      "verbatim": "Do not reconstruct state from a conversation summary... If a session's memory contradicts record/, the record wins.",
+      "plain_meaning": "Never trust a session's recollection over the files on disk; the record is the only state.",
+      "type": "PROCESS",
+      "becomes": "Nothing — the internal state of a session is not machine-observable. The mitigation is structural: bootstrap.py rebuilds all state from disk, publish.py regenerates the RESUME scorecard block from the record, and .last_scorecard.json makes the last true counts durable.",
+      "failure_mode": "A session acting on memory over record/ is corrected only when the machine-regenerated scorecard contradicts its narrative (this caught the '203 unchanged' deploy-copy failure, 2 Sep 2026).",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "No checker can observe what a session believes. The machine-side defences that exist: publish.py [5] regenerates the RESUME.md scorecard from the record (never typed), and record/.last_scorecard.json pins the previous true counts. The act of preferring memory remains a human-discipline rule."
+      }
+    },
+    {
+      "id": "PRE-2",
+      "source": "record/RESUME.md preamble + rule 1",
+      "verbatim": "run python3 publish.py — it must report READY with no failures before any research begins. If it does not, stop and fix that first.",
+      "plain_meaning": "No research starts until the pipeline reports READY.",
+      "type": "PROCESS",
+      "becomes": "The machine core is enforced: publish.py exits 1 with 'ABORTING BEFORE DEPLOY — N completeness failures' while any gate fails. The sequencing (a session actually opening with it) is not observable.",
+      "failure_mode": "publish.py exit code 1 = not READY.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "The readiness state IS machine-defined (publish.py FAILURES list -> sys.exit(1), section [4] 'ABORTING BEFORE DEPLOY'); what cannot be checked is whether a session ran it first. Residual accepted and stated, per rule 12(b)."
+      }
+    },
+    {
+      "id": "PRE-3",
+      "source": "record/RESUME.md 'The one command'",
+      "verbatim": "Never hand-copy files between trees.",
+      "plain_meaning": "Deploy trees are built by the pipeline's sync step only; a hand-copied file is a reverted edit waiting to happen.",
+      "type": "PROCESS",
+      "becomes": "publish.py [3] syncs record/ into both trees; [4] 'tree parity' then requires every file byte-identical between deploy/main and deploy/share, and the record byte-identity check requires every record/ file to match its deployed copy. A hand-copy either diverges (parity fails) or is overwritten at the next sync.",
+      "failure_mode": "Publish fails: 'tree parity: differs: <file>' / '<file> differs in <site>'.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] 'both deploy trees byte-identical apart from their own front pages' (sha256 walk over deploy/main vs deploy/share) and the record/ byte-identity walk. The 2 Sep 2026 deploy-copy failure (edits written to deploy/main/record/ silently reverted) is exactly the case the sync-overwrite construction closes."
+      }
+    },
+    {
+      "id": "PRE-4",
+      "source": "record/RESUME.md 'The one command'",
+      "verbatim": "Never deploy without --verify-live afterwards.",
+      "plain_meaning": "Every deploy is followed by verification against the live network in the same command.",
+      "type": "PROCESS",
+      "becomes": "publish.py --deploy invokes verify_live() immediately after netlify.py upload, in the same process; a failed live verification exits 1. There is no code path that deploys without verifying.",
+      "failure_mode": "'DEPLOYED BUT LIVE VERIFICATION FAILED — N problems' and exit 1.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py section [8]: verify_live() runs unconditionally after both netlify.py uploads; FAILURES -> sys.exit(1). Enforced by construction — the forbidden state (deploy without verify) is not reachable through the pipeline."
+      }
+    },
+    {
+      "id": "PRE-5",
+      "source": "record/RESUME.md 'Where the work stands' block",
+      "verbatim": "These lines are regenerated at every publish and must never be typed by hand.",
+      "plain_meaning": "The anti-amnesia scorecard in RESUME.md is computed, never narrated.",
+      "type": "DATA",
+      "becomes": "publish.py [5] rewrites the block between <!--SCORECARD-START--> and <!--SCORECARD-END--> from the live counts; missing markers are themselves a failure.",
+      "failure_mode": "'record/RESUME.md is missing its SCORECARD markers' -> publish fails.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [5] 'RESUME.md scorecard block regenerated from the record'; fail branch on missing markers. Born from the 1 Sep 2026 failure where the hand-typed block said 118 people while the record held 138."
+      }
+    },
+    {
+      "id": "PRE-6",
+      "source": "record/RESUME.md closing line",
+      "verbatim": "If a session cannot do these, it should say so plainly rather than proceed.",
+      "plain_meaning": "Inability must be declared, not papered over.",
+      "type": "SPEECH",
+      "becomes": "Nothing — a session's declaration lives in chat, outside every repository the pipeline can read.",
+      "failure_mode": "None machine-detectable.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "A speech act in conversation; no checker sees the session's output stream. The adjacent machine forms that DO exist: hedge words and unenumerated coverage fail integrity.py, and image_pending without capture_attempted fails integrity.py check J — those are the record-side shadows of this rule."
+      }
+    },
+    {
+      "id": "NN-1",
+      "source": "record/RESUME.md non-negotiable 1",
+      "verbatim": "Records outrank narratives. The website's prose is a tertiary source. It has been wrong. Read the image.",
+      "plain_meaning": "A published narrative never proves a fact; only the imaged record does.",
+      "type": "DATA",
+      "becomes": "Facts resting on prose placeholders (prose:*, derek:23andMe-*) are enumerated and printed on every publish rather than silently passing; integrity.py F warns when a quote shares no distinctive word with the document it cites. Blocking prose outright would encode a CONCLUSION (that every narrative is wrong), which CONFIDENCE_POLICY limit 1 forbids — so the rule enforces visibility, not prohibition.",
+      "failure_mode": "Every CONFIRMED-on-prose fact is listed on the publish output with its event id; orphan quotes warn under [F].",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] 'WHICH CONFIRMED FACTS STAND ON PROSE RATHER THAN A DOCUMENT?' — enumerates and prints them each run; integrity.py check F (ORPHAN QUOTE) warns. Surfaced, deliberately not hard-failed: the grandfathered narratives are honest, and a ban would encode a conclusion about them."
+      }
+    },
+    {
+      "id": "NN-2",
+      "source": "record/RESUME.md non-negotiable 2",
+      "verbatim": "Same name is not same person. Every identity link needs a document naming the relationship for that person.",
+      "plain_meaning": "An identity claim is only as good as a document that names THIS person in THAT relationship.",
+      "type": "DATA",
+      "becomes": "integrity.py check C: a CONFIRMED parentage/identity/marriage whose quote+basis never contains the person's name is a hard error.",
+      "failure_mode": "'[C] <event>: CONFIRMED parentage for X but the quote never names them' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py section 'C. UNNAMED IDENTITY' (hard error on CONFIRMED, warning below that). Written after the two-Werb-Valentin failure (father and son taken for one man's two marriages)."
+      }
+    },
+    {
+      "id": "NN-3",
+      "source": "record/RESUME.md non-negotiable 3",
+      "verbatim": "A citation without an image is incomplete work. Capture the page, save it to media/, register it in sources.json, in the same session.",
+      "plain_meaning": "Every citation must point at a captured image, or carry the recorded debt of why not.",
+      "type": "DATA",
+      "becomes": "integrity.py check J: citing a source with no on_server image is a hard error; image_pending is legal ONLY with capture_attempted (>=40 chars naming routes tried and exact errors); a negative search with no image of what was examined is a hard error.",
+      "failure_mode": "'[J] <event>: cites <sid>, which has no image on the server' / '... image_pending WITHOUT a record of capture having been attempted' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py section 'J. CITATION POINTS AT THE WRONG DOCUMENT' — the image-on-server, image_pending-with-proof, and negative-search-image branches. Born 31 Aug 2026 when two claims cited real but wrong images ('What good are the rules if they can be broken?')."
+      }
+    },
+    {
+      "id": "NN-4",
+      "source": "record/RESUME.md non-negotiable 4 + rule 5 + rule 10(a)",
+      "verbatim": "Illegible is a finding... Do not supply a plausible value. A plausible value is a lie with good manners.",
+      "plain_meaning": "A reading is either crop-backed text or 'illegible' with a reason. No third thing.",
+      "type": "DATA",
+      "becomes": "NEW (4 Sep 2026): rules/checks/check_reading_form.py — every reading entry, in either envelope, must carry crop+text or status=illegible+reason. EXISTING: integrity.py check H (an event whose note admits an unresolved DATE may not be CONFIRMED to the day) and the MAGNIFY check (handwritten sources must record magnification).",
+      "failure_mode": "rules_gate/publish refuses the reading; integrity H/MAGNIFY refuse the event.",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "rules/fixtures/readings_fixture.json: RD-007 (text, no crop, no illegible marker) and RD-102 (crop.py envelope, text_read without box_fractional) both rejected with exit 1; readings_clean.json (5/5 legal, both envelopes) passes exit 0; the 25 live record/readings.json entries all pass. Re-run by rules_gate.py on every invocation."
+      }
+    },
+    {
+      "id": "NN-5",
+      "source": "record/RESUME.md non-negotiable 5",
+      "verbatim": "Log negative searches. A dead end written down is worth more than a dead end forgotten.",
+      "plain_meaning": "Negative results are recorded in negatives.json with what was examined.",
+      "type": "DATA",
+      "becomes": "The FORM is enforced: integrity.py check J requires every logged negative to have an id and an image of what was examined (legacy no-id entries warn). The DISCIPLINE (a dead end actually gets logged) is not machine-detectable — an unlogged dead end leaves no artifact to check.",
+      "failure_mode": "'[J] negative <id>: records a search with NO image of what was examined' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py check J negative-search branch + publish.py [3c]/[5] counting negatives in the scorecard. Stated residual: the act of NOT logging a dead end is invisible to any checker; the negative-search form that IS logged is gated."
+      }
+    },
+    {
+      "id": "NN-6",
+      "source": "record/RESUME.md non-negotiable 6 + CONFIDENCE_POLICY chart rules",
+      "verbatim": "PROBABLE attributes publish; PROBABLE links do not extend the chart.",
+      "plain_meaning": "A probable birth year may show on a card; a probable parent may not open a new branch.",
+      "type": "DATA",
+      "becomes": "generate.py builds cards only for ahn-bearing persons and maps PROBABLE evidence to tier 'p' (flagged, grade shown); publish.py's scorecard explicitly computes and prints when the deepest recorded slot is kept OFF the chart 'per the confidence policy'; tier codes are validated (see CP-1). A probable link can never display as an accepted branch because it never receives an ahn slot.",
+      "failure_mode": "A slot kept off the chart is disclosed on every publish ('deepest recorded slot is ahn N — candidate, kept off the chart'); an invalid tier code fails the publish (CP-1).",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "generate.py tier() (PROBABLE->'p', CONFIRMED->'c', chart = persons with ahn) + publish.py [5] _depth disclosure line. Honest limit: whether an ahn slot is assigned is a data decision; the machine surfaces any divergence between recorded slots and the chart rather than silently allowing either state."
+      }
+    },
+    {
+      "id": "R1",
+      "source": "record/RESUME.md rule 1",
+      "verbatim": "Open with bootstrap.py then publish.py. If publish does not report READY, say so in the first reply.",
+      "plain_meaning": "The first act of every session is the machine rebuild, and its verdict is the first sentence.",
+      "type": "SPEECH",
+      "becomes": "Nothing for the sequencing (see PRE-2); the READY verdict itself is machine-defined by publish.py's exit code.",
+      "failure_mode": "None for the speech act.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "Machine core covered by PRE-2 (publish.py FAILURES -> exit 1). Whether a session opens with it and reports it first is conversational conduct no checker observes."
+      }
+    },
+    {
+      "id": "R2",
+      "source": "record/RESUME.md rule 2",
+      "verbatim": "End every round with publish.py --deploy then --verify-live. Never report success on a round that has not been verified against the live pages.",
+      "plain_meaning": "A round is not done until the live sites have been verified.",
+      "type": "PROCESS",
+      "becomes": "--deploy runs verify_live() in the same invocation (see PRE-4); additionally publish.py --verify-live re-runs the whole matrix standalone. The only unverifiable residue is a session declaring success without running the command at all.",
+      "failure_mode": "Deploy with a live discrepancy exits 1.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [8] + verify_live() (front pages, database.html gallery count, record-file hashes, newest documents fetched from the network). The 30 Aug 2026 class of failure — true in the trees, wrong on the live sites — is what this closes."
+      }
+    },
+    {
+      "id": "R3",
+      "source": "record/RESUME.md rule 3",
+      "verbatim": "Report the scorecard, unprompted: events before -> after, documents before -> after, people before -> after...",
+      "plain_meaning": "Derek never has to ask for the numbers.",
+      "type": "SPEECH",
+      "becomes": "The numbers are machine-printed on every publish ([5] SCORECARD, with deltas against record/.last_scorecard.json). The reporting of them in chat is the session's act.",
+      "failure_mode": "None for the speech act; the machine prints them regardless.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "publish.py [5] prints people/events/documents/conflicts/negatives with before->after deltas every run — the machine half exists. No checker observes whether a session relays them. Residual stated."
+      }
+    },
+    {
+      "id": "R4",
+      "source": "record/RESUME.md rule 4",
+      "verbatim": "Name your own errors in the turn they happen, before describing what went well.",
+      "plain_meaning": "Self-report errors first, unprompted.",
+      "type": "SPEECH",
+      "becomes": "Nothing — the turn's wording is not machine-visible. The machine shadow is the tool-change ledger (R8) and the withdrawn-claim discipline in the record.",
+      "failure_mode": "None machine-detectable.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "A speech act in chat. Partial machine mitigation: publish.py [0] reports tool changes whether the session mentions them or not, and integrity.py H blocks an ambiguous reading being published as settled — but the naming of errors in the reply itself cannot be checked."
+      }
+    },
+    {
+      "id": "R5",
+      "source": "record/RESUME.md rule 5",
+      "verbatim": "Withdraw rather than guess. If a digit will not resolve, record the gap. 'Illegible' is a finding.",
+      "plain_meaning": "Unresolvable evidence is recorded as a gap, never filled with a plausible value.",
+      "type": "DATA",
+      "becomes": "Same law as NN-4/R10a, enforced at two layers: readings (rules/checks/check_reading_form.py, NEW) and events (integrity.py check H + MAGNIFY, EXISTING).",
+      "failure_mode": "Publish refuses at either layer.",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "Fixture run of rules/checks/check_reading_form.py (RD-007/RD-102 rejected, exit 1; clean passes exit 0) — see NN-4. Event layer: integrity.py check H, tested in production by the E0028 hour/date scoping fix."
+      }
+    },
+    {
+      "id": "R6",
+      "source": "record/RESUME.md rule 6",
+      "verbatim": "Never say 'hold me to this.' Turn it into a check in integrity.py or publish.py instead, in the same session.",
+      "plain_meaning": "A promise is not enforcement; every promise becomes a gate.",
+      "type": "PROCESS",
+      "becomes": "rules_gate.py: the rule inventory itself is the check — every entry in record/rules.json must carry a proof.status stamp, and the gate exits non-zero naming any entry that lacks one. A rule that is only a promise now has no place to hide.",
+      "failure_mode": "'rules_gate FAILED: entry <id> has no proof.status stamp' -> publish aborts (once wired, see rules/HOOK_INSTRUCTIONS.md).",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "Demonstrated 4 Sep 2026: a copy of rules.json with one entry's proof.status removed makes rules_gate.py exit 1 naming that entry; the intact file passes with all three fixture checks green."
+      }
+    },
+    {
+      "id": "R7",
+      "source": "record/RESUME.md rule 7",
+      "verbatim": "Credit prior art. Before reporting something as new, grep the snapshot.",
+      "plain_meaning": "Check the existing record before claiming discovery.",
+      "type": "SPEECH",
+      "becomes": "Nothing directly — a novelty claim is conversational. The record-side support that exists: record/verification_ledger.json (built by tools/build_ledger.py) makes prior verification machine-visible, and the full record ships to both sites for grepping.",
+      "failure_mode": "None machine-detectable.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "The claim of novelty is made in chat and cannot be compared against a session's (unrecorded) search behaviour. Mitigation: the verification ledger and the byte-published record make prior art always greppable; what cannot be checked is whether the grep happened."
+      }
+    },
+    {
+      "id": "R8",
+      "source": "record/RESUME.md rule 8",
+      "verbatim": "REPORT EVERY CHANGE, INCLUDING CHANGES TO THE TOOLS... THE SESSION DOES NOT GET TO CHOOSE WHAT IS WORTH MENTIONING.",
+      "plain_meaning": "Every tool edit is surfaced to Derek in the turn it is made — no silent maintenance.",
+      "type": "PROCESS",
+      "becomes": "publish.py [0] TOOL CHANGES ledger: sha256 hashes of every listed tool are kept in record/.tool_hashes.json and any change is PRINTED on every run, whether or not the session mentions it. The machine reports it; the session cannot suppress it.",
+      "failure_mode": "'[0] TOOL CHANGES SINCE LAST RUN: CHANGED <file> — these MUST be reported to Derek in this round'.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [0] tool-change ledger over record/.tool_hashes.json. STATED GAP: the _tools list does not yet include crop.py, sweep.py, arith.py, look.py, tworead.py, htr.py, glyph.py, ocrcheck.py, rules_gate.py — edits to those print nothing. rules/HOOK_INSTRUCTIONS.md adds rules_gate.py to the list; the rest is flagged to Derek as residual debt."
+      }
+    },
+    {
+      "id": "R9",
+      "source": "record/RESUME.md rule 9",
+      "verbatim": "Length is not the same as completeness. If a report is too long, shorten the sentences. Never shorten the list.",
+      "plain_meaning": "Wording may be brief; the enumerated content may not be dropped.",
+      "type": "SPEECH",
+      "becomes": "The 3 Sep compiler proposal (a machine-assembled change list generated from the record's own diff) was never built, and by rule 20's own logic a check that is not present is not a check that passed. Reports remain typed by the session in chat, outside the repository.",
+      "failure_mode": "None machine-detectable.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "The report text lives in conversation, which no checker reads; the generator that would have made the list machine-assembled was BUILT-UNTESTED on 3 Sep and is honestly recorded here as not existing. Partial mitigation: publish.py [0] and [5] machine-print tool changes and scorecard deltas, which the session can copy but not shorten invisibly against the pipeline's own output."
+      }
+    },
+    {
+      "id": "R10a",
+      "source": "record/RESUME.md rule 10 clause (a)",
+      "verbatim": "Never guess a FACT. If a digit or a letter will not resolve, the finding is 'illegible' and it is recorded as such.",
+      "plain_meaning": "Facts come from resolved evidence only; the machine-reading version also forbids unproven skips.",
+      "type": "DATA",
+      "becomes": "Reading layer: rules/checks/check_reading_form.py (NEW — either envelope, crop+text or illegible+reason). Event layer: integrity.py H + MAGNIFY. Machine-reading layer: no_guess_audit.py — the only permitted pre-read skip of an archive image is a dimension proof (height < 400 px).",
+      "failure_mode": "Publish refuses at every layer.",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "rules/fixtures/readings_fixture.json fired 4 Sep 2026 (RD-007, RD-102 rejected; clean passes; live readings.json 25/25 pass). Skips: no_guess_audit.py main() 'skip WITHOUT dimension proof' branch, wired into publish.py [3b] since 2 Sep 2026."
+      }
+    },
+    {
+      "id": "R10b",
+      "source": "record/RESUME.md rule 10 clause (b)",
+      "verbatim": "Never guess WHERE TO LOOK when a determinate route exists... If the only available route is a hypothesis, SAY SO... and say what would confirm or kill it.",
+      "plain_meaning": "State the record and why it can answer the question before opening anything; hypotheses must be labelled with their confirm/kill conditions.",
+      "type": "PROCESS",
+      "becomes": "rules/checks/check_route.py: a job is claimable only with route.record_id + route.why_determinate; a hypothesis route must add confirm_if and kill_if.",
+      "failure_mode": "The queue refuses the claim: 'REFUSED <job> (no route object) — job bounces to queue, nothing opened'.",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "rules/fixtures/jobs_fixture.json: J-002 (route: null) refused, exit 1; jobs_clean.json all claimable, exit 0. Re-run by rules_gate.py on every invocation."
+      }
+    },
+    {
+      "id": "R-YAHOO",
+      "source": "Project-born rule, 3 Sep 2026 (the Yahoo failure); not yet in RESUME.md",
+      "verbatim": "No statement about an external account, service, or resource may be told to Derek as fact without saved proof. Inference is permitted only under the NOT SURE label at the moment it is written.",
+      "plain_meaning": "Claims about the world outside the record carry receipts or an explicit NOT SURE.",
+      "type": "SPEECH",
+      "becomes": "record/claims.jsonl (to be adopted): every claim {claim, label: CHECKED|NOT_SURE, evidence: path}; rules/checks/check_claims.py refuses any CHECKED claim whose evidence file does not exist on disk.",
+      "failure_mode": "'WRONG <id> labeled CHECKED but evidence does not exist' -> the claim cannot be filed as CHECKED; correction owed to Derek.",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "rules/fixtures/claims_fixture.jsonl: C-002 (the actual Yahoo claim, CHECKED, evidence file absent) fails, exit 1; C-001/C-003 pass with evidence on disk (rules/fixtures/evidence/); claims_clean.jsonl passes exit 0. Re-run by rules_gate.py. NOTE: record/claims.jsonl does not exist yet in the live record — the check is proven, the ledger's adoption is flagged to Derek."
+      }
+    },
+    {
+      "id": "R11",
+      "source": "record/RESUME.md rule 11",
+      "verbatim": "TAKE BOTH ROUTES... Not the faster one instead of the slower one — both, and say what each gave.",
+      "plain_meaning": "Two independent routes to a fact are both worked; a single-source fact is debt, and disagreement is a conflict, never a preference.",
+      "type": "DATA",
+      "becomes": "integrity.py check D: a NEW single-source CONFIRMED fact is a hard error (corroborate, justify via single_source_reason, or grade PROBABLE); the inherited debt is grandfathered once, counted and printed every run. publish.py verification gate: a new CONFIRMED single-source event must carry a reading_id into record/readings.json. Disagreement: integrity.py check E forces an id + resolves_if.",
+      "failure_mode": "'[D] <event>: CONFIRMED on ONE source with no corroboration...' -> publish aborts; the UNCORROBORATED count prints on every publish with the rule-11 reminder.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py 'D. UNCORROBORATED' (GRANDFATHER_CUTOFF E0071 split: older = counted warning, newer = hard error) + publish.py verification-gate block ('verification: no unbacked new CONFIRMED single-source events'). The count that should fall is printed on every publish."
+      }
+    },
+    {
+      "id": "R12",
+      "source": "record/RESUME.md rule 12",
+      "verbatim": "A RULE THAT IS ONLY PROSE IS NOT A RULE... it must have one of two forms: a CHECK... or an explicit note saying it is unenforced and why.",
+      "plain_meaning": "Every rule in the corpus is either machine-stamped or explicitly reasoned as unenforced. This file is that stamp.",
+      "type": "PROCESS",
+      "becomes": "record/rules.json (this inventory) + rules_gate.py: no entry may lack proof.status; UNENFORCED/TYPE-H entries must state why; the three new checks must fire on their fixtures every run.",
+      "failure_mode": "rules_gate exits non-zero naming the unstamped entry; once wired into publish.py [3b] (rules/HOOK_INSTRUCTIONS.md), nothing publishes.",
+      "proof": {
+        "status": "ENFORCED",
+        "test": "Full-corpus compile completed 4 Sep 2026 (this file); rules_gate.py passing run + deliberate-unstamp failure run on a copy are the proof artifacts. The live-pipeline portion of the rule was already enforced by the gates listed in RESUME rule 12's own inventory, each verified by grep this session."
+      }
+    },
+    {
+      "id": "R13",
+      "source": "record/RESUME.md rule 13",
+      "verbatim": "USE DEREK'S BROWSER FIRST... a source is marked image_pending: true with a full citation and an exact transcription. It counts as DEBT, prints on every publish, and never blocks the work.",
+      "plain_meaning": "The image that cannot be copied becomes recorded, visible debt — never a silent gap and never an excuse to skip capture that was possible.",
+      "type": "DATA",
+      "becomes": "integrity.py check J image_pending branch: pending is legal ONLY with capture_attempted (>= 40 chars naming routes tried and exact errors); publish.py [4] prints every pending source id each run and the scorecard counts them.",
+      "failure_mode": "'[J] ... marked image_pending WITHOUT a record of capture having been attempted' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py check J image_pending branch (added after the flag was abused eleven times to skip capturable images) + publish.py [4] 'image_pending' enumeration and scorecard line. The routing advice (browser vs curl) is a heuristic subsumed by R10b's stated-route requirement and is not separately checkable."
+      }
+    },
+    {
+      "id": "R14",
+      "source": "record/RESUME.md rule 14",
+      "verbatim": "DO NOT SPEND DEREK'S SESSION ON THE TOOLING... If a script breaks mid-research, note it, work around it, and tell him.",
+      "plain_meaning": "Sessions research; they do not rebuild the pipeline.",
+      "type": "PROCESS",
+      "becomes": "Nothing — no machine record of how a session allocates time exists, and none should (instrumenting it would be more tooling).",
+      "failure_mode": "None machine-detectable.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "Time allocation inside a session is not captured anywhere machine-readable; building a checker for it would violate the rule it enforces. Derek's judgement is the only instrument — stated plainly per rule 12(b)."
+      }
+    },
+    {
+      "id": "R15a",
+      "source": "record/RESUME.md rule 15 clause (a)",
+      "verbatim": "after every publish, OPEN THE LIVE SITE IN THE BROWSER AND LOOK AT IT. Not fetch it — look at it.",
+      "plain_meaning": "The machine matrix fetches; a human (or vision) must actually LOOK.",
+      "type": "PROCESS",
+      "becomes": "Machine half: publish.py --verify-live re-runs the whole completeness matrix against the network (cards, gallery counts, record hashes, document bytes). The checks Derek's looking inspired (board width, jump bar, card contradictions, tier codes, renderable markup) are permanent gates. The LOOK itself is the human half — see R15a-look.",
+      "failure_mode": "Live matrix failure exits 1; the look-derived gates fail the publish before that.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py verify_live() + the look-derived gates in [4] (GENERATION CEILING: columns/board width/jump bar; renderable markup; tier validity; card-contradiction checks)."
+      }
+    },
+    {
+      "id": "R15a-look",
+      "source": "record/RESUME.md rule 15 clause (a), human half",
+      "verbatim": "those checks exist because Derek looked first.",
+      "plain_meaning": "Final visual inspection of the rendered page is a human act; every gate in this file began as somebody's eyeball.",
+      "type": "HUMAN",
+      "becomes": "Nothing — seeing the page is Derek's (or a delegated vision reader's, under rule 26) act. The machine can fetch and parse; it cannot look the way a person who knows the family looks.",
+      "failure_mode": "None — this is the stated residue, kept visible rather than hidden behind the fetch matrix.",
+      "proof": {
+        "status": "TYPE-H",
+        "test": "Only Derek can do this. The machine's obligation is to make looking cheap (verify-live, jump bar, read_log published to both sites) and to convert everything his looking catches into a gate the same session (rule 6) — which is the pattern every [4] check followed."
+      }
+    },
+    {
+      "id": "R15b",
+      "source": "record/RESUME.md rule 15 clause (b) + rule 17 sentences",
+      "verbatim": "'I could not find it' and 'it is not there' are DIFFERENT SENTENCES. Never write the second while the first is true. Name the pages actually opened, never 'essentially'.",
+      "plain_meaning": "Coverage claims are enumerated from artifacts, never rounded off in prose.",
+      "type": "DATA",
+      "becomes": "integrity.py COVERAGE: a range claim without a coverage object is a hard error; hedge words (essentially, virtually, mostly, nearly all, ...) are hard errors; every READ unit needs an evidence file that exists; the declared range must be fully enumerated.",
+      "failure_mode": "'[COVERAGE] <id>: uses the hedge word essentially...' / '...describes a RANGE ... but carries no coverage enumeration' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py COVERAGE block (1)-(4) with the HEDGE regex — born from 'essentially all of 1747-1752' (six folios of eight; generation XI was on a skipped folio)."
+      }
+    },
+    {
+      "id": "R15c",
+      "source": "record/RESUME.md rule 15 clause (c)",
+      "verbatim": "before a premise carries any weight, check it... publish.py fails on unverified claims about human action.",
+      "plain_meaning": "An invented reason in the code is as dangerous as an invented fact in the record.",
+      "type": "DATA",
+      "becomes": "publish.py [4] scans every .py file for comments asserting human action (human judgement, Derek set, Derek chose, ...) and fails the publish on any not marked as corrected.",
+      "failure_mode": "'N unverified claims about human action in the source: <file>:<line>' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] 'NO UNVERIFIED CLAIM ABOUT WHO DID WHAT MAY SIT IN THE SOURCE' regex scanner. Born from the 'human judgements' comment that protected the tiers on a false premise (Derek has never edited a card)."
+      }
+    },
+    {
+      "id": "R16",
+      "source": "record/RESUME.md rule 16",
+      "verbatim": "SELF-REFERENTIAL FILES CANNOT BE SYNC-CHECKED... They are excluded by construction and the exclusion is recorded.",
+      "plain_meaning": "Files written after the hash (deploy_manifest.json, .last_scorecard.json, VALIDATION.txt) are excluded from identity checks on principle, not by bug.",
+      "type": "PROCESS",
+      "becomes": "publish.py's record byte-identity walk skips dotfiles, deploy_manifest.json and VALIDATION.txt by name; the manifest itself records the exclusion; the manifest is rebuilt and re-copied into both trees AFTER the sync so its deployed copy is never stale.",
+      "failure_mode": "A newly self-referential file that is not on the skip list shows up as a perpetual 'differs' failure — which is the correct alarm.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] record walk skip-list + the post-sync 'deploy manifest rebuilt and copied into both trees' block. The bug was patched three times before the principle was found; the principle is now in code."
+      }
+    },
+    {
+      "id": "R17",
+      "source": "record/RESUME.md rule 17",
+      "verbatim": "before any sentence that gives Derek a job or says something is impossible, name the routes tried and their exact errors.",
+      "plain_meaning": "'You will have to do this' and 'I have not tried' are different sentences, and the machine demands the difference be recorded where it can.",
+      "type": "SPEECH",
+      "becomes": "The record-side instance IS gated: integrity.py check J requires image_pending sources to carry capture_attempted naming the routes tried and their exact errors ('I have not tried' is not a passing state). The general sentence in chat is not checkable.",
+      "failure_mode": "Machine half: '[J] ... WITHOUT a record of capture having been attempted'. Speech half: none.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "Honest split: the enforceable instance (image capture) is ENFORCED-EXISTING under integrity.py check J; the conversational form ('this cannot be fixed', 'you will have to') lives in chat where no checker reads. The NARA W.8184 lesson is institutional, not mechanical. Residual stated per rule 12(b)."
+      }
+    },
+    {
+      "id": "R18",
+      "source": "record/RESUME.md rule 18",
+      "verbatim": "GO TO THE SOURCE MOST LIKELY TO BEAR FRUIT, AND GO TO IT FIRST... The question is never which one is convenient — it is which one HOLDS THE ANSWER.",
+      "plain_meaning": "Route choice follows where the answer lives (the record-creating body's own archive), not convenience.",
+      "type": "PROCESS",
+      "becomes": "The FORM is gated by R10b (a route must be stated with why_determinate before anything is opened). The QUALITY of the justification — whether the chosen record really holds the answer — is a human judgement about the world; any string passes the form check.",
+      "failure_mode": "Form failure via check_route.py; quality failure only in review.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "check_route.py enforces that a route and its determinateness argument EXIST (see R10b); no machine can grade whether the argument is right without encoding conclusions about archives it cannot inspect. The worked example (NARA over Fold3) is judgement, stated as such."
+      }
+    },
+    {
+      "id": "R19",
+      "source": "record/RESUME.md rule 19",
+      "verbatim": "COVERAGE IS ENUMERATED, NEVER NARRATED... every unit marked READ must name an evidence_file THAT EXISTS ON DISK. The result sentence is computed from that object.",
+      "plain_meaning": "Coverage claims are ledger objects, computed into sentences, never typed.",
+      "type": "DATA",
+      "becomes": "integrity.py COVERAGE block in full: enumeration required for any range claim, statuses limited to read/not_read/not_applicable, evidence_file must exist on disk, declared range fully accounted for. (The hand-typed-ledger hole is R21.)",
+      "failure_mode": "'[COVERAGE] <id>: declares the range 6-8 but 2 units are not enumerated at all' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py COVERAGE checks (1)-(4). Designed so Claude cannot claim to have read a page whose image was never fetched, 'whether or not Claude's self-report is trustworthy'."
+      }
+    },
+    {
+      "id": "R20",
+      "source": "record/RESUME.md rule 20",
+      "verbatim": "A CHECK THAT CRASHES IS NOT A CHECK THAT PASSED.",
+      "plain_meaning": "A crashed gate must be distinguishable from a green one.",
+      "type": "PROCESS",
+      "becomes": "publish.py detects 'Traceback' in integrity.py output and says so explicitly; sweep.py crash detection likewise; every helper script (sweep, arith, ocrcheck, look, crop, tworead, htr, glyph) is verified PRESENT before being trusted — a missing script is a failure, not a finding.",
+      "failure_mode": "'integrity.py CRASHED — a check that dies is not a check that passed' / '<helper> IS MISSING from this workspace' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [3b] Traceback branch + [4] helper-presence loop and sweep crash branch. Born from the coverage gate crashing on an undefined variable and arith.py's absence being announced as a finding."
+      }
+    },
+    {
+      "id": "R21",
+      "source": "record/RESUME.md rule 21",
+      "verbatim": "the ledger is no longer written by Claude. look.py logs every image put on screen... A unit may be marked READ only if there is a line in that log for it.",
+      "plain_meaning": "Downloading is not reading; only the append-only log's own line makes a unit READ.",
+      "type": "DATA",
+      "becomes": "look.py note() appends {file, hash, bytes, unit, under_native, timestamp} to record/read_log.jsonl; integrity.py COVERAGE marks a unit READ only if look.py opened_units() contains it; the log ships to both sites. under_native must be explicitly False — unknown resolution does not pass as known.",
+      "failure_mode": "'[COVERAGE] <id>: unit <u> is marked READ but never passed through look.py — there is no line in read_log.jsonl for it. Downloading a page is not reading it.' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "look.py opened_units() (requires under_native is False) consumed by integrity.py COVERAGE; read_log.jsonl synced to both trees by publish.py [3] (.jsonl filter). STATED LIMIT (from the rule itself): the log proves a page was OPENED, not understood — two page-scale Brünner/Brückner misreadings prove it."
+      }
+    },
+    {
+      "id": "R22",
+      "source": "record/RESUME.md rule 22",
+      "verbatim": "A READING CARRIES THE COORDINATES OF ITS OWN EVIDENCE... Anyone runs python3 crop.py --check <reading_id> and the exact pixels are rebuilt.",
+      "plain_meaning": "Every load-bearing or disputed reading stores the image, crop box, scale and claimed text, and still regenerates.",
+      "type": "DATA",
+      "becomes": "crop.py record()/regenerate() write and rebuild readings from record/readings.json; publish.py verifies every stored reading's image sha256 is unchanged (a reading whose crop no longer regenerates fails the publish); the verification gate requires a reading_id for new CONFIRMED single-source events; NEW (4 Sep) rules/checks/check_reading_form.py enforces the FORM in either envelope.",
+      "failure_mode": "'N readings can no longer be regenerated: <id>: image changed since the reading was made' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] readings sha256 gate + crop.py regenerate() + publish.py verification gate. Fixture for the new form check: readings_fixture.json (both envelopes) fired and clean-passed 4 Sep 2026.",
+        "envelope_note": "READINGS-ENVELOPE MISMATCH (recorded, not resolved, 4 Sep 2026): the rule-compiler fixture used {id, target, crop:{image,box}, text} while crop.py consumes {reading_id, image, image_sha256, box_fractional, scale, text_read}. crop.py's envelope was NOT weakened. check_reading_form.py was adapted to accept EITHER envelope under the same law (crop-backed text, or status='illegible'+reason); violations in both envelopes are fixture-proven (RD-007 compiler-form, RD-102 crop.py-form)."
+      }
+    },
+    {
+      "id": "R23",
+      "source": "record/RESUME.md rule 23",
+      "verbatim": "STILL NOT COVERED: a reading from a document that states its fact ONLY ONCE... THAT IS THE HONEST LIMIT AND IT IS NOT AN EXCUSE FOR ANY OF THE ABOVE.",
+      "plain_meaning": "Single-number facts cannot be arithmetically cross-checked; the count of such facts is reported every publish, never hidden.",
+      "type": "DATA",
+      "becomes": "arith.py checks every date/age pair a document states twice ('WHEN A DIGIT IS MISREAD THE ARITHMETIC BREAKS') and prints both totals: VERIFIED BY ARITHMETIC (n) and NO SECOND NUMBER TO CHECK AGAINST (n); publish.py relays both numbers on every run. For the uncovered facts the defences are magnification, re-reading and the crop record (R21/R22).",
+      "failure_mode": "'arith.py found a reading that contradicts the arithmetic in its own document' -> publish aborts; the uncheckable count is printed every time.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "arith.py (proven against the real error: '1839' beside an age of 100 in 1929 yields 'born 1829, but the record says 1839') + publish.py [arith] reporting both counts. Won by Derek refusing 'impossible', 1 Sep 2026."
+      }
+    },
+    {
+      "id": "R24",
+      "source": "record/RESUME.md rule 24",
+      "verbatim": "before any tool's output is used as evidence, that tool must answer a question whose answer is already known, in the same run.",
+      "plain_meaning": "A reading tool proves itself on a control FIRST, or returns nothing.",
+      "type": "PROCESS",
+      "becomes": "htr.py read() runs control() through the identical path first and returns no reading at all if the control fails; tools/reading_engine.py checks every reader's controls first and VOIDs the run on control failure. Applied to this project's own gates: rules_gate.py re-runs all three fixtures (fire + clean) on every invocation — the gate proves itself in the same run.",
+      "failure_mode": "htr.py: {control_passed: false, readings: null, reason: setup is broken}; reading engine: 'VOID (control failure)'; rules_gate: non-zero exit.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "htr.py read()/control() (tested both ways 1 Sep 2026: control pass -> labeled reading; forced fail -> refusal) + tools/reading_engine.py controls-first/void logic. rules_gate.py's fixture re-runs extend the same principle to the rule corpus itself."
+      }
+    },
+    {
+      "id": "R25",
+      "source": "record/RESUME.md rule 25",
+      "verbatim": "the only permitted pre-read skip of any archive image is a DIMENSION PROOF... every skip logged with measurements... coverage ENUMERATED... record edits go ONLY to record/ at the workspace root.",
+      "plain_meaning": "Never guess — now a check: proven skips, append-only logs, enumerated coverage, canonical record location.",
+      "type": "DATA",
+      "becomes": "no_guess_audit.py (wired into publish.py [3b], failures block deploy): (a) skip without height<400 dimension proof fails; (b) skip/read logs must be parseable append-only JSONL; (c) coverage ledger must enumerate every mapped frame of all five volumes; (d) deploy trees are write-targets of the sync only — publish.py [3] copies record/ over them and the byte-identity gate verifies, so a deploy-tree edit is reverted by construction.",
+      "failure_mode": "'no-guess audit FAILED — a skip without proof is a guess; nothing publishes' / tree parity + record byte-identity failures.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "no_guess_audit.py main() (skip/ledger/log branches) wired at publish.py [3b]; (d) via publish.py [3] sync + [4] byte-identity. Born 2 Sep 2026 from the 'cover pages' film-strip guess that happened to be right and was still a violation."
+      }
+    },
+    {
+      "id": "R26a",
+      "source": "record/RESUME.md rule 26 clause (a)",
+      "verbatim": "BLIND: the reader receives ONLY the image — a clean-folder crop or a bare IIIF URL — never a folder that also holds prior readings, answer keys, or session notes.",
+      "plain_meaning": "A second reader's folder must not contain anything that could hint the expected reading.",
+      "type": "PROCESS",
+      "becomes": "tools/reading_engine.py build_blind_folder(): crops written under randomized names (c1/c2/... shuffled), the key.json is written then immediately renamed OUT of the reader folder to the parent, and the target is t1.jpg — the folder holds images only.",
+      "failure_mode": "A reader run built outside build_blind_folder gets no key handling and no controls; the engine's own runs carry the construction. (See note.)",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "tools/reading_engine.py build_blind_folder() (os.rename of key.json to <run>_key.json in the PARENT dir; shuffled control order; names never encode answers). STATED RESIDUAL (flagged by the 3 Sep compiler as 'verify at handoff; add if missing'): there is NO standalone folder-purity AUDIT that scans an arbitrary reader folder for stray answer keys — blindness is enforced by the builder, not by an inspector. The 1703 HANDOFF.md answer-key incident is exactly this residual; Derek should decide whether the audit check is worth building."
+      }
+    },
+    {
+      "id": "R26b",
+      "source": "record/RESUME.md rule 26 clause (b)",
+      "verbatim": "CONTROLLED: rule 24 applies unchanged — a known-answer image read through the identical path in the same run, or there is no reading at all.",
+      "plain_meaning": "Second readers face controls first, same as any tool.",
+      "type": "PROCESS",
+      "becomes": "tools/reading_engine.py: every run reads the control crops BEFORE the target, compares them to the expected readings, and VOIDs the whole run on any control failure (status VOID, controls_ok=false, reason 'control failure').",
+      "failure_mode": "'VOID (control failure): <target> [controls: ...]' — no vote is cast.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "tools/reading_engine.py controls-first parsing + _agrees() comparison + void branch, with per-reader control pass rates accumulated in scratch/vision_test/engine/reliability.json."
+      }
+    },
+    {
+      "id": "R26c",
+      "source": "record/RESUME.md rule 26 clause (c)",
+      "verbatim": "TIERED, ONE VOTE: decisive single words are asked ONCE... A re-ask requires NEW EVIDENCE — a sharper crop, same-page exemplars — never mere disappointment with the first answer.",
+      "plain_meaning": "One vote per reader per target; re-asks need new evidence, not dissatisfaction.",
+      "type": "PROCESS",
+      "becomes": "tools/reading_engine.py refuses a run when the same reader already has an OK run on the same target unless the request carries new_evidence (a sharper crop / same-page exemplar).",
+      "failure_mode": "'REFUSED: <reader> already voted on <target> (N run(s)). Re-asks require new evidence...'.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "tools/reading_engine.py prior-vote refusal branch (prior OK runs on same target_id + reader, gated on a.new_evidence). The tiering half (which model/effort to spend) is a routing decision subsumed under R10b/R18 and is not separately encoded."
+      }
+    },
+    {
+      "id": "R26d",
+      "source": "record/RESUME.md rule 26 clause (d)",
+      "verbatim": "BOUNDED: even a committed, confident second read is a verification aid. It enters the record through the gates and never outranks the human magnified readings.",
+      "plain_meaning": "A second read informs; it never overrides the human readings.",
+      "type": "DATA",
+      "becomes": "By construction, reading_engine runs are written to scratch/vision_test/engine/ and nothing copies them into record/events.json automatically — entering the record means passing the same gates as anything else (integrity C/D/H/J, crop.py). But the RANKING itself ('five human reads stand above any machine's say-so') is a policy statement, not code; nothing mechanically prevents a future session from promoting a machine read.",
+      "failure_mode": "None for the ranking itself.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "The by-construction half is verifiable (engine writes to scratch only; every record entry path is gated), but no check encodes the precedence rule human-over-machine, and encoding it would require ranking judgements the machine cannot make. Residual stated per rule 12(b); Derek's 1703 ruling (five human reads stand) is the precedent, not a gate."
+      }
+    },
+    {
+      "id": "CP-GRADES",
+      "source": "record/CONFIDENCE_POLICY.md 'The three grades'",
+      "verbatim": "UNVERIFIED — asserted somewhere, never seen in a record. Never published as a fact; carried only as a lead.",
+      "plain_meaning": "Confidence has exactly three grades, and the bottom one is display-only.",
+      "type": "DATA",
+      "becomes": "generate.py maps evidence to tier codes u/p/c/f/l/e; publish.py [4] VALID_T fails the publish on any card carrying a tier code outside that set (an unknown code silently renders as Unverified — five cards carried t='m' for weeks). build.py RANK fixes the grade vocabulary {CONFIRMED, PROBABLE, UNVERIFIED}.",
+      "failure_mode": "'N cards carry a tier code the site cannot read' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] 'TIER VALIDITY' (VALID_T) + generate.py tier()/815 _long mapping + build.py RANK. Adopted 30 Aug 2026 after a rule applied silently could not be audited."
+      }
+    },
+    {
+      "id": "CP-ATTR",
+      "source": "record/CONFIDENCE_POLICY.md 'What publishes to the chart'",
+      "verbatim": "PROBABLE ATTRIBUTES publish, with the grade shown on the card.",
+      "plain_meaning": "A probable attribute may appear on a card, visibly graded PROBABLE.",
+      "type": "DATA",
+      "becomes": "generate.py maps PROBABLE evidence to tier 'p', which the site renders as 'probable' on the card; VALID_T guarantees the code is displayable; publish.py [4] grade-lowering gate protects the shown grade.",
+      "failure_mode": "Invalid tier code fails the publish; a lowered grade fails the publish (see CP-OBL-RAISE).",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "generate.py tier() PROBABLE branch + publish.py [4] TIER VALIDITY. Thomas Hunter's 'about 1800' (PROBABLE attribute, published, graded) is the worked example in the policy."
+      }
+    },
+    {
+      "id": "CP-LINK",
+      "source": "record/CONFIDENCE_POLICY.md 'What publishes to the chart'",
+      "verbatim": "PROBABLE LINKS do NOT extend the chart... the ahn slot stays empty until CONFIRMED.",
+      "plain_meaning": "A probable parent-link never opens a chart branch; it is flagged and named in conflicts.json.",
+      "type": "DATA",
+      "becomes": "generate.py charts only ahn-bearing persons; a probable link stays a candidate (no ahn slot, conflict-flagged via integrity.py E if disputed); publish.py's scorecard explicitly discloses any recorded slot kept off the chart 'per the confidence policy'; the grade-lowering/raising gates protect the boundary.",
+      "failure_mode": "A slot kept off is DISCLOSED on every publish (computed line in RESUME.md); an open conflict without resolves_if aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "generate.py (charted = persons with ahn) + publish.py [5] _depth disclosure + integrity.py check E. The policy's own worked example: Anna Dorothea = the 1777 infant is PROBABLE, flagged, not extended; ahn 331 stays empty while DISPUTED."
+      }
+    },
+    {
+      "id": "CP-CONFIRM",
+      "source": "record/CONFIDENCE_POLICY.md 'What publishes to the chart'",
+      "verbatim": "A link is CONFIRMED when a document names the relationship for the person themselves... Not when a name merely matches at the right time and place.",
+      "plain_meaning": "Same law as NN-2, stated from the confidence side.",
+      "type": "DATA",
+      "becomes": "integrity.py check C: a CONFIRMED parentage/identity/marriage/index_entry whose quote and basis never contain the person's name is a hard error.",
+      "failure_mode": "'[C] <event>: CONFIRMED parentage for X but the quote never names them' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py check C. The Caspar row is the policy's own proof: the 1777 baptism could only make him PROBABLE; her OWN 1801 marriage entry naming him makes him CONFIRMED — and check C is what forces the quote to actually name him."
+      }
+    },
+    {
+      "id": "CP-OBL-BASIS",
+      "source": "record/CONFIDENCE_POLICY.md 'Standing obligations'",
+      "verbatim": "Every PROBABLE fact carries its reasoning in basis. No exceptions.",
+      "plain_meaning": "Inference is published with its reasoning attached.",
+      "type": "DATA",
+      "becomes": "publish.py [4]: every event missing quote or basis fails the publish — the basis field is not optional for anything, PROBABLE included.",
+      "failure_mode": "'<event_id>: missing basis' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "publish.py [4] event loop: for field in ('quote','basis'): if not e.get(field): fail(...). Stronger than the policy asks (no exceptions for any grade)."
+      }
+    },
+    {
+      "id": "CP-OBL-CONFLICT",
+      "source": "record/CONFIDENCE_POLICY.md 'Standing obligations'",
+      "verbatim": "Every conflict gets an id, a status, and a resolves_if naming the record that would settle it.",
+      "plain_meaning": "No dead-end conflicts; every open question names its exit.",
+      "type": "DATA",
+      "becomes": "integrity.py check E: RESOLVED without resolution/evidence fails; OPEN/NARROWED without resolves_if (or next/candidate_explanations) fails; publish.py [4] also requires every open conflict's person to be marked on the chart.",
+      "failure_mode": "'[E] <cid>: open with no resolves_if — a dead end with no route out' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py 'E. STALE CONFLICT' + publish.py [4] 'EVERY PERSON WITH AN UNRESOLVED CONFLICT MUST BE MARKED ON THE CHART' (the 35-invisible-conflicts fix)."
+      }
+    },
+    {
+      "id": "CP-OBL-RAISE",
+      "source": "record/CONFIDENCE_POLICY.md 'Standing obligations'",
+      "verbatim": "A grade may be raised only by a new document, never by accumulated confidence.",
+      "plain_meaning": "Evidence moves grades; vibes do not — in either direction.",
+      "type": "DATA",
+      "becomes": "Raise side: integrity.py check D + publish.py verification gate (a CONFIRMED fact needs corroboration, a stated reason, or a recorded reading — accumulated say-so is not among them). Lower side: publish.py [4] fails on any card whose grade dropped against the shell ('Not having read a person's documents is not evidence against them').",
+      "failure_mode": "'[D] CONFIRMED on ONE source with no corroboration...' / 'N cards had their grade LOWERED' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py check D + publish.py verification gate + publish.py [4] grade-lowering gate (the 44-people-downgrade catch). Both directions of 'documents only' are gated."
+      }
+    },
+    {
+      "id": "CP-OBL-REPORT",
+      "source": "record/CONFIDENCE_POLICY.md 'Standing obligations'",
+      "verbatim": "Any departure from this policy is stated in the session report, in the turn it happens.",
+      "plain_meaning": "Deviations are declared as they occur.",
+      "type": "SPEECH",
+      "becomes": "Nothing — the session report is conversational. The machine shadow: the policy itself ships in both deploy trees byte-verified, and every gate above makes a silent departure fail instead.",
+      "failure_mode": "None for the speech act; most departures now abort the publish instead of needing confession.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "A chat speech act. The design answer is better than a checker: the gates (CP-ATTR through CP-OBL-RAISE) make the common departures impossible, so the only departures left to declare are ones no machine can recognize. Residual stated."
+      }
+    },
+    {
+      "id": "CP-LIMIT-INVARIANT",
+      "source": "record/CONFIDENCE_POLICY.md 'The limits of checking itself' rule 1",
+      "verbatim": "A check may encode an INVARIANT. It may never encode a CONCLUSION.",
+      "plain_meaning": "Checks defend structural truths, never genealogical theses.",
+      "type": "PROCESS",
+      "becomes": "Nothing — this constrains check AUTHORSHIP (including this file), not the record. No checker can grade the semantic class of another check's premise without a second machine claiming judgement it does not have.",
+      "failure_mode": "Author-time only; mitigated by convention and review.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "It is a rule about rules, binding whoever writes integrity.py/publish.py. The working mitigation is limit-3's convention: every check documents the specific mistake it was built from (integrity.py's header does this per check), so a later session can judge and delete a check whose premise died — as happened when check H was scoped down after firing wrongly on E0028."
+      }
+    },
+    {
+      "id": "CP-LIMIT-EDITING",
+      "source": "record/CONFIDENCE_POLICY.md 'The limits of checking itself' rule 2",
+      "verbatim": "Never satisfy a check by editing the data. Satisfy it by verifying the fact, or by withdrawing the claim.",
+      "plain_meaning": "A green run obtained by editing quotes from memory is the failure mode exactly.",
+      "type": "DATA",
+      "becomes": "integrity.py check G: any event whose note says the quote was widened/edited/corrected must carry a re-verification in read_by, or the publish aborts.",
+      "failure_mode": "'[G] <event>: quote was edited but read_by does not record a re-read of the image — the record claims more verification than was done' -> publish aborts.",
+      "proof": {
+        "status": "ENFORCED-EXISTING",
+        "test": "integrity.py 'G. QUOTE EDITED WITHOUT RE-READING'. Tested by restoring the false provenance and confirming it fires (per the policy's own account of the two memory-edited quotes, 30 Aug 2026)."
+      }
+    },
+    {
+      "id": "CP-LIMIT-GREEN",
+      "source": "record/CONFIDENCE_POLICY.md 'The limits of checking itself' rule 3",
+      "verbatim": "A green run means 'conforms to the checks that exist,' never 'correct.'",
+      "plain_meaning": "Report conformance, never 'verified'.",
+      "type": "SPEECH",
+      "becomes": "Nothing enforceable in the wording of reports; the pipeline models it by printing conformance phrasing ('no contradictions, no impossible dates') rather than 'verified', and integrity.py documents each check's originating mistake so premises stay auditable.",
+      "failure_mode": "None machine-detectable.",
+      "proof": {
+        "status": "UNENFORCED",
+        "test": "The claim 'correct' is interpretive and lives in reports. Mitigations in code: conformance-shaped ok() messages throughout publish.py, and the per-check provenance comments the policy demands. The residue is real; the rule exists so it is never hidden by a passing test."
+      }
+    }
+  ]
+}

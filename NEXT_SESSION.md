@@ -62,6 +62,18 @@ task, next session) before concluding a session is dead. NEVER ask Derek for
 a login: gedmatch/ftdna restore from the vault; cookie-only sites re-login
 only if Derek volunteers via SETUP_VAULT.cmd.
 
+## RULES HARDCODING — LANDED 4 SEP (agent build, committed): apply the hook
+
+record/rules.json = COMPLETE inventory: 57 rules, 0 unstamped
+(ENFORCED 7 · ENFORCED-EXISTING 34 · TYPE-H 1 · UNENFORCED 15, reasons stated).
+rules_gate.py PASSES (exit 0); break-test proven on a copy (R22 unstamped ->
+exit 1 with the message). REMAINING: apply the publish.py [3b] hook exactly
+per rules/HOOK_INSTRUCTIONS.md (5-line insert + _tools append), report the
+tool edit per rule 8 in the turn it happens, run publish.py --deploy to prove
+READY still holds, commit. Known gaps already recorded in the entries: R26a
+purity-audit residual, R8 tool-ledger omissions, R-YAHOO awaits
+record/claims.jsonl adoption (Derek's go-ahead).
+
 ## THE QUEUE (cheapest first; carried from 3 Sep minus the done)
 
 1. GERMAN DEPTH (Track G): Br- band of 03168 surname index (frames fetched,
