@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a two-page spread from a German family book (Humprechtshausen Familienbuch, 18th century, German Kurrent). Tell me: (1) the page number written at the top (or top corner) of the LEFT page and of the RIGHT page, exactly as written; (2) whether these are household sheets (Hausvater/house 'Nro.' entries) or index pages (alphabetical surname lists); (3) if household sheets: transcribe the house number(s) and the Hausvater name(s) at the head of each sheet. Mark [?] where strokes will not resolve. Never guess."
+  }
+ },
+ "NOT_FOR_READER": true
+}

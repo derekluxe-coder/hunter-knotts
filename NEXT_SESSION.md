@@ -34,6 +34,29 @@ their facts are not yet proven to filing grade). Their precise resume points:
 - FTDNA analysis durable at dna/ftdna/analysis_20260904.md (surname anchors;
   Bybee cluster scored; C025/Brunner scored = nothing fileable).
 
+### BATCH 7 (4 Sep scheduled run) — LANDED, deployed + live-verified
+
+- KWS endpoint DOWN (HTTP 400 incl. control words) — logged; local route used.
+- 03168 index p.5 READ in three controlled native-res bands (Georgi control
+  passed each; tier SINGLE): SIX Brünner households letter-by-letter. Filed:
+  media/293 + E0232 (PROBABLE, attribute-grade) + reading
+  E0232-03168-index-johannes-entries. 'Johannes/Margareth' AND 'Johannes/Maria'
+  both present — matches ahn 1320's wives as named in the 1749 (Margaretha)
+  vs 1751 (Maria) entries; one-man-two-wives is the economical reading but is
+  an inference, recorded as such. Tafel→sheet mapping STILL unsolved (E0104).
+- Frame-page calibration re-verified live: 01_0023 right page = index p.30
+  (letter N) — consistent with E0075 (01_0004=pp.4-5 ... 02_0002=p.48=Z,
+  sheets from p.49).
+- GENERATION XII ROUTE NOW DETERMINATE AND SHARPENED: the shepherd's OWN
+  marriage (between 1703 and 1749, likely 1720s-30s) sits in 03159's marriage
+  section — E0112 anchored pp.14-15 = entries of 1702-03. Read FORWARD from
+  there page by page (half-page bands, sub-4MP, Georgi control from the
+  tg-idx c2 crop): a Mechenried marriage entry names BOTH sets of parents in
+  full — ONE document fills slots 2640-2643 including Maria's maiden name.
+  Frame map: record/archives/matricula_03159_frames.json.
+- NEXT after that: Walker 1908 bisect (batch 4 notes below, trial clock);
+  Willard Hunter 1920 census; 1855 marriage tile.
+
 ### BATCH 2 (German depth) — ROUTE MAPPED, NOT FILED (all engine runs VOID or unvoted; nothing fileable)
 
 - GOAL CORRECTED: ahn 1320/1321 (Joannes Brünner shepherd + Maria) are

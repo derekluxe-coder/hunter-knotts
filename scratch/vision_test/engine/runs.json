@@ -1135,5 +1135,65 @@
   },
   "answer": "unresolvable — no legible county/month/year line visible above the column titles; row 1 name illegible, row 2 possibly \"P[?]r[?]y [?]\"",
   "confidence": "low"
+ },
+ {
+  "run_id": "tg2-idx0004-band1__claude-opus__20260904_080617",
+  "target_id": "tg2-idx0004-band1",
+  "reader": "claude-opus",
+  "ts": "20260904_080617",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "multiple B-r entries — LEFT: Böhm Heinrich (7.78.80.81.83.87…), Böhm Konrad (17.78…), Brückner Johann (18.144.144.12…29), Brückner Andreas (18.[?].28.130.141.[blot].157), Brückner Joh. Georg (18.[?].28.130.141.147.157), Brückner Joh. Thom[?] (partial: 18.148.183.2.134.2.48/2); RIGHT: Bäunlein[?] Anna Maria (98.10.6.Feb), Barthel Barbara (101.3.96.47), Baunach Katharina (101.3.96.47), Brücker[?] Eva Margar. (106, faded), Bauer Katharina (117.116.116.69.95), Brückner Katharina (partial: 121.20.87/2)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg2-idx0004-band2__claude-opus__20260904_080844",
+  "target_id": "tg2-idx0004-band2",
+  "reader": "claude-opus",
+  "ts": "20260904_080844",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "10 Brückner entries in this band (no Brunner/Brunn); Br- surname reads uniformly as B-r-ü-c-k-n-e-r across all 10 rows",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg2-idx0004-band3__claude-opus__20260904_081028",
+  "target_id": "tg2-idx0004-band3",
+  "reader": "claude-opus",
+  "ts": "20260904_081028",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "six Brünner entries (Johannes+Margareth; Lorenz+Kunigunde Bäutlein+Susanna Appelt; Nicolaus+Barbara Mohr; Nicolaus+Kath.Marg.Nöller+Magdal.Schmaus; Johannes+Maria; Joh.Peter+Marg.Näglein+A.Maria Kaiser) with page strings as transcribed above",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg3-03168-01_0023-pages__claude-opus__20260904_081444",
+  "target_id": "tg3-03168-01_0023-pages",
+  "reader": "claude-opus",
+  "ts": "20260904_081444",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "right page \"30.\" — INDEX page (letter N section, header \"N.\"); left page blank / no legible pagination",
+  "confidence": "medium"
  }
 ]
