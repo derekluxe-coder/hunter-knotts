@@ -80,22 +80,36 @@ ZERO control failures, ZERO voids.
 
 ### FIRST MOVES NEXT SESSION
 
-1. WALKER 1908 REGISTER (batch B unfinished): six native-res heading pages
-   ALREADY CAPTURED (scratch/ky994042_0550/0560/0580/0596/0600/0603_full.jpg
-   + 0570/0590 from overnight) — engine-read their heading bands (top ~35%),
-   bracket the Jessamine-1908 section, walk to the 23-Nov entry, capture +
-   read it. This closes E0121's second-source route.
-2. C049 RESOLVERS (both routes, rule 11): (a) Familienbuch Tafel hunt —
+1. C049 RESOLVERS (both routes, rule 11): (a) Familienbuch Tafel hunt —
    E0232's 'Johannes/Margareth' cites Tafel 20/26/51...; Tafel-to-sheet
    mapping is E0104's unsolved problem; (b) the shepherd's BURIAL in
    03159/03160 deaths (a death entry may name parents/age); (c) the Maria
    marriage (1749-51) in 03159 frames from 04_0031 — fills 2642-2643
    regardless of C049.
-3. 1910/1920 Stephens censuses (C050 wives sequence) — one search each.
-4. Thomas Hunter parents (queue 7) — untouched; KY land office 403s plain
-   fetch, use the browser.
-5. JJ 11 Dec 1908 issue (N032 route) + newspapers.com Frank obit (trial
-   clock ~10 SEP — use FIRST).
+2. 1910/1920 Stephens censuses (C050 wives sequence) — one search each.
+3. JJ 11 Dec 1908 issue (N032 route) + newspapers.com Frank obit (trial
+   clock ~10 SEP — use FIRST). NOTE: the county-register route for Walker
+   1908 is now CLOSED (N037, batch B) — the JJ/papers are the only open
+   corroboration for E0121.
+4. Thomas Hunter parents: Jessamine DEED indexes (grantee/grantor, FS
+   catalog) — the CCO land-patent route closed (N038); Madison-Co Hunter
+   wills (John/Harmon) remain.
+
+### BATCH B/E LANDED (second deploy, commit bd8b2a5, live-verified)
+
+- WALKER 1908 REGISTER NEGATIVE (N037): the WHOLE 1904-1910 window of film
+  994042 read (18 pages enumerated in the coverage object; every engine run
+  controls-passed; 0591's one VOID re-run clean). Register structure mapped:
+  1876@580, 1904@591-592, 1907@594-595, mixed 1908-10 sheets@598-601 (the
+  archivist's own note at 597 says their years are unidentifiable). The one
+  W-surname candidate (598 row ~5) decisively resolved to Ida UNDERWOOD.
+  CONCLUSION: no Walker entry — the death most likely went unrecorded
+  (pre-1911 optional registration). E0121's note updated.
+- KY LAND OFFICE (N038): all 32 Hunter CCO-series grants read — none in
+  Jessamine/Madison, no Thomas. Private-market land; deed indexes next.
+- Documents: media/308 (1908-10 sheet), 309 (1907 page), 310 (land-office
+  results). Scorecard after: 154 people · 244 events · 189 documents ·
+  50 conflicts · 36 negatives.
 
 ## EVERYTHING BELOW from the prior state file still binds
 
