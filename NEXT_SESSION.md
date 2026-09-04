@@ -86,12 +86,13 @@ ZERO control failures, ZERO voids.
    03159/03160 deaths (a death entry may name parents/age); (c) the Maria
    marriage (1749-51) in 03159 frames from 04_0031 — fills 2642-2643
    regardless of C049.
-2. 1910/1920 Stephens censuses (C050 wives sequence) — one search each.
-3. JJ 11 Dec 1908 issue (N032 route) + newspapers.com Frank obit (trial
+2. 1880 STEPHENS CENSUS ROW RE-READ (the slots 44/45 confirmer): media/296 is already captured — re-slice it as FULL-WIDTH HORIZONTAL bands (~3904x1500, ~3MP each, ~3 bands) instead of the failed vertical strips; read with the Georgi control; verify 'Wm. H. Stephen head / Filinda wife / Harry(8) son'. Success = raise William (P0185) and Felinda (P0181) links to CONFIRMED and set ahn 44/45.
+3. 1910/1920 Stephens censuses (C050 wives sequence) — one search each.
+4. JJ 11 Dec 1908 issue (N032 route) + newspapers.com Frank obit (trial
    clock ~10 SEP — use FIRST). NOTE: the county-register route for Walker
    1908 is now CLOSED (N037, batch B) — the JJ/papers are the only open
    corroboration for E0121.
-4. Thomas Hunter parents: Jessamine DEED indexes (grantee/grantor, FS
+5. Thomas Hunter parents: Jessamine DEED indexes (grantee/grantor, FS
    catalog) — the CCO land-patent route closed (N038); Madison-Co Hunter
    wills (John/Harmon) remain.
 
