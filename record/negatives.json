@@ -1066,5 +1066,126 @@
    "media/307_FS_search_FrankStephens_Indiana_California_deaths.jpg"
   ],
   "note": "Two-Franks hazard documented on E0239."
+ },
+ {
+  "negative_id": "N037",
+  "date": "2026-09-04",
+  "searched_for": "A William W. Walker death entry (d. 23 Nov 1908) in the Jessamine County death register on Ancestry film 994042 (Kentucky Death Records 1852-1910, Jefferson/Jessamine)",
+  "where": "The film's Jessamine register pages covering 1904-1910, located by bisect: 1876 at image 580; 1904 at 591-592; 1907 at 594-595; cover cards 593/596 ('DEATH CO. JESSAMINE ... 1909-1910'); archivist's typewritten note at 597 ('four following sheets cover deaths where year is unidentifiable; some may be 1908'); the four mixed sheets 598-601; blanks/control-sheets 602-603.",
+  "result": "NOT FOUND. Every page in the 1904-1910 window was read (engine reads, controls passed on every run; the single 0591 VOID was re-run with a fresh crop and passed). NO WALKER entry on any sheet. Decisive re-read of the one W-surname candidate on 598 (row ~5) resolved it to Ida UNDERWOOD. The county register route for E0121's second source is CLOSED: the death most likely went unrecorded (Kentucky's pre-1911 county registration was optional and the archivist's own note shows the 1908-10 recording was already year-confused).",
+  "next": "The Jessamine Journal 11 Dec 1908 issue (N032's open route) and other Jessamine papers remain; the gravestone (E0121's current source) plus the FG/FS index corroboration stand.",
+  "source_ids": [
+   "media/308_Jessamine_death_register_1908-10_sheet_994042-0598.jpg",
+   "media/309_Jessamine_death_register_1907_994042-0594.jpg"
+  ],
+  "coverage": {
+   "0550": {
+    "status": "read",
+    "note": "Jefferson forms era",
+    "evidence_file": "scratch/ky994042_0550_full.jpg"
+   },
+   "0560": {
+    "status": "read",
+    "note": "Jefferson forms era",
+    "evidence_file": "scratch/ky994042_0560_full.jpg"
+   },
+   "0570": {
+    "status": "read",
+    "note": "overnight session: DEATHS form, no county/year line",
+    "evidence_file": "scratch/ky994042_0570.jpg"
+   },
+   "0580": {
+    "status": "read",
+    "note": "Jessamine 1876 (Tabitha Carter Jan 1876)",
+    "evidence_file": "scratch/ky994042_0580_full.jpg"
+   },
+   "0590": {
+    "status": "read",
+    "note": "overnight: top dark",
+    "evidence_file": "scratch/ky994042_0590.jpg"
+   },
+   "0591": {
+    "status": "read",
+    "note": "1904 Jan-Nov, 17 entries, no Walker (first read VOID, re-read passed)",
+    "evidence_file": "scratch/ky994042_0591_full.jpg"
+   },
+   "0592": {
+    "status": "read",
+    "note": "1904 both halves, no Walker",
+    "evidence_file": "scratch/ky994042_0592_full.jpg"
+   },
+   "0593": {
+    "status": "read",
+    "note": "section cover card",
+    "evidence_file": "scratch/ky994042_0593_full.jpg"
+   },
+   "0594": {
+    "status": "read",
+    "note": "1907 Jan-Jul, no Walker",
+    "evidence_file": "scratch/ky994042_0594_full.jpg"
+   },
+   "0595": {
+    "status": "read",
+    "note": "1907 Apr-Oct, no Walker",
+    "evidence_file": "scratch/ky994042_0595_full.jpg"
+   },
+   "0596": {
+    "status": "read",
+    "note": "cover label DEATH CO. JESSAMINE 1909-1910",
+    "evidence_file": "scratch/ky994042_0596_full.jpg"
+   },
+   "0597": {
+    "status": "read",
+    "note": "archivist note 1909-1910/year-unidentifiable",
+    "evidence_file": "scratch/ky994042_0597_full.jpg"
+   },
+   "0598": {
+    "status": "read",
+    "note": "mixed-year sheet, 4 quadrants, no Walker; W-row = Ida Underwood",
+    "evidence_file": "scratch/ky994042_0598_full.jpg"
+   },
+   "0599": {
+    "status": "read",
+    "note": "mixed-year sheet, quadrants, no Walker",
+    "evidence_file": "scratch/ky994042_0599_full.jpg"
+   },
+   "0600": {
+    "status": "read",
+    "note": "mixed-year sheet, quadrants, no Walker",
+    "evidence_file": "scratch/ky994042_0600_full.jpg"
+   },
+   "0601": {
+    "status": "read",
+    "note": "mixed-year sheet, quadrants, no Walker",
+    "evidence_file": "scratch/ky994042_0601_full.jpg"
+   },
+   "0602": {
+    "status": "read",
+    "note": "blank",
+    "evidence_file": "scratch/ky994042_0602_full.jpg"
+   },
+   "0603": {
+    "status": "read",
+    "note": "micrographics control sheet (film end)",
+    "evidence_file": "scratch/ky994042_0603_full.jpg"
+   },
+   "0581-0589": {
+    "status": "not_applicable",
+    "note": "1876-1903 by year progression; a 1908 death cannot sit there"
+   }
+  },
+  "note": "Engine target ids for every unit: wk-head-*, wk-059*, wk-060* in scratch/vision_test/engine/runs.json."
+ },
+ {
+  "negative_id": "N038",
+  "date": "2026-09-04",
+  "searched_for": "Thomas Hunter (ahn 64, b. ~1800, Jessamine Co. farmer by 1840/1850) or any Hunter kin as a land patent grantee in Jessamine or Madison County",
+  "where": "Kentucky Land Office, County Court Orders patent series (web.sos.ky.gov/land/ccorders.aspx), grantee contains 'Hunter' — all 32 results read",
+  "result": "NOT FOUND as relevant: all 32 Hunter grants in the CCO series (from 1835) are in OTHER counties (Cumberland, Clinton, Adair, Todd, Floyd, Caldwell, Breathitt, Morgan, Clay, Livingston, Perry, Elliott, Russell); NONE in Jessamine or Madison; NO Thomas Hunter at all. Thomas's $1500 farm (1850 census) was private-market land, not a state patent.",
+  "next": "Jessamine deeds (grantee/grantor indexes via FS catalog or the county) remain the land route for Thomas's acquisition chain; the Madison-Co. Hunter wills (John/Harmon) remain the kinship route.",
+  "source_ids": [
+   "media/310_KY_LandOffice_CCO_Hunter_grants_32_results_none_Jessamine.jpg"
+  ],
+  "note": "The 32-result page screenshotted in full (media/310)."
  }
 ]

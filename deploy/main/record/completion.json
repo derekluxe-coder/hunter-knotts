@@ -61,26 +61,6 @@
  },
  {
   "ahn": 9999,
-  "name": "Ada Zoner Hunter",
-  "found": 0,
-  "negative": 0,
-  "todo": 11,
-  "missing": [
-   "birth",
-   "marriage",
-   "death",
-   "burial",
-   "obituary",
-   "census",
-   "state_census",
-   "draft_card",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
-  "ahn": 9999,
   "name": "Clara L. Hunter",
   "found": 0,
   "negative": 0,
@@ -635,6 +615,24 @@
    "immigration",
    "directory_or_news",
    "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "Ada Zoner Hunter",
+  "found": 0,
+  "negative": 2,
+  "todo": 9,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "obituary",
+   "state_census",
+   "draft_card",
+   "immigration",
+   "directory_or_news"
   ]
  },
  {
@@ -2202,19 +2200,6 @@
  },
  {
   "ahn": 9999,
-  "name": "How the 03161 death index is built — and where its Brüner rows sit",
-  "found": 0,
-  "negative": 2,
-  "todo": 4,
-  "missing": [
-   "death",
-   "burial",
-   "immigration",
-   "probate_or_land"
-  ]
- },
- {
-  "ahn": 9999,
   "name": "1703 marriage — machine re-read challenges one surname",
   "found": 0,
   "negative": 2,
@@ -2340,6 +2325,17 @@
   "missing": [
    "immigration",
    "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "How the 03161 death index is built — and where its Brüner rows sit",
+  "found": 0,
+  "negative": 4,
+  "todo": 2,
+  "missing": [
+   "burial",
+   "immigration"
   ]
  }
 ]
