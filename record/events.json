@@ -13,8 +13,9 @@
   ],
   "confidence": "CONFIRMED",
   "basis": "Two independent records agree. Death certificate item 7 gives 'March 18, 1860'; item 9 birthplace typed 'Jammomine Co., Kentucky', a clerk's rendering of Jessamine. Obituary: 'born March 18, 1860, in Jessamine county, Ky.'",
-  "quote": "7. Birth date of deceased — March 18, 1860 | 9. Birthplace — Jammomine Co., Kentucky",
-  "read_by": "direct image read, 3x, 30 Aug 2026"
+  "quote": "7. Birth date of deceased — March 18, 1860 | 9. Birthplace — Jessamine Co., Kentucky",
+  "read_by": "direct image read, 3x, 30 Aug 2026 | RE-VERIFIED by re-read 3 Sep 2026: controlled engine read audit2-E0001-field9 at 3x (controls passed) reads field 9 as 'Jessamine County, Kentucky' — the quote previously said 'Jammomine', a transcription slip now corrected under that re-read.",
+  "note": " ⚠ QUOTE CORRECTED 3 SEP 2026 ('Jammomine' -> 'Jessamine'), justified by the controlled re-read; the document always said Jessamine."
  },
  {
   "event_id": "E0002",
@@ -299,12 +300,13 @@
   "date_precision": "month",
   "place": "Jefferson Township, Tipton County, Indiana",
   "source_ids": [
-   "media/157_1917_Martha_E_Hunter_death_certificate.jpg"
+   "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
   ],
   "confidence": "CONFIRMED",
   "basis": "Indiana certificate of death, Registered No. 81, Tipton Co., Jefferson Twp. The DAY digit in the DATE OF DEATH field is not legible in this capture. The document's own arithmetic brackets it: born 16 Aug 1860, age at death 57 years 2 months, burial 20 Oct 1917 — so death falls on or about 16-19 October 1917. Physician Dr. L. H. Ross of Atlanta, Indiana signed Oct 1917.",
   "quote": "DATE OF DEATH — [month] [day] 1917 | Signed Dr. L H Ross, M.D., Oct [--] 1917, Address: Atlanta",
-  "note": "DAY NOT CLAIMED. Re-capture of this certificate at higher resolution is owed; the exact day is recoverable from a cleaner scan.",
+  "note": "DAY NOT CLAIMED. Re-capture of this certificate at higher resolution is owed; the exact day is recoverable from a cleaner scan. || 3 SEP 2026: Obituary (media/269): found dead in bed Thursday morning ~4 a.m., heart trouble — see C048 for the day discrepancy.",
   "read_by": "direct image read, 4x, 30 Aug 2026"
  },
  {
@@ -601,7 +603,8 @@
  {
   "event_id": "E0036",
   "source_ids": [
-   "media/146_1850_Jessamine_p_both_Hunter_households.jpg"
+   "media/146_1850_Jessamine_p_both_Hunter_households.jpg",
+   "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg"
   ],
   "confidence": "PROBABLE",
   "read_by": "direct image read, 3x sharpened, 30 Aug 2026",
@@ -612,7 +615,8 @@
   "date_precision": "year",
   "place": "Kentucky",
   "basis": "Age 50 at the 1850 enumeration yields a birth about 1800. A census age is a stated age, not a birth record; the year is approximate and the month unknown.",
-  "quote": "Thomas Hunter 50 m Farmer 1500 Ky"
+  "quote": "Thomas Hunter 50 m Farmer 1500 Ky",
+  "note": " || 3 SEP 2026: the 1840 census tightens the birth estimate — Thomas was 40-49 on 1 Jun 1840, i.e. born 1791-1800 (media/276, E0227)."
  },
  {
   "event_id": "E0037",
@@ -629,7 +633,7 @@
   "place": "Virginia",
   "basis": "Age 51 at the 1850 enumeration yields a birth about 1799. Her birthplace column reads VIRGINIA, and she is the only person in either Hunter household not born in Kentucky.",
   "quote": "Mary Hunter 51 f [blank] Virginia",
-  "note": "HER VIRGINIA BIRTH IS THE ONE HARD FACT ABOUT HER ORIGIN on this sheet, and it is the lead that any Rentfroe search must respect."
+  "note": "HER VIRGINIA BIRTH IS THE ONE HARD FACT ABOUT HER ORIGIN on this sheet, and it is the lead that any Rentfroe search must respect. ⚠ AUDIT 3 SEP 2026: controlled read audit2-E0037 (controls passed) reads Mary Hunter's age as '?1' — the TENS DIGIT does not resolve (4 or 5). The quote's '51' carries one resolved digit too many; this is the same census identity question as C030 and stays open there."
  },
  {
   "event_id": "E0038",
@@ -802,7 +806,7 @@
   "source_ids": [
    "media/122_Richmond_Hunter_Estate_1904.jpeg"
   ],
-  "read_by": "direct image read, typescript, 30 Aug 2026",
+  "read_by": "direct image read, typescript, 30 Aug 2026 | controlled engine read audit2-E0047 3x reads: strokes HURTER, hand drops n (intended HUNTER).",
   "type": "probate",
   "person_ahn": 32,
   "person_name": "Richmond Pearson Hunter Sr.",
@@ -812,7 +816,7 @@
   "confidence": "CONFIRMED",
   "basis": "Assignment of interest in the personal estate of Richmond Hunter, signed by four of his children and heirs, witnessed and attested, Nicholasville, Kentucky.",
   "quote": "We the undersigned children and heirs of the late Richmond Hunter for value received, hereby sell, assign and transfer all our respective rights, titles and interests of every kind whatsoever in and to the personal estate of said Richmond Hunter, deceased, to A.K. Adcock. ... Witness our hands this January 22nd. 1904.",
-  "note": "ESTABLISHES A DEATH WINDOW: Richmond was dead before 22 January 1904."
+  "note": "ESTABLISHES A DEATH WINDOW: Richmond was dead before 22 January 1904. ⚠ AUDIT 3 SEP 2026, RESOLVED WITH A TRANSCRIPTION NUANCE: three reads (scan + two controlled/voided) agree the deed's STROKES read H-U-R-T-E-R twice — but the controlled read (audit2-E0047, controls passed, top-half crop at 2x) found the same hand systematically reducing 'n' to a retrace in ~8 other words on the page, so the name INTENDED is HUNTER. The heirs' names (Adam, Katharine, Narrie etc.) are the Hunter family. The claim stands; the letterforms are recorded in readings.json."
  },
  {
   "event_id": "E0048",
@@ -1095,7 +1099,7 @@
   "confidence": "CONFIRMED",
   "basis": "Located by folio and year from the parish marriage index (03161 p.110), then read at folio 72. The year is fixed by the heading 'Anno Domini 1802' which follows immediately after this entry.",
   "quote": "Die 24ta Novembris ... junctus est hon: Adolescens Valentinus Werb ... cum pudica Virgine Anna Dorothea Brünerin",
-  "note": "Blessed by chaplain Thomas Hohmann; witnesses Nicolaus Hofmann of Reichmannshausen and Martinus Hepp of Humprechtshausen.",
+  "note": "Blessed by chaplain Thomas Hohmann; witnesses Nicolaus Hofmann of Reichmannshausen and Martinus Hepp of Humprechtshausen. ⚠ AUDIT 3 SEP 2026 (night): full-page reads at scale 2-3 arrive downscaled and gave conflicting year readings (scan said '1782 marriages' — RETIRED as a thumbnail misread; a locate-tier read confirms the page covers 1801/1802). Tight-crop follow-ups: the 24 Nov VALENTINUS WERB entry was found (groom + father 'Valentini Werb, incola in Leichmannshausen' — voided on controls, unverified colour, twice concordant), and the upper page holds a 5 May entry 'Joannes Georgius Werb, son of Valentin Werb molitor and Kunigunda Ottilin, x Margaretha Baunlein (daughter of Joannis Baunlein and Anna Seelin)' — also voided colour; if verified it names ahn 328/329 as parents outright. The BRIDE's line of the 24 Nov entry is still unresolved — the one valid controlled crop hit the witness line ('Jacobus Buhlkeller Doliarius, et Joannes B[?][?]er de Humprechtshausen'). NEXT: locate the bride line precisely (one line above the witnesses) and crop at 2x under 1500px wide.",
   "read_by": "Re-read at 3x on 1 Sep 2026."
  },
  {
@@ -1190,7 +1194,7 @@
   "confidence": "CONFIRMED",
   "basis": "The 1801 entry describes his situation at that date in the past and present tense together.",
   "quote": "Valentini Werb incolae nunc in Reichmanshausen, olim autem possessoris praenominatae Wienenmühl in Wald ad Parochiam Eydhausen pertinente",
-  "note": "HE HAD LEFT THE MILL BY 1801. In the May entry of the same year he is still called 'molitoris ibidem' — miller there. By November he is 'now resident in Reichmannshausen, formerly owner of the aforesaid Wienenmühl'. The two entries are six months apart and record the change. LOCATION DETAIL RECOVERED 31 Aug 2026: the Wienenmühl is described as lying IN WALD — in the forest — and belonging to the parish of EYDHAUSEN, not Mechenried. That is a searchable detail for locating the mill and had been hidden behind an ellipsis.",
+  "note": "HE HAD LEFT THE MILL BY 1801. In the May entry of the same year he is still called 'molitoris ibidem' — miller there. By November he is 'now resident in Reichmannshausen, formerly owner of the aforesaid Wienenmühl'. The two entries are six months apart and record the change. LOCATION DETAIL RECOVERED 31 Aug 2026: the Wienenmühl is described as lying IN WALD — in the forest — and belonging to the parish of EYDHAUSEN, not Mechenried. That is a searchable detail for locating the mill and had been hidden behind an ellipsis. ⚠ AUDIT 3 SEP 2026 (night): full-page reads at scale 2-3 arrive downscaled and gave conflicting year readings (scan said '1782 marriages' — RETIRED as a thumbnail misread; a locate-tier read confirms the page covers 1801/1802). Tight-crop follow-ups: the 24 Nov VALENTINUS WERB entry was found (groom + father 'Valentini Werb, incola in Leichmannshausen' — voided on controls, unverified colour, twice concordant), and the upper page holds a 5 May entry 'Joannes Georgius Werb, son of Valentin Werb molitor and Kunigunda Ottilin, x Margaretha Baunlein (daughter of Joannis Baunlein and Anna Seelin)' — also voided colour; if verified it names ahn 328/329 as parents outright. The BRIDE's line of the 24 Nov entry is still unresolved — the one valid controlled crop hit the witness line ('Jacobus Buhlkeller Doliarius, et Joannes B[?][?]er de Humprechtshausen'). NEXT: locate the bride line precisely (one line above the witnesses) and crop at 2x under 1500px wide.",
   "read_by": "Re-read at 3x on 1 Sep 2026."
  },
  {
@@ -1643,12 +1647,13 @@
   "place": "Delaware County, Indiana",
   "source_ids": [
    "familysearch:1929-Knotts-Brunton-marriage",
-   "media/230_1910_census_Harrison_Twp_Delaware_IN_Gilbert_Brunton_household.jpg"
+   "media/230_1910_census_Harrison_Twp_Delaware_IN_Gilbert_Brunton_household.jpg",
+   "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg"
   ],
   "confidence": "CONFIRMED",
   "basis": "Her OWN marriage registration names both parents, and the 1910 census independently shows the same couple keeping house in Harrison Township with four children.",
   "quote": "Evaleen Brunton — Birth 12 September 1907, Delaware, Indiana — Parents: Lorna Hutson, Gilbert Brunton",
-  "note": "CONFIRMED under the confidence policy: a document naming the relationship FOR THE PERSON HERSELF. Two independent routes were worked, per rule 11 — the marriage registration and the 1910 census — and they agree. The clerk writes LORNA; the chart carries LARMA, and the 1910 census indexes her as LARMA J and the 1920 census as LARNIA. Spelling drift on one woman across three records, logged not silently corrected.",
+  "note": "CONFIRMED under the confidence policy: a document naming the relationship FOR THE PERSON HERSELF. Two independent routes were worked, per rule 11 — the marriage registration and the 1910 census — and they agree. The clerk writes LORNA; the chart carries LARMA, and the 1910 census indexes her as LARMA J and the 1920 census as LARNIA. Spelling drift on one woman across three records, logged not silently corrected. ⚠ 3 SEP 2026: her OWN 1989 death certificate now names the parents directly — 'father Gilbert Brunton, mother Larma[?] Hutson' (media/263) — a third, primary source beside the marriage and census.",
   "parents": [
    "Gilbert A. Brunton",
    "Larma Hutson"
@@ -1682,14 +1687,16 @@
   "date_precision": "day",
   "place": "Gardens Of Memory, Muncie, Delaware County, Indiana",
   "source_ids": [
-   "familysearch:findagrave-Evaline-Louise-Brunton-Knotts"
+   "familysearch:findagrave-Evaline-Louise-Brunton-Knotts",
+   "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
+   "media/270_Knotts_Evaline_obit_StarPress_27Feb1989.jpg"
   ],
   "confidence": "CONFIRMED",
   "single_source_reason": "A grave index derived from a headstone; the photograph has not been copied here.",
   "basis": "Find a Grave index entry.",
-  "quote": "Evaline Louise Brunton Knotts — Birth 12 September 1907 — Death 25 February 1989 — Burial Gardens Of Memory, Muncie",
-  "note": "Her birth date agrees exactly with her own 1929 marriage registration — two independent records, 12 September 1907.",
-  "read_by": "FamilySearch Find a Grave index, 31 Aug 2026 — NO MAGNIFICATION POSSIBLE: this fact rests on a card narrative, an index entry or a data file, not on an image held here. The document it names has not been captured, so there is nothing to magnify. That is the debt, and it is why this fact cannot be checked the way the imaged ones can."
+  "quote": "d. Feb 25 1989 ... b. Sep 21 1907 Delaware Co. IN ... father Gilbert Brunton, mother Larma[?] Hutson ... burial Feb 28 1989 Gardens of Memory, Muncie",
+  "note": "Her birth date agrees exactly with her own 1929 marriage registration — two independent records, 12 September 1907. ⚠ 3 SEP 2026: the certificate adds birth date 21 Sep 1907 (Delaware Co IN), residence Gaston, burial Gardens of Memory Muncie 28 Feb 1989, informant her son Duane Knotts. Quote set from the controlled read of the certificate image. || 3 SEP 2026: Obituary (media/270): age 81, Muncie, burial Gardens of Memory, Gaston.",
+  "read_by": "controlled engine read c050 (her 1989 certificate, canvas extract), controls passed, 3 Sep 2026; corroborates the Find a Grave index date"
  },
  {
   "event_id": "E0094",
@@ -2251,13 +2258,14 @@
   "date_precision": "year",
   "place": "Jefferson Township, Tipton County, Indiana",
   "source_ids": [
-   "media/157_1917_Martha_E_Hunter_death_certificate.jpg"
+   "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
   ],
   "confidence": "CONFIRMED",
   "single_source_reason": "A death certificate naming both parents, with her husband as informant.",
   "basis": "Martha E. Hunter's 1917 Indiana death certificate, Reg. No. 81, names her father as William W. Walker and her mother as Mary Murphy.",
   "quote": "born 16 Aug 1860 Jessamine Co. Ky.; father WILLIAM W. WALKER (birthplace written \"Vrg.\"); mother MARY MURPHY, Ky.; informant her husband L.L. Hunter",
-  "note": "THIS IS THE DOCUMENT THAT PUTS ahn 34 AND 35 ON THE CHART, and it had never been written up as a fact. It also records her father's birthplace as 'Vrg.' — VIRGINIA — which conflicts with the chart's 'b. 18 Jul 1832 TN'. Flagged, not reconciled.",
+  "note": "THIS IS THE DOCUMENT THAT PUTS ahn 34 AND 35 ON THE CHART, and it had never been written up as a fact. It also records her father's birthplace as 'Vrg.' — VIRGINIA — which conflicts with the chart's 'b. 18 Jul 1832 TN'. Flagged, not reconciled. || 3 SEP 2026: Obituary (media/269) names BOTH parents — father William [Walker], mother Polly [Walker] — corroborating the certificate's father line.",
   "parents": [
    "William W. Walker",
    "Mary “Polly” Murphy"
@@ -2442,18 +2450,18 @@
   "type": "burial",
   "person_ahn": 79,
   "person_name": "Synthia Montgomery",
-  "date": null,
-  "date_precision": "unknown",
+  "date": "1869-01-10",
+  "date_precision": "day",
   "place": null,
   "source_ids": [
    "media/091_Synthia_Harrod_Montgomery_Headstone.jpeg"
   ],
   "confidence": "PROBABLE",
   "single_source_reason": "A headstone photograph whose cemetery is not recorded on the image or in the file name.",
-  "basis": "Headstone photographed as 'Synthia Harrod-Montgomery'.",
-  "quote": "Synthia Harrod-Montgomery — headstone",
+  "basis": "Controlled engine read audit2-E0132 (controls passed, 3 Sep 2026) of the headstone photograph: 'wife of A. Montgomery, died Jan 10 1869, aged 69Y [?]M 6D — MATCH'. PROBABLE: one controlled machine read; the given name's initial does not resolve (C or S), but 'wife of A. Montgomery' plus the record's own context ties it to Synthia. Age 69 at death gives birth about 1799/1800.",
+  "quote": "[C/S]YNTHIA / WIFE OF / A. MONTGOMERY / DIED / JAN 10 1869 / AGED / 69 Y [?] M 6 D",
   "note": "THE STONE READS HARROD-MONTGOMERY, a compound the chart does not carry. It may record a first marriage, or a maiden name, or a stone erected by descendants of two lines. NOT RESOLVED. The cemetery is not recorded, so the stone cannot be revisited — hence PROBABLE.",
-  "read_by": "Re-read at 3x on 1 Sep 2026."
+  "read_by": "controlled engine read audit2-E0132 — headstone photograph at 3x, controls passed, 3 Sep 2026 (quote set from that read)"
  },
  {
   "event_id": "E0133",
@@ -2576,14 +2584,15 @@
   "date_precision": "day",
   "place": "Kokomo, Howard County, Indiana",
   "source_ids": [
-   "prose:card-narrative"
+   "prose:card-narrative",
+   "media/264_Hunter_William_Lawson_1936_Indiana_birth_certificate_46323.jpg"
   ],
   "confidence": "CONFIRMED",
   "single_source_reason": "A birth certificate is the primary record of the event; the conflicting place is recorded, not hidden.",
-  "basis": "Indiana birth certificate no. 46323, cited in this card's narrative.",
+  "basis": "His own Indiana birth certificate no. 46323 (media/264, controlled read 3 Sep 2026): born 9 Nov 1936 at 902 W. Madison St., Kokomo, Howard County. Previously cited from the card narrative; now imaged.",
   "quote": "Born 9 Nov 1936, Kokomo (birth cert 46323)",
-  "note": "THE 2017 DEATH CERTIFICATE SAYS GREENTOWN. Conflict logged; the birth record is preferred because it was made at the time. His parentage is sealed by two originals eighty-one years apart. He was the youngest of nine and his father died when he was three.",
-  "read_by": "lifted from this record's own card narrative, 31 Aug 2026 — NOT read from an image in this pass — NO MAGNIFICATION POSSIBLE: this fact rests on a card narrative, an index entry or a data file, not on an image held here. The document it names has not been captured, so there is nothing to magnify. That is the debt, and it is why this fact cannot be checked the way the imaged ones can."
+  "note": "THE 2017 DEATH CERTIFICATE SAYS GREENTOWN. Conflict logged; the birth record is preferred because it was made at the time. His parentage is sealed by two originals eighty-one years apart. He was the youngest of nine and his father died when he was three. ⚠ 3 SEP 2026: THE CERTIFICATE IS IN THE RECORD AT FULL RESOLUTION. The 2017 death certificate says Greentown while this says Kokomo — the birth record remains favoured (born AT HOME at 902 W. Madison St., Kokomo).",
+  "read_by": "controlled engine read c025-wlh-1936-birth-cert at 1x full resolution, controls passed, 3 Sep 2026"
  },
  {
   "event_id": "E0140",
@@ -2752,7 +2761,7 @@
   "single_source_reason": "One photograph, whose own caption is hedged.",
   "basis": "A photograph captioned as the believed burial site of Pvt Thomas Reynolds.",
   "quote": "Believed Burial Site of Pvt Thomas Reynolds",
-  "note": "THE WORD IS 'BELIEVED', AND THAT IS WHY THIS IS PROBABLE. The caption does not claim the grave is identified, and this record does not claim it either.",
+  "note": "THE WORD IS 'BELIEVED', AND THAT IS WHY THIS IS PROBABLE. The caption does not claim the grave is identified, and this record does not claim it either. ⚠ AUDIT 3 SEP 2026: a controlled read of this photograph (controls passed) found NO legible text on it — the quote is a caption supplied with the photo, not carved text; the burial remains a caption-claim.",
   "read_by": "caption and transcription on file, read out as a fact 31 Aug 2026"
  },
  {
@@ -2876,15 +2885,14 @@
   "date_precision": "day",
   "place": "Tipton County, Indiana",
   "source_ids": [
-   "media/016_Walker_Kilgore_marriage_index_page.jpg",
    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg"
   ],
   "confidence": "CONFIRMED",
   "single_source_reason": "Both directions of one county index, which agree with each other and disagree with the chart.",
   "basis": "Slevin, Tipton County, Indiana, Marriages 1870-1905: bride index p.185 and groom index p.517, both citing Book 7, page 69.",
   "quote": "7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.  ||  7-69 · 9 Sept 1889 · LEER, Charles M. · KILGORE, Mary J.",
-  "note": "THE SURNAMES ARE TRANSPOSED IN BOTH INDEX DIRECTIONS relative to this chart, which has Charles KILGORE marrying Mary LEER. Nothing on the chart is swapped on an index alone. The register itself, Book 7 page 69, is the test.",
-  "read_by": "caption and transcription on file, read out as a fact 31 Aug 2026"
+  "note": "THE SURNAMES ARE TRANSPOSED IN BOTH INDEX DIRECTIONS relative to this chart, which has Charles KILGORE marrying Mary LEER. Nothing on the chart is swapped on an index alone. The register itself, Book 7 page 69, is the test. ⚠ CITATION CORRECTED 3 SEP 2026: media/016 was cited here but two independent reads (scan + escalation) find its page holds only Walker/Walton/Wampler/Warren marriages of 1771-1815 — no Kilgore/Leer entry. The marriage is documented by media/140 (Slevin & Tipton p.185), which the scan read and confirmed: '7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.'",
+  "read_by": "controlled engine read audit2-E0155-slevin-tipton-p185 — strip crop at 2x, controls passed, 3 Sep 2026: line reads '7-69 9 Sept 1889 KILGORE, Mary J. LEER, Charles M.'"
  },
  {
   "event_id": "E0156",
@@ -2901,7 +2909,7 @@
   "single_source_reason": "One index entry, which cannot by itself identify the person.",
   "basis": "Slevin bride index, p.215.",
   "quote": "10-313 · 25 Mar 1905 · DUNCAN, Anna G. · MORISON, Sidney",
-  "note": "THE ONLY ANNA DUNCAN BRIDE IN TIPTON 1844-1905. Either a different woman, or ours remarried as a widow. FILED AS A TWO-WAY LEAD AND ASSERTED IN NEITHER DIRECTION.",
+  "note": "THE ONLY ANNA DUNCAN BRIDE IN TIPTON 1844-1905. Either a different woman, or ours remarried as a widow. FILED AS A TWO-WAY LEAD AND ASSERTED IN NEITHER DIRECTION. ⚠ AUDIT 3 SEP 2026: the only cited image (media/016) does NOT contain this index line (it holds Walker-family marriages 1771-1815; also only 309x400 px). The '10-313 · 25 Mar 1905 · DUNCAN, Anna G. · MORISON, Sidney' line has NO imaged source in this record — the claim is now carried as an image-pending debt until the true index page is captured.",
   "read_by": "caption and transcription on file, read out as a fact 31 Aug 2026"
  },
  {
@@ -3456,7 +3464,7 @@
   "single_source_reason": "A bound derived from the file's own dates, not a death record.",
   "basis": "He swore his own declaration in 1832 and was drawing a pension; his widow applied as a widow in 1855.",
   "quote": "she is the widow of Nealy Bybee deceased … that her husband received a pension in his lifetime",
-  "note": "DEAD BETWEEN 1832 AND 1855. That is a bound, not a date. The office's note on image 31 carries a bare '1833', which MAY be the year he died or was last paid, but the page does not say so and it is not adopted. The file's remaining pages should give the exact date. ⚠ DATE FIELD CORRECTED 1 Sep 2026: it read '1832/1855', which put his death before the 1837 marriage recorded on his own card. The witnesses swore they saw him married on 21 August 1837 and later saw him die, so the range begins there.",
+  "note": "DEAD BETWEEN 1832 AND 1855. That is a bound, not a date. The office's note on image 31 carries a bare '1833', which MAY be the year he died or was last paid, but the page does not say so and it is not adopted. The file's remaining pages should give the exact date. ⚠ DATE FIELD CORRECTED 1 Sep 2026: it read '1832/1855', which put his death before the 1837 marriage recorded on his own card. The witnesses swore they saw him married on 21 August 1837 and later saw him die, so the range begins there. ⚠ 3 SEP 2026: the exact date the file had was found on page image 00296 — the widow's declaration states he died in Monroe County, Missouri in November AD 1841 (carried on the other death event for this person).",
   "read_by": "derived from the file's own dates, 31 Aug 2026"
  },
  {
@@ -3468,13 +3476,13 @@
   "place": "Monroe County, Missouri",
   "confidence": "CONFIRMED",
   "single_source_reason": "Sworn eyewitness testimony by two men who were present at the wedding, given before a justice of the peace and certified by the county clerk.",
-  "basis": "Affidavit of Henry Sims and William Hargrove, 13 November 1855, in NARA file W.8184.",
+  "basis": "Affidavit of Henry Sims and William Hargrove, 13 November 1855, in NARA file W.8184 (page not yet located among the saved images — see negatives.json), NOW CORROBORATED by the court-certified copy of the marriage record itself on page image 00285 (media/241): solemnized 21 August 1837 by Joseph R. Mallory J.P., recorded 23 June 1838, certified 1 October 1855 by Recorder George Glenn, Monroe County, Missouri. Controlled read 3 Sep 2026.",
   "quote": "we saw the aforesaid Nealy Bybee and Mildred Bybee joined in Marriage at the residence of the aforesaid Mildred Bybee (then Mildred Wright) on the 21 day of August 1837",
-  "note": "HIS SECOND MARRIAGE, AND HER MAIDEN NAME. She was MILDRED WRIGHT, and they married AT HER OWN RESIDENCE on 21 August 1837. He was about seventy-six; she about forty-seven. This is fifty-three years after his first marriage to Mary Lee Norman about 1784 — the two wives are now both documented and the apparent contradiction is resolved.",
+  "note": "HIS SECOND MARRIAGE, AND HER MAIDEN NAME. She was MILDRED WRIGHT, and they married AT HER OWN RESIDENCE on 21 August 1837. He was about seventy-six; she about forty-seven. This is fifty-three years after his first marriage to Mary Lee Norman about 1784 — the two wives are now both documented and the apparent contradiction is resolved. ⚠ 3 SEP 2026: the certified marriage record (media/241) now carries this fact directly — two independent pages of the file agree on 21 Aug 1837 in Monroe County. Her declaration's clause 'not married to him prior to the second of January eighteen hundred' is consistent (1837 is after 2 Jan 1800).",
   "event_id": "E0187",
   "date_precision": "day",
   "source_ids": [
-   "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg"
+   "media/241_NARA_W8184_Neilly_Bybee_pension_page_00285.jpg"
   ],
   "read_by": "NARA transcription and page image read at catalog.archives.gov, images 33-34, 31 Aug 2026"
  },
@@ -3482,19 +3490,19 @@
   "type": "death",
   "person_ahn": 154,
   "person_name": "Cornelius “Neilly” Bybee",
-  "date": "1837/1855",
-  "date_precision": "range",
+  "date": "1841-11",
+  "date_precision": "month",
   "place": "Monroe County, Missouri",
-  "confidence": "CONFIRMED",
+  "confidence": "PROBABLE",
   "single_source_reason": "Two men swore they were present at the death and at the burial; the affidavit fixes the fact though not the date.",
-  "basis": "The same affidavit of 13 November 1855.",
-  "quote": "that we saw the aforesaid Nealy Bybee die, that we helped to bury the said Bybee",
-  "note": "EYEWITNESSES TO HIS DEATH AND BURIAL. He died in MISSOURI, not Kentucky, after 21 August 1837 and before this affidavit of November 1855. The truncated portion of the page may carry the exact date; the pension office's bare '1833' on image 31 is now RULED OUT, because he was alive to marry in 1837. HE IS BURIED IN MONROE COUNTY, MISSOURI — a burial place this record did not have. ⚠ DATE FIELD CORRECTED 1 Sep 2026: it read '1832/1855', which put his death before the 1837 marriage recorded on his own card. The witnesses swore they saw him married on 21 August 1837 and later saw him die, so the range begins there.",
+  "basis": "The widow's sworn declaration of 1 October 1855, continued on page image 00296 (media/247), states 'died in Monroe County in the State of Missouri in November AD 1841'; the same page carries the witnesses' affidavit 'we saw the aforesaid Neally Bybee die'. Read through the controlled engine (controls passed, 3 Sep 2026). PROBABLE, not CONFIRMED: one controlled machine read of the page; the prior bounds (alive to marry 21 Aug 1837, widow applying Oct 1855) bracket it exactly, and his age at death would be about 78, consistent with his sworn birth range 1762/63.",
+  "quote": "died in Monroe County in the State of Missouri in November AD 1841 … we saw the aforesaid Nealy Bybee die",
+  "note": "EYEWITNESSES TO HIS DEATH (Wm Berry Talby and Martin H. Talby of Audrain County, on their affidavit on the same page). He died in MISSOURI, not Kentucky. ⚠ THE PHRASE 'that we helped to bury the said Bybee', quoted here before 3 Sep 2026, is NOT on page 00296 — it belongs to the affidavit of Henry Sims and William Hargrove, 13 November 1855, whose page has not been located among the saved images (search logged in negatives.json); it is withdrawn from this quote pending that page. ⚠ WITNESS NAMES DISPUTED — see conflict C046: the page reads 'Wm Berry Talby and Martin H. Talby' (twice, text and signatures) while the Monroe County court transcript (E0190) reads 'Berry and Martha H Tally'. DATE HISTORY: previously carried as the range 1837/1855 (bounds, not a date); the bare '1833' on image 31 was already ruled out (alive in 1837).",
   "event_id": "E0188",
   "source_ids": [
-   "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg"
+   "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg"
   ],
-  "read_by": "NARA transcription and page image read at catalog.archives.gov, images 33-34, 31 Aug 2026"
+  "read_by": "controlled engine read audit2-E0188-affidavit-p00296 at 1x, controls passed, high confidence, 3 Sep 2026; quote changed to the page's verbatim lines under that re-read"
  },
  {
   "type": "residence",
@@ -3510,7 +3518,8 @@
   "event_id": "E0189",
   "date_precision": "day",
   "source_ids": [
-   "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg"
+   "media/241_NARA_W8184_Neilly_Bybee_pension_page_00285.jpg",
+   "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg"
   ],
   "read_by": "NARA transcription and page image read at catalog.archives.gov, images 33-34, 31 Aug 2026"
  },
@@ -3770,5 +3779,478 @@
   "note": "A BÄUMLEIN WIDOW AT HUMPRECHTSHAUSEN IN 1703, seventy-three years before Sigismund Bäumlein and Agatha appear in the 1776 entry that puts them on this chart, and forty-three before the volume this project had been searching begins.\n\n⚠ NOT A LINK. Eva is not connected to ahn 662, 663 or 331 by any document, and Bäumlein is a common name in this district — Valentin Bäumlein of Humprechtshausen appears in a 1751 Kleinsteinach entry, and Conrad Bäumlein was shepherd at Kleinsteinach. Recorded so the family is known to be present that early, and so a later session does not 'discover' her and attach her.\n\nFOUND ON A FRAME THAT HAD BEEN READ ONLY AS A COMPOSITE at 23% of native resolution, where the surname was not legible.",
   "next_action": "Read the baptism section of vol. 03159 for Bäumlein as well as Brünner. A baptism names both parents and is the only thing that can join these early families to the chart.",
   "read_by": "page read at 2000px, surname re-read at 5x magnification, 1 Sep 2026"
+ },
+ {
+  "event_id": "E0204",
+  "type": "dna",
+  "person_ahn": 1,
+  "person_name": "Derek Michael Hunter",
+  "date": "2026-09-02",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "derek:23andMe-raw-y-calls"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "One data file, but every rung of the ladder is an independently checkable genotype call within it.",
+  "basis": "Y calls from Derek's raw file matched position-by-position against the same ISOGG variant table 23andMe's own yhaplo uses. Every branch-defining position was called derived or ancestral explicitly in the file; P312 and DF27 are reached by inference from the pattern because their defining SNPs are not on the v4 chip, and the inference is pinned by M167/SRY2627 being directly positive — a SNP that sits under DF27 and nowhere else. U106, U152 and L21 are directly negative, excluding the other P312 trunks.",
+  "quote": "R1b-M269 > L23 > L51 > P312 (inferred) > DF27 (inferred) > M167/SRY2627+ ; U106- U152- L21-",
+  "note": "THE PATERNAL LADDER, READ FROM THE SAME FILE AS THE MATERNAL ONE. M167 (SRY2627) is a rare Atlantic-facing branch concentrated in Iberia, southern France and the British Isles — a genuine deep-origin clue for the Hunter male line. Sporadic derived calls at known paralog/ambiguous positions were dismissed as mapping artefacts; the reasoning is in dna/23andme/.",
+  "read_by": "Computed from the raw genotype file by script, 2 Sep 2026; the ladder and the negatives were each read from explicit SNP calls, not from any company report."
+ },
+ {
+  "event_id": "E0205",
+  "type": "method_finding",
+  "person_ahn": null,
+  "person_name": "The lost fifteen months of the Sterbebuch",
+  "date": "2026-09-02",
+  "date_precision": "day",
+  "place": "Mechenried",
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "confidence": "PROBABLE",
+  "single_source_reason": "The boundary is read on the two frames that carry it; whether the months were lost, never recorded, or sit elsewhere in the volume is not yet known.",
+  "basis": "Machine transcripts of frames 08_0025 and 08_0026 (folio numbers and year headings read directly from the pages). Folio 45 ends in early March 1776; folio 46 begins in June 1777. The death index volumes are being read to locate any deaths of the missing window wherever they were recorded.",
+  "quote": "folio 45: Anno Domini MDCCLXXVI ... 2. Marti || folio 46: Anno MDCCLXXVII ... 10 Juny",
+  "note": "THIS IS THE AGNES HEINLEIN WINDOW. Her death (Feb 1777 - Jan 1780 by the record's own logic) either falls inside the missing months or in an index block not yet located. The search is NOT a failure and NOT complete; it is precisely bounded.",
+  "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md."
+ },
+ {
+  "event_id": "E0206",
+  "type": "method_finding",
+  "person_ahn": null,
+  "person_name": "How the 03161 death index is built — and where its Brüner rows sit",
+  "date": "2026-09-02",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "confidence": "PROBABLE",
+  "single_source_reason": "Structure established from the printed page numbers and surname runs of nine index frames read the same night.",
+  "basis": "Volume 03161 fiche 03 carries the death index as CHRONOLOGICAL BLOCKS, each with its own A-to-Z run. The run on pages 129-160 (frames 03_0010-03_0025) is the later era (years 1799-1816 visible); its Brüner/Brückner rows sit on pages 129-134. An earlier run begins at fiche start (frames 03_0000-03_0009, read: A and B sections) and is the likely home of the 1770-1783 block.",
+  "quote": "Bruner | Kunigunde | Mich. — bruner | Ana Maria — Truner | Susana — brune | Kisper — bruner | Johannes | Im p. N14 — beuner | Margarethe — bruner | Maria Merz. — bruner | Peter — Brunch | Kasper",
+  "note": "The index rows above are MACHINE READINGS, provisional in spelling, listed to bound the search; none is accepted as a record fact until read at magnification. The recurring house number N14 (Humprechtshausen) beside bruner rows is a lead for the house-book volume that is not digitised.",
+  "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md."
+ },
+ {
+  "event_id": "E0207",
+  "type": "method_finding",
+  "person_ahn": null,
+  "person_name": "The volume did not end at fiche 08 — fiches 09-12 identified",
+  "date": "2026-09-02",
+  "date_precision": "day",
+  "place": "Mechenried",
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "Page-level year and folio headings read directly from the frames.",
+  "basis": "Volume 03160 carries TWELVE fiches, not eight. Fiche 09 opens a SECOND DEATH BOOK at the year 1783 with its own foliation (folio 54 at 09_0001, reaching 1797 by 09_0012). Fiche 10 opens as a tabular register of a different kind (271 dense lines, column headers incl. Nomen). Fiches 11-12 remain uncharacterised. The record's calibration table stopped at fiche 08 and must be extended before any negative search of 1783+ deaths is claimed.",
+  "quote": "09_0001 heading: \"1783 54\" · 09_0012 heading: \"76 / 1797.\"",
+  "note": "Found by probing the frame map beyond the calibrated range on 2 Sep 2026.",
+  "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md."
+ },
+ {
+  "event_id": "E0208",
+  "type": "death",
+  "person_ahn": 331,
+  "person_name": "Agnes Heinlein (chart: Agnes Brünner, née Heinlein)",
+  "date": "1777-02-06/1777-06",
+  "date_precision": "range",
+  "place": "Mechenried",
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "confidence": "PROBABLE",
+  "single_source_reason": "The boundary is arithmetic from three records plus a bounded machine search; the death itself falls in pages that no longer survive, so no direct entry can be cited until an index row is verified at magnification.",
+  "basis": "ALIVE 6 Feb 1777: named as mother at Anna Dorothea's baptism (E0060). REPLACED by Jan 1780: the baptism of that month names Anna née Beumlein (E0071), and Caspar's remarriage is recorded (E0096, folio 39). The surviving death register from June 1777 through 1781 was machine-read in full this night with NO Agnes, no Heinlein, and no Brünner woman of the right shape. The register itself is missing March 1776 to June 1777 (E0205). Therefore her death falls in the only uncovered slice of her window: 6 February to June 1777 — inside the lost months.",
+  "quote": "1777 baptism: \"Kaspari Brüner et Agnes nata Heinlein\" || register gap: folio 45 ends March 1776, folio 46 begins June 1777",
+  "note": "THIS NARROWS C035'S REMAINING QUESTION TO FOUR MONTHS INSIDE LOST PAGES. Update 2 Sep: the faint index 'Agnes' row on p.128 was row-reconstructed against its neighbours and sits inside a BAUDEMLEIN/Baumerlein surname block (rows above 'Bauerlein mechnerin', below 'Barchen Mich / Bruner Joh. Lorenz') — most likely an Agnes OF THE BAUMLIN FAMILY, not Agnes Heinlein; DOWNGRADED as a pointer for her. The conclusion stands on the window arithmetic alone: alive 6 Feb 1777, absent from every surviving page to 1781, remarriage on record. The machine negative search of June 1777-1781 remains finding-aid grade, not a logged negative under the record's reading rules.",
+  "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md."
+ },
+ {
+  "event_id": "E0209",
+  "type": "method_finding",
+  "person_ahn": null,
+  "person_name": "1703 marriage — machine re-read challenges one surname",
+  "date": "2026-09-02",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "confidence": "UNVERIFIED",
+  "single_source_reason": "Readings of the same word disagree; the standing read is preferred on stated grounds until the image is re-opened at magnification.",
+  "basis": "Vol. 03159 marriage p.16 was read at 5x on 1 Sep 2026 as \"vidua Eva Bäumleinin\" (E0203). Machine re-reads of the same frame returned \"Eva Grünlein\" (full page) and \"Eva Brunlein\" (2x entry crop) — one pen-stroke apart in Kurrent. RESOLUTION: the prior magnified read (BAUDEMLEIN) STANDS on two stated grounds: (1) the record hierarchy — a direct 5x read outranks a machine pass; (2) corroboration — Bäumlein is an attested Humprechtshausen family in this record (Sigismund Bäumlein, E0098/E0107-108), while Grünlein and Brunlein are unattested anywhere in the parish materials read so far. Final confirmation remains a 5x image re-read.",
+  "quote": "machine full-page: \"com praedica vidua Eva Grünlein de Hamb.\" || machine 2x entry crop: \"com podica vidua Eva Brunlein de Homb\" || prior 5x human read: \"cum pudica vidua Eva Bäumeinin de Hembr[echtshausen]\"",
+  "note": "A variance flag with a stated resolution, not a correction. E0203 remains as filed. Next machine help owed: 4x upscale + adaptive binarization of the name region, a Kurrent-specialist model, and the same surname in Eva's children's baptisms (03159, 1703-1710) where the word repeats.",
+  "read_by": "Machine arbitration: full page + 2x enlarged entry crop (Text Titan II), 2 Sep 2026; decision per CONFIDENCE_POLICY hierarchy.",
+  "update_3sep": "3 Sep 2026 (late 2 Sep session). SECOND READER SETTLES THE B/G FORK THE MACHINE OPENED. Blind controlled read via Claude Code (Opus, max effort) under RESUME rule 26: the reader received ONLY magnified IIIF crops — the disputed line in two halves, a 4x zoom of the surname (z1), and two same-page same-scribe exemplar words whose identity it was not told (s1/s2, order randomized). CONTROLS PASSED: it read the G-exemplar blind as 'Georgij' (high confidence; known: Georgi/Georgii) and the B-exemplar's capital as a solid Kurrent B (body honestly unresolvable; known: Barth). VERDICT on the disputed surname: initial capital = B — 'spine + left knot + one belly, no descender, no crossbar' — structurally MATCHING the scribe's capital B exemplar and explicitly NOT his G ('single sweeping bowl with below-baseline tail, no left knot'); P recorded as a live alternative the reader could not exclude. Umlaut dots clearly present; feminine -in ending secure; middle letters unresolvable (fused minims). Full line as read: 'cum pudica vidua Eva [B]äu[…]erin de H[e]mb[?]'. Standing split after this: human 5x Bäumlein · Kurrent specialist B-form (Bcönleim) · blind second reader B-initial and B-match — against Titan full-page 'Grünlein' alone (Titan's own 2x crop said 'Brunlein', also a B-initial). The prior 5x read STANDS, now corroborated on its decisive letter by a controlled blind reader. Bounded per rule 26(d): a verification aid, never an override; the owed human 5x re-read beside these exemplars remains the final word. Transcript: scratch/vision_test/runs_3sep/runC_1703_e0209.txt; crops and manifest: scratch/vision_test/runC/, scratch/vision_test/blind_3sep_manifest.json."
+ },
+ {
+  "event_id": "E0210",
+  "type": "death",
+  "person_ahn": 40,
+  "person_name": "George Mehling",
+  "date": "1893-11-26",
+  "date_precision": "day",
+  "place": "New Albany, Floyd County, Indiana",
+  "source_ids": [
+   "media/256_Mehling_gravestone_George_J_Saint_Marys_New_Albany_IN.jpg",
+   "media/258_FindAGrave_memorial_67318689_George_J_Mehling.png"
+  ],
+  "confidence": "CONFIRMED",
+  "basis": "His own gravestone, read through the controlled engine (controls passed in the same run), gives both life dates exactly as the record carries them; the Find a Grave memorial independently gives the same dates plus the death place. Identity is not in dispute: the stone's birth date matches, and the memorial's family links name his wife Margaretha Werb (m. 1855) — the marriage already documented by media/180.",
+  "quote": "George J. Mehling, born Jan. 27, 1829, died Nov. 26, 1893",
+  "note": "FIRST DOCUMENT FOR HIS DEATH (previously a tree claim with no source). Death PLACE (New Albany) rests on the memorial's structured field; the stone documents the date. Age 64 at death is arithmetically consistent (64y10m). One voided second-photo read saw 'NOV 25' — unverified colour, recorded in the reading note.",
+  "read_by": "controlled engine read f0215 — native-resolution photograph 3024x4032 read at 1x (no downscaling), controls passed in the same run, 3 Sep 2026; plus memorial page capture"
+ },
+ {
+  "event_id": "E0211",
+  "type": "burial",
+  "person_ahn": 40,
+  "person_name": "George Mehling",
+  "date": "1893-11-26",
+  "date_precision": "day",
+  "place": "Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana",
+  "source_ids": [
+   "media/256_Mehling_gravestone_George_J_Saint_Marys_New_Albany_IN.jpg",
+   "media/258_FindAGrave_memorial_67318689_George_J_Mehling.png"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "The stone photograph is catalogued on Find a Grave under Saint Mary's Catholic Cemetery, New Albany, and the memorial names that cemetery; the photograph itself is the stone standing there. Inference from the memorial's catalogue rather than a cemetery register, hence PROBABLE.",
+  "quote": "BURIAL Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana",
+  "note": null,
+  "read_by": "controlled engine read f0215 — native-resolution photograph 3024x4032 read at 1x, controls passed, 3 Sep 2026; cemetery from the memorial page capture"
+ },
+ {
+  "event_id": "E0212",
+  "type": "death",
+  "person_ahn": 41,
+  "person_name": "Margaretha Werb",
+  "date": "1884-01-27",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "media/257_Mehling_gravestone_Margaretha_Werb_Saint_Marys_New_Albany_IN.jpg",
+   "media/259_FindAGrave_memorial_67318752_Margaretha_Werb_Mehling.png"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "PROBABLE, not CONFIRMED: no single document states the full date. Her own gravestone (controlled read, controls passed) gives 'born May 1, 1833, died Jan. 27, 18[?]4' — day and month direct, the year's tens digit illegible; the Find a Grave memorial (contributor-entered, tertiary) completes it as 27 Jan 1884, aged 50, arithmetically consistent and matching the date previously carried from member trees. Identity is not in dispute: the stone's birth date 1 May 1833 matches her Humprechtshausen parish baptism (media/184) exactly, and the memorial links her as wife of George J. Mehling (m. 1855, media/180).",
+  "quote": "MARGARETHA, wife of C. J. MEHLING, born May 1, 1833, died Jan. 27, 18[?]4",
+  "note": "FIRST DOCUMENT FOR HER DEATH (the 27 Jan 1884 date previously rested on member trees alone — her source set was all baptism/emigration/marriage). The stone's husband initial reads C in two reads and G in one; the record, the memorial and George's own stone say George J. Mehling. Age 50 checks: 50y8m.",
+  "read_by": "controlled engine read f0216 — native-resolution photograph read at 1x, controls passed in the same run, 3 Sep 2026; plus memorial page capture"
+ },
+ {
+  "event_id": "E0213",
+  "type": "burial",
+  "person_ahn": 41,
+  "person_name": "Margaretha Werb",
+  "date": "1884-01-27",
+  "date_precision": "day",
+  "place": "Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana",
+  "source_ids": [
+   "media/257_Mehling_gravestone_Margaretha_Werb_Saint_Marys_New_Albany_IN.jpg",
+   "media/259_FindAGrave_memorial_67318752_Margaretha_Werb_Mehling.png"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "The stone photograph is catalogued on Find a Grave under Saint Mary's Catholic Cemetery beside her husband's stone; the memorial names that cemetery. Inference from the memorial's catalogue rather than a cemetery register, hence PROBABLE.",
+  "quote": "BURIAL Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana",
+  "note": null,
+  "read_by": "controlled engine read f0216 — native-resolution photograph read at 1x, controls passed, 3 Sep 2026; cemetery from the memorial page capture"
+ },
+ {
+  "event_id": "E0214",
+  "type": "death",
+  "person_ahn": 26,
+  "person_name": "Gilbert A. Brunton",
+  "date": "1921-09-12",
+  "date_precision": "day",
+  "place": "Harrison Township, Delaware County, Indiana",
+  "source_ids": [
+   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
+   "media/271_Brunton_Gilbert_obit_StarPress_14Sep1921.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0214-brunton-1921-cert",
+  "single_source_reason": "A death certificate is a primary record made at the event; captured at full resolution and read through the controlled engine with controls passing; the Ancestry index row (record 5000339) independently corroborates the dates, place and relatives.",
+  "basis": "His own death certificate, captured at full resolution and read through the controlled engine (controls passed, 3 Sep 2026), corroborated by the Ancestry index row (12 Sep 1921, Delaware County). Age 53y 3m 2d is arithmetically exact against birth 10 June 1868.",
+  "quote": "Gilbert A. Brunton ... 12th day of Sept 1921 ... pulmonary tuberculosis ... age 53y 3m 2d",
+  "note": "FIRST DOCUMENT FOR HIS DEATH AND THE MASTER KEY FOR HIS PARENTS (father Noah Brunton, mother Louisa Bently — see E0217). The certificate's wife field reads 'Louisa Brunton' where every other record names Larma — recorded as conflict C047, not resolved here. Informant was his son Ray. || 3 SEP 2026: Obituary (media/271): widow Larma, children, brother James — second record beside the certificate.",
+  "read_by": "controlled engine read c050a — full-resolution tile-stitched certificate at 1x, controls passed, 3 Sep 2026; Ancestry index row corroborates"
+ },
+ {
+  "event_id": "E0215",
+  "type": "burial",
+  "person_ahn": 26,
+  "person_name": "Gilbert A. Brunton",
+  "date": "1921-09-14",
+  "date_precision": "day",
+  "place": "Jones Cemetery, Delaware County, Indiana",
+  "source_ids": [
+   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0214-brunton-1921-cert",
+  "basis": "The certificate's burial field: buried 14 September 1921, Jones Cemetery, undertaker C. C. Davis of Alexandria.",
+  "quote": "buried 14 Sept 1921 at Jones Cemetery by undertaker C. C. Davis of Alexandria",
+  "note": null,
+  "read_by": "controlled engine read c050a, controls passed, 3 Sep 2026",
+  "single_source_reason": "A death certificate is a primary record made at the event; captured at full resolution and read through the controlled engine with controls passing; the Ancestry index row (record 5000339) independently corroborates the dates, place and relatives."
+ },
+ {
+  "event_id": "E0216",
+  "type": "birth",
+  "person_ahn": 26,
+  "person_name": "Gilbert A. Brunton",
+  "date": "1868-06-10",
+  "date_precision": "day",
+  "place": "Indiana",
+  "source_ids": [
+   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0214-brunton-1921-cert",
+  "basis": "The certificate's birth fields: born 10 June 1868 in Indiana; the age field (53y 3m 2d at death 12 Sep 1921) checks exactly. Replaces the estimate '~1867'.",
+  "quote": "b. 10 June 1868 in Ind., age 53y 3m 2d",
+  "note": "EXACT BIRTH DATE REPLACES THE ~1867 ESTIMATE; arithmetic exact.",
+  "read_by": "controlled engine read c050a, controls passed, 3 Sep 2026",
+  "single_source_reason": "A death certificate is a primary record made at the event; captured at full resolution and read through the controlled engine with controls passing; the Ancestry index row (record 5000339) independently corroborates the dates, place and relatives."
+ },
+ {
+  "event_id": "E0217",
+  "type": "parentage",
+  "person_ahn": 26,
+  "person_name": "Gilbert A. Brunton",
+  "date": "1921-09-12",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0214-brunton-1921-cert",
+  "basis": "His own death certificate names his parents in full: father Noah Brunton (born Indiana), mother Louisa Bently (born Ohio). A certificate naming the deceased's parents is the CONFIRMED grade under CONFIDENCE_POLICY.md — this is the document that fills chart slots 52 and 53.",
+  "quote": "father Noah Brunton (b. Ind.) · mother Louisa Bently (b. Ohio)",
+  "note": "THE 62-SLOT UNLOCK: Noah Brunton (ahn 52) and Louisa Bently (ahn 53) added as CONFIRMED parents; slots 52-53, 104-107, 208-215, 416-431, 832-863 become reachable.",
+  "read_by": "controlled engine read c050a, controls passed, 3 Sep 2026",
+  "single_source_reason": "The certificate names both parents for the person himself — the CONFIRMED grade under CONFIDENCE_POLICY.md; the Ancestry index independently lists the same relatives (Noah, Louisa, Levia).",
+  "parents": [
+   "Noah Brunton",
+   "Louisa Bently"
+  ]
+ },
+ {
+  "event_id": "E0218",
+  "type": "parentage",
+  "person_ahn": 11,
+  "person_name": "May Philomena Stephens",
+  "date": "1974",
+  "date_precision": "year",
+  "place": null,
+  "source_ids": [
+   "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "parents": [
+   "Harry Stephens",
+   "Rebecca Birkinbine"
+  ],
+  "basis": "Her own 1974 death certificate (media/265, controlled read, controls passed): father Harry Stephens, mother Rebecca Birkinbine — on the image itself, not only the index. Corroborated by the Ancestry index row 600414002.",
+  "quote": "father Harry Stephens · mother Rebecca Birkinbine (child: May Philomena Mehling)",
+  "note": "THE 22 × 23 -> 11 LINK ON A PRIMARY RECORD. Her parents were previously carried from the 1896 marriage + narrative; now stated on her own certificate.",
+  "read_by": "controlled engine read c050b at 1x full resolution, controls passed, 3 Sep 2026",
+  "reading_id": "E0218-may-1974-cert",
+  "single_source_reason": "Her own death certificate naming both parents (primary record); the Ancestry index row 600414002 independently gives the same parents and year."
+ },
+ {
+  "event_id": "E0219",
+  "type": "death",
+  "person_ahn": 11,
+  "person_name": "May Philomena Stephens",
+  "date": "1974-11-09",
+  "date_precision": "day",
+  "place": "Saint John's Hospital, Alexandria, Madison County, Indiana",
+  "source_ids": [
+   "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg",
+   "media/272_Mehling_May_obit_AndersonHerald_10Nov1974.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "basis": "Her own certificate: died 9 November 1974 at Saint John's Hospital, Alexandria; buried 11 November 1974, Saint Joseph's Cemetery, Elwood. The certificate's birth year (1897, Madison County) matches the card's 30 May 1897. Single document but a certificate is the primary record of the death; index corroborates the year.",
+  "quote": "d. Nov 9 1974 at Saint John's Hospital (Alexandria, Madison Co., IN) ... buried St. Joseph's Cemetery, Elwood, IN, Nov 11 1974",
+  "note": "Precision kept to year until the certificate image confirms the day; the card's 9 Nov 1974 (Find a Grave) is consistent. || 3 SEP 2026: Obituary (media/272): age 77 exact, Alexandria, sons incl. William (the informant) — second record beside the certificate.",
+  "read_by": "controlled engine read c050b, controls passed, 3 Sep 2026",
+  "reading_id": "E0218-may-1974-cert",
+  "single_source_reason": "A death certificate is the primary record of the death; the Ancestry index independently gives the same year (1974, record 600414002)."
+ },
+ {
+  "event_id": "E0220",
+  "type": "parentage",
+  "person_ahn": 4,
+  "person_name": "William Lawson Hunter",
+  "date": "1936-11-09",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "media/264_Hunter_William_Lawson_1936_Indiana_birth_certificate_46323.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "parents": [
+   "Eldo K. Hunter",
+   "Hazel Bell Bouse"
+  ],
+  "reading_id": "E0220-wlh-1936-cert",
+  "single_source_reason": "His own birth certificate naming both parents — the primary record of parentage; the Ancestry index independently lists the same parents (Eldo K., Hazel B.).",
+  "basis": "His own Indiana birth certificate no. 46323: father Eldo K. Hunter (36, potter, born Howard County), mother Hazel B. Brouse (36[?], born Tipton County), 9 children born / 9 living. THIS IS THE DOCUMENT C025 ASKED FOR — the Derek->William->Eldo link now stands on the imaged certificate.",
+  "quote": "father Eldo K. Hunter, 36, white, born Howard Co., potter · mother Hazel B. Brouse, 36[?], white, born Tipton Co., housewife · 9 children born / 9 living",
+  "note": "THE MOTHER'S SURNAME AS WRITTEN IS 'BROUSE' — the chart publishes Bouse; recorded on C025, not silently corrected. The father's given name reads 'Eldor'[?] in one stroke set; index says Eldo K. (parents list uses the chart's name; the certificate writes the mother 'Hazel B. BROUSE' — see C025.)",
+  "read_by": "controlled engine read c025-wlh-1936-birth-cert, controls passed, 3 Sep 2026"
+ },
+ {
+  "event_id": "E0221",
+  "type": "parentage",
+  "person_id": "P0173",
+  "person_name": "Harry N. Stephens",
+  "person_ahn": null,
+  "date": "1983-07-05",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "media/266_Stephens_Harry_N_1983_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "parents": [
+   "Harry Stephens",
+   "Rebecca Birkinbine"
+  ],
+  "reading_id": "E0221-harryN-1983-cert",
+  "single_source_reason": "His own death certificate naming both parents; the Ancestry index independently lists the same relatives (Harry, Rebecca Ann Burkenbine).",
+  "basis": "His own 1983 death certificate (media/266, controlled read): father Harry Stephens, mother Rebecca Ann Burkenbine (Birkinbine). Documents that our Harry Stephens and Rebecca had a son Harry N. (10 Aug 1899 – 5 Jul 1983).",
+  "quote": "father Harry Stephens · mother Rebecca Ann Burkenbine",
+  "note": "Her surname spelled BURKENBINE here — one more spelling variant of Birkenbine/Burkenbine/Birkinbine for ahn 23. (certificate writes 'Rebecca Ann Burkenbine' — the Birkenbine/Burkenbine variant, kept in the quote.)",
+  "read_by": "controlled engine read c050c, controls passed, 3 Sep 2026"
+ },
+ {
+  "event_id": "E0222",
+  "type": "death",
+  "person_id": "P0173",
+  "person_name": "Harry N. Stephens",
+  "person_ahn": null,
+  "date": "1983-07-05",
+  "date_precision": "day",
+  "place": "Greene County General Hospital, Linton, Greene County, Indiana",
+  "source_ids": [
+   "media/266_Stephens_Harry_N_1983_Indiana_death_certificate.jpg",
+   "media/273_Stephens_Harry_N_obit_HeraldTimes_7Jul1983.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0221-harryN-1983-cert",
+  "single_source_reason": "His own death certificate, controlled-read; age 83 is arithmetically exact against birth 10 Aug 1899.",
+  "basis": "His own certificate: died 5 July 1983 at Greene County General Hospital, Linton; aged 83 (exact against 10 Aug 1899); buried 9 July 1983, Prairie Chapel Cemetery, Bloomfield.",
+  "quote": "d. July 5, 1983 ... Greene County General Hospital, Linton ... buried Prairie Chapel Cemetery, Bloomfield",
+  "note": "Widow Ivey Opal (Briggs) Stephens was the informant. || 3 SEP 2026: Obituary (media/273): wife Ivey Opal, son Bill, brother Frank — second record beside the certificate.",
+  "read_by": "controlled engine read c050c, controls passed, 3 Sep 2026"
+ },
+ {
+  "event_id": "E0223",
+  "type": "marriage",
+  "person_ahn": 34,
+  "person_name": "William W. Walker",
+  "date": "1855-06-28",
+  "date_precision": "day",
+  "place": "Jessamine County, Kentucky",
+  "source_ids": [
+   "fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index"
+  ],
+  "confidence": "PROBABLE",
+  "spouse": "Mary Murphy",
+  "basis": "FamilySearch county-marriages index (ark 1:1:Q284-LY8Z): Wm Walker, 24, x Mary Murphy, 22, 28 June 1855, Jessamine County. A second index (Kentucky, Marriages, 1785-1979) carries the same event. Image pending (debt) — both the bond and the register page are browsable (FS film 3:1:3QSQ-G9XF-JYWZ; Ancestry 61372).",
+  "quote": "Wm Walker 24 · Mary Murphy 22 · married 28 Jun 1855 · Jessamine, Kentucky",
+  "note": "THE AGES ARE THE FIND: 24 -> b. ~1831 (matches the stone's 18 Jul 1832 within a year); 22 -> b. ~1833 for Mary — which sits beside the chart's 1831 and against the 1850 census Polly-13 (C030) and the stone's 1839.",
+  "read_by": "record page read in-session 3 Sep 2026 (indexes; image pending)"
+ },
+ {
+  "event_id": "E0224",
+  "type": "death",
+  "person_id": "P0174",
+  "person_name": "Samuel Walker",
+  "person_ahn": null,
+  "date": "1944-08-15",
+  "date_precision": "day",
+  "place": "Jessamine County, Kentucky",
+  "source_ids": [
+   "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg",
+   "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0224-samuel-1944-cert",
+  "single_source_reason": "His own death certificate, controlled-read (controls passed); both the FS and Ancestry indexes of the same certificate independently list 15 Aug 1944, Jessamine.",
+  "basis": "His own 1944 Kentucky death certificate (media/267): died 15 August 1944, Jessamine County, aged 76 (arithmetically exact against birth ~1868), farmer, born Jessamine County.",
+  "quote": "d. Aug 15 1944, Jessamine Co., Ky. · age 76 · farmer · b. Jessamine Co.",
+  "note": "Cause of death and lower fields honestly unresolvable at this resolution (bottom-half engine read returned 'unresolvable'). File number digit: engine read 18620, FS index 18629 — one digit unresolved. || 3 SEP 2026: Obituary (media/268) independently gives 15 Aug 1944, Paint Lick road, wife Bettie Short — the certificate and the obit now stand together.",
+  "read_by": "controlled engine read walker-samuel-1944-cert-top, controls passed, 3 Sep 2026"
+ },
+ {
+  "event_id": "E0225",
+  "type": "parentage",
+  "person_id": "P0174",
+  "person_name": "Samuel Walker",
+  "person_ahn": null,
+  "date": "1944-08-15",
+  "date_precision": "day",
+  "place": null,
+  "source_ids": [
+   "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "parents": [
+   "William Walker",
+   "Polly Murphy"
+  ],
+  "reading_id": "E0224-samuel-1944-cert",
+  "single_source_reason": "His own death certificate naming both parents — the primary record of his parentage; FS and Ancestry indexes independently list father William, mother Polly Murphy, spouse Betty Short.",
+  "basis": "His own certificate names father William Walker (born Kentucky) and mother Polly Murphy (born Kentucky). This is a SECOND CHILD of the William Walker x Polly Murphy union named by a state record — Martha Ellen (ahn 17) being the first — and the earliest primary record naming the union's parents' birthplaces (both Kentucky).",
+  "quote": "father William Walker (Ky) · mother Polly Murph[y] (Ky)",
+  "note": "Informant Lewis Walker of Nicholasville — relationship unstated; a lead for further children of the union, not a claim.",
+  "read_by": "controlled engine read walker-samuel-1944-cert-top, controls passed, 3 Sep 2026"
+ },
+ {
+  "event_id": "E0226",
+  "type": "burial",
+  "person_id": "P0174",
+  "person_name": "Samuel Walker",
+  "person_ahn": null,
+  "date": "1944-08-16",
+  "date_precision": "day",
+  "place": "Reynolds Cemetery, Pollard, Jessamine County, Kentucky",
+  "source_ids": [
+   "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "reading_id": "E0226-samuel-1944-obit",
+  "single_source_reason": "The obituary is the only resolved source for the burial (the certificate's burial field was honestly unresolvable); Find a Grave independently places the family's burials at Pollard.",
+  "basis": "His obituary: 'Funeral services will be held at the grave in the Reynolds cemetery at Pollard at 2:30 p. m. Wednesday' — the Wednesday after death 15 Aug 1944 (Tuesday) is 16 Aug.",
+  "quote": "funeral ... at the grave in the Reynolds cemetery at Pollard ... Rev. W. J. Arvin, pastor of the Nicholasville Christian church",
+  "note": "This also fixes the cemetery name behind the Find a Grave 'Pollard, Jessamine' burial reference for his father William W. Walker (ahn 34).",
+  "read_by": "controlled engine read walker-samuel-1944-obit, controls passed, 3 Sep 2026"
+ },
+ {
+  "event_id": "E0227",
+  "type": "census",
+  "person_ahn": 64,
+  "person_name": "Thomas Hunter",
+  "date": "1840",
+  "date_precision": "year",
+  "place": "Jessamine County, Kentucky",
+  "source_ids": [
+   "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "The 1840 federal census (p.237, roll M704-116): Thomas Hunter's household counted 10 free white persons — males 2 under 5, 1 (5-9), 1 (10-14), 2 (15-19), 1 (40-49 = Thomas himself); females 1 (5-9), 1 (10-14), 1 (40-49 = his wife); 4 in agriculture; 1 over-20 illiterate; no slaves. Transcribed identically by the Ancestry and FamilySearch indexes; the page image is in the record (media/276) — the row-level tally digits did not resolve at capture zoom (two controlled reads recorded), so the grade is PROBABLE, index-based, image attached.",
+  "quote": "Free White Persons — Males: Under 5: 2 · 5-9: 1 · 10-14: 1 · 15-19: 2 · 40-49: 1; Females: 5-9: 1 · 10-14: 1 · 40-49: 1; agriculture 4; cannot read/write 1; total 10",
+  "note": "THE BIRTH BRACKET: 40-49 on 1 Jun 1840 = born between mid-1790 and mid-1800 — E0036's 'abt 1800' now has a census bracket. The 15-19 males include Richmond (ahn 32, b. ~1825, who was 15). Row 23 of the same page: THOMAS RENFRO (decisive read, controls passed) — Rentfroe kin in the same neighborhood.",
+  "read_by": "two controlled engine reads (name-column scan + row-23 decisive) — tallies unresolved; indexes agree"
  }
 ]

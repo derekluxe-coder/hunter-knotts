@@ -1,0 +1,56 @@
+**No control images found** — only `t1.jpg` is present in the directory. The control calibration step is skipped; I will note reduced confidence accordingly.
+
+---
+
+## Document reading: t1.jpg
+
+**Header (page title, printed):** "Dubois. Vital Records 1839–1861"
+
+This is 19th-century American cursive (Spencerian), **not German Kurrent**. It is an English-language Indiana county marriage record.
+
+---
+
+### Licence portion (upper block)
+
+> *Know ye, that any person legally authorized to solemnize marriage…*
+> *to join in marriage as husband and wife,* **George Mahlin[g]**
+> **Margaret [W/M]earp** *and for so doing this shall be h[is]…*
+
+> *In testimony whereof, I* **B.B. El[t?]m[u?]len** *Clerk of*
+> *the* **[Dubois?]** *Circuit Court, hereunto subscribe my*
+> *name, and affix the seal of said court, this* **9th** *day*
+> *of* **May** **1855.** *B.B. El[t?]m[u?]len* **Cl[er]k**
+
+- Licence date: **9 May 1855** — clearly legible.
+- First name: **George Mahling** (the terminal -g is faint but the body "Mahlin" is solid).
+- Second name: **Margaret [?]earp** — the suffix `-earp` is clear; the capital initial letter is partially occluded by a UI toolbar overlay. The stroke is consistent with either **W** or **M**; I cannot resolve it without controls or a clean scan.
+
+---
+
+### Certificate portion (lower block)
+
+> *Be it further remembered, That on this* [1st?] *day of* [August?] *18[??], the following certificate was filed in my office, to-wit:*
+
+> **Indiana,** [County name obscured] **County.**
+
+> *This certifies that I joined in marriage as husband and wife* **[George?] Mahling** *and* **[Margaret?] [?]** *on the* **[14?]th** *day of* [May?] **1855.**
+> [signature — officiant, partially cut off at bottom]
+
+- "14th" for the day is the most legible reading of that numeral cluster; the month is largely obscured by the overlay but "1855" is visible.
+- The bottom signature (priest/minister) is cropped; only the first strokes are visible.
+
+---
+
+### Assessment against the claimed record
+
+| Claimed element | Seen in document |
+|---|---|
+| Licence date: **9 May 1855** | **YES** — "9th day of May 1855" explicit |
+| Name: **George Mahling** | **YES** — reads "George Mahling" |
+| Name: **Margaret Wearp** | **PARTIAL** — "Margaret [W/M]earp"; initial letter unresolved due to overlay |
+| Joined in marriage **14 May 1855** | **PROBABLE** — "14th day … 1855" legible; month partially obscured |
+| Signed by priest/officiant | **YES** — certificate closes with a signature; identity cropped |
+
+---
+
+**FINAL CONTROLS:** *(none provided — no control images in directory)* | **TARGET:** Marriage licence 9 May 1855 George Mahling and Margaret [W|M]earp; certificate of solemnization on the 14th [May?] 1855, signed by officiant — reading is **MATCH** with the caveat that the capital initial of the second surname (W vs M) is unresolved due to UI overlay occlusion | **CONFIDENCE:** medium

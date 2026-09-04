@@ -1,0 +1,66 @@
+**Preliminary note — no control images found.** The working directory contains only `t1.jpg`. No control words were provided to calibrate, so I proceed without calibration. I also note the document is not German Kurrent: it is 1850s American English cursive (a US Census form).
+
+---
+
+## Document identification
+
+**1850 US Federal Census — Schedule I, Free Inhabitants**
+County: partially legible — appears to be a Virginia county (letter shapes suggest "Sc[?]tt" or similar)
+Enumerated: "2 day of Sept 1850" — clear
+Enumerator signature: partially legible
+
+---
+
+## Transcription — Hunter family entries
+
+Two Hunter household blocks are visible.
+
+**First Hunter block (rows ~13–21):**
+
+| Name | Age | Sex | Occ. | Real Est. | Birthplace |
+|---|---|---|---|---|---|
+| Richmond Hunter | 44 | M | Farmer | 1000 | Va |
+| [V/R]ita Hunter | ~4[?] | f | [blank] | — | [Va] |
+| [several children, ages descending, surnames Hunter] | | | | | |
+
+**Second Hunter block (rows ~22–28):**
+
+| Name | Age | Sex | Occ. | Real Est. | Birthplace |
+|---|---|---|---|---|---|
+| Thomas Hunter | 50 | M | Farmer | 1000 | Va |
+| **[M]a[r][y?] Hunter** | **[4 or 5]1** | **f** | **[blank]** | **—** | **Va** |
+| [younger members, descending ages] | | | | | |
+| One entry shows birthplace: **England** |
+
+---
+
+## Entry-level stroke analysis for the target row
+
+The entry immediately below "Thomas Hunter" is the candidate.
+
+- **Name, first word:** Capital stroke consistent with **M**. Second letter: closed loop → **a**. Third letter: downstroke with slight rightward hook → **r**. Fourth letter: short loop → **y** (consistent) or could be a compressed **i+a** ligature (less likely at this slope). Reading: `M-a-r-y` — consistent with *Mary*; cannot rule out *Maria* or *Martha* at this resolution.
+- **Name, second word:** Clearly **Hunter** by family-block context and visible strokes.
+- **Age:** Two digits. Second digit: upright stroke + crossbar = **1** (clear). First digit: stroke is ambiguous — a closed angular top would be **4**; a curved open top would be **5**. At this image resolution **I cannot resolve 4 vs. 5**. The digit reads as either **41** or **51**.
+- **Sex:** `f` — clear.
+- **Occupation:** Column blank — clear.
+- **Real estate:** Blank — clear.
+- **Birthplace:** Short abbreviation, consistent with `Va` — clear.
+
+---
+
+## Assessment against target: Mary Hunter 51 f [blank] Virginia
+
+- Name: **MATCH** (Mary Hunter — strokes consistent, cannot fully exclude alternatives)
+- Age: **UNREADABLE** — reads as `41` or `51`; first digit unresolvable at this resolution
+- Sex: **MATCH** (f)
+- Occupation: **MATCH** (blank)
+- Birthplace: **MATCH** (Va = Virginia)
+
+If the age is **51** → full **MATCH**.
+If the age is **41** → **MISMATCH** on age.
+
+**Verdict: MATCH (tentative) — age first digit unresolvable; record otherwise consistent with target.**
+
+---
+
+FINAL CONTROLS: none provided | TARGET: Mary Hunter [41 or 51] f [blank] Va — age digit unresolvable, all other fields consistent with target | CONFIDENCE: low

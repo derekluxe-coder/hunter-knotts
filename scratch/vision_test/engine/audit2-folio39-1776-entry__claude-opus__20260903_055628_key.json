@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a double page of an 18th-century German Catholic marriage register. Find the 1776 marriage of Kaspar Brüner. Transcribe the ENTIRE entry letter by letter: date, groom's full description with his parents, bride's full description with her parents. The record claims the bride's parents are 'Sigismundi Bäumlein inquilini ibidem et Agathae natae Schewingin' and a prior marriage note 'Margarethae natae Schäfferin p:m:'. State MATCH / MISMATCH / UNREADABLE for each of those two phrases separately."
+  }
+ },
+ "NOT_FOR_READER": true
+}

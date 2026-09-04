@@ -1,0 +1,31 @@
+**No control images were present** — the directory contained only `t1.jpg` and `prompt.txt`. The control image slots in the prompt are empty.
+
+---
+
+**t1.jpg — Document Reading**
+
+This is **not** 18th-century German Kurrent handwriting. It is a printed English-language newspaper clipping:
+
+> **The Kokomo Tribune, Sat, Jun 01, 1940, Page 2**
+
+**Headline:** *Eldo K. Hunter, 38, Dies on Farm Near Kempton Friday*
+
+**Opening paragraph (verbatim from image):**
+> "Eldo K. Hunter, 38, a former employe of the Kokomo Sanitary Pottery, died of complications at his home, three and one-half miles southeast of Kempton at 11 o'clock Friday night."
+
+Additional legible content:
+- He had been in poor health for the last year, bedfast the last seven weeks.
+- Moved his family to Winchester after leaving the Pottery; worked at a glass manufacturing concern.
+- Survived by widow **Hazel** and nine children: Marjorie, Lillian, Florence Ann, Peggy, Willard, Thurman, Glen, Robert, William.
+- Father: **Levi Hunter** of Kokomo; three brothers and four sisters named in article.
+- Funeral: 2 o'clock Monday at the Eliers mortuary.
+
+---
+
+**Verdict against the claim:** Every element matches exactly — name, age, employer, cause, location, time, day.
+
+**MATCH**
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: "Eldo K. Hunter, 38, a former employe of the Kokomo Sanitary Pottery, died of complications at his home, three and one-half miles southeast of Kempton at 11 o'clock Friday night." — confirmed verbatim in printed English newspaper clipping, The Kokomo Tribune 1940-06-01 p.2 | CONFIDENCE: high

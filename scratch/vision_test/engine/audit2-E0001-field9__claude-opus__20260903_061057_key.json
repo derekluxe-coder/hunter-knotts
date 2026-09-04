@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a 1948 Indiana death certificate. Read field 7 (birth date) and field 9 (birthplace) EXACTLY. What county is written in field 9 — transcribe it letter by letter. Is it Jessamine, Jammomine, or something else? Also read the name and birth date of the deceased."
+  }
+ },
+ "NOT_FOR_READER": true
+}

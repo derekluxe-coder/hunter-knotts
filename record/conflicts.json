@@ -223,7 +223,8 @@
   "resolves_if": "Her baptism entry (c. 1810, Humprechtshausen) will state her surname and her legitimacy directly. The baptism registers are online in the same Matricula holdings and are now fetchable programmatically.",
   "opened": "2026-08-30",
   "update_30aug": "A SECOND INDEPENDENT RECORD CALLS HER SCHMITT. The Humprechtshausen Familienbuch index, page 46, enters her as 'Werb Michael / M. Marg. Schmitt'. That is a different document, compiled separately from the 1831 marriage register, and it agrees with the marriage register's own NAME column ('Maria Marg: Schmitt'). Against this stands only her father's name in the marriage entry, Jacob Brüner. The chart currently publishes her as Maria Margaretha BRÜNNER, which is now contradicted by two records and supported by none directly. It should not be corrected on this basis alone — but the burden has shifted.",
-  "update_30aug_2": "The parish baptism register index lists THREE separate Maria Margaretha Brünner baptisms (folios 22, 113, 47) and a further Margaretha (180) between 1747 and 1820. So even if her surname were Brünner, the correct entry cannot be chosen on the name. The Schmitt side of the register has not yet been checked. Both must be read before this is closed."
+  "update_30aug_2": "The parish baptism register index lists THREE separate Maria Margaretha Brünner baptisms (folios 22, 113, 47) and a further Margaretha (180) between 1747 and 1820. So even if her surname were Brünner, the correct entry cannot be chosen on the name. The Schmitt side of the register has not yet been checked. Both must be read before this is closed.",
+  "update_3sep": "TERTIARY DATA POINT, NOT A RESOLUTION: the Find a Grave memorial for her daughter Margaretha Werb Mehling (67318752, captured 3 Sep 2026) links the daughter's mother as 'Maria Margaretha Schmitt Werb' — contributor-entered, weakest tier, but it agrees with the two records already favouring Schmitt (the 1831 marriage register's own name column and the Familienbuch index). No weight added beyond noting the reading also reached the online memorials."
  },
  {
   "conflict_id": "C020",
@@ -362,7 +363,7 @@
  },
  {
   "conflict_id": "C025",
-  "status": "CRITICAL — EVIDENCE ABSENT",
+  "status": "OPEN — LINK NOW IMAGED; SPELLING QUESTION REMAINS",
   "severity": "critical",
   "subject_ahn": 4,
   "subject_name": "William Lawson Hunter (1936-2017)",
@@ -378,6 +379,11 @@
     "claim": "Brouse",
     "support": "Reported to appear on the 1936 birth certificate — an image that does not exist in this record.",
     "type": "unverifiable as held"
+   },
+   {
+    "claim": "BROUSE (as written on the 1936 birth certificate)",
+    "support": "William Lawson Hunter's own birth certificate no. 46323 (media/264, controlled read 3 Sep 2026): mother 'Hazel B. Brouse, born Tipton County'. The record was made in 1936 with the parents as informants' contemporaneous spelling.",
+    "type": "record"
    }
   ],
   "evidence_held": [
@@ -392,7 +398,11 @@
   ],
   "note": "This is the single most important link on the chart — the connection from Derek's father's generation to Eldo — and by the project's own rule that a citation without an image is incomplete work, it is unbacked. It cannot be resolved from what is published. The conflict cannot be adjudicated until the images are captured. A second conflict is embedded in the same sentence on William's card: birth place given as Kokomo on the 1936 certificate versus Greentown on the 2017 certificate.",
   "resolves_if": "The 1936 birth certificate and the 2017 death certificate are captured from Ancestry or the Indiana State Department of Health and attached.",
-  "opened": "2026-08-30"
+  "opened": "2026-08-30",
+  "evidence": [
+   "media/264_Hunter_William_Lawson_1936_Indiana_birth_certificate_46323.jpg"
+  ],
+  "update_3sep": "THE LINK QUESTION IS SETTLED: the Derek->William->Eldo chain now stands on the imaged 1936 birth certificate (father Eldo K. Hunter, 36, potter, b. Howard Co.). The BROUSE/BOUSE spelling question remains open as a position: the certificate writes BROUSE; the chart publishes Bouse from the family's other records. Not resolved — two spellings, one family, both recorded. The 2017 death certificate (020936) is still without an image: not in Ancestry's 2012-2017 index (recent-death privacy window); the paper original is the route."
  },
  {
   "conflict_id": "C026",
@@ -497,9 +507,10 @@
   "observation": "On the SAME SHEET as the two Hunter households, the very next dwelling is a Murphy household: Susanah Murphy 46 f, with James 16, POLLY 13, Harden 10 and William 8, all Kentucky-born. A Polly Murphy aged 13 in 1850 was born about 1837, which is a workable age for the mother of a daughter born in 1860.",
   "evidence": [
    "media/146_1850_Jessamine_p_both_Hunter_households.jpg",
-   "media/157_1917_Martha_E_Hunter_death_certificate.jpg"
+   "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index"
   ],
-  "note": "THIS IS NOT A CLAIM AND MUST NOT BE PROMOTED TO ONE. Same name is not same person — the record's own first rule. What is recorded here is only that (a) Martha's 1917 death certificate names her mother as Mary 'Polly' Murphy of Kentucky, and (b) a Polly Murphy of a plausible age lived in the dwelling immediately adjoining the Hunters in Jessamine County in 1850. Adjacency raises a question; it proves nothing. Murphy is a common surname and Jessamine County will hold several.",
+  "note": "THIS IS NOT A CLAIM AND MUST NOT BE PROMOTED TO ONE. Same name is not same person — the record's own first rule. What is recorded here is only that (a) Martha's 1917 death certificate names her mother as Mary 'Polly' Murphy of Kentucky, and (b) a Polly Murphy of a plausible age lived in the dwelling immediately adjoining the Hunters in Jessamine County in 1850. Adjacency raises a question; it proves nothing. Murphy is a common surname and Jessamine County will hold several. || 3 SEP 2026 UPDATE — A NEW DISCRIMINATOR: the 1855 marriage index (ark 1:1:Q284-LY8Z) gives Mary Murphy's age as 22 at 28 June 1855 -> born ~1833. If the 1850 Polly-13 of the adjacent Murphy household were the bride, she would have been ~17-18 — possible but not what the clerk recorded. The marriage age supports a birth ~1831-1833 (beside the chart's 1831), NOT the census Polly's ~1837 and NOT the monument's 1839. The C030 adjacency lead is weakened, not killed: the certificate image (image_pending debt) will state her age again and may name a bondsman.",
   "resolves_if": "The marriage record of William W. Walker to a Mary/Polly Murphy is located, or Martha appears in the 1870/1880 census in her parents' household with her mother's age and birthplace stated.",
   "opened": "2026-08-30",
   "update_1sep": "THE STONE'S DATE WAS MISREAD. It was entered as 1839; at 8x it reads 1829. The gap to this chart's 1831 is therefore TWO YEARS, not eight, which makes the stone far more likely to be hers. STILL NOT ADOPTED — two years is a real disagreement and the cemetery remains unrecorded, so the stone cannot be revisited."
@@ -896,5 +907,91 @@
   "note": "LOGGED SO THE FLAG IS ANSWERED RATHER THAN IGNORED. This is not a contradiction — it is a man who married twice, and the sweep cannot tell the difference. Recorded here so a later session does not spend time on it.",
   "resolves_if": "Nothing to resolve; entered to close the flag.",
   "opened": "2026-09-01"
+ },
+ {
+  "conflict_id": "C046",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 154,
+  "subject_name": "Witnesses to Neilly Bybee's death, 1855 affidavits",
+  "question": "Who swore the death affidavit — and is the second Talby witness Martin H. or Martha H.?",
+  "positions": [
+   {
+    "claim": "Wm Berry Talby and Martin H. Talby",
+    "support": "Page image 00296 of W.8184: the affidavit text and both signatures read 'Martin H. Talby' (controlled engine read, controls passed, 3 Sep 2026).",
+    "type": "record"
+   },
+   {
+    "claim": "Berry Tally and Martha H Tally",
+    "support": "The Monroe County Court certified transcript of the same declarations (E0190's quote, read earlier from the file).",
+    "type": "record"
+   },
+   {
+    "claim": "Henry Sims and William Hargrove",
+    "support": "The basis text previously attached to the marriage/death/residence trio; their page has not been located among the saved images — they may be the witnesses of the MARRIAGE affidavit, a different page.",
+    "type": "lead"
+   }
+  ],
+  "evidence": [
+   "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg",
+   "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg"
+  ],
+  "note": "Two period documents disagree on one given name (Martin/Martha) — a clerk or transcriber erred somewhere, or two distinct affidavits exist. The death fact itself is not in question: both pages agree he died and both date it via the widow's declaration.",
+  "resolves_if": "A magnified letter-read of the second witness's given name on page 00296 (and location of the Sims/Hargrove page among the file's unsaved images) settles which name each document carries.",
+  "opened": "2026-09-03"
+ },
+ {
+  "conflict_id": "C047",
+  "status": "OPEN",
+  "severity": "medium",
+  "subject_ahn": 27,
+  "subject_name": "Larma Hutson (wife of Gilbert A. Brunton)",
+  "question": "Is Gilbert Brunton's wife LARMA Hutson (as every other record says) or LOUISA (as his 1921 death certificate's wife field appears to read)?",
+  "positions": [
+   {
+    "claim": "Larma",
+    "support": "The 1910 census (Larma J., media/230); Evaline's 1989 death certificate naming 'mother Larma[?] Hutson' (media/263); the Ancestry index of Ray F. Bronton's certificate giving mother Larma.",
+    "type": "record"
+   },
+   {
+    "claim": "Louisa",
+    "support": "Gilbert's own 1921 certificate's wife field, read 'wife Louisa Brunton' in two engine reads (one voided on controls, one valid) — media/262.",
+    "type": "record"
+   }
+  ],
+  "evidence": [
+   "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
+   "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
+   "media/230_1910_census_Harrison_Twp_Delaware_IN_Gilbert_Brunton_household.jpg"
+  ],
+  "note": "Two documents on the same family disagree — or the 1921 hand misread/miswrote. Note the certificate ALSO names his mother Louisa (Bently): a clerk or informant slip between wife and mother columns is plausible. NOT resolved here.",
+  "resolves_if": "A magnified letter-read of the wife field on media/262, and/or Ray F. Bronton's death certificate (Ancestry 60716 record 602192665) naming his mother, settle it.",
+  "opened": "2026-09-03"
+ },
+ {
+  "conflict_id": "C048",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_name": "Martha Ellen Walker Hunter (ahn 17) — day of death",
+  "question": "Did she die on Tuesday 16 Oct 1917 (the certificate) or Thursday 18 Oct 1917 (the obituary's 'Thursday morning')?",
+  "observation": "Her Indiana death certificate (Registered No. 81) carries October 16 (E0018). Her obituary, published Friday 19 Oct 1917, says she was found dead 'Thursday morning about 4 o'clock' — Thursday was 18 Oct. Both dates are in the same week; the certificate is the registrar's record, the obit the family's.",
+  "evidence": [
+   "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
+  ],
+  "positions": [
+   {
+    "claim": "16 Oct 1917 (Tuesday)",
+    "support": "Indiana death certificate Registered No. 81 (media/157)",
+    "type": "record"
+   },
+   {
+    "claim": "18 Oct 1917 (Thursday)",
+    "support": "obituary 'found dead in bed Thursday morning about 4 o'clock', Noblesville Ledger 19 Oct 1917 (media/269)",
+    "type": "record"
+   }
+  ],
+  "note": "Not resolved — both dates stand. The chart publishes the certificate date (registrar's record); the obit's Thursday may reflect when she was FOUND rather than the registered date of death.",
+  "resolves_if": "The Tipton County registrar book page (the certificate register itself) or a funeral-home/cemetery record naming the date of burial would decide; until such a document is imaged, the certificate date (16 Oct) publishes and the obit Thursday (18 Oct) stands beside it."
  }
 ]

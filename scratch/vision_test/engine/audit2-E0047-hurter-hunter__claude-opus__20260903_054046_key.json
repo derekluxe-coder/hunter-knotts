@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a Kentucky deed/assignment from 1904. Find every occurrence of the surname of the deceased whose heirs are selling (the man called the late Richmond ______). Read that surname letter by letter at magnification. Is it HUNTER or HURTER or something else? Quote three occurrences exactly as written, including any signature. State clearly: the surname as carved/written, letter by letter."
+  }
+ },
+ "NOT_FOR_READER": true
+}

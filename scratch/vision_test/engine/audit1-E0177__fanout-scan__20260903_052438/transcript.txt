@@ -1,0 +1,49 @@
+**Note on the task setup:** The prompt describes "German Kurrent handwriting" and references CONTROL images (none were present in the directory — the parentheses in the prompt template were empty). The actual image `t1.jpg` is a **gravestone photograph** with English carved-stone lettering, not Kurrent script. I will report exactly what I see.
+
+---
+
+## CONTROL IMAGES
+
+None provided — the control-image slot in the prompt was empty. No calibration transcriptions possible.
+
+---
+
+## t1.jpg — Full Transcription
+
+The image shows a gravestone (or a photograph of one), split into two stanzas:
+
+**Top stanza:**
+```
+MATHEW JONES
+REVOLUTIONARY SOLDIER
+BORN MAR. 18. 1758
+DIED JULY 18. 1838
+```
+
+**Bottom stanza:**
+```
+MARY
+WIFE OF
+M. JONES
+BORN SEPT. 30. 1768
+DIED JUNE 10. 1826
+```
+
+Legibility: the upper stanza is slightly more worn than the lower, but every word and numeral resolves clearly. No strokes are ambiguous.
+
+---
+
+## Match Assessment
+
+| Target field | Target value | Stone reading | Status |
+|---|---|---|---|
+| Name | MATHEW JONES | MATHEW JONES | ✓ |
+| Description | REVOLUTIONARY SOLDIER | REVOLUTIONARY SOLDIER | ✓ |
+| Born | MAR. 18, 1758 | MAR. 18. 1758 | ✓ |
+| Died | JULY 18, 1838 | JULY 18. 1838 | ✓ |
+
+**MATCH** — all four data points on the stone match the target record exactly.
+
+---
+
+FINAL CONTROLS: (none supplied) | TARGET: MATHEW JONES / REVOLUTIONARY SOLDIER / BORN MAR. 18. 1758 / DIED JULY 18. 1838 — MATCH | CONFIDENCE: high

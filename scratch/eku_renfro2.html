@@ -1,0 +1,823 @@
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+	 <!-- This is a test to see if this file is loaded -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Search (234 total) &middot; Digital Collections</title>
+
+    <link rel="alternate" type="application/rss+xml" title="Omeka RSS Feed" href="/items/browse?output=rss2" /><link rel="alternate" type="application/atom+xml" title="Omeka Atom Feed" href="/items/browse?output=atom" />
+    <!-- Plugin Stuff -->
+    
+    <!-- Stylesheets -->
+    <link href="/application/views/scripts/css/public.css?v=3.1.2" media="screen" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/mediaelement/mediaelementplayer.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/css/html5media.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/YouTubeImport/views/public/css/YoutubeImport.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/magnific-popup.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/avantcommon.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Facets/views/public/css/facets.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/normalize.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.positioning.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/style.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" ><style type="text/css" media="all">
+<!--
+.collection {
+display:inline-block;
+position:fixed
+}
+-->
+</style>
+    <!-- JavaScripts -->
+    <script src="https://code.jquery.com/jquery-3.4.1.js" integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery.ui || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery-ui.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript">
+    //<!--
+    jQuery.noConflict();    //-->
+</script>
+<script type="text/javascript" src="/plugins/Html5Media/views/shared/mediaelement/mediaelement-and-player.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/YouTubeImport/views/public/javascripts/YoutubeImport.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/AvantCommon/views/shared/javascripts/jquery.magnific-popup.min.js?v=3.1.2"></script>
+<script type="text/javascript">
+    //<!--
+    facetsLanguage = {language: {"ShowMore":"show more","ShowLess":"show less"}};    //-->
+</script>
+<script type="text/javascript" src="/plugins/Facets/views/public/javascripts/facets.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/jquery.mmenu.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/bigpicture.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/exhibits.js?v=3.1.2"></script>    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Hind+Guntur:400,600&display=swap" rel="stylesheet">
+</head>
+
+<body class="search">
+<div id="wrap">
+    
+    <div>
+
+    </div>
+    <div id="navButtonsHead">
+        <div id="brand-logo" class="flexbox-container">
+            <div id="img-wrap-logo">
+                <a href='https://archives.eku.edu' style="display: inline-block">
+                    <img src="https://digitalcollections.eku.edu/files/theme_uploads/ba2796b7ac9fed9e84c01f39198ce76a.gif" alt="Digital Collections" />                </a>
+            </div>
+        </div>
+
+        <div id="search-container" class="open">
+                        <form id="search-form" name="search-form" role="search" class="open" action="/search" aria-label="Search" method="get"><input type="text" name="query" id="query" value="" title="Search"><a href="#" class="advanced-toggle" aria-label=""></a>
+<div id="advanced-form" class="closed">
+    <fieldset id="query-types">
+        <legend>Search using this query type:</legend>
+        <label><input type="radio" name="query_type" id="query_type-keyword" value="keyword" checked="checked">Keyword</label><br>
+<label><input type="radio" name="query_type" id="query_type-boolean" value="boolean">Boolean</label><br>
+<label><input type="radio" name="query_type" id="query_type-exact_match" value="exact_match">Exact match</label>    </fieldset>
+        <fieldset id="record-types">
+        <legend>Search only these record types:</legend>
+                <input type="checkbox" name="record_types[]" id="record_types-Item" value="Item" checked="checked"> <label for="record_types-Item">Item</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-File" value="File" checked="checked"> <label for="record_types-File">File</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Collection" value="Collection" checked="checked"> <label for="record_types-Collection">Collection</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Exhibit" value="Exhibit" checked="checked"> <label for="record_types-Exhibit">Exhibit</label><br>
+            </fieldset>
+        <p><a href="/items/search?query=Renfro">Go to Advanced Items Search Page</a></p>
+</div>
+    <button name="submit_search" id="submit_search" type="submit" value="Submit">Submit</button></form>
+                    </div>
+    </div>
+    <div id="top-nav-menu" class="flex-container">
+        <ul class="navigation">
+    <li>
+        <a href="/items/browse">Browse Items</a>
+    </li>
+    <li>
+        <a href="https://digitalcollections.eku.edu/items/tags?sort_field=name&amp;sort_dir=a">Browse by Tag</a>
+    </li>
+    <li>
+        <a href="/collections/browse?sort_field=Dublin+Core%2CTitle">Browse Collections</a>
+    </li>
+    <li>
+        <a href="/exhibits">Browse Exhibits</a>
+    </li>
+    <li>
+        <a href="/collection-tree">Collection Tree</a>
+    </li>
+    <li>
+        <a href="https://forms.gle/cyN73BbVpo8mPsxi7">Request Copies</a>
+    </li>
+    <li>
+        <a href="/search-tips">Search Tips</a>
+    </li>
+</ul>    </div>
+    <div id="site-header">
+
+        <a href="https://digitalcollections.eku.edu">
+            <div id="logo-container" class="flex-container">
+                <div id="img-wrap-logo">
+                    <img src="https://digitalcollections.eku.edu/files/original/493db468490ed29e76e841f06c3f395f.gif">
+                </div>
+            </div>
+        </a>
+
+            </div>
+
+    <article id="content">
+
+        
+<div id="searchResultsPane">
+    <h2><strong>Results (234) :</strong></h2>
+    <div id="search-filters">
+<ul>
+    <li>Query: Renfro</li>
+    <li>Query type: Keyword</li>
+    <li>Record types:        <ul>
+                        <li>Item</li>
+                        <li>File</li>
+                        <li>Collection</li>
+                        <li>Exhibit</li>
+                    </ul>
+    </li>
+</ul>
+</div>
+</div>
+
+<div class="browse-header">
+    <nav class="pagination-nav" aria-label="Pagination">
+    <div class="pag-btns">
+        
+        <span>
+            <form action="/search" method="get" accept-charset="utf-8" style="display:inline">
+                <input type="hidden" name="query" value="Renfro" id="query">Jump to page <input class="page_input" type="text" name="page" title="Current Page" value="1"> of 5 pages            </form>
+        </span>
+
+                <!-- Next page link -->
+        <span style="padding-left:.5em">
+                        <a rel="next" href="/search?query=Renfro&amp;page=2" aria-label="Next Page">
+                <span class="pagination_next"></span>
+            </a>
+        </span>
+            </div>
+</nav>
+
+</div>
+
+<div id="searchResultsRecords" class="records">
+                        <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59792" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/0a6739fcbb6452f94c2f587fc06db203.jpg" alt="0020-020-s3-209.jpg" title="0020-020-s3-209.jpg"></a>                        <a href="/items/show/59792">Cabins at Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-209</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59791" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/ad097991cd3e2e3dc00e5f33c2e5280d.jpg" alt="0020-020-s3-208.jpg" title="0020-020-s3-208.jpg"></a>                        <a href="/items/show/59791">Renfro Valley Lodge</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-208</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/1038" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/edeb8820e037e678c1d938954cec7ea2.jpg" alt="2011a009-AFZ-2R-136-R.jpg" title="2011a009-AFZ-2R-136-R.jpg"></a>                        <a href="/items/show/1038">West Madison County</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2011a009-AFZ-2R-136-R</span>
+                                                <span class="date">1959</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/70938">Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2014A016-3694</span>
+                                                <span class="date">2002-01-12</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/70428">Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2014A016-3278</span>
+                                                <span class="date">2000 ca</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/69310">Unidentified Performers at Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2014A016-2444</span>
+                                                <span class="date">1990s</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/69308">Unidentified Performers at Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2014A016-2442</span>
+                                                <span class="date">1990s</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/109422" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/0bffb21d88e75b0c6c8b8cac7fdc8696.jpg" alt="2018a007-b64-f08-i02-p01.jpg" title="2018a007-b64-f08-i02-p01.jpg"></a>                        <a href="/items/show/109422">Divorce - Arthur Renfro/Nellie Mae Renfro</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">2018a007-b64-f08-i02</span>
+                                                <span class="date">1939</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/48122" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/44134cc58df4bb1a12c0b31623c363dd.jpg" alt="0001-016-33365.jpg" title="0001-016-33365.jpg"></a>                        <a href="/items/show/48122">Renfro Valley:  New Barn</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-33365</span>
+                                                <span class="date">1993-02</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/48825">Renfro Valley Auditions</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-34074</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59798" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/b6e6c65c02744ab9e51cd293466817e9.jpg" alt="0020-020-s3-215.jpg" title="0020-020-s3-215.jpg"></a>                        <a href="/items/show/59798">Fairgrounds</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-215</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59797" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/f35dad0b9d2f9b411a6c7f4fbe44fc48.jpg" alt="0020-020-s3-214.jpg" title="0020-020-s3-214.jpg"></a>                        <a href="/items/show/59797">"Old Mill"</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-214</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59800" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/a828ab4ff2d8cf2a00349ab65938d2e9.jpg" alt="0020-020-s3-217.jpg" title="0020-020-s3-217.jpg"></a>                        <a href="/items/show/59800">Lair Home</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-217</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59799" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/74189920059144826bec2a344c8dbcf3.jpg" alt="0020-020-s3-216.jpg" title="0020-020-s3-216.jpg"></a>                        <a href="/items/show/59799">Little Candy Kitchen</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-216</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59796" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/1704d62159e8b8ebffb56046c0a88060.jpg" alt="0020-020-s3-213.jpg" title="0020-020-s3-213.jpg"></a>                        <a href="/items/show/59796">Old "Redbud Schoolhouse"</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-213</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59795" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/6cd47227107a2cdfb9864f75b75998a9.jpg" alt="0020-020-124.jpg" title="0020-020-124.jpg"></a>                        <a href="/items/show/59795">Big Barn</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-212</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59794" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/f86ab88e3054b6b63c43e954e681fc19.jpg" alt="0020-020-s3-211.jpg" title="0020-020-s3-211.jpg"></a>                        <a href="/items/show/59794">Pioneer Museum</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-211</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/59793" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/09f11089bc1988743c632d8cf4dbbba5.jpg" alt="0020-020-s3-210.jpg" title="0020-020-s3-210.jpg"></a>                        <a href="/items/show/59793">Country Store</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0020-020-s3-210</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/48537">Show Choir/Renfro Valley performance and group</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-33784</span>
+                                                <span class="date">1993</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/48538">Show Choir/Renfro Valley performance and group</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-33785</span>
+                                                <span class="date">1993</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/48081" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/831fcb8d836bbcd644b7d7d14d3a3007.jpg" alt="0001-016-33323.jpg" title="0001-016-33323.jpg"></a>                        <a href="/items/show/48081">Renfro Valley - performances</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-33323</span>
+                                                <span class="date">1993-01</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/110144" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/4d459c53007080ecf9e266d12532a548.jpg" alt="1956-renfro, gilbert-p01.jpg" title="1956-renfro, gilbert-p01.jpg"></a>                        <a href="/items/show/110144">Coroner's Inquest - Gilbert Renfro</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">1956-renfro, gilbert.jpg</span>
+                                                <span class="date">1956</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/1037" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/3e94522f229ea35361730fe1c7a19657.jpg" alt="2011a009-AFZ-2R-136-L.jpg" title="2011a009-AFZ-2R-136-L.jpg"></a>                        <a href="/items/show/1037">West Edge of Madison County, East Edge of Jessamine County</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2011a009-AFZ-2R-136-L</span>
+                                                <span class="date">1959</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/58592">Show Choir performance in Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-022-ct2547</span>
+                                                <span class="date">1993</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/55613">Unidentified Soldier</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1964-0122</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/48814">Show Choir</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-34063</span>
+                                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/53681">Dallas Renfro (Baby)</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1956-0211</span>
+                                                <span class="date">1956</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <img src="/themes/bigpicture/images/fallback-file.png" alt="placeholder">
+                        <a href="/items/show/53665">Dallas Renfro (Female child)</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1956-0194</span>
+                                                <span class="date">1956</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/48300" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/dbe513c53085e542f75a5c8e5b3e5308.jpg" alt="0001-016-33545.jpg" title="0001-016-33545.jpg"></a>                        <a href="/items/show/48300">Homecoming Concert Renfro Valley</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">0001-016-33545</span>
+                                                <span class="date">1993-10</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/22026" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/1ad046db377e0a1c7d2d0e9c79e4eeee.jpg" alt="2015a016-1952-0475.jpg" title="2015a016-1952-0475.jpg"></a>                        <a href="/items/show/22026">Unidentified (Baby)</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1952-0475</span>
+                                                <span class="date">1952</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/20720" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/b076fd33c0b36fcec42993d1a1551aa8.jpg" alt="2015a016-1951-0091-01.jpg" title="2015a016-1951-0091-01.jpg"></a>                        <a href="/items/show/20720">Dallas Renfro (Baby)</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">2015a016-1951-0091</span>
+                                                <span class="date">1951</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/104227" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/3a9a65eec109dd050c6d14a0c4cb403a.jpg" alt="2015a016-1944-0162.jpg" title="2015a016-1944-0162.jpg"></a>                        <a href="/items/show/104227">Harold Renfro</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1944-0162</span>
+                                                <span class="date">1944</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/103313" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/e29cbf4d339f449469c35adb9b920e85.jpg" alt="2015a016-1946-0852-1.jpg" title="2015a016-1946-0852-1.jpg"></a>                        <a href="/items/show/103313">Forrest Renfro (Baby)</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">2015a016-1946-0852</span>
+                                                <span class="date">1946</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/3509" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/0d73be315f9cb4eae7622c319907a85b.jpg" alt="2012a021-04.jpg" title="2012a021-04.jpg"></a>                        <a href="/items/show/3509">John Lair</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2012A021-004</span>
+                                                <span class="date">1952-09</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/17494" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/93f0932e205647d5435cd9793f7f66b6.jpg" alt="2015a016-1948-0636-01.jpg" title="2015a016-1948-0636-01.jpg"></a>                        <a href="/items/show/17494">Bert Renfro (Baby)</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">2015a016-1948-0636</span>
+                                                <span class="date">1948</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/19797" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/754c166aa13eb7b1c899f8ca61e951a6.jpg" alt="2015a016-1950-0193-01.jpg" title="2015a016-1950-0193-01.jpg"></a>                        <a href="/items/show/19797">Unidentified Man</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1950-0193-01</span>
+                                                <span class="date">1950</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/1146" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/d980cf784839dbd0a8b9a1b830dfc0d9.jpg" alt="2011a009-AFZ-2R-58-L.jpg" title="2011a009-AFZ-2R-58-L.jpg"></a>                        <a href="/items/show/1146">Madison County, West Richmond</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2011a009-AFZ-2R-58-L</span>
+                                                <span class="date">1959</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/19798" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/9b290f5c24036d91940a5b38c92ac1d7.jpg" alt="2015a016-1950-0193-02.jpg" title="2015a016-1950-0193-02.jpg"></a>                        <a href="/items/show/19798">Unidentified Woman and Child</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2015a016-1950-0193-02</span>
+                                                <span class="date">1950</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/72502" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/6222dff780b1b91af8b1daccccb4d582.jpg" alt="1993a003-076.jpg" title="1993a003-076.jpg"></a>                        <a href="/items/show/72502">Fall KAHPERD Conference at Richmond, KY</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">1993A003-076</span>
+                                                <span class="date">1972</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/1036" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/6b3959142420b28d81ee642ab64b1a52.jpg" alt="2011a009-AFZ-2R-135-R.jpg" title="2011a009-AFZ-2R-135-R.jpg"></a>                        <a href="/items/show/1036">Northwest Edge of Madison County, South Edge of Fayette County</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2011a009-AFZ-2R-135-R</span>
+                                                <span class="date">1959</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/102269" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/8c56c69d1fa5fd2accab8b14bef880ec.jpg" alt="2018a007-b10-f02-i14-p01.jpg" title="2018a007-b10-f02-i14-p01.jpg"></a>                        <a href="/items/show/102269">Commissioner's Deed - Heirs of Lettie Roberts</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">2018a007-b10-f02-i14</span>
+                                                <span class="date">1883-04-03</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/102507" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/dcefc6bb0d58dc7e3cabbac645de2cde.jpg" alt="2018a007-b09-f03-i17-p01.jpg" title="2018a007-b09-f03-i17-p01.jpg"></a>                        <a href="/items/show/102507">Commissioner's Deed - Heirs of Thomas Wright</a>
+            <hr>
+            <div class="record-type">Item</div>
+                           				<span class="icon material-icons" id="album-indicator">photo_library</span>
+                           <div>
+                                <span class="identifier">2018a007-b09-f03-i17</span>
+                                                <span class="date">1854-03</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="item">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/items/show/86801" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/73e68f5d02d137a0a826bb6f052e4e2b.jpg" alt="2019a014-asn-2008-12.jpg" title="2019a014-asn-2008-12.jpg"></a>                        <a href="/items/show/86801">Associate Degree Nursing Class Photos</a>
+            <hr>
+            <div class="record-type">Item</div>
+                                       <div>
+                                <span class="identifier">2019a014-asn-2008-12</span>
+                                                <span class="date">2008-12</span>
+                            </div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/145720" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/299f531a32bb9f0767898d32f7b6ad66.jpg" alt="2023a018-124.pdf" title="2023a018-124.pdf"></a>                        <a href="/files/show/145720">2023a018-124.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/25304" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/de69a2fdace59296e5d7d2a1eb0e8000.jpg" alt="1984a006-b20-f01.pdf" title="1984a006-b20-f01.pdf"></a>                        <a href="/files/show/25304">1984a006-b20-f01.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/98102" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/62d05eebde0b55d8c881fed7ac6df1fa.jpg" alt="bor-minutes-1949-06-01.pdf" title="bor-minutes-1949-06-01.pdf"></a>                        <a href="/files/show/98102">bor-minutes-1949-06-01.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/24990" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/2ff10c7050de58274f87a3f0ae09b678.jpg" alt="1984a006-b05-f17.pdf" title="1984a006-b05-f17.pdf"></a>                        <a href="/files/show/24990">1984a006-b05-f17.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/97902" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/78fafd909331d680e218582106dffd22.jpg" alt="bor-minutes-1957-07-28.pdf" title="bor-minutes-1957-07-28.pdf"></a>                        <a href="/files/show/97902">bor-minutes-1957-07-28.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/104842" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/5cabfab578c79589d6013722ba38947a.jpg" alt="easternprogress-2001-11-29.pdf" title="easternprogress-2001-11-29.pdf"></a>                        <a href="/files/show/104842">easternprogress-2001-11-29.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+                    <div class="file">
+	   <div class="container" style="position:relative;">
+        <div class="record">
+                        <a href="/files/show/103781" class="image"><img src="https://digitalcollections.eku.edu/files/thumbnails/2f6cc0a03d5cc543bdee662038ca3c19.jpg" alt="easternprogress1993-04-08.pdf" title="easternprogress1993-04-08.pdf"></a>                        <a href="/files/show/103781">easternprogress1993-04-08.pdf</a>
+            <hr>
+            <div class="record-type">File</div>
+                    </div> <!-- record -->
+	  </div> <!-- container -->
+    </div>
+    
+    <div class="browse-header">
+        <nav class="pagination-nav" aria-label="Pagination">
+    <div class="pag-btns">
+        
+        <span>
+            <form action="/search" method="get" accept-charset="utf-8" style="display:inline">
+                <input type="hidden" name="query" value="Renfro" id="query">Jump to page <input class="page_input" type="text" name="page" title="Current Page" value="1"> of 5 pages            </form>
+        </span>
+
+                <!-- Next page link -->
+        <span style="padding-left:.5em">
+                        <a rel="next" href="/search?query=Renfro&amp;page=2" aria-label="Next Page">
+                <span class="pagination_next"></span>
+            </a>
+        </span>
+            </div>
+</nav>
+
+    </div>
+</div>

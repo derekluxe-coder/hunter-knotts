@@ -1,0 +1,38 @@
+**No control images are present in this directory** — `prompt.txt` references them but the only file is `t1.jpg`. I cannot perform calibration. Proceeding directly to the target.
+
+---
+
+## t1.jpg — Full Transcription
+
+This document is English cursive (a U.S. Revolutionary War pension claim), not German Kurrent. I am reading it as-is.
+
+**Header, top-left:**
+> State of Kentucky
+> Clarke County &c
+
+**Header, top-right:**
+> Revolutionary Claims
+
+**Body (first paragraph, reading carefully stroke by stroke):**
+
+> For the purpose of obtaining the benefit of the act of Congress entitled "An act supplementary to an act for the relief of certain surviving Officers and Soldiers of the Army of the Revolution" approved on the 7th day of June 1832. I **Nelly Bybee** of the County of **Clarke** in the State of **Kentucky** aged **69** years, do hereby declare, that I enlisted in the service of the Army of the Revolution for the term of eighteen months, under Cap't **Lovely** of the Virginia Continental Line in the Regiment Commanded by Col° **Gaskins**, in the month of **April** as well as I recollect in the year **1781**. That shortly after my said enlistment I was transferred by order of the Col to the waggon department under Waggon master **John B. Carter**, that at the time of my said enlistment I resided in the County of **Fluvanna** in the said State of Virginia. That I joined the Army at the Barracks near the Point Forks of James River in the Spring 1781, and was discharged honorably from service by my Captain at **Santee** in South Carolina with directions to get my discharge from Gen'l **Chas Scots** upon my return.
+
+---
+
+## Targeted Verification
+
+The claim to verify: **Neilly Bybee, Clarke County, Kentucky, aged sixty-nine years.**
+
+What I actually read:
+- **Name:** `Nelly Bybee` — the first name strokes show N + e + ll + y; I cannot resolve a definite `i` between `e` and `ll`. "Neilly" and "Nelly" are known orthographic variants of the same name and the stroke count is ambiguous at this resolution.
+- **County:** `Clarke` — clear and unambiguous.
+- **State:** `Kentucky` — clear and unambiguous.
+- **Age:** `69` — the digits are clear; sixty-nine years.
+
+All substantive fields (county, state, age) match exactly. The first name reads as `Nelly` with a possible `i` stroke that cannot be definitively resolved but does not contradict "Neilly."
+
+**MATCH**
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: Nelly [poss. Neilly] Bybee, Clarke County, Kentucky, aged 69 years — MATCH | CONFIDENCE: high

@@ -1,0 +1,157 @@
+I read every image at the resolution the Read tool gives; **I could not magnify or contrast-enhance them** — writing a script and running `python`/PIL in this sandbox were both denied (only bare `ls` inside `runH2` was permitted), so `view.py`/`look.py` were unavailable to me. Everything below is from the JPEGs as rendered. That limit matters for the fused-minim cells, and I've marked where it bites.
+
+## Controls (1703 register, one scribe)
+
+**cb.jpg** — Capital is a compact double-curve bowl with a curl arcing right off the top: **B**, and it is clearly not the `cg` capital. Body skeleton: B + a letter with a **descender** below the baseline (g/y/p) + 1–2 x‑height strokes + a **tall looped ascender** (l/h) + a terminal s‑stroke dropping below the line. The interior will not resolve at this scale. Candidate family is a Swabian `‑l/‑le/‑ls` surname (Bögl(s) / Beyerle type) — I am **not** asserting one.
+→ `cb = B[…]l·s` (capital B firm, body unresolved)
+
+**cg.jpg** — Clean. Sweeping capital G, then `e o r g`, then a descender letter carrying **two clear dots** above it = `ÿ`.
+→ `cg = Georgÿ` (Latin genitive *Georgii*). High confidence.
+
+**ch.jpg** — A small separate cluster at far left (`Sc·`/`Se·`, an abbreviation or the tail of the preceding word) — not part of the target word. Main word: broad angular capital with a crossbar and a below‑line stroke = **H**; then one round x‑height vowel (unresolved), then **two equal-height looped ascenders with no descenders = `ll`**, then `i` (dot present), then `ngen` with the `g` descender and a terminal flourish.
+→ `ch = H[e/ö/o]llingen` (vowel unresolved; `‑llingen` firm)
+
+## The six cells
+
+All six open with the **same single glyph**: stem, small loop above leaning right, long narrow closed loop below the baseline, **no crossbar**. One repeated initial across six consecutive cells is what an alphabetically sectioned index should look like. On the ink, that form is the best match for Kurrent capital **H**, but the loop‑above/loop‑below skeleton is shared with capital **S** and **J**, and this crop does not let me exclude them. Note it does *not* match the crossbarred capital H in `ch.jpg` — though the controls are a different document, so that's calibration, not a letterform disproof.
+
+**k1** — Initial, then `e`/`o`, then **two tall strokes that both descend below the line** = `ff` (or `ſſ`/`pf`). Then a gap and a second cluster: minims + a `3`-shaped z‑glyph with a tail + `r`. Reads toward the *Hoffmann / Heffner* family. A fragmentary neighbor sits at the bottom edge (tops of letters only — unreadable). **Not a Hein-form:** an `ff` pair in the second/third position cannot be `‑ein‑`.
+
+**k2** — Initial, then ~4 x‑height strokes with **one i‑dot**, then a thin rising terminal. That terminal has **no loop at its top** — it sweeps up and merges with the arc crossing from the line above, so it is a flourish/overlap, not an `l`. Skeleton `?[e/a]i[n]`. Could be *Hein/Hain*; equally *Haan/Hann/Horn*. **Unresolved.**
+
+**k3** — Same word as k2, cleaner and shorter, terminating in a small x‑height curl with no ascender — which corroborates that k2's rising stroke is not a letter. Same skeleton, same limit. **Unresolved.**
+
+**k4** — Initial, then 5–7 **fused** low strokes, two of them dipping just below the line, with a small tick above mid‑word (abbreviation stroke or displaced u‑bow), ending in a long flat stroke with an up‑hook (`‑er`/`‑en` type). No interior ascender, no terminal descender. The body itself does not resolve, but no Hein- pattern fits it: too long for *Hein/Heinz*, wrong ending for *Heintz* (no terminal `z`), no ascender for *Heinle/Heinlein/Heinrich*. **No.**
+
+**k5** — Initial, then a run of **~7–9 genuinely fused minims** under a long horizontal bar (nasal macron or a minim-guide stroke), then a terminal glyph: tall loop at ascender height plunging into a huge underswash that sweeps back left beneath the whole word. That terminal mirrors the initial glyph, which is what a word bracketed `H…h` (i.e. a `‑ch` ending) would do — but it is equally a paraph. The minims **do not separate**; I will not name them. **Unresolved** (skeleton is compatible with *Heinrich*; not established).
+
+**k6** — Same word as k5, larger. Same structure, same fused run, same terminal. **Unresolved.**
+
+## On the cheaper reader's `Hein(l…)`
+
+**Killed, on the ink, for all six.** *Heinlein* and *Heinle* both require a looped `l` ascender immediately after the four `‑ein` strokes. In k2, k3 and k4 the words run flat at x‑height from the capital to the terminal — there is no interior ascender anywhere. In k5/k6 the only tall element after the capital is the word‑final glyph, far too late to be that `l`. In k1 the position is occupied by a descending `ff` pair. No cell has the stroke the suggested reading needs.
+
+What survives is weaker and different: *Heinrich* remains geometrically compatible with k5/k6, and k2/k3 could be a short `?ein` word. Neither is proven, and I'm not going to convert a compatible skeleton into a name over fused minims.
+
+FINAL CONTROLS: cb=B[…]l·s (capital B firm, body unresolved) cg=Georgÿ ch=H[e/ö/o]llingen | k1=<H/S + e/o + ff + […]er — Hoffmann/Heffner family | initial=H (S/J not excluded) | Hein-form: no> k2=<H/S + [e/a] + i + [n] + flourish | initial=H (S/J not excluded) | Hein-form: unresolved> k3=<same word as k2, terminal curl confirms no ascender | initial=H (S/J not excluded) | Hein-form: unresolved> k4=<H/S + 5–7 fused low strokes + flat -er/-en terminal | initial=H (S/J not excluded) | Hein-form: no> k5=<H/S + ~7–9 fused minims under a macron + terminal tall-loop/underswash | initial=H (S/J not excluded) | Hein-form: unresolved> k6=<same word as k5 | initial=H (S/J not excluded) | Hein-form: unresolved> | VERDICT: none confirmed — no cell is a demonstrable Hein-form. Heinlein/Heinle is killed outright in all six (the required interior 'l' ascender is absent everywhere); k1 and k4 are affirmatively not Hein-forms; k2/k3 and k5/k6 are unresolved, with k5/k6 compatible with Heinrich but not established on fused minims.
+## Tooling note (stated up front)
+
+I could not magnify. `python`, `Write`, and .NET/`System.Drawing` all returned permission-required in this non-interactive session, and the sandbox is scoped to `runH2` so I couldn't reach the repo's `view.py`. **Every reading below is from the crops exactly as delivered** — no upsampling, no contrast work. That materially caps confidence, and I've marked it per item rather than hiding it.
+
+---
+
+## Controls
+
+**cb.jpg — does not fully resolve**
+- **B** — entry stroke from the left, tall narrow upper loop leaning right, large closed lower bowl returning to the stem. Kurrent capital B. *(P/V considered; the closed bowl + top loop favors B.)*
+- **[descender letter]** — rises to x-height, plunges well below the baseline, loop swings left. **g / y / z — UNRESOLVED.** Some of the ink low in this zone may belong to the line below.
+- **[x-height medial]** — one or two fused units, rounded. **UNRESOLVED** (e? c? er?)
+- **[tall final]** — steep ascender, descending loop with a rightward tail. **h or ß — UNRESOLVED.**
+
+Best whole-word candidate *Berg / Bergh*, at **low confidence**. I'm not asserting it.
+
+**cg.jpg — clean**
+- **G** — large capital, open top curve sweeping left, closed descender loop below the baseline. Unambiguous.
+- **e · o · r** — all three separate at x-height.
+- **g** — clean below-line descender.
+- **i · i** — two minims, **two distinct dots** above the terminal.
+
+→ **"Georgii"** (Latin genitive, exactly what a 1703 register wants here). **High confidence** — this is the only control that reads cleanly end to end.
+
+**ch.jpg — tail clean, head ambiguous**
+- **[two tall strokes + a crossbar]** — both ascend, the first descends below the line; a horizontal tick crosses them. **"Pf" vs. capital "H" vs. "St" — UNRESOLVED.**
+- **[vowel]** — small x-height round. u or e, **unresolved**.
+- **l · l** — two clean tall ascender loops.
+- **i** — minim with a clear dot.
+- **n · g · e · n** — the g descender is clean; the ending is not in doubt.
+
+→ **"…llingen"** certain; best candidate **"Pfullingen"**, **medium confidence** on the initial digraph only.
+
+**Calibration result: 1 of 3 controls reads cleanly.** On this scribe I resolve terminals well and initial capitals poorly. That is the number to weigh k7 and k8 against.
+
+---
+
+## k7.jpg
+
+- **H** — entry hook at left → heavy pressure blob at the apex → one long stroke descending left into an open loop below the baseline → a **separate right stem** dropping to the baseline and feeding the body. The two-stem-joined-at-top structure is what makes this H. *(J/I considered and rejected: a J carries no second stem.)*
+- **e** — first x-height unit off the stem.
+- **i** — minim, with a dot above and slightly left.
+- **n** — two humps. **FUSED** — I can count the humps but cannot separate `n` from `u` or `ii` on stroke evidence alone.
+- **r** — an extra x-height unit before the second dot that fits r. **UNRESOLVED as an individual letter.**
+- **i** — minim with a second dot above.
+- **c** — small x-height bowl feeding the final.
+- **h** — tall narrow ascender loop, hook exiting right at the frame edge; the standard `ch` ligature.
+- Plus a long paraph sweeping beneath the whole word from lower-left to upper-right.
+
+Two structural facts do real work here: the body carries **no medial ascender** (which rules out *Heinlein* and *Heinle* — both need a tall `l` among the minims) and **no medial descender** (which rules out *Heinig / Heininger / Henninger*). What's left is a Hein- opening and a `-ch` close.
+
+→ **"Heinrich"**, initial **H**. The skeleton `H-e-i-n-?-i-ch` is solid; the medial `r` and the `n`/`u` split are inferred from spacing, not read.
+
+## k8.jpg
+
+- **[left edge cuts the cell]** — an x-height stroke runs off frame at x=0. The initial capital is either outside the crop or belongs to the neighbor.
+- **[half-height ascender]** — t? l? **UNRESOLVED.**
+- **[round hump]** — a/u/n. **UNRESOLVED.**
+- **[descender letter]** — left-swinging loop below the line. g/y/z. **UNRESOLVED.**
+- **[two tall loops, both descending]** — reads as `ff`, or `h`, or long-s + h, or possibly a two-stem capital. **UNRESOLVED.**
+- **[minim run, 3–4 units]** — fused, and **no i-dot appears anywhere above them.**
+- **[final letter]** — large open descending loop. g / z / y.
+- **[exit flourish]** to the right edge.
+- A near-straight **horizontal stroke crosses the entire cell at mid-height**, overlapping the letter bodies — ruled line, cancellation, or a through-flourish; I can't tell which, and it is destroying the evidence I'd need.
+
+Two things keep me from calling this Hein-anything: the terminal is a **descending g/z/y loop**, not the `-ch`, `-n`, or `-e` that every Hein-form requires, and there is **no i-dot** in the minim run where `-ein-` would put one. I could force *Heinz* onto it by declaring the tall double-loop a capital H and discarding the left third as a neighbor — that is exactly the move you told me not to make, and the missing i-dot argues against it.
+
+→ **Unresolved.** Initial capital not determinable from this crop.
+
+---
+
+FINAL CONTROLS: cb=B + [descender: g/y/z] + [fused x-height] + [tall final: h/ß] — word unresolved, best candidate "Berg(h)" (low conf.) cg=Georgii (high conf.) ch=…llingen, initial digraph unresolved (Pf/H/St), best candidate "Pfullingen" (medium conf.) | k7=Heinrich | initial=H | Hein-form: yes | k8=[left edge cut] + [½-ascender] + [hump] + [descender g/y/z] + [two tall loops] + [3–4 fused minims, no i-dot] + [final g/z/y loop] + flourish, crossed by a horizontal stroke — unreadable | initial=not determinable (capital absent or cut from crop) | Hein-form: unresolved (terminal is a descending loop, not -ch/-n/-e; no i-dot present) | VERDICT: k7 only — it reads as Heinrich, a Hein-form surname. k8 is not a confirmed Hein-form and I will not force one onto it. Weight this against the control result: only 1 of 3 controls resolved cleanly at the resolution I was given, and initial capitals were the specific thing I failed on — so treat k7's "H" as good but not proven, and if this matters, re-cut k7 and k8 at 3–4× with the neighbors excluded and I'll re-read.
+## Method note (and one limitation up front)
+
+Image-processing was unavailable to me here — the Bash/Write calls I tried (PIL upscale, contrast stretch) were denied, and the neighboring repo dirs holding `view.py`/`look.py` aren't in my approved paths. So **everything below is read from the delivered crops at their rendered resolution**, with no magnification beyond what you baked in. That constraint is exactly what drives the "will not resolve" marks.
+
+One thing I did do that wasn't asked for, because it turned out to be decisive: I read the sibling cells `k1, k3, k5, k6, k7` to calibrate **this scribe's capital**, rather than importing the capital shapes from the 1703 control page (different document, different hand — that transfer would have been invalid).
+
+---
+
+## Controls
+
+**cg.jpg — `Georgij` (= Georgii).** Capital G (open left arc into a bowl, small tail), then `e-o-r`, a single clean descender loop at the `g`, then two dotted minims. Two i-dots visible. Latin genitive, standard register content. Good confidence.
+
+**ch.jpg — `Pfullingen`.** The ending is the solid part: two tall ascender loops (`ll`), a dotted `i`, then `n-g-e-n` with one descender at the `g`. `-llingen` is secure. The initial is two tall strokes, the second carrying the classic Kurrent `f` crossbar-plus-descender → `Pf`. The weak point is the single vowel between `Pf` and `ll`; I read `u`, but `e` is not excluded (Pfullingen vs. a `-ellingen` form). Moderate-to-good confidence.
+
+**cb.jpg — does not resolve.** This crop is hard-binarized to pure black/white, which has welded strokes together. Skeleton: capital with a top loop over a bowl (**B**, not the same letter as cg's G — cg's G has no top loop), then a round x-height letter, then an ambiguous middle, then a tall ascender loop, then a tall hooked terminal. I want to say something like `Bogls`/`Bögl`, but I can't justify it: the black stroke at the bottom-center edge that would decide whether there's a mid-word descender (`g`) may just as easily be an ascender bleeding up from the line below, and that single ambiguity swings the word between `Bogls` and `Jacob`-type readings. I'm not going to pick one. **Unresolved — skeleton only: `B` + `o/a` + `[?]` + `l` + `s/ß`.**
+
+---
+
+## k8w.jpg
+
+**The capital is now inside the frame, and it is H.** Two independent grounds:
+
+1. **Shape match.** The scribe writes capital H as: small top loop → stem plunging down-left → large teardrop loop *below the baseline* sweeping left. k8w's initial has all three parts, at the same proportions as `k1, k3, k5, k6, k7`.
+2. **An anchor that doesn't depend on my shape judgment.** `k7.jpg` reads **`Heinrich`** independently of its capital — `-einrich` is legible, with two clear i-dots over the `e-i-n-r-i` minim run and a terminal `h` plus paraph. That fixes the template glyph as H by back-inference. Every k-cell shares it, so this is an H-section of the alphabetical index.
+
+**Letter by letter:**
+
+| # | Reading | Status |
+|---|---|---|
+| 1 | **H** | resolved (see above) |
+| 2 | `a` / `o` | one x-height round — **vowel not determined** |
+| 3 | `u` / `n` / `ei` | x-height with a pointed dip, possible u-bow — **weak** |
+| 4–6 | **⟨2–3 letters⟩** | **WILL NOT RESOLVE** |
+| 7–8 | **⟨2–3 minims⟩** | **WILL NOT RESOLVE** — no i-dots to break them |
+| 9 | terminal | **WILL NOT RESOLVE** — letter vs. pure flourish |
+
+On **4–6**, the important observation: these are full-height letters carrying **both an ascender and a descender loop below the baseline** — the Kurrent signature of `f`, long-`ſ`, `h`, `ß`, or the `sch` ligature. There are two clearly, possibly three. Their descender loops overlap each other *and* are crossed by a long thin horizontal paraph that runs under the whole word and merges into the big right-hand arc. That crossing is what destroys the boundaries. I can bound the cluster; I cannot count or name its members.
+
+On **9**: this scribe attaches large terminal sweeps to words ending in *non*-descending letters (k7 `Heinrich` proves it), so the terminal descender here may carry no letter value at all. I won't assign it one.
+
+**Hein-form: no.** This is a structural exclusion, not a guess. After the H, every Hein-form is built only from `e/i/n/l/m/r` — letters with **no descenders**: `Heinlein`, `Heinle`, `Heinemann` have zero, and `Heinrich` has exactly one, at the terminal `h`. k8w carries a cluster of two-to-three ascender+descender letters **mid-word, before a run of minims**. No Hein-form can produce that profile. The same-scribe, same-page comparison makes it plain: k7 `Heinrich` is a flat picket fence of x-height minims with two i-dots; k8w is nothing like it.
+
+What it likely *is*: an H-surname with a mid-word `ff`/`pf`/`ß`/`ſch` cluster — the `Hauff-` / `Hoff-` / `Hauß-` / `Hausch-` family. I'm naming that family as a bound on the search space, **not** proposing a transcription.
+
+If you want this pinned down, the wider frame did its job — it recovered the capital. What's needed now is resolution on the 4–6 cluster, not more field of view: a crop of roughly x≈330–630 at native scan resolution, ideally unbinarized, so the overlapping descender loops separate from the paraph.
+
+---
+
+**FINAL CONTROLS: cb=⟨unresolved: B + o/a + ? + l + s/ß⟩ cg=Georgij (Georgii) ch=Pfullingen | k8w=⟨H + a/o + u/n + ⟦2–3 unresolved ascender+descender letters⟧ + ⟦2–3 unresolved minims⟧ + ⟦unresolved terminal/paraph⟧ | initial=H | Hein-form: no⟩ | VERDICT: the wider frame settles the capital — it is H, confirmed against this scribe's own hand via k7 "Heinrich" rather than assumed from the question. But the cell is not a Hein-form: a mid-word cluster of ascender+descender letters, crossed by a paraph, structurally excludes Heinlein/Heinle/Heinrich/Heinemann. The surname is a different H-name (Hauff-/Hoff-/Hauß-/Hausch- type) and does not resolve to a specific reading at this magnification; I am not forcing one onto the fused strokes. Separately, cb remains unread, and no image enhancement was possible because the scripting calls were denied.**

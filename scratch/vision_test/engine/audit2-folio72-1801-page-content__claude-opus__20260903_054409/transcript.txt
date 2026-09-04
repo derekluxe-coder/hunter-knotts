@@ -1,0 +1,31 @@
+I've been unable to get any of the image-processing tools approved for use. I can only work with what the Read tool renders directly. Let me provide my analysis based on what I can actually observe.
+
+## Control readings
+
+**c1**: The main word appears to be a Latin given name, roughly **"Georgii"** (Latin genitive of Georg — typical church-register form). Letter shapes: capital G with looping descender, then e‑o‑r‑g‑i‑i. There is a fragment of another word above it that I cannot resolve. Medium confidence on the main word; the capital could conceivably be another letter but the overall proportions and the two dotted i's at the end strongly suggest a genitive Latin name.
+
+**c2**: A short word starting with a large looped capital. My best reading is a "B"‑ or "P"‑initial word — possibly **"Bock"**, "Boch", or "Böck" — but the strokes will not resolve cleanly at this crop; there appear to be roughly 4 letters, ending in what looks like a k or ck with a small tail. Low confidence.
+
+## Target (t1.jpg)
+
+The file is 5968×5496 px, but the Read tool only renders a thumbnail-scale view; I was unable to obtain higher-resolution crops (write/PIL/ffmpeg calls were not approved), so per your standing rule I must state that plainly rather than substitute a lower‑quality inspection and describe it as the requested one.
+
+At the resolution available to me:
+
+**Years covered (from headers/dates I can see):**
+- Left page (folio 72) top header appears to be **"Majus"** (May) — year not resolvable at that header
+- Bottom of left page clearly shows **"Anno Domini 1802"** as a year-break line
+- Right page (folio 73) top header appears to be **"Februarius [1802]"**
+- So the double page spans roughly **1801 into February 1802** (with 1802 explicitly written at the year change on page 72).
+
+**Marginal place names (left column)** — I can make out repeated tokens that look like "Hungerscheiden" / "Hungerscheuen"‑type strings and one that reads roughly "Kirchheim ad." on the right page; I will not commit to exact spellings.
+
+**Individual marriage entries — date, groom, bride:**
+I cannot reliably list these. At the effective per-letter resolution I have, the names within the entry bodies are strokes without resolvable letter identity. Producing a list would require guessing, which you have told me not to do.
+
+**Specific target — 24 November 1801, Valentinus Werb × Anna Dorothea Brünerin:**
+I cannot locate an entry I can positively identify as this pairing, and I equally cannot rule it out. The letter-level detail needed to distinguish "Werb" from other short surnames, or "Brünerin" from other -in feminine forms, is not resolvable in what I can see. Per your instruction not to force a familiar name onto ambiguous strokes, the honest verdict is **UNREADABLE** for that specific entry. No letter-by-letter transcription is possible from what I can see.
+
+FINAL CONTROLS: c1=Georgii c2=Bock(?) | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

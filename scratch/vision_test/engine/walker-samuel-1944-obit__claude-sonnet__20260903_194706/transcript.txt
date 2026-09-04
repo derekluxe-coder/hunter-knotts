@@ -1,0 +1,34 @@
+**CONTROL IMAGES**
+
+**c1.jpg** — Two text elements visible: a partial upper word (background bleed or adjacent line, unresolvable) and the main lower word. The lower word shows a large looping capital consistent with Kurrent *G*, followed by strokes reading *-eorgia*. Reading: **Georgia**
+
+**c2.jpg** — Fragmentary. A large central descending loop with short entry and trailing strokes. Most consistent with Kurrent *J* + *o* + *st*, but the trailing strokes are ambiguous. Reading: **Jost** [low confidence — could be *Jest*, *Gott*, or another short word]
+
+---
+
+**TARGET: t1.jpg — Full Obituary Transcription**
+
+*(Printed newspaper text, The Lexington Herald, Wed Aug 16 1944, Page 7)*
+
+---
+
+**Samuel Walker**
+
+NICHOLASVILLE, Ky., Aug. 15 (Special)—Samuel Walker, 76, died at his home on the Fount Lick road at 2:30 p.m. today after a long illness. He is survived by his wife, Mrs. Bettie Short Walker; five daughters, Mrs. Mabel Kever, Kokomo, Ind.; Mrs. Anna Hager, Fayette county; Mrs. Andrew Taylor; Mrs. Clifton House, Mrs. Carl Ward, all of Jessamine county; four sons, Walter, Louis, Morris and Alexandria Walker, Jessamine county; two sisters, Mrs. Josephine Waits and Mrs. Anna Eades, Kokomo.
+
+Funeral services will be held at the grave in the Reynolds cemetery at Pollard at 2:30 p. m. Wednesday with the Rev. W. J. Arvin, pastor of the Nicholasville Christian church, officiating.
+
+---
+
+**Uncertain readings flagged:**
+- "Fount Lick" — could be "Font Lick"; the vowel is ambiguous at this resolution
+- "Mabel Kever" — surname uncertain; could be "Kever," "Kaves," or similar
+- "Alexandria" as a son's name — text appears clear but the name is atypically feminine for a male; no correction applied, reported as read
+- "Josephine Waits" — surname could be "Watts" or "Waits"; strokes lean toward "Waits"
+- No occupation stated in the visible text
+
+---
+
+FINAL CONTROLS: c1=Georgia c2=Jost | TARGET: NICHOLASVILLE, Ky., Aug. 15 (Special)—Samuel Walker, 76, died at his home on the Fount Lick road at 2:30 p.m. today after a long illness. He is survived by his wife, Mrs. Bettie Short Walker; five daughters, Mrs. Mabel Kever, Kokomo, Ind.; Mrs. Anna Hager, Fayette county; Mrs. Andrew Taylor; Mrs. Clifton House, Mrs. Carl Ward, all of Jessamine county; four sons, Walter, Louis, Morris and Alexandria Walker, Jessamine county; two sisters, Mrs. Josephine Waits and Mrs. Anna Eades, Kokomo. Funeral services will be held at the grave in the Reynolds cemetery at Pollard at 2:30 p. m. Wednesday with the Rev. W. J. Arvin, pastor of the Nicholasville Christian church, officiating. | CONFIDENCE: medium
+
+--stderr--

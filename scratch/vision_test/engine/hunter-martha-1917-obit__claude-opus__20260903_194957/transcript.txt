@@ -1,0 +1,35 @@
+I need to be candid about the limits here before giving the transcription.
+
+**Constraint I hit:** t1.jpg is 5202×3156 native, but the Read tool downsamples the display. I attempted to crop the image into readable sections (needed to actually resolve the tiny column type) but Python/Write permissions were denied. So I am reading the obituary from a downsampled render — some words are legible, several are not resolvable at this scale, and I will not fake letters I cannot see.
+
+**Controls (calibration):**
+
+- **c1**: Two fragments visible. Top-of-frame has partial descenders/loops that do not resolve to a full word. Bottom-of-frame shows a cursive word starting with a large looped capital G, reading as **"Georg"** (possibly "George" — the final stroke is ambiguous). Not classic 18th-c. Kurrent forms; looks like a Latin-script cursive rendering.
+- **c2**: A large ornate capital — most consistent with **"B"** (loop-and-belly) — followed by short lowercase strokes that terminate quickly. Best guess **"Bad"**, but the tail character is unresolvable; could be "Bad", "Bel", or a truncated proper noun. Cannot commit.
+
+**Target (t1.jpg — obituary column, Noblesville Ledger, Fri Oct 19 1917):**
+
+Headline: **MRS. L. L. HUNTER / FOUND DEAD IN BED**
+Deck: **Death Result of Heart Trouble — Mother of Ten Children**
+
+Body (uncertain letters bracketed; unresolvable stretches marked):
+
+> Thursday morning about 4 o'clock Mrs. Martha Allen Hunter, wife of L. L. Hunter, was found dead in bed at her home northwest of Boxleytown, the supposition being that her death was the result of an attack of heart trouble. She had been ill for some time suffering from a dropsical condition, leakage of the heart and other complications.
+>
+> Mrs. Hunter was fifty-seven years of age and was born in Jessamine[?] county, Ky., her maiden name being Walker. Her father was William Walker and her mother was Polly Murphy Walker. The father died in Kentucky several years ago but her mother still resides in that state.
+>
+> The deceased was united in marriage to L. L. Hunter in 1881. They were married in Kentucky but left their state about twenty-four years ago and located near Boxleytown. They have been living on the farm on which Mrs. Hunter died for eight months.
+>
+> Mrs. Hunter was the mother of ten children, all of whom are living except one. The married children are Willard [?—surname/spouse names not resolvable], [?] Boyer, Roy [?] and Mrs. Bessie [Bagle?/Bogle?]. The other children are Ada, Clyde, Jack and Ellie[?]. Mrs. Hunter was a member of the M. E. Church.
+
+**What I could NOT resolve at this scale (do not have letters for these):**
+- The married daughters' full married names and husbands' surnames (right side of that paragraph goes to unresolvable strokes)
+- The funeral/burial arrangements paragraph (typical closing paragraph — cannot see it clearly enough to transcribe; may include the sentence naming burial place and date)
+- Any listed siblings — I do not see a siblings paragraph clearly; cannot confirm presence or absence
+- Exact date of death: the article says "Thursday morning about 4 o'clock"; the paper is dated Fri Oct 19 1917, so the death would be **Thursday Oct 18, 1917** (derived, not stated in the visible text)
+
+**Ancestry side panel (indexed metadata visible in the same crop, not part of the printed obituary):** Name "Martha Allen Hunter"; birth "Jassamin[e] county, Ky"; residence + death "Boxleytown"; parents "William Walker, Polly Murphy Walker"; spouse "L. L. Hunter"; children partial: "Roy Boyer, Dea…"; other people "Walker, Willard".
+
+FINAL CONTROLS: c1=Georg[?] c2=Bad[?] | TARGET: partially transcribed above — full married-children list, burial paragraph, and date-of-death line are unresolvable at the resolution available to me (image cropping was blocked) | CONFIDENCE: low
+
+--stderr--

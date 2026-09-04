@@ -1,0 +1,29 @@
+**No control images were provided** — the parentheses in the prompt are empty, so there are no calibration words to transcribe.
+
+---
+
+**t1.jpg — Image description**
+
+This is not 18th-century German Kurrent handwriting. It is a **black-and-white photograph of a granite gravestone** with modern English engraved lettering. The Kurrent-reading task does not apply here.
+
+**Transcription of the stone, left to right, top to bottom:**
+
+- Top word: `[FA]THER` — the first two letters are behind the cross monument on the left; the visible portion reads `THER`; the full word is `FATHER` with high confidence from context and the visible letterforms
+- Line 2: `ELDO K.` — fully legible, unambiguous
+- Line 3: `HUNTER` — fully legible, unambiguous
+- Line 4: `1901 — 1940` — fully legible, unambiguous
+
+**Assessment against the cited record:**
+
+| Field | Cited | Seen on stone |
+|-------|-------|---------------|
+| Role | FATHER | FATHER |
+| Given + initial | ELDO K. | ELDO K. |
+| Surname | HUNTER | HUNTER |
+| Years | 1901 — 1940 | 1901 — 1940 |
+
+**MATCH** — every field agrees exactly.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: FATHER / ELDO K. HUNTER / 1901 — 1940 | CONFIDENCE: high

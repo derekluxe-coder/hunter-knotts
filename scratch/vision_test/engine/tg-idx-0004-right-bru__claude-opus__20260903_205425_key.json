@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the right-hand portion of a surname-index page from the Humprechtshausen family book (ca.1720-1885), German Kurrent. The scan tier reported a possible BRU-/BRU- entry here. Find any entry whose surname begins B-r-u (Brunner/Bruhner/Bruenner/Brunn...). Transcribe it letter by letter and transcribe the PAGE NUMBER(S) written beside it exactly. If multiple Bru- entries exist, transcribe each. If none resolves, say so. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

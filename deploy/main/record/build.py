@@ -385,7 +385,10 @@ a{{color:#2a5a8a}}
 </style>
 <header><h1>Hunter–Knotts Family Record</h1>
 <div class="sub">Rendered from the database · {datetime.now(timezone.utc).strftime('%d %B %Y')} ·
-every fact carries its source, or is marked as lacking one</div></header>
+every fact carries its source, or is marked as lacking one</div>
+<div style="margin-top:8px;font-size:15px;font-weight:600;color:#2a5a8a">
+🃏 {len(persons)} people · 📄 {n_img} documents · 📊 {len(events)} sourced facts
+</div></header>
 <main>
 <h2>State of the record</h2>
 <table>

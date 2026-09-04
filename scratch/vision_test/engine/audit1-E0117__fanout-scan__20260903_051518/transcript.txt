@@ -1,0 +1,44 @@
+This is a US Census document (1900 Census format), not German Kurrent — but I will read it exactly as instructed.
+
+**No control images were provided** — the controls list in the prompt was empty.
+
+---
+
+**Reading t1.jpg**
+
+The document is a US Census schedule page. I can identify multiple household entries. Focusing on the row of interest — approximately line 11 in the visible entries:
+
+| Column | What I read |
+|---|---|
+| Surname | **Black** |
+| Given name | **James** |
+| Relation to head | **Head** |
+| Race | **W** |
+| Sex | **M** |
+| Birth month | **May** |
+| Birth year | **1843** |
+| Age at last birthday | **57** |
+| Marital status | **M** |
+| Years married | **34** (strokes consistent; last digit marginally legible) |
+| Birthplace (self) | **Indiana** |
+| Birthplace (father) | **Pennsylvania** |
+| Birthplace (mother) | **Indiana** |
+| Occupation | **Farmer** |
+
+The line reads against all seven query fields:
+
+- Surname "Black" — visible
+- Given name "James" — visible
+- Relation "Head" — visible
+- W M — visible
+- May 1843 — visible
+- Age 57 — visible
+- M 34 — consistent (years-married digit slightly soft but not contradictory)
+- Indiana / Pennsylvania / Indiana — visible
+- Farmer — visible
+
+**MATCH** — every field in the target record is represented in this row and none contradict it.
+
+---
+
+FINAL CONTROLS: *(none provided)* | TARGET: Black James Head W M May 1843 57 M 34 Indiana/Pennsylvania/Indiana Farmer | CONFIDENCE: medium

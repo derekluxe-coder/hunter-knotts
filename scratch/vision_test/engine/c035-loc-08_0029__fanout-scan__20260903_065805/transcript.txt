@@ -1,0 +1,54 @@
+**No control images were provided** — the parenthetical in your message was empty, so I cannot calibrate. I am working from t1.jpg alone.
+
+---
+
+## Image assessment
+
+The scan is a double-page burial register, Kurrent script, moderately faded. The rendered thumbnail I received is at reduced resolution — individual letter-strokes are partially legible but many are at the limit of resolution.
+
+**Page layout:**
+- Left page: x ≈ 0.0–0.49 | Right page: x ≈ 0.50–1.0
+- Left column = parish/location (repeated per entry); next column = numbered day; remainder = name + details
+
+---
+
+## (a) Scan for BRÜNER / BRÜNNER
+
+Working down both pages systematically, looking for a capital **B** opener → **r** hairline → **ü** (two-dot umlaut) → **n/nn** arch strokes:
+
+- Left page entries: Parish names visible include *Riedbach, Kirchdorf, Hamperlck, Ungerfelt, Mackend*. Scanning name fields — I can distinguish various forenames and surnames but no entry produces a **Br-** + umlaut + **n** cluster that I can trace letter-by-letter. Several entries have names starting with strokes resembling **B** but the following strokes do not resolve as **r-ü-n**.
+- Right page: Similar scan — no candidate clears the threshold.
+
+**Result: No entry can be identified as BRÜNER/BRÜNNER at this resolution. The name is either absent or the relevant strokes are indistinguishable from the surrounding noise.**
+
+---
+
+## (b) Third entry, right page
+
+Right page entries begin below a header ("*Pfayor*" / *Pfleger*? — header word unresolvable). Counting from the top of the right page:
+
+| Entry | Approx. y-band |
+|---|---|
+| 1st | y ≈ 0.07–0.12 |
+| 2nd | y ≈ 0.12–0.18 |
+| **3rd** | **y ≈ 0.18–0.25** |
+
+**Third entry position:** x0≈0.50, y0≈0.18, x1≈1.00, y1≈0.25
+
+**Reading of third entry name:** The forename looks like **B-a-r-b-a-r-a** (capital B, then arched strokes consistent with *arbara*). The surname strokes following it are: tall loop → descending stroke → arch → arch — possibly **Kl-e-i-n** or **Kl-ei-n-…** but will not fully resolve. Marking as **Barbara K[l?]ei[n?]…** — final strokes unresolvable.
+
+**Date beside third entry:** A number in the left-of-entry date column that looks like **20** or **22**, but the month context is unclear from this band alone.
+
+---
+
+## Result list
+
+```
+(no controls — uncalibrated)
+BRÜNER/BRÜNNER scan: no candidate found | position: unresolvable | date: unresolvable
+Third entry right page: date ≈ 20 or 22 | Barbara K[l?]ei[n?]… (surname unresolvable) | 0.50,0.18,1.00,0.25
+```
+
+---
+
+FINAL CONTROLS: (none provided — cannot report) | TARGET: no BRÜNER/BRÜNNER entry locatable; third right-page entry reads Barbara K[l?]ei[n?]… at 0.50,0.18,1.00,0.25, date ~20 or 22 | CONFIDENCE: low

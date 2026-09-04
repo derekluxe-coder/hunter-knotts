@@ -85,9 +85,9 @@ house book. Every other volume in the parish says *Ja*.
 ## Where the work stands
 
 <!--SCORECARD-START-->
-138 people · 203 sourced events · 134 imaged documents · 45 conflicts · 17 logged negative searches. Chart carries ahn 1321. 12 image-pending debts.
+149 people · 227 sourced events · 155 imaged documents · 48 conflicts · 25 logged negative searches. Chart carries ahn 1321. 16 image-pending debts.
 
-Computed 2026-09-01 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
+Computed 2026-09-03 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
 
 **Next three targets, in order:**
@@ -472,3 +472,57 @@ something looks wrong. Everything below happens whether or not he asks.
     That result IS trustworthy, because the control passed in the same run.
 
 If a session cannot do these, it should say so plainly rather than proceed.
+
+
+25. **NEVER GUESS — NOW A CHECK, NOT A VOW. Derek, 2 Sep 2026.** The failure
+    that prompted it: a session labelled two unread film frames "cover
+    pages" by filesize alone and skipped them. Challenged, it measured: they
+    were 189-pixel film strips, not pages — the guess happened to be right,
+    and it was still a violation. The same night, a second failure: record
+    edits were written to a DEPLOY COPY (deploy/main/record/) while the
+    pipeline reads the canonical record/ at the workspace root — every
+    publish silently reverted them, and the scorecard said so ("203
+    unchanged") while the session reported success. The scorecard is the
+    truth; the session narrative is not.
+
+    **Enforced by no_guess_audit.py, wired into publish.py (failures block
+    the deploy):**
+    (a) the only permitted pre-read skip of any archive image is a DIMENSION
+        PROOF (height under 400 px = film strip between exposures);
+    (b) every skip logged with measurements (scratch/skip_log.jsonl), every
+        read logged (scratch/read_log.jsonl), append-only;
+    (c) coverage of all mapped frames ENUMERATED
+        (scratch/tk_results/coverage_ledger.json), never narrated;
+    (d) record edits go ONLY to record/ at the workspace root — writing to
+        deploy trees is a reverted edit.
+
+    Companion discipline: **when a lead dies, the RIGHT PATH is taken
+    immediately, not merely the dead one documented.**
+
+
+26. **A SECOND READER IS ONLY AS GOOD AS ITS BLINDNESS. Derek, 2 Sep 2026.**
+    That evening, Claude Code (Derek's Max subscription) was proven as a
+    second reader with eyes: headless from the shell, it viewed a crop of
+    the disputed 1703 word and gave an honest letter-by-letter analysis.
+    It ALSO found, unprompted, an old answer-key file (scratch/
+    vision_test/claude_handoff/HANDOFF.md) sitting in the same folder and
+    disclosed that its read was therefore not blind. Correct behavior —
+    and the reason this rule exists.
+
+    **Binding protocol for ANY second reader (Claude Code, another model,
+    a hired paleographer):**
+    (a) BLIND: the reader receives ONLY the image — a clean-folder crop
+        or a bare IIIF URL — never a folder that also holds prior
+        readings, answer keys, or session notes;
+    (b) CONTROLLED: rule 24 applies unchanged — a known-answer image read
+        through the identical path in the same run, or there is no
+        reading at all;
+    (c) TIERED, ONE VOTE: decisive single words are asked ONCE at the
+        strongest model and effort (Opus at ultracode); bulk scans run at
+        the cheaper tier (Sonnet). A re-ask requires NEW EVIDENCE — a
+        sharper crop, same-page exemplars — never mere disappointment
+        with the first answer;
+    (d) BOUNDED: even a committed, confident second read is a
+        verification aid. It enters the record through the gates and
+        never outranks the human magnified readings (the 1703 word:
+        five human reads stand above any machine's say-so).

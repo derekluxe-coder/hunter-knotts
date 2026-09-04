@@ -1,0 +1,50 @@
+I can see the target is a 1974 Indiana death certificate — modern typewritten fields with some handwriting, not 18th-century Kurrent. The prompt template appears mismatched to this artifact.
+
+**Controls (Kurrent script):**
+- c1: Shows a single word with an ornate capital B and following strokes — reads to me as "**Berg**" or "**Bark**" [?]. The initial capital is clearly B; the following letters resemble e/a + r + k/g.
+- c2: Two-line fragment; the top word looks like "**[K/R]em[p/f]**" and the lower word begins with an ornate G that reads "**Georg**" (possibly "Georgi") [?].
+
+**Target t1.jpg — Indiana Certificate of Death (1974):**
+
+| Field | Reading |
+|---|---|
+| Local No. | 951 |
+| State No. | 74-041227 |
+| Deceased name | MAY PHILOMENA MEHLING |
+| Sex | Female |
+| Date of death | November 9, 1974 |
+| Race | Cau (Caucasian) |
+| Age | 30 [?] — printed digits look like "30" but conflict with 1897 birth; may actually read "77" [?] |
+| Date of birth | [month?] 1897 |
+| Place of birth | Madison [county] |
+| Place of death | Saint John's Hospital |
+| Marital status | Widowed [?] (box "Wid" appears checked) |
+| Surviving spouse | None [?] |
+| Residence — State | Indiana |
+| Residence — County | Madison |
+| Country | U.S.A. |
+| Occupation | Housewife |
+| City | Alexandria |
+| Street address | 705 West Madison Street |
+| Father | Harry Stephens |
+| Mother (maiden) | Rebecca Birkinbine |
+| Informant | William Mehling — Son |
+| Informant address | R R 9 Alexandria, IN 46001 |
+| Cause of death | Handwritten — appears "Hypostatic [pneumonia?]" with "[Arterio?]sclerotic [heart?]" as a contributing condition [?] — script is not fully resolvable |
+| Time of death | 8:20 A M |
+| Date signed by physician | November 9, 1974 |
+| Physician | Richard H. Shafer MD |
+| Physician address | 111 South Harrison Street, Alexandria, [Indiana] 46001 |
+| Disposition | Burial |
+| Cemetery | St. Joseph's Cemetery |
+| Cemetery location | Elwood, Indiana |
+| Date of burial | Nov. 11, 1974 |
+| Funeral director | Karl K. Kyle [Sr.?], 413 N. Harrison St., Alexandria, IN 46001 |
+| Date filed | Nov. 12, 1974 [?] |
+| SSN | Not visible in this crop |
+
+**Caveats:** I was blocked from cropping/zooming the target (write and script permissions denied), so I could not inspect individual field boxes at native resolution. The above readings are from the composite view only. Handwritten cause-of-death text and the age digit are the least confident items.
+
+FINAL CONTROLS: c1=Berg[?] c2=Georg[?] | TARGET: Indiana Certificate of Death, Local No. 951 / State No. 74-041227 — May Philomena Mehling, d. Nov 9 1974 at Saint John's Hospital (Alexandria, Madison Co., IN); res. 705 West Madison Street, Alexandria; housewife; b. 1897 Madison [co.]; father Harry Stephens, mother Rebecca Birkinbine; informant son William Mehling (RR 9 Alexandria IN 46001); phys. Richard H. Shafer MD, 111 S. Harrison St., Alexandria 46001; buried St. Joseph's Cemetery, Elwood, IN, Nov 11 1974; funeral director Karl K. Kyle, 413 N. Harrison St., Alexandria IN 46001 | CONFIDENCE: medium
+
+--stderr--

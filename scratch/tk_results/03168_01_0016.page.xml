@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.50.2:model_id=579509:date=02_09_2026_09:05</Creator>
+        <Created>2026-09-02T09:05:25.807+02:00</Created>
+        <LastChange>2026-09-02T09:05:44.032+02:00</LastChange>
+        <TranskribusMetadata docId="18598558" pageId="126655689" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=ALTGPOWFHASDLYFJPRPAFEUX" imageId="107931574"/>
+    </Metadata>
+    <Page imageFilename="03168_01_0016.jpg" imageWidth="3433" imageHeight="2717">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="247,141 247,297 343,297 343,141"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="236,252 248,252 262,260 278,260 288,250 294,254 338,250 340,202 330,202 298,178 270,196 264,190 254,196 238,196"/>
+                <Baseline points="247,244 279,247 311,243 343,241"/>
+                <TextEquiv>
+                    <Unicode>22</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="979,230 979,308 1385,308 1385,230"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="968,264 1038,256 1104,278 1128,258 1294,274 1332,262 1382,276 1380,228 1308,228 1270,210 1200,228 1148,200 1118,222 1072,224 1032,196 1004,196 968,218"/>
+                <Baseline points="979,250 1004,250 1029,250 1055,252 1080,253 1105,253 1131,254 1156,256 1182,258 1207,259 1232,261 1258,262 1283,262 1308,261 1334,259 1359,260 1385,259"/>
+                <TextEquiv>
+                    <Unicode>Kämpfner O. Maria</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="968,308 1016,300 1048,332 1118,298 1186,328 1234,306 1330,316 1330,268 1296,276 1228,258 1130,258 1098,276 1030,254 968,268"/>
+                <Baseline points="979,289 1004,291 1029,292 1055,292 1080,293 1105,294 1131,296 1156,298 1181,298 1207,298 1232,298 1257,297 1283,296 1308,295 1334,295"/>
+                <TextEquiv>
+                    <Unicode>Kaspar Kütheller</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1400,2190 1400,2343 1471,2343 1471,2190"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1388,2308 1400,2310 1408,2304 1422,2308 1430,2300 1438,2300 1448,2292 1456,2300 1466,2300 1468,2266 1458,2266 1442,2254 1432,2256 1426,2250 1412,2252 1404,2244 1390,2244"/>
+                <Baseline points="1400,2293 1435,2290 1471,2290"/>
+                <TextEquiv>
+                    <Unicode>r</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

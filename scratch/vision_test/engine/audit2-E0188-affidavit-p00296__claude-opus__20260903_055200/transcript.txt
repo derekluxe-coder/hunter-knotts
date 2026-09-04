@@ -1,0 +1,43 @@
+I'll examine each image and transcribe what I actually see.
+
+**Control 1 (c1.jpg):** Two rows of English cursive (not Kurrent). Top row is a fragment I can't fully resolve — looks like a capital letter (K or H) followed by "entu…" or similar strokes; the initial letter and tail are unclear. Bottom row reads clearly: **Georges** (or possibly "Georgei" — final letter has a stroke that could be s or a tail-y).
+
+**Control 2 (c2.jpg):** Single word, capital B with a looped descender, then "ybee". Reads: **Bybee**.
+
+**Target (t1.jpg):** This is NOT Kurrent — it's mid-19th-century English cursive. It IS an affidavit page from the Neilly Bybee pension file. Reading the visible text:
+
+Top block (Mildred's declaration continuation):
+- "in Monroe County in the State of"
+- "Missouri — that her said husband"
+- "died in Monroe County in the State"
+- "of Missouri in November AD 1841 &"
+- "that she was not married to him prior"
+- "to the second of January eighteen hundred"
+- "but at the time above stated. She further"
+- "states that she is now a widow"
+- Signature: **Mildred her + Bybee / mark**
+
+Witness affidavit (middle block):
+- "**Wm Berry Talby and Martin H. Talby**"
+- "residents of Audrain County in the"
+- "State of Missouri upon oaths declare"
+- "that the foregoing declaration was signed"
+- "and acknowledged by Mildred Bybee in"
+- "our presence and that from a long &"
+- "continued acquaintance with the ap-"
+- "plicant we know her to be the person"
+- "she represents her self to be that **we**"
+- "**saw the aforesaid Nealy Bybee die**"
+- "and know from a long and continued"
+- "acquaintance with the Claimant that"
+- "She is the widow of Nealy Bybee"
+- "deceased"
+- Signatures: **Berry Talby / Martin H. Talby**
+
+Bottom block: Mildred appoints "A. Wrinkle" of Paris, Monroe County, MO as her agent to prosecute the pension claim.
+
+The witnesses named in your prompt (Henry Sims, William Hargrove) do NOT appear — the actual witnesses are **William Berry Talby and Martin H. Talby** of Audrain County, MO. The "we saw the aforesaid ... die" phrase is present. No "helped to bury" language on this page.
+
+FINAL CONTROLS: c1=Georges c2=Bybee | TARGET: Affidavit — Wm Berry Talby & Martin H. Talby of Audrain Co., MO, swear they "saw the aforesaid Nealy Bybee die" and that Mildred is his widow; also Mildred's declaration that husband died in Monroe Co., MO Nov 1841 and appointment of A. Wrinkle as agent | CONFIDENCE: high
+
+--stderr--

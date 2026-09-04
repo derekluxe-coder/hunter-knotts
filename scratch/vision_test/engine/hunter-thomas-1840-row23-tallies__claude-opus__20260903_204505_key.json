@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a magnified band of ONE census row (row 23, Thomas Hunter household) from the 1840 census, showing tally columns. Transcribe every number/tally visible in order, left to right, with the printed column header where legible (columns run: free white males under 5, 5-9, 10-14, 15-19, 20-29, 30-39, 40-49, 50-59, 60-69, 70-79, 80-89, 90-99, 100+; then free white females same; then slaves, free colored...). Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

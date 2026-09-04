@@ -1,0 +1,53 @@
+I have the three images loaded. Let me report carefully what I can and cannot see.
+
+## Controls (Kurrent script)
+
+**c1**: Two lines visible. Top line partial (appears to end in something like "...ken" or "...Ken"). Bottom line reads a name beginning with a clear looped Kurrent capital "G" — most likely **"Georgi[i]"** or **"Georg"** (the trailing strokes are ambiguous — could be "-ii", "-ij" or a genitive tail). Marks: capital G confident; terminal letters [?].
+
+**c2**: A single dominant word with a large Kurrent capital "B", then what looks like a short loop + descender. Reading candidates: **"Bod."** or **"Bapt."** (abbreviation), possibly **"Boh[m]"** — the letters after the B do not clearly resolve. Marking: "B" confident; remainder [?].
+
+## Target (t1.jpg) — CRITICAL PROBLEM
+
+**The image is a screenshot of a newspaper-archive viewer, and the article's LEFT column edge is clipped off-screen**. The left ~1–3 characters of every line are missing, and the top of the obituary (which would contain the deceased's name in bold, his age, birth date, death place, and opening paragraph) is entirely above the crop. I can only see the bottom portion of the obituary. I am NOT going to guess the missing information.
+
+What I CAN read verbatim (each line begins where the crop begins — leading `…` marks missing text at the left margin):
+
+```
+…rniture store and a hardware store, both[…]
+…was retired in 1965.
+…[incl]ude his wife, Ivey Opal (Briggs)
+…, Bill Stephens of Muncie; one daughter,
+…[of] Indianapolis; one brother, Frank
+…nora, Calif.; two half-brothers, Bill
+…[H]arry "Bud" Stephens, both of New[…]
+…[half-]sisters, Nettie Luckett of New Albany
+…[…]antine of California; six grandchildren
+…ndchild.
+…d in death by one sister.
+…all at Jenkins Funeral Home in Bloom-
+…[Thu]rsday, 11 a.m. until 9 p.m. Friday and 10[…]
+…aturday.
+```
+After this, a new obituary begins: **"THELMA DARNELL — Services for Thelma L. Darnell, 74, of…"** (not part of Stephens).
+
+## What the prompt asks for vs. what is visible
+
+| Item requested | Visible in crop? | Reading |
+|---|---|---|
+| Age | **No** — cut off (would be in opening line) | unresolvable |
+| Birth date | **No** — cut off | unresolvable |
+| Death place | **No** — cut off (top of obit) | unresolvable |
+| Wife | Yes | **Ivey Opal (Briggs)** |
+| Son "Bill" | Yes | **Bill Stephens of Muncie** |
+| Daughter | Partial | name clipped, **[?] of Indianapolis** |
+| Parents (Harry Stephens? Rebecca?) | **No** — cut off | unresolvable |
+| Siblings | Partial | brother **Frank [surname clipped]** of "[…]nora, Calif."; two half-brothers **Bill** and **[H?]arry "Bud" Stephens**, both of New [Albany?]; two half-sisters **Nettie Luckett of New Albany** and **[…]antine of California** (given name clipped — could be "Valantine/Ballantine/Constantine" [?]); preceded in death by one sister |
+| Funeral home | Yes | **Jenkins Funeral Home in Bloom[ington]** |
+| Burial place | **No** — not present in visible text | unresolvable |
+| Grandchildren | Yes | **six grandchildren, [gra?]ndchild** (one great‑grandchild presumably, but "great-" is clipped) |
+
+I will NOT infer "Harry N. Stephens", his age, his parents' names, or the death/burial locations from the prompt — the prompt tells me who the obit is *about* and what to look for, but the crop simply does not contain those facts. Per your standing rule, I'm reporting what I got, not what was asked for.
+
+FINAL CONTROLS: c1=Georg[i?] c2=B[?]d/Bapt[?] | TARGET: partial obituary — wife Ivey Opal (Briggs), son Bill Stephens of Muncie, daughter [?] of Indianapolis, brother Frank [?] of [?]nora Calif., half-brothers Bill and [H]arry "Bud" Stephens, half-sisters Nettie Luckett of New Albany and [?]antine of California, six grandchildren, Jenkins Funeral Home in Bloom[ington]; AGE / BIRTHDATE / DEATH PLACE / PARENTS / BURIAL are OFF-CROP and unresolvable | CONFIDENCE: low (image is cropped; controls are ambiguous Kurrent)
+
+--stderr--

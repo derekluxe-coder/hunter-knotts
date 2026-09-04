@@ -80,7 +80,7 @@ def extract_P(html):
 # 31 Aug 2026 a session proposed fixing tools "silently"; the answer is that the
 # machine reports the changes whether the session mentions them or not.
 _tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
-          "completion.py", "audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "prose.json"]
+          "completion.py", "audit.py", "no_guess_audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "prose.json"]
 _hf = os.path.join(BUILD, "record", ".tool_hashes.json")
 _prev = json.load(open(_hf)) if os.path.exists(_hf) else {}
 _now, _changed = {}, []
@@ -123,6 +123,13 @@ ok("main and share front pages GENERATED from the database (nothing patched)")
 
 # --------------------------------------------------------------- 3. SYNC
 print("\n[3] SYNC EVERY ARTEFACT TO BOTH DEPLOY TREES")
+# 1 Sep 2026 (evening session): build.py writes the GEDCOM only to out/, so
+# record/hunter-knotts.ged stayed at the 17:51 build while the trees got the
+# fresh one — the gate rightly failed "differs in main/share". Refresh record/'s
+# copy in the same sync. Data untouched; identical apart from the DATE stamp.
+shutil.copy(f"{BUILD}/out/hunter-knotts.ged", f"{BUILD}/record/hunter-knotts.ged")
+# 2 Sep 2026: same one-line fix for persons_joined.json (the 1 Sep ged precedent)
+shutil.copy(f"{BUILD}/out/persons_joined.json", f"{BUILD}/record/persons_joined.json")
 for site in SITES:
     d = f"{DEPLOY}/{site}"
     os.makedirs(f"{d}/record", exist_ok=True)
@@ -138,7 +145,7 @@ for site in SITES:
             shutil.copy(f"{BUILD}/record/archives/{f}", f"{d}/record/archives/{f}")
     for f in ("persons_joined.json", "hunter-knotts.ged", "VALIDATION.txt"):
         shutil.copy(f"{BUILD}/out/{f}", f"{d}/record/{f}")
-    for f in ("build.py", "verify.py", "publish.py", "bootstrap.py", "integrity.py", "netlify.py", "view.py", "completion.py", "audit.py", "generate.py", "harvest.py"):
+    for f in ("build.py", "verify.py", "publish.py", "bootstrap.py", "integrity.py", "netlify.py", "view.py", "completion.py", "audit.py", "no_guess_audit.py", "generate.py", "harvest.py"):
         if os.path.exists(f"{BUILD}/{f}"):
             shutil.copy(f"{BUILD}/{f}", f"{d}/record/{f}")
     shutil.copy(f"{BUILD}/out/index.html", f"{d}/database.html")
@@ -161,6 +168,38 @@ ok("record, scripts, database.html, documents and thumbnails synced to both tree
 print("\n[3b] INTEGRITY — judgement checks")
 r = subprocess.run([PY, os.path.join(BUILD, "integrity.py")],
                    capture_output=True, text=True, env={**os.environ, "HK_ROOT": BUILD})
+
+# NO-GUESS AUDIT — wired into the gate 2 Sep 2026 (Derek: NEVER GUESS. PERIOD.)
+_ng = subprocess.run([sys.executable, os.path.join(BUILD, "no_guess_audit.py")],
+                     capture_output=True, text=True)
+for _l in _ng.stdout.splitlines():
+    print("      " + _l)
+if _ng.returncode:
+    fail("no-guess audit FAILED — a skip without proof is a guess; nothing publishes")
+
+# VERIFICATION GATE (ironclad plan C0, 3 Sep 2026): a CONFIRMED event on a
+# single source must carry a reading_id into record/readings.json unless it
+# predates the gate (grandfathered in record/verification_ledger.json).
+_vl_path = os.path.join(BUILD, "record", "verification_ledger.json")
+_vl = json.load(open(_vl_path, encoding="utf-8")) if os.path.exists(_vl_path) else None
+if _vl is None:
+    fail("verification ledger missing — run tools/build_ledger.py before publishing")
+else:
+    _gf = set(_vl.get("grandfathered_single_source", []))
+    _rd_ids = set()
+    _rd_path = os.path.join(BUILD, "record", "readings.json")
+    if os.path.exists(_rd_path):
+        _rd_ids = {r.get("reading_id", "").split("-")[0] for r in json.load(open(_rd_path, encoding="utf-8"))}
+    _bad = [e.get("event_id") for e in events
+            if e.get("confidence") == "CONFIRMED" and len(e.get("source_ids") or []) < 2
+            and e.get("event_id") not in _gf and e.get("event_id") not in _rd_ids
+            and not e.get("reading_id")]
+    if _bad:
+        fail("verification gate: CONFIRMED single-source events without a recorded reading: "
+             + ", ".join(_bad[:8]) + (" ..." if len(_bad) > 8 else "")
+             + ". Register a reading (rule 22) or add a second source before confirming.")
+    else:
+        ok("verification: no unbacked new CONFIRMED single-source events")
 lines = r.stdout.splitlines()
 try:
     hi = next(i for i, l in enumerate(lines) if "hard errors" in l)
@@ -172,7 +211,7 @@ warns = [l.strip() for l in lines[wi + 1:] if l.strip().startswith("[")]
 if r.returncode:
     for l in hard:
         fail(l)
-    _out = (_r.stdout or "") + (_r.stderr or "")
+    _out = (r.stdout or "") + (r.stderr or "")
     if "Traceback" in _out:
         fail("integrity.py CRASHED — a check that dies is not a check that passed. "
              + _out.strip().splitlines()[-1][:120])
@@ -814,6 +853,14 @@ for k in ("people", "events", "documents", "conflicts", "negatives"):
     delta = "" if was is None else (f"  ({was} -> {now[k]}, {now[k]-was:+d})" if was != now[k] else "  (unchanged)")
     print(f"     {k:<11}{now[k]:>5}{delta}")
 json.dump(now, open(_pf, "w"), indent=1)
+if _vl:
+    _vls = _vl.get("summary", {})
+    _nver = sum(1 for v in _vl.get("audit_overrides", {}).values() if v.get("status") == "verified_two_ways")
+    print(f"     verification: single-witness events {_vls.get('single_witness', '?')} · "
+          f"multi-source {_vls.get('two_docs_plus', '?')} · readings recorded {_vls.get('readings_recorded', '?')} · "
+          f"links verified {_nver}/{_vls.get('chart_persons', '?')} chart persons")
+else:
+    print("     verification: LEDGER MISSING (tools/build_ledger.py)")
 
 # RESUME.md "Where the work stands" is COMPUTED, never typed. On 1 Sep 2026 the
 # hand-written counts in that file said 118 people while the record held 138:

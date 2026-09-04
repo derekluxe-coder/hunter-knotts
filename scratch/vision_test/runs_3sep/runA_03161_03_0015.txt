@@ -1,0 +1,58 @@
+## Setup limitations (stated up front, because they bound everything below)
+
+Two things I could not do, and you should weigh the readings accordingly:
+
+1. **I could not verify native resolution or magnify further.** PIL/Python, `Add-Type`, and byte-level reads are all blocked in this non-interactive session, and `C:\Users\derek\hunter-knotts` outside this folder isn't a granted read path. So I am reading whatever the Read tool handed me — c1 arrived at roughly 870 px wide, t1 at roughly 1000 px wide. If the source files are larger, I am reading a downscale and did not get the magnification you intended. I asked for native and did not get confirmation of it.
+2. **c1.jpg has been hard-binarized to pure black/white.** There is no grey anywhere in it. In Kurrent the thin connecting hairlines carry much of the letter identity, and thresholding is exactly what destroys them. t1.jpg is still greyscale and is the better image of the two, which is backwards from what a control should be.
+
+Also: this folder contains `s1.jpg`, `s2.jpg`, `z1.jpg`, `lh.jpg`, `rh.jpg`. Those filenames look like labelled capital-S and capital-Z exemplars from the same hand — i.e. an answer key for precisely the question you're asking. **I deliberately did not open them**, since doing so would defeat a blind trial. Say the word and I'll compare against them.
+
+## Task 1 — control, c1.jpg
+
+Structural reading of the middle line, left to right (the large loop at the top of the crop belongs to the line above — there is a clear white gap and no connecting stroke down into this word):
+
+- A small rounded form at x-height, then a narrow taller loop
+- A bowl with a long descender curving down-left below the baseline
+- A run of 3–4 rounded arches (m, or nn/in)
+- A second arch group ending in a small loop
+- A rising-falling hook
+- A large angular V that drops below the baseline, then a long tail sweeping right out of the crop
+
+That rhythm — small opener, then a clear **g**-descender, then an **m**-block, then arches, then a flourished terminal — is consistent with **Sigmund**. I want to be explicit that this is shape-rhythm matching, not letter reading. The binarization has fused the opening two forms and the arch groups into continuous blobs, and I cannot separately resolve the minims to confirm *i*, *u*, *n*, or the final *d*. **I am not able to transcribe the control with confidence at this magnification.** That is itself a result: if c1 was chosen as a legibility control, it failed as one, and the binarization is the likely reason.
+
+## Task 2 — t1.jpg, letter by letter
+
+### The initial capital (the part that does resolve best)
+
+Form, as I actually see it:
+- An entry stroke arriving from the upper right, curving left and down into an arc across the top of the letter
+- A **round bowl** sitting squarely in the x-height band, closed or very nearly closed
+- A **long descender** dropping from the *left* side of the bowl, well below the baseline, terminating in a **hook that opens leftward**. I do not see it crossing back up through the stem — though at this resolution I would not necessarily see a crossing if it were there
+- Exit stroke rightward from the bowl's right shoulder into the next letter
+
+**Which letter:** the geometry — round bowl in the x-height band with the descender hung off its left, rather than a tall narrow spine — is most consistent with a **Kurrent capital G**. It has the same skeleton as an enlarged lowercase *g*, which is how G is commonly formed in this period.
+
+**What it could be confused with, and why:** **capital S** is the serious competitor and I cannot exclude it. In many 18th-century German hands the capital S is written as a large belly plus a long left-hooking descender, which at speed collapses into almost exactly the shape above; the discriminator is that S's belly usually rides higher on a more vertical, narrower spine, while G's bowl is round and sits in the x-height band. That distinction depends on the top-left junction, and **the strokes are merged into a single blob there — that junction does not resolve for me.** **Capital Z** is a weaker third: Z shares the leftward below-baseline descender, but its upper half is angular, like a 3, and what I see up top is curved, not angular. I rule Z unlikely but not impossible.
+
+### The rest of the word
+
+- **1.** the capital described above — **G** (S not excluded)
+- **2.** a single minim with a **superscript mark** above it. A short slanted stroke would make this a u-bow → **u**; a round dot would make it **i**. **Dot vs. bow does not resolve.**
+- **3.** a single arch — **unresolved** (i / n / r)
+- **4.** a single arch, possibly with a second small mark above — **unresolved**
+- **5.** a connected double arch — likely **n** or **m**, **unresolved between them**
+- **6.** continuing arches with a small loop — **unresolved**
+- **7.** a low curve dipping to the baseline — **unresolved** (r, or a pure connective)
+- **8.** a **tall ascender loop**, clearly rising above x-height — **h**, **l**, or **b**; h is likeliest in a German name but I cannot confirm
+- **9.** a rounded bowl with a short descender — **e**, **d**, or **g**, **unresolved**
+- **10.** a large **terminal flourish** sweeping up and to the right and curling over — a flourished final letter or an abbreviation stroke; **not identifiable as a specific letter**
+
+So: roughly 9–11 letters, opening with the capital plus a marked *u*/*i*, an arch field I cannot segment, a tall loop in the last third, and a flourished terminal. **The medial arch field is the failure point** — it is a continuous run of minims with the connecting hairlines merged, and any word I offered would be me inventing segmentation the ink does not support. I am not going to name a surname for t1.
+
+One observation that isn't a letter reading: all three visible lines in t1 appear to begin with the same capital form, consistent with an alphabetical index section. That doesn't tell you which letter it is, but it means `lh.jpg`/`rh.jpg` or the neighbouring rows would likely settle it fast.
+
+---
+
+FINAL CONTROL: unresolved — structurally consistent with *Sigmund* (clear g-descender + m-block + flourished terminal), but the image is hard-binarized and the minims will not segment; not a confident transcription | FINAL WORD: G(?) – u/i – ? – ? – n/m – ? – ? – h/l/b – e/d/g – flourish → **not resolvable as a word at this magnification** | INITIAL LETTER: G (capital S not excluded; Z unlikely) | CONFIDENCE: initial — **medium-low**; full word — **low** (control: **low**)
+
+If you want this to actually land, the two things that would move it most are the unbinarized original of c1, and permission to open `s1`/`s2`/`z1` for in-hand comparison of the capital.

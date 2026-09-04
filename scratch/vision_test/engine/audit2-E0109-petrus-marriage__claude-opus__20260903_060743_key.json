@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a double page of an 18th-century German Catholic marriage register (folio 7, year 1751). Find the August 1751 marriage entry of Joannes Petrus Brünner, sartor (tailor), son of Joannis Brunner pastoris ovium (shepherd) of Humprechtshausen. Transcribe the entry letter by letter including day, occupation, parent names. State MATCH / MISMATCH / UNREADABLE for: 'Adolescens Joannes Petrus Brünner sartor, Joannis Brunner pastoris ovium ibidem p:m:'."
+  }
+ },
+ "NOT_FOR_READER": true
+}

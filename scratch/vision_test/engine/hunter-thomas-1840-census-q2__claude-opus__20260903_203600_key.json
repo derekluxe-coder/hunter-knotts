@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the middle portion of page 237 (stamped), 1840 U.S. census, Jessamine County, Kentucky. Find the name THOMAS HUNTER (or close spelling) in the name column if present, and transcribe his household's tallies. If the name column for Hunter is not on this portion, say NOT ON THIS PORTION. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

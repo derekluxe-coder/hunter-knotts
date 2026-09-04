@@ -764,6 +764,11 @@ def main():
         h = h[:g0] + "".join(items) + h[g1:]
 
     n_with = sum(1 for p in charted if p["source_ids"])
+    # 2 Sep 2026: front pages show CHART count (what's drawn there);
+    # database page shows the full count. Each matches what you see.
+    h = re.sub(r'class="cnt-people">\d+', f'class="cnt-people">{len(charted)}', h)
+    h = re.sub(r'class="cnt-docs">\d+', f'class="cnt-docs">{sum(1 for s in sources if s.get("on_server"))}', h)
+    h = re.sub(r'class="cnt-facts">\d+', f'class="cnt-facts">{len(events)}', h)
     for pat, rep in ((r"\d+ people on the chart", f"{len(charted)} people on the chart"),
                      (r"<b>\d+ carry document images</b>", f"<b>{n_with} carry document images</b>"),
                      (r"<b>\d+ still owed an image</b>", f"<b>{len(charted)-n_with} still owed an image</b>")):

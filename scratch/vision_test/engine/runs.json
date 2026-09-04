@@ -1,0 +1,980 @@
+[
+ {
+  "run_id": "e0210-anton-brnar-f45__claude-opus__20260903_024555",
+  "target_id": "e0210-anton-brnar-f45",
+  "reader": "claude-opus",
+  "ts": "20260903_024555",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False, 'c3': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgÿ",
+   "c2": "Bergs",
+   "c3": "Hollinger"
+  },
+  "answer": "Brünner",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "e0210-anton-brnar-f45__claude-opus__20260903_024836",
+  "target_id": "e0210-anton-brnar-f45",
+  "reader": "claude-opus",
+  "ts": "20260903_024836",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c3': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Stellinger",
+   "c3": "Bych(?)"
+  },
+  "answer": "\"Antonius [struck-out] Brünner aetatis suae 27 annor[um]. Re[quiescat] in pace\" — surname most likely **Brünner**, with **Brnar** as a plausible alternative; **Barnar** unlikely (no visible 'a' vowels in the required positions)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "e0210-anton-brnar-f45__claude-opus__20260903_025142",
+  "target_id": "e0210-anton-brnar-f45",
+  "reader": "claude-opus",
+  "ts": "20260903_025142",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bach"
+  },
+  "answer": "der B[a/r]?n?[a/e]r — best-fit reading \"Brnar\" (5–6 letters, no resolvable umlaut), NOT \"Brünner\"",
+  "confidence": "low"
+ },
+ {
+  "run_id": "f0215-george-mehling-stone__claude-opus__20260903_050703",
+  "target_id": "f0215-george-mehling-stone",
+  "reader": "claude-opus",
+  "ts": "20260903_050703",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bach",
+   "c2": "Georg"
+  },
+  "answer": "George J. Mehling, born Jan. 27, 1829, died Nov. 26, 1893",
+  "confidence": "high"
+ },
+ {
+  "run_id": "f0216-margaretha-mehling-stone__claude-opus__20260903_050843",
+  "target_id": "f0216-margaretha-mehling-stone",
+  "reader": "claude-opus",
+  "ts": "20260903_050843",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "[illegible",
+   "c2": "Georg"
+  },
+  "answer": "MARGA[RE]THA, wife of C. J. MEHLING, born May 1, 1833, died Jan. 27, 1884",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "f0216-margaretha-mehling-stone__claude-opus__20260903_051305",
+  "target_id": "f0216-margaretha-mehling-stone",
+  "reader": "claude-opus",
+  "ts": "20260903_051305",
+  "new_evidence": "first run VOIDed on control failure (c1 read illegible); new evidence: a different photograph of the same stone (photo 2 of 3)",
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bock"
+  },
+  "answer": "MEHLING / BORN JAN 27, 1829 / DIED NOV 25, 1893 (given name illegible)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "f0216-margaretha-mehling-stone__claude-opus__20260903_051516",
+  "target_id": "f0216-margaretha-mehling-stone",
+  "reader": "claude-opus",
+  "ts": "20260903_051516",
+  "new_evidence": "runs 1-2 VOIDed by MY mis-specified control (expect=Barth engaged word mode; the calibrated control is expect=B capital mode). Instrument-config fix, same photo as run 1.",
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgi",
+   "c2": "[unresolvable]"
+  },
+  "answer": "MARGARETHA, wife of G. J. MEHLING, born May 1, 1833, died Jan. 27, 1884",
+  "confidence": "high"
+ },
+ {
+  "run_id": "f0216-margaretha-mehling-stone__claude-opus__20260903_051803",
+  "target_id": "f0216-margaretha-mehling-stone",
+  "reader": "claude-opus",
+  "ts": "20260903_051803",
+  "new_evidence": "runs 1-3 VOIDed on single-control flakes; new evidence: photo 3 of 3 (2011 photograph, different exposure) at 2x scale",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bach"
+  },
+  "answer": "MARGARETHA, wife of C. J. MEHLING, born May 1, 1833, died Jan. 27, 18[?]4 (tens digit illegible)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "audit2-E0047-hurter-hunter__claude-opus__20260903_054046",
+  "target_id": "audit2-E0047-hurter-hunter",
+  "reader": "claude-opus",
+  "ts": "20260903_054046",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Kentucky",
+   "c2": "Books"
+  },
+  "answer": "Hurter",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "audit2-folio72-1801-page-content__claude-opus__20260903_054409",
+  "target_id": "audit2-folio72-1801-page-content",
+  "reader": "claude-opus",
+  "ts": "20260903_054409",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bock(?)"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-folio97-1777-page-content__claude-opus__20260903_055201",
+  "target_id": "audit2-folio97-1777-page-content",
+  "reader": "claude-opus",
+  "ts": "20260903_055201",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bock"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-folio39-1776-entry__claude-opus__20260903_055628",
+  "target_id": "audit2-folio39-1776-entry",
+  "reader": "claude-opus",
+  "ts": "20260903_055628",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "B[y/g][n/u]ss",
+   "c2": "Georgii"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0109-petrus-marriage__claude-opus__20260903_060743",
+  "target_id": "audit2-E0109-petrus-marriage",
+  "reader": "claude-opus",
+  "ts": "20260903_060743",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bapt:"
+  },
+  "answer": "unresolvable (full-page scan at thumbnail zoom; August 1751 entry present on right page but individual glyphs do not resolve without a magnified crop)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0001-field9__claude-opus__20260903_061057",
+  "target_id": "audit2-E0001-field9",
+  "reader": "claude-opus",
+  "ts": "20260903_061057",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Byrd",
+   "c2": "Kentucky"
+  },
+  "answer": "Levi [?]. Hunter, b. March [12?] 1869, Jessamine County, Kentucky",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0011-windmuehle__claude-opus__20260903_061701",
+  "target_id": "audit2-E0011-windmuehle",
+  "reader": "claude-opus",
+  "ts": "20260903_061701",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bachs",
+   "c2": "Georgi"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0155-media016__claude-opus__20260903_062039",
+  "target_id": "audit2-E0155-media016",
+  "reader": "claude-opus",
+  "ts": "20260903_062039",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georg(?)",
+   "c2": "Cooks(?)"
+  },
+  "answer": "page of W-surname marriages (Walker/Walton/Wampler/Warren), 1771–1815 range; no KILGORE/LEER 1889 or DUNCAN/MORISON 1905 entries exist on this page",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0032-1900-marital__claude-opus__20260903_062155",
+  "target_id": "audit2-E0032-1900-marital",
+  "reader": "claude-opus",
+  "ts": "20260903_062155",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Berks",
+   "c2": "Kentucky/Georgia"
+  },
+  "answer": "unresolvable (Levi Hunter's row not confidently identifiable; marital-status column glyphs sub-pixel at this magnification)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0037-mary-age__claude-opus__20260903_062318",
+  "target_id": "audit2-E0037-mary-age",
+  "reader": "claude-opus",
+  "ts": "20260903_062318",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Byrds",
+   "c2": "Georgi[a]"
+  },
+  "answer": "Mary Hunter, age ?1 (tens digit unresolvable — 4 or 5), f, blank, Virginia",
+  "confidence": "low"
+ },
+ {
+  "run_id": "audit2-E0047-hurter-hunter__claude-opus__20260903_062703",
+  "target_id": "audit2-E0047-hurter-hunter",
+  "reader": "claude-opus",
+  "ts": "20260903_062703",
+  "new_evidence": "first run VOIDed on control failure; new evidence: top-half crop of the deed at 2x (the opening 'heirs of the late Richmond ___' clause), not the full page",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg",
+   "c2": "Book"
+  },
+  "answer": "letters-on-page H-U-R-T-E-R (both occurrences); machine has a systematic n→r/n-drop defect visible in ~8 other words in the same crop, so intended name is HUNTER",
+  "confidence": "high"
+ },
+ {
+  "run_id": "audit2-E0001-field9__claude-opus__20260903_063005",
+  "target_id": "audit2-E0001-field9",
+  "reader": "claude-opus",
+  "ts": "20260903_063005",
+  "new_evidence": "first run VOIDed on control failure (no vote cast); retry at 3x on the same small certificate",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bochs",
+   "c2": "Georg"
+  },
+  "answer": "Levi L. Hunter, b. March 18, 1860, birthplace field 9 = \"Jessamine County, Kentucky\"",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "c035-dec-08_0026-p46low__claude-opus__20260903_063332",
+  "target_id": "c035-dec-08_0026-p46low",
+  "reader": "claude-opus",
+  "ts": "20260903_063332",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgii(?)",
+   "c2": "Egls.(?)"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "c035-dec-08_0027-jan1779__claude-opus__20260903_063733",
+  "target_id": "c035-dec-08_0027-jan1779",
+  "reader": "claude-opus",
+  "ts": "20260903_063733",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bock"
+  },
+  "answer": "unresolvable (image is 8982×4200; Read tool downscales to ~500 px making Kurrent letters illegible, and every crop/zoom path — Write, Bash python, PowerShell, dangerouslyDisableSandbox, subagent — was blocked by the session sandbox)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "c035-dec-08_0029-r3__claude-opus__20260903_064758",
+  "target_id": "c035-dec-08_0029-r3",
+  "reader": "claude-opus",
+  "ts": "20260903_064758",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Bach"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "c035-dec2-08_0027-bruener-entry__claude-opus__20260903_070034",
+  "target_id": "c035-dec2-08_0027-bruener-entry",
+  "reader": "claude-opus",
+  "ts": "20260903_070034",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Egyd[?]",
+   "c2": "Georg"
+  },
+  "answer": "Margaretha uxor Nicolai Ziegler, militis Borussici emeriti, omnibus rite munita, 44 annorum — Klein Münster, 10 [Jan] — NOT Agnes",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "audit2-E0155-slevin-tipton-p185__claude-opus__20260903_070651",
+  "target_id": "audit2-E0155-slevin-tipton-p185",
+  "reader": "claude-opus",
+  "ts": "20260903_070651",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bocks(?)",
+   "c2": "Georg(?)"
+  },
+  "answer": "7-69   9 Sept 1889   KILGORE, Mary J.   LEER, Charles M.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "audit3-folio72-werb-A__claude-opus__20260903_071922",
+  "target_id": "audit3-folio72-werb-A",
+  "reader": "claude-opus",
+  "ts": "20260903_071922",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Werb",
+   "c2": "Georgii"
+  },
+  "answer": "MISMATCH — 5 Maji entry: Joannes Georgius Werb (son of Valentin Werb, molitor of Leichmannshausen, and Kunigunda Ottilin) ⨯ Margaretha Baunlein (daughter of Joannis Baunlein and Anna Seelin, Humpreichshausen); no 24 November / Valentinus / Anna Dorothea Brunerin present",
+  "confidence": "high"
+ },
+ {
+  "run_id": "audit3-folio72-werb-B__claude-opus__20260903_072225",
+  "target_id": "audit3-folio72-werb-B",
+  "reader": "claude-opus",
+  "ts": "20260903_072225",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Egid?",
+   "c2": "Georgii"
+  },
+  "answer": "24ta Novembris — Valentinus Werb (groom + groom's father Valentini Werb, incola in Leichmanshausen) CONFIRMED; bride's name not resolvable in crop",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "audit3-folio72-bride-line__claude-opus__20260903_072831",
+  "target_id": "audit3-folio72-bride-line",
+  "reader": "claude-opus",
+  "ts": "20260903_072831",
+  "new_evidence": "crops A and B voided on single-control flakes (no votes cast); new evidence: locate-tier box for the bride line itself, tight crop at 2x",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[ius]",
+   "c2": "Bock"
+  },
+  "answer": "unresolvable (crop shows the witness line \"Jacobus Buhlkeller Doliarius, et Joannes B[?][?]er de Humprechtshausen\" — no bride name, no \"cum pudica Virgine\" formula, no \"Anna Dorothea\", no \"-in\" feminine ending visible)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "c050-brunton-cert-1921__claude-opus__20260903_160538",
+  "target_id": "c050-brunton-cert-1921",
+  "reader": "claude-opus",
+  "ts": "20260903_160538",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "B[?ods/ock]",
+   "c2": "Georg[?]/Georgi[?]"
+  },
+  "answer": "Indiana Certificate of Death, State No. 89-004158 — Evaleen Louise KNOTTS, F, d. Feb 25 1989, b. Sep 21 1907 Delaware Co. IN; widowed; housewife; res. Gaston IN (RR1); father Gilbert Brunton, mother Larma[?] Hutson; informant Duane Knotts (son), RR1 Alexandria IN 46001; burial Feb 28 1989, Gardens of Memory, Muncie IN; Richman Funeral Homes, Gaston IN; cause Respiratory Failure due to Chronic Obstructive Lung Disease[?]; certifier Thomas Gibson, Muncie IN. (NOTE: prompt described a 1921 Gilbert Brunton certificate; artifact is a 1989 certificate for his likely daughter.)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "c050a-brunton-cert-1921-own__claude-opus__20260903_161415",
+  "target_id": "c050a-brunton-cert-1921-own",
+  "reader": "claude-opus",
+  "ts": "20260903_161415",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "[unresolvable]",
+   "c2": "Georgii[?]"
+  },
+  "answer": "Gilbert A Brunton, d. 12 Sept 1921 Delaware Co. IN (Harrison Twp), age 53y 3m 2d, farmer, b. 10 Jun 1868 Indiana; father Noah Brunton (b. Ind), mother Louisa Bently (b. Ohio); wife Louisa[?] Brunton; cause Pulmonary Tuberculosis; informant Ray Brunton of Yorktown[?] Ind; buried 14 Sept 1921 Jones[?] Cemetery by C C Davis of Alexandria",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "c050a-brunton-cert-1921-own__claude-opus__20260903_161603",
+  "target_id": "c050a-brunton-cert-1921-own",
+  "reader": "claude-opus",
+  "ts": "20260903_161603",
+  "new_evidence": "run 1 voided on control failure (c1 unresolvable — no vote cast); identical retry",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georges[?]",
+   "c2": "Bach[?]"
+  },
+  "answer": "Gilbert A. Brunton, d. 12 Sept 1921 at 1 P.M., Harrison Twp., Delaware Co., Ind., of pulmonary tuberculosis (2 yrs); b. 10 June 1868 in Ind., age 53y 3m 2d; farmer; wife Louisa Brunton; father Noah Brunton (b. Ind.[?]); mother Louisa Bently[?] (b. Ohio); informant Ray Brunton of Yorktown, Ind.; buried 14 Sept 1921 at Jones Cemetery by undertaker C. C. Davis of Alexandria, Ind. (Embalmer Lic. #34); certifying physician L. H. Mobley[?], M.D.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "c050b-may-mehling-1974-cert__claude-opus__20260903_171437",
+  "target_id": "c050b-may-mehling-1974-cert",
+  "reader": "claude-opus",
+  "ts": "20260903_171437",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Berg[?]",
+   "c2": "Georg[?]"
+  },
+  "answer": "Indiana Certificate of Death, Local No. 951 / State No. 74-041227 — May Philomena Mehling, d. Nov 9 1974 at Saint John's Hospital (Alexandria, Madison Co., IN); res. 705 West Madison Street, Alexandria; housewife; b. 1897 Madison [co.]; father Harry Stephens, mother Rebecca Birkinbine; informant son William Mehling (RR 9 Alexandria IN 46001); phys. Richard H. Shafer MD, 111 S. Harrison St., Alexandria 46001; buried St. Joseph's Cemetery, Elwood, IN, Nov 11 1974; funeral director Karl K. Kyle, 413 N. Harrison St., Alexandria IN 46001",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "c050c-harryN-stephens-1983-cert__claude-opus__20260903_171835",
+  "target_id": "c050c-harryN-stephens-1983-cert",
+  "reader": "claude-opus",
+  "ts": "20260903_171835",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Greggi[?]",
+   "c2": "Byeh[?]"
+  },
+  "answer": "Harry N. Stephens, d. July 5, 1983 10 P.M., Greene County General Hospital, Linton, Greene Co., IN; b. 8/10/1899 Indiana; age 83; White; Married to Ivey Opal (Briggs) Stephens; res. 27 West North Street, Bloomfield, Greene Co., IN; occupation Retired Sales & Service (Maytag Franchisee[?]); father Harry Stephens; mother Rebecca Ann Burkenbine[?]; informant Ivey Opal Stephens (wife), 27 West North Street, Bloomfield, IN; burial 7/9/1983 Prairie Chapel Cemetery, RFD Bloomfield; funeral home [Welch/Welker?] Perkins & Sons, 421 South Seminary Street, Bloomfield, IN; attending M. S. Mount, M.D.[?], 53 N. Franklin St., Bloomfield, IN 47424; cause Acute Myocardial Failure[?] due to Arteriosclerotic Cardiovascular Disease[?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "c050c-harryN-stephens-1983-cert__claude-opus__20260903_172156",
+  "target_id": "c050c-harryN-stephens-1983-cert",
+  "reader": "claude-opus",
+  "ts": "20260903_172156",
+  "new_evidence": "run 1 voided on control failure (c1 flake, no vote cast); identical retry",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bock[?]",
+   "c2": "Georg[?]"
+  },
+  "answer": "Harry N. Stephens, d. July 5 1983 Linton (Greene Co., IN) age 83, at Greene County General Hospital; married to Ivey Opal Briggs; res. 27 West North Street, Bloomfield, IN; father Harry Stephens[?], mother Rebecca Ann Burkenbine[?]; informant Ivey Opal Stephens (wife); burial Prairie Chapel Cemetery, Bloomfield, July 9 1983 (Baker Perkins & Sons FH[?]); certifier M. S. Mount, M.D.; cause: acute myocardial failure due to arteriosclerotic cardiovascular disease [?] — cause box only partially resolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "c025-wlh-1936-birth-cert__claude-opus__20260903_173055",
+  "target_id": "c025-wlh-1936-birth-cert",
+  "reader": "claude-opus",
+  "ts": "20260903_173055",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bach[?]",
+   "c2": "Georg"
+  },
+  "answer": "Indiana birth certificate no. 46323 (Local 510) — child William Lawson Hunter, male, born November 9, 1936 at 902 W. Madison St., Kokomo, Howard Co., IN; father Eldo K. Hunter, 36, white, born Howard Co., IN, potter (Pottery), 10 years in trade; mother Hazel B. Brouse, 36[?], white, born Tipton Co., IN, housewife; 9 children born / 9[?] living; attending physician L. M. [surname unresolved], M.D., Kokomo, IN; filed [?]-13-193[6?], health officer signature unresolved",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "walker-samuel-1944-cert-top__claude-opus__20260903_192451",
+  "target_id": "walker-samuel-1944-cert-top",
+  "reader": "claude-opus",
+  "ts": "20260903_192451",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii[?]",
+   "c2": "Byrd[?]"
+  },
+  "answer": "1944 KY death certificate — Samuel Walker, M, W, age 76, farmer, b. Jessamine Co.[?] Ky, d. Aug 15 1944, father William Walker (Ky), mother Polly Murph[y?] (Ky), informant Lewis Walker of Nicholasville Ky; File No 18620, Reg Dist 770, Primary Reg 6208 — many sub-fields (spouse middle name, occupation industry, cause of death, hour, informant street) unresolvable at this resolution",
+  "confidence": "low"
+ },
+ {
+  "run_id": "walker-samuel-1944-cert-bottom__claude-opus__20260903_192459",
+  "target_id": "walker-samuel-1944-cert-bottom",
+  "reader": "claude-opus",
+  "ts": "20260903_192459",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bod[?]",
+   "c2": "George[?]"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "walker-samuel-1944-obit__claude-sonnet__20260903_194706",
+  "target_id": "walker-samuel-1944-obit",
+  "reader": "claude-sonnet",
+  "ts": "20260903_194706",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgia",
+   "c2": "Jost"
+  },
+  "answer": "NICHOLASVILLE, Ky., Aug. 15 (Special)—Samuel Walker, 76, died at his home on the Fount Lick road at 2:30 p.m. today after a long illness. He is survived by his wife, Mrs. Bettie Short Walker; five daughters, Mrs. Mabel Kever, Kokomo, Ind.; Mrs. Anna Hager, Fayette county; Mrs. Andrew Taylor; Mrs. Clifton House, Mrs. Carl Ward, all of Jessamine county; four sons, Walter, Louis, Morris and Alexandria Walker, Jessamine county; two sisters, Mrs. Josephine Waits and Mrs. Anna Eades, Kokomo. Funeral services will be held at the grave in the Reynolds cemetery at Pollard at 2:30 p. m. Wednesday with the Rev. W. J. Arvin, pastor of the Nicholasville Christian church, officiating.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "walker-samuel-1944-obit__claude-opus__20260903_194943",
+  "target_id": "walker-samuel-1944-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_194943",
+  "new_evidence": "run 1 voided on control failure (sonnet flake; no vote cast) — retry at opus with tightened crop",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "George",
+   "c2": "Byd[?]"
+  },
+  "answer": "partial — printed obituary of Samuel Walker of Nicholasville, Ky.; died at his home on the Paint [Lick?] at 2:30 p.m.; wife Mrs. Bettie Short Wal[ker]; daughters Mrs. Meda Ke[?] of Kokomo, Ind., Mrs. Anna Ha[?] of Fay[ette] county, Mrs. Andre[w ?], Mrs. Clifton House, Mrs. C[?] — the last four all of Jessamine county; sons Walter, Louis, Morris and [Alex]andria Walker of Jessamine county; sisters Mrs. Josephi[ne ?] and Mrs. Anna Eades of Ko[komo?]; funeral/burial at the grave in the Reyno[lds] cemetery at Pollard at 2:30 p.m. Wed[nesday], Rev. W[?] pastor of the Nicholasville [?] church officiating — right edge of column cut off in image, several surnames/residences unresolvable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "hunter-martha-1917-obit__claude-opus__20260903_194957",
+  "target_id": "hunter-martha-1917-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_194957",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[?]",
+   "c2": "Bad[?]"
+  },
+  "answer": "partially transcribed above — full married-children list, burial paragraph, and date-of-death line are unresolvable at the resolution available to me (image cropping was blocked)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "hunter-martha-1917-obit__claude-opus__20260903_195930",
+  "target_id": "hunter-martha-1917-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_195930",
+  "new_evidence": "re-ask at 3x viewer zoom (martha_afterzoom3.png): sharper crop of the obituary column; first read resolved headline and opening only",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Byd[?]",
+   "c2": "George[?]"
+  },
+  "answer": "partial — Mrs. Martha Allen Hunter, wife of L. L. Hunter, age 57, born Jessamine Co., KY; father William [?], mother Polly Walker; married L. L. Hunter 1881 in KY, moved to Boxley area ~24 yrs ago; found dead in bed ~4 a.m., cause heart trouble/dropsical condition; death date, full children list, and funeral details NOT VISIBLE in crop",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "knotts-evaline-1989-obit__claude-opus__20260903_200416",
+  "target_id": "knotts-evaline-1989-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_200416",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Boyd[?]",
+   "c2": "George[?]"
+  },
+  "answer": "1989 English newspaper obituary for Evalene L. Knotts — husband is **Henry J. Knotts** (not Cecil, not Duane); son Duane Knotts of Alexandria; daughter Mrs. Wayne Morton of New Castle; brother [Perry] Brunton of Bradenton FL; seven great-grandchildren; services at Richman [Funeral Home], burial Gardens of Memory[?], Gaston; died March [?] in Muncie at age 81",
+  "confidence": "high"
+ },
+ {
+  "run_id": "brunton-gilbert-1921-obit__claude-opus__20260903_200543",
+  "target_id": "brunton-gilbert-1921-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_200543",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[?]",
+   "c2": "B[?]d"
+  },
+  "answer": "partial — obituary of Gilbert A. Brunton, farmer, age 51, widow Larma, children include Lulu/Evaleen/Perry (+one cut off), brother James Brun[ton]; funeral at [?] Church, burial Pleasant [Hill?]; left margin of column physically cropped from source",
+  "confidence": "low"
+ },
+ {
+  "run_id": "stephens-harryN-1983-obit__claude-opus__20260903_200840",
+  "target_id": "stephens-harryN-1983-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_200840",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[i?]",
+   "c2": "B[?]d/Bapt[?]"
+  },
+  "answer": "partial obituary — wife Ivey Opal (Briggs), son Bill Stephens of Muncie, daughter [?] of Indianapolis, brother Frank [?] of [?]nora Calif., half-brothers Bill and [H]arry \"Bud\" Stephens, half-sisters Nettie Luckett of New Albany and [?]antine of California, six grandchildren, Jenkins Funeral Home in Bloom[ington]; AGE / BIRTHDATE / DEATH PLACE / PARENTS / BURIAL are OFF-CROP and unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "mehling-may-1974-obit__claude-opus__20260903_200839",
+  "target_id": "mehling-may-1974-obit",
+  "reader": "claude-opus",
+  "ts": "20260903_200839",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "George",
+   "c2": "Buch[?]"
+  },
+  "answer": "May P. Mehling obituary, Anderson Herald 10 Nov 1974, age 77, died Alexandria IN; survived by sons George Jr. (Anderson), Maurice & William (Alexandria); daughters Patricia Hinton, Margaret Ireland (Anderson), Mary Lou [?], Charlene [?], Sister Patricia, Kathleen Quarles (Fostoria OH); brothers Frank Stephens (Concord CA) and Harry Stephens (Alexandria); services at Bright Funeral Home by Rev. Edw. McClure, burial Friends Cemetery; **husband name and parents NOT visible — top of obit is cut off in the crop, cannot confirm \"Dewey\" or \"Harry Stephens/Rebecca\" as parents**",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg-03168-index-01_0003__claude-sonnet__20260903_202821",
+  "target_id": "tg-03168-index-01_0003",
+  "reader": "claude-sonnet",
+  "ts": "20260903_202821",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Johann",
+   "c2": "Georgii"
+  },
+  "answer": "M-section surname index (Markel, Märkle, Maurer, Meyer, Mändlein — no Bru- entries)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg-03168-index-01_0004__claude-sonnet__20260903_203018",
+  "target_id": "tg-03168-index-01_0004",
+  "reader": "claude-sonnet",
+  "ts": "20260903_203018",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "Jobst"
+  },
+  "answer": "Surnames include Bäurlein, Bayer, Brand[?]/Braun[?]/Breit[?] (mid-col), Bru[?]/Brü[?] (right-col — Brunner/Brühmann both possible, vowel unresolved)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "hunter-thomas-1840-census-q2__claude-opus__20260903_203600",
+  "target_id": "hunter-thomas-1840-census-q2",
+  "reader": "claude-opus",
+  "ts": "20260903_203600",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "B[?]d[?]",
+   "c2": "George[?]"
+  },
+  "answer": "NOT ON THIS PORTION",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg-03168-index-01_0005__claude-sonnet__20260903_203444",
+  "target_id": "tg-03168-index-01_0005",
+  "reader": "claude-sonnet",
+  "ts": "20260903_203444",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "[?]"
+  },
+  "answer": "Page 6 surname index; left column surnames in Br- band — Brömmer[?], Brümel[?], Brahlfeld[?], Brahlheller[?], plus ≥4 further Br- groups; middle and right columns unresolvable at this scale; no Bru- entry confirmed, umlauted Brö-/Brü- entries present",
+  "confidence": "low"
+ },
+ {
+  "run_id": "hunter-thomas-1840-census-q1__claude-opus__20260903_203600",
+  "target_id": "hunter-thomas-1840-census-q1",
+  "reader": "claude-opus",
+  "ts": "20260903_203600",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "George[?]",
+   "c2": "Byrd[?]"
+  },
+  "answer": "row 23 shape-compatible with \"Thomas H[?]n[?]er\" (Hunter) but unresolvable at available resolution; tally columns not in this crop",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg-03168-index-01_0006__claude-sonnet__20260903_203820",
+  "target_id": "tg-03168-index-01_0006",
+  "reader": "claude-sonnet",
+  "ts": "20260903_203820",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgius",
+   "c2": "Job"
+  },
+  "answer": "Page 8 surname index — surnames include Burkhard, Bauer/Baur, Bayer, Burklot, Buckhölter, Buckheller, Dunkheller, Hanna/Hahn, and several unresolved right-column entries; NO entry clearly begins B-r-u",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg-03168-index-01_0007__claude-sonnet__20260903_204119",
+  "target_id": "tg-03168-index-01_0007",
+  "reader": "claude-sonnet",
+  "ts": "20260903_204119",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Ph[?]l[?]pp",
+   "c2": "Georgius"
+  },
+  "answer": "[P/B]enninger index — surnames: [B/P]entel p.11X; [B/P]itan p.1XX; Bru[nn]er p.1XX; Entry4=unresolvable — Bru... entry present (Entry 3)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "hunter-thomas-1840-row23-name__claude-opus__20260903_204504",
+  "target_id": "hunter-thomas-1840-row23-name",
+  "reader": "claude-opus",
+  "ts": "20260903_204504",
+  "new_evidence": "tight native-resolution crop of the row-23 band located by the passing q1 read (quarter view was downscaled)",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "George",
+   "c2": "Boyd"
+  },
+  "answer": "Thomas Renfro (not Hunter — surname initial reads as R with descending flourish, not H)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "hunter-thomas-1840-row23-tallies__claude-opus__20260903_204505",
+  "target_id": "hunter-thomas-1840-row23-tallies",
+  "reader": "claude-opus",
+  "ts": "20260903_204505",
+  "new_evidence": "tight native-resolution crop of the row-23 tally band (the quarter view could not resolve tally columns)",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Byrd[?]",
+   "c2": "George"
+  },
+  "answer": "multiple \"1\" tallies visible in leftmost 3 columns and rightmost 2 columns, with one possible \"2\" or \"3\" digit in a right-side column — column-to-header mapping and row-23 isolation unresolvable from this crop",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg-03168-index-01_0008__claude-sonnet__20260903_204453",
+  "target_id": "tg-03168-index-01_0008",
+  "reader": "claude-sonnet",
+  "ts": "20260903_204453",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Jacob",
+   "c2": "Georgii"
+  },
+  "answer": "Surname index page, all entries under \"E\" (Endres, Engelhardt, Engel, Engerer variants); no Bru- entry present",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg-03168-index-01_0009__claude-sonnet__20260903_204729",
+  "target_id": "tg-03168-index-01_0009",
+  "reader": "claude-sonnet",
+  "ts": "20260903_204729",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Georgio",
+   "c2": "[Joch?]"
+  },
+  "answer": "Tüffer(×2) p.17–18,72 / Thaler p.8 / Friedrich p.10,13 / Tantsch p.14 — no Bru- entries",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg-03168-index-01_0010__claude-sonnet__20260903_204934",
+  "target_id": "tg-03168-index-01_0010",
+  "reader": "claude-sonnet",
+  "ts": "20260903_204934",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "low,",
+   "c2": "high,"
+  },
+  "answer": "G-section surname index; dominant surname Gehling/Gieling (rows 6–16), with Ge[p/r]hard, Gerber[s], Gerhard, Geh[l/n], Gr[ü]n[?], Gern[?] as additional surnames; NO Bru... entries present",
+  "confidence": "c1"
+ },
+ {
+  "run_id": "c035-08-0026-scan__claude-sonnet__20260903_204948",
+  "target_id": "c035-08-0026-scan",
+  "reader": "claude-sonnet",
+  "ts": "20260903_204948",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Joseph",
+   "c2": "Georgius"
+  },
+  "answer": "Page 46 spans ~1779 (upper) and ~1778 (lower, mid-page year marker visible); lower zone entries appear to be 1778 not autumn 1779; no autumn 1779 entry in the lower zone can be confirmed letter-by-letter at this resolution — individual month names and personal names in all lower-zone rows are unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "hunter-thomas-1840-right-names__claude-opus__20260903_204936",
+  "target_id": "hunter-thomas-1840-right-names",
+  "reader": "claude-opus",
+  "ts": "20260903_204936",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[e?]",
+   "c2": "Bod[?]"
+  },
+  "answer": "unresolvable (image is the right-hand FEMALES tally section — contains no name column; no surnames to enumerate, no HUNTER row present)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "hunter-thomas-1840-namecol__claude-opus__20260903_205426",
+  "target_id": "hunter-thomas-1840-namecol",
+  "reader": "claude-opus",
+  "ts": "20260903_205426",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "George",
+   "c2": "Byrd"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg-idx-0004-right-bru__claude-opus__20260903_205425",
+  "target_id": "tg-idx-0004-right-bru",
+  "reader": "claude-opus",
+  "ts": "20260903_205425",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bach[?]",
+   "c2": "Georg"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ }
+]

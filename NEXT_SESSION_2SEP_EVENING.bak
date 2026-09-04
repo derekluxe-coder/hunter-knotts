@@ -1,0 +1,106 @@
+# NEXT SESSION — read this first (rewritten 2 Sep 2026, ~3:30 AM, after the machine-reading session)
+
+Context: the 1-2 Sep overnight session built a fully-automatic church-book
+reading machine (Transkribus/Text Titan II, ~90 pages read, browser-free),
+answered the Agnes Heinlein question, opened the 1641-1817 archive, and
+hard-coded the NEVER-GUESS law into the publish gate. Everything below is
+state on disk — trust files, not memory. (Previous entry archived as
+NEXT_SESSION_1SEP.md.bak.)
+
+## 0. FIRST THINGS, IN ORDER
+1. Workspace is C:\Users\derek\hunter-knotts (not the Downloads folder).
+2. Run `python3 publish.py` — it must report READY. It now also runs
+   `no_guess_audit.py` (RESUME rule 25). If it fails, fix before anything.
+3. **TEST YOUR EYES FIRST**: Read an image file (e.g.
+   scratch/calibration/03161_03_0010.jpg). All last night my image vision was
+   broken session-wide (Read returned CDN receipts, screenshots returned
+   receipts, subagents too) — that is why the Transkribus pipeline exists.
+   A fresh session MAY have working vision. If images render: the whole
+   magnified-verification list below is yours to clear directly.
+4. The vision MCP tool (4_5v analyze_image): revived but FAILED its control
+   (fabricated folio-39 content, twice). BANNED as evidence. Finding aid
+   only, with a control, per rule 24.
+
+## 1. THE READING MACHINE (infrastructure, all on disk)
+- `scratch/tk_pipeline.py` — image -> Text Titan II -> transcript,
+  refresh-token auth (zero browser). Credentials: ~/.zcode/tk_tokens.json
+  (self-renewing; if the refresh grant ever fails, re-mint via the IAB:
+  goto the OIDC auth URL with client_id=transkribus-webui-app + PKCE,
+  catch the code from the redirect, exchange at the token endpoint).
+- Batch runners: scratch/german_batch*.py (patterns for any volume/frame).
+- Transcripts: scratch/tk_results/*.txt (+ .page.xml with pixel coords).
+- Frames: scratch/calibration/. Frame maps: record/archives/ (03158 92f,
+  03159 234f, 03160 389f — TWELVE fiches: 09 = 2nd death book 1783+,
+  10 = tabular register, 11-12 unexplored; 03161 index band; 03168 family book).
+- Honesty grade, measured: ~48% words on hard Kurrent => finding-aid ONLY;
+  machine output never enters the record unverified. Logs: scratch/
+  read_log.jsonl + skip_log.jsonl; coverage: scratch/tk_results/
+  coverage_ledger.json.
+- Credits: ~90 of 200 used; reset Oct 1. Crops read WORSE than full pages
+  (layout analysis needs page context); thin strips read as empty.
+
+## 2. WHERE THE GERMAN RESEARCH STANDS
+- **Agnes Heinlein (ahn 331) — E0208, PROBABLE: died 6 Feb–Jun 1777, inside
+  the fifteen months LOST from the register (f45 ends Mar 1776, f46 starts
+  Jun 1777 — consecutive folios, pages gone). VERIFY (the right path, owed):
+  the death-index H-section (Heinlein) of the FIRST run — frames 03_0001-09
+  are read (A and B sections only); the H frames are NOT yet read. Grep
+  candidate seen: "Geinler" in 03160_08_0024.txt. The p.128 "Agnes" index
+  row = another family (Bäumlein block) — documented, do not re-chase.
+- **Caspar's grandparents (Gen XII)**: 03168 family book. Index W-page read
+  (scratch/tk_results/03168_01_0035_household.txt): "Wohlfart Georg /
+  Petrus Brunner / Barbara Sack / 35. 16. 29. 40" — a second-Petrus question
+  (two Petrus Brunners, or a remarriage; E0109 m. 1751, E0097 wife Marg.
+  Schäffer dead by 1776). Index numbers >48 = sheet pages (E0104's code,
+  now cracked). Sheets read so far: 02_0003-02_0030 (02_0021 = Bäumlein
+  cluster incl. Sigismund x Agatha Schewring = ahn 662/663; 02_0028 = Baier
+  household with an 1879 Julia Brunlein marriage). Faint pages (01_0016/17)
+  read sparsely — magnified pass needed.
+- **Mehling/Werb (George Mehling, Bavaria)**: Margaretha Werb is from
+  HUMPRECHTSHAUSEN — same village as the family book. Index shows "Werb
+  Georg" with sheet ref 80. Campaign file: scratch/mehling_campaign.md.
+- **1703 surname dispute** (E0209): machine read Grünlein/Brunlein, human
+  5x read Bäumlein. Bäumlein stands (hierarchy + family attestation). NEXT
+  HELP for the machine (owed): 4x upscale + adaptive binarization of the
+  name region; a Kurrent-specialist model (transkribus.org/models — Text
+  Titan II is a generalist); and find the same surname in Eva's children's
+  baptisms (03159, 1703-1710) where the word repeats in other hands.
+
+## 3. WHERE THE AMERICAN RESEARCH STANDS
+- **scratch/chart_gap_audit.md** (complete): 112 chart persons, 1,209 empty
+  slots, 103 root gaps; FIVE master-key certificates each unlocking 62
+  slots: Harry Stephens d.1957 IN (ahn 22); Gilbert Brunton d.Sep 1921 IN
+  (26); William W. Walker d.1908 KY (34); Elizabeth Vandevender d.1899 IN
+  (37); George Mehling d.1893 New Albany (40). Four are in Ancestry
+  collection 60716.
+- **C025**: WLH's own birth (46323) + death (020936) certificates. A
+  filtered search (WLH, b.1936, d.2017, primary-only) was staged in his
+  Chrome on 2 Sep — ANCESTRY REQUIRES DEREK'S LOGGED-IN CHROME. Do the
+  pulls ONLY while he is away from the keyboard, ONLY element/a11y
+  actions, NEVER the omnibox or window activation while he types (that
+  steals his focus — hard lesson, twice learned).
+- Campaign files (agents, incremental): scratch/thomas_hunter_campaign.md,
+  scratch/mehling_campaign.md, scratch/knotts_campaign.md. Read them
+  before re-researching anything.
+
+## 4. STANDING RULES (all still binding; RESUME.md is the law)
+- Security: never store/use secrets; NETLIFY token user-env only; the AWS
+  key pasted 1 Sep is never stored/used.
+- NEVER GUESS — now enforced by the gate (rule 25 + no_guess_audit.py).
+- Chrome policy: zero Chrome while Derek types; queued pulls when he's away.
+- Crash reality: ZCode crashed 4x on 1-2 Sep (runtime cleanup fault).
+  Agents and batches die with it — hence incremental file writes
+  everywhere. The record and both sites are always safe (deployed +
+  live-verified twice on 2 Sep; scorecard block in RESUME.md is truth).
+
+## 5. THE QUEUE, RANKED
+1. Test image vision (if working: clear the magnified-verification list —
+   E0208's Agnes window, the 1703 word, the faint index pages).
+2. Ancestry window (when Derek is away): WLH's certs + the five master keys.
+3. Death-index first run, remaining letters (H!) — the Heinlein hunt.
+4. 03168 sheets: Werb Georg sheet 80 + the Petrus Brunner / Barbara Sack
+   question + the M-section Mehling hunt.
+5. 03160 fiches 10-12 characterization; 03159 structure probes (batch8
+   items may be unfinished); 03158 baptisms from 1646 (Joannis the
+   shepherd's era = the Gen XII bridge).
+6. Agents' campaign files -> integrate verified findings -> publish.

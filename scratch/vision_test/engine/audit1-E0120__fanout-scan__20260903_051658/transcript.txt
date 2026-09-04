@@ -1,0 +1,38 @@
+**Note:** No control images were provided (the parentheses in your prompt are empty, and no control files exist in the directory). Proceeding directly to the target.
+
+---
+
+**t1.jpg — Gravestone photograph (not Kurrent manuscript)**
+
+This is not a handwritten document — it is a photograph of a carved granite gravestone. The text is machine-cut Roman lettering, fully legible:
+
+```
+                WALKER
+
+    MOTHER                  FATHER
+    MARY M.                 WILLIAM W.
+    JULY 15, 1829           JULY 18, 1832
+    DEC. 24, 1929           NOV. 23, 1908
+```
+
+**Comparison against the claimed record:**
+
+| Field | Claimed | Stone reads | Status |
+|---|---|---|---|
+| Surname | WALKER | WALKER | ✓ |
+| Role | FATHER | FATHER | ✓ |
+| Given | WILLIAM W. | WILLIAM W. | ✓ |
+| Birth | JULY 18, 1832 | JULY 18, 1832 | ✓ |
+| Death | NOV. 23, 1908 | NOV. 23, 1908 | ✓ |
+| Role | MOTHER | MOTHER | ✓ |
+| Given | MARY M. | MARY M. | ✓ |
+| Birth | JULY 15, 1829 | JULY 15, 1829 | ✓ |
+| Death | DEC. 24, 1929 | DEC. 24, 1929 | ✓ |
+
+Every field matches exactly, digit for digit and letter for letter.
+
+**MATCH**
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: WALKER / FATHER WILLIAM W. JULY 18, 1832 – NOV. 23, 1908 / MOTHER MARY M. JULY 15, 1829 – DEC. 24, 1929 | CONFIDENCE: high

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the 1880 US census, Birkinbine household. Read Margaret Birkinbine's row exactly: name, age, relation, occupation, birthplace, parents' birthplaces. State MATCH / MISMATCH / UNREADABLE for 'Margaret W F 24 wife keeping house N.C. / N.C.'."
+  }
+ },
+ "NOT_FOR_READER": true
+}

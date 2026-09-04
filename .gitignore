@@ -6,3 +6,6 @@ secrets.env
 *.token
 view_out/
 ocrcheck_result.txt
+
+# live browser profile: session cookies must never enter git (file also locked while Chrome runs)
+tools/browser-profile/

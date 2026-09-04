@@ -1,0 +1,54 @@
+I need to be transparent: I've been shown the target image at very low resolution (the file is 4200x6000 native, but the display is heavily downscaled), and my attempts to crop it with Python/ImageMagick were blocked by permissions. I can only work from what's legible in the rendered view — the left margin of the newspaper column is also physically cropped in the screenshot itself.
+
+**Controls (Kurrent single words at ~410x220 px each):**
+
+- **c1**: Bottom line reads what looks like a lowercase-Kurrent word starting with `G`, followed by strokes I read as `-eorg-` or `-orgi-`. My best reading is **Georg[?]** or **Georgi[?]**. There is also a partial capital word above (top edge cut off), possibly `Kön[?]` or `Ren[?]`. Cannot resolve confidently at this magnification.
+- **c2**: Central mark is a large capital that I read as **B**, followed by what appear to be `-ad` or `-od` and a small final stroke. My best reading is **Bad[?]** or **B[?]d**. Cannot resolve confidently.
+
+**Target t1 (Muncie Star Press, 14 Sep 1921):**
+
+What I can actually read from the newspaper column (left edge is physically cropped in the screenshot — bracketed prefixes below are what is missing, NOT guesses I'm making):
+
+```
+                  FUNERAL TODAY
+[Funer]al of Gilbert A. Brunton,
+[...ine]nt farmer residing near
+[..., d]ied yesterday following an
+[ill]ness, will be held from the
+[...] Church this afternoon.
+[...t]ake place in the Pleasant
+[...]
+[...survi]ved by the widow, Larma,
+[...te]rs, Lulu and Evaleen, two
+[...] and Perry, two sisters,
+[Mrs. ...] Hiatt and Mrs. William
+[..., o]ne brother, James Brun-
+[ton, of ...]sburg.
+```
+
+From the **right sidebar metadata** (a genealogy-site overlay, not the newspaper itself; small type, partly clipped):
+- NAME: Gilb[ert?]
+- RESIDENCE PLACE: Beth[?] (Bethel? cannot read fully)
+- DIED: Septe[mber ...]
+- AGE: **51**
+- SPOUSES: Larma
+- SIBLINGS: Willia[m]
+- CHILDREN: Lulu [...]
+
+**Answering the specific questions you asked:**
+- Age: **51** (from sidebar; not visible in the body text I can see)
+- Birth date/place: **not visible** in the legible portion
+- Residence: "residing near [town cut off]"; sidebar suggests Beth[?]
+- Wife's name: **Larma** (confirmed by both body and sidebar)
+- Children: **Lulu, Evaleen, [name cut off], Perry** — body lists "two [daughte]rs, Lulu and Evaleen, two [sons?] [name] and Perry"; the second son's name is in the cropped left margin
+- Brother James: **James Brun[ton], of [...]sburg** (town truncated — could be Perrysburg, Pittsburg, etc.; not readable)
+- Where died: not clearly stated in visible text
+- Cause: "following an [ill]ness" — no specific cause given
+- Funeral: "will be held from the [name] Church this afternoon"
+- Burial: "[will t]ake place in the Pleasant [Hill?]" — cemetery name in cropped margin
+
+**Blockers I hit:** requests to crop the 4200x6000 native image (via Python/PIL) were denied by the permission prompt, so I could not read the piece at native resolution. Additionally, the source screenshot itself has the newspaper column's left margin cropped off the page, so those characters are physically absent — not just unreadable. I have not guessed at them.
+
+FINAL CONTROLS: c1=Georg[?] c2=B[?]d | TARGET: partial — obituary of Gilbert A. Brunton, farmer, age 51, widow Larma, children include Lulu/Evaleen/Perry (+one cut off), brother James Brun[ton]; funeral at [?] Church, burial Pleasant [Hill?]; left margin of column physically cropped from source | CONFIDENCE: low
+
+--stderr--

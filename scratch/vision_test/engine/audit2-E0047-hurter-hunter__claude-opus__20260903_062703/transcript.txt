@@ -1,0 +1,43 @@
+I need to examine the three images carefully. Let me look at them.
+
+**Control images**
+
+c1 (magnified handwritten script): I see two partial lines. Top row is truncated on both sides — I can make out what looks like a capital that could be K or R, followed by strokes that don't fully resolve. The bottom row shows a name-like word beginning with a looped capital that reads as G, followed by what looks like "eorg" and a trailing stroke — best reading: **Georg** (or possibly Georgii, but the terminal strokes run off the crop and won't resolve).
+
+c2 (magnified handwritten script): A single word with a large ornate initial capital B, followed by what looks like "ook" or "osch" strokes. Best reading: **Book** — but I want to flag that the middle stroke has a tall ascender that isn't a clean "oo"; it could be "Bock" or similar. Uncertain.
+
+**Target t1.jpg**
+
+This is NOT 18th-century Kurrent — it's a typewritten 1904 document. The prompt itself flags this ("1904 Kentucky deed/assignment"), so I'll read the typewriter face.
+
+Letter-by-letter on the two surname occurrences:
+
+**Occurrence 1** (line 3, after "the late Richmond"):
+- H — clean typewritten capital H
+- u — clean
+- **the fourth glyph**: a single vertical stroke with a small right-side hook at the top. This is the shape of typewriter **r**, not the two-legged **n**.
+- t — clean
+- e — clean
+- r — clean
+Reading: **H-U-R-T-E-R**
+
+**Occurrence 2** (line 6, after "personal estate of said Richmond"):
+Same six glyphs, same shape at position 3. Reading: **H-U-R-T-E-R**
+
+**Critical caveat — do not ignore this.** This typewriter has a systematic defect that affects the letter **n** across the entire crop. Look at what is actually typed on the page:
+- "u ndersigred" (undersigned) — final "n" → "r"
+- "a rd" (and) appears repeatedly as "ard" — "n" → "r"
+- "trasfer" (transfer) — "n" dropped
+- "iterests" / "iterest" (interests/interest) — "n" dropped
+- "kird" (kind) — "n" → "r"
+- "ertitled" (entitled) — appears as "ertitled"
+- "a ry ore" (any one) — both "n"s → "r"
+- "ard" (and) again
+
+Every single "n" in the document is either replaced with "r" or dropped. The "n" typebar on this machine is broken/misaligned — it's printing an "r" glyph (or nothing) where "n" should appear.
+
+Under that pattern, "Hurter" as-typed corresponds to intended **Hunter**. But the user explicitly said "Give the letters you actually see … Do not guess." What is on the page is H-U-R-T-E-R at both occurrences. The intended surname behind the defect is HUNTER, and I'm flagging that plainly rather than picking one.
+
+FINAL CONTROLS: c1=Georg c2=Book | TARGET: letters-on-page H-U-R-T-E-R (both occurrences); machine has a systematic n→r/n-drop defect visible in ~8 other words in the same crop, so intended name is HUNTER | CONFIDENCE: high (on the glyphs as printed); high (on the defect pattern); medium (on the intended surname, since I'm inferring from the pattern rather than seeing an "n")
+
+--stderr--

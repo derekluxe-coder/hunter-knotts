@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a Kentucky death certificate from 1944 (stitched from tiles). Transcribe EVERY filled field: name, death date and place, birth date/place, age, parents names including mother maiden name, spouse, informant, burial place and date, certificate number (the index claims 18629), occupation. State exactly what each field reads. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

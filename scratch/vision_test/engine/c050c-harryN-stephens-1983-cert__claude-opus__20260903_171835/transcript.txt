@@ -1,0 +1,78 @@
+I'm blocked from cropping/enlarging the image. Per the standing instruction "never settle silently" — I have to state what I can and can't resolve at the current rendered resolution before reporting.
+
+**What I have:** the inline render of t1.jpg is a full page (~700 px wide). Printed/typed fields and larger handwritten fields are legible; small handwritten cause-of-death lines, the tiny numerals in duration columns, and the Kurrent controls at word-level are at or below my reliable read threshold. I could not obtain PIL crops to magnify.
+
+**Controls (c1, c2) — very low confidence.** These are single Kurrent words rendered at low resolution.
+- **c1:** two-line crop. Top line looks like "**Kar[?]f[?]**" (fragment, cut on both sides). Bottom line reads to me as "**G[re/eo]gg[i/j]**" — strokes will not resolve into a definite word. Best single guess: "**Greggi**" [?], but I would not stake a name on it.
+- **c2:** single word beginning with a large loop that could be Kurrent capital **B** or **C**, then a low body with two descender loops. Best guess: "**Byeh**" or "**Cyeh**" [?] — unresolvable at this size.
+
+**Target t1.jpg — Indiana death certificate, HARRY N. STEPHENS**
+
+Header/registration
+- State certificate no. (upper-right stamp): **83-024616**
+- Local no.: reads "**87-130**" [?] (could be 87 or 83)
+- Form: INDIANA STATE BOARD OF HEALTH — MEDICAL CERTIFICATE OF DEATH
+
+Deceased identity
+- Name: **Harry** / middle **N.** / **Stephens**  (middle initial is a single letter with a period; consistent with "N")
+- Sex: **Male**
+- Date of death: **July 5, 1983**
+- Race: **White**
+- Age: **83**
+- Place of death: **Greene County General Hospital**
+- Inpatient/Outpatient box: **Inpatient** ticked
+- City/town of death: **Linton**
+- County: **Greene**
+- Date of birth: **8/10/1899**
+- Birthplace (state): **Indiana**
+- Marital status: **Married**
+- Spouse name (as written on cert): **Ivey Opal Briggs**
+- Occupation / kind of business: **"Retired Sales & Service"** / **"Maytag Franchisee"** [?] (the word after "Maytag" is written cursively — most likely "Franchisee")
+
+Residence
+- State: **Indiana**
+- County: **Greene**
+- City: **Bloomfield**
+- Street: **27 West North Street**
+- Inside city limits: **Yes**
+
+Parents
+- Father: **Harry Stephens**
+- Mother (with maiden name): **Rebecca Ann Burkenbine** [?] (last name is handwritten; letters read B-u-r-k-e-n-b-i-n-e but the 5th–7th letters are pinched — could also be "**Burkenbrine**" or "**Berkenbine**"; I mark the surname [?])
+
+Informant
+- **Ivey Opal Stephens (Wife)** — **27 West North Street, Bloomfield, Indiana**
+
+Disposition
+- Method: **Burial**
+- Place: **Prairie Chapel Cemetery, RFD Bloomfield**
+- Date: **July 9, 1983**
+- Funeral home: **"[Welch/Welker?] Perkins & Sons Funeral Home"** [?] — first word won't resolve; **421 South Seminary Street, Bloomfield, Indiana**
+
+Certifier / attending
+- Physician signature: **M. S. Mount, M.D.** [?] (the middle letter of the surname is a single hump; "Mount" is a common local name and fits the strokes, but I cannot rule out "**Moore**"/"**Mont**")
+- Address: **53 N. Franklin St., Bloomfield, Indiana 47424**
+- Time of death: **10 P.M.**
+- Date signed by attending: **July 10, 1983** [?]
+- Date signed by certifier (bottom right): **July 15, 1983**
+- Interval from onset to death: **12 hrs** [?]
+
+Cause of death (handwritten, three lines — this is the least legible block)
+- Immediate: **"Acute Myocardial Failure"** [?] (could also read "Acute Myocardial Infarction" — the terminal word starts with F/I ambiguously; interval shown as "**10 min**" [?])
+- Due to: **"Arteriosclerotic Cardiovascular Disease"** [?] — interval "**10 yrs**" [?]
+- Other significant conditions: **"[?] [?] block, Left [Ventricular?] Aneurysm"** [?] — strokes will not resolve; I can see the words "block" and what may be "Left" but cannot read the qualifiers with confidence.
+
+Funeral director / registrar
+- Funeral director's name (left margin): **Jerry A. Beard** [?]
+- Registrar signature / date at bottom left of block: illegible at this resolution.
+
+**Fields I cannot resolve at this rendering** (marked so nothing is silently guessed):
+- Mother's maiden surname (Burkenbine vs Burkenbrine vs Berkenbine)
+- Funeral home first word (Welch/Welker/Welker?)
+- Cause-of-death terminal words and intervals
+- Local file number (87- vs 83-)
+- Attending physician surname (Mount most likely)
+
+FINAL CONTROLS: c1=Greggi[?] c2=Byeh[?] | TARGET: Harry N. Stephens, d. July 5, 1983 10 P.M., Greene County General Hospital, Linton, Greene Co., IN; b. 8/10/1899 Indiana; age 83; White; Married to Ivey Opal (Briggs) Stephens; res. 27 West North Street, Bloomfield, Greene Co., IN; occupation Retired Sales & Service (Maytag Franchisee[?]); father Harry Stephens; mother Rebecca Ann Burkenbine[?]; informant Ivey Opal Stephens (wife), 27 West North Street, Bloomfield, IN; burial 7/9/1983 Prairie Chapel Cemetery, RFD Bloomfield; funeral home [Welch/Welker?] Perkins & Sons, 421 South Seminary Street, Bloomfield, IN; attending M. S. Mount, M.D.[?], 53 N. Franklin St., Bloomfield, IN 47424; cause Acute Myocardial Failure[?] due to Arteriosclerotic Cardiovascular Disease[?] | CONFIDENCE: medium
+
+--stderr--

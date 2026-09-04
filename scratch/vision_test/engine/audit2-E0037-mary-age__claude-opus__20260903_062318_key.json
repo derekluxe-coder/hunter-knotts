@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the 1850 US census page with two Hunter households. Find Mary Hunter (wife, born Virginia). Read her age digit carefully. Is it 51 or 41 or something else? State MATCH / MISMATCH / UNREADABLE for 'Mary Hunter 51 f blank Virginia' and give the exact digits you see for her row."
+  }
+ },
+ "NOT_FOR_READER": true
+}

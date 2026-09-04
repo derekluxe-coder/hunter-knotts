@@ -1,0 +1,205 @@
+# NEXT SESSION — read this first (merged 2 Sep 2026, ~9 PM, by the second concurrent session)
+
+Context: TWO sessions ran concurrently 2 Sep evening. The first (sess_794e)
+finished the Heinlein batch and marked Heinwald/Geinwald as live candidates
+(§2 preserved below). The second (sess_f9a4, this merge) harvested the batch,
+ran the collection-wide KWS sweep, logged N018, deployed both sites
+(live-verified), and proved in-model vision is broken on EVERY transport on
+the current model route — not just missing from image-viewer. If BOTH sessions
+resume, coordinate via this file; trust files, not memory.
+(Archives: NEXT_SESSION_2SEP_EVENING.bak, NEXT_SESSION_2SEP_LATE.bak.)
+
+## 0. FIRST THINGS, IN ORDER
+1. Workspace is C:\Users\derek\hunter-knotts (NOT the Downloads toolkit folder
+   the session may open in — cd accordingly). Python is `python`.
+2. Run `python publish.py` — must report READY. (Last deploy 2 Sep ~9 PM:
+   READY, live-verified, negatives 18, documents gallery 134.)
+2b. VISION FIX SHIPPED late 2 Sep (~9:30 PM): image-viewer was written to
+   WORKSPACE scope — .zcode/config.json in BOTH C:\Users\derek\hunter-knotts
+   AND C:\Users\derek\Downloads\hunter-knotts-toolkit (same server name as
+   user scope, absolute npx path, no secrets; the desktop app demonstrably
+   attaches workspace/plugin-level servers — that is the suspected fault with
+   the user-file ones, which showed mcpServerCount:0 on all 168 session
+   starts across 1-2 Sep). AFTER DEREK'S FULL RESTART the FIRST action is the
+   eye test: is mcp__image-viewer__* in the tool list, and does
+   read_media_file on scratch/vision_test/e0209_line.jpg deliver a real
+   image? If it attaches but delivers a URL ref, no MCP can fix vision on
+   this model route — fall back to Derek's eyes + the no-vision queue.
+3. VISION STATUS (tested exhaustively 2 Sep ~9 PM — do NOT re-derive):
+   - Read tool on any image -> CDN receipt URL, no image. BROKEN.
+   - browser-use IAB screenshot -> emitImage returns a URL ref, no image.
+     (The IAB itself navigates fine; only image delivery to the model fails.)
+   - computer-use screenshot / get_app_state(include_screenshot) ->
+     image_ref JSON, no image. BROKEN.
+   - image-viewer MCP: NOT ATTACHED to any session today (host log:
+     mcpServerCount:0 on all 100 resumes; host crashed 15:56; a fresh
+     post-restart session STILL had zero user-scope MCP tools). The server
+     binary launches fine; ~/.zcode/cli/config.json is clean (canonical
+     env/command/args; ancestry disabled by design).
+   - OPEN QUESTION, resolve first thing: after Derek's FULL quit+restart, is
+     mcp__image-viewer__* in the tool list? If yes, run the eye test on
+     scratch/vision_test/e0209_line.jpg. If it attaches but ALSO returns a
+     URL ref, then this model route cannot receive inline images at all and
+     NO magnified verification is possible on it — say so plainly, do not
+     fake reads, and route all vision work to Derek's own eyes (mag.html
+     viewer below) or a different model route.
+4. THE 4_5v VISION TOOL stays BANNED as evidence (rule 24). CONTROL RE-RUN
+   late 2 Sep with the new IIIF route: FAILED again (cold read of the
+   documented p.128 row found nothing; claim-check variant only "partially
+   plausible" on Agnes/B-word). It is not a reader for this hand at any zoom.
+   Do not spend turns on it for word-level questions.
+5. IIIF DISCOVERY (late 2 Sep, important for ANY future reader): Transkribus
+   serves exact crop regions of uploaded pages as PUBLIC urls, no auth:
+     https://files.transkribus.eu/iiif/2/<ID>/<x>,<y>,<w>,<h>/full/0/default.jpg
+   Control row (Agnes/p.128 band):  .../iiif/2/MPFPWOWBSGCZGWDJKJWSYNFR/1700,1340,1350,240/full/0/default.jpg
+   Disputed 1703 line (E0209):      .../iiif/2/JXKQUDSXOQEVCLJFWWVORHPL/500,760,1000,120/full/0/default.jpg
+   Get <ID>+word pixel coords from the KWS hit fields (iiifBaseUrl/wordCoords).
+   These URLs can be handed to ANY vision-capable reader (Claude, a V model,
+   a paleographer) with zero file juggling.
+
+## 1. HEINLEIN BATCH — HARVESTED; NEGATIVE LOGGED (N018); CANDIDATES STILL LIVE FOR VISION
+- Machine read 03161_03_0015/0016/0017/0018+0022 (ledger: read; transcripts +
+  .page.xml with pixel line coords in scratch/tk_results/). No "Agnes" row, no
+  literal Heinlein.
+- Session-1's finding (preserved): "Heinwald" 03161_03_0018:16 and "Geinwald"
+  03161_03_0015:114 are LIVE CANDIDATES — a Heinrich cluster in 0016-0018
+  confirms these frames carry the H-section; at ~48% machine honesty,
+  Heinwald/Geinwald is exactly what a misread Heinlein looks like (w/le
+  confusion in Kurrent).
+- Session-2's context check (also true): in reading order both hits sit amid
+  G-surnames (Gerth/Grimwald/Griewalde/Grünwald/Gehling...) — so each hit is
+  EITHER a G-name misread OR an H-name at a G/H boundary. ONLY the magnified
+  read decides. Do not let either framing kill the other.
+- Collection-wide server KWS over ALL uploaded transcripts — the recipe that
+  WORKS (the WADL-documented filter= form 400s; use collId=):
+    GET https://transkribus.eu/TrpServer/rest/search/fulltext?query=<Q>&collId=2495613&start=0&rows=50
+    Bearer from ~/.zcode/tk_tokens.json via scratch/tk_pipeline.py token().
+    Response keys: numResults, pageHits.PageHit[]{docId,pageNr,docTitle,
+    highlights, wordCoords(pixel polygons), pageUrl, iiifBaseUrl}.
+  Results: 'Heinlein' 0, 'Heinle*' 0, 'Heinl*' 0, 'einle*' 1 (= 'einlehrens',
+  a marriage formula word on 03159_04_0011 — NOT a name), 'Agnes' exactly 1
+  (= the documented p.128 Bäumlein row on 03161_03_0009 — presence control
+  PASSED). Zero Heinlein anywhere the machine has ever read, corpus-wide.
+- N018 in record/negatives.json: machine-sweep negative, honest coverage
+  (frames 15-22 'not_read' by any human; machine = finding aid). Frames
+  captured as media/251-255 (snap/main/media), registered in sources.json.
+- NEXT ROUTE: magnified pass over the staged crops heinlein_03161_03_0015.jpg
+  and _0018.jpg, then EVERY H-row of 0016-0018 (use .page.xml coords to cut).
+  If still negative: the determinate route is the 03160 death register f45/
+  f46 folio boundary itself, page by page.
+
+## 2. E0209 (1703 SURNAME) — SHARPENED, NOT SETTLED
+- KWS: the disputed frame's full-page machine text reads "vidua Eva Grünlein
+  de Hamb"; the older 2x upscale (entry_dispute_2x.jpg, also uploaded) reads
+  "Brunlein". 'Bäuml*' = 0 corpus-wide; the machine spells this family
+  'Bäuerlein' (6 hits, incl. the p.128 row and BOTH death-index frames
+  0010/0011). So machine unanimity on Grünlein/Brunlein/Bäuerlein-forms vs
+  the human 5x Bäumlein. GENUINE CONTEST — the owed magnified read decides;
+  nothing recorded either way.
+- NEW late 2 Sep (~9:40 PM): the Kurrent specialist (model 27457) re-read the
+  1703 frame (scratch/tk_results/03159_04_0011_kurrent27457.txt) and produced
+  whole coherent Latin phrases where Titan gave word-salad. Its reading of
+  the disputed entry: "com podica viua loa Bcönleim de tombr" — a
+  Bäumlein/Bönlein-FORM reading, on the human's side, from a third
+  independent model. Standing split: human 5x Bäumlein · Titan Grünlein
+  (full) · Titan Brunlein (2x crop) · specialist Bcönleim (full). CAVEAT:
+  the same specialist FAILED its control on the 1780s index page (0009:
+  known row unreadable, Agnes lost), so per the tool-proves-itself rule its
+  1703 reading is finding aid only. It raises the priority of the magnified
+  read — the B-side now has an independent machine witness.
+- MODEL TEST VERDICT (2 Sep, 2 credits): NO single model wins both hands.
+  Titan stays the pipeline default (won the 1780s index control); the
+  specialist is the second reader for pre-1750 formal Latin entries
+  (tk_pipeline.py now carries MODEL/TITAN-default + KURRENT_SPEC=27457 +
+  EARLY_KURRENT=37789 constants with the test result in the comments).
+  Latin: German_Kurrent_17th-18th lists Latin among its languages; dedicated
+  Latin options if ever needed: Acta_17 PyLaia (G+Lat 1580-1705, CER 5.16),
+  NeoLatin_Ravenstein (Lat 1643-1772, CER 3.58, Jesuit letters — genre
+  mismatch). Test before trusting, always with a known-answer control.
+- Staged: scratch/vision_test/e0209_line.jpg. Human-viewable magnifier:
+  `cd scratch/vision_test && python -m http.server 8123 --bind 127.0.0.1`
+  then open http://127.0.0.1:8123/mag.html (2x and 4x bands, pixelated).
+
+## 3. TOOL STATE AND RECIPES (as of ~9 PM 2 Sep)
+- tk_pipeline token refresh: fine (~/.zcode/tk_tokens.json; no 400s).
+- KWS recipe: §1. Full server WADL saved at scratch/tk_wadl.xml.
+- publish gate + deploy + verify-live: green. publish.py had a typo'd
+  variable in its integrity-FAILURE branch (_r -> r, line 190) — surfaced
+  when N018 first failed the gate, fixed same session, reported to Derek.
+  Data untouched; failure reporting only.
+- Kurrent model hunt (owed item, DONE 2 Sep): specialists exist on
+  transkribus.org — best period match 'German_Kurrent_17th-18th'; also
+  'Transkribus Early Kurrent M1' (16th-early 19th c.) and 'Swiss German
+  Kurrent 18th Century'. Next German batch should switch from Text Titan II
+  (general) to a Kurrent specialist; get the model id via the Transkribus MCP
+  once attached, or the models listing API.
+- Cron: one-shot 1 Oct 09:00 reminder created (Transkribus credit reset).
+- **Claude Code (Derek's Max subscription) — VERIFIED WORKING 2 Sep ~9:50 PM
+  (session 1): a true second reader with working vision.** Installed
+  v2.1.221, already authenticated. Headless recipe (tested):
+  `cd /c/Users/derek/hunter-knotts && claude -p "Use your Read tool to view
+  the image at <path-or-IIIF-url>. <neutral question>" --model sonnet
+  --allowedTools Read`. Proof: read scratch/vision_test/e0209_line.jpg and
+  gave honest letter-by-letter Kurrent analysis of the disputed 1703 word
+  (leaned capital B + umlaut + -lein; could not commit). RULES (now
+  RESUME rule 26): (1) blind reads only — stage crops in a clean folder;
+  scratch/vision_test/claude_handoff/ contains HANDOFF.md with prior
+  answer keys and is CONTAMINATED for evidence (its 2x crops are still
+  fine to reuse); (2) every run discloses what else it saw; (3) read-only
+  tools for consultations; (4) draws Max plan limits, no new spend;
+  (5) TIERED: decisive single words ONCE at `--model opus --effort
+  <ultracode>` (e.g. the 1703 word WITH same-page exemplars: Barth = the
+  scribe's capital B, Georgius = his G); bulk scans at sonnet. PAIRS WITH
+  §0.5: hand it the IIIF URLs directly — vision without working in-model
+  eyes.
+- MCP servers configured at user scope: netlify-mcp, image-viewer, transkribus
+  (ancestry disabled). NONE attached to the 2 Sep ~9 PM session — check the
+  tool list after any restart before planning around them.
+- Ancestry stays in Derek's Chrome only, only while away. FamilySearch via
+  IAB possible; cookie unverified. Chrome policy unchanged.
+- Credits ~95/200; reset Oct 1. Crops read worse than full pages.
+
+## 4. WHERE THE AMERICAN RESEARCH STANDS (untouched this session)
+- scratch/chart_gap_audit.md (complete): 112 chart persons, 1,209 empty
+  slots, 103 root gaps; FIVE master-key certificates each unlocking 62 slots:
+  Harry Stephens d.1957 IN (ahn 22); Gilbert Brunton d.Sep 1921 IN (26);
+  William W. Walker d.1908 KY (34); Elizabeth Vandevender d.1899 IN (37);
+  George Mehling d.1893 New Albany (40). Four in Ancestry collection 60716.
+- C025: WLH's own birth (46323) + death (020936) certificates. Ancestry pulls
+  ONLY from Derek's logged-in Chrome, ONLY while away, ONLY element/a11y
+  actions, NEVER the omnibox while he types.
+- Campaign files (read before re-researching): scratch/thomas_hunter_
+  campaign.md, scratch/mehling_campaign.md, scratch/knotts_campaign.md.
+
+## 5. STANDING RULES (all binding; RESUME.md is the law)
+- Security: never store/use secrets. Netlify token + Transkribus MCP
+  credentials live ONLY in ~/.zcode/cli/config.json. The AWS key pasted 1 Sep
+  is never stored/used. ~/.zcode/tk_tokens.json is the pipeline token's home.
+- NEVER GUESS — enforced by the gate (rule 25 + no_guess_audit.py).
+- Machine readings are finding aids; nothing enters the record unverified.
+- Chrome policy: zero Chrome while Derek types; queued pulls when away.
+- Crash reality: 5 crashes on 1-2 Sep. After ANY crash, if MCP calls misroute
+  (image-search results you didn't request), fully restart the app.
+- Concurrent sessions: both 2 Sep evening sessions wrote this file; the
+  second archived before rewriting. Keep doing exactly that.
+
+## 6. THE QUEUE, RANKED (for a session that may still have no vision)
+1. After Derek's full restart: check tool list for mcp__image-viewer__*; if
+   present, eye test, then the 1703 word (E0209), then the Heinlein H-block
+   visual pass (§1 staged crops + every H-row of 0016-0018), then 03168 faint
+   pages 01_0016/17. ALL of this ALSO works without in-model vision: run the
+   same crops/IIIF URLs through Claude Code per §3 + RESUME rule 26 (blind,
+   controlled, one vote each — the two Heinlein words and the 1703 word with
+   the Barth/Georgius exemplars go ONCE at opus/ultracode).
+2. If still no vision: the AMERICAN records need no vision — Derek's-Chrome
+   window when away (C025 WLH certs; the five master keys, collection 60716);
+   verify the FamilySearch IAB cookie first.
+3. Re-run the German batch on German_Kurrent_17th-18th for the 03160 f45/f46
+   boundary frames + 03168 sheets (Werb Georg sheet 80; Petrus Brunner /
+   Barbara Sack; M-section Mehling hunt).
+4. KWS follow-ups (free): Bäuerl* variants for the Bäumlein family; sweep
+   Baier/Werb/Mehling variants the same way BEFORE spending credits.
+5. 03160 fiches 10-12 characterization; 03159 structure probes (17 batch9
+   frames downloaded — check the ledger); 03158 baptisms from 1646 (Joannis
+   the shepherd = Gen XII bridge).
+6. Campaign files -> integrate verified findings -> publish.

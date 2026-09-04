@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a zoomed view of a newspaper obituary (Noblesville Ledger, Fri Oct 19 1917): MRS. L. L. HUNTER FOUND DEAD IN BED. Transcribe EVERYTHING VISIBLE word for word - especially her age, the children list with names, any parent/sibling names, the funeral/burial paragraph, and date of death. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

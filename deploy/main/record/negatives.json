@@ -720,5 +720,228 @@
    "resolution_rule": "A page counts as read only on a log line that POSITIVELY records it was shown at 90% of native or above. Silence about resolution is not verification — an earlier version accepted it and let 24 shrunken frames keep counting."
   },
   "near_miss_logged": "⚠ A FALSE FIND WAS NEARLY RECORDED FROM FRAME 04_0005. At page scale the January 1691 Humprechtshausen entry appeared to read 'Margaretha Brünnerin, daughter of the late Georgius Brünner' — which would have put Brünners at Humprechtshausen fifty-six years before the register this project had been searching. AT 4x MAGNIFICATION IT READS BRÜCKNER. A different family. The entry is Georgius Robb, widower, marrying Margaretha Brücknerin, legitimate daughter of the late Georgius Brückner and Catharina, witnesses Balthasar and Nicolaus Robb. RECORDED SO THE MISREADING IS NOT MADE AGAIN.\n\n⚠ A SECOND FALSE FIND WAS NEARLY RECORDED, from frame 04_0017. At page scale an April 1716 Mechenried entry appeared to read 'Margaretha Brünnerin'. AT 4x IT READS BRENNERIN — daughter of WOLFGANG BRENNER, incola in KERBFELD. A different surname and a different village. TWO CANDIDATES WERE CHECKED AT MAGNIFICATION IN THIS PASS AND BOTH WERE FALSE: Brückner on 04_0005 and Brenner on 04_0017. At page scale these three surnames are not distinguishable, so no Brünner reading may be recorded from this volume without magnifying it first."
+ },
+ {
+  "negative_id": "N018",
+  "date": "2026-09-02",
+  "searched_for": "Death-index H-section row for Agnes Heinlein (nee Heinlein, widow Bruenner; expected d. 6 Feb-30 Jun 1777) in the A-Z name index of Matricula 03161, fiche 03, plus a collection-wide server-side fulltext sweep of every machine transcript uploaded to Transkribus collection 2495613",
+  "where": "Matricula 03161 fiche 03 frames 15,16,17,18,22 (the E/F/G/H gap frames, machine-read 2 Sep evening batch) and the Transkribus fulltext index over the whole uploaded corpus",
+  "result": "NOT FOUND BY MACHINE (finding aid only; no human eye has passed these frames). Batch texts contain no 'Agnes' and no Heinlein-like token. Variant hits killed by context: 'Geinwald' (03161_03_0015) and 'Heinwald' (03161_03_0018) both sit inside G-surname clusters (Grünwald/Greinwald misreads); 'Heinz' (03161_03_0018) sits among given names with no Agnes adjacent. Server-side KWS over the entire corpus: 'Heinlein' 0 hits, 'Heinle*' 0, 'Heinl*' 0, 'einle*' 1 (a marriage formula word 'einlehrens' on 03159_04_0011, not a name), 'Agnes' exactly 1 hit = the documented p.128 Baeumlein index row on 03161_03_0009. Absence in the machine index is not absence in the register: thin strips and faint hands read as empty or garbage (documented 2 Sep).",
+  "why_it_matters": "This is the owed verification path for E0208 (Agnes Heinlein's death, ahn 331). The fifteen-month gap between death-register folios 45 (ends Mar 1776) and 46 (starts Jun 1777) is where she should appear. If the H-section visual pass also fails, the next determinate route is the 03160 death register folios f45/f46 boundary itself, page by page.",
+  "next": "1) Magnified visual pass over the H-surnames block of 03161_03_0017/0018/0022 once in-model vision is restored (image-viewer MCP reattachment or Derek's own eyes; staged crops: scratch/vision_test/heinlein_03161_03_0015.jpg and _0018.jpg; Kurrent control crop staged at scratch/vision_test/agnes_control_03161_03_0009.jpg - machine-located word 'Agnes' at x1913-2140 y1396-1508 on the documented p.128 Baeumlein row, band crop 1700,1340-3050,1580). 2) If negative, work the 03160 f45/f46 folio boundary directly. 3) Kurrent-specialist model German_Kurrent_17th-18th (transkribus.org) identified 2 Sep as a better recognizer for these hands than Text Titan II; next batch should use it.",
+  "source_ids": [
+   "media/251_03161_fiche03_frame0015_deathindex_machine_finding_aid.jpg",
+   "media/252_03161_fiche03_frame0016_deathindex_machine_finding_aid.jpg",
+   "media/253_03161_fiche03_frame0017_deathindex_machine_finding_aid.jpg",
+   "media/254_03161_fiche03_frame0018_deathindex_machine_finding_aid.jpg",
+   "media/255_03161_fiche03_frame0022_deathindex_machine_finding_aid.jpg"
+  ],
+  "coverage": {
+   "unit": "frame of Matricula 03161 fiche 03",
+   "range_declared": [
+    15,
+    22
+   ],
+   "units": {
+    "15": {
+     "status": "not_read",
+     "note": "machine-read by Text Titan II 2 Sep evening (transcript on disk, read_log 16:04); finding aid only"
+    },
+    "16": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep evening; finding aid only"
+    },
+    "17": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep evening; finding aid only; H-surname block expected in this frame's latter half per batch design"
+    },
+    "18": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep evening; finding aid only; the 'Heinwald' hit sits in a G-surname cluster"
+    },
+    "19": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep overnight (03161_03_0019_deathindex7783.txt, the 1783+ book's own index); finding aid only"
+    },
+    "20": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep overnight; finding aid only"
+    },
+    "21": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep overnight; finding aid only"
+    },
+    "22": {
+     "status": "not_read",
+     "note": "machine-read 2 Sep evening; finding aid only"
+    }
+   },
+   "built_by": "Enumerated 2 Sep 2026 evening. Machine transcripts are finding aids, not reads: a unit counts as read only when a human-verified pass exists."
+  },
+  "update_3sep": "Late 2 Sep 2026: the anticipated second route (next-item 2) is now worked. BOTH boundary frames re-read with the German_Kurrent_17th-18th specialist (model 27457; scratch/tk_results/08_0025_folios44-45_kurrent27457.txt, 118 lines; 08_0026_folios46-47_kurrent27457.txt, 121 lines). The fifteen-month gap is CONFIRMED BY A SECOND INDEPENDENT MODEL: folio 45's final entries run to early June (an age-77 death dated 4 June), folio 46 opens at 13 June of the following year. No Agnes, no Heinlein-form, no Brünner-widow entry surfaces at the boundary in either model's reading. Corpus-wide KWS re-run over the enlarged index (now including both specialist uploads): 'Agnes' still exactly 1 (the p.128 row), 'Heinl*' still 0. ONE MACHINE-ONLY LEAD flagged for the Brünner cluster, unverified, finding-aid status: the specialist reads a mid-folio-45 line as 'Antonius der Brnar' — possibly a Brünner death in 1775/76 (Titan's older read of the frame is too garbled there to corroborate). Bounded per rule 26(d): the specialist failed its 1780s index control on 2 Sep, so everything in this update is finding aid. The death-window hunt for Agnes Heinlein (ahn 331) is now negative on every machine route; what remains is Derek's own eyes on the boundary frames and the staged crops."
+ },
+ {
+  "negative_id": "N019",
+  "date": "2026-09-02",
+  "searched_for": "The two live Heinlein candidate words — the 'Geinwald' cell (03161_03_0015, line tr_4_tl_56, word polygon x1585-1857 y1804-1889) and the 'Heinwald' cell (03161_03_0018, line tr_1_tl_16, polygon x218-507 y1299-1389) — put to a blind, controlled second reader (Claude Code Opus at max effort, RESUME rule 26) to decide: G-name misread, or H-name at the G/H boundary?",
+  "where": "Exact-pixel IIIF crops of the two cells plus 7x zooms of their initial capitals (scratch/vision_test/runAB/), judged against three same-scribe control capitals from 03159_04_0011 corroborated by TWO independent models (Text Titan II + German_Kurrent_17th-18th agreeing on word and coordinates): Barth (B), Georgi (G), Hollingen (H). Crop provenance in scratch/vision_test/blind_3sep_manifest.json.",
+  "result": "NEGATIVE FOR HEINLEIN ON BOTH CELLS: BOTH CAPITALS ARE G. The two initial capitals are the SAME letter — the looped 18th-century Kurrent capital G ('a giant lowercase g': closed bowl + long narrow sub-baseline descender loop; no crossbar, no second limb, so capital H explicitly rejected) — read at 65%/medium-high in two independent Opus passes (an infrastructure-duplicated second pass, disclosed, agreed). 'Geinwald' 03161_03_0015: initial G. 'Heinwald' 03161_03_0018: initial G — Text Titan II's 'H' was wrong. Word bodies remain unresolvable at the scan's ink-fusion ceiling (fused minims; both passes declined to name them; skeleton = G + diacritic-marked vowel + minim run + two tall ascenders + -ld/-ell + terminal paraph, consistent with the Grünwald/Griewalde-family cluster each cell sits in; the two cells are very likely the SAME G-surname written twice — resolving one would resolve both). With the corpus-wide KWS zero (N018) plus this G/G verdict, the Heinlein-at-the-G/H-boundary hypothesis is dead on both candidate cells. APPARATUS FINDINGS, for reuse: (1) the staged Agnes control crop (03161_03_0009) is a HARD-BINARIZED scan — hairlines destroyed, unreadable as a vision control; two attempts were voided by this failed control before any vote was accepted (transcripts kept: scratch/vision_test/runs_3sep/runA_03161_03_0015.txt). This also explains the 4_5v tool's failures against that control. (2) The control recipe that works: tonal same-scribe words whose reading TWO independent models agree on. Bounded per rule 26(d): second-reader verdicts are verification aids; no human eye has yet passed these frames.",
+  "why_it_matters": "Closes both session-1 'live candidates' without further credit spend and redirects the ahn 331 H-name hunt to its determinate routes. Deposits the binarized-control hazard and the corroborated-exemplar control recipe for every future second-reader run.",
+  "next": "1) Bulk sonnet-tier pass over the REMAINING H-rows of 03161_03_0016-0018 (the Heinrich cluster; line coords in scratch/tk_results/*.page.xml) with the same IIIF crop recipe. 2) If negative, work the 03160 death register f45/f46 folio boundary page by page (frames 08_0025/08_0026; re-read with German_Kurrent_17th-18th). 3) The unresolvable G-surname bodies: the same surname likely recurs elsewhere in the 03161 G-sections or in the registers; an index-hand G-exemplar (not the 1703 hand) would sharpen any future capital call on this material.",
+  "source_ids": [
+   "media/251_03161_fiche03_frame0015_deathindex_machine_finding_aid.jpg",
+   "media/254_03161_fiche03_frame0018_deathindex_machine_finding_aid.jpg"
+  ],
+  "coverage": {
+   "unit": "frame of Matricula 03161 fiche 03",
+   "range_declared": [
+    15,
+    18
+   ],
+   "units": {
+    "15": {
+     "status": "not_read",
+     "note": "second-reader verdict on ONE cell only (tr_4_tl_56 'Geinwald'): initial capital G; word body unresolvable; blind controlled pass transcript at scratch/vision_test/runs_3sep/runAB_heinlein_words.txt; no human eye has passed this frame"
+    },
+    "16": {
+     "status": "not_read",
+     "note": "untouched by the second reader this session; machine transcript only (one 'Heinrich' cell, tr_6_tl_35); owed the bulk H-block pass | UPDATE late 2 Sep: the bulk H-block pass and per-cell decisive reads are now DONE — see N020 (negative; no Heinlein-form cell found; transcript scratch/vision_test/runs_3sep/runH2_tailcells.txt)"
+    },
+    "17": {
+     "status": "not_read",
+     "note": "untouched by the second reader this session; machine transcript only ('Hochzeug' cell tr_1_tl_30); owed the bulk H-block pass | UPDATE late 2 Sep: the bulk H-block pass and per-cell decisive reads are now DONE — see N020 (negative; no Heinlein-form cell found; transcript scratch/vision_test/runs_3sep/runH2_tailcells.txt)"
+    },
+    "18": {
+     "status": "not_read",
+     "note": "second-reader verdict on ONE cell only (tr_1_tl_16 'Heinwald'): initial capital G — contradicts Titan's H; word body unresolvable; same transcript. The full H-surname column of this frame is owed the bulk pass | UPDATE late 2 Sep: the bulk H-block pass and per-cell decisive reads are now DONE — see N020 (negative; no Heinlein-form cell found; transcript scratch/vision_test/runs_3sep/runH2_tailcells.txt)"
+    }
+   },
+   "built_by": "Enumerated late 2 Sep 2026. 'not_read' per house convention: only a human-verified pass makes a unit read. Second-reader verdicts on individual cells are recorded in 'result' as bounded verification aids (RESUME rule 26d). Controls for those verdicts (Barth/Georgi/Hollingen capitals, 03159_04_0011, two-model corroborated) were read blind and correct in the same runs."
+  }
+ },
+ {
+  "negative_id": "N020",
+  "date": "2026-09-02",
+  "searched_for": "Every surname-bearing H-cell of the death index 03161 fiche 03 frames 0016-0018, read for Hein-form surnames (Heinlein/Heinle/Heinemann/Heinrich) via the second-reader protocol: sonnet-tier band scan of the 0018 surname column as finding aid, then decisive per-cell Opus reads of every flagged cell",
+  "where": "IIIF band crops of the 03161_03_0018 surname column (scratch/vision_test/runH/, bands h01-h07, manifest runH_manifest.json) and tight per-cell crops k1-k8w (scratch/vision_test/runH2/, manifest runH2_manifest.json), each run controlled by the two-model-corroborated same-scribe capital trio from 03159_04_0011 (Barth=B, Georgi=G, Hollingen=H)",
+  "result": "NEGATIVE: NO HEINLEIN CELL EXISTS IN THE H-SURNAMES OF FRAMES 0016-0018. Sonnet band scan (controls 1-of-3 capitals correct - reduced-reliability finding aid) flagged the column tail y~2150-2480; decisive Opus reads then settled: k1 reads toward the Hoffmann/Heffner family - an ff pair in second/third position excludes Hein-forms; k2/k3 short ?ein-word, UNRESOLVED, but the terminal carries no ascender (Heinlein/Heinle require an interior l); k4 flat -er/-en terminal, no ascender - not Hein; k5/k6 fused minims under a macron, compatible with HEINRICH only, not established; k7 = HEINRICH (skeleton H-e-i-n-?-i-ch solid; NO medial ascender excludes Heinlein/Heinle outright); k8w capital H confirmed via the k7 anchor but a mid-word ascender+descender cluster structurally excludes every Hein-form (Hauff-/Hoff-/Hauß-type family instead). Controls in the decisive runs: cg Georgi(i) read correctly every time (high); cb capital B firm in 2 of 3 runs; ch's capital alternates H/St/Pf across runs - flagged as the hardest of the three (Opus abstained on it once). Combined with N018's corpus-wide KWS zero and N019's G/G verdict on the two 'candidate' cells, the alphabetical-index route for Agnes Heinlein's death row is exhausted at machine level: no Heinlein anywhere it could be. Rule 26(d) bound: all verdicts are second-reader aids; no human eye has passed these frames.",
+  "why_it_matters": "Closes N018's next-item 1 (the H-block visual pass) with a negative, by the exact tiered protocol (sonnet finding aid, one decisive Opus vote per cell, controls in every run). The ahn 331 hunt now rests entirely on human-eye passes or a better scan; the 03160 f45/f46 boundary is likewise machine-negative (N018 update_3sep).",
+  "next": "1) Derek's own eyes remain the final court: the magnified crops are staged (runH/, runH2/, runAB/, runC/ with manifests; mag.html-style viewer recipe in NEXT_SESSION). 2) The unresolvable bodies (the G-surname pair of N019; k2/k3; k5/k6) would need a better scan or native-resolution tiles - the ink is fused at this digitisation's ceiling. 3) 03168 faint pages 01_0016/17 and the family-book sheets stay queued (separate route).",
+  "source_ids": [
+   "media/252_03161_fiche03_frame0016_deathindex_machine_finding_aid.jpg",
+   "media/253_03161_fiche03_frame0017_deathindex_machine_finding_aid.jpg",
+   "media/254_03161_fiche03_frame0018_deathindex_machine_finding_aid.jpg"
+  ],
+  "coverage": {
+   "unit": "frame of Matricula 03161 fiche 03",
+   "range_declared": [
+    16,
+    18
+   ],
+   "units": {
+    "16": {
+     "status": "not_read",
+     "note": "surname H-cell k7 read by second reader as HEINRICH (not Heinlein); machine transcript agrees 'Heinrich'; no human pass"
+    },
+    "17": {
+     "status": "not_read",
+     "note": "surname H-cell k8w: capital H, structurally non-Hein; other H-fragments are residence-column abbreviations (hmp. = Humprechtshausen), not surnames; no human pass"
+    },
+    "18": {
+     "status": "not_read",
+     "note": "surname column banded h01-h07 (sonnet) + decisive k1-k6; the tr_1_tl_16 cell is the N019 G-verdict cell; no human pass"
+    }
+   },
+   "built_by": "Enumerated late 2 Sep 2026. Per-cell second-reader verdicts in 'result'; 'not_read' reserved for human-verified passes per house convention."
+  }
+ },
+ {
+  "negative_id": "N021",
+  "date": "2026-09-03",
+  "searched_for": "The Henry Sims / William Hargrove affidavit of 13 November 1855 in NARA W.8184 (the page carrying 'joined in Marriage at the residence' and 'helped to bury')",
+  "where": "The eleven page images of file W.8184 already saved in this record (media/240-250 = NARA scan pages 00284-00288, 00292, 00295, 00296, 00300, 00302, 00306)",
+  "result": "NOT FOUND among the pages read tonight. Pages identified tonight: 00285 certified 1837 marriage record; 00286 pension roll card; 00287 widow certificate jacket; 00288 file wrapper; 00292 court-certified 1832 declaration; 00295 widow's declaration opening; 00296 declaration continuation + Talby death affidavit. Pages 00284 (widow's declaration per E0182), 00300, 00302, 00306 were saved earlier and not re-read tonight. The file's UNSAVED pages (00289-00291, 00293-00294, 00297-00299, 00301, 00303-00305 and any beyond 00306) were not fetched and remain the likely home of the Sims/Hargrove affidavit.",
+  "next": "Fetch the unsaved pages free from the NARA media server and read each for the names Sims and Hargrove; the affidavit would carry both the marriage-witness and the 'helped to bury' phrases.",
+  "source_ids": [
+   "media/241_NARA_W8184_Neilly_Bybee_pension_page_00285.jpg",
+   "media/242_NARA_W8184_Neilly_Bybee_pension_page_00286.jpg",
+   "media/243_NARA_W8184_Neilly_Bybee_pension_page_00287.jpg",
+   "media/244_NARA_W8184_Neilly_Bybee_pension_page_00288.jpg",
+   "media/245_NARA_W8184_Neilly_Bybee_pension_page_00292.jpg",
+   "media/246_NARA_W8184_Neilly_Bybee_pension_page_00295.jpg",
+   "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg"
+  ],
+  "note": "Every page marked read tonight names its controlled-read run under scratch/vision_test/engine/ (evidence files exist on disk); the three saved-but-not-reread pages are listed as such, not claimed.",
+  "coverage": {
+   "00285": "read (audit2 run)",
+   "00286": "read (voided controls, colour only)",
+   "00287": "read (audit2 run)",
+   "00288": "read (voided controls, colour only)",
+   "00292": "read (voided controls, colour only)",
+   "00295": "read (voided controls, colour only)",
+   "00296": "read (audit2 run)",
+   "00284": "not reread tonight",
+   "00300": "not reread tonight",
+   "00302": "not reread tonight",
+   "00306": "not reread tonight"
+  }
+ },
+ {
+  "negative_id": "N022",
+  "date": "2026-09-03",
+  "searched_for": "Burial of Agnes (Heinlein) Brünner, wife of Caspar Brünner of Humprechtshausen, between Feb 1777 and Jan 1780 (C035)",
+  "where": "Mechenried death register (Matricula 03160), fiches 08-09: frames 08_0026-08_0029 and 09_0001-09_0003 fetched and scanned",
+  "result": "NOT FOUND as a verified entry tonight. Coverage: 08_0026 = 1777-1778 (candidate zone lower 2/3 of p.46 would not resolve letter-by-letter — STILL OPEN); 08_0027 = 1778-1779 (the scan's 'Brüner Jan 1779' candidate crop-read as 'Margaretha uxor Nicolai Ziegler, 44 annorum, Klein Münster' — NOT Agnes; that read voided on controls, unverified colour); 08_0028 = 1779-1780 (autumn 1779 candidates unresolvable at delivered zoom); 08_0029 right page = no Brünner locatable (earlier scan's 'possibly Agnes Br[ü]nn[er]' read 'Barbara K[l?]ei[n?]' at locate tier — unverified colour); 09_0001-0003 = 1783-1787, outside the window, one Michael Brünner 1783. NO frame was skipped; 09_0000 is a 34KB film strip (dimension proof).",
+  "next": "Re-read 08_0026 p.46 lower two-thirds and 08_0028's autumn-1779 entries with the LOCATE-THEN-TIGHT-CROP method (scan gives the entry's fractional box, then a native-scale crop under ~3000px wide so the reader's Read tool does not downscale it — full pages at scale 2-3 arrive as thumbnails and cannot resolve Kurrent). Also still open per C035: Caspar's second marriage (to Anna Bäumlein) in the marriage register ~1777-1780, fiche 06-07 — not searched tonight.",
+  "source_ids": [
+   "media/260_Mechenried_deaths_1777_78_folio46_47_08_0026.jpg",
+   "media/261_Mechenried_deaths_1778_79_folio48_49_08_0027.jpg"
+  ],
+  "note": "The downscale discovery: claude CLI's Read tool shrinks large images to ~500px, so SCALE ON BIG REGIONS HURTS. Tight crops at scale 1-2 are the working method.",
+  "coverage": {
+   "08_0026": "read (scan; decisive crop attempts unresolvable/void)",
+   "08_0027": "read (scan + locate + tight crop, void)",
+   "08_0028": "read (scan)",
+   "08_0029": "read (scan + locate)",
+   "09_0000": "film strip, dimension-proof skip",
+   "09_0001": "read (scan)",
+   "09_0002": "read (scan)",
+   "09_0003": "read (scan)"
+  }
+ },
+ {
+  "negative_id": "N023",
+  "date": "2026-09-03",
+  "searched_for": "The death certificate of OUR Harry Stephens (ahn 22; m. Rebecca Birkinbine, Madison County IN, 27 Jan 1896) in Ancestry collection 60716",
+  "where": "All 80 Harry Stephens / Harry Stevens result rows in collection 60716, paged 4 pages (saved: scratch/harry_stephens_rows.json)",
+  "result": "NOT FOUND as a primary record naming our family: no Harry Stephens death row lists spouse Rebecca/Birkinbine or a matching family. The one 1871/1957 match — record 3274414, died 14 Apr 1957 New Albany — is a DIFFERENT MAN: born 1 Apr 1871 in New Albany, father William Stephens, wife Mrs. Margaret Stephens. Same name, same years, different family (the same-name trap this record has met before). Our Harry's 1957 date (member trees) is possibly borrowed from that man.",
+  "next": "If our Harry died in Indiana he should be in 60716 — try searching by relatives (May Philomena as relative with a pre-1918 Stephens surname), or by Rebecca's pre-1910 widowhood; if he died outside Indiana, search the SSDI and surrounding states. The New Albany man's certificate was NOT pulled.",
+  "source_ids": [
+   "media/036_Stephens_gravestone_HughA_Artamesia.jpg"
+  ],
+  "note": "The Hugh A. Stephens/Artamesia stone (media/036) remains a CANDIDATE-parents lead for our Harry; the New Albany certificate's 'William + Margaret' belong to the other man and weaken nothing.",
+  "coverage": {
+   "60716 Harry Stephens rows 1-80": "read (4 result pages enumerated; row text saved to scratch/harry_stephens_rows.json)"
+  }
+ },
+ {
+  "negative_id": "N024",
+  "date": "2026-09-03",
+  "searched_for": "An obituary for William W. Walker (ahn 34, d. 23 Nov 1908, Jessamine Co. Ky.) in the Newspapers.com obituary index",
+  "where": "Ancestry collection 61843 (U.S., Newspapers.com Obituary Index), search william+walker+death 1908; top rows all read (Martinsburg WV; Lansdale PA — b.~1832 d. 26 Nov 1908 but published Lansdale Pa. and middle initial L; Birmingham AL; others non-KY)",
+  "result": "NOT FOUND in the index. Caveat stated plainly: the index covers the papers it covers — the Jessamine Journal (Nicholasville weekly) and Lexington Herald coverage of a farmer's death in 1908 is not guaranteed. The register-film route for his own death record remains open (see ahn 34 notes).",
+  "source_ids": [
+   "media/274_negative_Walker_William_obit_index_search_1908.jpg"
+  ]
+ },
+ {
+  "negative_id": "N025",
+  "date": "2026-09-03",
+  "searched_for": "An obituary for Mary 'Polly' (Murphy) Walker (ahn 35, d. Dec 1928/1929, Jessamine Co. Ky.) in the Newspapers.com obituary index",
+  "where": "Ancestry collection 61843, searches mary+walker+1928 and mary+walker+1929; top rows read (Covington Ky. 'Melisea'; Bismarck N.D.; Mary C. abt 1884; none Jessamine)",
+  "result": "NOT FOUND in the index. Same caveat as N024 — absence from the index is not absence from the newspapers.",
+  "source_ids": [
+   "media/275_negative_Walker_Mary_obit_index_search_1928.jpg"
+  ]
  }
 ]

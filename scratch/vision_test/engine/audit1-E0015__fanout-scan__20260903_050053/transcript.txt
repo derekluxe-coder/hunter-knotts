@@ -1,0 +1,30 @@
+**Control images:** None were supplied (the prompt's parentheses are empty; no control files exist in this directory). Calibration step skipped.
+
+---
+
+**t1.jpg — what I actually see:**
+
+This is a photograph of an engraved granite gravestone, not Kurrent manuscript. The inscription is modern Roman-alphabet block lettering chiseled into stone. Reading left-to-right, top-to-bottom:
+
+- Line 1 (top header, partially occluded by the cross motif on the left): `[FA]THER` — the letters `FA` are cut off by the cross arm; `THER` is fully legible. Full word: **FATHER**
+- Line 2: **ELDO K.**
+- Line 3: **HUNTER**
+- Line 4: **1901 — 1940**
+
+Every character is cleanly engraved and unambiguous. No strokes are unresolvable.
+
+**Consistency check against target record — FATHER / ELDO K. HUNTER / 1901 — 1940:**
+
+| Field | Target | Stone reads | Result |
+|---|---|---|---|
+| Role | FATHER | FATHER | ✓ |
+| Given name + initial | ELDO K. | ELDO K. | ✓ |
+| Surname | HUNTER | HUNTER | ✓ |
+| Birth year | 1901 | 1901 | ✓ |
+| Death year | 1940 | 1940 | ✓ |
+
+**MATCH**
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: FATHER / ELDO K. HUNTER / 1901 — 1940 | CONFIDENCE: high

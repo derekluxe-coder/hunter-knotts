@@ -1,0 +1,19 @@
+I'm blocked from writing scripts or running Python/ImageMagick — every attempt requires approval and none has been granted. Per standing instructions ("never settle silently"), I'll report exactly what I can and cannot deliver rather than hallucinate a letter-level reading.
+
+**Controls (magnified crops I can read directly):**
+
+- **c1**: A single Kurrent word on the lower baseline of the crop. Characteristic long-descender capital **G**, then **e‑o‑r‑g‑i‑i** with the terminal double‑i typical of Latin genitives. Reading: **Georgii**. (The fragment above it is the tail of an adjacent line and not the calibration word.)
+- **c2**: Single Kurrent word, capital **B** with the double-loop form, then **a‑p‑t** with a terminal flourish/colon — the standard church-book abbreviation. Reading: **Bapt:** (i.e. *Baptista* / *Baptismus*).
+
+**Target t1 — honest limitation report:**
+
+What I asked to look at vs. what I can see:
+- **Wanted:** letter-by-letter transcription of the August 1751 marriage entry for Joannes Petrus Brünner on folio 7.
+- **Got:** a ~7 MB double-page scan rendered to me at page-thumbnail scale. I can resolve the page structure (left page: "Annus Domini MDCCLI" heading, "Februarius" section; right page: "1751", "Januarius" at top, "Augustus" heading roughly mid-right with a short block of entries beneath it, then a "September" heading, then a boxed "1752" and "Augustus" below that), but **individual letters inside the August 1751 entry do not resolve at this zoom** — I can see there IS an entry (or entries) under "Augustus" 1751 on the right page and it visually appears to be a longer paragraph consistent with a marriage record, but I cannot honestly read the words letter by letter.
+- **Concrete difference:** without a crop tool (Python/PIL, ImageMagick) or pre-cropped tiles, I'd be guessing the specific glyphs. I refuse to force "Petrus Brünner sartor…" onto strokes I cannot actually see, because that would produce a MATCH verdict from confirmation bias, not from the ink.
+
+I need one of: approval to run `python3` with PIL to crop, approval to write a small crop script, or pre-magnified crops of the August 1751 entry (the way c1/c2 were prepared). With any of those I can complete the letter-by-letter read.
+
+FINAL CONTROLS: c1=Georgii c2=Bapt: | TARGET: unresolvable (full-page scan at thumbnail zoom; August 1751 entry present on right page but individual glyphs do not resolve without a magnified crop) | CONFIDENCE: low
+
+--stderr--

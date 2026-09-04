@@ -33,7 +33,7 @@
   "id": "media/016_Walker_Kilgore_marriage_index_page.jpg",
   "image": "media/016_Walker_Kilgore_marriage_index_page.jpg",
   "thumb": null,
-  "caption": "A PRINTED MARRIAGE-INDEX PAGE FROM THE UNFILED SET — a run of WALKER entries (Peggy Walker to James KILGORE, 25 July 1809; Thomas Walker to Elizabeth Magill, 1797; and others) continuing into Wallace and Walsh. Grade: UNVERIFIED and, honestly, UNPLACED — the county and the book are not recorded on the image and its provenance was lost. It is filed here because it joins the WALKER and KILGORE surnames that this record has an open question about; it proves nothing until the volume is identified.",
+  "caption": "AUDITED 3 Sep &#183; A marriage-index/register page holding WALKER-FAMILY entries (Walker, Walton, Wampler, Warren), 1771&#8211;1815 — two independent reads (scan + escalation) found NO Kilgore/Leer 1889 and no Duncan/Morison 1905 entries on it. It is also only 309&#215;400 px. Previously cited by E0155/E0156 as carrying those entries — it does not; see those events. Kept as evidence of the audit finding.",
   "repository": null,
   "citation": null,
   "transcription": null,
@@ -1301,7 +1301,8 @@
   "citation": null,
   "transcription": null,
   "attached_to": [],
-  "on_server": false
+  "on_server": false,
+  "image_pending": true
  },
  {
   "id": "media/211_Familienbuch_Humprechtshausen_p155-156_house32half.jpg",
@@ -1843,10 +1844,10 @@
   "image": "media/241_NARA_W8184_Neilly_Bybee_pension_page_00285.jpg",
   "thumb": "mediacat/241_t.jpg",
   "on_server": true,
-  "caption": "NARA Revolutionary War pension file W.8184, Neilly Bybee — page image 00285 of sixty-four, downloaded at full resolution from the National Archives media server. Published 1 Sep 2026 so every fact taken from this file can be checked against the page it came from.",
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; NARA W.8184 page image 00285: the COURT-CERTIFIED COPY OF THE 1837 MARRIAGE RECORD — Neilly Bybee and Mildred Wright joined in marriage 21 August 1837 by Joseph R. Mallory J.P., recorded 23 June 1838, certified 1 October 1855 by Recorder George Glenn, Monroe County, Missouri. A second, stronger source for the 1837 marriage, which previously rested on the Sims&#8211;Hargrove affidavit alone.",
   "repository": "National Archives and Records Administration, RG 15, file W.8184, NAID 54133232, M804 roll 443",
   "citation": "Revolutionary War Pension Application File W.8184, Neilly Bybee, Va.; NARA NAID 54133232, image 00285.",
-  "transcription": null,
+  "transcription": "Certified copy of marriage record: Neilly Bybee and Mildred Wright, married 21 Aug 1837 by Joseph R. Mallory, J.P.; recorded 23 Jun 1838; certified 1 Oct 1855, George Glenn, Recorder, Monroe County, Mo.",
   "verified_against_image": "Downloaded from NARA at full resolution. THE PAGE IMAGE IS PUBLISHED; the readings recorded from this file were taken from NARA's own transcriptions displayed beside these images, and each event says so in its read_by.",
   "attached_to": []
  },
@@ -1915,10 +1916,10 @@
   "image": "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg",
   "thumb": "mediacat/247_t.jpg",
   "on_server": true,
-  "caption": "NARA Revolutionary War pension file W.8184, Neilly Bybee — page image 00296 of sixty-four, downloaded at full resolution from the National Archives media server. Published 1 Sep 2026 so every fact taken from this file can be checked against the page it came from.",
+  "caption": "READ 3 Sep (controlled engine read, controls passed, high confidence) &#183; NARA W.8184 page image 00296: THE WIDOW&#8217;S DECLARATION CONTINUATION AND THE DEATH AFFIDAVIT — &#8220;died in Monroe County in the State of Missouri in November AD 1841&#8221;; witnesses Wm Berry Talby and Martin H. Talby of Audrain County swear &#8220;we saw the aforesaid Nealy Bybee die&#8221;; Mildred signs by mark; she appoints A. Wrinkle of Paris, Mo. as agent. The phrase &#8220;helped to bury&#8221; is NOT on this page (see conflict C046).",
   "repository": "National Archives and Records Administration, RG 15, file W.8184, NAID 54133232, M804 roll 443",
   "citation": "Revolutionary War Pension Application File W.8184, Neilly Bybee, Va.; NARA NAID 54133232, image 00296.",
-  "transcription": null,
+  "transcription": "Mildred Bybee declaration continuation: husband 'died in Monroe County in the State of Missouri in November AD 1841'; 'not married to him prior to the second of January eighteen hundred'; affidavit of Wm Berry Talby and Martin H. Talby: 'we saw the aforesaid Nealy Bybee die'; signatures Berry Talby, Martin H. Talby; agent appointment A. Wrinkle.",
   "verified_against_image": "Downloaded from NARA at full resolution. THE PAGE IMAGE IS PUBLISHED; the readings recorded from this file were taken from NARA's own transcriptions displayed beside these images, and each event says so in its read_by.",
   "attached_to": []
  },
@@ -1971,5 +1972,386 @@
   "transcription": "19 Hembrecht[shausen]: Copulatus e[st] honestus adolescens Joes Georgius Lang, filius legit. honesti viri Joes Lang de Augsfeld, cum pudica vidua EVA BÄUMLEININ de Hembr[echtshausen]. Testibus Nicolao Meller de Gründthal et Engelhardo Lang de Krum.",
   "verified_against_image": "Page read at 2000px, the surname re-read at 5x magnification, 1 Sep 2026.",
   "attached_to": []
+ },
+ {
+  "id": "derek:23andMe-raw-y-calls",
+  "image": null,
+  "thumb": null,
+  "on_server": false,
+  "image_pending": true,
+  "caption": "Derek's own 23andMe raw data file, Y chromosome. 2,433 callable Y positions matched position-by-position against the ISOGG 2016.01.04 variant table that 23andMe's own yhaplo tool uses (20,904 definitions), on 2 Sep 2026 — read directly from the raw file, not from any third-party report.",
+  "repository": "Derek's own genetic data",
+  "citation": "23andMe raw data, Y calls vs ISOGG 2016.01.04 ladder, read 2 Sep 2026.",
+  "transcription": "R1b-M269> L23+ > L51+ > P312 (inferred) > DF27 (inferred) > M167/SRY2627+; trunk negatives U106-, U152-, L21-. Sporadic derived calls at known paralog/ambiguous Y positions were dismissed as mapping artefacts, each noted in the analysis file.",
+  "image_pending_reason": "A data file, not a document image. It is Derek's own and is not published.",
+  "capture_attempted": "Analysis performed in session from genome_Derek_Hunter_v4_Full_20250214212024.txt; ladder-walk scripts and intermediate files in dna/23andme/."
+ },
+ {
+  "id": "matricula:03160-deaths-08_0025-08_0026-tt2",
+  "image": null,
+  "thumb": null,
+  "on_server": false,
+  "image_pending": true,
+  "caption": "Mechenried vol. 03160 death register, frames 08_0025 (folios 44-45) and 08_0026 (folios 46-47), machine-read by Text Titan II (model 579509) on 2 Sep 2026. The two frames are the calendar boundary: folio 45 ends with deaths of early March 1776, folio 46 begins with deaths of June 1777. Fifteen months of deaths are recorded nowhere between them.",
+  "repository": "Diözesanarchiv Würzburg via Matricula Online, frames downloaded at full resolution",
+  "citation": "Pfarrmatrikel Mechenried, vol. 03160, Sterbefälle, folios 44-47, 1775-1777; Matricula frames 08_0025-08_0026.",
+  "transcription": "folio 45 last entries: Anno Domini MDCCLXXVI ... 26 Jan ... 11 feb: obiit ... Joannes Lutz ... 2. Marti — folio 46 first entries: Anno MDCCLXXVII ... [1]0 Juny ... 20 July ... 22 July Ursula Schmittin",
+  "image_pending_reason": "Frames are downloaded at native resolution to scratch/calibration/; machine transcripts to scratch/tk_results/. Not yet cropped and published to the sites.",
+  "capture_attempted": "Machine reading graded finding-aid (~48 percent word accuracy on a known page, measured the same night). Names are provisional until read at magnification from the image."
+ },
+ {
+  "id": "media/251_03161_fiche03_frame0015_deathindex_machine_finding_aid.jpg",
+  "image": "media/251_03161_fiche03_frame0015_deathindex_machine_finding_aid.jpg",
+  "thumb": null,
+  "caption": "Registerband 03161 fiche 03 frame 0015 (death-index E/F/G/H gap frames). Machine-read by Text Titan II on 2 Sep 2026 as a FINDING AID for the Agnes Heinlein H-section sweep (negative N018); no human eye has verified this frame. Transcript: scratch/tk_results/03161_03_0015_deathindex.txt."
+ },
+ {
+  "id": "media/252_03161_fiche03_frame0016_deathindex_machine_finding_aid.jpg",
+  "image": "media/252_03161_fiche03_frame0016_deathindex_machine_finding_aid.jpg",
+  "thumb": null,
+  "caption": "Registerband 03161 fiche 03 frame 0016 (death-index E/F/G/H gap frames). Machine-read by Text Titan II on 2 Sep 2026 as a FINDING AID for the Agnes Heinlein H-section sweep (negative N018); no human eye has verified this frame. Transcript: scratch/tk_results/03161_03_0016_deathindex.txt."
+ },
+ {
+  "id": "media/253_03161_fiche03_frame0017_deathindex_machine_finding_aid.jpg",
+  "image": "media/253_03161_fiche03_frame0017_deathindex_machine_finding_aid.jpg",
+  "thumb": null,
+  "caption": "Registerband 03161 fiche 03 frame 0017 (death-index E/F/G/H gap frames). Machine-read by Text Titan II on 2 Sep 2026 as a FINDING AID for the Agnes Heinlein H-section sweep (negative N018); no human eye has verified this frame. Transcript: scratch/tk_results/03161_03_0017_deathindex.txt."
+ },
+ {
+  "id": "media/254_03161_fiche03_frame0018_deathindex_machine_finding_aid.jpg",
+  "image": "media/254_03161_fiche03_frame0018_deathindex_machine_finding_aid.jpg",
+  "thumb": null,
+  "caption": "Registerband 03161 fiche 03 frame 0018 (death-index E/F/G/H gap frames). Machine-read by Text Titan II on 2 Sep 2026 as a FINDING AID for the Agnes Heinlein H-section sweep (negative N018); no human eye has verified this frame. Transcript: scratch/tk_results/03161_03_0018_deathindex.txt."
+ },
+ {
+  "id": "media/255_03161_fiche03_frame0022_deathindex_machine_finding_aid.jpg",
+  "image": "media/255_03161_fiche03_frame0022_deathindex_machine_finding_aid.jpg",
+  "thumb": null,
+  "caption": "Registerband 03161 fiche 03 frame 0022 (death-index E/F/G/H gap frames). Machine-read by Text Titan II on 2 Sep 2026 as a FINDING AID for the Agnes Heinlein H-section sweep (negative N018); no human eye has verified this frame. Transcript: scratch/tk_results/03161_03_0022_deathindex.txt."
+ },
+ {
+  "id": "media/256_Mehling_gravestone_George_J_Saint_Marys_New_Albany_IN.jpg",
+  "image": "media/256_Mehling_gravestone_George_J_Saint_Marys_New_Albany_IN.jpg",
+  "thumb": "mediacat/256_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; The gravestone of GEORGE J. MEHLING in Saint Mary&#8217;s Catholic Cemetery, New Albany, Floyd County, Indiana: &#8220;George J. Mehling, born Jan. 27, 1829, died Nov. 26, 1893.&#8221; The birth date matches the record&#8217;s own dates exactly, and the memorial&#8217;s family links name his wife Margaretha Werb (m. 1855) — identity not in dispute. One voided second-photo read (unverified colour) saw &#8220;NOV 25&#8221;; the controlled read and the memorial both say Nov 26. Full-resolution photograph from Find a Grave memorial 67318689.",
+  "repository": "Find a Grave memorial 67318689, Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana (photograph by GBRooneyiv; memorial by Douser)",
+  "citation": "Find a Grave, memorial 67318689 (George J. Mehling, 27 Jan 1829–26 Nov 1893), Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana; stone photograph read 3 Sep 2026 through the controlled second-reader engine (run f0215-george-mehling-stone).",
+  "transcription": null,
+  "attached_to": [
+   "IF3D825B3D1"
+  ],
+  "verified_against_image": "Controlled engine read f0215 (controls Georgi-word and B-capital passed in the same run)."
+ },
+ {
+  "id": "media/257_Mehling_gravestone_Margaretha_Werb_Saint_Marys_New_Albany_IN.jpg",
+  "image": "media/257_Mehling_gravestone_Margaretha_Werb_Saint_Marys_New_Albany_IN.jpg",
+  "thumb": "mediacat/257_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; The gravestone of Margaretha Mehling in Saint Mary&#8217;s Catholic Cemetery, New Albany: &#8220;MARGARETHA, wife of [C/G]. J. MEHLING, born May 1, 1833, died Jan. 27, 18[?]4&#8221; — the death year&#8217;s tens digit does not resolve on the stone. The birth date 1 May 1833 matches her Humprechtshausen parish baptism (media/184) exactly. The husband&#8217;s initial read C in two reads and G in one; the record and the memorial say George J. Mehling. Full-resolution photograph from Find a Grave memorial 67318752.",
+  "repository": "Find a Grave memorial 67318752, Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana (photograph by GBRooneyiv; memorial by Douser)",
+  "citation": "Find a Grave, memorial 67318752 (Margaretha 'Margaret' Werb Mehling, 1 May 1833–27 Jan 1884), Saint Mary's Catholic Cemetery, New Albany, Floyd County, Indiana; stone photograph read 3 Sep 2026 through the controlled second-reader engine (run f0216-margaretha-mehling-stone).",
+  "transcription": null,
+  "attached_to": [
+   "IF528811EB3"
+  ],
+  "verified_against_image": "Controlled engine read f0216 (controls passed in the same run); three earlier runs voided on control failure and their concordant target text is carried as unverified colour in the reading note."
+ },
+ {
+  "id": "media/258_FindAGrave_memorial_67318689_George_J_Mehling.png",
+  "image": "media/258_FindAGrave_memorial_67318689_George_J_Mehling.png",
+  "thumb": "mediacat/258_t.jpg",
+  "on_server": true,
+  "caption": "CAPTURED 3 Sep &#183; Find a Grave memorial page for George J. Mehling: BIRTH 27 Jan 1829, Bavaria, Germany; DEATH 26 Nov 1893 (aged 64), New Albany, Floyd County, Indiana; BURIAL Saint Mary&#8217;s Catholic Cemetery; family links — spouse Margaretha &#8220;Margaret&#8221; Werb Mehling (1833–1884, m. 1855), child Mary Agnes Mehling Dieckman (1866–1930). Contributor-entered (tertiary), but every date matches the stones and the parish records. Age 64 checks: 27 Jan 1829 to 26 Nov 1893 is 64y10m.",
+  "repository": "Find a Grave (findagrave.com), memorial 67318689, captured in the research browser 3 Sep 2026",
+  "citation": "Find a Grave, memorial 67318689, George J. Mehling; https://www.findagrave.com/memorial/67318689/george-j-mehling (accessed 3 Sep 2026).",
+  "transcription": null,
+  "attached_to": [
+   "IF3D825B3D1"
+  ],
+  "verified_against_image": "Page captured whole; structured fields transcribed in the caption."
+ },
+ {
+  "id": "media/259_FindAGrave_memorial_67318752_Margaretha_Werb_Mehling.png",
+  "image": "media/259_FindAGrave_memorial_67318752_Margaretha_Werb_Mehling.png",
+  "thumb": "mediacat/259_t.jpg",
+  "on_server": true,
+  "caption": "CAPTURED 3 Sep &#183; Find a Grave memorial page for Margaretha &#8220;Margaret&#8221; Werb Mehling: BIRTH 1 May 1833; DEATH 27 Jan 1884 (aged 50); BURIAL Saint Mary&#8217;s Catholic Cemetery, New Albany; family links — mother &#8220;Maria Margaretha Schmitt Werb&#8221;, spouse George J. Mehling (1829–1893, m. 1855), brothers Bernard / Michael / Ferdinand Werb, child Mary Agnes Mehling Dieckman. The mother&#8217;s link reads SCHMITT — a third, tertiary data point on open conflict C019. Age 50 checks: 1 May 1833 to 27 Jan 1884 is 50y8m. Her birth and death years match the parish record and her stone.",
+  "repository": "Find a Grave (findagrave.com), memorial 67318752, captured in the research browser 3 Sep 2026",
+  "citation": "Find a Grave, memorial 67318752, Margaretha Werb Mehling; https://www.findagrave.com/memorial/67318752/margaretha-mehling (accessed 3 Sep 2026).",
+  "transcription": null,
+  "attached_to": [
+   "IF528811EB3"
+  ],
+  "verified_against_image": "Page captured whole; structured fields transcribed in the caption."
+ },
+ {
+  "id": "media/260_Mechenried_deaths_1777_78_folio46_47_08_0026.jpg",
+  "image": "media/260_Mechenried_deaths_1777_78_folio46_47_08_0026.jpg",
+  "thumb": "mediacat/260_t.jpg",
+  "on_server": true,
+  "caption": "EXAMINED 3 Sep (night shift) &#183; Mechenried burial register pp. 46&#8211;47, deaths of 1777&#8211;1778 (Matricula 03160, fiche 08 frame 0026) — searched for the burial of Agnes (Heinlein) Br&#252;nner in the C035 window (Feb 1777&#8211;Jan 1780). ~30 entries; the Agnes/Br&#252;nner candidate zone (lower two-thirds of p.46) would not resolve letter-by-letter in tonight&#8217;s reads. Evidence image for negative N022.",
+  "repository": "Matricula-Online, Pfarrarchiv Mechenried, volume 03160 (Sterbefälle), fiche 08 frame 0026",
+  "citation": "Matricula-Online 03160, fiche 08, frame 0026 (burials pp. 46-47, 1777-1778), fetched and examined 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [],
+  "verified_against_image": "Fetched from Matricula; scanned by engine (run c035-d-08_0026); decisive crop attempts logged."
+ },
+ {
+  "id": "media/261_Mechenried_deaths_1778_79_folio48_49_08_0027.jpg",
+  "image": "media/261_Mechenried_deaths_1778_79_folio48_49_08_0027.jpg",
+  "thumb": "mediacat/261_t.jpg",
+  "on_server": true,
+  "caption": "EXAMINED 3 Sep (night shift) &#183; Mechenried burial register pp. 48&#8211;49, deaths 1778 into 1779 (Matricula 03160, fiche 08 frame 0027) — C035 search. The scan&#8217;s &#8216;probable Br&#252;ner, Jan 1779&#8217; candidate was crop-read and resolved to &#8216;Margaretha uxor Nicolai Ziegler&#8230; 44 annorum &#8212; Klein M&#252;nster&#8217; — NOT Agnes (that crop read voided on controls; recorded as unverified colour in N022). Evidence image for negative N022.",
+  "repository": "Matricula-Online, Pfarrarchiv Mechenried, volume 03160 (Sterbefälle), fiche 08 frame 0027",
+  "citation": "Matricula-Online 03160, fiche 08, frame 0027 (burials pp. 48-49, 1778-1779), fetched and examined 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [],
+  "verified_against_image": "Fetched from Matricula; scan + locate + tight-crop read attempts logged."
+ },
+ {
+  "id": "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
+  "image": "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
+  "thumb": "mediacat/262_t.jpg",
+  "on_server": true,
+  "caption": "THE BRUNTON MASTER KEY — READ 3 Sep (controlled engine read, controls passed) &#183; GILBERT A. BRUNTON&#8217;S OWN DEATH CERTIFICATE: died 12 September 1921 at 1 P.M., Harrison Township, Delaware County, Indiana, of pulmonary tuberculosis (2 yrs); born 10 June 1868 in Indiana; age 53y 3m 2d (arithmetically exact); farmer; wife Louisa Brunton [see conflict C047]; &#8220;father NOAH BRUNTON (b. Ind.) &#183; mother LOUISA BENTLY (b. Ohio)&#8221;; informant Ray Brunton of Yorktown, Ind. (his son); buried 14 September 1921, Jones Cemetery, by undertaker C. C. Davis of Alexandria. The parents&#8217; names fill chart slots 52/53 and unlock the 62-slot block beneath Gilbert.",
+  "repository": "Indiana State Board of Health, Death Certificates, 1900-2017, microfilm; Indiana Archives and Records Administration, via Ancestry collection 60716 (Indiana, U.S., Death Certificates, 1899-2017), roll 44494_350183, image 01525",
+  "citation": "Indiana death certificate, Gilbert A. Brunton, 12 Sept 1921, Harrison Twp., Delaware Co.; Ancestry collection 60716 record 5000339, image 44494_350183-01525; captured at full resolution (tile-stitched) and read through the controlled engine, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I37EA66D626",
+   "I23478682B5",
+   "I6EE7E3B5E3"
+  ],
+  "verified_against_image": "Controlled engine read c050a (controls passed) + Ancestry index row 5000339 (dates/place/relatives Noah, Louisa, Levia)."
+ },
+ {
+  "id": "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
+  "image": "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
+  "thumb": "mediacat/263_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; EVALINE LOUISE KNOTTS&#8217; OWN DEATH CERTIFICATE (Indiana State No. 89-004158): died 25 February 1989, born 21 September 1907 Delaware County, Indiana; widowed, housewife, resident of Gaston, Indiana (RR1); &#8220;father GILBERT BRUNTON, mother LARMA[?] HUTSON&#8221;; informant Duane Knotts (son) of RR1 Alexandria; buried 28 February 1989, Gardens of Memory, Muncie. A primary document for the Gilbert &#215; Larma &#8594; Evaline parentage (E0091) and for her death (E0093). Birth 21 Sep 1907 fits the 1910 census age of 2 (April 1910) exactly.",
+  "repository": "Indiana State Board of Health, via Ancestry collection 60716, roll 44494_351835, image 01682",
+  "citation": "Indiana death certificate, Evaline Louise Knotts, 25 Feb 1989, Delaware Co.; Ancestry collection 60716 record 602840350, image 44494_351835-01682; canvas-extracted and read through the controlled engine, 3 Sep 2026.",
+  "transcription": "State No. 89-004158 | Evaline Louise KNOTTS, F | d. Feb 25 1989 | b. Sep 21 1907 Delaware Co. IN | widowed housewife, res. Gaston IN RR1 | father Gilbert Brunton | mother Larma[?] Hutson | informant Duane Knotts (son) RR1 Alexandria IN 46001 | burial Feb 28 1989 Gardens of Memory, Muncie IN | Richman Funeral Homes, Gaston IN | cause: respiratory failure due to chronic obstructive lung disease[?] | certifier Thomas Gibson, Muncie IN.",
+  "attached_to": [
+   "I0C6E658D1A",
+   "I37EA66D626",
+   "I6FD602F351"
+  ],
+  "verified_against_image": "Controlled engine read c050 (controls passed)."
+ },
+ {
+  "id": "media/264_Hunter_William_Lawson_1936_Indiana_birth_certificate_46323.jpg",
+  "image": "media/264_Hunter_William_Lawson_1936_Indiana_birth_certificate_46323.jpg",
+  "thumb": "mediacat/264_t.jpg",
+  "on_server": true,
+  "caption": "C025 SETTLED BY THE CERTIFICATE ITSELF — READ 3 Sep (controlled engine read, controls passed) &#183; WILLIAM LAWSON HUNTER&#8217;S OWN INDIANA BIRTH CERTIFICATE, no. 46323 (Local 510): born November 9, 1936 at 902 W. Madison St., Kokomo, Howard County; father ELDOR K. HUNTER[?Eldo], 36, white, born Howard Co., potter (10 years in the trade); mother HAZEL B. BROUSE, 36[?], white, born Tipton County, housewife; 9 children born, 9 living; attending physician L. M. [surname unresolved], Kokomo. Note the mother&#8217;s surname AS WRITTEN: BROUSE — see conflict C025.",
+  "repository": "Indiana State Board of Health via Ancestry collection 60871 (Indiana, U.S., Birth Certificates, 1907-1944), image 40474_357235-01352",
+  "citation": "Indiana birth certificate no. 46323 (Local 510), William Lawson Hunter, 9 Nov 1936, Kokomo, Howard Co.; Ancestry collection 60871 record 4521319, image 40474_357235-01352; captured full-resolution (tile-stitched) and read through the controlled engine, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "IE87B468678",
+   "IF9EAC749E3",
+   "I74E4007EF3"
+  ],
+  "verified_against_image": "Controlled engine read c025-wlh-1936-birth-cert (controls passed) + Ancestry index row 4521319 (9 Nov 1936 Kokomo, Howard; parents Eldo K., Hazel B.)."
+ },
+ {
+  "id": "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg",
+  "image": "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg",
+  "thumb": "mediacat/265_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; MAY PHILOMENA MEHLING&#8217;S OWN DEATH CERTIFICATE (Local No. 951 / State No. 74-041227): died 9 November 1974, Saint John&#8217;s Hospital, Alexandria, Madison County, Indiana; resident of 705 W. Madison St., Alexandria; housewife; born 1897 in Madison County; FATHER HARRY STEPHENS, MOTHER REBECCA BIRKINBINE; informant her son William Mehling (RR 9, Alexandria); buried 11 November 1974, Saint Joseph&#8217;s Cemetery, Elwood. This closes the image_pending debt on the index entry.",
+  "repository": "Indiana State Board of Health via Ancestry collection 60716, image 45232_354254-01240",
+  "citation": "Indiana death certificate, May Philomena Mehling, 9 Nov 1974, Alexandria, Madison Co.; Ancestry collection 60716 record 600414002, image 45232_354254-01240; captured full-resolution via the tile-descriptor route and read through the controlled engine, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I0C6E658D1A",
+   "I87BC081AB4",
+   "IAD8B26FB12"
+  ],
+  "verified_against_image": "Controlled engine read c050b (controls passed) + Ancestry index (record 600414002)."
+ },
+ {
+  "id": "media/266_Stephens_Harry_N_1983_Indiana_death_certificate.jpg",
+  "image": "media/266_Stephens_Harry_N_1983_Indiana_death_certificate.jpg",
+  "thumb": "mediacat/266_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; HARRY N. STEPHENS&#8217; OWN DEATH CERTIFICATE: died 5 July 1983, Greene County General Hospital, Linton, Indiana, aged 83; born 10 Aug 1899 Indiana; married to Ivey Opal (Briggs) Stephens; resident of 27 W. North St., Bloomfield; retired Maytag sales &#38; service; FATHER HARRY STEPHENS, MOTHER REBECCA ANN BURKENBINE; informant his wife; buried 9 July 1983, Prairie Chapel Cemetery, Bloomfield. Confirms the son of OUR Harry Stephens and Rebecca Birkenbine — and her surname spelled BURKENBINE.",
+  "repository": "Indiana State Board of Health via Ancestry collection 60716, image 44494_350736-02262",
+  "citation": "Indiana death certificate, Harry N. Stephens, 5 Jul 1983, Linton, Greene Co.; Ancestry collection 60716 record 603574019, image 44494_350736-02262; captured full-resolution and read through the controlled engine, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "P0173",
+   "I87BC081AB4",
+   "IAD8B26FB12"
+  ],
+  "verified_against_image": "Controlled engine read c050c (controls passed; one earlier run voided on controls, concordant) + Ancestry index (record 603574019)."
+ },
+ {
+  "id": "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg",
+  "image": "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg",
+  "thumb": "mediacat/267_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; SAMUEL WALKER&#8217;S OWN KENTUCKY DEATH CERTIFICATE: died 15 August 1944, Jessamine County, Kentucky, aged 76, farmer, born Jessamine County; FATHER WILLIAM WALKER (born Kentucky), MOTHER POLLY MURPHY (born Kentucky); informant Lewis Walker of Nicholasville (relationship unstated on the certificate); File No. 1862[0/9] (engine read 18620, FS index 18629 — one digit unresolved). A BROTHER of Martha Ellen Walker (ahn 17), and the state&#8217;s own paper naming the William Walker x Polly Murphy union.",
+  "repository": "Kentucky Department for Libraries and Archives via Ancestry collection 1222 (Kentucky, U.S., Death Records, 1852-1965), image KYVR_7020657-2144; FS index ark 1:1:N9HD-BYG (Kentucky, Deaths, 1911-1967)",
+  "citation": "Kentucky death certificate, Samuel Walker, 15 Aug 1944, Jessamine Co., Ky.; Ancestry collection 1222 record 1181329, image KYVR_7020657-2144; FS ark:/61903/1:1:N9HD-BYG; captured full-resolution (tile-stitched) and read through the controlled engine, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "P0174",
+   "IC417633DF0",
+   "I0515A2BB4A"
+  ],
+  "verified_against_image": "Controlled engine read walker-samuel-1944-cert-top (controls passed) + FS and Ancestry indexes (record 1181329: d. 15 Aug 1944 Jessamine; father William; mother Polly Murphy; spouse Betty Short)."
+ },
+ {
+  "id": "fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index",
+  "image_pending": true,
+  "caption": "INDEX, IMAGE PENDING (DEBT) &#183; THE 1855 MARRIAGE OF WILLIAM W. WALKER AND MARY MURPHY, read in full from the FamilySearch record page 3 Sep 2026: Wm Walker, 24 (b. ~1831), groom, x Mary Murphy, 22 (b. ~1833), bride, married 28 June 1855, Jessamine County, Kentucky. Second index (Kentucky, Marriages, 1785-1979): same date, birth 1831. The IMAGE (bond/certificate, FS film 3:1:3QSQ-G9XF-JYWZ; also Ancestry collection 61372 browse) is the debt. The marriage age 22 is the earliest PRIMARY age on record for Mary/Polly Murphy and feeds C030.",
+  "repository": "FamilySearch, Kentucky, County Marriages, 1786-1965 (collection 1804888), ark 1:1:Q284-LY8Z",
+  "citation": "Kentucky County Marriages: Wm Walker x Mary Murphy, 28 Jun 1855, Jessamine Co.; FamilySearch ark:/61903/1:1:Q284-LY8Z (read in-session 3 Sep 2026); corroborating index Kentucky, Marriages, 1785-1979 (same event).",
+  "transcription": null,
+  "attached_to": [
+   "IC417633DF0",
+   "I0515A2BB4A"
+  ],
+  "verified_against_image": null,
+  "capture_attempted": "3 Sep 2026: (1) FS image viewer Download button clicked twice on ark 3:1:3QSQ-G9XF-JYWZ (Jessamine Co. registers) — no file produced in either the profile Downloads dir or the Windows Downloads dir within 60s (button appears to require a dialog flow this driver cannot complete). (2) Canvas copy — blocked by cross-origin taint, the standing finding (RESUME rule 13). (3) OPEN ROUTE, not yet tried: Ancestry collection 61372 (Kentucky County Marriage Records 1783-1965) browse, Jessamine 1854-1859 waypoint — the tile-descriptor capture works there once the waypoint is located; ALSO FS film 3:1:3QSQ-G9XF-JYWZ image view at zoom for an on-screen read."
+ },
+ {
+  "id": "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg",
+  "image": "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg",
+  "thumb": "mediacat/268_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed; one earlier sonnet run VOID on controls, concordant) &#183; SAMUEL WALKER&#8217;S OBITUARY, Lexington Herald 16 Aug 1944: died at his home on the Paint Lick road, 2:30 p.m., after a long illness; survived by wife Mrs. Bettie Short Walker; daughters Mrs. Meda Kever of KOKOMO IND., Mrs. Anna Hager of Fayette county, Mrs. Andrew Taylor, Mrs. Clifton House, Mrs. Carl Ward; sons Walter, Louis, Morris, Alexandria Walker; TWO SISTERS Mrs. Josephine Waits and Mrs. Anna Eades of KOKOMO; funeral at the grave in the REYNOLDS CEMETERY AT POLLARD, Rev. W. J. Arvin of the Nicholasville Christian church officiating.",
+  "repository": "Newspapers.com (Publisher Extra trial) via Ancestry collection 61843 (U.S., Newspapers.com Obituary Index)",
+  "citation": "Obituary, Samuel Walker, The Lexington Herald (Lexington, Ky.), 16 Aug 1944, p.7; Newspapers.com image 681666764; captured (viewer zoom) and controlled-read, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "P0174",
+   "IC417633DF0",
+   "I0515A2BB4A",
+   "P0175",
+   "P0176"
+  ],
+  "verified_against_image": "Controlled engine read walker-samuel-1944-obit (opus, controls passed) + Ancestry obit-index record 900544480 (same dates/places/names)."
+ },
+ {
+  "id": "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg",
+  "image": "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg",
+  "thumb": "mediacat/269_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, TWO passing votes = TIER B) &#183; MARTHA [ELLEN/printed &#8216;Allen&#8217;] WALKER HUNTER&#8217;S OBITUARY, Noblesville Ledger 19 Oct 1917, under the headline MRS. L. L. HUNTER FOUND DEAD IN BED &#183; MOTHER OF TEN CHILDREN: found dead in bed Thursday morning about 4 o&#8217;clock at her home northwest of Boxleytown, death supposed from heart trouble (dropsical condition, leakage of the heart); fifty-seven years old (exact against birth 16 Aug 1860); born JESSAMINE COUNTY, KY; FATHER WILLIAM [WALKER], MOTHER POLLY WALKER; married L. L. Hunter in 1881 in Kentucky and moved to the Boxley area about 24 years earlier [&#8776;1893]. Children&#8217;s names and the funeral paragraph were beyond the readable crop &#8212; the headline, cause, age, parentage and marriage lines are the load-bearing content.",
+  "repository": "Newspapers.com (Publisher Extra trial) via Ancestry collection 61843 (U.S., Newspapers.com Obituary Index)",
+  "citation": "Obituary, Mrs. L. L. (Martha) Hunter, The Noblesville Ledger (Noblesville, Ind.), 19 Oct 1917, p.1; Newspapers.com image 353623701; captured (viewer zoom) and controlled-read twice, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I2AA7435DC2",
+   "IC417633DF0",
+   "I0515A2BB4A"
+  ],
+  "verified_against_image": "Controlled engine read hunter-martha-1917-obit (opus, 2 passing votes, tier B) + Ancestry obit-index record 563914286 (father William Walker; children Bessie Rayle, Ada, Elsie, Inez, Eldo...)."
+ },
+ {
+  "id": "media/270_Knotts_Evaline_obit_StarPress_27Feb1989.jpg",
+  "image": "media/270_Knotts_Evaline_obit_StarPress_27Feb1989.jpg",
+  "thumb": "mediacat/270_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; EVALINE LOUISE BRUNTON KNOTTS&#8217; OBITUARY, The Star Press (Muncie) 27 Feb 1989: husband HENRY J. KNOTTS (ahn 12 — the record&#8217;s man, no conflict: Cecil Duane is their SON); son Duane Knotts of Alexandria; daughter Mrs. Wayne (Maxine) Morton of New Castle; brother Perry Brunton of Bradenton FL; seven great-grandchildren; services Richman Funeral Home; burial GARDENS OF MEMORY, GASTON; died age 81.",
+  "repository": "Newspapers.com (Publisher Extra trial) via Ancestry collection 61843 (U.S., Newspapers.com Obituary Index)",
+  "citation": "Obituary, Evalene L. Knotts, The Star Press (Muncie, Ind.), 27 Feb 1989, p.6; Newspapers.com image 253213170; captured (viewer zoom) and controlled-read, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I0C6E658D1A",
+   "IEC288AE724"
+  ],
+  "verified_against_image": "Controlled engine read knotts-evaline-1989-obit (controls passed) + Ancestry obit-index record 586954129 (age 81, Gaston, Muncie)."
+ },
+ {
+  "id": "media/271_Brunton_Gilbert_obit_StarPress_14Sep1921.jpg",
+  "image": "media/271_Brunton_Gilbert_obit_StarPress_14Sep1921.jpg",
+  "thumb": "mediacat/271_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; GILBERT A. BRUNTON&#8217;S OBITUARY, The Star Press (Muncie) 14 Sep 1921: farmer, age 51[?] (certificate arithmetic says 53; index said 61 — digit honestly unresolved); widow LARMA; children incl. Lulu, Evaleen, Perry, Kay; brother JAMES BRUNTON; burial Pleasant [Hill? — left margin cropped; the certificate read Jones Cemetery]. A second independent record beside the 1921 death certificate (media/262).",
+  "repository": "Newspapers.com (Publisher Extra trial) via Ancestry collection 61843 (U.S., Newspapers.com Obituary Index)",
+  "citation": "Obituary, Gilbert A. Brunton, The Star Press (Muncie, Ind.), 14 Sep 1921; Newspapers.com image 251534828; captured (viewer zoom) and controlled-read, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I37EA66D626"
+  ],
+  "verified_against_image": "Controlled engine read brunton-gilbert-1921-obit (controls passed) + Ancestry obit-index record 571045780 (spouse Larma; children Lulu, Evaleen, Kay, Perry; sibling James)."
+ },
+ {
+  "id": "media/272_Mehling_May_obit_AndersonHerald_10Nov1974.jpg",
+  "image": "media/272_Mehling_May_obit_AndersonHerald_10Nov1974.jpg",
+  "thumb": "mediacat/272_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; MAY PHILOMENA MEHLING&#8217;S OBITUARY, The Anderson Herald 10 Nov 1974: age 77 (arithmetically exact against 30 May 1897); died Alexandria; sons George Jr. (Anderson), Maurice and William (Alexandria — William was the certificate&#8217;s informant); daughters Patricia Hinton, Margaret Ireland (Anderson), Mary Lou [?], Charlene [?], Kathleen Quarles (Fostoria OH); BROTHERS FRANK STEPHENS (Concord, Calif.) and HARRY STEPHENS (Alexandria); services Bright Funeral Home, Rev. Edw. McClure; burial Friends Cemetery. Husband and parents lines were above the readable crop.",
+  "repository": "Newspapers.com (Publisher Extra trial) via Ancestry collection 61843 (U.S., Newspapers.com Obituary Index)",
+  "citation": "Obituary, May P. Mehling, The Anderson Herald (Anderson, Ind.), 10 Nov 1974, p.2; Newspapers.com image (Anderson Herald); captured (viewer zoom) and controlled-read, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I0C6E658D1A",
+   "P0177"
+  ],
+  "verified_against_image": "Controlled engine read mehling-may-1974-obit (controls passed) + Ancestry obit-index record 2044011764."
+ },
+ {
+  "id": "media/273_Stephens_Harry_N_obit_HeraldTimes_7Jul1983.jpg",
+  "image": "media/273_Stephens_Harry_N_obit_HeraldTimes_7Jul1983.jpg",
+  "thumb": "mediacat/273_t.jpg",
+  "on_server": true,
+  "caption": "READ 3 Sep (controlled engine read, controls passed) &#183; HARRY N. STEPHENS&#8217;S OBITUARY, The Herald-Times (Bloomington) 7 Jul 1983: wife Ivey Opal (Briggs); son Bill Stephens of Muncie; a daughter of Indianapolis; BROTHER FRANK [STEPHENS] of [C]oncord[?] Calif. (matches May&#8217;s obit — cross-corroborated); HALF-brothers Bill and Harry &#8216;Bud&#8217; Stephens, half-sisters Nettie Luckett of New Albany and [?]antine of California (the elder Harry&#8217;s second family — a new structural lead); six grandchildren; Jenkins Funeral Home. Age/birth/death place/burial were off-crop (his certificate, media/266, carries them).",
+  "repository": "Newspapers.com (Publisher Extra trial) via Ancestry collection 61843 (U.S., Newspapers.com Obituary Index)",
+  "citation": "Obituary, Harry N. Stephens, The Herald-Times (Bloomington, Ind.), 7 Jul 1983, p.2; Newspapers.com image (Herald-Times); captured (viewer zoom) and controlled-read, 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "P0173",
+   "P0177"
+  ],
+  "verified_against_image": "Controlled engine read stephens-harryN-1983-obit (controls passed) + Ancestry obit-index record 583321829 (b. 10 Aug 1899; Harry, Ivey Opal, Bill)."
+ },
+ {
+  "id": "media/274_negative_Walker_William_obit_index_search_1908.jpg",
+  "image": "media/274_negative_Walker_William_obit_index_search_1908.jpg",
+  "thumb": "mediacat/274_t.jpg",
+  "on_server": true,
+  "caption": "NEGATIVE-SEARCH EVIDENCE (N024) — the Newspapers.com obituary index searched for William + Walker + death 1908, 3 Sep 2026: the rows returned (Martinsburg W.Va.; Lansdale Pa. — a William L. Walker b.~1832 d. 26 Nov 1908, a different man published in Pennsylvania; Birmingham Ala.) carry no Jessamine County, Kentucky entry. What the absence is worth: no indexed obit for OUR William W. Walker; the index is not the whole newspaper record of 1908 Kentucky.",
+  "repository": "Ancestry collection 61843 (U.S., Newspapers.com Obituary Index), search results page",
+  "citation": "Search results screenshot, william+walker+death 1908, Ancestry 61843, captured in-session 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "IC417633DF0"
+  ],
+  "verified_against_image": null
+ },
+ {
+  "id": "media/275_negative_Walker_Mary_obit_index_search_1928.jpg",
+  "image": "media/275_negative_Walker_Mary_obit_index_search_1928.jpg",
+  "thumb": "mediacat/275_t.jpg",
+  "on_server": true,
+  "caption": "NEGATIVE-SEARCH EVIDENCE (N025) — the Newspapers.com obituary index searched for Mary + Walker + death 1928, 3 Sep 2026: rows returned (Covington Ky. with relative Melisea; Bismarck N.D.; and others shown) — no Jessamine County, Kentucky match for our Mary Polly (Murphy) Walker.",
+  "repository": "Ancestry collection 61843 (U.S., Newspapers.com Obituary Index), search results page",
+  "citation": "Search results screenshot, mary+walker+death 1928, Ancestry 61843, captured in-session 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I0515A2BB4A"
+  ],
+  "verified_against_image": null
+ },
+ {
+  "id": "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg",
+  "image": "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg",
+  "thumb": "mediacat/276_t.jpg",
+  "on_server": true,
+  "caption": "THE 1840 CENSUS PAGE ITSELF (full-resolution tile-stitched capture) &#183; Jessamine County, Kentucky, stamped p.237, roll M704-116: THOMAS HUNTER&#8217;S HOUSEHOLD — free white males 2 under 5, 1 aged 5-9, 1 aged 10-14, 2 aged 15-19, 1 aged 40-49 (THOMAS: born 1791-1800); free white females 1 aged 5-9, 1 aged 10-14, 1 aged 40-49 (his wife); 4 persons in agriculture; 1 white person over 20 who cannot read and write; total 10 persons, no slaves. ROW 23 of the same page, read decisively: THOMAS RENFRO — the Rentfroe kin living in the same neighborhood.",
+  "repository": "NARA M704 roll 116, p.237 via Ancestry collection 8057 (1840 U.S. Federal Census), image 4410654_00479; FS index ark 1:1:XHY9-7LT (FHL film 0007828)",
+  "citation": "1840 U.S. Census, Jessamine Co., Ky., p.237 (stamped), roll M704-116: Thomas Hunter household; Ancestry record 1272659-family row 1272652, image captured full-resolution; FS ark:/61903/1:1:XHY9-7LT; 3 Sep 2026.",
+  "transcription": null,
+  "attached_to": [
+   "I4670F9FD45"
+  ],
+  "verified_against_image": "Two controlled engine reads of the page (name column scan; row-23 decisive) — the ROW-LEVEL digits were honestly UNRESOLVED at capture zoom; the bracket transcription rests on the two independently agreeing indexes (Ancestry 1272652 and FS XHY9-7LT). The page image is in the record for a future higher-zoom row read."
  }
 ]

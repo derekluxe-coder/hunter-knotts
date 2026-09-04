@@ -1,0 +1,82 @@
+The tool constraints are preventing me from producing higher-zoom crops, so I'll work from careful reading of the images as delivered.
+
+---
+
+**CONTROLS (German Kurrent, low resolution):**
+
+**c1:** A single word in cursive Kurrent. I see a capital letter with a doubled-loop shape (Kurrent capital **B**), followed by a small round letter (**o**?), a taller letter with a descender that could be **g/y** or a **d**, and a final flourish that reads as **s** or **ß**. Best-guess candidates: **"Bods"**, **"Bogs"**, **"Boys"**, or **"Bock"**. Cannot resolve confidently. Reading: **B[?]** — likely starts with capital B, remainder unresolved.
+
+**c2:** Two partial lines. The **lower** line clearly starts with a Kurrent capital **G** with a large loop, followed by what reads as **"eorg"** and a small terminal (**i** or **e**), then a following capital letter (K/H?). Best-guess: **"Georgi"** or **"Georg"**. The **upper** line is a top-cropped fragment ending in what appears to be **"…enn…"** or **"…ern…"** — unresolvable as a whole word. Reading: **Georgi[?]** / **Georg[?]**.
+
+Neither control resolves cleanly at this resolution; both are low confidence.
+
+---
+
+**TARGET t1.jpg — critical mismatch flag:**
+
+The prompt says t1 is *"an Indiana death certificate from September 1921 … Gilbert Brunton, born 10 Jun 1868, died 12 Sep 1921."* **It is not.** t1.jpg is a **typewritten Indiana Certificate of Death from 1989** for a **female decedent named KNOTTS**. Gilbert Brunton and (Larma) Hutson appear on it — as her **parents**, not as the decedent. Per your standing rule, I read what is on the paper, not what the prompt expects.
+
+Field-by-field transcription of the filled boxes (typed except where noted):
+
+| # | Field | Reading |
+|---|---|---|
+| Local No. | | **81-225** [?] (could be **89-225**) |
+| State No. | | **89-004158** |
+| 1. Decedent's Name (First / Middle / Last) | | **Evaleen** / **Louise** / **KNOTTS** |
+| 2. Sex | | **Female** |
+| 3. Date of Death (Mo/Day/Yr) | | **February 25, 1989** |
+| 4. Social Security No. | | [blank / not filled] |
+| 5. Age (last birthday) | | **81** |
+| 6. Date of Birth | | **September 21, 1907** |
+| 7. Birthplace (City & State or Foreign Country) | | **Delaware County, Indiana** |
+| 8. Ever in U.S. Armed Forces | | **no** |
+| 9a. Place of Death — Type | | **HOSPITAL** (Inpatient checked) |
+| 9b. Facility Name | | **Ball Memorial Hospital** |
+| 9c. City/Town/Location | | **Muncie** |
+| 9d. County | | **Delaware** |
+| 10. Marital Status | | **Widowed** |
+| 11. Surviving Spouse | | [blank] |
+| 12. Usual Occupation | | **housewife** |
+| 13. Kind of Business/Industry | | **---** (dashes) |
+| 14a. Residence State | | **Indiana** |
+| 14b. County | | **Delaware** |
+| 14c. City/Town/Location | | **Gaston** |
+| 14d. Street & No. | | **RR 1** |
+| 14e. Inside City Limits | | **no** |
+| 14f. Zip | | **47342** |
+| 15. Hispanic Origin | | **no** |
+| 16. Race | | **white** |
+| 17. Decedent's Education (years) | | **12** |
+| 18. Father's Name (First Middle Last) | | **Gilbert Brunton** |
+| 19. Mother's Name (First Middle Maiden Last) | | **Larma Hutson** (first name could be **Larima** / **Lorma** — 5-letter first name ending -ma; **Hutson** is clear) [?] |
+| 20a. Informant's Name | | **Duane Knotts** |
+| 20b. Mailing Address | | **RR 1, Alexandria, Indiana 46001** |
+| 20c. Relationship | | **son** |
+| 21a. Method of Disposition | | **Burial** (checked) |
+| 21b. Date and Place | | **February 28, 1989 — Gardens of Memory, Muncie, Indiana** |
+| 21c. Funeral Director Signature | | [handwritten signature — not printed] |
+| 21d. License Number | | **FD01013418** |
+| 21e. Facility Name & Address | | **Richman Funeral Homes Inc  FHB3002576 / Box #279 / Gaston, Indiana 47342** |
+| Time of Death | | **9:15 P.M.** |
+| Date pronounced dead | | **February 25, 1989** |
+| Referred to medical examiner | | **no** |
+| Cause of Death Part I (a) | | **Respiratory Failure** (handwritten) |
+| Part I (b) due to | | **Chronic Obstructive Lung Disease** [?] (handwritten, second word uncertain — could be *Obstructive*) |
+| Part I (c) | | [blank] |
+| Part II | | [blank / not applicable] |
+| Autopsy performed | | **no** |
+| Autopsy findings available | | **N/A** |
+| Certifier License No. | | **0102-7034** |
+| Certifier date signed | | **2-28-89** |
+| Certifier Name & Address | | **Thomas Gibson**, [street illegible in scan] **Muncie, Indiana 47303** |
+| Health Officer signature | | [handwritten signature] |
+| Date filed | | **MAR 1  89** (stamped) |
+| Coroner/Medical Examiner section | | [not filled] |
+
+Unresolvable strokes marked **[?]** above: Local No. digit (**8**1 vs **8**9), mother's given name spelling (**Larma / Larima / Lorma**), the second cause-of-death phrase (**Obstructive Lung Disease** vs a similar-length medical phrase), and the certifier's street address.
+
+Note on the index hint: the prompt cites *"Gilbert Brunton, b. 10 Jun 1868, d. 12 Sep 1921, Delaware County; relatives Noah, Louisa."* None of those names/dates appear on this certificate. What appears is a **1989 certificate for Evaleen Louise Knotts (née Brunton)**, i.e., a plausible daughter of Gilbert Brunton — but the certificate itself is not the 1921 one described.
+
+FINAL CONTROLS: c1=B[?ods/ock] c2=Georg[?]/Georgi[?] | TARGET: Indiana Certificate of Death, State No. 89-004158 — Evaleen Louise KNOTTS, F, d. Feb 25 1989, b. Sep 21 1907 Delaware Co. IN; widowed; housewife; res. Gaston IN (RR1); father Gilbert Brunton, mother Larma[?] Hutson; informant Duane Knotts (son), RR1 Alexandria IN 46001; burial Feb 28 1989, Gardens of Memory, Muncie IN; Richman Funeral Homes, Gaston IN; cause Respiratory Failure due to Chronic Obstructive Lung Disease[?]; certifier Thomas Gibson, Muncie IN. (NOTE: prompt described a 1921 Gilbert Brunton certificate; artifact is a 1989 certificate for his likely daughter.) | CONFIDENCE: high on the typed decedent fields; low on controls; low on the prompt→artifact match
+
+--stderr--

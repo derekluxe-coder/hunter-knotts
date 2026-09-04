@@ -1,0 +1,81 @@
+I've read all seven crops multiple times. Writing up what resolves and what doesn't.
+
+**Tooling note first:** I could not magnify beyond what the image reader delivered — writing a Pillow helper into the directory and running `python` were both denied by the permission layer. So every "unresolvable" below means *unresolvable at the delivered resolution*, not *unresolvable in principle*. If you grant write/exec in `runAB`, I can tile-and-upscale the minim runs and likely convert some of these.
+
+---
+
+## GROUP 1 — Controls (1703 register, one scribe)
+
+**cg.jpg — `Georgi`**
+Capital G: entry rising from lower left, arc curling over the top, then a tail that drops below the baseline and loops left before joining the body. Then `e` `o` `r` `g` (clear descender loop) `i` with dot. Latin genitive of *Georgius*. Two dot-like marks sit at the terminal, so `Georgii` / `Georgij` is possible — the final i/j and any doubling doesn't cleanly resolve. The partial capital at the right edge is the next word, not part of this one.
+
+**ch.jpg — `Hellingen`**
+Skipping the small detached cluster at far left (`Se`/`ex`/`zu`-shaped, likely the preceding word). Main word: two-limbed capital with a loop dipping below the baseline at lower left → `H`; then `e`; then two tall ascender loops `ll`; then `i` with a clear dot above; then `n`; then `g` with descender loop; then `en` with a terminal flourish.
+⚠️ Honest alternative: if that initial cluster is a long-s + t ligature rather than an H, this reads `Stellingen` — the tall-stroke count fits either parse. The H reading is what I'd bet on, not what I can prove.
+
+**cb.jpg — partially resolved**
+Capital: tall entry hook at upper left, large closed round bowl on the baseline, over-arch to the right. That is a Kurrent **B** — confident.
+After it: a small bowl (`a`, probably), then a letter carrying a deep descender loop curving left (`g`, `y`, or `p` — **will not resolve**), then a stroke I can't isolate, then a tall ascender loop, then a terminal descending stroke.
+That last tall-loop + descender-loop pair is genuinely ambiguous between `ß` (long-s + z), `-ch`, and a bare `h`. Skeleton: **`B a [?] [?] [l/t] [ß/ch]`**. I'm not going to force a surname onto it.
+
+---
+
+## GROUP 2 — Targets (18th-c. death index, different hand)
+
+### TARGET 1
+
+**(a) The capital in t1c.jpg**
+A short horizontal entry stroke comes in from the left at mid-height and hooks up. It rises right into a **closed oval bowl**, tilted on a NE–SW axis, the stroke crossing itself at the bowl's lower left. From the bowl's top right the stroke drives steeply down and to the *left*, well below the baseline, forming a **long narrow blade-shaped descender loop** with near-parallel sides, closing back up at around bowl-left. No crossbar, no second limb, no spine. It does **not** connect to the following letter — it stands free, as index capitals usually do.
+
+The crop also catches the same letter on the line above and the line below, both with the same bowl-plus-descender-loop skeleton — confirming a block of same-initial entries, i.e. an alphabetical index.
+
+**Letter: `G`.**
+**Control resemblance: `cg`.** The G in *Georgi* has the same two-part skeleton — body loop plus a sub-baseline descender loop swinging left. It does not resemble `cb`: that B has a closed bowl sitting *on* the baseline with an over-arch and no descender at all. It does not resemble `ch`: that H is built from limbs and a spine, not a bowl.
+Caveat worth stating: on pure form, a loop-and-descender Kurrent capital **H** isn't fully excluded. The control comparison is what tips it to G.
+
+**(b) t1w.jpg, letter by letter**
+- `G` — resolves
+- next 1–2 letters — a small rounded letter, with a **small curved hook/breve sitting above the line** just after the capital. That mark is either a u-breve (making this `u`) or an i-dot belonging further right. **Does not resolve.**
+- a run of roughly **5–7 undifferentiated minims** — **does not resolve.** No way to separate n/u/m/i/r here; this is exactly where a familiar surname would get forced on, and I'm declining.
+- a possible `e` before the ascenders — **marginal, does not resolve**
+- two **tall looped ascenders** — resolve as strokes; the second curls back leftward over itself, which reads as `d` as readily as a second `l`. So `ll`, `ld`, or `ell`/`eld` — **the identity does not resolve**
+- a large trailing curve sweeping right then hooking back — reads as a **cell-filling paraph**, not necessarily a letter
+
+Word length ~9–11 letters. **Reading: unresolvable.**
+
+### TARGET 2
+
+**(a) The capital in t2c.jpg**
+Same construction, different proportions. Entry hook at mid-left, then a **markedly flattened, horizontally elongated loop** sweeping up to the right, closing, with a distinct **knot/blob of ink at the top-right apex** where the pen reversed. From that apex the stroke descends steeply down-left into the same **long narrow descender loop** below the baseline. Again no spine, no crossbar, free-standing.
+
+**Letter: `G`** — same letter as Target 1, written with a wider, flatter bowl and a heavier apex knot. The variation is within one hand's normal range, and the neighbouring lines in both crops show the same spread.
+**Control resemblance: `cg`,** for the same reason as Target 1 — bowl plus sub-baseline descender loop. The flattening of the bowl is a hand difference, not a letter difference; this scribe is not the 1703 scribe.
+
+**(b) t2w.jpg, letter by letter**
+- `G` — resolves
+- a letter rising to a point with a **short tail dipping below the baseline** — `p`, `y`, or long-s. **Does not resolve.**
+- a rounded letter, `e` or `o` — **does not resolve**
+- a **small curved hook above the line** (same diacritic problem as Target 1) — **does not resolve**
+- a run of roughly **6–8 minims** — **does not resolve**
+- a dipping stroke that could be `r` or `v` — **does not resolve**
+- a possible `e`
+- a **tall looped ascender** — resolves as a stroke
+- a second **tall ascender whose loop curls back left over the letter** — the classic Kurrent `d` gesture, but `l` is not excluded. **Does not resolve.**
+- large terminal flourish — paraph
+
+Two artefacts to discount: a **diagonal line** crossing the cell lower-left to upper-right (rule line or bleed-through from the verso), and a **short dash below the baseline** mid-word which is ink from the line beneath, not a diacritic.
+
+**Reading: unresolvable.**
+
+**Cross-target observation:** t1w and t2w share a near-identical silhouette — G, a diacritic-marked letter early, a long minim run, then two tall ascenders and a paraph. Same approximate length. They may well be the same surname on consecutive entries, but "the two blurs match each other" is not a reading, and I won't upgrade it into one.
+
+---
+
+FINAL CONTROLS: cb=`B a [?] [?] [l/t] [ß/ch]` (partial — B confident, medials unresolvable) cg=`Georgi` ch=`Hellingen` | TARGET 1: initial=`G` word=unresolvable | TARGET 2: initial=`G` word=unresolvable | CONFIDENCE: cb — **low** (capital B high; word skeleton only, medials will not resolve); cg — **high**; ch — **medium** (letters clear; initial H vs. St-ligature is the open question, giving `Stellingen` as the live alternative); T1 initial — **medium-high** (G; cg-type skeleton, H not fully excluded); T1 word — **nil**, minim run does not resolve; T2 initial — **medium-high** (same letter as T1); T2 word — **nil**, minim run does not resolve.
+ a positive structural finding even though the name itself does not resolve — and it means resolving one would resolve both.
+
+I deliberately did not let the `-ell` ending and a `G` initial pull me toward any known surname. The minims carry no information at this resolution; any name I produced would be invented by me, not read off the page. A better scan of these two cells — or the surrounding index entries, where the same name likely recurs in a clearer hand — would settle it.
+
+---
+
+**FINAL CONTROLS:** cb=**B o g [··] l [s?]** (partial) cg=**Georgii** ch=**Hellingen** (final syllable soft) | **TARGET 1:** initial=**G** word=**unresolvable** (`Go[?]····ell` + paraph) | **TARGET 2:** initial=**G** word=**unresolvable** (`G[?][o]·····[?]ell` + paraph) | **CONFIDENCE:** cg 90% · cb capital `B` 85%, body 25% · ch capital `H` 65% (`St`/`Sch` 30%), stem *Helling-* 70%, ending 40% · T1 initial `G` 65% (`H` 20%), word 0% · T2 initial `G` 65% (`H` 20%), word 0% · T1/T2 same letter 90% · target initial structurally matches **none** of cb/cg/ch, closest cg by descender only 80%

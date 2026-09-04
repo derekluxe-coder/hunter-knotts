@@ -1,0 +1,21 @@
+## Control Images
+
+**c1.jpg**: Kurrent script — short word. I see a capital form resembling `B`, followed by what looks like `och` or `ock`, with a possible trailing `s`/`ß` flourish. My best guess is **"Bocks"** or **"Bock"**, but strokes are heavily inked and I cannot resolve the tail with confidence.
+
+**c2.jpg**: Two partial lines. Top line ends with something like `...Kempf..` (cut off). Bottom-line word: capital `G`, then `eorg`, ending in a downstroke — reads as **"Georg"** or possibly **"Georgi"**. Trailing strokes ambiguous.
+
+## Target (t1.jpg)
+
+This crop is **printed typewriter text**, not Kurrent handwriting. Three lines are visible:
+
+- Line 1: `4-309    27 Feb 1875           JUSTICE, Margaret A.        LEEMAN, Jasper`
+- Line 2: `7-69     9 Sept 1889           KILGORE, Mary J.            LEER, Charles M.`
+- Line 3: `9-30     7 Aug 1898            HAY, Harriet Pearl          LEFEVERE, Charles A.`
+
+The middle line is the requested entry. Every field matches the expected string exactly: book/page `7-69`, date `9 Sept 1889`, bride `KILGORE, Mary J.`, groom `LEER, Charles M.`
+
+**Result: MATCH**
+
+FINAL CONTROLS: c1=Bocks(?) c2=Georg(?) | TARGET: 7-69   9 Sept 1889   KILGORE, Mary J.   LEER, Charles M. | CONFIDENCE: high
+
+--stderr--

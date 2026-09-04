@@ -1,0 +1,129 @@
+# NEXT SESSION — read this first (written late 2 Sep 2026 ~23:59 by the post-restart session; archive: NEXT_SESSION_2SEP_FINAL.bak)
+
+Context: this session ran AFTER Derek's full restart, executed the three
+decisive reads via Claude Code (rule 26), ran the H-block sweep and the
+f45/f46 specialist re-read, logged N019 + N020, deployed live-verified.
+A POWER OUTAGE mid-session killed one background run; the task system
+resumed it after reboot, producing an accidental DUPLICATE Opus vote on
+the two Heinlein cells — disclosed in N019; both votes agreed anyway.
+
+## 0. FIRST THINGS, IN ORDER
+1. Workspace is C:\Users\derek\hunter-knotts. Python is `python`.
+2. `python publish.py` must report READY. (Last action 2 Sep ~23:55:
+   DEPLOYED AND LIVE-VERIFIED; negatives 20, documents gallery 134.)
+3. VISION — SETTLED, do not re-test without new information: after
+   Derek's full restart, mcp__image-viewer__* STILL did not attach, and
+   the Read tool on an image STILL returns a CDN receipt URL. Verdict:
+   this model route cannot receive inline images, period. ALL vision
+   work goes through Claude Code (proven, see §2) or Derek's own eyes.
+4. THE 4_5v VISION TOOL stays BANNED (rule 24). New corroborating fact:
+   the 03161_03_0009 control page is HARD-BINARIZED (hairlines
+   destroyed) — that, not zoom, is why it defeated every reader.
+5. IIIF crop recipe (works, pixel-verified against the uploads):
+   https://files.transkribus.eu/iiif/2/<ID>/<x>,<y>,<w>,<h>/full/0/default.jpg
+   Get <ID> from a page's .page.xml TranskribusMetadata imgUrl, or from
+   any KWS hit's iiifBaseUrl. Word/line polygons come free from KWS
+   wordCoords (the exported .page.xml is line/cell-level only).
+
+## 1. THE THREE DECISIVE READS — DONE, RECORDED, ALL NEGATIVE-OR-CORROBORATING
+Method (rule 26, all binds satisfied): Claude Code headless
+(`claude -p "..." --model opus --effort max --allowedTools Read` — NOTE:
+there is NO `ultracode` effort level; the CLI's ladder is
+low/medium/high/xhigh/max; max was used), blind folders per run,
+CONTROLS FIRST in every run: the two-model-corroborated same-scribe
+capital trio from 03159_04_0011 — cb=Barth (B), cg=Georgi (G),
+ch=Hollingen (H). Transcripts: scratch/vision_test/runs_3sep/.
+- Heinlein cell 1 ('Geinwald', 03161_03_0015 tr_4_tl_56): initial = G.
+- Heinlein cell 2 ('Heinwald', 03161_03_0018 tr_1_tl_16): initial = G —
+  Titan's H was WRONG. Both cells: same looped Kurrent G ('giant
+  lowercase g'), H rejected (no crossbar, no second limb); word bodies
+  unresolvable (ink fused at scan ceiling); the two cells are likely the
+  SAME G-surname twice. THE HEINLEIN HYPOTHESIS IS DEAD ON BOTH CELLS
+  (N019). Two votes agree (one infra-duplicate, disclosed).
+- 1703 word (E0209, z1 = x1060-1259 y778-839): initial = B — 'spine +
+  left knot + one belly, no descender, no crossbar' — MATCHES the
+  Barth exemplar, explicitly NOT the Georgij G (P not fully excludable).
+  Umlaut dots clearly present; feminine -in ending secure; middle
+  unresolvable. Line read: 'cum pudica vidua Eva [B]äu[…]erin de
+  H[e]mb[?]'. Standing split now: human 5x Bäumlein · Kurrent specialist
+  B-form · blind Opus B-initial vs Titan Grünlein alone. E0209 carries
+  update_3sep. BOUNDED (26d): the human 5x re-read stays the final word.
+
+## 2. APPARATUS FINDINGS (reusable — read before any future second-reader run)
+- Index pages are CELL-segmented: one TextLine = ONE surname cell, rows
+  ~30-40px apart; polygons span what looks like 3 stacked rows. Pad
+  cells ±8-10px vertically ONLY, or neighbors contaminate the read.
+- Claude Read renders images ~1232px wide max: deliver word/cell crops
+  at 3-4x native (under that ceiling); line crops in halves.
+- Exemplar/control FILENAMES must not encode letters (exb/exg leaked
+  b/g; Opus noticed and refused to open them — correct instinct).
+- Controls must be TONAL + corroborated by TWO models. The binarized
+  Agnes cell (03161_03_0009) is unusable as a vision control (voided
+  two attempts before any vote — transcripts kept).
+- Sonnet at these crops reads capitals at 1-of-3 (G yes, B weak, H no):
+  finding aid ONLY. Opus reads the trio reliably (H sometimes abstains).
+- Opus asks for Bash/python to self-magnify and correctly refuses to
+  open sibling files that look like answer keys; keep folders per-run
+  and read-only.
+
+## 3. QUEUE PROGRESS THIS SESSION
+- H-block sweep DONE, NEGATIVE (N020): 0018 surname column banded
+  (sonnet, h01-h07) + decisive k1-k8w: k7 = HEINRICH (no medial
+  ascender → Heinlein excluded); k8w = H-capital but structurally
+  non-Hein; k1/k4 affirmatively non-Hein; k2/k3 unresolved-but-no-l;
+  k5/k6 Heinrich-compatible only. NO Heinlein cell in 0016-0018.
+- f45/f46 boundary DONE (N018.update_3sep): both frames re-read with
+  German_Kurrent_17th-18th (2 credits; ~93/200 left). Gap CONFIRMED by
+  the second model (f45 ends early June, f46 opens 13 June next year);
+  no Agnes/Heinlein/Brünner-widow at the boundary. Corpus KWS re-check:
+  Agnes still exactly 1, Heinl* still 0.
+  MACHINE-ONLY LEAD: 'Antonius der Brnar' mid-f45 (a Brünner death
+  1775/76?) — unverified, worth one decisive read + human eye.
+- KWS variant sweeps DONE (free; scratch/kws_variants_3sep.json):
+  Bäuerl* 6 (incl. 03168_02_0013 'Bäuerlern', 02_0016, 02_0030 — the
+  family-book pages worth pulling), Beurlein 1 (03161_03_0010), Bäuml*
+  0, Baier* 5 + Bayer* 9 (mostly 03168), Werb* 3 (03168 sheets),
+  Mehling* 0, Mehl* 1 ('mehl', not a name), Behling*/Wegling* 0.
+- NOT touched: 03168 faint pages 01_0016/17; American records (Chrome
+  untouched — Derek was at the keyboard mid-session); 03160 fiches
+  10-12; 03159 probes; 03158 baptisms; campaign integration.
+
+## 4. THE QUEUE, RANKED
+1. DEREK'S EYES — the final court on everything machines settled:
+   staged crops in scratch/vision_test/{runC,runAB,runH2}/ (+ manifests,
+   + runs_3sep/ transcripts). Highest value per minute: runC (1703
+   B-verdict), runAB t1/t2 capitals (G/G), runH2 k5-k7 (Heinrich?).
+2. 03168 work: faint pages 01_0016/17 via the band+sonnet recipe (§2);
+   the three Bäuerl* family-book pages (02_0013/16/30); Werb Georg
+   sheet 80; Petrus Brunner/Barbara Sack; M-section Mehling hunt.
+3. AMERICAN records (no vision needed): C025 WLH certs (46323 + death)
+   and the five master-key certificates (scratch/chart_gap_audit.md;
+   four in Ancestry collection 60716) — Derek's Chrome ONLY while away,
+   element/a11y actions only; verify the FamilySearch IAB cookie first.
+4. 'Antonius der Brnar' on f45: locate on the frame, one decisive read.
+5. 03160 fiches 10-12 characterization; 03159 structure probes (17
+   batch9 frames downloaded — check the ledger); 03158 baptisms from
+   1646 (Joannis the shepherd = Gen XII bridge).
+6. Campaign files → integrate verified findings → publish.
+
+## 5. TOOL STATE
+- Claude Code v2.1.221: WORKING; opus/max and sonnet recipes proven (§1,
+  §2). Draws the Max plan only. ENOTFOUND once (transient, pre-outage).
+- image-viewer MCP: NOT ATTACHED even after full restart + workspace
+  scope. Dead on this host/model route — stop spending starts on it.
+- transkribus MCP: still not attached; REST pipeline (scratch/
+  tk_pipeline.py) covers everything (token refresh fine, KWS fine,
+  upload+HTR fine; models: MODEL=579509 Titan, KURRENT_SPEC=27457,
+  EARLY_KURRENT=37789 untested).
+- netlify MCP: not needed (publish.py --deploy handles it, live-verified).
+- Ancestry: Derek's Chrome only, only while away. FamilySearch IAB
+  cookie unverified. Chrome policy unchanged.
+- Credits ~93/200; reset 1 Oct (cron reminder already set, 09:00).
+
+## 6. STANDING RULES (RESUME.md is the law — all binding)
+Rule 26 now has a proven, concrete recipe: §2 of this file. Never
+guess; negatives are results; one vote per decisive word, re-ask only
+on NEW evidence (sharper crop, exemplars); controls before targets in
+every run; disclose everything the reader saw; record edits go ONLY to
+record/ at the workspace root (a deploy-copy edit is a reverted edit);
+archive NEXT_SESSION.md before rewriting when sessions overlap.

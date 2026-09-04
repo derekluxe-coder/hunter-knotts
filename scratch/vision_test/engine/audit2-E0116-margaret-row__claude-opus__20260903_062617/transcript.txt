@@ -1,0 +1,23 @@
+I need to be honest about my limits here per the CLAUDE.md standing instruction "Never settle, and never settle silently."
+
+**Situation:** The Read tool downsampled the 2520×2200 census page to a much smaller view. I could not crop it at native resolution (write/python permissions were denied). At the reduced resolution I received, I can identify the row structure and gross features but cannot reliably resolve individual digits or state abbreviations in the target row.
+
+**c1 (single Kurrent word):** Large ornate initial (looks like capital B), a letter with a descender loop (y/g), then an ambiguous middle stroke, ending in a flourish that could be s/ls. Cannot cleanly resolve — best guess "Bocks" / "Byrds" but strokes don't lock in.
+
+**c2 (two Kurrent lines):** Bottom line begins with capital G, then e-o-r-g-e / g-i strokes — plausibly "George" (or a genitive "Georgii/Georges"). Top-line fragments (with a capital K/H) are cut at both edges and don't resolve.
+
+**t1 (census row for Margaret Birkinbine):** In the reduced view I can see:
+- A household near dwelling ~227 whose surname begins "B" and appears consistent with Birkinbine
+- A row labeled as wife with occupation that reads plausibly as "Keeping house"
+- Given name plausibly "Margaret"
+
+What I CANNOT reliably read at this resolution:
+- The age digits (24 vs 27 vs 29 is not distinguishable)
+- The color/sex flags (W / F)
+- The three birthplace columns — I see marks in those cells but cannot verify they read "N.C." for self AND for both parents
+
+I will not force a match on strokes I cannot see. Per your rule, I'm reporting this as unverified rather than pretending to have confirmed the specific claim.
+
+FINAL CONTROLS: c1=unresolvable (best guess "Bocks") c2=George (bottom line; top line unresolvable) | TARGET: unresolvable — row structure is consistent with a wife entry in a "B..." household with "Keeping house," but age "24" and both "N.C." birthplaces cannot be verified at the resolution I received (image was downsampled from 2520×2200; I could not crop) | CONFIDENCE: low
+
+--stderr--

@@ -1,0 +1,50 @@
+I'll work with the images at their current resolution. Let me examine each control and the target carefully.
+
+Looking at c1.jpg: The script shows what appears to be Kurrent letters — I can make out approximately "G-e-o-r-g-i-i" or "Georgii" but the initial capital and terminal letters are ambiguous. Best reading: **Georgii** (Latin genitive of Georg), though could be Georgi. 
+
+Looking at c2.jpg: Shows a capital that resembles "B" with what follows looking like "y-r-d" or similar — appears to read **Byrd** or possibly "Bych". The final stroke is uncertain.
+
+Now for the target — a 1944 Kentucky death certificate (this is 20th-c. English cursive on a printed form, not 18th-c. Kurrent as the prompt framing suggested). Let me read what I can honestly resolve at the resolution available:
+
+**Printed / typed fields (clearer):**
+- File No: **18620** (typed/stamped, upper right)
+- Primary Registration District No: **6208**
+- Registration District No: **770**
+
+**Handwritten fields (top-left area, "Place of Death"):**
+- 1. Place of Death — County: appears **Je[ss]amine** [?] (Jessamine)
+- Precinct/District #: **3** [?]
+- City or town: reads **M[?]** followed by what could be a place; strokes not resolvable at this resolution
+- Length of stay: **11 mo** [?]
+
+**Personal Data:**
+- 3. Full Name: **Samuel Walker** [Samuel is legible; Walker legible]
+- 4. Sex: **M**
+- 5. Color/Race: **W**
+- 6a. Marital: **M** (married)
+- 6b. Husband/Wife of: **Be[tt]y Short Walker** [?] — first letters "Be" clear, middle unresolvable
+- 7. Date of Birth: (line appears blank / unresolvable)
+- 8. Age: **76**
+- 9. Occupation — Trade: **Farmer**
+- 10. Industry: unresolvable
+- 11. Birthplace: **Jess. Co.** [?] (Jessamine Co.) — or "Ky."
+- 12. Father's name: **William Walker**
+- 13. Father's birthplace: **Ky**
+- 14. Mother's maiden name: **Polly Murph[y]** [?] — "Polly" reasonably clear; surname reads "Murph—" with final letter ambiguous
+- 15. Mother's birthplace: **Ky**
+- 16. Informant: **Lewis Walker** [?]
+- Informant address: **Nicholasville, Ky. R [7?]03** [?]
+
+**Right column (Medical Certification):**
+- Date of Death: **August 15, 1944**
+- Attended deceased from **Aug 15, 1944** to **Aug 15, 1944** [?]
+- Hour of death: **6:30 A.M.** [?]
+- Cause of death: unresolvable — reads approximately "Cardio— [?] syndrome" — cannot resolve confidently
+- Duration: unresolvable — appears "[?] years" and "one time"
+- Major operation date: **930** [?] (likely a code, not a date)
+
+I want to flag: the prompt frames the controls as 18th-c. German Kurrent and the target as a 1944 Kentucky form — these are different scripts/eras, so the controls do not calibrate letterforms for the target. I've read each on its own terms and marked anything I cannot resolve rather than force it.
+
+FINAL CONTROLS: c1=Georgii[?] c2=Byrd[?] | TARGET: 1944 KY death certificate — Samuel Walker, M, W, age 76, farmer, b. Jessamine Co.[?] Ky, d. Aug 15 1944, father William Walker (Ky), mother Polly Murph[y?] (Ky), informant Lewis Walker of Nicholasville Ky; File No 18620, Reg Dist 770, Primary Reg 6208 — many sub-fields (spouse middle name, occupation industry, cause of death, hour, informant street) unresolvable at this resolution | CONFIDENCE: low
+
+--stderr--

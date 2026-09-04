@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the left portion of page 237 (stamped), 1840 U.S. census, Jessamine County, Kentucky (printed column headers, handwritten names and tally marks). Find the name THOMAS HUNTER (or close spelling). If present: transcribe the line - the name as written, and every tally number in each age/category column for that household (males under 5, 5-9, 10-14, 15-19, 20-29, 30-39, 40-49...; females same; occupation; cannot read/write). If the name is not on this portion, say NOT ON THIS PORTION and list the surnames you can read. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

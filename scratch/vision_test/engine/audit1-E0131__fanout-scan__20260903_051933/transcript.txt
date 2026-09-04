@@ -1,0 +1,42 @@
+**Note: No control images were found in this directory** — only `t1.jpg` exists. I cannot calibrate on control words. Proceeding directly to t1.
+
+---
+
+## t1.jpg — Reading
+
+This is a **cemetery headstone photograph**, not Kurrent manuscript. The inscription is carved Roman capitals, fully legible:
+
+**Face panel (upper tablet):**
+```
+THOMAS B. JONES
+1829–1903–AGED 74Y
+MARTHA B.
+1865 — 1937
+```
+
+**Base block:**
+```
+JONES
+```
+
+No ambiguous strokes. Every character resolves cleanly.
+
+---
+
+## Match Assessment
+
+| Query element | Stone reads | Verdict |
+|---|---|---|
+| THOMAS BYBEE JONES | THOMAS B. JONES | Middle initial B. is consistent with BYBEE; full spelling not carved |
+| WIFE MARTHA B. | MARTHA B. | Direct match |
+| JONES surname | JONES (base) | Direct match |
+| Cemetery / location | Not inscribed on stone | Cannot confirm from image |
+| KOKOMO · HOWARD · INDIANA | Not inscribed | Cannot confirm from image |
+
+The names and surname are consistent with the query. The "B." middle initial on the stone aligns with "BYBEE." The location cannot be confirmed or denied from the stone alone — that must come from the cemetery's own records or the source that indexed this photo.
+
+**MATCH** (names); location elements unverifiable from this image.
+
+---
+
+FINAL CONTROLS: (no control images provided — calibration skipped) | TARGET: THOMAS B. JONES | 1829–1903 AGED 74Y | MARTHA B. | 1865–1937 | JONES | CONFIDENCE: high

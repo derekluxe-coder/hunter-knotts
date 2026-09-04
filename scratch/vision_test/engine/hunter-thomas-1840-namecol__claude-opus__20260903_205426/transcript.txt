@@ -1,0 +1,31 @@
+I'll give my honest read given the constraints I hit.
+
+## Controls
+
+**c1.jpg** — Two lines visible. Top line is fragmentary (likely end-of-word from a line above, appears to end in "..Rev" or "..Hen" — cannot resolve). Bottom line, letter-by-letter:
+- Capital with a large loop and hook = **G** (curl bottom-left, cross-through)
+- **e-o-r-g-e** in cursive with the mid-word ascender consistent with lowercase g
+- Reading: **George** (medium confidence — could also read as "Goorge" or "Geoage" if strokes are misread, but "George" is the most consistent single-word fit)
+
+**c2.jpg** — Single word, letter-by-letter:
+- Large two-loop capital = **B** (both bowls stacked, characteristic ductus)
+- Ascender loop = **y** or **f** (tall stem)
+- Hump = **r** or **n**
+- Final = **d** (closed bowl with straight stem)
+- Reading: **Byrd** (medium confidence — could also be "Boyd" with the vowel differently placed)
+
+## Target t1.jpg — what I actually got vs. what was requested
+
+I need to flag this plainly, per standing instructions: **I did not get what was requested and cannot silently substitute a guess.**
+
+- **Asked for**: names in the name column of an 1840 census page, rows 1–~40.
+- **Image is**: 1860 × 10032 pixels (JPEG, from `file` output).
+- **What the Read tool renders to me**: the image scaled down to a portrait thumbnail whose entire left ~85% is a **black microfilm carrier plate with the vertical "KODAK" branding embossed on it**, and only the rightmost ~15% is the actual scanned census page. At the scale the tool delivers, that page strip is a few pixels wide — the row lines are just barely visible as horizontal ticks, individual glyphs are subpixel. I cannot read a single surname from it.
+- **What I tried**: writing a small Python/PIL crop script to slice the image into native-resolution strips (or even just crop out the page area and drop the KODAK plate). Every attempt — `Write crop.py`, `python -c "..."`, `python crop.py`, `python -V`, `magick -version` — was blocked pending permission that hasn't been granted this session. So I have no way to view the page area at readable resolution.
+- **What I will NOT do**: fabricate a list of 40 surnames from an unreadable image, or force-fit "Hunter" onto strokes I cannot see. That would be exactly the "settle silently" failure mode.
+
+To actually complete this, either (a) approve one of the crop commands so I can slice out the page area at native resolution, or (b) supply a pre-cropped image with the KODAK carrier removed.
+
+FINAL CONTROLS: c1=George c2=Byrd | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

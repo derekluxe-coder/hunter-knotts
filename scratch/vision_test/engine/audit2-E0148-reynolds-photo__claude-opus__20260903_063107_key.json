@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a 400x300 photograph described as 'Believed Burial Site of Pvt Thomas Reynolds'. Is there ANY legible text in the photograph (sign, marker, stone)? Transcribe whatever text is visible; if none is legible say so plainly. Do not guess."
+  }
+ },
+ "NOT_FOR_READER": true
+}

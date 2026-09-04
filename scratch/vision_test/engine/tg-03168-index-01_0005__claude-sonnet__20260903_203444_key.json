@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a page of the SURNAME INDEX of the Humprechtshausen family book (ca.1720-1885), German Kurrent script. List every surname visible on this page in order, with the page-number(s) written beside each surname. Then state whether any entry begins B-r-u (Bru...) such as Brunner/Bruenner/Brunn. Mark unresolved letters [?]. End with: FINAL CONTROLS as instructed."
+  }
+ },
+ "NOT_FOR_READER": true
+}

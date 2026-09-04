@@ -1,0 +1,46 @@
+**NOTE ON CONTROLS:** No control image files are present in this directory — only `t1.jpg` exists. I cannot calibrate against control words. Proceeding to read `t1.jpg` on its own.
+
+---
+
+## Document: t1.jpg
+
+This is an **American death certificate** (Indiana Certificate of Death), written in English cursive — not German Kurrent. The reading follows accordingly.
+
+### What I can read:
+
+| Field | Reading |
+|---|---|
+| State | Indiana (cut: "Indian…") |
+| County | [L?]apkin / [L?]aptin — first letters ambiguous, rest indistinct |
+| Township | Jeff[erson?] |
+| Registered No. | 81 |
+| **FULL NAME** | **Martha E. Hunter** |
+| Married/Single | Married |
+| Spouse | S.S. Hunter |
+| **DATE OF BIRTH** | **Aug 16 1860** |
+| **AGE** | **[5 or 6]7, 2 months, [V?] days** — the leading digit is the crux: the down-stroke curves in a way consistent with either `5` or `6`; mathematically, if death fell ~Oct 1917 then 1917 − 1860 = 57 |
+| **BIRTHPLACE (DECEASED)** | **Jessamine C[o]. Ky.** |
+| Father's name | William W. [W?]alker |
+| Mother's name | Mary [M?]urphy |
+| Cause of death | Organic Heart Dis[ease] and Dropsy, ~2 yrs, 14[?] days |
+| Physician | Dr. L. H. Ross, M.D., Addr: Atlanta[?] |
+| Informant | [?] Hunter |
+| Burial place | Fort[?] [?] / Kokomo |
+
+---
+
+### Check against the target claim:
+
+| Target element | Seen in document | Verdict |
+|---|---|---|
+| DATE OF BIRTH — Aug 16 1860 | "Aug 16 1860" — clearly legible | **MATCH** |
+| AGE 57 years 2 months | "[5 or 6]7, 2 months" — `57` is mathematically consistent with a 1917 death; leading digit stroke is ambiguous but leans 5 | **MATCH** (leading digit uncertain; math confirms 57) |
+| BIRTHPLACE — Jessamine Co., Ky. | "Jessamine C. Ky." — clearly legible | **MATCH** |
+
+All three target elements are present and consistent with the document. The only genuine ambiguity is the `5` vs `6` in the age, but `57` is the only reading that is internally consistent with the birth year 1860 and an approximately 1917 death.
+
+---
+
+**VERDICT: MATCH**
+
+FINAL CONTROLS: none present | TARGET: Martha E. Hunter, b. Aug 16 1860, age [5]7 yrs 2 months, birthplace Jessamine C[o]. Ky. — all three target elements confirmed | CONFIDENCE: high (birth date and birthplace unambiguous; age leading digit uncertain but mathematically forced to 57)

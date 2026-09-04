@@ -1,0 +1,18 @@
+I have important limits to acknowledge here. The Read tool renders `t1.jpg` (a 3.9 MB native scan) at a heavily downsampled preview resolution — legible enough to see the general layout of the right-column index, but not enough to reliably discriminate Kurrent capitals `B` vs `R` vs `H`, or `u` vs `n` vs `m` inside a name. I attempted to crop the image to native resolution via Python and PowerShell, but the sandbox blocks file writes and code execution in this session, so I cannot generate zoomed slices to work from.
+
+I want to flag that before giving a reading, per your standing instructions.
+
+**Controls (best read of the crops I can see clearly):**
+- **c1**: capital Kurrent letter with characteristic looped top, followed by ~2 short lowercase letters. The initial reads as a **B**; the tail is ambiguous — best fit **"Bach"** [?] (the terminal `ch` cluster is not fully resolved).
+- **c2**: capital **G** in Kurrent form followed by `e-o-r-g` and a small terminal flourish — reads as **"Georg"** or possibly **"Georgi"**.
+
+**Target t1.jpg (right column of index page marked "5" top-right):**
+At the preview resolution I have, the right column contains ~18 entries. I can identify several rows whose surname clearly begins with a capital **B**: near the bottom I see what reads as **"Burckhardt Barbara"**, **"Baumann Magdalena"**, and an entry that could be **"Buschelt Anna Maria"** or similar. None of these is a `B-r-u-` sequence — `Burckhardt` is `B-u-r-`, not `B-r-u-`, and in Kurrent the `ur` vs `ru` order is exactly the discrimination that requires native-resolution letter-shape inspection to resolve honestly.
+
+There are additional rows further up whose capital initial *could* be **B** rather than **R** or **H** — at least one candidate in the upper-middle band has the general silhouette compatible with a `B-r-u-...` reading — but at this preview resolution I cannot confirm the second and third letters as `r-u` rather than `e-r`, `a-u`, or `u-r`. I will not force one of these into "Brunner".
+
+**No Bru- entry resolves at the resolution available to me. I am not going to guess a family name onto ambiguous strokes.**
+
+FINAL CONTROLS: c1=Bach[?] c2=Georg | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

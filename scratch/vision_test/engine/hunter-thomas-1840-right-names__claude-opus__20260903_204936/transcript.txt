@@ -1,0 +1,26 @@
+I've confirmed what the image contains. Now I have enough to answer honestly.
+
+**Controls (18th-c. German Kurrent, single-word crops):**
+
+- **c1**: Two lines visible. Top line shows the tail of another word (only end-strokes readable — `[?]`). Bottom line begins with what looks like a Kurrent capital **G** (looped upper form), followed by strokes that resolve as **e‑o‑r‑g**, with a small trailing hook that could be an **‑e** or a flourish. Best reading: **Georg[e?]** — the terminal is ambiguous. Confidence: low‑medium on the stem "Georg", low on the ending.
+- **c2**: A single fragment. I see a capital that reads as Kurrent **B** (the double‑lobe form), then a low **o/a**, then a **d** with a long descender/tail extending right suggesting the word continues but is cut off. Best reading: **Bod[…]** or **Bad[…]** — cannot resolve past three letters. Confidence: low.
+
+**Target t1.jpg — problem with the prompt's premise:**
+
+t1.jpg is **3600 × 10032 px**. What it actually shows, unambiguously, is the **right-hand numeric section** of an 1840 census sheet — NOT a name column. Reading top to bottom:
+
+- Title strip: "...f persons within the division allotted to..." (the standard 1840 heading, cut on the left)
+- Sub-header band: "...eads of Families." (tail of "HEADS OF FAMILIES" from the left page)
+- Column-group header: **FEMALES**
+- Age-bracket column headers across the width: 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100
+- A narrow rightmost strip that begins the "Colored Persons" columns
+- Body rows: **tally marks** ( `|` , occasional `2`, `3` ) in age-bracket cells
+- Bottom row: column totals (11, 5, 1, 1, 5, 9, 7, 1, 1, …)
+
+There is **no surname column present in this crop**. On the 1840 U.S. census form the head-of-household name column lives on the **left-hand** page, not the right. The prompt asks me to list surnames from a name column that isn't in the image. I will not fabricate names from tally marks, and I cannot flag a HUNTER row because no name column exists here to search.
+
+What I would need to complete the requested task: the **left-hand page** of the same sheet (or a crop that includes the leftmost column of names). If you have that image, hand it over and I will re-run.
+
+FINAL CONTROLS: c1=Georg[e?] c2=Bod[?] | TARGET: unresolvable (image is the right-hand FEMALES tally section — contains no name column; no surnames to enumerate, no HUNTER row present) | CONFIDENCE: low
+
+--stderr--

@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "B",
+   "name": "b-capital",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Hollingen",
+   "name": "h",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "this is one line of a Latin death-register entry from 1775/76. Transcribe it letter by letter, paying particular attention to the SURNAME after 'der' — is it Bruenner (Brünner), Barnar, or something else? State the surname clearly."
+  }
+ },
+ "NOT_FOR_READER": true
+}
