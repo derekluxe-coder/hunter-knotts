@@ -34,7 +34,7 @@ ZERO control failures, ZERO voids.
    Hosp.; retired iron worker; informant wife MARGARET; burial 17 Apr 1957
    Fairview Cem.) → E0237 CONFIRMED. Second family documented (1930 census
    media/295: wife Anna 23; Frank 13, Mary Lee 8, Wm E 2, Grant 0; Esther
-   Salkeld's 2021 obit text). NEW PERSONS P0190-P0194: Felinda (ahn 45 held
+   Salkeld's 2021 obit text). NEW PERSONS P0181-P0185: Felinda (ahn 45 held
    PROBABLE), Louisa Brunton (ahn 53 PROBABLE), James F. Brunton (b. June
    1859 — the obit lead LANDED), Ada M. C050 tracks the wives sequence
    (Rebecca/Anna/Margaret). Harry's confidence LEAD→PROBABLE; Hugh+Artamesia
