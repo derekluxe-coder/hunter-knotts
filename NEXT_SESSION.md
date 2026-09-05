@@ -13,6 +13,18 @@ record/, record/ is right and this file is stale — fix the file, not the recor
    publish.py from the record (since 4 Sep). Never retype either block.
 3. Open record/conflicts.json for the targets' full text before touching anything.
 4. Run the gate (see §3) and confirm READY before researching.
+5. Then go straight to GROWTH, in this order, unless Derek says otherwise:
+   (a) C019 — the Humprechtshausen family book (03168) household sheet for
+       "Werb Michael / M. Marg. Schmitt" (index p.46 at frame 02_0001 gives the
+       page; the sheet names the householder's own parents). Name the route before
+       opening a page; take both routes (sheet AND baptism register) per rule 11.
+   (b) same volume, the surname index under HEINLEIN (C035 open route, §6).
+   (c) C031 — house 86 forward from the 1749 sheet to 1806.
+   Tonight's E0060 reads are DONE (§6); do not re-run them. The computed targets in
+   RESUME.md still list C025 first — it is blocked on a paper death certificate.
+   The runner window must be open (out\runner2.cmd) — it survives a Claude Desktop
+   restart but not a reboot; if a dropped job sits unrun for 30 s, ask Derek to
+   double-click it.
 
 ## 2. The working setup (changed 4 Sep 2026)
 
