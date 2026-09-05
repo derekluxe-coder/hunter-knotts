@@ -2965,5 +2965,34 @@
    "P0177"
   ],
   "verified_against_image": "Engine reads frank-bday-1976-ct x2 (concordant; controls failed on crop geometry)."
+ },
+ {
+  "id": "media/319_1920_census_Stephens_Harry_RebeccaAnn_OliverF_NewAlbany.jpg",
+  "image": "media/319_1920_census_Stephens_Harry_RebeccaAnn_OliverF_NewAlbany.jpg",
+  "thumb": "mediacat/319_t.jpg",
+  "on_server": true,
+  "caption": "1920 U.S. census, New Albany Ward 7, Floyd Co., Indiana, ED 82, sheet 15B, dwelling 338, line 54 (T625) — INDEX-READ with viewer capture: Harry Stephens head 48 b.Indiana (father b. England, mother b. Virginia), wife Rebecca Ann 42 b.Indiana, son [Harry N.?] 20, son OLIVER F. 3. Engine read confirms the page and the 48/42/20/3 age cluster on the image; column-level transcription unresolvable at delivered zoom (named follow-up).",
+  "repository": "NARA T625 via FamilySearch ark 1:1:MF79-SNH (viewer screenshot, 4 Sep 2026)",
+  "citation": "1920 U.S. Census, New Albany Ward 7, Floyd, Indiana; ED 82, sh.15B, dw.338 ln.54; FS ark:/61903/1:1:MF79-SNH; captured 4 Sep 2026.",
+  "transcription": "Harry Stephens head M 48 b.Indiana fa.England mo.Virginia | Rebecca Ann Stephens wife F 42 | [?] Stephens son M 20 | Oliver F Stephens son M 3",
+  "attached_to": [
+   "I87BC081AB4",
+   "P0186"
+  ],
+  "verified_against_image": "Engine reads fs1920-stephens-household x2 (controls passed both; tier B): page confirmed, age cluster 48/42/20/3 visible, per-column rows need closer crops."
+ },
+ {
+  "id": "media/320_1910_census_Stephens_Harry_boarder_Farmer_NewAlbany.jpg",
+  "image": "media/320_1910_census_Stephens_Harry_boarder_Farmer_NewAlbany.jpg",
+  "thumb": "mediacat/320_t.jpg",
+  "on_server": true,
+  "caption": "1910 U.S. census, New Albany Ward 6, Floyd Co., Indiana, ED 79, sheet 4A (T624) — INDEX-READ with viewer capture: Harry Stephens, 39, b. Indiana, MARRIED, RELATIONSHIP: BOARDER in the household of John F. Farmer (25, Kentucky) and Emma Farmer. No wife present in the household. Engine read confirms the correct film image (296/950, Harry indexed in sidebar); rows unresolvable at delivered zoom (named follow-up). Father b. England, mother b. Pennsylvania (index).",
+  "repository": "NARA T624 via FamilySearch ark 1:1:MKGV-87R (viewer screenshot, 4 Sep 2026)",
+  "citation": "1910 U.S. Census, New Albany Ward 6, Floyd, Indiana; ED 79, sh.4A; FS ark:/61903/1:1:MKGV-87R; captured 4 Sep 2026.",
+  "transcription": "Harry Stephens boarder M 39 b.Indiana married fa.England mo.Pennsylvania (household of John F. Farmer 25 KY + Emma Farmer)",
+  "attached_to": [
+   "I87BC081AB4"
+  ],
+  "verified_against_image": "Engine read fs1910-stephens-boarder (controls passed; tier SINGLE): correct image confirmed, row-level detail needs closer crops."
  }
 ]

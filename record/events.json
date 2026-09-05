@@ -4609,5 +4609,41 @@
    "William H. Stephens (P0185)",
    "Felinda 'Filinda' (Johnson) Stephens (P0181)"
   ]
+ },
+ {
+  "event_id": "E0246",
+  "type": "household",
+  "person_ahn": 22,
+  "person_name": "Harry Stephens",
+  "date": "1920-01",
+  "date_precision": "month",
+  "place": "New Albany Ward 7, Floyd County, Indiana (ED 82, sheet 15B, dwelling 338, line 54)",
+  "source_ids": [
+   "media/319_1920_census_Stephens_Harry_RebeccaAnn_OliverF_NewAlbany.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "1920 census index (FS 1:1:MF79-SNH) with the viewer image captured: Harry head 48, wife REBECCA ANN 42, son 20 (Harry N., b. Feb 1900 — age matches exactly), son OLIVER F. 3. Engine read (tier B, controls passed) confirms the page and the 48/42/20/3 age cluster. Rebecca is STILL Harry's wife in 1920 with a 3-year-old in the house — nine years before the 1930 census shows young second wife Anna.",
+  "quote": "Harry Stephens head M 48 b.Indiana | Rebecca Ann Stephens wife F 42 | [?] Stephens son M 20 | Oliver F Stephens son M 3",
+  "note": "OLIVER F (b. ~1917) is the likely identity of the 'Frank (13)' in the 1930 household (E0239) — Oliver FRANK — which would make him REBECCA's son, Harry and May's FULL sibling, and the 'Frank Stephens of Concord, Calif.' named in May's 1974 obit (P0177). This chain is an INFERENCE recorded for testing, NOT a link: the test is the 1930 household's Frank read at column level, or Oliver's own records (SSDI, CA death index b.~1917). Mother-birthplace variants across censuses: 1880 Ohio, 1900 Indiana(image)/Pennsylvania(index), 1910 Pennsylvania, 1920 Virginia — informant variance, not forced.",
+  "read_by": "index read 4 Sep evening + engine reads fs1920-stephens-household x2 (controls passed)",
+  "single_source_reason": "Census index read with image captured and page identity engine-confirmed; column-level row verification is the named follow-up."
+ },
+ {
+  "event_id": "E0247",
+  "type": "residence",
+  "person_ahn": 22,
+  "person_name": "Harry Stephens",
+  "date": "1910-04",
+  "date_precision": "month",
+  "place": "New Albany Ward 6, Floyd County, Indiana (ED 79, sheet 4A — boarding in the John F. Farmer household)",
+  "source_ids": [
+   "media/320_1910_census_Stephens_Harry_boarder_Farmer_NewAlbany.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "1910 census index (FS 1:1:MKGV-87R) with viewer image captured: Harry Stephens 39, married, BOARDER in the household of John F. Farmer (25, KY) + Emma. Wife Rebecca is NOT in this household — a residential separation a decade before the 1930 second-family census, with the 1920 census (E0246) showing a reconciliation-or-continuation (Rebecca Ann still wife).",
+  "quote": "Harry Stephens boarder M 39 b.Indiana married fa.England mo.Pennsylvania",
+  "note": "C050-relevant: the wives sequence is now Rebecca (m.1896; 1900 together; 1910 he boards alone, still 'married'; 1920 together with a 3-year-old) -> Anna (1930 age 23; 1940) -> Margaret (1957 certificate informant 'wife'). Whether Anna followed a divorce or Rebecca's death is UNRESOLVED; Rebecca's death record is a named route (she would be ~46-50 in the mid-1920s).",
+  "read_by": "index read 4 Sep evening + engine read fs1910-stephens-boarder (controls passed)",
+  "single_source_reason": "Census index read with image captured and page identity engine-confirmed; row-level verification is the named follow-up."
  }
 ]

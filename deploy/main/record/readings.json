@@ -656,5 +656,33 @@
   "scale": 1,
   "text_read": "Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab, University of California at Berkeley — in a printed alphabetical endorsement list of scientists, Concord Transcript, 4 Jun 1976, p. 3",
   "note": "TWO CONCORDANT engine answers (frank-bday-1976-ct); controls failed on crop geometry both times — lead grade."
+ },
+ {
+  "reading_id": "E0246-1920-stephens-household",
+  "image": "media/319_1920_census_Stephens_Harry_RebeccaAnn_OliverF_NewAlbany.jpg",
+  "image_sha256": "6bfcade04cc8574e",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephens household PRESENT on sheet (sidebar confirms Harry male ~48 + spouse; census rows show age cluster 48/42/20/3 with Indiana birthplace; per-column transcription unresolvable without a closer crop)",
+  "note": "Engine reads fs1920-stephens-household x2 (controls passed; tier B). Full-page viewer capture; the column-level crop is the named follow-up."
+ },
+ {
+  "reading_id": "E0247-1910-boarder",
+  "image": "media/320_1910_census_Stephens_Harry_boarder_Farmer_NewAlbany.jpg",
+  "image_sha256": "4e94c01d4f4da8d2",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "page confirmed correct (Indiana 1910, img 296/950); Harry indexed in sidebar age 3[?] M; full handwritten row transcription unresolvable at this zoom level",
+  "note": "Engine read fs1910-stephens-boarder (controls passed; tier SINGLE). Column-level crop is the named follow-up."
  }
 ]

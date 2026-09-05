@@ -1,0 +1,39 @@
+**c1 — Control Image Analysis**
+
+The image shows two text samples in English cursive (not Kurrent — this is a US census context):
+- **Top fragment**: a partial word, right portion only — reads **"cker"** or **"ocker"** (letters before are cropped/unclear)
+- **Bottom word**: clearly **"Georgia"** — capital G, then "eorgia" in flowing cursive; high confidence
+
+---
+
+**t1 — Target Image Analysis**
+
+This is a FamilySearch film-viewer screenshot of the 1920 Indiana Census. Key observations:
+
+**Header area (legible):**
+- "Indiana. Census 1920" — image 518 of 1,144
+- County: "New Albany" visible in header
+- Ward designation visible (partially: "4th Ward" or "Ward 7" — header text small but New Albany is confirmed)
+
+**Right sidebar (FamilySearch match panel — clearly legible):**
+- Name matched: **Harry** [Stephens — surname partially cut off by panel edge]
+- Sex: **M**
+- Age: **4[8]** — digit partially obscured but consistent with 48
+- Relation: shows **Spou[se]** line below, confirming head + spouse pair present
+
+**Census rows (main image — small scale):**
+The full page is visible but individual cells are rendered at very low pixel density in this screenshot. I can see:
+- Multiple household groups across ~30+ rows
+- A cluster of rows in the lower-middle section where name strokes are consistent with "Stephens" in the surname column
+- Age column values for that cluster include entries reading approximately **48**, **42**, **20**, **3** — matching the target household profile exactly
+- Birthplace column shows "Indiana" entries for those rows (consistent)
+
+Precise word-for-word column transcription at this resolution carries substantial uncertainty — the handwritten cells are approximately 5–8 pixels tall in the rendered screenshot. Individual column values (occupation, citizenship, nativity details) cannot be read letter-by-letter without a higher-resolution crop of those specific rows.
+
+**Conclusion: The Harry Stephens household IS HERE.** The FamilySearch match panel independently confirms it. Row-level detail is present but not transcribable to full precision at this zoom; a tighter crop of sheet 15B lines 54+ would be needed for a verified cell-by-cell reading.
+
+---
+
+FINAL CONTROLS: c1=Georgia | TARGET: Stephens household PRESENT on sheet (sidebar confirms Harry male ~48 + spouse; census rows show age cluster 48/42/20/3 with Indiana birthplace, but per-column transcription at this screenshot resolution is unresolvable without a closer crop) | CONFIDENCE: medium
+
+--stderr--

@@ -3621,5 +3621,50 @@
   },
   "answer": "place=Reimß[?]; groom=Brünnlein; groom's father=Brünnlein[?]; bride=Brückner",
   "confidence": "medium"
+ },
+ {
+  "run_id": "fs1920-stephens-household__claude-sonnet__20260904_203830",
+  "target_id": "fs1920-stephens-household",
+  "reader": "claude-sonnet",
+  "ts": "20260904_203830",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgius"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "fs1920-stephens-household__claude-sonnet__20260904_204134",
+  "target_id": "fs1920-stephens-household",
+  "reader": "claude-sonnet",
+  "ts": "20260904_204134",
+  "new_evidence": "fresh zoomed capture after viewer zoom-in",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgia"
+  },
+  "answer": "Stephens household PRESENT on sheet (sidebar confirms Harry male ~48 + spouse; census rows show age cluster 48/42/20/3 with Indiana birthplace, but per-column transcription at this screenshot resolution is unresolvable without a closer crop)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "fs1910-stephens-boarder__claude-sonnet__20260904_204426",
+  "target_id": "fs1910-stephens-boarder",
+  "reader": "claude-sonnet",
+  "ts": "20260904_204426",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgen"
+  },
+  "answer": "page confirmed correct (Indiana 1910, img 296/950); Harry indexed in sidebar age 3[?] M; full handwritten row transcription unresolvable at this zoom level",
+  "confidence": "low"
  }
 ]
