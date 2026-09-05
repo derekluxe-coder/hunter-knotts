@@ -30,6 +30,8 @@ record/, record/ is right and this file is stale — fix the file, not the recor
   Windows terminals. It drops `.cmd` jobs into out\jobs\; Derek's open window
   `out\runner2.cmd` runs them in name order and writes out\jobs\<name>.log.
   Jobs must start with `set PYTHONUTF8=1` (build.py writes non-cp1252 text).
+  COMMIT MESSAGES IN JOBS MUST BE ASCII: cmd.exe re-encodes non-ASCII before git sees
+  it — commit 1be4b69 (5 Sep) carries a mangled em-dash in its subject for that reason.
   Only the runner touches git; a git command over the remote link left a stale
   .git/index.lock on 4 Sep and broke a job.
 - Reading images: Cowork opens scans at ~2000 px and any crop at any zoom. The
