@@ -835,17 +835,6 @@ if FAILURES:
     print(f"\nABORTING BEFORE DEPLOY — {len(FAILURES)} completeness failures")
     sys.exit(1)
 
-# THE MANIFEST IS WRITTEN AFTER THE SYNC, SO ITS DEPLOYED COPY WAS ALWAYS ONE
-# ROUND STALE. Same ordering fault as completion.json: a file regenerated after
-# the copy step never reaches the sites in its current form. Build it, then
-# copy it into both trees before anything is deployed.
-run([PY, "verify.py", "--manifest", f"{DEPLOY}/main"])
-_man = os.path.join(BUILD, "record", "deploy_manifest.json")
-if os.path.exists(_man):
-    for _site in SITES:
-        shutil.copy(_man, os.path.join(DEPLOY, _site, "record", "deploy_manifest.json"))
-    # and re-hash it into itself so the copy in the tree matches the record
-    ok("deploy manifest rebuilt and copied into both trees before deploy")
 # The scorecard prints itself. Derek should never have to ask for it.
 prev = {}
 _pf = os.path.join(BUILD, "record", ".last_scorecard.json")
@@ -944,6 +933,25 @@ else:
     fail("record/RESUME.md is missing its TARGETS markers — the queue cannot be regenerated. "
          "Restore <!--TARGETS-START--> and <!--TARGETS-END-->.")
 
+# RESUME.md HAD THE SAME ORDERING FAULT AS THE MANIFEST. Its scorecard and
+# targets blocks are regenerated above, after the sync at [3], so the copy the
+# sites received was always one publish stale — and a --verify-live run that
+# followed a --deploy failed on it (4 Sep 2026, job_005). Copy the current file
+# into both trees now, then build the manifest over the final trees.
+for _site in SITES:
+    shutil.copy(_resume, os.path.join(DEPLOY, _site, "record", "RESUME.md"))
+ok("RESUME.md copied into both trees after regeneration")
+# THE MANIFEST IS WRITTEN AFTER THE SYNC, SO ITS DEPLOYED COPY WAS ALWAYS ONE
+# ROUND STALE. Same ordering fault as completion.json: a file regenerated after
+# the copy step never reaches the sites in its current form. Build it, then
+# copy it into both trees before anything is deployed.
+run([PY, "verify.py", "--manifest", f"{DEPLOY}/main"])
+_man = os.path.join(BUILD, "record", "deploy_manifest.json")
+if os.path.exists(_man):
+    for _site in SITES:
+        shutil.copy(_man, os.path.join(DEPLOY, _site, "record", "deploy_manifest.json"))
+    # and re-hash it into itself so the copy in the tree matches the record
+    ok("deploy manifest rebuilt and copied into both trees before deploy")
 print("\n[6] READY. Both trees complete and consistent.")
 
 # ---------------------------------------------------- 6. VERIFY LIVE
