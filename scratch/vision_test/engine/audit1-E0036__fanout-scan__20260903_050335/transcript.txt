@@ -1,0 +1,53 @@
+**Note: No control images were provided** — the parenthetical in your prompt was empty `()`. I have only `t1.jpg` to work from. I will proceed to the target image directly and note this limitation.
+
+---
+
+## Target: t1.jpg
+
+This is a page from the **1850 US Federal Census, Schedule I (Free Inhabitants)**, not German Kurrent — it is 19th-century American cursive. The header reads:
+
+> SCHEDULE I. — Free Inhabitants in the **first [?]** in the County of **[?]** State **[?]**, enumerated by me, on the **2** day of **Sept 1850**.
+
+The image shows multiple household blocks. Working down the page, I can identify two Hunter household blocks:
+
+---
+
+### Upper Hunter block (~lines 14–22):
+- **[dwelling] [family] Robinson H[u?]nter 45 M Farmer 1[0?]00 Ky** — uncertain on value digits
+- Wm Hunter · Ann Hunter · James R Hunter 1[3?] m · Beda Hunter 1[6?] m · Robinson Hunter 1[2?] m · Lavinia Hunter · Mary J Hunter · William Hunter · [Josephine?] Hunter
+
+---
+
+### Lower Hunter block (~lines 25–34, dwelling/family numbers **333 / 378**):
+Transcribing stroke by stroke on the head-of-household line:
+
+- **Name:** `T` – `h` – `o` – `m` – `a` – `s` · `H` – `u` – `n` – `t` – `e` – `r` → **Thomas Hunter** ✓ clear
+- **Age:** `5` – `0` → **50** ✓ clear
+- **Sex:** `m` ✓
+- **Occupation:** `F` – `a` – `r` – `m` – `e` – `r` → **Farmer** ✓ clear
+- **Real estate value:** 4-digit number after Farmer. First digit: `1`. Second digit: strokes resolve to either `2` or `5` — the downstroke is present but the curve is ambiguous at this resolution. Third and fourth digits: `0` – `0`. I read **1[2 or 5]00** — I will not force `1500` onto strokes that could equally be `1200`. **UNRESOLVED.**
+- **State of birth (col. 10):** abbreviated, short entry — could be `Ky` but the letters are not individually clear at this scan density. **UNCERTAIN.**
+
+Next line (wife):
+- **Amy [or Mary?] Hunter · 4[1?] f** · birthplace column reads **England**
+
+Subsequent household members (sons/daughters): Sidney Hunter ~20m Farmer; Madison Hunter ~23m Farmer; Nelson Hunter; Virginia Hunter; Mary W Hunter; Ann Hunter; Sarah Hunter; William Hunter ~11m; Martin Hunter ~5m.
+
+---
+
+## Assessment against query: **Thomas Hunter 50 m Farmer 1500 Ky**
+
+| Field | Query | Seen | Status |
+|---|---|---|---|
+| Name | Thomas Hunter | Thomas Hunter | MATCH |
+| Age | 50 | 50 | MATCH |
+| Sex | m | m | MATCH |
+| Occupation | Farmer | Farmer | MATCH |
+| Estate value | 1500 | 1[2 or 5]00 — ambiguous digit | UNRESOLVED |
+| State of birth | Ky | unclear abbreviation | UNCERTAIN |
+
+The record is **structurally consistent** (right name, age, sex, occupation, correct era and geographic region). The estate value is the only field that could produce a MISMATCH, but the second digit will not resolve cleanly at this image resolution — I cannot confirm `1500` nor rule it out.
+
+---
+
+FINAL CONTROLS: **none provided** | TARGET: Thomas Hunter 50 m Farmer 1[2 or 5]00 [Ky uncertain] — 1850 US Census, Sept 2, household 333/378 | CONFIDENCE: medium (name/age/sex/occupation high-confidence match; estate value digit and state-of-birth column unresolvable at this resolution)

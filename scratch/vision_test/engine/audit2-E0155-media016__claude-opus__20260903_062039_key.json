@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a low-resolution page (309x400 px — a thumbnail). Report honestly: what surnames and date ranges ARE legible on this page? Is any entry for KILGORE or LEER (1889) or DUNCAN or MORISON (1905) readable? If not readable at this resolution, say UNREADABLE and describe what you CAN see."
+  }
+ },
+ "NOT_FOR_READER": true
+}

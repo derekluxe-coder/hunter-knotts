@@ -1,0 +1,35 @@
+**c1 — control image analysis**
+
+This is a multi-line Latin church record, not a single isolated word. The clearest identifiable proper name in the image — which I take as the calibration target — is on line 1, end position:
+
+> *baptizat[us/y]* **Nicolaus**
+
+Other readable elements for calibration: line 2 yields **Margaretha** and what looks like *rectoris* (abbreviated); line 5 yields **Nicolao** and *pastore ibidem*. The script is a Latin-German mix, Kurrent influence on lowercase strokes, humanist capitals.
+
+**c1 control word read: `Nicolaus`**
+
+---
+
+**c2 — control image analysis**
+
+Two text zones visible:
+- Top (smaller, lighter): partial strokes — looks like `…cken` or `ecken`, fragment only
+- Bottom (large, dominant): a boldly written cursive word with an ornate initial loop and terminal flourish
+
+Letter by letter on the large bottom word: capital G with loop → `e` → `o` → `r` → `g` → `i` → `i` (or `u` with a curl) → flourish/period
+
+**c2 control word read: `Georgii`** (Latin genitive — consistent with a church record naming convention)
+
+---
+
+**t1 — target image**
+
+The image is a uniform dark gray field (~RGB 70–80) with scattered dust specks and no differentiated ink strokes anywhere. No printed form text, no handwritten fills, no column headers, no county or year line are recoverable. The darkness is consistent with capturing the very top margin/binding shadow of a tightly-bound register — the actual heading row is either above the crop or lost to shadow.
+
+No county. No year. No name entries. Nothing resolves.
+
+---
+
+FINAL CONTROLS: c1=Nicolaus c2=Georgii | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

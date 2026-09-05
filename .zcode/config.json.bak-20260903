@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "image-viewer": {
+        "type": "stdio",
+        "command": "cmd.exe",
+        "args": ["/c", "C:\\Program Files\\nodejs\\npx.cmd", "--yes", "@modelcontextprotocol/server-filesystem", "C:\\Users\\derek\\hunter-knotts"],
+        "timeoutMs": 120000,
+        "enabled": true
+      }
+    }
+  }
+}

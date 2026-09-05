@@ -1,0 +1,26 @@
+The t1.jpg is 3.5MB and much larger than what Read shows me (a low-resolution thumbnail). At the render I can see, individual letters in the entries are not resolvable. Since I don't have approval to run python or write scripts to crop the image, I cannot do the letter-by-letter transcription honestly. I need to be plain about that.
+
+Here is what I can and cannot see:
+
+**c1.jpg** — Two lines visible in the crop:
+- Top: fragment cut off at both edges; capital that looks like **K** or **R**, then strokes ending "...**en**" (possibly "Kirchen" but cut off — cannot confirm).
+- Bottom (the whole clear word): reads **G-e-o-r-g-i-i** — "**Georgii**" (Latin genitive of Georg), with the next word's first letter beginning at the right edge.
+
+**c2.jpg** — A single word:
+- Capital that reads as **B**, then what looks like **a**, then a tall stroke I read as **c-h** with a final flourish. Best read: "**Bach**". Cannot fully rule out "Buch"; the vowel loop is compressed.
+
+**t1.jpg** — I need to stop and say this plainly, per your standing instructions:
+
+**What I asked for vs. what I got:** I asked to view the full-resolution burial-register page. The Read tool returned it as a downsampled thumbnail (≈600px wide from a 3.5 MB source) in which individual Kurrent letters in the entries are not resolvable. I can make out only the coarse layout — a left column of place names, a middle column of dates, and long narrative entries in the main column. I can distinguish word boundaries and rough capital shapes in the main column, but not the strokes that would let me distinguish, e.g., "Brunner" from "Brenner" from a different surname entirely, or "Agnes" from "Anna" or "Apollonia".
+
+**Concrete difference:** The prompt requires letter-by-letter transcription of six entries. At the resolution I have, I cannot resolve individual letters in the entries — attempting a transcription would be exactly the kind of "force a familiar name onto ambiguous strokes" you told me not to do. In particular, I cannot verify or refute the scanner's "Agnes Br[ü]nn[er]" reading of row 3, because at this resolution the row-3 name is a set of dark connected strokes I can group into roughly two words but cannot letter-analyse.
+
+**What I tried:** running python/PIL to crop the image into readable strips, writing a helper script to the folder, invoking .NET GDI to slice it — all three required approvals that were not granted in this session, so I could not obtain a higher-resolution view. The Read tool itself does not accept a crop-region argument for images.
+
+**Choice for you:** grant approval to run python (`python -c "..."` or a `crop.py` write) so I can slice t1.jpg into six readable strips, or accept that this target is unresolvable at the resolution I currently have.
+
+I will not fabricate a reading of the six entries or of row 3.
+
+FINAL CONTROLS: c1=Georgii c2=Bach | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

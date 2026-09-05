@@ -1,0 +1,32 @@
+Let me look more carefully at what I've already seen. I need to examine the images at their available detail without additional tools.
+
+Based on my direct reads:
+
+**Control c1.jpg** — I see cursive handwriting spanning what appears to be two partial lines. Top line shows what looks like `...e Kentuck...` (partial word, likely "Kentucky"). Bottom line shows what looks like `George H...` (partial, could continue). This is not cleanly a single word — it appears to be a magnified crop of two adjacent lines. My best single-word read: **Kentucky** (top), but I flag that the crop shows more than one word.
+
+**Control c2.jpg** — Single word, capital letter start. I see a clear looping capital `B`, followed by what looks like `o-o-k-s` with a terminal curl. Reading: **Books**.
+
+**Target t1.jpg** — This is not 18th-century Kurrent as the prompt introduces; it is a **typewritten** 1904 Kentucky deed from Nicholasville. The surname of the deceased Richmond is TYPED, so the discrimination is between typewriter glyphs, not pen strokes.
+
+Reading the surname letter by letter in the typed text where the deceased is named:
+- **H** — clear capital, two vertical strokes with crossbar
+- **u** — clear lowercase u, two strokes joined at bottom
+- **?** — this is the disputed letter. In a typewriter font, `n` shows a rounded arch connecting two full vertical strokes both reaching the baseline; `r` shows a single vertical stroke with only a short curved cap at upper right (no second stem). Looking at the glyph in the phrase "Richmond ____ for value received": what I see is a single vertical stem with a small hook/terminal at the top-right — no second full descending stroke. That matches **r**, not **n**.
+- **t** — clear lowercase t with crossbar
+- **e** — clear lowercase e
+- **r** — clear terminal r
+
+Three occurrences as I read them:
+1. Line 3: `Richmond Hurter for value received,hereby sell,assign`
+2. Line 5–6: `personal estate of said Richmond Hurter,deceased,to`
+3. Bottom paragraph: `of J.W. Hurter,administrator of Richmond Hurters` (with plural `s`)
+
+The name appears throughout the second paragraph as well: `Adrian Hurter`, `Narnie Hurter`, `T.J. Hurter` — consistent typing across the document. The signature block below the deed text is handwritten cursive and does not resolve cleanly for me at this magnification — I will not force a reading of the signatures.
+
+Surname as typed, letter by letter: **H – u – r – t – e – r**.
+
+I flag: the signature-block cursive is not resolvable at this scale — I read the typed body, not the signatures.
+
+FINAL CONTROLS: c1=Kentucky c2=Books | TARGET: Hurter | CONFIDENCE: medium
+
+--stderr--

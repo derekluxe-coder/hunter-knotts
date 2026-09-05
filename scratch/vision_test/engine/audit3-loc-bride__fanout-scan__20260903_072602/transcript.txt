@@ -1,0 +1,36 @@
+No control images were found in the directory — only t1.jpg is present. I'll proceed to read t1.jpg directly and note the absence of controls.
+
+**Observations on t1.jpg:**
+
+The image shows a two-page spread (page 72 left, page 73 right) of the Mechenried marriage register. Page 72 occupies roughly x=0.00–0.48 of the image.
+
+**Page 72 structure (left half):**
+- Top ~65%: earlier entries (months preceding November 1801)
+- Around y≈0.68: A new section header — reads as something like *Anno Domini 1801* or a month/year divider
+- Below that header: two (possibly three) 1801 marriage entries occupy the bottom of the strip
+
+**Locating "24ta Novembris" (Valentinus Werb):**
+
+The entry for 24ta Novembris appears to be the **final entry** on page 72. It occupies approximately the bottom 15% of the strip on the left-page side. Within a standard Kurrent marriage-register entry the structure is:
+
+| Line | Content |
+|---|---|
+| 1 | `Die 24ta Novembris…` (date) |
+| 2 | Officiating priest / location |
+| 3 | Groom: `Valentinus Werb` |
+| **4** | **Bride: `cum pudica Virgine …`** |
+| 5–6 | Witnesses |
+
+The bride line (line 4 of that entry) falls at approximately:
+
+**x0 ≈ 0.04, y0 ≈ 0.87, x1 ≈ 0.47, y1 ≈ 0.91**
+
+**Caveats:**
+- No control words were supplied; calibration is absent.
+- The image is rendered at reduced resolution; individual Kurrent letter-strokes cannot be resolved with certainty at this scale.
+- The date "24ta Novembris" and surname "Werb" are not individually readable at this zoom — I am relying on page structure (entry count, position relative to the 1801 header) rather than direct letter-by-letter verification.
+- Coordinate uncertainty is approximately ±0.03 in y and ±0.02 in x.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: x0=0.04, y0=0.87, x1=0.47, y1=0.91 | CONFIDENCE: low

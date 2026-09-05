@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the NAME COLUMN of an 1840 U.S. census page (Jessamine County, Kentucky), handwritten, one surname per row, numbered rows 1-~40. List every surname in order with its row number, letter by letter where uncertain. Flag the row number of any HUNTER (H-n-t-r shape). Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

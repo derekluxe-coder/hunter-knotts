@@ -1,0 +1,38 @@
+I've examined all three images. Let me transcribe them carefully.
+
+## Control words
+
+**c1.jpg** — Kurrent script, single word. The capital shows the tall looped form typical of Kurrent **B**, followed by what reads as **a-c-h** (short body letters, then a terminal h with the long descender). Reading: **Bach** (medium confidence — could also be "Buch"; the second stroke is ambiguous between a and u).
+
+**c2.jpg** — Two words visible. The lower, more legible word begins with a distinct looped **G**, then **e-o-r-g** with a final flourish; reads as **Georg** (or possibly **Georgi**). Upper word begins with a capital **K** but the right side is cropped — cannot resolve.
+
+## t1.jpg — gravestone transcription (line by line, as carved)
+
+Cleanly carved cartouche (high confidence):
+```
+GEORGE J.
+MEHLING,
+BORN
+JAN. 27, 1829,
+DIED
+NOV. 26, 1893.
+```
+
+Weathered verse on the base (partial — several words are eroded / lichen-obscured):
+```
+A faithful husband and father d[e]a[r]
+In sweet repose is sleeping here
+His painful loss is deeply [felt]
+But God can all our [illegible] [illegible]
+```
+The last line's final two words will not resolve cleanly — I can see word shapes but individual letters are lost to weathering. I will not guess at them.
+
+## Extracted fields
+
+- **Surname:** MEHLING
+- **Birth date:** JAN. 27, 1829
+- **Death date:** NOV. 26, 1893
+
+FINAL CONTROLS: c1=Bach c2=Georg | TARGET: George J. Mehling, born Jan. 27, 1829, died Nov. 26, 1893 | CONFIDENCE: high
+
+--stderr--

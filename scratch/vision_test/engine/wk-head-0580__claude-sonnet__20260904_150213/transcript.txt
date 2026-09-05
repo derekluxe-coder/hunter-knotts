@@ -1,0 +1,36 @@
+## Control image (c1.jpg)
+
+Two lines of cursive script visible:
+- **Top line** (partially cropped at frame top): terminal strokes only visible — ends in what appears to be **"rgen"** or similar; cannot fully resolve.
+- **Bottom line**: Capital **G**, then **e-o-r-g-i** followed by a period/comma stop → **"Georgi."**
+
+Control word: **Georgi**
+
+---
+
+## Target image (t1.jpg)
+
+This is an English-language printed Kentucky Death Register form — not German Kurrent. The form is clearly legible.
+
+**Page structure (top to bottom):**
+1. Large bold printed word: **"DEATH"** (top-left corner label)
+2. Black damaged/torn band below that
+3. Printed header row: **"DEATHS."** (left column block) — handwritten center text — **"DEATHS."** (right column block)
+4. Handwritten text in center between the two "DEATHS." headers reads: **"Jessamine Co"**
+5. Column headers: Name of Deceased | Color | Age | Sex | Condition | Occupation | Date of Death | Cause of Death | Place of Birth | Residence | Place of Death | Name of Parents | Birth-place of Father | Birth-place of Mother | Remarks
+
+**County/Year heading:** There is **no explicit** "Deaths registered in the County of X for the year Y" header line. Instead, the county name **"Jessamine Co"** is handwritten between the two printed "DEATHS." labels. No year appears in the heading itself.
+
+**Year inferred from first entry:** The Date of Death column for the first entry reads approximately **"Jan'y [2]7, 1876"** — year **1876**.
+
+**First visible entry line:**
+- **Name:** "Tab[i]tha Carter" (approximately — surname could be Canter or Garter; first stroke of surname is not fully clean)
+- **Date:** Jan'y [?]7, **1876**
+- **Cause:** Consumption
+- **Residence:** Jessamine [area]
+
+---
+
+FINAL CONTROLS: c1=Georgi | TARGET: Jessamine Co death register, no explicit year in heading — county "Jessamine Co" handwritten center of form header; year 1876 from first entry date; first entry "Tab[i]tha Carter, Jan'y [?]7 1876, Consumption" | CONFIDENCE: medium
+
+--stderr--

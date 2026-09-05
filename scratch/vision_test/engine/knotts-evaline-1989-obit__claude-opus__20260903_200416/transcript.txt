@@ -1,0 +1,50 @@
+I'll examine each image carefully.
+
+**Control c1.jpg:** A single word in dark cursive script. I see what appears to be a capital letter with a large loop (looks like "B" or possibly "Bay"), followed by short strokes. Reading letter-by-letter: capital-B, then a small loop that could be "a" or "o", then what appears to be "y" or "yd" with a descender. My best reading: "**Bayd**" or "**Boyd**" [?] — the descender on the final stroke and the initial capital-B shape are the clearest features. The initial small mark before the capital looks like an apostrophe or small "i".
+
+**Control c2.jpg:** Two lines of script. Upper line has what appears to be "**Ren**" or "**Kev**" [very unclear]. Lower line shows a clearer word beginning with a capital-G loop with descender, then what reads as "eorge" — best reading: "**George**". Confidence medium on lower word.
+
+**Target t1.jpg:** This is NOT 18th-century Kurrent — it is a clear 1989 English-language newspaper obituary screenshot with a right-side Ancestry.com metadata panel. The left edge is cropped off. Transcribing what is visible verbatim:
+
+**Newspaper column (left edge cropped):**
+- "...Knotts Sand and Gravel, which was"
+- "...husband **Henry J. Knotts**. He died"
+- "...had been married 60 years."
+- "...ong resident of Delaware County, a"
+- "...United Methodist Church and"
+- "...n Star of Alexandria."
+- "...de a son, **Duane Knotts**, Alexandria;"
+- "...(Mrs. Wayne) Morton, New Castle;"
+- "...Brunton, Bradenton, Fla.; four [grandchildren?]"
+- "...seven great-grandchildren."
+- "...e at 1 p.m. Tuesday in Richman [Funeral Home?]"
+- "...rial will be in Garde[ns of Memory?]"
+
+**Ancestry side-panel metadata (partially cropped right):**
+- NAME: Evale[ne] [L. Knotts]
+- RESIDENCE PLACE: R.R. [?]
+- DIED: March [?]
+- DEATH PLACE: Munc[ie]
+- AGE: 81
+- BURIAL PLACE: Gast[on]
+- SPOUSES: Henry [J. Knotts]
+- SIBLINGS: Perry [Brunton]
+- CHILDREN: Maxi[ne?], [Duane], [Vir?]
+
+**Key answers to your specific questions:**
+- **HUSBAND'S FULL NAME: Henry J. Knotts** — this is unambiguous, directly printed in the newspaper text. NOT Cecil, NOT Duane (Duane is her SON).
+- Son: Duane Knotts of Alexandria
+- Daughter: (Mrs. Wayne) Morton of New Castle
+- Brother: [Perry] Brunton of Bradenton, Fla.
+- Great-grandchildren: seven
+- Grandchildren: "four" (partially visible)
+- Funeral: 1 p.m. Tuesday, Richman [Funeral Home, cut off]
+- Burial: "Garde[ns of Memory?]" — Gaston (from side panel)
+- Death: March [?], Muncie, age 81
+- Church: United Methodist Church, Eastern Star of Alexandria
+
+Items I cannot resolve from this crop: her birth date, birth place, full first name spelling (Evalene from prompt, "Evale..." visible), exact death date, exact funeral home name, exact cemetery name, and the maiden name.
+
+FINAL CONTROLS: c1=Boyd[?] c2=George[?] | TARGET: 1989 English newspaper obituary for Evalene L. Knotts — husband is **Henry J. Knotts** (not Cecil, not Duane); son Duane Knotts of Alexandria; daughter Mrs. Wayne Morton of New Castle; brother [Perry] Brunton of Bradenton FL; seven great-grandchildren; services at Richman [Funeral Home], burial Gardens of Memory[?], Gaston; died March [?] in Muncie at age 81 | CONFIDENCE: high (for husband=Henry J. Knotts, printed plainly); medium overall (left edge cropped, some fields truncated)
+
+--stderr--

@@ -1,0 +1,410 @@
+{
+ "ok_targets": 35,
+ "unfiled": 22,
+ "targets": [
+  {
+   "target": "audit2-E0001-field9",
+   "ok_runs": [
+    "audit2-E0001-field9__claude-opus__20260903_063005"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "readings.json",
+    "events.json",
+    "verification_ledger.json",
+    "persons_joined.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-E0011-windmuehle",
+   "ok_runs": [
+    "audit2-E0011-windmuehle__claude-opus__20260903_061701"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-E0037-mary-age",
+   "ok_runs": [
+    "audit2-E0037-mary-age__claude-opus__20260903_062318"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-E0047-hurter-hunter",
+   "ok_runs": [
+    "audit2-E0047-hurter-hunter__claude-opus__20260903_062703"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "readings.json",
+    "verification_ledger.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-E0109-petrus-marriage",
+   "ok_runs": [
+    "audit2-E0109-petrus-marriage__claude-opus__20260903_060743"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-E0155-slevin-tipton-p185",
+   "ok_runs": [
+    "audit2-E0155-slevin-tipton-p185__claude-opus__20260903_070651"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "events.json",
+    "verification_ledger.json",
+    "persons_joined.json"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-folio39-1776-entry",
+   "ok_runs": [
+    "audit2-folio39-1776-entry__claude-opus__20260903_055628"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-folio72-1801-page-content",
+   "ok_runs": [
+    "audit2-folio72-1801-page-content__claude-opus__20260903_054409"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit2-folio97-1777-page-content",
+   "ok_runs": [
+    "audit2-folio97-1777-page-content__claude-opus__20260903_055201"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "audit3-folio72-bride-line",
+   "ok_runs": [
+    "audit3-folio72-bride-line__claude-opus__20260903_072831"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "brunton-gilbert-1921-obit",
+   "ok_runs": [
+    "brunton-gilbert-1921-obit__claude-opus__20260903_200543"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "sources.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c025-wlh-1936-birth-cert",
+   "ok_runs": [
+    "c025-wlh-1936-birth-cert__claude-opus__20260903_173055"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "events.json",
+    "sources.json",
+    "persons_joined.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c035-dec-08_0027-jan1779",
+   "ok_runs": [
+    "c035-dec-08_0027-jan1779__claude-opus__20260903_063733"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c035-dec-08_0029-r3",
+   "ok_runs": [
+    "c035-dec-08_0029-r3__claude-opus__20260903_064758"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c050-brunton-cert-1921",
+   "ok_runs": [
+    "c050-brunton-cert-1921__claude-opus__20260903_160538"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c050a-brunton-cert-1921-own",
+   "ok_runs": [
+    "c050a-brunton-cert-1921-own__claude-opus__20260903_161603"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c050b-may-mehling-1974-cert",
+   "ok_runs": [
+    "c050b-may-mehling-1974-cert__claude-opus__20260903_171437"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "c050c-harryN-stephens-1983-cert",
+   "ok_runs": [
+    "c050c-harryN-stephens-1983-cert__claude-opus__20260903_172156"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "e0210-anton-brnar-f45",
+   "ok_runs": [
+    "e0210-anton-brnar-f45__claude-opus__20260903_025142"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "f0215-george-mehling-stone",
+   "ok_runs": [
+    "f0215-george-mehling-stone__claude-opus__20260903_050703"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "readings.json",
+    "sources.json",
+    "verification_ledger.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "f0216-margaretha-mehling-stone",
+   "ok_runs": [
+    "f0216-margaretha-mehling-stone__claude-opus__20260903_051803"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "readings.json",
+    "sources.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-martha-1917-obit",
+   "ok_runs": [
+    "hunter-martha-1917-obit__claude-opus__20260903_194957",
+    "hunter-martha-1917-obit__claude-opus__20260903_195930"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "sources.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-thomas-1840-census-q1",
+   "ok_runs": [
+    "hunter-thomas-1840-census-q1__claude-opus__20260903_203600"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-thomas-1840-census-q2",
+   "ok_runs": [
+    "hunter-thomas-1840-census-q2__claude-opus__20260903_203600"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-thomas-1840-namecol",
+   "ok_runs": [
+    "hunter-thomas-1840-namecol__claude-opus__20260903_205426"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-thomas-1840-right-names",
+   "ok_runs": [
+    "hunter-thomas-1840-right-names__claude-opus__20260903_204936"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-thomas-1840-row23-name",
+   "ok_runs": [
+    "hunter-thomas-1840-row23-name__claude-opus__20260903_204504"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "hunter-thomas-1840-row23-tallies",
+   "ok_runs": [
+    "hunter-thomas-1840-row23-tallies__claude-opus__20260903_204505"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "knotts-evaline-1989-obit",
+   "ok_runs": [
+    "knotts-evaline-1989-obit__claude-opus__20260903_200416"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "sources.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "mehling-may-1974-obit",
+   "ok_runs": [
+    "mehling-may-1974-obit__claude-opus__20260903_200839"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "sources.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "stephens-harryN-1983-obit",
+   "ok_runs": [
+    "stephens-harryN-1983-obit__claude-opus__20260903_200840"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "sources.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "tg-idx-0004-right-bru",
+   "ok_runs": [
+    "tg-idx-0004-right-bru__claude-opus__20260903_205425"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "walker-samuel-1944-cert-bottom",
+   "ok_runs": [
+    "walker-samuel-1944-cert-bottom__claude-opus__20260903_192459"
+   ],
+   "verdict": "UNFILED",
+   "evidence": [],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "walker-samuel-1944-cert-top",
+   "ok_runs": [
+    "walker-samuel-1944-cert-top__claude-opus__20260903_192451"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "events.json",
+    "sources.json",
+    "persons_joined.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  },
+  {
+   "target": "walker-samuel-1944-obit",
+   "ok_runs": [
+    "walker-samuel-1944-obit__claude-opus__20260903_194943"
+   ],
+   "verdict": "FILED",
+   "evidence": [
+    "events.json",
+    "sources.json",
+    "persons_joined.json",
+    "(scratch register/batch scripts)"
+   ],
+   "media_named_in_runs": [],
+   "audit_job_image": ""
+  }
+ ]
+}

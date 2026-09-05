@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a screenshot of a newspaper obituary from the Lexington Herald (Kentucky), 16 Aug 1944, for Samuel Walker. Transcribe the obituary COMPLETELY, word for word, including survivors, siblings, children, funeral arrangements, burial place, church, and occupation. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

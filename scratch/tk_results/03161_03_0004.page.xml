@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.50.2:model_id=579509:date=02_09_2026_07:51</Creator>
+        <Created>2026-09-02T07:51:40.193+02:00</Created>
+        <LastChange>2026-09-02T07:51:49.596+02:00</LastChange>
+        <TranskribusMetadata docId="18597237" pageId="126653895" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=UISCPVOVBMHNGUOROXUSZAVL" imageId="107929777"/>
+    </Metadata>
+    <Page imageFilename="03161_03_0004.jpg" imageWidth="1617" imageHeight="2727">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="643,956 643,1439 1123,1439 1123,956"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="850,1048 860,1046 873,1054 878,1051 889,1054 902,1041 917,1041 917,921 903,917 897,920 887,913 881,918 871,917 861,926 850,926"/>
+                <Baseline points="855,1003 887,1005 919,1003"/>
+                <TextEquiv>
+                    <Unicode>III.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="672,1117 716,1128 752,1105 815,1144 847,1129 928,1136 1005,1109 1056,1136 1094,1122 1095,1047 1068,1032 1012,1061 993,1045 962,1058 910,1040 803,1062 754,1039 673,1062"/>
+                <Baseline points="677,1099 703,1099 729,1099 755,1099 782,1099 808,1099 834,1099 860,1099 887,1099 913,1099 939,1099 965,1098 992,1097 1018,1097 1044,1097 1070,1095 1097,1091"/>
+                <TextEquiv>
+                    <Unicode>Namens Register</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="826,1233 852,1228 869,1211 881,1224 891,1218 910,1234 914,1135 891,1128 877,1138 863,1139 845,1126 830,1132"/>
+                <Baseline points="833,1187 859,1187 886,1185 913,1185"/>
+                <TextEquiv>
+                    <Unicode>der</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="638,1314 672,1296 771,1333 807,1313 874,1333 935,1312 1039,1350 1103,1341 1122,1335 1121,1183 971,1239 868,1212 817,1245 742,1195 682,1226 637,1211"/>
+                <Baseline points="643,1285 668,1282 693,1282 718,1283 744,1284 769,1285 794,1285 819,1287 845,1287 870,1287 895,1287 920,1287 946,1289 971,1287 996,1285 1021,1285 1047,1285 1072,1286 1097,1290 1123,1293"/>
+                <TextEquiv>
+                    <Unicode>sterbe-Buches</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="702,1421 793,1458 873,1459 905,1481 934,1464 1001,1464 1054,1484 1057,1345 904,1312 852,1344 779,1345 763,1360 737,1343 703,1359"/>
+                <Baseline points="707,1415 732,1411 757,1409 782,1407 807,1407 832,1408 857,1409 882,1409 907,1407 932,1407 957,1406 982,1405 1007,1404 1032,1403 1057,1405"/>
+                <TextEquiv>
+                    <Unicode>von 1747 bis 1820</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="1309,95 1309,247 1399,247 1399,95"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1305,206 1325,205 1333,211 1342,208 1360,216 1399,213 1398,156 1362,157 1354,162 1347,155 1303,140"/>
+                <Baseline points="1309,197 1339,195 1369,197 1399,197"/>
+                <TextEquiv>
+                    <Unicode>120</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

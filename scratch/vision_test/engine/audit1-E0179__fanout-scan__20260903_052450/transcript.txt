@@ -1,0 +1,50 @@
+**Note on controls:** No control image files were found in the audit directory — only `t1.jpg` exists. I cannot calibrate from controls; proceeding directly to the target.
+
+---
+
+**Note on medium:** This is not Kurrent handwriting. The image is a photograph of a carved stone grave marker in Roman block capitals. I am reading it as engraved text.
+
+---
+
+## t1.jpg — Gravestone transcription
+
+**Upper panel (Mathew Jones):**
+```
+MATHEW JONES
+REVOLUTIONARY SOLDIER
+BORN MAR. 18, 1758
+DIED JULY 18, 1836
+```
+
+**Lower panel (Mary):**
+```
+MARY
+WIFE OF
+M. JONES
+BORN SEPT. 30, 1768
+DIED JUNE 10, 182[6 or 8]
+```
+
+**Year uncertainty — Mary's death:** The last digit of the death year is the critical character. Comparing to other numerals carved on the same stone:
+- The "8" glyphs visible in `1758` and `1768` show two clearly closed loops stacked vertically.
+- The final digit in Mary's year shows what reads as a **single closed bottom loop with an upward stroke** — consistent with **6**, not 8.
+- Image degradation prevents certainty; the digit could be 8 if the upper loop is lost to erosion or low resolution.
+
+**My reading:** `DIED JUNE 10, 1826`
+
+---
+
+## Claim assessment
+
+| Claim element | Stone reads | Result |
+|---|---|---|
+| MARY | MARY | MATCH |
+| WIFE OF M. JONES | WIFE OF / M. JONES | MATCH |
+| DIED JUNE 10 | DIED JUNE 10 | MATCH |
+| 1828 | 182**6** (last digit reads as 6) | **MISMATCH** |
+
+Name, relationship, and month-day are confirmed. The year digit reads as **6** (1826), not **8** (1828). This is a two-year discrepancy.
+
+---
+
+FINAL CONTROLS: none provided | TARGET: MARY / WIFE OF M. JONES / BORN SEPT. 30, 1768 / DIED JUNE 10, 1826 | CONFIDENCE: medium

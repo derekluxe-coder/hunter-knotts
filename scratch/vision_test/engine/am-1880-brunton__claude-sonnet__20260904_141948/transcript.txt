@@ -1,0 +1,36 @@
+**CONTROL — c1**
+
+Two lines visible:
+- Top (partial crop): `...c K e n...` — cut off, fragment only
+- Bottom (full word): capital **G** · **e** · **o** · **r** · **g** · **i** — terminal stroke after the *i* is a trailing flourish, not a separate letter
+
+Control reads: **Georgi**
+
+---
+
+**TARGET — t1 (1880 Indiana Census, ED 56, sheet 324C — Brunton household)**
+
+The image is a FamilySearch viewer screenshot; the right-side index panel confirms the household anchor (James F Brunton, LD5B-8FN, parents Noah L. and Louisa, siblings Ada M. and Gilbert A.). The census leaf itself occupies the left ~75% of the frame at reduced screenshot resolution — individual strokes are legible at the word level but not reliably at the letter level for all cells.
+
+Reading the five household rows (English cursive, not Kurrent):
+
+| # | Name | Rel | S | R | Age | Occ | Born | Fa born | Mo born |
+|---|------|-----|---|---|-----|-----|------|---------|---------|
+| 1 | Noah L. Brunton | Head | M | W | 52 | Farmer | [Ohio or Ind — stroke ambiguous] | [?] | [?] |
+| 2 | Louisa [Brunton] | Wife | F | W | 44 | Keeping house | Ohio | [?] | [?] |
+| 3 | James [Brunton] | Son | M | W | 21 | Farm labor[er] | Ind | Ohio | Ohio |
+| 4 | Ada M. [Brunton] | Dau | F | W | 14 | At home | Ind | Ohio | Ohio |
+| 5 | Gilbert A. [Brunton] | Son | M | W | 12 | At home | Ind | Ohio | Ohio |
+
+**Differences / flags vs. expected:**
+
+1. **James middle initial**: The FamilySearch index panel (readable in the screenshot) records him as **James F. Brunton** (1859–1946). The index list in the prompt omits the middle initial. Whether the 'F' is visible on the census line itself cannot be confirmed at this resolution — the given-name cell reads "James" and a possible initial stroke follows but is not unambiguous.
+2. **Noah's birthplace**: Expected list does not specify; the census cell is ambiguous between Ohio and Indiana at this crop size — strokes will not fully resolve. Mark **[?]**.
+3. **Parents' birthplaces for Noah and Louisa rows**: The parent-born columns for rows 1–2 are not resolvable at this resolution — mark **[?]**.
+4. All five expected household members are present; ages, relationships, and sequence match the index exactly. No additional members or missing members observed.
+
+---
+
+FINAL CONTROLS: c1=Georgi | TARGET: Noah L. Brunton (52, Head, born [?]), Louisa (44, Wife, Ohio), James [F.] (21, Son, Ind, Farm laborer), Ada M. (14, Dau, Ind, At home), Gilbert A. (12, Son, Ind, At home) — James middle initial 'F' flagged; Noah birthplace unresolvable | CONFIDENCE: medium
+
+--stderr--

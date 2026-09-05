@@ -1,0 +1,45 @@
+No control images were supplied — the parentheses in "CONTROL images ()" are empty, so there is nothing to calibrate against. I will proceed directly to t1.jpg.
+
+---
+
+## t1.jpg — Document Reading
+
+**Document type:** 18th-century church parish register (Pfarrmatrikel / Kirchenbuch), entries in Latin/German mix, written in Kurrent hand.
+
+**Structural elements I can read with confidence:**
+
+| Element | Reading | Confidence |
+|---|---|---|
+| Year marker (center-left, large script) | `Annus Domini MDCCLI` (= 1751) | High |
+| Month heading (right page, top area) | `Ianuarius` | High |
+| Folio/year markers (top corners) | `1750 6` (left) · `1751 7` (right) — folio 6 and 7 | Medium |
+| Location name | `Humbrechtshausen` — appears **3–4 times** across both pages | High |
+| Location names (other) | `Machenrieth` or similar · `Klein Steinbach` or similar — readable but uncertain | Low |
+
+---
+
+**Target-element search — letter by letter where attempted:**
+
+- **`Humbrechtshausen`** — *present and legible*, confirmed.
+- **`die [8]va Augusti`** — Right page shows `Ianuarius`; left page upper section shows entries whose month I cannot resolve cleanly. The day numeral and month name in the upper-left Humbrechtshausen entry will not resolve: the strokes after `die` read as two characters (`[?][?]va`) but whether the numeral is `8` or another digit (possibly `4` or `9`) I cannot determine. Month word following: ambiguous — 5–6 strokes, could be `Julii`, `Augusti`, or `Septembris`; I will not force a reading.
+- **`Adolescens`** — a word of this length appears before a name in the upper-left entry but individual letters are too compressed to confirm `A-d-o-l-e-s-c-e-n-s`.
+- **`Joannes Petrus Brünner`** — A two-word given name followed by a surname is visible in that entry slot. First name cluster: `J[o/a]-[a/n]-[n/u]-e-s` possible; second given name: `P-[e/r]-t-r-u-s` possible but strokes will not lock. Surname: ends in what could be `-n-n-e-r`; the opening consonant cluster is ambiguous (`Br-` vs `Gr-`); umlaut diacritic: **cannot confirm** presence of `ü`.
+- **`sartor`** — a 6-letter word in the expected occupation slot; I can see `s-[a]-r-t-[o]-r`-like strokes but the interior letters are not sharp enough to confirm unambiguously.
+- **`pastoris ovium`** — a two-word phrase is present in the father's description slot; `pastoris` is plausible (7 letters, the `p` descender and `t`-stroke are suggestive) but `ovium` is too compressed to confirm letter-by-letter.
+- **`p:m:`** — abbreviation strokes after the father's name: two short strokes with punctuation marks visible; consistent with `p:m:` but I cannot rule out `p:f:` or similar.
+- **`et Mariae conjugum`** — an `et` connector and a feminine name are present; the name has 5–6 letters. Whether it is `Mariae` vs another name I cannot confirm.
+- **`filius legitimus`** — phrase-length text ends the entry; `filius` and `legitimus` are common closings and the letter-count fits, but I will not assert a confirmed read.
+
+---
+
+**Key structural observation:** The right page is clearly in the January–February range (Ianuarius heading). The entry for `die [8]va Augusti` would fall in summer — either in the upper section of the left page (possibly August 1750) or on a page not visible in this scan. The upper-left section is the only plausible candidate visible here.
+
+---
+
+**Verdict:**
+
+The upper-left `Humbrechtshausen` entry has the correct structural form (location → day → month → *Adolescens* or equivalent → two given names → surname → occupation → father's name → father's occupation → `p:m:` → mother's name → `conjugum filius legitimus`), and the shapes present are *consistent with* but do not *confirm* the target strings. The day number, month name, given names, and surnames will not resolve cleanly enough to call MATCH. I cannot call MISMATCH either because no stroke actively contradicts the target.
+
+---
+
+FINAL CONTROLS: none provided | TARGET: Humbrechtshausen confirmed · die [?]va [month unresolvable] · Adolescens [J?][P?] [Br?nner?] · sartor plausible · pastoris [ovium?] plausible · p:m: plausible · [Mariae?] conjugum filius legitimus plausible — entry structure matches template but names/date unresolvable letter-by-letter | CONFIDENCE: low

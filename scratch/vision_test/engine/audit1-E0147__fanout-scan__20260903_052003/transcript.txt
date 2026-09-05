@@ -1,0 +1,47 @@
+**Note on controls:** No control images were provided — the parentheses in your prompt were empty. I'll proceed directly to t1.jpg.
+
+---
+
+## Full transcription of t1.jpg
+
+This is English cursive (not Kurrent), circa 1800, from what appears to be an American county clerk's office. It is clearly legible.
+
+```
+Garrard Sct.
+
+    I do hereby Certify that bond and
+Security has been taken in my Office according to
+Law for a Licence to Issue for a Marriage intended bet-
+ween Thomas Reynolds and Catherine Willis
+These are therefore to Licence and Permit you to join
+together in holy Estate of Matrimony the said Thomas
+and [ff] Catherine   and for so doing this shall be your
+sufficient Warrant given under my hand this
+21st day of Oct. 1800
+
+                              Benj Letcher. C.C.
+```
+
+Notes on uncertain strokes:
+- "Sct." — the abbreviation is standard for *Scilicet* (legal "to wit"), marking county jurisdiction; strokes confirm S-c-t.
+- "[ff]" — two minims before "Catherine" on the second mention; looks like an abbreviation flourish, possibly "ff" or a stylized "the". Will not resolve further.
+- "Benj Letcher. C.C." — signature; C.C. = County Clerk.
+
+---
+
+## Consistency check against the cited record
+
+| Element | Cited text | Document reads | Status |
+|---|---|---|---|
+| Jurisdiction | Garrard Sct. | Garrard Sct. | ✓ |
+| Certify bond/security | "I do hereby Certify that bond and security has been taken in my Office according to Law" | Exact | ✓ |
+| Licence phrase | "for a Licence to issue for a Marriage intended between" | "for a Licence to Issue for a Marriage intended between" | ✓ |
+| Groom | Thomas Reynolds | Thomas Reynolds | ✓ |
+| Bride | Catherine Willis | Catherine Willis | ✓ |
+| "given under my hand thi[s]" | Yes | "given under my hand this 21st day of Oct. 1800" | ✓ |
+
+**MATCH** — every named element in the citation appears verbatim in the document.
+
+---
+
+FINAL CONTROLS: none provided | TARGET: Garrard Sct. — I do hereby Certify that bond and Security has been taken in my Office according to Law for a Licence to Issue for a Marriage intended between Thomas Reynolds and Catherine Willis — These are therefore to Licence and Permit you to join together in holy Estate of Matrimony the said Thomas and [ff] Catherine — and for so doing this shall be your sufficient Warrant given under my hand this 21st day of Oct. 1800 — Benj Letcher. C.C. | CONFIDENCE: high

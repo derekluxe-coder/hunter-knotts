@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:header="http://www.w3.org/1999/xhtml">
+<head>
+     <title>GEDBAS - New Search</title>
+
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="/images/favicon.ico"
+          type="image/x-icon"/>
+
+    <link rel="stylesheet" href="/css/main.css"/>
+    <link rel="stylesheet" href="/webjars/bootstrap/5.3.8/css/bootstrap.min.css" media="screen"/>
+    <link rel="stylesheet" href="/webjars/datatables/2.3.7/css/dataTables.dataTables.min.css" media="screen" />
+    <link rel="stylesheet" href="/webjars/datatables/2.3.7/css/dataTables.bootstrap5.min.css" media="screen" />
+
+
+    <link rel="canonical" href="https://gedbas.genealogy.net/" />
+
+    
+</head>
+<body>
+<div id="globalWrapper">
+    <div id="column-content">
+        <div id="content">
+            <a name="top" id="top"></a>
+            <div id="bodyContent">
+                <h1>New Search</h1>
+                
+
+                
+                <section>
+    <form action="/search/simple">
+        <div class="row py-1">
+            <div class="col-sm-2">
+                <label for="lastname">Family name</label>
+            </div>
+            <div class="col-sm-10">
+                        <input type="text" id="lastname" name="lastname"/>
+            </div>
+        </div>
+        <div class="row py-1">
+            <div class="col-sm-2">
+                <label for="firstname">First name</label>
+            </div>
+            <div class="col-sm-10">
+                <input type="text" id="firstname" name="firstname"/>
+            </div>
+        </div>
+        <div class="row py-1">
+            <div class="col-sm-2">
+                <label for="placename">Place name</label>
+            </div>
+            <div class="col-sm-10">
+                <input type="text" id="placename" name="placename"/>
+            </div>
+        </div>
+        <div class="row py-1">
+            <div class="col-sm-2">
+                <label for="timelimit">Time limit</label>
+            </div>
+            <div class="col-sm-10">
+                <select name="timelimit" id="timelimit">
+                    <option value="none">no limit</option>
+                    <option value="week">last week</option>
+                    <option value="month">last month</option>
+                    <option value="year">last year</option>
+                </select>
+            </div>
+        </div>
+
+        
+
+        <div class="row py-2">
+            <div class="col-sm-12"><input type="submit" class="btn btn-primary" value="Search"/></div>
+        </div>
+    </form>
+</section>
+
+                <div class="visualClear"></div>
+            </div>
+        </div>
+    </div>
+    <div id="column-one">
+        <div id="p-logo">
+            <a href="/"
+               style="background-image: url(/images/compgen-logo-144.png);"></a>
+        </div>
+
+        <div class="portlet">
+            <h5>Actions</h5>
+
+            <div class="pBody">
+                <ul>
+                    <li id="main-search"><a href="/">New Search</a></li>
+                    <li><a href="/statistics">Statistics</a></li>
+                    <li><a href="/names/list">Lastnames</a></li>
+                    <li><a href="/names/places">Places</a></li>
+                    
+
+                    <li id="main-select-language"><a href="/language">Select language</a></li>
+                    <li><a href="/start/login">Login</a></li>
+                    <li><a href="https://team.genealogy.net/signup/" class="external">Register new account</a></li>
+                    
+                    <li><a class="external"
+                           href="https://wiki.genealogy.net/GEDBAS/FAQ">Help</a></li>
+                    <li><a class="external" href="https://discourse.genealogy.net/c/compgen-projekte/gedbas/166">Forum for technical questions</a></li>
+                    <li><a class="external" href="mailto:gedbas-support@genealogy.net">Email to the admins</a></li>
+
+                </ul>
+            </div>
+        </div>
+
+        
+
+        
+
+
+        <div class="visualClear"></div>
+    </div>
+    <footer id="footer">
+        <p>
+            <span>GEDBAS is a service of the <a href="https://compgen.de">Verein für Computergenealogie</a>.</span>
+            <br/>
+            <span>Software development: Dr. Jesper Zedlitz</span>
+            <br/>
+            <a href="https://www.compgen.de/impressum/">Imprint</a>
+            -
+            <a href="https://www.compgen.de/datenschutzerklaerung/">Privacy</a>
+        </p>
+
+    </footer>
+    
+
+</div>
+<div id="menu">
+<ul id="menue-row">
+<li class="home-tab"><a href="https://www.genealogy.net" title="To the main page of genealogy.net">Home</a></li>
+<li class="home-tab"><a href="https://wiki.genealogy.net/" title="Genealogical wiki, the information center (in German)">GenWiki</a></li>
+<li class="home-tab"><a href="https://wiki.genealogy.net/Computergenealogie" title="Our magazine 'Computergenealogie' (in German)">Magazine</a></li>
+<li class="home-tab"><a href="https://team.genealogy.net/group/treffpunkt/event/calendar/" title="Genealogical Event Calendar (in German)">Events</a></li>
+<li class="home-tab"><a href="https://wiki.genealogy.net/Portal:Regional_Research" title="Help for regional research (in German)">Regional research</a></li>
+<li class="db-tab"><a href="https://wiki.genealogy.net/Portal:Databases" title="Join-in database projects at genealogy.net (in German)">Databases</a></li>
+<li class="home-tab"><a href="https://www.digibib.genealogy.net/viewer/" title="Digital library - scanned genealogical literature (mostly German)">DigiBib</a></li>
+<li class="home-tab"><a href="https://des.genealogy.net" title="Data Entry System">DES</a></li>
+<li class="home-tab"><a href="https://wiki.genealogy.net/Kategorie:Genealogiesoftware" title="Software for genealogists (in German)">Software</a></li>
+<li class="home-tab"><a href="https://discourse.genealogy.net" title="Exchange with other people! ">Communication</a></li>
+<li class="home-tab"><a href="https://forum.genealogy.net" title="The genealogical forum (in German)">Forum</a></li>
+<li class="home-tab"><a href="https://wiki.genealogy.net/Portal:Societies" title="List of genealogical societies in German speaking areas">Societies</a></li>
+<li class="home-tab"><a href="https://wiki.genealogy.net/Portal:Praktische_Hilfe" title="Help for beginning genealogists (in German)">Help/FAQs</a></li>
+</ul>
+<ul id="menue-subrow">
+<li class="db-tab-active"><a href="https://gedbas.genealogy.net?lang=en" title="Genealogical Database - collected personal data (in German)">GEDBAS</a></li>
+<li class="db-tab"><a href="https://gov.genealogy.net/?lang=en" title="GOV - the historical gazeteer">GOV</a></li>
+<li class="db-tab"><a href="https://ofb.genealogy.net" title="Local Heritage Books - online (in German)">Local Heritage Book</a></li>
+<li class="db-tab"><a href="https://adressbuecher.genealogy.net" title="Database of historic city directories addressbooks (in German)">City directories</a></li>
+<li class="db-tab"><a href="https://familienanzeigen.genealogy.net/" title="Database of transcribed published personal columns (in German)">Personal columns</a></li>
+<li class="db-tab"><a href="https://grabsteine.genealogy.net/" title="Find a grave (in German)">Tombstones</a></li>
+<li class="db-tab"><a href="https://des.genealogy.net/eingabe-verlustlisten/search?lang=en" title="Data entry of the WW I Casualty List">WW I Casualty List</a></li>
+<li class="db-tab"><a href="https://meta.genealogy.net/?lang=en" title="Searching for persons in all database projects (name, living places)">Meta Search</a></li>
+</ul>
+</div>
+
+<script type="text/javascript" src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+<script type="text/javascript" src="/webjars/bootstrap/5.3.8/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/webjars/datatables/2.3.7/js/dataTables.min.js"></script>
+<script type="text/javascript" src="/webjars/datatables/2.3.7/js/dataTables.bootstrap5.min.js"></script>
+
+
+
+<!-- Matomo -->
+<script type="text/javascript">
+    var _paq = window._paq || [];
+    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+        var u="//matomo.genealogy.net/";
+        _paq.push(['setTrackerUrl', u+'matomo.php']);
+        _paq.push(['setSiteId', '1']);
+        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+        g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+</script>
+<noscript><p><img src="//matomo.genealogy.net/matomo.php?idsite=3&amp;rec=1" style="border:0;" alt="" /></p></noscript>
+<!-- End Matomo Code -->
+</body>
+</html>

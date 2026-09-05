@@ -1,0 +1,2 @@
+POST /sign-in identifier form -> fields [allow-passkeys, captcha, is-brave, js-available, state, username, webauthn-*]
+POST -> 400 Bad Request (captcha token empty)

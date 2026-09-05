@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the BOTTOM HALF of a Kentucky death certificate from 1944. Transcribe EVERY filled field: cause of death, duration, informant name, filing date, registrar, burial place and date, undertaker, certificate number. State exactly what each field reads. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

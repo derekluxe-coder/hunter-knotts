@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a double page of an 18th-century German Catholic baptism register. Find the February 1777 baptism of Anna Dorothea, child of Kaspar Brüner and Agnes nata Heinlein. Transcribe that entry letter by letter including the levante (godparent) line. Also state whether the godparent line contains the words 'Levante Nicolao Brüner pastore' or any Brüner godparent. Answer MATCH / MISMATCH / UNREADABLE for each claim, transcribing only what the ink supports."
+  }
+ },
+ "NOT_FOR_READER": true
+}

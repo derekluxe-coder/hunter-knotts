@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a strip of the 1900 US census. Read Levi Hunter's row: his marital status column (M, W, D, or S with years married). What EXACTLY is written? State MATCH / MISMATCH / UNREADABLE for the claim '1900: M 19'."
+  }
+ },
+ "NOT_FOR_READER": true
+}

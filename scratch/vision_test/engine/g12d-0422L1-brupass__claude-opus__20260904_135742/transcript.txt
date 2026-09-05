@@ -1,0 +1,30 @@
+I have carefully studied both images at the resolution available to me via the Read tool. My attempts to programmatically zoom (Python/PIL, ffmpeg, .NET Drawing, or write a helper script) were all blocked by permissions, so I only have the whole-image renderings you can see above.
+
+**Honest observation of what I can see:**
+
+**c1.jpg (control):**
+- Two Kurrent words stacked vertically on a dark-stained page fragment.
+- Bottom word is unambiguously the Latin **"Georgii"** — clear G with looped body, then "e-o-r-g-i-i" (genitive of Georgius; a common formulaic element in Latin marriage records).
+- Top word is partial (only the lower half of the letters is in the crop); the visible tails/loops are consistent with an ending "-en" or "-em" but the initial letters are cut off — I cannot honestly transcribe it.
+
+**t1.jpg (target — Mechenried register, Maius entry):**
+- Page number "38" (or "38'") top-left.
+- Upper half of the page is the **Januarius** entry for 23 January (Mechenried, involving one Martinus Waldendorff/Waldendorf and a widow Anna Schühin, witnesses Valentinus Wörtmann and Casparus [Roth?]) — not the target.
+- Middle: calligraphic **"Maius"** heading.
+- Beneath that, the marriage entry begins **"In facie fidelium Copulatus est Joannes / Georgius …"** — but at the resolution delivered to me, the entry occupies only the last ~2 lines of the frame and is **cut off at the bottom of the crop**. The bride's name, her parents, the date, and the witnesses are **not in this image at all**.
+- For the groom's surname on the second line of the Maius entry: I can see an initial with the descending/looped stem of a Kurrent B/P (indistinguishable at this resolution), followed by 3–5 minim-and-loop strokes and a Latin -us/-ius ending. I cannot honestly separate those middle strokes into "r-u" versus "a-u" versus "a-ss" versus "r-n" at the pixel density I am being shown. Forcing a reading would violate the explicit instruction not to.
+
+**Answers to (a)–(g):**
+- (a) Groom's forenames: **Joannes Georgius** — legible.
+- (b) Groom's FULL SURNAME: **unresolvable at this resolution.** Initial letter is a tall looped ascender consistent with either B or P. The strokes that follow are compatible with r-u but also with a-u / a-ss / r-n; I will not commit to one without a higher-res crop.
+- (c) Father's name and title: title **"ludimagister"** (schoolmaster) is consistent with the visible "ludi mag…" fragment on the third line of the entry; the father's given name is **not visible in the frame** (it would be further into the cut-off portion).
+- (d) Bride's forename and surname: **not visible in this crop.**
+- (e) Her parents: **not visible in this crop.**
+- (f) Date: the small marginal figure next to "Mech…" reads as **"5"** (i.e., 5 Maii) but I cannot be certain it isn't another digit; the day-line of the entry itself is below the crop.
+- (g) Witnesses: **not visible in this crop.**
+
+I am reporting this honestly rather than fabricating a plausible-sounding transcription — the requested fields simply are not in the pixels I've been given, and my tooling to enlarge/crop was blocked.
+
+FINAL CONTROLS: c1=Georgii | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

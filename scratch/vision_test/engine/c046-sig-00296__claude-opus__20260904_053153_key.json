@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Monroe",
+   "name": "monroe",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Missouri",
+   "name": "missouri",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a magnified band from an 1855 Missouri pension affidavit page (English cursive), expected to contain the two witnesses' SIGNATURES (possibly beside or below a line of affidavit text, possibly with an x mark between given name and surname). Transcribe every name-like stroke group letter by letter. For each, state the given name's first letter and the letters between initial and surname with stroke descriptions. If the band shows only body text with no signatures, say 'no signatures in band' and transcribe the first full line instead. Do not normalize spellings."
+  }
+ },
+ "NOT_FOR_READER": true
+}

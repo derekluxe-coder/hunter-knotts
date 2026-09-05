@@ -1,0 +1,25 @@
+**No CONTROL images were provided** — the prompt's parentheses are empty, so there is nothing to calibrate against.
+
+---
+
+**t1.jpg — Transcription**
+
+The document is **typewritten English**, not Kurrent handwriting. It shows a tabular register with four columns (reference number · date · name 1 · name 2). Three rows are visible:
+
+| Ref | Date | Name 1 | Name 2 |
+|-----|------|--------|--------|
+| 4-309 | 27 Feb 1875 | JUSTICE, Margaret A. | LEEMAN, Jasper |
+| **7-69** | **9 Sept 1889** | **KILGORE, Mary J.** | **LEER, Charles M.** |
+| 9-30 | 7 Aug 1898 | HAY, Harriet Pearl | LEFEVERE, Charles A. |
+
+Every character in the target row is typewritten and unambiguous. No strokes that resist resolution.
+
+---
+
+**Verdict: MATCH**
+
+Row 2 reads exactly `7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.` — all four fields agree with the query record.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: 7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M. | CONFIDENCE: high

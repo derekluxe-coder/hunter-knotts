@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a strip crop of one 1831 German marriage register entry (Michael Werb). Transcribe the whole strip letter by letter, especially any date-place phrase like '29 Sept. 1805 in der Wind=muhle'. State MATCH / MISMATCH / UNREADABLE for that phrase and transcribe exactly what is there."
+  }
+ },
+ "NOT_FOR_READER": true
+}

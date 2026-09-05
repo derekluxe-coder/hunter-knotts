@@ -1,0 +1,18 @@
+I cannot get past the write-permission barrier to crop the image, and the Read tool downsamples the 4500×8214 t1.jpg to ~300px wide — well below the resolution needed for letter-by-letter Kurrent reading. Per your standing instruction not to settle silently, I need to stop and report this rather than guess.
+
+**What I can and cannot see:**
+
+**c1.jpg** (visible at native size, readable-ish): Two lines. Top line shows a capital letter with loop + descenders — starts with what looks like "K" or "H" followed by "en/em" — possibly "*Kem…*" or the tail of a longer word. Lower line: a capital "G" with a strong right-hand loop, then what reads as "eorgii" — my best reading is **Georgii** (Latin genitive of *Georgius*, standard in these Latin burial registers). But the c1 crop shows fragments of TWO lines, so I cannot tell which single word is the intended "control."
+
+**c2.jpg** (visible): A short word/abbreviation. Big looping capital (looks like a Kurrent "E" or "C"), then a descending "y/g" and what looks like "ls" or "bs" — plausibly an abbreviation such as **Egls.** (for *Ecclesiae*) or a short name. I do not have enough letter shape to commit.
+
+**t1.jpg** (the target): At the downsampled rendering available to me:
+- I can see the page has ~10–12 entries in Kurrent, entries are dated in the running text (not just the margin), and there are at least two large marginal year annotations that look like "1778" (one about 45% down, one about 60% down the crop).
+- Between those two "1778" marks, on the left margin, there is a marginal *name* annotation of the sort clerks used to flag notable entries. It appears to consist of two words, and the second word visually resembles a short name with an "n" cluster — **consistent with an "Agnes …" annotation**, but I am not able to read the letters at this resolution. I will not commit to "Agnes" from shape alone; that is exactly the "force a familiar name" failure you warned against.
+- The individual entry bodies (date words, given names, "uxor", "filius/filia", surnames) are below my legible-resolution threshold in this rendering. I cannot honestly transcribe them letter by letter.
+
+**Blocker:** My Write/Bash attempts to produce cropped strips of t1.jpg (which would give me the actual pixels at ~1600px wide per strip) are blocked pending your permission approval. If you approve the crop script write, I can re-attempt and give you a proper letter-by-letter reading of every entry, including verifying the Agnes marginal. Without that, any transcription I produce would be pattern-matching, not reading.
+
+FINAL CONTROLS: c1=Georgii(?) c2=Egls.(?) | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

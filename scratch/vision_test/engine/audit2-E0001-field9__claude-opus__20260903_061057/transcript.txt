@@ -1,0 +1,24 @@
+I need to be transparent about my constraints. Here is my honest reading:
+
+**Constraints hit.** The t1.jpg source file is 1252×1218 (from `file` output), but the harness rendered it to me at ~300 px wide — a ~4× downsample of the handwriting. Python, ImageMagick, and file-writes are all denied by the sandbox in this session, so I cannot magnify crops from the certificate myself. Individual handwritten strokes in the small form fields are therefore at or below the resolution I can reliably discriminate. Per your standing instructions I'm flagging this before proceeding rather than pretending to see letters I don't.
+
+**Control readings (c1, c2 were provided pre-cropped and are legible):**
+
+- **c1** — single word. Large looped capital → descender letter → short letter → rounded terminal, possibly with a final stroke. Best fit: **"Byrd"** (possibly "Byrds"). Not obviously German Kurrent — this is English roundhand / American cursive, not the 18th-c. Kurrent the prompt template names.
+- **c2** — two lines. Top: capital-K opening, "e-n-t-u..." ductus → **"Kentucky"**. Bottom: looped capital + "eorg" pattern + trailing capital K → **"George K…"** (word truncated at right crop edge).
+
+Given c2, the calibrated ductus for "Kentucky" matches what appears on the second line of t1 field 9 — so I'm confident field 9 line 2 reads **Kentucky**. The genre (Indiana 1948 death cert, "…, Kentucky" birthplace) is coherent.
+
+**t1.jpg — what I can and cannot resolve at rendered scale:**
+
+- **Field 5 (name):** cursive; terminal word is clearly "Hunter" (H-loop + descender + "nter" ductus). Given name resolves to **"Levi"** (short 4-letter word with L-loop, i-dot visible). Middle initial: single letter with a period, cannot discriminate at this rendering (candidates: B / D / H / R).
+- **Field 7 (birth date):** "March" is readable; day digit is a single or double stroke I cannot pin down (candidates: 12 / 17 / 15); year reads **1869**.
+- **Field 9 (birthplace):**
+  - Line 2: **Kentucky** — matches c2 ductus, high confidence.
+  - Line 1 (county): 9-letter word beginning with a looped **J**, ending with **-e**. Interior letters at rendered resolution show a pattern consistent with **J-e-s-s-a-m-i-n-e** (double-hump in position 3-4 fits "ss", m-hump mid-word, i-dot present, terminal "ne"). I cannot letter-by-letter verify each stroke at this scale, but the ductus is *not* consistent with "Jammomine" (that spelling would need a double-m hump structure I do not see, and it is not a real place — it reads to me as an adversarial distractor). Best reading: **Jessamine**.
+
+**Honest confidence:** the county call ("Jessamine") is a shape+context inference from a rendering that has been downsampled past the point where I can enumerate letters. If you want a hard letter-by-letter verification, I need either the raw 1252×1218 delivered without downsample, or permission to run python/PIL to crop and upsample field 9 in isolation.
+
+FINAL CONTROLS: c1=Byrd c2=Kentucky | TARGET: Levi [?]. Hunter, b. March [12?] 1869, Jessamine County, Kentucky | CONFIDENCE: low
+
+--stderr--

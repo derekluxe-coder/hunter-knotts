@@ -1,0 +1,43 @@
+**Preliminary note on the task setup:**
+
+No CONTROL images are present in the directory — only `t1.jpg` and `prompt.txt`. The CONTROL slot in the prompt is empty `()`. I cannot do a calibration step. I will proceed directly to the target.
+
+---
+
+**Document type:** This is an **Indiana State Board of Health Certificate of Death**, Local No. 339, State File No. 30124. It is an English-language printed form with handwritten cursive fill-ins. It is **not** German Kurrent. I will read it as English cursive.
+
+---
+
+**Transcription of readable fields:**
+
+- **Full name:** `Cecil [L.?] Hunter` — "Cecil" and "Hunter" are clear; the middle initial is a single letter, probably `L`
+- **Sex:** `Male`
+- **Race:** `White`
+- **Place of death:** Vigo Co., Indiana (Terre Haute area)
+- **Residence:** Indiana
+
+**Field 7 — Date of Birth:**
+The handwriting reads: `Mar. 18, 1860`
+"Mar." — legible abbreviation; "18" — two clear digits; "1860" — four clear digits.
+→ **MATCH** with the target claim of March 18, 1860.
+
+**Field 9 — Birthplace:**
+The county name before "Co., Kentucky" — reading stroke by stroke:
+- First stroke: tall capital, consistent with `J`
+- Following strokes resolve to: `e` · `s` · `s` · `a` · `m` · `i` · `n` · `e`
+- Then: `Co., Kentucky`
+
+What I actually see: **`Jessamine Co., Kentucky`**
+
+The target claims **`Jammomine Co., Kentucky`** — this is not a recognized Kentucky county name. Jessamine County, KY is a real place. "Jammomine" does not match what the document strokes produce.
+
+→ Birth date: **MATCH**
+→ Birthplace — state (Kentucky): **MATCH** | county as written in document (`Jessamine`) vs. claimed (`Jammomine`): **MISMATCH** — these are different strings. The claimed county name appears to be a garbled transcription of "Jessamine," but the document itself does not say "Jammomine."
+
+---
+
+**Overall verdict:** The document is consistent with the birth date. The birthplace state is consistent. The county name as I read it (`Jessamine`) does not match the claimed string (`Jammomine`) — the claim appears to contain a transcription error.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: Cecil [L.] Hunter — born Mar. 18, 1860 — Jessamine Co., Kentucky — Indiana death certificate, field 7 MATCH, field 9 state MATCH / county MISMATCH (document: Jessamine; claim: Jammomine) | CONFIDENCE: medium

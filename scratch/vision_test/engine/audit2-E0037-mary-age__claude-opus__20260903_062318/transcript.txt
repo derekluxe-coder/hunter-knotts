@@ -1,0 +1,33 @@
+Let me analyze what I can see clearly, then make a final determination.
+
+**Control analysis:**
+
+**c1.jpg** - Kurrent script showing what appears to be a single word:
+- Initial capital letter: large ornate letter with a top loop and lower flourish. In Kurrent, this shape most closely resembles capital "B" (could also be "G")
+- After the capital: what appears to be "y" (with descender), then possibly "r" or "d", ending in "s" 
+- Best reading: "Byrds" or possibly "Boyds" — strokes are heavy and blotted; letters after the capital do not resolve cleanly
+- **Confidence: LOW**
+
+**c2.jpg** - Two words visible:
+- Top word (partially cropped): begins with capital that looks like "K" in Kurrent form, continues with what could be "enn..." — plausibly "Kentu[cky]"
+- Bottom word: begins with clear Kurrent capital "G", followed by "eorg" pattern ending in what could be "i" or "s" — plausibly "Georgi[a]"
+- These read as US state names: Kentucky / Georgia
+- **Confidence: LOW-MEDIUM**
+
+**Target analysis (t1.jpg):**
+
+Examining the 1850 census page, I can identify two Hunter households (approx households 339 and 340). In the second Hunter household, I can locate a "Mary Hunter" entry — female, birthplace column shows a word consistent with "Virginia".
+
+Reading her age digit carefully:
+- The age is clearly two digits ending in "1"
+- The tens digit is where the ambiguity lies — the stroke has a downstroke with a small hook/curve at top
+- At the effective resolution I can view (image is ~575px display width for a whole census page containing ~40 rows), individual age digits are 5-8 pixels tall
+- I cannot reliably distinguish a cursive "4" from a cursive "5" at this resolution. Both can present a top curve/loop with a vertical descent, and blur/ink-bleed makes them nearly identical here.
+
+Per instruction to not guess and not force a reading: I mark this **UNREADABLE** for the specific 51 vs 41 discrimination. The units digit reads clearly as "1"; the tens digit does not resolve.
+
+**Status:** UNREADABLE for "Mary Hunter 51 f blank Virginia" — I can confirm name "Mary Hunter", sex "f", and birthplace consistent with "Virginia", but the tens digit of her age does not resolve at viewable resolution (could be 4 or 5).
+
+FINAL CONTROLS: c1=Byrds c2=Georgi[a] | TARGET: Mary Hunter, age ?1 (tens digit unresolvable — 4 or 5), f, blank, Virginia | CONFIDENCE: low
+
+--stderr--

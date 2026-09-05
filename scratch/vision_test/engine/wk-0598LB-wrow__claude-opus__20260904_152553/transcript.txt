@@ -1,0 +1,36 @@
+I'll deliver my reading from the available image resolution. I attempted to crop for magnified inspection but the sandbox is blocking Python execution here — flagging that constraint explicitly rather than pretending I had better zoom than I did.
+
+## CONTROL
+
+**c1**: `Georgi` — G-e-o-r-g-i in Kurrent, capital G with characteristic loop, terminal -i (matches the project's established Georgi calibration control)
+
+## TARGET (t1) — Jessamine Co. KY death register, rows 3–8
+
+Column order read: **Name | Race | Age | Sex | Marital | Occupation | Date of Death | Cause**
+
+| # | Name | Race | Age | Sex | Marital | Occupation | Date | Cause |
+|---|------|------|-----|-----|---------|------------|------|-------|
+| 3 | Mollie Hoover | White | 73 | Female | Married | Housekeeper | May 4, 1909 | Paralysis |
+| 4 | M. C. Smith | White | 79 | Male | Widower | Merchant | Aug 11, 1909 | General Debility |
+| 5 | **Ida [U/W]nderwood** | White | 9 mos | Female | — | — | Sept 17, 1909 | Entero Colitis |
+| 6 | Jim Avery | Black | 28 | Male | Single | Laborer | Oct. 24, 1909 | Gun Shot wound[s] |
+| 7 | Annie Conyers[?] | White | 30 | Female | Married | Housekeeping | Jan. 23, 1909[?→likely 1910] | Pellagra |
+| 8 | [?]iranda[?] Parks | White | 65 | Female | Single | Housework | Dec. 6, 1909 | Cancer of Liver |
+
+## Row 5 W-surname decision — letter by letter
+
+The fifth entry's surname reads, character by character:
+
+`[Capital: U or W]` — `n` — `d` — `e` — `r` — `w` (lowercase) — `o` — `o` — `d`
+
+- The capital has two rounded humps of roughly equal height — ambiguous between capital-U and capital-W in this hand. The body of the word decides it.
+- The body is unambiguously `n-d-e-r-w-o-o-d`: a clear medial lowercase `w` and a distinct terminal `ood` cluster (two round o's, then a d with descender loop).
+- Total: 9 letters.
+
+**Does NOT read WALKER.** WALKER would be W-a-l-k-e-r (6 letters), with an `a`, a tall-loop `l`, a `k` with its distinctive combination stroke, no medial `w`, and no `ood` cluster. None of those forms are present. The word is **Underwood** (capital U/W ambiguous at this resolution, but the word cannot be Walker).
+
+Caveats: row 1 name is unresolvable at this resolution ([?] [?]shepherd/sherwood — occupation "Printer", date April 18 1909, cause "Abscess of Liver"). Row 7 surname could also be "Connyers"/"Conners" [?]. Row 8 first name is not securely readable — possibly "Miranda" or "Marinda" but strokes ambiguous [?].
+
+FINAL CONTROLS: c1=Georgi | TARGET: Ida Underwood (capital U/W ambiguous; body letters n-d-e-r-w-o-o-d — NOT Walker) | CONFIDENCE: medium
+
+--stderr--

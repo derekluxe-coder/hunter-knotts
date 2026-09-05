@@ -1,0 +1,50 @@
+**CONTROL IMAGES:** None provided — the parentheses in the prompt template are empty. No calibration words were included in this audit job. I am proceeding directly to t1.jpg without calibration.
+
+---
+
+**IMPORTANT FRAMING NOTE:** t1.jpg is **not** German Kurrent handwriting. It is a photograph of an English-language gravestone with chiseled Roman capitals. The Kurrent-reading framing of the prompt does not apply to this target.
+
+---
+
+**TRANSCRIPTION OF t1.jpg — letter by letter where uncertain:**
+
+```
+MATHEW JONES
+REVOLUTIONARY SOLDIE[R]  ← final R: serif at edge, partially shadowed; reads as R by consistent capital form
+BORN MAR. 18, 1758
+DIED JULY 18, 1836.
+
+MARY
+WIFE OF
+M. JONES
+BORN SEPT. 30, 1768
+DIED JUNE 10, 1826
+```
+
+Numerals checked individually:
+- `1758` — 1, 7, 5, 8: all distinct
+- `1836` — terminal digit: curved closed bottom = 6, confirmed
+- `1768` — 1, 7, 6, 8: confirmed
+- `1826` — confirmed
+- `MAR. 18` — day digit pair: 1 then 8
+- `JULY 18` — 1 then 8
+- `SEPT. 30` — 3 then 0
+- `JUNE 10` — 1 then 0
+
+---
+
+**CONSISTENCY CHECK vs. claim: "Mathew Jones and Mary his wife — Revolutionary Soldier"**
+
+| Claim element | Image text | Assessment |
+|---|---|---|
+| Name: Mathew Jones | `MATHEW JONES` | exact match |
+| Revolutionary Soldier | `REVOLUTIONARY SOLDIE[R]` | match |
+| Mary his wife | `MARY / WIFE OF / M. JONES` | match (wife of M. Jones = Mary) |
+
+**VERDICT: MATCH**
+
+All three elements of the cited link — the name, the military designation, and the named wife — appear explicitly on the stone.
+
+---
+
+FINAL CONTROLS: (none provided — no control images in this audit job) | TARGET: MATHEW JONES / REVOLUTIONARY SOLDIER / BORN MAR.18,1758 / DIED JULY 18,1836 — MARY WIFE OF M.JONES / BORN SEPT.30,1768 / DIED JUNE 10,1826 — MATCH | CONFIDENCE: high

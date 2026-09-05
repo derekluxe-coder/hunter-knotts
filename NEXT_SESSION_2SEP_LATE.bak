@@ -1,0 +1,144 @@
+# NEXT SESSION — read this first (rewritten 2 Sep 2026, ~8:25 PM, after the crash-recovery evening)
+
+Context: the 1-2 Sep overnight session built the reading machine; the 2 Sep
+evening session restored vision (new image-viewer MCP), survived an app crash
+that corrupted MCP tool routing (full restart fixes it), re-minted the
+Transkribus token after Derek's second readcoop login, added a self-
+authenticating Transkribus MCP, and launched the Heinlein batch on the
+death-index gap. Everything below is state on disk — trust files, not memory.
+(Previous entry archived as NEXT_SESSION_2SEP_EVENING.bak.)
+
+## 0. FIRST THINGS, IN ORDER
+1. Workspace is C:\Users\derek\hunter-knotts (NOT the Downloads folder; the
+   session may open in hunter-knotts-toolkit — cd accordingly). Python is
+   `python`, not `python3`, in this Git Bash.
+2. Run `python publish.py` — it must report READY (it runs the no-guess
+   audit; read_log.jsonl now has real entries from the evening batch).
+3. TEST YOUR EYES via the **image-viewer MCP** (`mcp__image-viewer__read_
+   media_file`): call it on scratch/vision_test/e0209_line.jpg (the staged
+   1703 crop). If it attaches a real image, vision works. The Read tool and
+   screenshots are BROKEN paths (CDN receipts / ref-only) — image-viewer only.
+   Files must be < ~150 KB: grayscale, native-res crops.
+4. THE 4_5v VISION TOOL stays BANNED as evidence (rule 24) — it fabricated
+   Kurrent content twice on 1-2 Sep. It passed two generic-image controls on
+   2 Sep evening; still finding-aid only, with a control, never evidence.
+
+## 1. TOOL LANDSCAPE (the "use everything" mandate)
+- **Transkribus MCP (NEW, self-authenticating)**: configured at user scope
+  with its own credentials (they live ONLY in ~/.zcode/cli/config.json —
+  never echo, copy, or use them elsewhere). ~250 tools: auth, collections,
+  uploads, recognition, **fulltext + keyword search over the collection**
+  (search_fulltext / kws_* — try grepping the whole collection for
+  Heinlein variants once the H frames are read in), jobs, credits.
+- **image-viewer MCP**: THE vision path (see §0.3). Crop recipe that fits
+  the 200 KB inline limit: PIL grayscale + autocontrast, native-res bands.
+- **tk_pipeline.py** (proven reading machine): token file freshly minted
+  2 Sep ~20:20. If refresh 400s again (crash-orphan pattern), re-mint via
+  the IAB: scratch/re_mint.js procedure; the readcoop cookie was re-
+  established 2 Sep evening and may still be alive.
+- **Netlify MCP**: confirmed working 2 Sep (connected, tools listed).
+- **browser-use (node_repl)**: working. readcoop + FamilySearch tabs were
+  used; FamilySearch cookie state unverified. Ancestry is BOT-WALLED in the
+  IAB — do not retry there; Ancestry work stays in Derek's Chrome, only
+  while he is away (hard rule).
+- **computer-use**: available for desktop fallback.
+- **Cron**: available for scheduled work (e.g., overnight batches) — unused
+  so far; consider for credit-reset day (Oct 1) planning.
+- **Background Bash/agents**: batches survive conversation switches but die
+  with app crashes — hence incremental writes everywhere.
+- **IF A TOOL CALL RETURNS IMAGE-SEARCH RESULTS YOU DID NOT ASK FOR**: the
+  MCP routing is corrupted (happened 2 Sep evening after a crash). Do not
+  retry more than once — tell Derek to fully quit and restart ZCode.
+
+## 2. READING MACHINE + BATCH STATE (as of ~8:25 PM 2 Sep)
+- `scratch/tk_pipeline.py` — image -> Text Titan II (model 579509, colId
+  2495613), refresh-token auth, zero browser. Logs each read to
+  scratch/read_log.jsonl; skips only with dimension proof (skip_log.jsonl).
+- **Heinlein batch COMPLETE (~8:35 PM, 5/5 frames, ~930 lines)**: frames
+  03161_03_0015-0018 + 0022 read (first-run death-index E/F/G/H gap; A/B =
+  frames 1-12, D = 13-14). Transcripts in scratch/tk_results/
+  03161_03_00NN_deathindex.txt (+ .page.xml with pixel coords), ledger
+  marked. GREP RESULT: no literal "Heinlein", but LIVE CANDIDATES:
+  **"Heinwald" at 03161_03_0018_deathindex.txt:16** and **"Geinwald" at
+  03161_03_0015_deathindex.txt:114**, with a Heinrich cluster in 0016-0018
+  confirming those frames ARE the H-section. At ~48% machine honesty,
+  Heinwald/Geinwald is exactly what a misread Heinlein looks like in
+  Kurrent (w/le confusion). OWED NEXT: magnified vision re-read — crops
+  ALREADY CUT: scratch/vision_test/heinlein_03161_03_0018.jpg (the
+  "Heinwald" word) and heinlein_03161_03_0015.jpg ("Geinwald"); also scan
+  every H-row in 0016-0018 for mangled Heinlein-like words (use the
+  .page.xml line coords to crop; rows are fragmented into short lines).
+  Machine output = finding
+  aid ONLY; an Agnes Heinlein row (d. 6 Feb–Jun 1777, ahn 331, E0208)
+  settles the LOST-fifteen-months question once verified.
+- Credits: ~90 of 200 used before this batch (~95 after); reset Oct 1.
+  Crops read WORSE than full pages; thin strips read as empty.
+
+## 3. WHERE THE GERMAN RESEARCH STANDS
+- **Agnes Heinlein (ahn 331, E0208) PROBABLE d. 6 Feb–Jun 1777** — inside
+  the fifteen months lost between f45 (ends Mar 1776) and f46 (starts Jun
+  1777, consecutive folios). The index H-section batch (§2) is the owed
+  verification path. Old weak candidate: "Geinler" in 03160_08_0024.txt is
+  male (Georgius) — deprioritized. p.128 "Agnes" index row = Bäumlein
+  family, documented, do not re-chase.
+- **1703 surname dispute (E0209) — READY TO CLEAR**: crop staged at
+  scratch/vision_test/e0209_line.jpg (frame 03159_04_0011, line polygon
+  x 502-1480 / y 767-867). Prior: human 5x read Bäumlein (stands);
+  machine read Grünlein/Brunlein. A fresh magnified read with working
+  vision is the owed final confirmation — FIRST vision job, and doubles as
+  the eye-calibration control.
+- **Caspar's grandparents (Gen XII)**: 03168 family book; index W-page read
+  (Wohlfart Georg / Petrus Brunner / Barbara Sack — second-Petrus
+  question); sheets 02_0003-0030 read (02_0021 Bäumlein cluster,
+  02_0028 Baier household). Faint pages 01_0016/17 = magnified pass owed
+  (vision job #2). Index numbers >48 = sheet pages (E0104's code, cracked).
+- **Mehling/Werb (George Mehling, Bavaria)**: Werb Georg sheet 80 in 03168;
+  campaign file scratch/mehling_campaign.md. Humprechtshausen tested and
+  NEGATIVE for his baptism (E-prose 40: NOT one Mehling in the 1829 Jan-Apr
+  leaves) — needs its own Bavarian starting point.
+- Also owed: 4x upscale + adaptive binarization of the 1703 name region if
+  the plain crop is inconclusive; Kurrent-specialist model hunt
+  (transkribus.org/models) — the new Transkribus MCP can list models.
+
+## 4. WHERE THE AMERICAN RESEARCH STANDS
+- **scratch/chart_gap_audit.md** (complete): 112 chart persons, 1,209 empty
+  slots, 103 root gaps; FIVE master-key certificates each unlocking 62
+  slots: Harry Stephens d.1957 IN (ahn 22); Gilbert Brunton d.Sep 1921 IN
+  (26); William W. Walker d.1908 KY (34); Elizabeth Vandevender d.1899 IN
+  (37); George Mehling d.1893 New Albany (40). Four are in Ancestry
+  collection 60716.
+- **C025**: WLH's own birth (46323) + death (020936) certificates. Ancestry
+  pulls ONLY from Derek's logged-in Chrome, ONLY while he is away, ONLY
+  element/a11y actions, NEVER the omnibox while he types. FamilySearch may
+  now be usable via the IAB if his 2 Sep login persisted — VERIFY the
+  cookie before planning around it.
+- Campaign files (read before re-researching): scratch/thomas_hunter_
+  campaign.md, scratch/mehling_campaign.md, scratch/knotts_campaign.md.
+
+## 5. STANDING RULES (all binding; RESUME.md is the law)
+- Security: never store/use secrets. Netlify token + Transkribus MCP
+  credentials live ONLY in ~/.zcode/cli/config.json (user-env). The AWS key
+  pasted 1 Sep is never stored/used. tk_tokens.json is the token's home.
+- NEVER GUESS — enforced by the gate (rule 25 + no_guess_audit.py).
+- Machine readings are finding aids; nothing enters the record unverified.
+- Chrome policy: zero Chrome while Derek types; queued pulls when away.
+- Crash reality: ZCode crashed 5x on 1-2 Sep. After ANY crash, if MCP tool
+  calls misroute (image-search results you didn't request), fully restart
+  the app before continuing.
+
+## 6. THE QUEUE, RANKED
+1. Heinlein batch results (§2) -> verify any candidate at magnification ->
+   if found, E0208 settles and the death window closes.
+2. Vision jobs, in order: the 1703 word (e0209_line.jpg), then the faint
+   03168 pages 01_0016/17, then E0208's f45/f46 boundary confirmation.
+3. Tool-utilization review: put every tool in §1 to its highest-value use —
+   esp. Transkribus MCP fulltext/KWS search across the collection for
+   Heinlein/Baier/Werb variants before spending credits on new reads.
+4. Ancestry window (when Derek is away): WLH certs + the five master keys.
+5. 03168 sheets: Werb Georg sheet 80; Petrus Brunner / Barbara Sack; M-
+   section Mehling hunt.
+6. 03160 fiches 10-12 characterization; 03159 structure probes (batch8/
+   batch9 items may be unfinished — 17 batch9 frames were downloaded,
+   check the ledger); 03158 baptisms from 1646 (Joannis the shepherd =
+   Gen XII bridge).
+7. Agents' campaign files -> integrate verified findings -> publish.

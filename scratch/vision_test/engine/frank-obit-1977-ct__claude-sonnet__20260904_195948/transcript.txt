@@ -1,0 +1,37 @@
+**c1 (control image):** A zoomed newspaper crop showing the highlighted text **"Frank Stephens"** — this is the calibration word confirming the search match rendering in this paper's font.
+
+---
+
+**t1.jpg — Full transcription (newspapers.com viewer, Concord Transcript, Wed Nov 30 1977, Page 11, "Frank Stephens" — 1 of 1 matches):**
+
+**Item type: Sports roster — NOT an obituary.**
+
+The highlighted match falls inside an **All Pacific-8 football team selections** article. The match is in the Second Team Defense Linebackers line.
+
+Full visible text (center column, where the hit lands):
+
+> Punter — Gavin Hedrick, Washington State. Second team Offense  
+> Tight end — Bill Gay, USC.  
+> Tackles — Anthony Munoz, USC, and John Schumacher, USC.  
+> Guards — Duke Leffler, California, and Mara Hill, Stanford.  
+> Center — Jim Walker, Oregon State.  
+> Quarterback — Jack Thompson, Washington State.  
+> Running backs — Joe Steele, Washington, and Paul Jones, California.  
+> Wide receivers — Jesse Thompson, California, and Randy Simmrin, USC.  
+> Placekicker — Frank Corral, UCLA. Second Team Defense  
+> Linemen — Greg Marshall, Oregon State, Dave Browning, Washington, and Doug Martin, Washington.  
+> Linebackers — **Frank Stephens,** Don Hover, Washington State, Burl Toler, California, and Gutierrez, USC.  
+> Backs — Anthony Green, California, Ken Greene, Washington State, Kyle Heinrich, Washington, Leroy Holmes, Oregon State, and Ken McAllister, California.  
+> Punter — Dan Melville, California.
+
+Left-column article heading: **All Pac-8 team**
+
+Right-column adjacent article (partial): Cross-country story — "runner second" — SARATOGA dateline, about Craig Hochhaus of Clayton Valley finishing second to Steve Strangio of Mission San Jose in the National Postal Meet three-mile run at West Valley College.
+
+---
+
+**Assessment:** "Frank Stephens" here is a football player — a Second-Team All Pac-8 linebacker. There are zero obituary identity details (no age, no residence, no kin, no death notice). This hit is a **false positive** for the obit search.
+
+FINAL CONTROLS: c1=Frank Stephens | TARGET: All-Pac-8 football team selections article; "Frank Stephens" = Second Team All-Pac-8 linebacker — sports roster, not an obituary, no death/identity data | CONFIDENCE: high
+
+--stderr--

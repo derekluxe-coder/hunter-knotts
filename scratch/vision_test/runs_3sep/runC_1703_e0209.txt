@@ -1,0 +1,56 @@
+I could not magnify these beyond what the image viewer renders — `python -c`, and writing a crop/upscale script into the working directory, were both denied in this non-interactive session, and I'm sandboxed to `runC` so the repo's existing `view.py` is unreachable. Everything below is read at the viewer's rendering only. That materially caps what I can resolve on the middle letters of s2 and z1, and I've marked those rather than filling them in.
+
+## 1. s1.jpg
+
+A large capital with a single broad bowl sweeping down-left and a tail hooking below the baseline, then `e-o-r-` , a `g` with a clear left-looping descender, then `i` + a final `j`-form with dots above. The genitive is written in the usual `-ij` form.
+
+**s1 = Georgij** (= *Georgii*). The partial capital at the right edge of the crop is the `L` of the following word — consistent with the top line of the page crops, which runs `…honesti viri [Geor]gij Lang de Magsfeld,`.
+
+## 2. s2.jpg
+
+Capital: an entry stroke at left, a tall loop arcing over to the right at ascender height, then one large **closed round belly** filling the lower body, exiting right at the baseline. No descender below the line, no crossbar. That construction is a Kurrent capital **B**.
+
+After it I can separate five stroke-groups but not name all of them:
+- a round letter — `o` or `a`
+- a letter with a long left-looping **descender** — `g`, less likely `y`/`z`
+- one short letter — `l` or `e`
+- a tall loop + a terminal hook falling to mid-height — reads as `-ls` or the `-ß` ligature
+
+**s2 = B + [o/a] + [g] + [l/e] + [terminal ls/ß]** — best reading *Bogls* / *Bögl(ß)*, but I will not assert it. The capital `B` is solid; the body is **not resolvable** at this resolution.
+
+## 3. The line (lh → rh, middle line of each crop)
+
+Left half:
+- `cum` — c-u-m, clear
+- `pudica` — p (descender), u, d, i, c, a — clear, and it's the standard formula
+- `vidua` — v, i, d, u, a — clear
+- `Eva` — capital E, v, a — clear
+- then a partial stroke at the right edge = the leading edge of the capital that opens rh
+
+Right half:
+- the long feminine surname (= z1, below)
+- `de` — d with loop + e; matches the `de Magsfeld` / `de Cronschal` pattern on the lines above and below
+- a capital-`H` word, `H[e]mb` + a terminal `z`/`s`-like flourish, then a full stop — **not resolvable**; a place name after `de`
+
+**LINE = `cum pudica vidua Eva [B?]äu[…]erin de H[e]mb[?].`**
+
+## 4. z1.jpg — the initial capital
+
+Structure, as drawn:
+- **spine** rising from the baseline to ascender height
+- a small **closed loop / knot** on the **left** of the spine at about mid-height
+- from the knot, an arc up and to the **right** forming one large **belly**, which closes back down onto the spine near the baseline
+- exits right at baseline into the next letter
+- **no descender** below the baseline; **no crossbar**; a small foot-hook at lower left
+
+One belly, left-side knot, no descender, no crossbar → **B**. I record `P` as a live alternative I cannot exclude at this resolution — the discriminator is whether the spine drops below the baseline, and the ink at the lower left is ambiguous against bleed-through from the line below.
+
+Letter by letter after the capital: `e`/`ä` → `ü` (umlaut dots clearly present) → a run of minims → one **tall looped ascender** → more minims → dotted `i` → `n`. The feminine `-in` ending is secure; the three-to-five letters between the umlaut and `-erin` are **not resolvable** — they are consistent with both *Bäu[nt]nerin* and *Peüntnerin*/*Beütlerin*, and I am not going to pick one.
+
+Against s1: no match — s1's capital is a single sweeping bowl with a below-baseline tail and no left knot. Against s2: same构 — upper-left loop, one belly, no descender, no crossbar. **Matches s2.**
+
+---
+
+**FINAL s1=Georgij** (=Georgii) **s2=B[o/a][g][l/e][ls/ß] — body unresolvable, best guess "Bogls"** | **LINE=cum pudica vidua Eva [B?]äu[…]erin de H[e]mb[?].** | **Z1 WORD=** B/P + e/ä + ü + [minims] + [tall ascender] + [minims] + i + n → **"[B]äu[…]erin" — feminine -in ending secure, middle unresolvable** | **Z1 INITIAL=B** (P not excludable) | **MATCHES=s2** | **CONFIDENCE:** s1 high; s2 capital high, s2 body low; `cum pudica vidua Eva` high; `de` high; `H[e]mb[?]` low; z1 `-in` ending high, z1 middle low; z1 initial = B moderate; MATCHES=s2 moderate.
+
+One correction to my own framing above: I wrote "same构" — that was a typo for "same construction." No change to the finding.

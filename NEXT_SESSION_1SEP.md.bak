@@ -1,0 +1,45 @@
+# NEXT SESSION — read this first (written 1 Sep 2026, ~8 PM)
+
+Context: the previous conversation (sess_c8d88385) lost its MCP tool registration
+mid-session when the app restarted twice around 7:10 PM (log: registeredToolCount
+went 34 -> 1 at turn 26). The node_repl server itself is healthy. A fresh
+conversation should register all tools at turn 0 — VERIFY FIRST THING: if
+`mcp__node_repl__js` is not callable, stop and tell Derek instead of improvising.
+
+## 1. Open the in-app browser (Derek's standing directive: "Open the browser")
+Follow skill `browser-use:control-browser` exactly:
+- bootstrap from `process.env.ZCODE_PLUGIN_ROOT` -> `scripts/browser-client.mjs`
+  -> `setupBrowserRuntime({ globals: globalThis })`
+- `const browser = await agent.browsers.get("iab")` (user explicitly wants the IAB)
+- FIRST call must emit `await browser.documentation()` in full
+- `browser.tabs.new()` -> `tab.goto("https://www.familysearch.org/signin")`
+  -> `waitForLoadState({state:"domcontentloaded"})` -> tell Derek to log in
+- Repeat for: ancestry.com, fold3.com, transkribus.org (he has an account,
+  logged into Chrome; IAB keeps its own logins, hence the login pass)
+
+## 2. Transkribus measured trial (he approved: "Let's use it. Let's do it.")
+BEFORE any payment: upload pages with KNOWN verified transcriptions
+(media/228 register, Kaspar Brünner 1776 marriage folio 39 is the ground truth
+already read and logged), run a Kurrent model, report the real error rate.
+Honest estimate already given: 1.5–3x on German lines, 0 on American lines.
+
+## 3. Research queue (unchanged)
+- ahn 331: Agnes Heinlein burial window Feb 1777–Jan 1780, Matricula vol 03160
+  (Mechenried deaths); Caspar Brünner's second marriage (Anna Bäumlein, C035)
+- C025: William Lawson Hunter certificates (needs Ancestry — hence logins)
+- ~60 people with no docs; German house book 03165 NOT digitized
+  (email Diözesanarchiv Würzburg when relevant)
+
+## 4. Standing rules that outlived the conversation
+- Never store/use secrets; Netlify token is user env var NETLIFY_AUTH_TOKEN only
+- AWS root key pasted in chat on 1 Sep: never store, never use (user rotating it)
+- Reading discipline: look.py/view.py, native resolution >=90%, crop.py for
+  evidence, record outranks narrative, publish.py gates all deploys
+- Workspace: C:\Users\derek\hunter-knotts (NOT the Downloads toolkit snapshot)
+- Git: repo-local identity set (Derek Hunter <derek@dmhtree.local>); tree clean
+  at commit 71c494e as of tonight
+
+## 5. Known-dead this week
+- Provider vision tool (4_5v_mcp analyze_image): hard-down, error 1210 on every
+  URL, 5 attempts across 2 URLs. Do NOT probe it more than once per session.
+  The Read tool reads local images natively; use that for crops.

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the NAME COLUMN of the right-hand page of an 1840 U.S. census sheet (Jessamine County, Kentucky), handwritten. List every head-of-household surname in order with row numbers (count from the top). Flag any row reading HUNTER or H-n-t-r shape, and give its approximate vertical position (row number). Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

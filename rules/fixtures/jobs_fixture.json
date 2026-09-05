@@ -1,0 +1,26 @@
+[
+  {
+    "id": "J-001",
+    "target": "ahn 331 - Agnes Heinlein burial, window Feb 1777 - Jan 1780",
+    "route": {
+      "record_id": "matricula:03160#08_* death register, computed from folio calibration",
+      "why_determinate": "Death register covers the parish in that window; folio calibration gives the frame; the person is named in the 1777 baptism and the 1801 remarriage brackets the window"
+    }
+  },
+  {
+    "id": "J-002",
+    "target": "Thomas Hunter's parents",
+    "route": null
+  },
+  {
+    "id": "J-003",
+    "target": "Bride of 1831 - her own name column (C019)",
+    "route": {
+      "record_id": "matricula:03160#marriages 1831 entry",
+      "why_determinate": "Her own marriage entry is the record that names her",
+      "hypothesis": true,
+      "confirm_if": "name column resolves as Schmitt at magnification with a recorded crop",
+      "kill_if": "second independent read of the same crop disagrees"
+    }
+  }
+]

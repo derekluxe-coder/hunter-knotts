@@ -1,0 +1,35 @@
+**No control images were provided** — the parentheses in the prompt are empty, so there is nothing to transcribe for calibration.
+
+---
+
+## t1.jpg — Document Analysis
+
+This is a page from what appears to be a mid-19th century US Census ledger (not German Kurrent — the column headers and format are consistent with an American population schedule, likely 1860).
+
+### What I can read in the image
+
+Scanning left to right through the visible rows:
+
+**Entry near line ~36–37:**
+
+| Column | Reading |
+|--------|---------|
+| Surname | **Birkinbine** — B is clear; the downstroke cluster reads -irkинbine; the terminal -e is visible |
+| Given name | **Nathaniel** — N, a, t, h, a, n, i, e, l legible |
+| Middle initial | **W** — one loop character between given name and sex column; consistent with W, could be unresolved |
+| Sex | **M** |
+| Age | **31** — two digits; the 3 is clear, the 1 terminal is clear |
+| Occupation | **farmer** — f, a, r, m, e, r legible |
+| Birthplace | **Ind.** — three letters + period; consistent with Indiana |
+
+Surrounding entries appear to be wife, daughters, and neighboring households — consistent with a family group anchored by a 31-year-old male head of household.
+
+### Verdict
+
+The entry I can read contains: **Birkinbine / Nathaniel / W / M / 31 / farmer / Ind.** — every field aligns with the target record.
+
+**MATCH**
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: Birkinbine Nathaniel W M 31 farmer Ind. | CONFIDENCE: medium

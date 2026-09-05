@@ -1,0 +1,41 @@
+## Control Image Analysis
+
+**c1.jpg:** Very noisy, small crop. I can discern a word with a capital-letter initial stroke that descends and hooks (characteristic Kurrent J or G), followed by connected minuscule letters. Stroke sequence: descending capital hook → a-shape → c/e-shape → o/b-shape. Best reading: **Jacob** — but the image is too degraded to exclude Jobst. Low confidence.
+
+**c2.jpg:** Two-line crop. Top line shows what appears to be a partial word ending in **-cker** or **-cken** (cut off at left edge). Bottom line is more legible: a capital G in Kurrent (the distinctive looping G), followed by **e-o-r-g-i** and a terminal flourish — reading: **Georgii** (Latin genitive of Georgius, common in period German church records). Medium confidence on "Georgii."
+
+---
+
+## t1.jpg — Surname Index Page Analysis
+
+This page is a right-hand leaf of the surname index. The left half is nearly blank (gutter/spine side). All entries are in the right-hand column with surnames, given names/identifiers, and page numbers at the far right margin. The image resolution at full-page scale makes some numbers and sub-entries difficult to resolve precisely.
+
+**Entries, top to bottom** (all surnames appear to begin with **E**):
+
+| # | Surname (best reading) | Sub-entry / identifier | Page ref(s) |
+|---|---|---|---|
+| 1 | **Endres** | Jacob / Himb[ä]cher | 20, 3[?] |
+| 2 | **Endres** | Lor[enz?] / Hanns K[ä]pp | M.1[25?] |
+| 3 | **Endres** | Caspar / Math[äus?] K[ö]bler / J[ö]rg M[en]ter | [multiple] |
+| 4 | **Engelhardt** | Michael / Benjamin Sch[e]ning | 24, 3[3?] |
+| 5 | **Engelhardt** | Jo. Caspar / J[ö]rg W[e]rth | 31, [2?] |
+| 6 | **Endres** | Tobias / J[ö]rg G[e]bhart | [?], [?] |
+| 7 | **El[ia]s** [?] | Jacob / [A]ngel M[e]ffert | 6[3?] |
+| 8 | **Endres** | P[e]tter / Hanns W[a]lter | M[89?] H |
+| 9 | **Engel** | Joseph | M[01?] A |
+| 10 | **Engelhardt** | Georg / S. Kr[u]z B[amberg?] | 1[3], 1[3?] |
+| 11 | **Engelhardt** | Michael / H[ö]ller Hofmann | [?] |
+| 12 | **Eng[e]rer** | Fr[anz?] / Marg[aretha?] D[irk?] | Pt. [?] |
+| 13 | [faded/partial] | [J?]oly [Engelh]ardt / Fr[ank?] J[ä]h[n?] | [?] |
+
+---
+
+## Bru- Assessment
+
+**No.** This page falls within the **"E" section** of the surname index. Every legible surname initial on this page is **E** (Endres, Engelhardt, Engel, Engerer, possibly Elias). There are **no entries beginning Bru-** (Brunner, Bruenner, Brunn, or similar) on this page. The Bru- surnames would appear in an earlier section of the index (the "B" pages).
+
+---
+
+FINAL CONTROLS: c1=Jacob c2=Georgii | TARGET: Surname index page, all entries under "E" (Endres, Engelhardt, Engel, Engerer variants); no Bru- entry present | CONFIDENCE: low (c1), medium (c2), medium (t1 surnames), high (no Bru- present)
+
+--stderr--

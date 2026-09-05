@@ -1,0 +1,81 @@
+**No control images are present in this directory** — calibration step is skipped; I proceed without a Kurrent baseline. This matters less here because the document is not German Kurrent at all.
+
+---
+
+## Document identification
+
+This is **19th-century American cursive**, not German Kurrent. It is a **Revolutionary War pension / bounty-land claim affidavit** under the Act of Congress of June 7, 1832. The script is English throughout.
+
+---
+
+## Transcription of t1.jpg (line by line)
+
+```
+State of Kentucky }
+Clark County      }  Revolutionary Claims
+
+For the purpose of obtaining the benefit of the act
+of Congress entitled "An act supplementary to an act
+for the relief of certain surviving officers and soldiers of the Army
+of the Revolution" approved on the 7th day
+of June 1832, I [W/R]eilly Bybee of the County
+of Clarke in the State of Kentucky [Sheriff? — one word,
+unclear] aged 69 years, do hereby declare, that I
+enlisted in the service of the Army of the
+Revolution for the term of eighteen months
+under Cap[tain] Lovely of the Virginia Con-
+tinental Line in the Regiment commanded
+by Col[onel] Gaskens, in the month of April as
+well as I recollect in the year 1781, that shortly
+after my said enlistment I was transferred
+by order of the Col[onel] to the waggon department
+under Waggon Master John B. Car[t/l]on, that
+at the time of my said enlistment I resided
+in the County of Fluvanna in the said State of
+Virginia, that I joined the Army at the Bar-
+racks near the point forks of James River
+in the Spring 1781, and was discharged honorably
+from service by my Captain at Santee in South
+Carolina with directions to get my discharge
+from Gen[era]l Chas. Scotts upon my return
+```
+
+---
+
+## Names, dates, and ages extracted
+
+| Element | Reading |
+|---|---|
+| Claimant | **[W/R]eilly Bybee** (first letter uncertain — upstroke could be W or R) |
+| County/State | **Clark County, Kentucky** |
+| Age | **69 years** |
+| Date of act | **7 June 1832** |
+| Captain | **Lovely** |
+| Line | **Virginia Continental Line** |
+| Colonel | **Col. Gaskens** |
+| Service term | **18 months** |
+| Enlistment month | **April [1781]** |
+| Waggon Master | **John B. Car[t/l]on** |
+| Home county at enlistment | **Fluvanna, Virginia** |
+| Discharge location | **Santee, South Carolina** |
+| General named | **Chas. Scotts** |
+
+---
+
+## Match analysis
+
+The target claim is: *"joined in Marriage at the residence of the aforesaid Mildred Bybee … in the County of Monroe, State of Missouri."*
+
+This document contains:
+- **No marriage** — it records military service enlistment and discharge
+- **No mention of Mildred Bybee**
+- **No mention of Monroe County, Missouri** — jurisdictions are Kentucky, Virginia, South Carolina
+- **No marriage officiant, witnesses, or ceremony language**
+
+The sole point of contact with the target is the surname **Bybee**, which identifies this as a Bybee family record but of a completely different legal event.
+
+**MISMATCH**
+
+---
+
+FINAL CONTROLS: none provided | TARGET: [W/R]eilly Bybee Revolutionary War pension affidavit, Clark Co. KY, age 69, service under Capt. Lovely / Col. Gaskens, Virginia Continental Line, Apr 1781 — no marriage, no Mildred Bybee, no Monroe Co. MO | CONFIDENCE: high (document is English cursive, fully legible; mismatch is unambiguous)

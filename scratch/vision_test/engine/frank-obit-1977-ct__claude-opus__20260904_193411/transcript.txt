@@ -1,0 +1,25 @@
+I need to stop and report what I actually see, because it does not match the request.
+
+**The images are not what the prompt describes.**
+
+- The prompt says: "18th-century German Kurrent handwriting" and "1977 newspaper obituary column" with a "FRANK STEPHENS obituary."
+- What is actually in `t1.jpg`: a printed 1977 newspaper **sports** column titled **"Pac-8 team"** — the All-Pacific-8 Team roster. Frank Stephens appears exactly once, highlighted in yellow, as a linebacker on the Second Team Defense. There is **no obituary** on this page.
+- What is actually in `c1.jpg`: a small blurry crop of the same/adjacent newspaper column (not handwriting). Legible fragments include "y Benjamin;", "Charles White.", ", Stanford.", "ames Lofton.", "Levenseller.", "Running backs — Jo…", "Washington, and Paul Jo…", "fornia.", "Wide receivers — Jesse…", "son, California, and Randy…", "USC.", "Placekicker — Frank…", "UCLA. Second Team Defe…". No single calibration word is isolated; it is a multi-line fragment.
+
+**Transcription of the actual Frank Stephens context in `t1.jpg`** (the yellow-highlighted line and its sentence):
+
+> "Linebackers — Frank Stephens, UCLA, Don Hover, Washington State, Burl Toler, California, and Ed Gutierrez, USC."
+
+**Surrounding structure (Second Team Defense block):**
+- Linemen — Greg Marshall, Oregon State, Dave Browning, Washington, and Doug Martin, Washington.
+- Linebackers — Frank Stephens, UCLA, Don Hover, Washington State, Burl Toler, California, and Ed Gutierrez, USC.
+- Backs — Anthony Green, California, Ken Greene, Washington State, Kyle Heinrich, Washington, Lenny Holmes, Oregon State, and Ken McAllister, California.
+- Punter — Dan Melville, Califor[nia].
+
+None of the requested obituary fields exist in this image — no residence line, death place/day, age, years-a-resident, birthplace, wife, children, grandchildren, siblings, or services. Per your standing instructions, I am not going to fabricate an obituary from a sports roster.
+
+If you have a different `t1.jpg` (an actual Frank Stephens obituary scan), please repoint the path — the current file is a Pac-8 football team clipping.
+
+FINAL CONTROLS: c1=Placekicker — Frank [Corral] / UCLA. Second Team Defe[nse] (fragment, not a single word) | TARGET: unresolvable (image is a sports roster, not an obituary; Frank Stephens appears only as "Linebackers — Frank Stephens, UCLA") | CONFIDENCE: high (that the image is not an obituary)
+
+--stderr--

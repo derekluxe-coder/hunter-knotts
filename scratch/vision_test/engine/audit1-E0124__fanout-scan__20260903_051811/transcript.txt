@@ -1,0 +1,40 @@
+**Note on task framing:** The prompt describes "18th-century German Kurrent handwriting" and references control images, but the directory contains no control images, and `t1.jpg` is a printed English-language newspaper obituary — not handwritten Kurrent. I am reading it as it actually is.
+
+---
+
+## Transcription of t1.jpg
+
+**Header:** Obituaries
+
+**Headline:** Hazel Bell Hunter
+
+**Body (verbatim):**
+
+> Hazel Bell Hunter, 79, Kokomo, died Monday night at Howard Community Hospital in Kokomo.
+>
+> She was born Aug. 24, 1900 in Goldsmith, the daughter of **Alexas** and Della Jones Bouse. In 1922, she married to Eldo K. Hunter, who died in 1940.
+>
+> She was a member of the First Landmark Missionary Baptist Church.
+>
+> Surviving are four daughters, Marjorie Crousore, Ann Taylor and Geneve Hughes, all of Kokomo, and Peggy Bitner of Grand Prairie, Texas; four sons, Lex Hunter of Kempton, Glen Hunter of Russiaville, Robert Hunter of Peru and William Hunter of Alexandria; one sister, Mable Hohn of Phoenix, Ariz.; two brothers, Clair Bouse of Tipton and Woody Bouse of Kokomo; 40 grandchildren and 38 great-grandchildren. A son, a daughter, two brothers, two sisters and two grandchildren preceded her in death.
+>
+> Funeral services will be at 10:30 a.m. Thursday in Ellers Mortuary with the Rev. Tom Hanson officiating. Burial will be in Normandy Cemetery. Friends may call at the funeral home from 2 to 9 p.m. Wednesday.
+
+---
+
+## Consistency check against the claimed record
+
+| Claim | Document reads | Match? |
+|---|---|---|
+| Born 24 Aug 1900 | "born Aug. 24, 1900" | ✓ |
+| At Goldsmith | "in Goldsmith" | ✓ |
+| Daughter of Alexis Bouse | "daughter of **Alexas** … Bouse" | Near-match — document spells **Alexas**, not Alexis |
+| Della (Jones) Bouse | "Della Jones Bouse" | ✓ |
+
+**The father's given name is spelled "Alexas" in the document, not "Alexis" as claimed.** This is likely a phonetic variant or transcription difference rather than a different person, given that every other field aligns exactly — but it is a real textual discrepancy that should be noted in the tree.
+
+**Verdict: MATCH** (with flag: father's name "Alexas" in source vs. "Alexis" in claim — same individual, different spelling)
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: Hazel Bell Hunter, born Aug. 24 1900, Goldsmith; daughter of Alexas [not Alexis] and Della Jones Bouse — all key fields match the cited record | CONFIDENCE: high

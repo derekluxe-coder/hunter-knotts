@@ -1,0 +1,44 @@
+Both images are loaded. Proceeding with analysis.
+
+---
+
+**c1.jpg — Control image**
+
+This is not Kurrent handwriting. It is printed English text: a cropped right-hand column from what appears to be a directory or listing of scientists. Partial visible entries include:
+
+- `...eronautics,`
+- `...nvironmental`
+- `Technology`
+- `Sciences,`
+- `...f Engineering,`
+
+And on the right side:
+- `Dr. W. Alan [Sweeney]...`
+- `Dr. Robert [E. Swencick]...`
+- `Dr. Rolf H. [Sabersky]...`
+- `California [Institute of Technology]`
+- `Dr. Ernest [E. Sechler]...`
+- `Institute o[f Technology]`
+- `Dr. Joe H. S[einfeld]...`
+
+No single isolated "control word" is present — these are truncated directory entries.
+
+---
+
+**t1.jpg — Target image**
+
+This is the same printed directory, not a community birthday column and not Kurrent handwriting. Frank Stephens is highlighted in yellow. The full visible entry reads:
+
+> **Dr. Frank Stephens,** Senior Staff Scientist, Lawrence Berkeley Lab, University of California at Berkeley
+
+Surrounding entries are a list of California-based scientists (Rosenberg, Sander, Sowell, Smith, Scholler, Scher, Sweeney, Swencick, Sabersky, Sechler, Seinfeld, Somorjai, Schrock, Skolil).
+
+**No birthday, no age, no town of residence, and no named relatives are present in the Frank Stephens entry or anywhere visible on this page.**
+
+---
+
+**Assessment:** The images do not match the task framing. They contain printed English type from a 1976-era professional directory of California scientists — not German Kurrent handwriting, and not a newspaper birthday/community column. The c1 "control" crop is from the same document as t1.
+
+FINAL CONTROLS: c1=`[eronautics / Technology / Sciences / Engineering — directory entries, no single control word, not Kurrent]` | TARGET: `Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab, University of California at Berkeley — no birthday/age/town/relatives present; document is a scientific directory, not a community column` | CONFIDENCE: high (for the transcription as printed; the document mismatch with task framing is also high-confidence)
+
+--stderr--

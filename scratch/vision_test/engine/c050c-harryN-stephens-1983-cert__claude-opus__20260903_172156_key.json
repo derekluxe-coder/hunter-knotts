@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is an Indiana death certificate from 1983 (stitched from tiles). Transcribe EVERY filled field for the deceased HARRY N. STEPHENS: death date and place, birth date and place, age, marital status, occupation, parents' FULL names (father and mother with mother's maiden name), spouse, informant, burial, cause. State exactly what each field reads. Do not guess — mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

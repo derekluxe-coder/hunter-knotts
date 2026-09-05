@@ -1,0 +1,47 @@
+**Note on document type:** The image is American cursive on what appears to be a US Census form (likely 1880), not German Kurrent. No control images were provided — the parentheses in the prompt are empty.
+
+---
+
+**t1.jpg — Full transcription attempt**
+
+The document is a printed census schedule page with handwritten entries. Columns visible (left to right): dwelling/family numbers | name | relationship to head | W/B/C/I (race) | sex | age | occupation | birthplace | father's birthplace | mother's birthplace | [remarks].
+
+Working through each household section top to bottom, at this resolution:
+
+**Household ~1 (top):**
+- Head: H[?]l[?]r[?][?][?] — W M — [age ~38?] — Farmer — N.C. — N.C. — N.C.
+- Relation entries below include "daughter" and what reads "Keeping house" — N.C.
+
+**Household ~2 (rows ~7–9):**
+- Head: [H?][a?][y?][?][?][?][?] — W M — [age?] — Farmer — N.C.
+- Next line: name starts with capital **M**, followed by letters that could spell M-a-r-g-[?]-[?]-[?]-[?] — W — F — **[2][4]** — **wife** — **Keeping house** — **N.C.** — **N.C.**
+  - The "24" reading: two clear digits; first loop consistent with "2," second with "4." Not certain.
+  - The name after the capital M: third letter is a small hump consistent with "r"; fourth letter has a descender that could be "g"; remaining strokes do not resolve cleanly — could be "Margaret," "Martha," "Margret," or another M-name. Will not force.
+
+**Subsequent households (middle/lower image):**
+- Several more "wife / Keeping house / N.C." entries visible.
+- Ages for wife entries vary; at least one other appears near 20-something.
+- Occupation "Farmer" repeats for male heads throughout.
+- N.C. dominates all three birthplace columns for the visible page.
+
+---
+
+**Assessment of the query: "Margaret W F 24 wife keeping house N.C. / N.C."**
+
+Fields that **do** appear in at least one entry (household ~2 wife line):
+- W (White) — consistent
+- F (Female) — consistent
+- Age ~24 — consistent (two digits, reads plausibly as "24")
+- Relationship: wife — consistent
+- Occupation: Keeping house — consistent
+- Birthplace: N.C. — consistent
+- Parents' birthplace: N.C. / N.C. — consistent
+
+Field that **cannot be confirmed:**
+- Name: capital M + subsequent strokes — unresolvable at this resolution; "Margaret" is one plausible reading but strokes after "Mar-" will not settle.
+
+**Determination: UNREADABLE** — the surrounding demographic fields align with the query record, but the name field cannot be confirmed as "Margaret" letter by letter. I will not force that reading onto ambiguous strokes.
+
+---
+
+FINAL CONTROLS: [none provided] | TARGET: wife entry visible — W F ~24 wife Keeping house N.C./N.C., name begins M, remainder unresolvable | CONFIDENCE: low

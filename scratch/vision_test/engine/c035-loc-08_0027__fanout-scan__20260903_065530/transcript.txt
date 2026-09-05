@@ -1,0 +1,59 @@
+I can see t1.jpg. No separate control images were provided — the prompt's control-image reference appears to be empty. I will note this and proceed directly to t1.jpg, flagging reduced calibration.
+
+---
+
+**Image layout:**
+- Left page = p. 48, right page = p. 49
+- Year transitions: 1778 (left page) → 1778 continuing into 1779 (right page)
+- Entries are in German Kurrent; dense, faded, small
+
+---
+
+**BRÜNER / BRÜNNER scan — both pages:**
+
+Working through every surname I can resolve that begins with a tall loop (B-class):
+
+| Candidate | What the strokes actually show | Verdict |
+|---|---|---|
+| Right page, y ≈ 0.62–0.67 | Opening stroke resolves as *B* or *R*; second stroke humps as *r* or *au*; third stroke has two-dot ligature possible for *ü* but also could be *au* → reads equally as **Brüner**, **Brauner**, **Rauner** | **ambiguous — will not force** |
+| Right page, y ≈ 0.71–0.75 | Clearly *Barbara* — a given name, not a surname | eliminated |
+| Left page, y ≈ 0.80–0.84 | Final cluster resolves as *Bayer* or *Bäyer*, no double-n humps | eliminated |
+
+**Best (only) candidate for BRÜNER/BRÜNNER:**
+
+- Position on full image: **(0.50, 0.61, 1.00, 0.67)**
+- Context: January 1779 section, right page
+- Date beside it: date-word in left margin of right page reads *Janu[ar]* and a number; the day digits are covered by the gutter fold — I can make out **~3** or **8**, not resolvable to single digit
+- Name-as-best-seen: `kl[ein] [given name] B·r·ü·n·e·r` — first two strokes of surname lock as *Br-*, third stroke has an umlaut-like mark, final cluster *-ner*. Reads **Brüner** with medium confidence. Brünner would require a visible double-hump on the *n*; I see one hump only → lean **Brüner** over **Brünner**.
+
+> Entry: `Jan [~3 or 8], 1779 | Brüner (given name obscured, "kl." prefix = kleines Kind / infant) | 0.50, 0.61, 1.00, 0.67`
+
+---
+
+**Third entry on the right page (p. 49):**
+
+Counting from the first entry below the column header on the right page:
+
+1. y ≈ 0.17–0.22 → **Tobias** [surname] — legible given name
+2. y ≈ 0.22–0.28 → second burial record
+3. y ≈ 0.28–0.34 → **third entry**
+
+Third entry reading (x = 0.50–1.00, y = 0.28–0.34):
+- Marginal date: strokes suggest **1** followed by partial digit — possibly *15* or *17*
+- Name block: opening letters resolve to **J-o-h** (Kurrent *J* with descending loop, *oh* ligature) → **Johann** or **Johanna**; surname following is three-four strokes I cannot resolve — could be *Oplin*, *Öflin*, *Öppl-*, or another compound; will not force
+- Age/note field: *alt* [N] *monat* = infant
+
+> Third entry: `[1]5 or 17 [month unclear], 1778 | Joh[ann/a] [surname unresolvable] | 0.50, 0.28, 1.00, 0.34`
+
+---
+
+**Summary list:**
+
+```
+Jan ~3–8, 1779 | Brüner (kl., infant; given name unclear)  | 0.50, 0.61, 1.00, 0.67
+[~15–17 ?mo], 1778 | Joh[ann/a] [surname ??]               | 0.50, 0.28, 1.00, 0.34
+```
+
+---
+
+FINAL CONTROLS: none provided | TARGET: Brüner entry located at (0.50, 0.61, 1.00, 0.67), Jan 1779; third right-page entry is Joh[ann/a] surname-unresolvable at (0.50, 0.28, 1.00, 0.34) | CONFIDENCE: low

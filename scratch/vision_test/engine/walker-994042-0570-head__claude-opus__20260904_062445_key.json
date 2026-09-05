@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Nicolao",
+   "name": "nic",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "geo",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This band is from a Kentucky death-register page (1852-1910 county returns; printed form, handwritten fills). Read any heading or column titles visible: WHICH COUNTY and WHICH YEAR does this page state? If entry rows are visible, read the first two Name-column entries. Mark unclear strokes [?]. Do not guess a county or year the ink does not support."
+  }
+ },
+ "NOT_FOR_READER": true
+}

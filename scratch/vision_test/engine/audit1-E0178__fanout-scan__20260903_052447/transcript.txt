@@ -1,0 +1,41 @@
+No control images are present in the directory — only t1.jpg. Noting that absence now.
+
+**t1.jpg is a gravestone photograph, not Kurrent manuscript.** The text is Roman capitals carved in stone. Full transcription, letter by letter where any ambiguity exists:
+
+---
+
+**Upper inscription:**
+```
+MATHEW JONES
+REVOLUTIONARY SOLDIER
+BORN MAR. 18, 1758
+DIED JULY 18, 1836.
+```
+
+**Lower inscription:**
+```
+MARY
+WIFE OF
+M. JONES
+BORN SEPT. 30, 1768
+DIED JUNE 10, 1826
+```
+
+---
+
+**Comparison against target record:**
+
+| Field | Target | Stone |
+|---|---|---|
+| Name | MARY | MARY ✓ |
+| Relationship | WIFE OF M. JONES | WIFE OF M. JONES ✓ |
+| Born | SEPT. 30, 1768 | SEPT. 30, 1768 ✓ |
+| Died | JUNE 10, **1828** | JUNE 10, **1826** ✗ |
+
+The death year is the critical point. The stone's final digit reads **6**, consistent with the "6" terminal digit visible in Mathew's own death year (1836) directly above. The target claims **1828**. These are distinct digit forms; I will not resolve the 6 as an 8.
+
+**Verdict: MISMATCH** — four of five fields agree, but the death year on the stone is **1826**, not **1828** as cited.
+
+---
+
+FINAL CONTROLS: none present | TARGET: MARY / WIFE OF M. JONES / BORN SEPT. 30, 1768 / DIED JUNE 10, 1826 | CONFIDENCE: high

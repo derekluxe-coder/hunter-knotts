@@ -1,0 +1,48 @@
+**Control image (c1)**
+
+Two lines visible. The upper fragment is a tail from a preceding line — strokes only, not enough letters to read independently. The main (lower) line reads in Kurrent:
+
+**G-e-o-r-g-e-n** → **Georgen**
+
+Capital *G* with the typical Kurrent broad-loop entry; *e-o-r-g-e-n* follows in connected minuscule. Terminal mark is a trailing ink flourish, not a separate letter.
+
+---
+
+**Target image (t1)**
+
+This is confirmed to be a 1910 U.S. Census page (Indiana), FamilySearch image 296 of 950, header reading *"1910 population census schedules – Indiana: Indiana. National Popula…"*
+
+**FamilySearch right-panel sidebar (indexed record, currently selected):**
+- Name (top of panel): **Harry [Stephens — surname cut off at panel edge]**
+- Age: **3[?]** — the tens digit is visible as *3*, units digit clipped; consistent with expected 39
+- Sex: **M**
+- Race: clipped
+- Relation: clipped — reads *"None"* or truncated "N…"
+- An attached-person thumbnail icon is visible with "18[?]" partial text
+
+**Main census sheet — what is legible at this zoom:**
+
+The sheet spans approximately 22 rows. Left-side columns (dwelling #, family #, names, relationship) are rendered too small/blurry for reliable per-cell reading. The middle and right columns are partially legible:
+
+| Readable pattern | Notes |
+|---|---|
+| `Indiana · Indiana · Indiana` | dominant birthplace triple, most rows |
+| `New York · [?]-[?]nk` | one row, father/mother bp differ |
+| `Kentucky · Kentucky · Kentucky` | one row |
+| `For. German · German` | two rows with German ancestry |
+| `Indiana · South Carolina · Virginia` | one row |
+| `Indiana · Indiana · Tennessee` | one row |
+| `English` | appears in a column across most rows — likely "can speak English" or ancestry col |
+| Occupations (right edge): | Carpenter, Laborer, Proprietor, Salesman, Clerk, Bookkeeper, Policeman, [H?]amster/Minister [?], Dressmaker, Blacksmith |
+| One row has `Ship [?]` | partial industry text |
+| `Coal [?]` and `Floor M[?] Mill[?]` | partial industry text |
+
+**Is the target present?** Yes, conditionally. The FamilySearch sidebar is actively displaying an indexed record for **Harry** (age ~3?, male) drawn from this very page — this is the on-page index highlight behavior; the record exists in this image. However, the specific handwritten row for Harry Stephens cannot be isolated and read cell-by-cell from this zoom level; the name/relationship columns on the left are not resolvable. No row matching `Indiana · England · [?]` in the birthplace triple (which would flag father b. England) can be confidently identified at this resolution — that column-set is not clearly distinguishable from the Indiana-Indiana-Indiana rows.
+
+**Verdict: TARGET IS ON THIS PAGE** (per sidebar evidence), but a full word-for-word row transcription from the handwriting is **unresolvable at this zoom**.
+
+---
+
+FINAL CONTROLS: c1=Georgen | TARGET: page confirmed correct (Indiana 1910, img 296/950); Harry indexed in sidebar age 3[?] M; full handwritten row transcription unresolvable at this zoom level | CONFIDENCE: low
+
+--stderr--

@@ -1,0 +1,36 @@
+I could not crop `t1.jpg` (Write is sandbox-blocked in this working directory; `python -c` and heredoc runs all required approval that wasn't granted; a subagent hit the same wall). The Read tool renders the 5948×5496 scan into ~550 px display — that shows page layout but is far below the resolution needed to read individual Kurrent letters.
+
+Following the "never settle silently" rule, I'm not going to invent a transcription of the 1776 entry from strokes I can't see.
+
+## Control images (these are already small, magnified crops — I can look at them)
+
+### c1 (single word)
+What I can make out, stroke by stroke:
+- Initial capital: tall loop-topped letter with a downstroke and a small hook — **Kurrent capital "B"** is the best fit; capital "L" is a lesser possibility.
+- Second character: a long descender loop that drops well below the baseline — consistent with Kurrent lowercase **"y"** or **"g"** (both have that low loop).
+- A short vertical stroke, possibly a Kurrent lowercase **"n"** or **"u"** stem.
+- Final: a curled compound that looks like a long-s + s (**"ss"** / **"ß"**).
+
+Overall pattern: something like `B[y/g][n/u]ss`. I will NOT commit to a specific dictionary word because two of the four letters are ambiguous.
+
+### c2 (two partial lines)
+- **Top line:** partial word ends with what could be a capital "K" + "e/ä" + "m/n" + "pf" cluster — plausible **"…Kämpf…"** / **"…Kempf…"**, but this is a fragment cut off at both ends. Fragment only.
+- **Bottom line:** I read this with reasonable confidence as **"Georgii"** — Kurrent capital G (big loop, hook), then "eorg" letters, ending "-ii" (Latin genitive of *Georg*, universal in Catholic Latin registers). This is a strong shape match.
+
+## Target (t1.jpg) — the 1776 Kaspar Brüner entry
+
+At the resolution the Read tool gives me (whole double page rendered small), I can see:
+- The right-hand page has a header row that appears to read a year I read as **"1776"** (the digit shapes and position match).
+- The right-hand page contains multiple discrete entries, each with a marginal label (event/name abbreviation).
+- The left-hand page ends near the bottom with what appears to be an "Anno …" section heading, and additional entries above it.
+
+But I cannot read individual letters of any entry. The scan is being displayed to me at roughly one-tenth the pixel density needed to distinguish Kurrent minim strokes ("n" vs "u" vs "m", long-s vs "f", etc.), and I will not guess names into that ambiguity — especially not "Sigismundi Bäumlein / Schewingin / Schäfferin," which are the exact phrases you asked me to validate and which are precisely the kind of stroke-level test that requires the real pixels.
+
+- **"Sigismundi Bäumlein inquilini ibidem et Agathae natae Schewingin":** **UNREADABLE** (cannot resolve at this rendered resolution).
+- **"Margarethae natae Schäfferin p:m:":** **UNREADABLE** (same reason).
+
+To finish this I need either (a) write permission to this directory so I can save cropped tiles, or (b) approval for `python -c "..."` (or `python <script>`) so I can crop the JPEG in one shot. Once either is granted, I can complete the letter-by-letter transcription and the two MATCH/MISMATCH judgments in a single follow-up.
+
+FINAL CONTROLS: c1=B[y/g][n/u]ss (unresolved — 2 of 4 letters ambiguous) c2=Georgii | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

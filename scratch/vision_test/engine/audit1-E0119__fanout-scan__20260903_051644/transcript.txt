@@ -1,0 +1,65 @@
+**No control images were found** — only `t1.jpg` is present in this directory. I will proceed directly to the target document.
+
+---
+
+## Document examination: t1.jpg
+
+This is a **US Census form** (column structure — name, relation, color/race, sex, birth month, birth year, age, marital status, years married, children born/living, birthplace, father's birthplace, mother's birthplace — is characteristic of the 1900 US Census). The handwriting is American cursive, not German Kurrent.
+
+---
+
+### What I can read in the visible rows
+
+The document shows approximately 12–15 occupied rows. I am focusing on the row that contains "Wife" in the relation column, which is approximately the 9th–11th visible row.
+
+**Name column, Wife row:**
+- Capital letter: strokes consistent with **E**; loop and descender pattern that follows reads as **m-a-l-i-n-e** → candidate: **Emaline**
+- *Uncertain strokes:* the initial capital's loop could also be read as an ornamented **A** or **C** — I cannot confirm E letter-by-letter at this resolution; I mark the first letter as **[E?]**
+- Remaining strokes resolve most naturally as **maline**
+
+**Relation column:** **Wife** — readable with medium-high confidence
+
+**Race/Sex columns:** **W** / **F** — visible
+
+**Birth month:** Appears to be **Jan** — short abbreviation consistent; first letter resolves as J, tail consistent with "an"
+
+**Birth year:** **1849** — "18" is clear; final two digits read as "49"
+
+**Age:** Appears to be **51** — consistent with Jan 1849 in a 1900 census
+
+**Marital status:** **M** — visible
+
+**Years married:** Column is partially legible; strokes look like **34** but I cannot confirm both digits with certainty — marking as **[34?]**
+
+**Children born / Children living:** Both columns appear to show **8** / **8** — single-digit entries, shape consistent with 8; resolution prevents letter-by-letter stroke confirmation
+
+**Birthplace (person):** **Indiana** — "Ind-" prefix visible; full word consistent
+
+**Father's birthplace:** **Ohio** — three-syllable word consistent; "O-h-i-o" pattern readable
+
+**Mother's birthplace:** **Ohio** — same reading
+
+---
+
+### Consistency check against target
+
+| Field | Target | Observed | Status |
+|---|---|---|---|
+| Name | Emaline | [E?]maline | Probable match, first stroke unresolvable |
+| Relation | Wife | Wife | Match |
+| Race/Sex | W F | W F | Match |
+| Birth month | Jan | Jan | Match |
+| Birth year | 1849 | 1849 | Match |
+| Age | 51 | 51 | Match |
+| Marital | M | M | Match |
+| Yrs married | 34 | [34?] | Probable match, not confirmed |
+| Children B/L | 8 8 | 8 / 8 | Match |
+| Person birthplace | Indiana | Indiana | Match |
+| Father birthplace | Ohio | Ohio | Match |
+| Mother birthplace | Ohio | Ohio | Match |
+
+**Assessment: MATCH** — every readable field is consistent with the target record; the only unresolved strokes are the initial capital of the name (probable E) and the years-married value (probable 34). No field actively contradicts the target.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: [E?]maline / Wife / W F / Jan / 1849 / 51 / M / [34?] / 8 / 8 / Indiana / Ohio / Ohio — MATCH | CONFIDENCE: medium

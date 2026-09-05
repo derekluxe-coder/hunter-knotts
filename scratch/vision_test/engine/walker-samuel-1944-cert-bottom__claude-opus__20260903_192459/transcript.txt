@@ -1,0 +1,29 @@
+I need to be direct about what I can and cannot see here.
+
+**Resolution problem**: The target `t1.jpg` is 5388×3990 pixels, but the Read tool renders it downscaled to roughly 600×445 — about a 9× reduction. At that scale the fine handwriting on a 1944 death certificate form is not resolvable. I attempted to crop the image into inspectable tiles (via Python/PIL, PowerShell/.NET, and shell redirection), but every write/execute path in this sandbox required an approval I do not have. I'll report only what I can actually see, and mark the rest.
+
+## Controls
+
+**c1.jpg** — one word in old script. I see a tall looped capital (Kurrent-style, most consistent with **B**), then two short letters that read as **o** and **d** with a small trailing flourish. Best reading: **"Bod"** [?] — the third stroke may be **d** or a decorative **d/h**; not confident.
+
+**c2.jpg** — appears to show a fragment of one line above and one word on the main line. The main word shows a looped capital, then repeating minim/loop letters. Best reading: **"George"** or **"Georg"** [?] — the capital could be **G** (most likely) or possibly **S**; middle letters unresolvable individually at this scale.
+
+## Target — t1.jpg (bottom half of a 1944 Kentucky death certificate)
+
+At the visible rendering I can make out the *structure* of the form (labeled boxes 13–18, right-hand injury/accident column, registrar and undertaker signature lines) but individual field content is largely below my resolution limit. What I can partially discern in the filled section at the top of the crop:
+
+- **Cause of death**: not visible — this field is not in the visible crop area (the visible strip is the identification / burial / registrar block; the cause-of-death block appears to be above what is shown).
+- **Duration**: not visible for the same reason.
+- **Informant name**: not clearly resolvable — looks like a first initial + surname near label 13, possibly **"Guy? Walker"** or **"[?]s Walker"** [?] (filename hint is "Samuel Walker" but I will not force-fit).
+- **Filing date (17b)**: partially legible — reads as **"Aug 17 '44"** [?] (day digit and year plausible; month token consistent with "Aug").
+- **Registrar signature**: reads as **"Ida B. [?]"** or **"Ida A. [?]"** [?] — surname strokes not resolvable.
+- **Burial place (14)**: **"Nicholasville, Ky"** [?] — one of the more legible tokens; date appears to be **"8-[?]-[?]"** or **"8-7-[?]"** [?], year not resolvable.
+- **Undertaker (15a signature)**: strokes suggest **"[?] W. A. [?]elt"** or similar; not resolvable. **15b address**: **"Nicholasville, Ky"** [?].
+- **Certificate number**: appears in the top-right stamped area as a 4–5 digit number — not resolvable (looks like **"[?]743"** or **"[?]W3"** [?]).
+- **Right column (external causes/injury)**: appears blank / dashed except a signature at bottom right that could be **"S. T. [?]illiams"** or **"[?]illinns"** [?] — not resolvable.
+
+Because I could not zoom into the full-resolution file, I am not going to attempt any further letter-level breakdowns — the strokes I would be describing are pixel artifacts, not glyphs. Every uncertain field above is genuinely uncertain, not decorative hedging.
+
+FINAL CONTROLS: c1=Bod[?] c2=George[?] | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

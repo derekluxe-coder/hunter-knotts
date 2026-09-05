@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a magnified band of ONE row (row 23) from the 1840 census name column, Jessamine County, Kentucky. Transcribe the head of household's name letter by letter exactly as written (expected shape: Thomas Hunter, but read what is there). Also transcribe any neighboring names above and below for orientation. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

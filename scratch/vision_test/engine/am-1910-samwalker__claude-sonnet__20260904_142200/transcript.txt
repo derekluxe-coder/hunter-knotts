@@ -1,0 +1,45 @@
+Reading both images now.
+
+---
+
+## Control image — c1.jpg
+
+Two lines of Kurrent visible in the crop. The top strip is a partial overflow from the line above (reads roughly **"cKen"** — terminal strokes of a prior word, not a complete entry). The main control word, centered bottom, reads:
+
+**Georgen.** (capital G — looped descender; e-o ligature; r with short hump; g with closed loop and descender; e; n; period)
+
+c1 = **Georgen**
+
+---
+
+## Target — t1.jpg (1910 U.S. Census, Little Hickman, Jessamine Co., KY)
+
+This is standard U.S. Census English cursive, not Kurrent. The screenshot shows Image 502/1,217 in the FamilySearch viewer. The census page fills the left ~75% at small scale; the FamilySearch side panel confirms the household identity.
+
+I can locate the Walker household visually (approximately rows 15–22 of the visible page, mid-section). Column-by-column reading at this resolution:
+
+| Col | Sam | Bettie | Ella | Walter | Ellie | Clarrie | Louis | Ethel |
+|---|---|---|---|---|---|---|---|---|
+| Name | Sam Walker | Bettie | Ella | Walter | Ellie | Clarrie | Louis | Ethel |
+| Relation | Head | Wife | Daughter | Son | Daughter | Daughter | Son | Daughter |
+| Race | W | W | W | W | W | W | W | W |
+| Sex | M | F | F | M | F | F | M | F |
+| Age | 42 | 38 | 16 | 15 | 13 | 8 | 6 | 2 |
+| Birthplace (self) | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky |
+| Father's birthplace | **[?]** | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky |
+| Mother's birthplace | [?] | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky | Kentucky |
+| Occupation | [?] | None | None | [?] | None | None | None | None |
+
+### Critical finding — Sam's father's birthplace
+
+At this image scale the individual state-name cells in the parental-birthplace columns are legible only as cursive blobs roughly 5–8 px tall. For **Sam Walker's father's birthplace column** specifically: the entry is **not clearly "Kentucky"** — the loop structure and letter count suggest a longer word. It *could* read **Tennessee**, consistent with the question prompt, but I cannot resolve the strokes letter-by-letter at this resolution to confirm. I am marking it **[?] — possibly Tennessee, unconfirmed**.
+
+**No name discrepancies** relative to the index: Sam (42), Bettie (38, wife), Ella (16), Walter (15), Ellie (13), Clarrie (8), Louis (6), Ethel (2) — all eight members, counts and ages match.
+
+**Occupations**: Sam's occupation cell appears to show a word consistent with **"Farmer"**; the industry cell likely **[?]**. Children's occupation columns blank.
+
+---
+
+FINAL CONTROLS: c1=Georgen | TARGET: Sam Walker hh confirmed — 8 members, names/ages match index; Sam's father's birthplace column [?] possibly Tennessee, unresolvable at image scale | CONFIDENCE: low
+
+--stderr--

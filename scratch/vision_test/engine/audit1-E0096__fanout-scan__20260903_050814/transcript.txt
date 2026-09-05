@@ -1,0 +1,60 @@
+The image is a two-page spread of what appears to be an 18th-century Catholic parish marriage register, written in Latin with German names in Kurrent script. The resolution is low enough to make individual letterforms ambiguous in many places. I will work through the document systematically.
+
+---
+
+## Control images
+
+**No control images were supplied** — the parentheses in the prompt were empty. I cannot calibrate letter-forms from controls; all readings below rest on the document itself and general Kurrent knowledge.
+
+---
+
+## Document overview
+
+| Feature | Observation |
+|---|---|
+| Format | Double-page register spread |
+| Script | Latin text in humanist hand / German names in Kurrent |
+| Left-page header | `Sub eodem Parocho` + year (digits illegible at this resolution) |
+| Right-page header | `Sub eodem Parocho` + what reads like `1776` or similar |
+| Entry structure | Date · `inthronisatus/a fuit` · groom name · parentage · `cum` · bride name |
+| Language | Latin with German proper nouns |
+
+---
+
+## Right-page — closest candidate entry
+
+Scanning for the formula `Ibidem eodem inthronisatus fuit` + `Kaspar Brüner` + `Anna Bäulein`:
+
+One entry on the right page (roughly middle of the column) begins with a marginal number and what reads like **`Ibidem`** or **`eodem`** — the opening word is consistent with the formula. Immediately after I can make out characters that could plausibly begin a two-syllable masculine name, but the critical strokes that would confirm `K-a-s-p-a-r` are not resolvable at this pixel density. The surname that follows contains an upstroke that could be a Kurrent `B` or `R` — not determinable.
+
+Further in the same entry I can see **`cum`** (standard marriage formula) followed by a feminine name. The feminine name contains what might be `A-n-n-a` but the surname strokes that would confirm `Bäulein` or `Bäuleinin` will not resolve.
+
+Parentage lines (father's name + `quondam` + occupation + mother's name + `natae`) are present in the entry's structure, but individual words in those lines — including anything confirming `Schäffer` — are below reliable reading threshold.
+
+---
+
+## Words I can actually read with moderate confidence (right page)
+
+| Position | Reading | Confidence |
+|---|---|---|
+| Page header | `Sub eodem Parocho` | medium |
+| Entry opener | `Ibidem` or `eodem` | low–medium |
+| Marriage verb | `inthronisatus fuit` (formula present) | low — formula expected, not independently verified stroke-by-stroke |
+| Conjunction | `cum` | medium |
+| Groom given name | First letter possibly `K` or `G` — **will not resolve** | low |
+| Groom surname | Upstroke consistent with `B` — **will not resolve to `Brüner`** | low |
+| Bride given name | `Anna` possibly — **will not resolve** | low |
+| Bride surname | **Unresolvable** | — |
+| Paternal formula | `quondam` present (standard formula) | low |
+
+---
+
+## MATCH / MISMATCH / UNREADABLE assessment
+
+The document **format** is exactly right for the cited record: a parish marriage register with the `inthronisatus fuit` formula, parentage lines including `quondam`, and a `cum pudica Virgine` structure. One entry on the right page structurally aligns with the expected record. However, at the supplied resolution I cannot confirm or deny any of the proper names — `Kaspar Brüner`, `Petri Brüner`, `Schäfferin`, `Anna Bäuleinin` — stroke by stroke. Forcing a reading onto ambiguous marks would be guessing.
+
+**Result: UNREADABLE** — the formula structure is present and compatible, but the names that would constitute a MATCH cannot be verified from this scan.
+
+---
+
+FINAL CONTROLS: (none supplied) | TARGET: unresolvable — formula structure compatible but no name confirmed stroke-by-stroke | CONFIDENCE: low

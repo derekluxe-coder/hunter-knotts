@@ -1,0 +1,33 @@
+[
+  {
+    "id": "RD-001",
+    "target": "1703 disputed word",
+    "crop": { "image": "media/03160_07_0010.jpg", "box": [0.41, 0.62, 0.08, 0.03] },
+    "text": "Georgi"
+  },
+  {
+    "id": "RD-002",
+    "target": "death day, 1777 entry, digit will not resolve",
+    "status": "illegible",
+    "reason": "ink loss at the units digit; will not resolve at 4x magnification, native resolution confirmed"
+  },
+  {
+    "id": "RD-007",
+    "target": "birth year on a weathered stone",
+    "text": "1829"
+  },
+  {
+    "reading_id": "RD-101",
+    "image": "media/121_Walker_gravestone_WilliamW_MaryM.jpg",
+    "image_sha256": "2e440f196b8b0312",
+    "box_fractional": [0.17, 0.44, 0.47, 0.6],
+    "scale": 8,
+    "text_read": "MARY M. / JULY 15, 1829 / DEC. 24, 1929"
+  },
+  {
+    "reading_id": "RD-102",
+    "image": "media/121_Walker_gravestone_WilliamW_MaryM.jpg",
+    "scale": 8,
+    "text_read": "APR 2, 1888"
+  }
+]

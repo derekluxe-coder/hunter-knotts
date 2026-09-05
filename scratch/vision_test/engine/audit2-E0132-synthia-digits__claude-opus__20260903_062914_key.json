@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a 19th-century gravestone photograph. Transcribe every legible word and number. Then answer specifically: what is the FULL death date (month, day, year) and the age line (years, months, days)? Mark every digit that will not resolve as [?]. State MATCH / MISMATCH / UNREADABLE against: died Jan 1[?] 186[?], aged [?]9Y [?]M [?]D."
+  }
+ },
+ "NOT_FOR_READER": true
+}

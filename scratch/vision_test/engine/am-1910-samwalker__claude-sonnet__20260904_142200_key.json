@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "georgi",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a zoomed screenshot of the 1910 U.S. census, Little Hickman, Jessamine County, Kentucky (sheet 4A). Find the household headed by Sam Walker (~42). Transcribe its rows exactly: names, relationships, ages, birthplaces, parents' birthplaces, occupations. Expected from the index: Sam Walker (42), Bettie (38, wife), Ella (16), Walter (15), Ellie (13), Clarrie (8), Louis (6), Ethel (2). Report any DIFFERENCE — especially the father's birthplace column for Sam (Tennessee?). Mark illegible items [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

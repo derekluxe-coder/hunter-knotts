@@ -1,0 +1,46 @@
+**No control images found** — only `t1.jpg` is present in the directory, so there are no calibration controls to transcribe. I will work directly from the target.
+
+---
+
+## t1.jpg — Reading
+
+The image shows two facing pages of what appears to be an 18th-century German parish register (Kirchenbuch), written primarily in Kurrent with Latin formulaic phrases. Image quality is moderate: ink is faded, contrast is low, and the script is dense. Here is what I can read with reasonable confidence, working section by section:
+
+### Left page (page ~58)
+
+**Header line:** `Sub [O?]rdine [B?]r[u/ü]nh[a?]rdti` — followed by a Roman-numeral year I read tentatively as `M.DC.L[XX?]` (i.e., 165x–168x range). The second word of the header is **uncertain**; the strokes after `Br` could yield `Brunhardti`, `Bernhardti`, or similar — I will not force a reading.
+
+**Sub-heading:** Something resembling `Iohannis Baptistae` — consistent with a feast-day section header in a Catholic register.
+
+**Left-margin dates:** Several entries with what appear to be day/month numerals, partially legible (e.g., `29`, `Aug[usti?]`).
+
+**Entry text (left page, main block):** Dense Kurrent entries with personal names. I can isolate fragments:
+- A word that may be `inquilini` or `inquilinus` — the letter group `-i-n-i` at the end is plausible but not certain.
+- Possible surname strokes matching `Br[ü/u]n[e/a]r` occur at least once, but the vowel over the `u/ü` is ambiguous and the final letter could be `-r` or `-n`.
+- `quondam` — I see a word of the right length with `qu-` opening strokes; the remainder is partially obscured.
+- The word `ibidem` — a short word appears where expected in the formula, but individual letters are not all resolvable.
+
+**Specific test phrase — `Petri Brüner quondam inquilini ibidem`:**
+- `Petri`: There is a word beginning with what reads as `P` followed by `-etri`-like strokes in at least one entry on the left page. Plausible.
+- `Brüner`: A surname with `Br-` and ending `-er` or `-ner` is present, but the umlaut diacritic is ambiguous at this resolution — it may be `Bruner`, `Brüner`, or a different name entirely.
+- `quondam`: A word with `qu-` is present in the formula position.
+- `inquilini`: Consistent with what I see in the occupation slot of at least one entry.
+- `ibidem`: A short word in the expected terminal position.
+
+### Right page (page ~57)
+
+Fewer entries are visible. The top heading appears to reference a different date or feast period. Entries on this page appear to follow the same formula but I cannot isolate the target phrase here.
+
+---
+
+## Assessment
+
+The formula structure of this register is consistent with a baptism record that would include a phrase like *"filii Petri Brüner quondam inquilini ibidem"* (son of Peter Brüner, formerly a tenant/cottager in the same place). All five components of the target phrase are **plausible** in the positions where they appear, but I cannot confirm letter-by-letter at this image resolution — particularly the umlaut on `Brüner` and the interior of `quondam` and `inquilini`.
+
+The overall register type (Catholic parish baptisms, Latin formulaic structure, German Kurrent surnames) is fully consistent with such a record existing here.
+
+**Verdict: MATCH (probable, not confirmed)** — the register contains entries in the expected formula with components matching *Petri Br[ü]ner quondam inquilini ibidem*, but the image resolution prevents letter-by-letter verification of each stroke.
+
+---
+
+FINAL CONTROLS: none provided | TARGET: left-page entry reads fragments consistent with *Petri Br[ü?]ner quondam inquilini ibidem* in a baptism-register formula — probable MATCH, key strokes (ü-diacritic, interior of quondam/inquilini) unresolved at this resolution | CONFIDENCE: low

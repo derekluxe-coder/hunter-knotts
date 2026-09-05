@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.50.2:model_id=579509:date=02_09_2026_08:22</Creator>
+        <Created>2026-09-02T08:22:17.565+02:00</Created>
+        <LastChange>2026-09-02T08:22:31.162+02:00</LastChange>
+        <TranskribusMetadata docId="18597701" pageId="126654876" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=KAAZVBAGIPISTCSJNOAIWYOR" imageId="107930706"/>
+    </Metadata>
+    <Page imageFilename="03168_02_0019.jpg" imageWidth="3433" imageHeight="2931">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="1886,505 1886,664 2277,664 2277,505"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1874,650 1934,692 2010,620 2044,608 2088,628 2160,620 2192,644 2274,620 2276,526 2126,544 1878,538"/>
+                <Baseline points="1886,614 1912,614 1938,614 1964,614 1990,614 2016,614 2042,614 2068,614 2094,614 2120,613 2146,611 2172,609 2198,608 2224,608 2250,607 2277,605"/>
+                <TextEquiv>
+                    <Unicode>Loppe Jochim.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="2551,505 2551,676 3074,676 3074,505"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="2540,628 2694,616 2756,646 2850,610 2916,616 2952,642 2988,614 3070,614 3072,556 3026,534 3002,554 2894,542 2694,564 2654,538 2632,560 2544,564"/>
+                <Baseline points="2551,626 2577,626 2603,625 2629,623 2655,621 2681,619 2707,618 2734,616 2760,614 2786,614 2812,614 2838,612 2864,610 2890,608 2917,608 2943,608 2969,608 2995,608 3021,608 3047,607 3074,605"/>
+                <TextEquiv>
+                    <Unicode>Maria Herr Baustein.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="2322,314 2322,467 2441,467 2441,314"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="2310,428 2336,420 2364,452 2376,452 2420,418 2436,420 2438,346 2410,348 2390,326 2362,346 2340,326 2334,332 2314,332"/>
+                <Baseline points="2322,417 2351,417 2381,415 2411,414 2441,414"/>
+                <TextEquiv>
+                    <Unicode>No 9.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

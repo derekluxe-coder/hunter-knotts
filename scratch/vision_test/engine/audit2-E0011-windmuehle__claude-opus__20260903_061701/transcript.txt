@@ -1,0 +1,17 @@
+I cannot resolve t1 from the auto-downscaled render (8998×1194 → thumbnail-scale) — the Kurrent detail is illegible at this resolution. Every attempt to invoke `ffmpeg`, `python`, or `Write` to crop the strip has returned "requires approval," so I have no tool path to view t1 at native scale. Per the standing rule not to settle silently: **stopping to report before guessing.**
+
+**What I can see (confidently):**
+- **c1.jpg** (486×201, single word, dark Kurrent on cream): an ornate capital with a doubled loop at the top (Kurrent **B** shape), followed by roughly `a/o-ch-s` — best reading **"Bachs"** (alt: Bach / Buchs). Not certain of the vowel.
+- **c2.jpg** (573×207, two lines): the primary lower-line word is a descending-loop capital **G** + `eorgi` — best reading **"Georgi"**. Upper line shows a capital-K word (Kem…), cut off.
+
+**What I cannot see:**
+- **t1.jpg** at 8998px wide is rendered as an ~800px thumbnail by the Read tool. Individual pen strokes are sub-pixel. I can make out the physical layout (two facing register pages, columns, and — barely — a "Michael Werb" name-shape mid-left) but **no letter-level detail** anywhere on the strip. The date/place phrase area for "29 Sept. 1805 in der Wind=muhle" is not resolvable. Forcing a reading here would be fabrication.
+
+**Unblock:** approve any one of these so I can crop t1 into ~1500px chunks and read them at native resolution:
+- `ffmpeg -y -i t1.jpg -vf crop=1500:1194:0:0 chunk_00.png` (and further crops)
+- `python -c "from PIL import Image; ..."` for slicing
+- Or a Write of `crop.py` I can then invoke.
+
+FINAL CONTROLS: c1=Bachs c2=Georgi | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

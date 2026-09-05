@@ -1,0 +1,433 @@
+# NEXT SESSION — read this first (written 3 Sep ~03:15 by the ironclad-plan session; archives: NEXT_SESSION_2SEP_FINAL.bak, NEXT_SESSION_3SEP_IRONCLAD.bak)
+
+The IRONCLAD PLAN v2 is APPROVED and partially built. This file carries its
+state. RESUME.md rules all bind; new standing rules from the plan: the
+Authentication Standard (tiers A/B/single/disputed), semantic post-processing
+may annotate but never alter a reading, and the verification gate in publish.
+
+## HANDOFF — written 3 Sep afternoon, end of the certificates session
+
+READ THIS BLOCK FIRST; the sections below it are the full night+morning log.
+
+LOGIN ANSWER FOR DEREK: all four sites are SIGNED IN right now and the
+research browser is LEFT RUNNING (do not kill chrome; if port 9333 is dead,
+restart via tools/browser_worker.py — persistent cookies survive, session
+cookies may not). YOU WILL NOT NEED TO LOGIN AGAIN *PROBABLY* — but the only
+GUARANTEE is the one-time vault step (2 minutes, Derek-only input, passwords
+hidden):
+    cd /d C:\Users\derek\hunter-knotts
+    tools\venv\Scripts\python.exe tools\vault.py set familysearch
+    (repeat for ancestry, fold3, newspapers)
+After that, ensure_logged_in() re-logs automatically forever. NEWSPAPERS IS
+A 7-DAY TRIAL started 3 Sep — expires ~10 Sep regardless of logins; use it
+for obituaries EARLY. CAVEAT learned the hard way: signed_in_tests must run
+on a NORMAL site page — the imageviewer tabs have no account header and
+false-negative (this cost ten minutes on 3 Sep).
+
+STATE AT HANDOFF: 145 people (chart 114) · 222 events · 145 imaged
+documents · 47 conflicts · 23 negatives · links verified 8/112. All batches
+deployed + live-verified. Everything below is already registered.
+
+## NEXT-SESSION MISSION — DEREK'S SPEC, 3 Sep afternoon (runs for HOURS unattended)
+
+Four tracks IN PARALLEL (proven feasible this session: background queues +
+engine at 2-3 concurrent + browser serialized + gates as the safety net;
+publish/deploy serialized per batch). Derek should not need to interact:
+accurate, authenticated (controls), filed everywhere (record + both Netlify
+sites + gates), verified live after each batch.
+
+TRACK G — GERMAN DEPTH, beyond generation XI (the headline).
+- Goal: parents of ahn 1320 Joannes Brünner (shepherd, d. before Aug 1751)
+  and 1321 Maria -> gen XII slots 2640-2643, then keep going: the family
+  book 03168 and the OLDER volumes 03158 and 03159 (1641-1746!) whose frame
+  maps are ALREADY SAVED in record/archives/ — centuries of depth, free,
+  no login, programmatically fetchable (the Matricula recipe is standing).
+- METHOD (proven): fetch frames -> scan tier to LOCATE the entry (fractional
+  box) -> decisive opus read of the tight crop (<~1500px wide; the CLI
+  downscales big images) -> controls g (Georgi word) + b (expect=B, CAPITAL).
+  German Kurrent questions needing G/H initial discrimination still need a
+  corroborated H-exemplar first (NEXT_SESSION §2).
+- WHEN THE FIRST GEN-XII PERSON LANDS: there is NO hard XI ceiling in the
+  code (publish computes depth dynamically; ahn arithmetic is unbounded) —
+  but the chart board width / jump bar will meet its first 12-generation
+  person. Let the gates speak (publish checks board width), widen the board
+  if they fail, REPORT the build.py/publish.py edit per rule 8, redeploy,
+  and verify BOTH Netlify sites actually show generation XII. The database
+  page and both sites must carry the new depth before Track G continues.
+
+TRACK H — BEYOND THOMAS HUNTER (ahn 64, b. ~1800 KY, Jessamine County).
+- Goal: his parents (slots 128/129) — the Hunter line proper has nothing
+  above gen 7. Routes in order: Jessamine County deeds/probate (FS catalog,
+  signed in), 1830/1840 censuses (age brackets place his birth decade),
+  Kentucky land grants + tax lists (free, state archives), Revolutionary-era
+  Virginia if the paper points there. Two routes per fact (rule 11).
+- CAUTION: Hunter is a common name — every candidate needs a document naming
+  the relationship (the same-name trap bit twice this session: Hurter deed,
+  the New Albany Harry). No chart extension on name-matches.
+
+TRACK R — NEW RESOURCES as depth increases. When a track hits a wall, name
+  the record-creating body and go to ITS archive (rule 18): diocesan
+  registers for German parishes, county courts for American deeds, NARA for
+  federal. Log every new source class in NEXT_SESSION so capability
+  compounds. The free-German-material pattern (Claude's find) is the model.
+
+TRACK V — VERIFY EXISTING WORK (continues the audit).
+- 54 chart-link events still unaudited at decisive tier (61 scanned; 7
+  verified). German folio crops queued: E0063's bride line (ONE crop away),
+  E0060, E0200, E0096, E0106-108, E0109; the 5 May Joannes Georgius Werb
+  entry (would name ahn 328/329 as parents outright). Then re-run
+  audit_targets.py — it will regenerate against the grown record.
+
+RUN RULES (unattended, hours):
+- Batches: register -> publish -> deploy -> verify-live, per batch. Never
+  hand-copy; never deploy unverified. Gates catch; when a gate fires, fix
+  the DATA or the GRADE, never the gate (rule: checks encode invariants).
+- Engine: serialize decisive runs or run <=3 concurrent (ledger is
+  lock-protected now); VOID-on-control-failure retries are legal (no vote
+  cast); one vote per reader per target; disagreements become conflicts
+  with ids, never quiet corrections.
+- Browser is the scarce resource: one tab-flow at a time; login tests on
+  NORMAL pages only (imageviewer tabs false-negative).
+- Newspapers trial dies ~10 Sep; German/Matricula and NARA never expire.
+- Every rule-8 tool edit (build.py renderer widening etc.) reported in the
+  session report, with whether data was touched.
+- If the queue empties or a blocker needs Derek, write NEXT_SESSION and STOP
+  cleanly — no filler work.
+
+IMMEDIATE QUEUE (cheapest first):
+1. Walker 1908 Kentucky death record (Ancestry KY collection — find id via
+   the 60716 page's related-collections sidebar, the way 60871 was found).
+   Master key: fills 68/69 (62 slots).
+2. NEWSPAPERS.COM OBITUARY SWEEP (trial clock): obits for the five
+   master-key people — second independent route per rule 11 (certificates
+   where they exist + obits beside them).
+3. FS census sweep for the zero-source people (FS search URL params are
+   LOOSE — use the on-page form with React native setters, or accept loose
+   results and filter by parents' names in the rows).
+4. German folio verifications via LOCATE->TIGHT-CROP (E0063's bride line is
+   one crop away; then E0060/E0200/E0096/E0106-108/E0109; the 5 May
+   Joannes Georgius Werb entry would name ahn 328/329 as parents).
+5. C035 second pass (Agnes Heinlein burial: 08_0026 p.46 lower zone +
+   08_0028 autumn 1779; Caspar's second marriage fiche 06-07).
+6. NARA W.8184 unsaved pages (free) — the Sims/Hargrove affidavit.
+7. Vandevender 1899: county-era record, NOT in 60716; also kin-lead
+   'Laura E Vandevander, Goldsmith Tipton, d. 1900' (record 1225349).
+
+CAPTURE CAPABILITIES NOW STANDING (all proven this session):
+- Ancestry image capture, ANY roll: record page -> imageviewer link ->
+  performance-harvest the JSON tile DESCRIPTOR (.../media/{img}.json?
+  securitytoken=...) -> tiles at {img}_files/{level}/{x}_{y}.jpg with the
+  same token, fetched IN-PAGE (bw.evaluate_await, credentials:'include') ->
+  PIL stitch. Full recipe + pitfalls in section 8.
+- Controlled reads: engine with controls name=g (Georgi, word) + name=b
+  (expect=B, CAPITAL mode — never expect=Barth). VOID retries are legal
+  (no vote cast); serialize engine calls (runs.json now lock-protected).
+- Engine reads need images <~1500px wide per crop (CLI downscales big
+  images); use locate-then-crop for register pages.
+
+## 0. FIRST ACTION OF THE NEXT SESSION
+Derek has been asked to FULLY restart ZCode (no lingering process) so the new
+local reading-server attaches. After ANY restart:
+  python tools/mcp_doctor.py          <- the one-command truth (agent-log based)
+Expected: mcp.startup.completed with reading-server connected. THEN run the
+ONE eye test (tool: mcp reading-server eye_test_inline, or ask the session to
+call it): if an image DISPLAYS, this model route can see — recalibrate
+everything; if it arrives as a URL ref, vision is permanently broken on this
+route, record the verdict, spend nothing more on it. NOTHING else in the
+plan depends on the answer.
+
+## 0b. EYE TEST VERDICT — RECORDED 3 Sep night shift (~09:00 UTC)
+PERMANENT: vision on THIS model route is BROKEN. Images (both a 1000x160
+IIIF crop and a 200x60 PNG) arrive as a CDN URL ref, never a displayed
+picture. Verdict recorded; nothing more spent on it. The engine's readers
+(claude CLI via reading_engine.py) are the eyes; this session NEVER reads
+ink directly. NOTE: the harness's Read tool uploads local images to an
+external CDN (ufileos.com) to produce that ref — flagged to Derek in the
+morning report. mcp_doctor: startup completed, reading-server connected
+(2x), ancestry disabled-by-design, image-viewer gone (connection_lost,
+obsolete). reading-server MCP tools are NOT attached to this session's
+route (31 tools registered, none of them reading-server's for this model);
+the engine + browser_worker are driven from the shell instead — that works.
+
+## 1. WHAT WAS BUILT (all in tools/, all tested)
+- tools/reading_server.py — FastMCP stdio server (selftest PASSED: initialize,
+  tools/list x7, health_check). Tools: health_check, kws_search, crop_region
+  (IIIF, manifest-logged), preprocess_image (CLAHE/bilateral/sauvola/otsu),
+  transkribus_read (COSTS 1 credit/page), page_witnesses (what every existing
+  transcript says at a y-coordinate — free), eye_test_inline.
+  Launch: tools/venv/Scripts/python.exe tools/reading_server.py (space-free).
+- tools/preprocess.py — B2 variants; every output labeled; variants are
+  WITNESSES, never replacements (the binarized-0009 lesson is in the docstring).
+- tools/reading_engine.py — rule 26 AS CODE, proven end-to-end on its first
+  production question. Blind folders (randomized names), controls-first
+  prompts, FINAL-line parsing, word-mode vs capital-mode control checks,
+  VOID on control failure, one-vote-per-reader (only control-passed runs
+  count as votes), runs index + reliability ledger under
+  scratch/vision_test/engine/. Supports IIIF (--base) AND local images
+  (--image). Engine found and I fixed two of my own calibration bugs live.
+- tools/mcp_doctor.py — agent-log truth + config pitfall audit (it correctly
+  flagged every diagnosed defect before the config rewrite).
+- tools/build_ledger.py -> record/verification_ledger.json (209 events:
+  184 single-witness, 25 multi-source, 4 readings; 145 grandfathered ids).
+- publish.py: VERIFICATION GATE (new CONFIRMED single-source events need a
+  reading_id or second source, grandfather list enforced) + scoreboard line.
+  Deployed + live-verified 3 Sep ~03:10.
+- CONFIG CHANGED (backups: config.json.bak-20260903; workspace configs removed
+  with .bak): user mcp.servers now ONLY reading-server (local python) +
+  ancestry (disabled, untouched). netlify-mcp/image-viewer/transkribus entries
+  REMOVED — their jobs are covered by the reading server + publish.py.
+
+## 2. CONTROL CALIBRATION (measured, in engine reliability ledger)
+- Georgi control: 6/6 across all runs — rock solid (word mode).
+- Barth: capital B 5/5; body NEVER resolves (Bogls/B-a…/Bergs/Bach) — use
+  capital mode (expect=B).
+- Hollingen: initial alternates H/St across readers (~40% flake) — DEMOTED
+  from the default set. NEED a solid H-exemplar (two-model corroborated)
+  before any future G/H decisive question.
+- Default control set for now: Georgi (word) + Barth (capital B).
+
+## 3. THE ENGINE'S FIRST PRODUCTION RESULT (honest, single-witness)
+e0210-anton-brnar-f45 (the 'Antonius der Brnar' lead, f45 of 03160 deaths):
+one VALID opus vote (controls passed): surname = "der B[a/r]?n?[a/e]r —
+best-fit 'Brnar' (5-6 letters, NO resolvable umlaut), NOT Brünner". A voided
+run (control failure) had leaned Brünner and saw a possible strikethrough on
+the name — treat as unverified color. Status: SINGLE witness; matches the
+specialist's literal 'Brnar' on the skeleton; the Brünner expansion is NOT
+supported by the ink so far. Follow-up needs the full entry context at
+higher zoom. Transcripts: scratch/vision_test/engine/e0210-*.
+
+## 4. KNOWN ISSUES
+- SOLVED 3 Sep ~03:40: the OAuth refresh path is DEAD by design (direct
+  grants disabled; refresh-token rotation races). tk_pipeline now uses the
+  LEGACY SESSION LOGIN (POST /rest/auth/login -> JSESSIONID cookie) as
+  primary auth, with self-healing login() from credentials in their
+  sanctioned home: ~/.zcode/cli/config.json -> reading-server env.
+  auth_headers() = cookie primary, Bearer only if a live at exists.
+  Verified end-to-end (KWS Agnes=1, Heinl*=0). If auth ever 401s: login()
+  reruns automatically; if credentials are rejected, Derek must update them
+  in Settings or the config.
+- IIIF base for 08_0025 is HESMMTQWLOWDKMUOKNDFVRC**W** (I mistyped ...RCB
+  once — 404s). The Get-url id == the IIIF id on this service.
+- The engine does NOT write readings.json (crop.py needs registered media);
+  accepted readings get registered by hand through the house gates.
+
+## 5. THE QUEUE (ironclad plan order)
+1. A7: Derek restart -> mcp_doctor -> eye test -> verdict recorded.
+2. C0 remainder: chart VISUAL flags for single-witness links (build.py work;
+   ledger + gates + scoreboard already live).
+3. C1: tiered audit of the 112 chart persons' links via the engine (needs a
+   solid H-control for G/H questions; B/G questions are covered). The audit
+   IS research: same images, counted twice.
+4. Antonius lead follow-up (full entry, higher zoom).
+5. The rest of the 2 Sep queue (03168 faint pages with preprocess
+   witnesses; American records in Derek's Chrome while away) — auth solved.
+6. Long-term: custom Transkribus model on our verified lines (~1000+ needed).
+
+## 5b. THE RESEARCH BROWSER + VAULT (built 3 Sep ~04:00)
+- tools/browser_worker.py — CDP driver for the DEDICATED research profile
+  (tools/browser-profile/, port 9333, headed; headless gets Incapsula-blocked
+  on FamilySearch — proven 3 Sep). NEVER touch Derek's personal Chrome; NEVER
+  kill chrome.exe by image name — kill by port PID only (netstat :9333).
+- reading server now has 14 tools incl. browser_start/navigate/read/
+  screenshot/evaluate + ensure_logged_in.
+- tools/vault.py — Windows Credential Manager (keyring/WinVaultKeyring).
+  Derek-only input; run 'set <service>' in his terminal. LOGIN_ONCE.md has
+  the full one-time checklist.
+- tools/login_recipes.py — familysearch CALIBRATED live (fields #userName/
+  #password, submit #login, on ident.familysearch.org); ancestry/fold3 DRAFT
+  until first live calibration.
+- STATE 3 Sep ~04:20: Derek logged into the research profile. VERIFIED:
+  familysearch SIGNED IN · ancestry SIGNED IN · newspapers signed in ·
+  fold3 BLOCKED ON ONE KEYSTROKE: 'Sign in with Ancestry' OAuth popup opens
+  (verified live) but Ancestry demands a fresh password entry. The popup is
+  OPEN in the browser — Derek types the password once, OR vaults it
+  (vault.py set ancestry) and ensure_logged_in('fold3') completes + self-heals
+  forever (SSO recipe calibrated: popup #username/#password/#signInBtn).
+  FS DEVELOPER KEY: DEAD ROUTE — their form states the API has NO historical
+  record search and personal/read-only projects are rejected; no application
+  filed (honesty). The research browser IS the correct record-access tool.
+
+## 5c. NIGHT SHIFT 3 Sep (session start state)
+Research browser: STALE instance from last session (no debug port, parked on
+fold3/login) was killed BY PID 19168 (identified by research-profile
+--user-data-dir, NOT by image name — Derek's personal Chrome untouched) and
+restarted clean via browser_worker; DevTools up on 9333.
+FOUR SITES: ALL FOUR SIGNED OUT (familysearch too — the recipe's test gave a
+false positive: `!document.querySelector('#userName')` passes on any FS page;
+the root page shows SIGN UP SIGN IN. FS bounced record-search to ident login).
+VAULT IS EMPTY (remembered: []) — no self-heal possible for any site.
+NEEDS DEREK: log into the research browser profile (or vault the four
+services: tools/venv/Scripts/python.exe tools/vault.py set <service>) —
+unblocks the four Ancestry-60716 certificates, C025's two certs, FS census
+run, newspapers, fold3.
+OPEN TONIGHT (no login): NARA catalog (pension), Matricula (German
+registers), free newspaper archives, the engine (Claude CLI readers).
+Tool fixes this session (rule 8): login_recipes.py line 41 stray ')' made
+the whole module unimportable — fixed to `...userMenu\"]')"`. No data touched.
+
+## 7. NIGHT SHIFT 3 Sep — FINAL STATE (three deploy batches, all live-verified)
+Scorecard: 142 people · 213 events (was 209) · 140 documents (was 134) ·
+46 conflicts (C046 opened) · 22 negatives (N021, N022) · LINKS VERIFIED
+0/112 -> 7/112 (E0001, E0047, E0132, E0155, E0187, E0188, E0210 override
+verified_two_ways in the ledger). Publish gates caught and I fixed:
+magnification wording, E0212 honest PROBABLE, E0155 single-source (decisive
+read of media/140 + reading E0155-slevin-tipton-recheck), gate-G token, my
+negative schema — and MY negatives.json filter bug that dropped 9 legacy
+entries (recovered from git HEAD; verified 22 final).
+
+AUDIT (Track A) — scan 61/61 + escalations, outcomes:
+- E0047 RESOLVED: deed strokes read HURTER twice, but the hand drops 'n'
+  systematically (~8 other words); intended HUNTER. Reading registered.
+- E0001 quote fixed Jammomine->Jessamine under controlled re-read.
+- E0132 NEW FACT: Synthia's stone text recovered — died Jan 10 1869, aged
+  69Y [?]M 6D (PROBABLE; given-name initial C-or-S unresolved).
+- E0155 citation fixed (media/016 never held the entry; media/140 does,
+  controlled-read and confirmed).
+- E0156 now an image-pending debt (its only citation was the wrong page).
+- E0188 Bybee death: citation fixed to media/247; date TIGHTENED to Nov
+  1841 by the widow's sworn declaration (PROBABLE); "helped to bury"
+  withdrawn (not on that page); C046 opened (Talby/Tally Martin-vs-Martha;
+  Sims/Hargrove page unlocated — N021).
+- E0187 Bybee marriage: corroborated by the CERTIFIED 1837 marriage record
+  (media/241, controlled read) — two file pages now agree.
+- German folios (folio72/97/39, E0109, E0076): UNRESOLVED at full-page zoom.
+  KEY METHOD DISCOVERY: the claude CLI Read tool DOWNSCALES large images to
+  ~500px, so scale-on-big-regions delivers thumbnails. WORKING METHOD:
+  locate (scan tier gives a fractional box) -> tight crop (<~1500px wide)
+  at scale 1-2 -> decisive read. Proven on C035 (a mislocate was caught and
+  killed) and folio72 (the 24 Nov Valentinus Werb entry FOUND in voided
+  colour, twice concordant; the scan's "1782" year read retired as a
+  thumbnail misread — the page covers 1801/1802).
+- folio72 voided colour worth chasing: a 5 May entry "Joannes Georgius
+  Werb, son of Valentin Werb molitor and KUNIGUNDA OTTILIN, x Margaretha
+  Baunlein (dau. of Joannis Baunlein and Anna Seelin)" — if verified it
+  names ahn 328/329 as parents outright. The BRIDE line of the 24 Nov
+  entry is still open (the one valid crop hit the witness line: "Jacobus
+  Buhlkeller Doliarius, et Joannes B[?][?]er de Humprechtshausen").
+
+C035 (Agnes Heinlein burial): enumerated negative N022 — window frames
+08_0026-0029 + 09_0001-0003 scanned; every candidate killed or honestly
+unresolved; evidence images media/260-261. OPEN: 08_0026 p.46 lower zone,
+08_0028 autumn-1779 entries, and Caspar's second marriage (fiche 06-07,
+NOT searched tonight). Use the locate->tight-crop method.
+
+Mehling (Track B1 fifth certificate): stones + controlled reads + FAG
+captures registered (E0210-E0213, media 256-259, readings f0215/f0216).
+Parents of George (slots 80/81) STILL NEED the certificate — blocked on
+login.
+
+TOOL DEFECTS — 2 of 3 FIXED 3 Sep morning at Derek's request (rule 8):
+1. FIXED: reading_engine.py ledger race — added _locked() cross-process
+   lock + reload-under-lock before saving runs.json/reliability.json.
+   PROVEN: 4 processes x 50 locked appends -> 200/200 entries, zero lost.
+2. NOT A CODE FIX (needs Derek's call): Georgi word control flaked
+   ~40-50% in multi-image runs tonight (was 6/6 on 3 Sep morning).
+   Mitigation in use: locate->tight-crop (fewer images per run). A control
+   RETRY would change rule-26 semantics — decide deliberately, don't patch.
+3. FIXED: login_recipes.py familysearch signed_in_test rewritten to
+   require a POSITIVE marker (signout link / account element); old test
+   passed on ANY page without #userName. Negative branch calibrated live
+   (evaluates False on the signed-out page); POSITIVE branch untested
+   until the next real login — verify it then.
+
+NEXT SESSION QUEUE (cheapest first):
+1. DEREK: log the research browser into the four sites (or vault them) ->
+   unblocks the four Ancestry-60716 certificates, C025's two certs, the FS
+   census run for the 60 zero-source people, newspapers, fold3.
+2. German folio verifications via locate->tight-crop (E0063's bride line
+   is ONE crop away; then E0060/E0200/E0096/E0106-108/E0109).
+3. C035 second pass (p.46 + autumn 1779 + Caspar's second marriage).
+4. The 5 May Joannes Georgius Werb entry (folio 72 upper) — potential
+   CONFIRMED parents for ahn 328/329.
+5. Fetch NARA W.8184 unsaved pages (free) — Sims/Hargrove affidavit.
+
+## 5d. MORNING 3 Sep — DEREK LOGGED IN (all four sites live)
+familysearch SIGNED IN (Account: DerekMHunter) · ancestry SIGNED IN
+(account under derek@derekmhunter.com) · fold3 SIGNED IN · newspapers SIGNED
+IN on a 7-DAY TRIAL (started 3 Sep — expires ~10 Sep, use it early for
+obituaries). Vault still empty (fine while cookies live; vault when
+convenient). All four signed_in_tests now CALIBRATED on both branches
+(ancestry: id=navAccountUsername; fold3: no-signin-links + nav user el;
+FS: aria-label='Account: '). CERTIFICATE RUN UNDERWAY.
+
+## 8. MORNING 3 Sep — THE BRUNTON MASTER KEY LANDED (batches 4+5 deployed+live)
+Scorecard now: 145 people (chart 114) · 219 events · 142 imaged documents ·
+47 conflicts · 23 negatives · links verified 8/112 (E0091 override added).
+NEW PEOPLE: Noah BRUNTON (ahn 52, CONFIRMED) + Louisa BENTLY (ahn 53,
+CONFIRMED) — named on Gilbert A. Brunton's OWN 1921 death certificate
+(media/262, full-res tile-stitched): b. 10 Jun 1868, d. 12 Sep 1921 Harrison
+Twp Delaware Co, farmer, pulmonary TB, informant son Ray, buried Jones
+Cemetery 14 Sep 1921. THE 62-SLOT BLOCK UNDER GILBERT IS OPEN.
+Also: Evaline Louise Knotts' OWN 1989 cert (media/263): father Gilbert
+Brunton, mother Larma Hutson — her parentage on 3 sources now. C047 opened:
+the 1921 cert's wife field reads 'Louisa' twice vs Larma everywhere else.
+NEW PERSON (off-chart): Harry N. STEPHENS (10 Aug 1899 – 5 Jul 1983 Linton
+IN), son of Harry Stephens + Rebecca Ann Burkenbine (cert index 603574019,
+image_pending). May Philomena's 1974 cert index (600414002) names her
+parents Harry Stephens + Rebecca Birkinbine (E0218 parentage PROBABLE,
+image_pending).
+N023 SAME-NAME TRAP: the Harry Stephens d. 14 Apr 1957 New Albany (record
+3274414: b. 1 Apr 1871 New Albany, father WILLIAM, wife MARGARET) is NOT
+ours. Our Harry's own death cert NOT in 60716's 80 rows (enumerated); his
+1871–1957 dates are member-tree only and 1957 may be borrowed from the New
+Albany man. Rebecca d. 16 Jun 1927 Indianapolis LEAD (record 4934988,
+matches the card's 1927; identity needs image).
+Vandevender 1899: NOT in 60716 (state registration began Jan 1900; county
+records only) — needs the county/other route. 'Laura E Vandevander, Goldsmith
+Tipton, d. 1900, parents Wm+Sidney' (1225349) is kin-adjacent, unexplored.
+C025: the cert is INDIANA (Kokomo, Howard Co — cert 46323, b. 9 Nov 1936),
+NOT Kentucky (my error, corrected). FS search filters stay loose; the record
+says 'Parentage sealed by two originals 81 years apart' — ASK DEREK whether
+he holds the paper birth + 2017 death certificates.
+
+ANCESTRY CAPTURE METHOD — EARLIER VERSION OF THIS NOTE SAID THE NEWER ROLLS
+'FAIL'; SUPERSEDED THE SAME DAY (see section 9): ALL rolls work via the JSON
+tile descriptor. Standing method: record page -> imageviewer link ->
+performance-harvest the JSON DESCRIPTOR (media/{img}.json?securitytoken=...)
+-> tiles at {img}_files/{level}/{x}_{y}.jpg with the same token, fetched
+IN-PAGE with credentials (bw.evaluate_await) -> PIL stitch at full resolution.
+
+## 9. 3 Sep — 'CAN'T YOU DO THAT ON YOUR OWN?' — YES. (batch 6 deployed+live)
+Derek was right to refuse the hand-off (rule 17). The 'viewer-dead' rolls
+weren't dead: the NEWER viewer series loads its layout from a JSON TILE
+DESCRIPTOR (JSONP: /api/media/retrieval/v2/tile/.../media/{img}.json?
+securitytoken=... -> {tilesize:512, size:{w,h}}); tiles then live at
+{img}_files/{level}/{x}_{y}.jpg with the same token. Capture is now FULLY
+AUTOMATIC for any Ancestry roll, old or new.
+CAPTURED + REGISTERED (media 264-266, all controlled-read, batch 6):
+- C025 CORE SETTLED: William Lawson Hunter's OWN 1936 Indiana birth
+  certificate no. 46323 (Local 510) — b. 9 Nov 1936, 902 W. Madison St,
+  Kokomo; father Eldo K. Hunter (36, potter, b. Howard Co.); mother written
+  'HAZEL B. BROUSE' (36, b. Tipton Co.). The Derek->William->Eldo link now
+  stands on the imaged certificate (E0220 parentage CONFIRMED). C025
+  updated: BROUSE-vs-Bouse recorded as a position; link question closed.
+  REMAINING: the 2017 death cert 020936 has NO row in Ancestry's 2012-2017
+  index (recent-death window) — searched, negative; the paper original or
+  ISDH order is that route (state it plainly, it is one document).
+- May Philomena Mehling's 1974 certificate (media/265): d. 9 Nov 1974 St
+  John's Hospital Alexandria; father Harry Stephens, mother Rebecca
+  Birkinbine ON THE IMAGE; E0218 parentage now CONFIRMED; informant her son
+  William Mehling; buried St. Joseph's Cemetery, Elwood.
+- Harry N. Stephens' 1983 certificate (media/266): d. 5 Jul 1983 Linton,
+  age 83 exact; father Harry Stephens, mother Rebecca Ann BURKENBINE; wife
+  Ivey Opal Briggs (informant); buried Prairie Chapel Cemetery, Bloomfield.
+Scorecard: 145 people (chart 114) · 222 events · 145 imaged documents ·
+47 conflicts · 23 negatives · links verified 8/112.
+
+ASKS PENDING FOR DEREK: NONE blocking. (Earlier asks in this section were
+completed automatically later the same day — May's 1974 and Harry N.'s 1983
+certificates were captured via the JSON-descriptor route and are imaged as
+media/265 and media/266; the birth cert 46323 is media/264. Superseded text
+kept out.) The single remaining Derek-optional item: the 2017 DEATH
+certificate (020936) of William Lawson Hunter — Derek's GRANDFATHER (ahn 4;
+ahn 2 Jeffrey is Derek's father) — has no online route (not in Ancestry's
+2012-2017 index, searched negative): the paper original or an ISDH order
+would close it, whenever convenient. It blocks nothing else.
+
+## 6. REMINDERS
+- One vote per reader per target; re-ask needs --new-evidence (engine enforces).
+- Semantic post-processing annotates, never alters.
+- Restart did NOT fix image-viewer before because the servers failed at
+  startup (npx+registry+30s timeout+no-retry) — now replaced by the local
+  server; mcp_doctor.py is the truth source, not the host log's
+  mcpServerCount:0 (structurally always 0 in this build).

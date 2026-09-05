@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is an Indiana death certificate from September 1921. Transcribe EVERY filled field you can read, field by field: deceased's name, death date and place, birth date and place, age, occupation, parents' FULL names (father and mother, including mother's maiden name), spouse, informant, burial. The index suggests: Gilbert Brunton, born 10 Jun 1868, died 12 Sep 1921, Delaware County; relatives Noah, Louisa. State clearly what each field reads. Do not guess at unclear strokes — mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

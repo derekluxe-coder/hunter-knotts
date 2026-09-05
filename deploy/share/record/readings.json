@@ -1,0 +1,688 @@
+[
+ {
+  "reading_id": "E0201-mary-dates",
+  "image": "media/121_Walker_gravestone_WilliamW_MaryM.jpg",
+  "image_sha256": "2e440f196b8b0312",
+  "box_fractional": [
+   0.17,
+   0.44,
+   0.47,
+   0.6
+  ],
+  "scale": 8,
+  "text_read": "MARY M. / JULY 15, 1829 / DEC. 24, 1929",
+  "note": "The reading that corrected a published error. It had been recorded as 1839."
+ },
+ {
+  "reading_id": "E0176-jones-stone",
+  "image": "media/087_Jones_gravestone_small_surviving_copy.jpg",
+  "image_sha256": "a858641a0b0623a8",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 6,
+  "text_read": "MATHEW JONES / BORN MAR. 18, 1758 / DIED JULY 18, 183[6 or 8] // MARY WIFE OF M. JONES / BORN SEPT. 30, 1768 / DIED JUNE 10, 182[6 or 8]",
+  "note": "Final digit of each death year is not resolvable at any magnification."
+ },
+ {
+  "reading_id": "E0200-nicolaus",
+  "image": "media/216_Mechenried_baptisms_folio97_AnnaDorothea_Bruenner_1777.jpg",
+  "image_sha256": "5ce4782cad45e04b",
+  "box_fractional": [
+   0.58,
+   0.225,
+   0.99,
+   0.315
+  ],
+  "scale": 4,
+  "text_read": "Levante Nicolao Bruenner pastore ibidem",
+  "note": "The shepherd entry that was on this site unread."
+ },
+ {
+  "reading_id": "E0194-bybee-age",
+  "image": "media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg",
+  "image_sha256": "951285e396db3e43",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   0.55
+  ],
+  "scale": 2,
+  "text_read": "I Neilly Bybee of the County of Clarke in the State of Kentucky, aged 69 years",
+  "note": "His sworn age, the basis of his birth range."
+ },
+ {
+  "reading_id": "f0215-george-mehling-stone",
+  "image": "media/256_Mehling_gravestone_George_J_Saint_Marys_New_Albany_IN.jpg",
+  "image_sha256": "623e4006db35ed46",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "George J. Mehling, born Jan. 27, 1829, died Nov. 26, 1893",
+  "note": "Controlled engine read (claude-opus, controls Georgi-word + B-capital passed). A second photo of the same stone, run voided on control failure, read 'DIED NOV 25, 1893' with the given name illegible — carried as unverified colour against this read's Nov 26."
+ },
+ {
+  "reading_id": "f0216-margaretha-mehling-stone",
+  "image": "media/257_Mehling_gravestone_Margaretha_Werb_Saint_Marys_New_Albany_IN.jpg",
+  "image_sha256": "1b4511e85096fc07",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "MARGARETHA, wife of C. J. MEHLING, born May 1, 1833, died Jan. 27, 18[?]4",
+  "note": "Valid read from photo 3 of 3 (claude-opus, controls passed). Runs 1-3 voided on control failures (one my mis-specified Barth control in word mode, later single-control flakes); all three voided target reads concordantly gave May 1 1833 / Jan 27 18?4, two reading the husband initial C, one G. Year's tens digit illegible; 1884 given in full by the Find a Grave memorial and previously claimed from member trees."
+ },
+ {
+  "reading_id": "audit2-E0188-affidavit-p00296",
+  "image": "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg",
+  "image_sha256": "42cb34155c6bae2e",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "died in Monroe County in the State of Missouri in November AD 1841 … we saw the aforesaid Nealy Bybee die … Wm Berry Talby and Martin H. Talby … Mildred her + Bybee mark",
+  "note": "Widow's declaration continuation + witness affidavit + agent appointment (A. Wrinkle of Paris, MO). Controls passed, high confidence. 'Helped to bury' NOT on this page."
+ },
+ {
+  "reading_id": "audit2-E0188-certified-marriage-p00285",
+  "image": "media/241_NARA_W8184_Neilly_Bybee_pension_page_00285.jpg",
+  "image_sha256": "d0433c9c44aed33e",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Certified copy of the 1837 marriage record: Neilly Bybee and Mildred Wright joined in marriage 21 Aug 1837 by Joseph R. Mallory J.P.; recorded 23 Jun 1838; certified 1 Oct 1855 by Recorder George Glenn, Monroe County, Missouri",
+  "note": "Controls passed. Second, stronger source for the 1837 marriage previously resting on the Sims/Hargrove affidavit alone."
+ },
+ {
+  "reading_id": "audit2-E0047-hurter-hunter",
+  "image": "media/122_Richmond_Hunter_Estate_1904.jpeg",
+  "image_sha256": "4355401218416659",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   0.413
+  ],
+  "scale": 2,
+  "text_read": "strokes read H-U-R-T-E-R (both occurrences); the same hand reduces 'n' to a retrace in ~8 other words; intended name HUNTER",
+  "note": "Controlled read (controls passed). Explains the scan's MISMATCH: the deed belongs to the Hunter estate; the letterforms say Hurter."
+ },
+ {
+  "reading_id": "audit2-E0001-field9",
+  "image": "media/158_1948_Levi_L_Hunter_death_certificate.jpg",
+  "image_sha256": "483b7249f993ebc7",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 3,
+  "text_read": "Levi L. Hunter, b. March 18, 1860; field 9 birthplace = Jessamine County, Kentucky",
+  "note": "Controlled read (controls passed). Basis for the quote correction Jammomine->Jessamine."
+ },
+ {
+  "reading_id": "audit2-E0132-synthia-stone",
+  "image": "media/091_Synthia_Harrod_Montgomery_Headstone.jpeg",
+  "image_sha256": "906bf68b6421143f",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 3,
+  "text_read": "[C/S]YNTHIA / WIFE OF / A. MONTGOMERY / DIED / JAN 10 1869 / AGED / 69 Y [?] M 6 D",
+  "note": "Controlled read (controls passed). Given name initial unresolved; date and age resolved."
+ },
+ {
+  "reading_id": "E0155-slevin-tipton-recheck",
+  "image": "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
+  "image_sha256": "0ecf127a80dac513",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 2,
+  "text_read": "7-69   9 Sept 1889   KILGORE, Mary J.   LEER, Charles M.",
+  "note": "Controlled read (controls passed). Confirms the true source after media/016 was withdrawn from this event's citations."
+ },
+ {
+  "reading_id": "E0214-brunton-1921-cert",
+  "image": "media/262_Brunton_Gilbert_A_1921_Indiana_death_certificate.jpg",
+  "image_sha256": "840c65ad4c44723b",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Gilbert A. Brunton, d. 12 Sept 1921, 1 P.M., Harrison Twp., Delaware Co., Ind., pulmonary tuberculosis (2 yrs); b. 10 June 1868 Ind., age 53y 3m 2d; farmer; wife Louisa Brunton; father Noah Brunton (b. Ind.[?]); mother Louisa Bently[?] (b. Ohio); informant Ray Brunton of Yorktown, Ind.; buried 14 Sept 1921, Jones Cemetery, undertaker C. C. Davis of Alexandria",
+  "note": "Controlled read (controls passed) of the tile-stitched full-resolution capture. An earlier run of the same image voided on controls and read the same fields concordantly. 'Bently[?]' and the father's birthplace carry single uncertain strokes; the Ancestry index row independently gives the relatives as Noah, Louisa, Levia."
+ },
+ {
+  "reading_id": "E0093-evaline-1989-cert",
+  "image": "media/263_Knotts_Evaline_Louise_Brunton_1989_Indiana_death_certificate.jpg",
+  "image_sha256": "85d42bae5bacbc84",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "State No. 89-004158 — Evaline Louise KNOTTS, F, d. Feb 25 1989, b. Sep 21 1907 Delaware Co. IN; father Gilbert Brunton, mother Larma[?] Hutson; informant Duane Knotts (son); burial Feb 28 1989 Gardens of Memory, Muncie IN",
+  "note": "Controlled read (controls passed) of the canvas extraction."
+ },
+ {
+  "reading_id": "E0220-wlh-1936-cert",
+  "image": "media/264_Hunter_William_Lawson_1936_Indiana_birth_certificate_46323.jpg",
+  "image_sha256": "3d747b0f7c83755c",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Indiana birth certificate no. 46323 (Local 510) — William Lawson Hunter, male, born November 9, 1936 at 902 W. Madison St., Kokomo, Howard Co., IN; father Eldor[?/Eldo] K. Hunter, 36, white, b. Howard Co., potter, 10 years in trade; mother Hazel B. Brouse, 36[?], white, b. Tipton Co., housewife; 9 children born / 9[?] living; physician L. M. [?]; filed ?-13-193[6?]",
+  "note": "Controlled read (controls passed) of the tile-stitched full-resolution capture. The mother's surname reads BROUSE — the chart's 'Bouse' and this certificate's 'Brouse' are now both on C025. Index row independently: 9 Nov 1936, Kokomo Howard, parents Eldo K., Hazel B."
+ },
+ {
+  "reading_id": "E0218-may-1974-cert",
+  "image": "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg",
+  "image_sha256": "9690dfdae3717fd2",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Local No. 951 / State No. 74-041227 — May Philomena Mehling, d. Nov 9 1974, Saint John's Hospital, Alexandria, Madison Co. IN; res. 705 W. Madison St.; housewife; b. 1897 Madison Co.; father Harry Stephens, mother Rebecca Birkinbine; informant son William Mehling; buried Nov 11 1974 St. Joseph's Cemetery, Elwood",
+  "note": "Controlled read (controls passed)."
+ },
+ {
+  "reading_id": "E0221-harryN-1983-cert",
+  "image": "media/266_Stephens_Harry_N_1983_Indiana_death_certificate.jpg",
+  "image_sha256": "66238af798473a4e",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Harry N. Stephens, d. July 5 1983, Greene County General Hospital, Linton IN, age 83; b. 10 Aug 1899 Indiana; married, wife Ivey Opal (Briggs) Stephens; res. 27 W. North St., Bloomfield; father Harry Stephens, mother Rebecca Ann Burkenbine; informant wife; buried July 9 1983 Prairie Chapel Cemetery, Bloomfield",
+  "note": "Controlled read (controls passed; one prior run voided on controls, concordant). Age 83 exact against 10 Aug 1899."
+ },
+ {
+  "reading_id": "E0224-samuel-1944-cert",
+  "image": "media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg",
+  "image_sha256": "c4584e0ccd3a8848",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   0.56
+  ],
+  "scale": 1,
+  "text_read": "1944 Kentucky death certificate — Samuel Walker, M, W, age 76, farmer, b. Jessamine Co.[?] Ky, d. Aug 15 1944, father William Walker (Ky), mother Polly Murph[y?] (Ky), informant Lewis Walker of Nicholasville Ky; File No 1862[0/9], Reg Dist 770, Primary Reg 6208",
+  "note": "Controlled read of the tile-stitched full-resolution capture (top half; controls passed). Bottom half (cause of death, burial, undertaker) returned 'unresolvable' in its own controlled run — honestly recorded. File number digit: read 18620 vs FS index 18629."
+ },
+ {
+  "reading_id": "E0226-samuel-1944-obit",
+  "image": "media/268_Walker_Samuel_obit_LexingtonHerald_16Aug1944.jpg",
+  "image_sha256": "82fa5132ea1392fa",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "NICHOLASVILLE, Ky., Aug. 15 (Special)—Samuel Walker, 76, died at his home on the Paint Lick road at 2:30 p.m. today after a long illness. Survived by wife Mrs. Bettie Short Walker; daughters Mrs. Meda Kever (Kokomo Ind.), Mrs. Anna Hager (Fayette county), Mrs. Andrew Taylor, Mrs. Clifton House, Mrs. Carl Ward (Jessamine county); sons Walter, Louis, Morris, Alexandria Walker; two sisters Mrs. Josephine Waits and Mrs. Anna Eades (Kokomo). Funeral at the grave in the Reynolds cemetery at Pollard 2:30 p.m. Wednesday, Rev. W. J. Arvin, Nicholasville Christian church.",
+  "note": "Controlled read (opus, controls passed, tier SINGLE; a first sonnet run VOID on controls gave a concordant text). Right column edge clipped in the viewer capture; the clipped letters were resolved against the index row."
+ },
+ {
+  "reading_id": "E0227-martha-1917-obit",
+  "image": "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg",
+  "image_sha256": "404a8f216e4a56c4",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "MRS. L. L. HUNTER FOUND DEAD IN BED — Death Result of Heart Trouble — Mother of Ten Children. Thursday morning about 4 o'clock Mrs. Martha [Allen/Ellen] Hunter, wife of L. L. Hunter, was found dead in bed at her home northwest of Boxleytown ... fifty-seven years ... born Jessamine county, Ky.; father William [Walker], mother Polly [Walker]; married L. L. Hunter 1881 in Kentucky; to this community about 24 years [≈1893].",
+  "note": "TWO passing votes (tier B): first at article zoom, second at 3x zoom. Children list and funeral paragraph beyond crop. Death-day discrepancy with the certificate on C048; middle name printed Allen vs chart Ellen."
+ },
+ {
+  "reading_id": "E0228-evaline-1989-obit",
+  "image": "media/270_Knotts_Evaline_obit_StarPress_27Feb1989.jpg",
+  "image_sha256": "daa6399e09cd07f7",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Evalene L. Knotts ... wife of Henry J. Knotts; died [Feb] 1989 Muncie, age 81; son Duane Knotts of Alexandria; daughter Mrs. Wayne Morton (New Castle); brother Perry Brunton (Bradenton FL); seven great-grandchildren; services Richman Funeral Home; burial Gardens of Memory, Gaston.",
+  "note": "Controlled read (opus, controls passed, tier SINGLE)."
+ },
+ {
+  "reading_id": "E0229-gilbert-1921-obit",
+  "image": "media/271_Brunton_Gilbert_obit_StarPress_14Sep1921.jpg",
+  "image_sha256": "94f7e8d8fe1c9802",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Gilbert A. Brunton, farmer, age 51[?] ... widow Larma ... children Lulu, Evaleen, Perry [and Kay per index] ... brother James Brun[ton] ... funeral [church unresolved] ... burial Pleasant [Hill?] (left margin cropped).",
+  "note": "Controlled read (opus, controls passed, tier SINGLE). Age digit: obit read 51[?], certificate arithmetic 53, index AI 61 — honestly unresolved; certificate stands."
+ },
+ {
+  "reading_id": "E0230-may-1974-obit",
+  "image": "media/272_Mehling_May_obit_AndersonHerald_10Nov1974.jpg",
+  "image_sha256": "c7488f3354c85dfe",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "May P. Mehling, 77, died Alexandria; sons George Jr. (Anderson), Maurice and William (Alexandria); daughters Patricia Hinton, Margaret Ireland (Anderson), Mary Lou [?], Charlene [?], Kathleen Quarles (Fostoria OH); brothers Frank Stephens (Concord CA) and Harry Stephens (Alexandria); services Bright Funeral Home, Rev. Edw. McClure; burial Friends Cemetery.",
+  "note": "Controlled read (opus, controls passed, tier SINGLE). Age 77 exact against 30 May 1897. Top of column (husband/parents) beyond crop."
+ },
+ {
+  "reading_id": "E0231-harryN-1983-obit",
+  "image": "media/273_Stephens_Harry_N_obit_HeraldTimes_7Jul1983.jpg",
+  "image_sha256": "3991f1e4ea14beb5",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Harry N. Stephens ... wife Ivey Opal (Briggs); son Bill Stephens (Muncie); daughter [?] (Indianapolis); brother Frank ([C]oncord, Calif.); half-brothers Bill and Harry 'Bud' Stephens; half-sisters Nettie Luckett (New Albany), [?]antine (California); six grandchildren; Jenkins Funeral Home (Bloomington).",
+  "note": "Controlled read (opus, controls passed, tier SINGLE). Age/birth/parents/burial off-crop — carried by his certificate (media/266)."
+ },
+ {
+  "reading_id": "E0227-1840-census-p237",
+  "image": "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg",
+  "image_sha256": "13aeb52865dd3d01",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "1840 census p.237 Jessamine Co. Ky. — name-column scan: UNRESOLVED at capture zoom (page-level handwriting faint); row-23 band decisive: 'Thomas Renfro' (R-initial with descending flourish — NOT Hunter); right strip = female tally columns. Household brackets rest on the agreeing Ancestry/FS indexes: M<5:2, M5-9:1, M10-14:1, M15-19:2, M40-49:1; F5-9:1, F10-14:1, F40-49:1; total 10.",
+  "note": "Two controlled reads recorded (controls passed both): the Hunter row's own tally digits remain honestly unread at this zoom — the page image is registered for a future higher-magnification row read (zoom the viewer before capture). The Renfro row-23 read is decisive."
+ },
+ {
+  "reading_id": "E0228-bureau-summary-p00303",
+  "image": "media/279_NARA_W8184_Neilly_Bybee_pension_page__0030.jpg",
+  "image_sha256": "06aa465ce7772efa",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Bureau summary, W.8184 p.00303: 'He gave his age then as sixty-nine years … In April 1834, he moved to live in Monroe County, Missouri. He died in November 1841 in that county.' Crowd transcription read beside the native-resolution page image; page itself registered as the crop evidence.",
+  "note": "Full-page box: the reading is of the transcription displayed beside this page by NARA's catalog (contributor attribution in the source entry); the page image is in the record for an engine read whenever a detail is disputed."
+ },
+ {
+  "reading_id": "E0230-audrain-1865-p00329",
+  "image": "media/285_NARA_W8184_Neilly_Bybee_pension_page__0032.jpg",
+  "image_sha256": "7f61ae1e6588bb6f",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Audrain County replacement application, W.8184 p.00329: certificate 5636 lost March 1865 near Mexico, Audrain Co.; Mildred Bybee x her mark; witnesses McRoberts & Wilson; sworn 8 Jul 1865 before John P. Clark, Cir. Court Clerk. Crowd transcription read beside the native-resolution page image.",
+  "note": "Full-page box: the reading is of the transcription displayed beside this page by NARA's catalog (contributor attribution in the source entry); the page image is in the record for an engine read whenever a detail is disputed."
+ },
+ {
+  "reading_id": "E0231-ftdna-bybee-cluster",
+  "image": "dna/ftdna/matches_20260904.json",
+  "image_sha256": "9ec547f68337fd14",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Bybee cluster from the 8,919-match pull: Donna Biby Goble 55cM/LB28; Joyce Biby 33cM/LB24; R Biby 31cM/LB25; Bybee-mentioned: Mingo 17cM (Glasgow, Barren Co. KY), Scott 23cM, Rutledge 9cM.",
+  "note": "Data-file reading (no image exists): every figure re-derivable from the JSON by the analysis script; sha16 pins the exact file. crop.py --check treats this as a non-image source — the evidence is the file hash, reproduced here."
+ },
+ {
+  "reading_id": "c046-body-00296-witness-line",
+  "image": "media/247_NARA_W8184_Neilly_Bybee_pension_page_00296.jpg",
+  "image_sha256": "42cb34155c6bae2e",
+  "box_fractional": [
+   0.0679886685552408,
+   0.3384615384615385,
+   0.9631728045325779,
+   0.4307692307692308
+  ],
+  "scale": 3,
+  "text_read": "Affidavit opening line, page 00296 (objectPage 14): 'We Berry Tally and Martha H. Tally, residents of Audrain County in the [State of Missouri...]'. Second witness's given name MARTHA, surname Tally. Engine run c046-body-00296__claude-opus__20260904, controls Monroe+Missouri passed.",
+  "note": "Supersedes the 3 Sep page-level read of the same line ('Martin H. Talby'): that run used full-page scale with German-Kurrent exemplar controls; this re-read is a native-resolution band at 3x with same-page same-style English controls — the re-ask rule 26c permits (new evidence = sharper crop + style-matched exemplars). Signature-zone read remains unvoted (control swap voided it twice); the unvoted observation there ('Martha H x Tally, her mark') agrees with this vote."
+ },
+ {
+  "reading_id": "E0232-03168-index-johannes-entries",
+  "image": "media/293_Familienbuch_index_p4-5_03168_01_0004_full_frame.jpg",
+  "image_sha256": "34f99185770b8462",
+  "box_fractional": [
+   0.5058,
+   0.6428,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Band 3 (y1720-2676, right page = index p.5), LEFT column, six consecutive entries, all B-r-ü-n-n-e-r: 1. Johannes/Margareth — 20. 26. 51. 105. 132. 145. 156. / 37. 67. 76. 104. 105[?]. 143. 155. 158. 21. 2. Lorenz/Kunigunde Bäutle[in]/Susanna Appelt — 20. 51. it. 21. ff. 3. Nicolaus/Barbara Mohr — 20. 1. ff. 4. Nicolaus/Kath.Marg.Nöller/Magdal.Schmaus — 20. 156. item. 5. Johannes/Maria — 21. 17[?]. etc. 28. ff. 67. 79. 0[?]09[?]. 6. Joh.Peter/Marg.Nä[?]glein/A.Maria Kaiser — 21. Net[c?]. 20. ff. RIGHT column: B-entries, none B-r-u (Bayer, Burkhardt, Ba[?]nach, Bahl[?]eller, Bäutlein, Bayer).",
+  "note": "Controlled read (Georgi word control passed; tier SINGLE — one opus vote, medium confidence). Bands 1-2 (y0-1760) contained Böhm/Brückner/Bäunlein/Barthel/Baunach/Brücker/Bauer entries — no further Brünner. Umlaut over u consistent in all six; surname stem legible every row; digits atop ruled lines marked [?]."
+ },
+ {
+  "reading_id": "E0233-03159-breuner-marriage",
+  "image": "media/301_Mechenried_marriages_1718-19_03159_04_0021.jpg",
+  "image_sha256": "10443c08f8e2d36f",
+  "box_fractional": [
+   0.0,
+   0.6638,
+   0.5035,
+   0.9961
+  ],
+  "scale": 1,
+  "text_read": "10 Octobris — Copulati sunt honestus Juvenis Joannes BREUNER (letter-by-letter: B-r-e-u-n-e-r, e-u diphthong, single n), p.t. pastor[is?] in Burg[?]ach, filius Joannis Breuner et Barbarae coniugis ex [?]inach; et Margaretha Bauerin, filia Georgii Bauer et Cunigundae p.m. ex Hop[f]a[r]th; testes Jacobus Marg[?] Sartor in Burg[?], Jacobus K[i]rsch[?]in, et [?]Schauer.",
+  "note": "Band L3 (left page, y1702-2554) read at 1x (g12-03159_04_0021-L3) + decisive opus re-read (g12d-0421L3-breuner) + phrase-level 2x (g12d-0421-ptphrase: 'p.t. pastor[?][?]', 'Burg'+ach ending, BREUNER vowels confirmed). Controls passed in every run. Year 1718 by register structure (E0233 note)."
+ },
+ {
+  "reading_id": "E0234-03159-brunnlein-marriage",
+  "image": "media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg",
+  "image_sha256": "4e5ce35ef66ac699",
+  "box_fractional": [
+   0.0,
+   0.2349,
+   0.5,
+   0.5482
+  ],
+  "scale": 1,
+  "text_read": "30 9bris (last entry of 1725, immediately above the 1726 heading) — Copulatus est honestus adolescens Joannes Brünnlein, filius legit. praehon. viri Melchioris Brünnlein et Evae p.m. ex Beims[?], cum pudica virgine Rosina Brücknerin, filia legit. ven. Melchioris Brückner et Katharinae coniugum. Testes: Joannes Strobel (Beims[?]) et Joannes [K?/R?]itzinger.",
+  "note": "Cross-band crop (y600-1400) decisive opus read g12d-0427L1L2-joannes-full; controls passed."
+ },
+ {
+  "reading_id": "E0238-1900-stephens-household",
+  "image": "media/294_Stephens_1900_census_Harry_Rebecca_May_HarryN_NewAlbany.jpg",
+  "image_sha256": "77a24327a6eaad17",
+  "box_fractional": [
+   0.0,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephens household confirmed at dwell.116 fam.123 — Harry head / Rebecca A wife / May dau / Harry N son; Harry b. Apr 1871 Indiana, father b. England, mother b. Indiana [index: Pennsylvania].",
+  "note": "Quadrant q3 (x0-1868, y1836-3672) decisive; q1 concordant fragments. Engine am-1900-q1/q3, controls passed."
+ },
+ {
+  "reading_id": "E0239-1930-stephens-household",
+  "image": "media/295_Stephens_1930_census_second_family_NewAlbany.jpg",
+  "image_sha256": "d2e162d1c9eca201",
+  "box_fractional": [
+   0.3334,
+   0.0,
+   0.6666,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephens household, dw.381 fam.422: Harry (M 58 head, Ind) / Anna (F 23 wife, Ind) / Frank (M 13 son) / Mary Lee (F 8 dau) / Wm E (M 2 son) / Grant (M 0 son). Occupation and Anna's parents unresolvable.",
+  "note": "Third t2 box recorded; t1 and t3 concordant (three crop reads, controls passed each)."
+ },
+ {
+  "reading_id": "E0242-1880-brunton-household",
+  "image": "media/299_1880_census_Brunton_NoahL_Louisa_James_Ada_Gilbert_Clay_DecaturIN.jpg",
+  "image_sha256": "7059dc57a7ec9932",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Noah L. Brunton (52, Head) | Louisa (44, Wife, Ohio) | James F. (21, Son, Ind, farm laborer) | Ada M. (14, Dau, Ind, at home) | Gilbert A. (12, Son, Ind, at home). Noah's birthplace column unresolvable on this capture.",
+  "note": "FS viewer screenshot at 4x; engine am-1880-brunton, controls passed, all five rows verified."
+ },
+ {
+  "reading_id": "E0243-1910-samwalker-household",
+  "image": "media/300_1910_census_SamWalker_LittleHickman_JessamineKY.jpg",
+  "image_sha256": "aaed012867013f3f",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Sam Walker household confirmed — 8 members, names/ages matching the index (Sam 42, Bettie 38, Ella 16, Walter 15, Ellie 13, Clarrie 8, Louis 6, Ethel 2). Sam's father-birthplace column possibly Tennessee, unresolvable at image scale.",
+  "note": "FS viewer screenshot; engine am-1910-samwalker, controls passed."
+ },
+ {
+  "reading_id": "E0244-1855-walker-murphy-register",
+  "image": "media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg",
+  "image_sha256": "58cdbcb78e3e84f5",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Wm Walker × Mary Murphy, age 24 / age 2[0?], date June [28] 1855. Remaining columns (birthplace, residence, parents, officiant, bondsman) unresolvable at current zoom.",
+  "note": "FS viewer screenshot at 3x; engine am-1855-walker-murphy, controls passed. Higher-zoom re-capture is the named route."
+ },
+ {
+  "reading_id": "E0237-1957-deathcert",
+  "image": "media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg",
+  "image_sha256": "ffc61cf3903f50e8",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Harry Stephens, d. 14 Apr 1957 New Albany (St. Edward's Hospital), Floyd Co., IN; b. 1 Apr 187[?] New Albany; age 86; male, white, married; retired iron worker; father William Stephens, mother Unknown; informant Mrs. Margaret Stephens (wife), R.R. #2 New Albany; cause Uremia / Prostatism[?]; burial 17 Apr 1957 Fairview Cemetery, New Albany; Mullineaux Funeral Home; State File 11457, Local 164.",
+  "note": "Controlled engine read am-1957-stephens-cert (opus, controls passed); full-certificate read at 1x native."
+ },
+ {
+  "reading_id": "E0240-1880-stephens-household",
+  "image": "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+  "image_sha256": "bdf464f7f316ed0a",
+  "box_fractional": [
+   0.0,
+   0.7999131944444444,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephen[s] 21/108 — W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House; W. S. [Isaac?] Son M 16 Man R. Mill; C. J. [Mo…?] [F?] 12; Bessie Dau F 10; Harry M 8. Above: [Miller?] (Martin 51 / Eliza 51). Below: not on strip.",
+  "note": "Bottom fifth of the page (y 3686–4608 of 4608 native px). Controlled engine: s1880-band4 (sonnet) + s1880-band4-decisive (opus), controls passed on both. Bands 0–3 read NOT HERE with controls passed (neighbor surnames Cotton/Car[nett?], Graves/Howell) — coverage of the full page is enumerated in scratch/s1880_results.json."
+ },
+ {
+  "reading_id": "N035-1112-honorroll",
+  "image": "media/311_JJ_1908-12-11_p2_Walker_match_PerrySchool_honorroll.jpg",
+  "image_sha256": "20416de30ab7bc3f",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Rose Walker, named in the Perry School Roll of Honor for November (full list: Josephine Moss, Waldon Sparks, Daisy Nave, Roy Carter, John Moss, Betress Sparks, Katie Walters, Noah Watts, Nora Corman, John Combs, Mary McCarty, Hugh L Scott, Rose Walker, Gertrude Scott, Fannie Lane, Walter Stull, Lizzie Scott, Pearl Scott, Frances Glass, Fannie Carter, Ray Watts, Wade Nave, Nora Soper, Collis Walter; Teacher: Maggie Reynolds)",
+  "note": "Controlled engine read jjr-1112-p2 (controls passed). Viewer screenshot auto-centered on the highlighted search match."
+ },
+ {
+  "reading_id": "N035-1218-property",
+  "image": "media/312_JJ_1908-12-18_p3_Walker_match_AlexanderWalker_property.jpg",
+  "image_sha256": "f5cb67c77bf01e4d",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Alexander Walker has sold the W. O. Bradley homestead, on Lexington avenue, Lancaster, to J. B. Mount for $4,500. Mr. Walker bought this historic and attractive dwelling from United States Senator-elect W. O. Bradley about two months ago.",
+  "note": "Controlled engine read jjr-1218-p3 (controls passed on the wider-control re-ask)."
+ },
+ {
+  "reading_id": "N035-1218-churchlist",
+  "image": "media/313_JJ_1908-12-18_p2_Walker_match_church_list.jpg",
+  "image_sha256": "e76e9ac826a1862b",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "church-list item — right-column name roster; highlighted word reads Walker, appearing after 'L. Campbell;' in a denomination-keyed membership/attendance list (Presbyterian church line)",
+  "note": "Controlled engine read jjr-1218-p2 (controls passed on the re-ask)."
+ },
+ {
+  "reading_id": "N035-1225-election",
+  "image": "media/314_JJ_1908-12-25_p1_Walker_match_election_officers.jpg",
+  "image_sha256": "e586f0d9477e48de",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Walker = sheriff, Sulphur Well precinct, Democratic Judicial Primary officer list (election notice, not death/obit); second match W.J. Walker in Public Sales (land execution)",
+  "note": "TWO CONCORDANT engine answers (jjr-1225-p1, both runs); controls failed on crop geometry both times — the answer is filed at lead grade, a passing read is the named follow-up (re-capture with the match centered)."
+ },
+ {
+  "reading_id": "N039-1928-baptistnotes",
+  "image": "media/315_JJ_1928-12-21_p5_Walker_match_BaptistNotes.jpg",
+  "image_sha256": "8bffda406015d279",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Baptist Notes church announcement — 'Rev. William Walker of Lexington will preach at both morning and evening services' at First Baptist Church; not a death notice",
+  "note": "Controlled engine read jjr-1928-d1221-p5 (controls passed on the re-ask)."
+ },
+ {
+  "reading_id": "N039-1928-andrews",
+  "image": "media/316_JJ_1928-12-28_p1_Walker_match_AndrewsNC_visit.jpg",
+  "image_sha256": "abbb646acd7baf84",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Miss Mary H.[/D.] Walker was called to her home in Andrews, N. C. this week on account of the death of her grandmother — local personal brief",
+  "note": "TWO CONCORDANT engine answers (jjr-1928-d1228-p1-m2); middle initial read H then D; controls failed on crop geometry both times — lead grade, passing read is the named follow-up."
+ },
+ {
+  "reading_id": "N036-1977-allpac8",
+  "image": "media/317_ConcordTranscript_1977-11-30_p11_FrankStephens_AllPac8.jpg",
+  "image_sha256": "0254441c2b117492",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "All-Pac-8 football team selections article; 'Frank Stephens' = Second Team All-Pac-8 linebacker — sports roster, not an obituary, no death/identity data",
+  "note": "Controlled engine read frank-obit-1977-ct (re-ask, controls passed). The FIRST run VOIDed itself honestly: the reader saw the sports page and refused to fabricate the requested obituary — that refusal is what exposed the session's uncontrolled-vision failure."
+ },
+ {
+  "reading_id": "N036-1976-scientist",
+  "image": "media/318_ConcordTranscript_1976-06-04_p3_FrankStephens_scientist_list.jpg",
+  "image_sha256": "eac95c6bf61ed980",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab, University of California at Berkeley — in a printed alphabetical endorsement list of scientists, Concord Transcript, 4 Jun 1976, p. 3",
+  "note": "TWO CONCORDANT engine answers (frank-bday-1976-ct); controls failed on crop geometry both times — lead grade."
+ },
+ {
+  "reading_id": "E0246-1920-stephens-household",
+  "image": "media/319_1920_census_Stephens_Harry_RebeccaAnn_OliverF_NewAlbany.jpg",
+  "image_sha256": "6bfcade04cc8574e",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephens household PRESENT on sheet (sidebar confirms Harry male ~48 + spouse; census rows show age cluster 48/42/20/3 with Indiana birthplace; per-column transcription unresolvable without a closer crop)",
+  "note": "Engine reads fs1920-stephens-household x2 (controls passed; tier B). Full-page viewer capture; the column-level crop is the named follow-up."
+ },
+ {
+  "reading_id": "E0247-1910-boarder",
+  "image": "media/320_1910_census_Stephens_Harry_boarder_Farmer_NewAlbany.jpg",
+  "image_sha256": "4e94c01d4f4da8d2",
+  "box_fractional": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "page confirmed correct (Indiana 1910, img 296/950); Harry indexed in sidebar age 3[?] M; full handwritten row transcription unresolvable at this zoom level",
+  "note": "Engine read fs1910-stephens-boarder (controls passed; tier SINGLE). Column-level crop is the named follow-up."
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a newspaper obituary (The Star Press, Muncie Indiana, 27 Feb 1989) for Evalene L. Knotts of Gaston, age 81. Transcribe the obituary COMPLETELY word for word: her full name, birth date/place, HUSBAND'S FULL NAME (critical - is it Henry J., Cecil, or Duane Knotts?), children, brother Perry Brunton, grandchildren, funeral home, burial place, death date and place. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

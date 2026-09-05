@@ -1,0 +1,51 @@
+**Controls**
+
+- **c1**: Faded cursive; upper row shows the tops of a few letters (indistinct — possibly "Rew" or similar bowl-shape). Lower row reads as `George` with a trailing flourish that could be a final `s` — I read this as `George` (with a possible `s`).
+- **c2**: A large capital `B` with a following looped stem; I read the visible portion as `Byd…` — the third letter is a tall stem with a right‑curling foot (`d` most likely). Word appears clipped at the right; the letter after `d` cannot be resolved.
+
+**Target — Samuel Walker obituary (t1.jpg)**
+
+Important: the right edge of the obituary column is cut off in the supplied image. Every visible line ends mid‑word; I mark truncations `[…cut off]` and unresolved characters `[?]`. I have **not** guessed missing letters.
+
+Headline: `Samuel Walker`
+
+Body (line‑by‑line as visible, `⟨...⟩` = obviously implied continuation on the next line, `[…cut]` = not visible in image):
+
+- `NICHOLASVILLE, Ky.[…cut — probably date, e.g. "Aug. 15"]`
+- `(Special)—Samuel Walker[…cut — verb, probably "died"]`
+- `at his home on the Paint [L?…cut]` (right edge trimmed; only initial `L`(?) visible of next word)
+- `at 2:30 p. m. today after a [brief ill-]`
+- `ness. He is survived by [his wife(?),]`
+- `Mrs. Bettie Short Wal[ker; …cut — number of]`
+- `daughters, Mrs. Meda Ke[?…cut, Ko-]`
+- `komo, Ind.; Mrs. Anna Ha[?…cut, Fay-]`
+- `ette county; Mrs. Andre[w ?…cut]`
+- `Mrs. Clifton House, Mrs. C[?…cut];`
+- `all of Jessamine county; [?…cut — likely "four sons,"]`
+- `Walter, Louis, Morris a[nd …cut — likely "Alex-"]`
+- `andria Walker, Jessamin[e county;]`
+- `two sisters, Mrs. Josephi[ne ?…cut,]`
+- `and Mrs. Anna Eades, Ko[komo, Ind. (?)]`
+- `Funeral services will b[e held at]`
+- `the grave in the Reyno[lds ceme-]`
+- `tery at Pollard at 2:30 [p. m. Wed-]`
+- `nesday with the Rev. W[?…cut — pastor's surname not visible],`
+- `pastor of the Nicholasville [?…cut — denomination]`
+- `church, officiating.`
+
+Explicit unresolved items required by the task:
+- **Exact date/place of death** — place = Nicholasville, Ky.; date is off‑image
+- **Wife** — Mrs. Bettie Short Wal[ker]
+- **Daughters' married names / residences** — surnames truncated (Ke[?…] of Kokomo, Ind.; Ha[?…] of Fayette county; Andre[w …]; Clifton House; C[?…] — the last four "all of Jessamine county")
+- **Sons** — Walter, Louis, Morris, [Alex]andria Walker — all of Jessamine[e county]
+- **Sisters' names/residences** — Mrs. Josephi[ne ?…] and Mrs. Anna Eades, [residence cut off]
+- **Burial** — Reyno[lds] cemetery at Pollard
+- **Funeral time** — 2:30 p.m. Wednesday, at the grave
+- **Officiating pastor** — Rev. W[…surname cut off]
+- **Church** — Nicholasville [denomination cut off] church
+
+I will not force `Reynolds`, `Alexandria`, `Fayette`, `Kokomo`, `Josephine`, etc. as confirmed readings — they are the plausible completions of the visible letter‑fragments but the ink beyond the right margin is not in this image.
+
+FINAL CONTROLS: c1=George c2=Byd[?] | TARGET: partial — printed obituary of Samuel Walker of Nicholasville, Ky.; died at his home on the Paint [Lick?] at 2:30 p.m.; wife Mrs. Bettie Short Wal[ker]; daughters Mrs. Meda Ke[?] of Kokomo, Ind., Mrs. Anna Ha[?] of Fay[ette] county, Mrs. Andre[w ?], Mrs. Clifton House, Mrs. C[?] — the last four all of Jessamine county; sons Walter, Louis, Morris and [Alex]andria Walker of Jessamine county; sisters Mrs. Josephi[ne ?] and Mrs. Anna Eades of Ko[komo?]; funeral/burial at the grave in the Reyno[lds] cemetery at Pollard at 2:30 p.m. Wed[nesday], Rev. W[?] pastor of the Nicholasville [?] church officiating — right edge of column cut off in image, several surnames/residences unresolvable | CONFIDENCE: medium
+
+--stderr--

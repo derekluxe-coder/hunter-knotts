@@ -1,0 +1,51 @@
+**CONTROL images:** The prompt references controls in the parentheses, but no control image files exist in this directory alongside `t1.jpg` — only `prompt.txt` and `t1.jpg` are present. I have no controls to calibrate against; proceeding to target only.
+
+---
+
+## t1.jpg Transcription
+
+This is not German Kurrent — it is 18th-century American English cursive (a marriage license from Garrard County, Kentucky). Full transcription, line by line:
+
+```
+Garrard Sct.
+
+I do hereby Certify that bond and
+Security has been taken in my Office according to
+Law for a Licence to Issue for a Marriage intended betw.
+Thomas Reynolds and Catherine Willis
+
+These are therefore to Licence and Permit you to bi[nd]
+together in holy Estate of Matrimony the said Thomas
+and [ff / af] Catherine... and for so doing this shall be your
+
+sufficient Warrant given under my hand this
+21st day of Oct. 1800
+
+                              Benj. Letcher: C.C.
+```
+
+**Notes on uncertain strokes:**
+- Line-break word at end of "to bi—": next line begins "together," so "bind" is structurally implied but the terminal strokes of "bi-" run into the fold crease and will not fully resolve. Marked.
+- "ff / af" before the second "Catherine": a two-stroke abbreviation (possibly "afs." = aforesaid, or "sd" = said) — strokes curve in a way consistent with "af" but I will not flatten to a definite reading.
+- Signature first name abbreviated "Benj." — reads clearly. Surname: **Letcher** (L + e + t + c + h + e + r). Role abbreviation: **C.C.** (County Clerk).
+- Date: **21** + superscript **st**, **day of Oct. 1800** — all strokes resolve cleanly.
+
+---
+
+## Match Assessment
+
+The cited record reads:
+> *Garrard Sct. — I do hereby Certify that bond and security has been taken in my Office according to Law for a Licence to issue for a Marriage intended between Thomas Reynolds and Catherine Willis … given under my hand thi[s]*
+
+The document contains, word for word:
+- **"Garrard Sct."** ✓
+- **"I do hereby Certify that bond and Security has been taken in my Office according to Law"** ✓
+- **"for a Licence to Issue for a Marriage intended betw. Thomas Reynolds and Catherine Willis"** ✓
+- **"given under my hand this 21st day of Oct. 1800"** ✓
+- Signed: **Benj. Letcher, C.C.**
+
+**MATCH**
+
+---
+
+FINAL CONTROLS: (none provided — no control images in directory) | TARGET: Garrard Sct. — I do hereby Certify that bond and Security has been taken in my Office according to Law for a Licence to Issue for a Marriage intended betw. Thomas Reynolds and Catherine Willis … [Estate of Matrimony clause] … given under my hand this 21st day of Oct. 1800 — Benj. Letcher C.C. | CONFIDENCE: high

@@ -1,0 +1,67 @@
+No control image files are present in the directory — only `t1.jpg` exists. I will note that and proceed to transcribe the target.
+
+---
+
+## CONTROLS
+
+No control images were provided (the brackets in the prompt template are empty; the directory contains only `t1.jpg`). Calibration step is skipped.
+
+---
+
+## TARGET — t1.jpg
+
+**Physical format:** Two-page spread of a bound parish register, pages **2** (left) and **3** (right). Dense Kurrent entries, each block preceded by a month heading and, at year-breaks, a decorative annual heading.
+
+---
+
+### Left page (page 2)
+
+**Top-left corner annotation:** `1747  2`
+
+**First visible section — month heading:**
+`Novembris`
+(entries under this heading belong to November 1747)
+
+**Year-change heading (center-left, decorative script):**
+`Annus Domini MDCCXLVIII`  
+(= 1748; this is the formulaic incipit for the new year's section)
+
+**Following month heading:**
+`Februarius`
+
+**Entry bodies** (Kurrent; partially legible at this resolution):
+- Each block opens with a place name that resolves to something like `Humbrechtshofen` or `Humbrechts–` (repeated several times — likely the parish or village name)
+- The word `Matrimonium` (or an abbreviated form) is visible in entry lead-lines
+- Personal names: I can pick out `Joannes`, one instance that may be `Georgius`, and feminine names including what appears to be `Maria` / `Catharina`; the family-name strokes are too compressed to resolve letter-by-letter without risk of forcing a familiar name onto ambiguous strokes — I will not guess them
+
+---
+
+### Right page (page 3)
+
+**Top-right corner annotation:** `3`  (year figure at edge is cropped / illegible)
+
+**Year-change heading (center-right, decorative script):**
+`Annus Domini MDCCXLIX`  
+(= 1749)
+
+**Month headings visible:**
+`Januarius` · `Aprilis`
+
+**Entry bodies:** Same format as left page; `Humbrechts–` location repeated; `Matrimonium` blocks; individual name strokes unresolvable at this crop resolution.
+
+---
+
+## Consistency check
+
+| Element in claim | What I actually see |
+|---|---|
+| *Matricula Conjugatorum* (marriage register) | Format matches: dated parish marriage entries, groom + bride + witnesses, month/year structure — consistent |
+| *Annus Domini MDCCXLVII* (1747) | `1747` is legible in the top-left page annotation; `Novembris` entries on page 2 belong to that year — consistent |
+| Annotation *1747 bis 1820* | Lower bound 1747 is visible; upper bound 1820 cannot be confirmed from this spread (pages 2–3 reach only into 1749) but is not contradicted — cannot confirm upper bound |
+
+**VERDICT: MATCH**  
+The document is a parish marriage register whose earliest visible year is 1747, with the formulaic Roman-numeral year headings `MDCCXLVIII` and `MDCCXLIX` on the same spread. The structure, script type, and year annotations are all consistent with the cited record *Matricula Conjugatorum · Annus Domini MDCCXLVII · 1747 bis 1820*. The upper bound (1820) is not visible in this crop and cannot be confirmed, but nothing contradicts it.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: Matricula Conjugatorum — pages 2–3, 1747 Novembris / MDCCXLVIII Februarius / MDCCXLIX Januarius–Aprilis; entries under "Humbrechts[hofen?]" parish; MATCH | CONFIDENCE: medium

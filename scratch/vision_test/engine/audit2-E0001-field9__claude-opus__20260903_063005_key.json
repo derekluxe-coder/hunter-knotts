@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is a 1948 Indiana death certificate for Levi L. Hunter. Read field 7 (birth date) and field 9 (birthplace) EXACTLY, letter by letter. What county name is written in field 9? Also transcribe the deceased's name and birth date."
+  }
+ },
+ "NOT_FOR_READER": true
+}

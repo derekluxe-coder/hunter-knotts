@@ -1,0 +1,42 @@
+**Preliminary note — no control images found.** Only `t1.jpg` is present in the directory. No calibration words are available, so I proceed directly to the target with no control baseline.
+
+---
+
+## Document description
+
+The image is a two-page spread of a parish baptismal register, written in Latin-formulaic German Kurrent. Both pages carry a header that reads approximately **"Jul: od[er] posche"** (possibly a register-section label). The left page carries the year **1776** in the heading; the right page appears to carry **1777** (or continues late 1776).
+
+Each entry follows the standard Latin formula:
+> *[location/Ibidem] [day] [month] nata/natus est [child], [father] et [mother nata surname] conjugum fili[a/us] legitim[a/us], levante [sponsor]. Baptisante [priest/ut supra].*
+
+This exactly matches the formula of the target citation.
+
+---
+
+## Attempt at reading t1 entries
+
+The image is rendered at low pixel density. The Kurrent letterforms — especially long-s, r-rotunda, double-u, and ü-diacritic — blur together at this resolution. I can identify:
+
+| Element | What I see | Confidence |
+|---|---|---|
+| Register type | Baptismal record, Latin formula | High |
+| Left page year | **1776** | High |
+| Right page year | **1777** (or continues 1776) | Medium |
+| Entry format | Consistent with *"nata est … conjugum filia legitima, levante … Baptisante ut supra"* | High |
+| "6 Feb" date | A date indicator is present in one right-column entry; individual digits unresolvable | Low |
+| "Anna Dorothea" | A double-word name in the child position of one entry; first element may begin A-n-n; second element unclear | Low |
+| "Kaspari Brünner" | Possible Kaspari-pattern string in father position; final letters of surname unresolvable | Low |
+| "Agnes nata Heinlein" | A mother-name string is present; Heinlein cannot be confirmed — strokes do not resolve | Low |
+| "Anna Endressin" | Sponsor position present; name unresolvable at this resolution | Low |
+
+Individual strokes that will not resolve: the ü-diacritic in "Brünner," the ei-ligature in "Heinlein," the dr-cluster in "Endressin," and the numeral in the date position — all collapse into ambiguous ink at this magnification.
+
+---
+
+## Verdict
+
+The document **is** a baptismal register of the correct type, era, and formulaic structure. One entry on the right page occupies the position (date ≈ early February, child-name slot, conjugum/levante/Baptisante structure) where the cited record would fall. However, the individual word-readings needed to confirm or deny each named element — the child's double name, the father's surname, the mother's maiden name, and the sponsor's name — **will not resolve** at this image resolution. I cannot distinguish Brünner from other Kurrent surnames, Heinlein from Hemlein or Henlein, or Endressin from similarly-shaped alternatives.
+
+---
+
+FINAL CONTROLS: (none provided) | TARGET: unresolvable — entry slot matches expected position and formula; individual names/date digits cannot be confirmed letter-by-letter at this resolution | CONFIDENCE: low

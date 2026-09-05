@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is the TOP HALF of a Kentucky death certificate from 1944. Transcribe EVERY filled field: registration place/date, name, sex, race, birth date, age, birthplace, residence, parents names INCLUDING mother's maiden name, occupations. State exactly what each field reads. Do not guess - mark [?]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

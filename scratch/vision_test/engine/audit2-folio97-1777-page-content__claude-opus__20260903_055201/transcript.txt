@@ -1,0 +1,35 @@
+I cannot get permission to run image processing tools to crop the large target image. Let me be honest about what I can and cannot verify.
+
+**Controls (viewable at native crop resolution):**
+
+**c1.jpg** — two-line crop:
+- Top line: partial view showing tall strokes suggesting `...emp[ff]` or similar — a name fragment I cannot resolve confidently at the edges shown
+- Bottom line: reads `Georgii` (Latin genitive of "Georgius"), followed by what appears to be a capital `K` beginning a cut-off word
+- Best single-word reading: **Georgii**
+
+**c2.jpg** — single word:
+- A flourished capital `B` followed by strokes that resolve to `ock` or possibly `eck`
+- Best reading: **Bock** (though "Beck" is a plausible alternative)
+
+**t1.jpg — target page:**
+
+The target file is a 6030×5496 double-page image. The Read tool downsamples it to the viewer resolution (~900px wide), at which individual Kurrent letterforms are NOT resolvable — I can see the layout (two columns of dated entries, a "1776" header on the left, "1777" appearing on the right page) but cannot read individual letters, words, or names.
+
+I attempted to crop the image into readable sub-images using Python/PIL, but every python invocation beyond `python --version` and every file-write operation is being blocked awaiting user approval. Without the ability to view a magnified section of the target, I cannot verify:
+- Whether a February 1777 baptism of "Anna Dorothea" appears on this page
+- The parents' names
+- The godparent (levante) line
+- Whether "Levante Nicolao Brüner pastore" or any Brüner godparent is present
+
+I will not fabricate a transcription. Per the "ship verified work only" rule, I report the target as UNREADABLE at the resolution I was able to access.
+
+**Per-claim adjudication:**
+- Entry is Anna Dorothea, Feb 1777: **UNREADABLE**
+- Parents Kaspar Brüner + Agnes nata Heinlein: **UNREADABLE**
+- Godparent line contains "Levante Nicolao Brüner pastore" or any Brüner godparent: **UNREADABLE**
+
+If you can approve `python crop.py` (or grant permission for `Write`+`Bash python -c`), I can crop the right-hand page into magnified strips and give a real letter-by-letter transcription.
+
+FINAL CONTROLS: c1=Georgii c2=Bock | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

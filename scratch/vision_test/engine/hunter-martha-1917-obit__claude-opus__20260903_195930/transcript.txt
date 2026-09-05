@@ -1,0 +1,59 @@
+I'll examine all three images carefully.
+
+**Controls:**
+
+**c1**: A single handwritten word in what appears to be German-style cursive. I can see what looks like a capital letter (possibly "B" or "By") followed by 2-3 additional strokes. The letterforms are ambiguous — I read it as "B[y?]d[?]" or possibly "Byrd" — strokes will not fully resolve at this magnification. Best reading: **"Byd[?]"** or **"Bod[?]"**.
+
+**c2**: Two lines of handwriting. Top fragment appears to read "Ren" or "Nen"[?]. Bottom line has clearer letterforms — looks like a capital G, followed by "eorg" or "yrgi" — best reading: **"George[?]"** or **"Georgi"**.
+
+**Target t1.jpg** — Newspaper obituary from The Noblesville Ledger, Fri Oct 19 1917. Only the left column of the article is fully visible; the right side is obscured by a floating panel showing an unrelated article about German newspaper propaganda, and the Ancestry-style metadata sidebar. Transcribing the visible obituary text word-for-word (with line-start losses to page fold on left):
+
+```
+[...]sday morning about 4 o'clock
+[...M]artha Allen Hunter, wife of
+[L. L. H]unter, was found dead in bed
+[at her] home northwest of Boxley[.]
+[The] supposition being that h[er death]
+[...] was the result of an attack of
+[heart t]rouble. She had been ill for
+[so]me[time] suffering from a dropsi-
+[cal con]dition, leakage of the heart
+[and oth]er complications.
+[Mrs.] Hunter was fifty-seven years
+[old] and was born in Jassamin[e Co.,]
+[...] Ky., her maiden name be-
+[ing ...]. Her father was William
+[...] and her mother was Polly
+[...] Walker. The father died in
+[...] several years ago but her
+[mother] still resides in that state.
+[The] deceased was unite[d] in mar-
+[riage to] L. L. Hunter in 1881. They
+[were m]arried in Kentucky but left
+[the st]ate about twenty-four years
+[ago an]d located near Boxleytow[n]
+[and have b]een living on the farm ev[er since]
+```
+
+**Metadata sidebar** (right side, Ancestry-style):
+- NAME: Mart[ha ...]
+- BIRTH-PLACE: Jessa[mine ...]
+- RESIDENCE PLACE: Boxle[y]
+- DEATH-PLACE: Boxle[y]
+- PARENTS: Willia[m ...]
+- SPOUSES: L. L. H[unter]
+- CHILDREN: Roy E[?]
+- OTHER PEOPLE: Walke[r]
+
+**IMPORTANT — items requested but NOT VISIBLE in this crop:**
+- **Date of death**: not stated in visible text (paper dated Oct 19 1917; death "[some day]sday morning about 4 o'clock" — likely Tuesday or Wednesday but the day-word is cut off at left margin)
+- **Full children list**: only the sidebar fragment "Roy E[?]" is visible — the newspaper's children paragraph is not in the visible crop (it would be lower in the column, obscured/off-frame)
+- **Funeral/burial paragraph**: not visible in this crop
+- **Sibling names**: not visible
+- **Her maiden name**: the word after "her maiden name be-" is cut off at the left margin on the next line; the sidebar "OTHER PEOPLE: Walke[r]" is her mother's surname, not necessarily her maiden name
+
+I am not guessing the missing content. The right-hand two-thirds of the obituary column and the sections below it are covered by the floating pop-up panel and cannot be read from this image.
+
+FINAL CONTROLS: c1=Byd[?] c2=George[?] | TARGET: partial — Mrs. Martha Allen Hunter, wife of L. L. Hunter, age 57, born Jessamine Co., KY; father William [?], mother Polly Walker; married L. L. Hunter 1881 in KY, moved to Boxley area ~24 yrs ago; found dead in bed ~4 a.m., cause heart trouble/dropsical condition; death date, full children list, and funeral details NOT VISIBLE in crop | CONFIDENCE: medium (for visible left column); unresolvable for children/funeral/date-of-death sections
+
+--stderr--

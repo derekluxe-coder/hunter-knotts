@@ -1,0 +1,47 @@
+## CONTROL
+
+**c1 = "Georgi"** (Kurrent script — the terminal "-gi" flourish and the leading capital G with two large loops are the diagnostic strokes)
+
+## t1.jpg — Indiana Certificate of Death, State File No. 11457, Local No. 164
+
+Read at compressed resolution (source 3129×2876; tool render ~5× downsampled). I could not run python/ffmpeg to produce magnified crops (both commands required approvals that were not granted), so uncertain fields are marked [?] rather than forced.
+
+| Field | Certificate | Index claim | Diff? |
+|---|---|---|---|
+| Name | **Harry Stephens** (no middle initial visible in the Middle column) | Harry Stephens | — |
+| Date of death | **April 14, 1957** | 14 Apr 1957 | — |
+| Place of death | **New Albany, Floyd Co., Indiana — St. Edward's Hospital** | New Albany | **adds hospital + county** |
+| Sex / Race | male / white | — | new |
+| Marital | **X — Married** | married | — |
+| Date of birth | **April 1, 187[0 or 1?]** — last digit not resolvable at this magnification | 1 Apr 1871 | **[?]** last digit ambiguous; age 86 is arithmetically consistent with 1871 |
+| Age | **86** | 86 | — |
+| Birthplace | **New Albany, Indiana, U.S.A.** | New Albany | — |
+| Occupation / Industry | **Retired / Iron Worker** | — | new |
+| Father | **William Stephens** | William Stephens | — |
+| Mother's maiden name | **Unknown** | (not in index) | new — the certificate itself says "Unknown" |
+| Informant | **Mrs. Margaret Stephens** | Mrs. Margaret Stephens | — |
+| Relationship | **wife** | (implied) | — |
+| Informant address | R.R. #2, New Albany, Indiana | — | new |
+| Usual residence | Indiana / Floyd Co. / R.R. #2, New Albany | — | new |
+| Cause (immediate) | **Uremia** [?] | — | new |
+| Cause (antecedent, Part I) | **Prostatism** [?] (could be "Prostatitis" — final syllable not resolvable) | — | new |
+| Autopsy | (box appears blank/no) [?] | — | new |
+| Physician signed | 4/16/57 [?] | — | new |
+| Disposition | **Burial, 4/17/57 — Fairview Cemetery, New Albany, Indiana** | — | new |
+| Funeral home | **Mullineaux Funeral Home, New Albany, Indiana** | — | new |
+| Length of stay in institution | not resolvable at this magnification | — | [?] |
+
+### Notes on differences vs. the index
+- **No differences that contradict the index.** Every index field (name, death date/place, age 86, married, father William Stephens, spouse Mrs. Margaret Stephens, birthplace New Albany) matches what I can see.
+- **Birth year:** the last digit of "187_" is not crisp at rendered resolution. Age 86 (with April 1 birthday, dying April 14, 1957) is mathematically consistent with **1871**, not 1870. I am not asserting "1870" — I am flagging the digit as unresolved.
+- The certificate **adds** several fields the index doesn't carry: hospital (St. Edward's), occupation (retired iron worker), mother=Unknown, cause (Uremia / Prostatism[?]), cemetery (Fairview), funeral home (Mullineaux), address (R.R. #2), and the State File No. 11457 / Local No. 164.
+
+### Unresolved strokes (would need a native-resolution crop to close)
+- DOB last digit (0 vs 1)
+- Part I antecedent cause: "Prostatism" vs "Prostatitis"
+- "Length of stay in institution" numeric
+- Autopsy checkbox
+
+FINAL CONTROLS: c1=Georgi | TARGET: Harry Stephens, d. 14 Apr 1957 New Albany (St. Edward's Hospital), Floyd Co., IN; b. 1 Apr 187[?] New Albany, age 86; male, white, married; retired iron worker; father William Stephens, mother Unknown; informant Mrs. Margaret Stephens (wife), R.R. #2 New Albany; cause Uremia / Prostatism[?]; burial 17 Apr 1957 Fairview Cemetery, New Albany; Mullineaux Funeral Home; State File 11457, Local 164 — no contradictions with index | CONFIDENCE: medium (high on the index-checked fields; lower on DOB last digit and cause-of-death spellings due to render downsampling)
+
+--stderr--

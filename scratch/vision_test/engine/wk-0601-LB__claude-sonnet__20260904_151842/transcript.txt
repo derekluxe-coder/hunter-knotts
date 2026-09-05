@@ -1,0 +1,58 @@
+**CONTROL IMAGE (c1.jpg)**
+
+Two lines of text visible:
+- Top line: partial/clipped word — resolves to **[B/D]ecker** (the "ck" ligature is clear; initial letter cut off at left edge)
+- Bottom line: **Georgius** — G, e, o, r, g clear; terminal "ius" with characteristic flourish
+
+---
+
+**TARGET IMAGE (t1.jpg) — Jessamine County, KY Death Register, lower-left quadrant**
+
+Reading each entry, left to right across columns (Name | Race | Date | Age | Sex | Marital status | Occupation/Cause):
+
+| # | Name | Date | Age | Sex | Marital | Other |
+|---|------|------|-----|-----|---------|-------|
+| 1 | Mary Flynn | [?] | [?] | [?] | [?] | [partial/top-cropped] |
+| 2 | [?] [?] | [?] | [?] | [?] | [?] | B marker visible |
+| 3 | Jon[?] Rogers | [?] | [?] | [?] | [?] | [B marker] |
+| 4 | Mary H[a]rter | [?] | 6 | 3 | Single | [?] |
+| 5 | [L]ouisa Logan | [?] | [?] | [?] | [?] | [?] |
+| 6 | George [M?][a?]ck[?] | [?] | [?] | [?] | [?] | [?] |
+| 7 | Amanda M[asters?] | [?] | 65 | [?] | Widow[?] | [?] |
+| 8 | Mary [R?][o?][s?][e?] | [?] | [?] | [?] | [?] | [?] |
+| 9 | [Y]alencia Dean | [?] | 68 | [?] | Married | [?] |
+| 10 | Susan[na?] Faler | [?] | 63 | [?] | Married | [?] |
+| 11 | [M]artha Foster | [?] | [?] | [?] | [?] | [?] |
+| 12 | Frank L[e]v[i]n[?] | [?] | 68 | M | Single | [Farmer?] |
+| 13 | Jos[.] K[i]lpatrick | May 9 | 31 | [?] | [?] | Spinner[?] |
+| 14 | [V]iola [P?][i?][e?][l?][d?] | [?] | [?] | [?] | Married | [?] |
+| 15 | W.A. Critchfield | Oct 6 | 69 | M | [?] | [?] |
+| 16 | James A[s]bell | [?] | 66 | [?] | [?] | [?] |
+| 17 | Mrs. [J]im Black | Nov[?] | 1[1?][1?] | [?] | Single | Empl[oyee?] |
+| 18 | M[ar]y B[ri]z[?]wood M[a]ck | Jan 2[4?] | [?] | [?] | [?] | M[a]ster[s?] |
+| 19 | Eunice M[i]n[e]r[o?]od[?] | [?] | [?] | [?] | [?] | [?] |
+| 20 | [W?]m[?] C[o]tton | Feb 8[?] | 30 | [?] | Married | [?] |
+| 21 | [L?]ula [S?]layer[?] | [?] | [?] | [?] | [?] | [?] |
+| 22 | [C/L]linton [S?]plan | Feb 1[0?] | 68 | Mr | Married | [?] |
+| 23 | [?] [?] | [?] | [?] | [?] | [?] | [?] |
+| 24 | Harriet Critchfield[?] | Mar 1[?] | 5[0?] | [?] | [?] | [?] |
+| 25 | [P?]ark Gran[s?]tr[e]et[?] | April [?] | 75 | [?] | Married | [un-] mea[?] |
+| 26 | John [J?]en[s?]er[v?]ell[?] | Mar 2[9?] | 82 | [?] | [?] | [?] |
+| 27 | [W?]ilton [?] | [?] | [?] | [?] | [?] | [?] |
+| 28 | [?o?] H[a]rris | Jan 2[3?] | 7 | [Boy?] | [S?]yde[?] | [?] |
+| 29 | [O]lga [S?]t[e]mpbell[?] | March 5 | [?] | Male | Widowed | Farmer |
+| 30 | A[l/d]a[i?]e Curtis | [?] | [?] | [?] | [?] | [?] |
+| 31 | [?] N[e]wman | [?] | 35 | [?] | [?] | [?] |
+| 32 | Cindy [?] | [?] | [?] | [?] | [?] | [?] |
+
+---
+
+**WALKER check:** No surname reading WALKER or approximating W-a-l-k is visible anywhere in this crop. The only W-initial surname is the initials "W.A." in row 15 (Critchfield), which are initials, not WALKER.
+
+**Strokes that will not resolve:** Row 4 age field (single digit, unclear), row 17 age field (looks like 3 digits — unusual), row 18 surname (Brizwood? Briz? — middle syllable unclear), row 19 surname fully uncertain, row 26 surname (multiple uncertain letters after "Jen-/Jens-"), row 28 given name and sex field unclear.
+
+---
+
+FINAL CONTROLS: c1=Georgius | TARGET: 32-entry death register crop read, no WALKER found, ~40% of fields fully legible, remainder partially or wholly uncertain | CONFIDENCE: low
+
+--stderr--
