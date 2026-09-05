@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "farmer",
+   "name": "f",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "North Carolina",
+   "name": "n",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds the left half of three or four consecutive lines of a 1910 census population schedule (slivers of the lines above and below may show): columns dwelling number, family number, name (surname then given name), relation to head, sex, color, age, marital status, years of present marriage, children born, children living, place of birth of this person, of father, of mother. Transcribe the two full lines in the middle in full, one line per row, letter by letter for names and places and digit by digit for numbers; mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

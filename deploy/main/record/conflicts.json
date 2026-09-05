@@ -1093,7 +1093,7 @@
  },
  {
   "conflict_id": "C052",
-  "status": "OPEN",
+  "status": "SETTLED",
   "severity": "low",
   "subject_ahn": 92,
   "subject_name": "David Birkinbine",
@@ -1112,10 +1112,71 @@
   ],
   "evidence": [
    "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
-   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+   "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
   ],
   "note": "The census entry is contemporaneous and about his own household; the certificate's statement is a daughter-in-law's recollection. Recorded rather than smoothed: the chart carries Ohio with the grade PROBABLE (E0262) and the conflict mark.",
   "resolves_if": "His own later enumeration (1860 Lafayette Twp., Madison Co., where FamilySearch's index places the family; 1870; 1880) giving his birthplace; his own death record; or his marriage record. Two of his own records agreeing would settle it.",
+  "opened": "2026-09-05",
+  "resolution": "Ohio. Two enumerations of his own household say Ohio: 1850 Jefferson Twp., Henry Co. (image 324, aged 26) and 1860 Lafayette Twp., Madison Co. (image 335, aged 35) - which is what resolves_if asked for. The 1912 certificate's 'Heny Co Ind' was his daughter-in-law's statement 62 years after the first census; it stays recorded on E0265 as informant variance. E0262 (birth, Ohio) may be raised from PROBABLE when a third record of his own is read; the year stays a range.",
+  "settled": "2026-09-05"
+ },
+ {
+  "conflict_id": "C053",
+  "status": "OPEN",
+  "severity": "medium",
+  "subject_ahn": 23,
+  "subject_name": "Rebecca (Birkinbine) Stephens",
+  "question": "Is the Rebecca Ann Stephens who died at Central State Hospital, Indianapolis, on 16 Jun 1927 (image 334) the chart's Rebecca Birkinbine, wife of Harry Stephens - and if so, where was she between 1917 and 1927?",
+  "positions": [
+   {
+    "claim": "She is the chart's Rebecca",
+    "support": "Rebecca Ann Stephens, born 1876, husband Harry Stephens, former residence Madison Co., buried I.O.O.F. cemetery, Alexandria, by Heritage & Son - her parents' town and undertaker (images 322, 329); the FamilySearch profile KL5W-3ZB carries this death date.",
+    "type": "record (her own certificate, hospital informant)"
+   },
+   {
+    "claim": "The paper's 'widow' and 'past 10 yrs' do not fit",
+    "support": "Harry Stephens (ahn 22) died in 1957 (E0237), so she was not a widow; and the 1920 census enumerates 'Rebecca Ann', 42, as Harry's wife in his New Albany household in Jan 1920 (E0246), inside the ten years the certificate says she had been in the hospital.",
+    "type": "records (1957 certificate; 1920 census)"
+   }
+  ],
+  "evidence": [
+   "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+   "media/319_1920_census_Stephens_Harry_RebeccaAnn_OliverF_NewAlbany.jpg",
+   "media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg"
+  ],
+  "note": "The hospital was the informant and knew no parents ('Unk'); 'widow' and '10 yrs' may be the institution's record, not fact. Her death and burial are carried PROBABLE (E0281, E0282). Related: C050 (Harry's wives Rebecca / Anna / Margaret).",
+  "resolves_if": "Central State Hospital admission registers (Indiana Archives and Records Administration) giving her admission date and next of kin; her stone at the I.O.O.F. cemetery, Alexandria (Find a Grave lead); the 1920 census line re-read at column level for Rebecca Ann's age and birthplace; a divorce or guardianship record, Floyd or Madison Co., 1917-1927.",
+  "opened": "2026-09-05"
+ },
+ {
+  "conflict_id": "C054",
+  "status": "EXPLAINED",
+  "severity": "low",
+  "subject_ahn": 47,
+  "subject_name": "Margaret E. Graves",
+  "question": "Margaret's birth: 1856 (E0116, from the 1880 census age 24) against 26 Feb 1855 (E0268, her own 1913 marriage record and 1935 certificate)?",
+  "positions": [
+   {
+    "claim": "1856",
+    "support": "1880 census, Pipe Creek Twp. (image 227): Margaret, 24, in June 1880 - a birth between June 1855 and June 1856 (E0116).",
+    "type": "record (census age)"
+   },
+   {
+    "claim": "26 Feb 1855",
+    "support": "Her own 1913 marriage record (index XF7P-D1Y): born 26 Feb 1855 Davie Co., N.C.; her own 1935 death certificate (image 328): Feb. 26--1855, aged 80 y 4 m 22 d; the 1860 census age 5 (image 330), the 1910 age 55 (image 332) and the 1920 age 65 (image 333) all fit Feb 1855; the 1870 age 14 (image 331) fits 1855/1856.",
+    "type": "records (her own statements; four other enumerations)"
+   }
+  ],
+  "evidence": [
+   "media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg",
+   "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+   "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+   "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg",
+   "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg"
+  ],
+  "what_i_found": "Ordinary census-age variance: the 1880 enumerator's 24 is one year low against a date she stated herself twice and that four other enumerations support. The chart carries 26 Feb 1855 (E0268, PROBABLE) and E0116 stays on the card as the 1880 reading. Named here so that check A sees the two events (E0116, E0268) logged.",
+  "resolution": "Explained as informant/enumerator variance; the 26 Feb 1855 date stands (two of her own records).",
   "opened": "2026-09-05"
  }
 ]

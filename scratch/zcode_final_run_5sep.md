@@ -16,14 +16,25 @@ marker, no record edits, no git).
 1. C035 open route (b) — the 03168 surname index under HEINLEIN:
    section-letter map established by controlled band reads (Georgi control
    passed every run): B pp.4-7 (01_0004-0005), D at 01_0007R, F at 01_0009R,
-   G at 01_0010R + ALL of 01_0011. **The H-section therefore begins on frame
-   01_0012 — fetched, local at scratch/matricula/03168_01_0012.jpg, UNSWEPT.**
-   Sweep it with the proven geometry (bands x0/1550, y0/1230, ~1550x1330
-   native; Georgi control image from the tg-idx run folder; question as used
-   in runs tg8/tg9). No Hei- entry found anywhere before H (B/D/F/G sections
-   all read; several blank/unnumbered page areas between sections are
-   structural, not skipped). Run folders: scratch/vision_test/engine/tg8-*,
-   tg9-*. One VOID (control failure) on 01_0006-Ru — legal no-vote, not read.
+   G at 01_0010R + 01_0011 (all G) + **01_0012 LEFT (header "16", still G —
+   swept 6 Sep, controls passed, runs tg10-*)**. The right page of 01_0012
+   returned 'unresolvable' on its upper band — H is therefore at 01_0012R
+   (needs a tighter re-band) or begins on 01_0013 (NOT yet fetched; the frame
+   map reaches it). No Hei- entry found anywhere before H (B/D/F/G sections
+   all read; blank/unnumbered areas between sections are structural).
+   Run folders: scratch/vision_test/engine/tg8-*, tg9-*, tg10-*. One VOID
+   (control failure) on 01_0006-Ru — legal no-vote, not read.
+
+   **UPDATE (next scheduled run): H-SECTION FOUND — frame 01_0013 RIGHT page
+   (fetched, local; runs tg11-*, controls passed all four bands).** Upper band:
+   rows 1-8 fully read, no Hei- surname; row 9 cropped/unresolvable (needs one
+   tight re-band). Lower band: letter-section header H; surname-first entries
+   'Heinrich Andreas / Elisabetha Ullrich — 25. 23. ff' and 'Heinrich[?]
+   Elisabetha / Joh. Butheller — 25. 26. 27. ff'; **no Heinlein/Heindlein/
+   Heinle in either band.** The H section CONTINUES on 01_0014+ (unfetched;
+   frame map reaches them). Left page of 01_0013 is blank ruling (structural).
+   So far: the start of H carries no Heinlein household — the C035 route (b)
+   question is still open until the rest of H is read.
 
 2. 03159 shepherd-marriage sweep (earlier runs, N031/N032 already in the
    record): frames 04_0025-0028 swept negative (1723-Nov 1726); the 30 Nov

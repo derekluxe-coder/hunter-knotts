@@ -203,6 +203,14 @@
 0 @P0023@ INDI
 1 NAME Rebecca /Birkinbine/
 1 SEX F
+1 DEAT
+2 DATE 16 JUN 1927
+2 PLAC Central State Hospital, Indianapolis, Wayne Township, Marion County, Indiana
+2 SOUR @S242@
+1 BURI
+2 DATE 18 JUN 1927
+2 PLAC I.O.O.F. Cemetery, Alexandria, Madison County, Indiana
+2 SOUR @S242@
 1 FAMC @F0023@
 1 FAMS @F0011@
 0 @P0024@ INDI
@@ -703,12 +711,23 @@
 1 FAMC @F0058@
 1 FAMS @F0023@
 0 @P0148@ INDI
-1 NAME Margaret /Birkenbine/
+1 NAME Margaret E. (Graves) /Birkenbine/
 1 SEX F
 1 BIRT
-2 DATE ABT 1856
-2 PLAC North Carolina
-2 SOUR @S124@
+2 DATE 26 FEB 1855
+2 PLAC Davie County, North Carolina (state on the 1935 certificate and three censuses; county on the 1913 marriage record, index)
+2 SOUR @S236@
+2 SOUR @S246@
+2 SOUR @S238@
+1 DEAT
+2 DATE 17 JUL 1935
+2 PLAC Alexandria, Monroe Township, Madison County, Indiana
+2 SOUR @S236@
+1 BURI
+2 DATE 19 JUL 1935
+2 PLAC Park View Cemetery, Alexandria, Madison County, Indiana
+2 SOUR @S236@
+1 FAMC @F0059@
 1 FAMS @F0023@
 0 @P0149@ INDI
 1 NAME James /Black/
@@ -733,7 +752,7 @@
 2 DATE /1776
 2 PLAC Humprechtshausen
 2 SOUR @S125@
-1 FAMC @F0059@
+1 FAMC @F0060@
 1 FAMS @F0057@
 0 @P0152@ INDI
 1 NAME Margaretha Brünner, née /Schäffer/
@@ -746,16 +765,16 @@
 0 @P0135@ INDI
 1 NAME Anna Brünner, née /Bäulein/
 1 SEX F
-1 FAMC @F0060@
+1 FAMC @F0061@
 1 FAMS @F0055@
 0 @P0153@ INDI
 1 NAME Sigismund /Bäumlein/
 1 SEX M
-1 FAMS @F0060@
+1 FAMS @F0061@
 0 @P0154@ INDI
 1 NAME Agatha Bäumlein, née /Schewing/
 1 SEX F
-1 FAMS @F0060@
+1 FAMS @F0061@
 0 @P0155@ INDI
 1 NAME Joannes Brünner, shepherd of /Humprechtshausen/
 1 SEX M
@@ -768,11 +787,11 @@
 0 @P0160@ INDI
 1 NAME Joannes Brünner, shepherd of /Humprechtshausen/
 1 SEX M
-1 FAMS @F0059@
+1 FAMS @F0060@
 0 @P0161@ INDI
 1 NAME Maria /Brünner/
 1 SEX F
-1 FAMS @F0059@
+1 FAMS @F0060@
 0 @P0163@ INDI
 1 NAME Mildred Bybee, née /Wright/
 1 SEX F
@@ -850,6 +869,23 @@
 2 PLAC Indiana
 2 SOUR @S232@
 1 FAMS @F0058@
+0 @P0190@ INDI
+1 NAME Jacob /Graves/
+1 SEX M
+1 BIRT
+2 DATE ABT 1828
+2 PLAC North Carolina
+2 SOUR @S238@
+1 FAMS @F0059@
+0 @P0191@ INDI
+1 NAME Perlina P. (Casey) /Graves/
+1 SEX F
+1 BIRT
+2 DATE BET 1833 AND 1834
+2 PLAC North Carolina
+2 SOUR @S238@
+2 SOUR @S239@
+1 FAMS @F0059@
 0 @P0126@ INDI
 1 NAME Ada Zoner /Hunter/
 1 BIRT
@@ -1154,10 +1190,14 @@
 1 WIFE @P0189@
 1 CHIL @P0147@
 0 @F0059@ FAM
+1 HUSB @P0190@
+1 WIFE @P0191@
+1 CHIL @P0148@
+0 @F0060@ FAM
 1 HUSB @P0160@
 1 WIFE @P0161@
 1 CHIL @P0151@
-0 @F0060@ FAM
+0 @F0061@ FAM
 1 HUSB @P0153@
 1 WIFE @P0154@
 1 CHIL @P0135@
@@ -2101,4 +2141,48 @@
 1 TITL CAPTURED 5 Sep 2026 (night shift, lane A; FamilySearch viewer at zoom - the viewer would not pan to the top margin, so the sheet was rotated 180 degrees on screen, captured, and rotated back) · 1850…
 1 OBJE
 2 FILE media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg
+0 @S236@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 2732x2464) · MARGARET E. WILLIAMS'S OWN DEATH CERTIFICATE - the chart's ahn 47, Margaret, widow of Nathaniel Birkinbine,…
+1 OBJE
+2 FILE media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg
+0 @S237@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 2551x2319) · EMMA (BIRKINBINE) MILLER'S DEATH CERTIFICATE - a daughter of Nathaniel and Margaret Birkinbine (Emma J., 6,…
+1 OBJE
+2 FILE media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg
+0 @S238@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 4716x6556) · 1860 U.S. CENSUS, Chinquepin District, Davie County, North Carolina, page 52, enumerated 25 June 1860 by W.…
+1 OBJE
+2 FILE media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg
+0 @S239@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 3616x4528) · 1870 U.S. CENSUS, Pipe Creek Township, Madison County, Indiana, page 42, enumerated 26 July 1870 by J. W.…
+1 OBJE
+2 FILE media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg
+0 @S240@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 3950x2648) · 1910 U.S. CENSUS, Monroe Township, Madison County, Indiana, Supervisor's District 8, Enumeration District…
+1 OBJE
+2 FILE media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg
+0 @S241@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 4060x2908) · 1920 U.S. CENSUS, Monroe Township, Madison County, Indiana, Enumeration District 122, Sheet 4 B, enumerated…
+1 OBJE
+2 FILE media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg
+0 @S242@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 2632x2580) · REBECCA ANN STEPHENS'S DEATH CERTIFICATE (the chart's ahn 23, Rebecca Birkinbine, wife of Harry Stephens -…
+1 OBJE
+2 FILE media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg
+0 @S243@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 4811x6310) · 1860 U.S. CENSUS, Lafayette Township (written 'Lafayett Township'), Madison County, Indiana, page 84…
+1 OBJE
+2 FILE media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg
+0 @S244@ SOUR
+1 TITL SEARCH EVIDENCE 5 Sep 2026 · FamilySearch film 004012339 (FHL 2108302: Madison County, Indiana, Marriage records, v. 4-6, 1891-1897 - the volume holding Harry Stephens x Rebecca Ann Birkinbine, 27…
+1 OBJE
+2 FILE media/336_negative_FamilySearch_film_004012339_Madison_marriages_v4-6_1891-1897_Image_Restricted.jpg
+0 @S245@ SOUR
+1 TITL SEARCH EVIDENCE 5 Sep 2026 · FamilySearch film 004012384 (FHL 2108434: Madison County, Indiana, Marriage records, v. 24-26, 1911-1914 - the volume holding Henry Simon Williams x Margaret Elizabeth…
+1 OBJE
+2 FILE media/337_negative_FamilySearch_film_004012384_Madison_marriages_v24-26_1911-1914_Image_Restricted.jpg
+0 @S246@ SOUR
+1 TITL INDEX ENTRY (image restricted online) · Madison County, Indiana, marriage record: Henry Simon Williams and Margaret Elizabeth Birkinbine, 18 December 1913, Anderson, Madison County. FamilySearch's…
+1 OBJE
+2 FILE familysearch:ark:/61903/1:1:XF7P-D1Y
 0 TRLR

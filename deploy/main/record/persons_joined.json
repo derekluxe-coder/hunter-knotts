@@ -2560,11 +2560,13 @@
   "mother_id": "P0148",
   "source_ids": [
    "media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg",
-   "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg"
+   "media/265_Mehling_May_Philomena_1974_Indiana_death_certificate.jpg",
+   "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg"
   ],
   "notes": [
    "Claimed mother of May. Distinctive Pennsylvania-German surname.",
-   "3 SEP 2026 LEAD: a Rebecca Ann STEPHEN, b. abt 1876, died 16 Jun 1927 in Indianapolis (Ancestry 60716 record 4934988; parents Unk/Unk; relative Harry) matches this Rebecca's year (the card already carries 1927) and husband's name. Identity NOT yet established — the certificate image (roll viewer-broken) would give age, residence and informant. Two of her children's death certificates (May's 1974, Harry N.'s 1983) now name her as mother."
+   "3 SEP 2026 LEAD: a Rebecca Ann STEPHEN, b. abt 1876, died 16 Jun 1927 in Indianapolis (Ancestry 60716 record 4934988; parents Unk/Unk; relative Harry) matches this Rebecca's year (the card already carries 1927) and husband's name. Identity NOT yet established — the certificate image (roll viewer-broken) would give age, residence and informant. Two of her children's death certificates (May's 1974, Harry N.'s 1983) now name her as mother.",
+   "5 SEP 2026 (afternoon session): HER OWN DEATH CERTIFICATE captured (image 334): Rebecca Ann Stephens, 51, born 1876, husband Harry Stephens, died 16 Jun 1927 at Central State Hospital, Indianapolis, after 10 years there; former residence Madison Co.; buried I.O.O.F. cemetery, Alexandria, 18 Jun 1927 by Heritage & Son (her father's and sister's undertakers). The paper names NO parents ('Unk' throughout, the hospital informant). Identity as the chart's Rebecca rests on name, birth year, husband, county and burial town; the paper's 'widow' (Harry lived to 1957) and its 'past 10 yrs' against the 1920 census that has Rebecca Ann in Harry's New Albany household (E0246) are conflict C053. The 46 x 47 -> 23 link still waits on her own 1896 marriage record, whose film is restricted online (N041)."
   ],
   "kin_raw": null,
   "page": {
@@ -2619,12 +2621,65 @@
     ],
     "read_by": "page image read at zoom, 31 Aug 2026",
     "person_id": "P0023"
+   },
+   {
+    "event_id": "E0281",
+    "type": "death",
+    "person_ahn": 23,
+    "person_name": "Rebecca Birkinbine (Rebecca Ann Stephens on the certificate)",
+    "date": "1927-06-16",
+    "date_precision": "day",
+    "place": "Central State Hospital, Indianapolis, Wayne Township, Marion County, Indiana",
+    "source_ids": [
+     "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Her own certificate, if she is the chart's Rebecca: Rebecca Ann Stephens, female, white, 51, born 1876, husband Harry Stephens, died June 16 1927 at Central State Hospital, Indianapolis, where she had been a patient 10 years; former residence Madison Co.; buried I.O.O.F. cemetery, Alexandria, 18 Jun 1927 by Heritage & Son of Alexandria. IDENTITY, for: the chart's Rebecca is Rebecca Ann Birkinbine, born 1876 (4 in 1880, image 227), married Harry Stephens in Madison County in Jan 1896 (E0082), and Alexandria is her parents' town - her father was buried there by W. A. Heritage in Jan 1913 (image 322) and her sister Emma by Heritage & Son in 1929 (image 329); the FamilySearch tree profile Derek has worked (KL5W-3ZB) carries this death date. IDENTITY, against: the paper calls her 'widow' while Harry Stephens (ahn 22) lived until 1957 (E0237), and its 'past 10 yrs' in the hospital sits against the 1920 census, which has 'Rebecca Ann', 42, as Harry's wife in his New Albany household in Jan 1920 (E0246). The informant is the hospital, not a relative (parents 'Unk'). Graded PROBABLE and carried in conflict C053 until the hospital's admission record or her stone settles who was where. The date of death itself is the physician's certification and is not in doubt for the woman who died.",
+    "quote": "FULL NAME Rebecca Ann Stephens · County of Marion · Township of Wayne · City of Indianapolis Central State Hosp · F · W · widow · NAME OF HUSBAND OR WIFE Harry Stephens · DATE OF BIRTH 1876 · AGE 51 years · Patient in State Hosp for past 10 yrs. · DATE OF DEATH June 16 1927 · Former or Usual Residence Madison Co.",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (2632x2580; handwritten entries on a typed form); the name block and the residence/burial block controlled-read blind (engine targets m334-stephens-name-block, m334-stephens-residence-burial; verdicts in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "FIRST DOCUMENT OF HER OWN ON THIS CARD, which read 'Member trees only'. The paper names NO parents: 'Unk' in every parent field. The 46 x 47 -> 23 link therefore still rests on the 1880 household and waits on her own 1896 marriage record (Madison Co. v. 6 p. 82), whose film is restricted online (N041, image 336). Her burial ground differs from her parents' (I.O.O.F. cemetery, not Park View).",
+    "person_id": "P0023"
+   },
+   {
+    "event_id": "E0282",
+    "type": "burial",
+    "person_ahn": 23,
+    "person_name": "Rebecca Birkinbine (Rebecca Ann Stephens on the certificate)",
+    "date": "1927-06-18",
+    "date_precision": "day",
+    "place": "I.O.O.F. Cemetery, Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'I.O.O.F. Alexandria', DATE OF BURIAL June 18 1927, undertaker Heritage & Son, Alexandria, embalmed Yes, license 2072. PROBABLE with the death event (E0281): the burial is certain for the woman on the paper; her identity as the chart's Rebecca is the open question (C053).",
+    "quote": "PLACE OF BURIAL OR REMOVAL I.O.O.F. Alexandria · DATE OF BURIAL June 18 1927 · UNDERTAKER Heritage & Son · ADDRESS Alexandria · EMBALMER'S LICENSE No. 2072",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (2632x2580; handwritten entries on a typed form); the name block and the residence/burial block controlled-read blind (engine targets m334-stephens-name-block, m334-stephens-residence-burial; verdicts in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0023"
    }
   ],
   "birth": null,
-  "death": null,
+  "death": {
+   "date": "1927-06-16",
+   "precision": "day",
+   "place": "Central State Hospital, Indianapolis, Wayne Township, Marion County, Indiana",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg"
+   ],
+   "event_id": "E0281"
+  },
   "marriage": null,
-  "burial": null,
+  "burial": {
+   "date": "1927-06-18",
+   "precision": "day",
+   "place": "I.O.O.F. Cemetery, Alexandria, Madison County, Indiana",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg"
+   ],
+   "event_id": "E0282"
+  },
   "sourced": true
  },
  {
@@ -9333,11 +9388,15 @@
    "media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg",
    "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
    "media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg",
-   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg"
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+   "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+   "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg",
+   "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
   ],
   "notes": [
    "Named as Rebecca's father in the 1880 census of Pipe Creek Township, Madison County, Indiana. Aged 31 in 1880.",
-   "5 SEP 2026: his own 1912 death certificate imaged at full resolution (image 322): born 22 Jun 1848, died 31 Dec 1912 Boone Twp., Madison Co.; NAME OF FATHER David Birkinbine, MAIDEN NAME OF MOTHER Sarah Carr; informant Margret Birkinbine. The 1850 census of Jefferson Twp., Henry Co. (image 323, image 324) enumerates him aged 2 with David 26 and Sarah Ann 23. Slots 92 and 93 filled (E0257). Spelling: the chart's Birkenbine is the 1880 census; the certificate and the 1850 sheet have Birkinbine."
+   "5 SEP 2026: his own 1912 death certificate imaged at full resolution (image 322): born 22 Jun 1848, died 31 Dec 1912 Boone Twp., Madison Co.; NAME OF FATHER David Birkinbine, MAIDEN NAME OF MOTHER Sarah Carr; informant Margret Birkinbine. The 1850 census of Jefferson Twp., Henry Co. (image 323, image 324) enumerates him aged 2 with David 26 and Sarah Ann 23. Slots 92 and 93 filled (E0257). Spelling: the chart's Birkenbine is the 1880 census; the certificate and the 1850 sheet have Birkinbine.",
+   "5 SEP 2026 (afternoon session): the 1910 census page (image 332) and the 1860 census of Lafayette Twp. (image 335, 'Nath'n', 12, in David's household) captured at full resolution; his daughter Emma's 1929 certificate (image 329) names him 'NATHINAL BERKINBINE', born Indiana. His wife is Margaret E. Graves (ahn 47), married about 1875 (35 years in 1910)."
   ],
   "kin_raw": null,
   "id": "P0147",
@@ -9379,6 +9438,25 @@
     "person_id": "P0147"
    },
    {
+    "event_id": "E0278",
+    "type": "household",
+    "person_ahn": 46,
+    "person_name": "Nathaniel Birkenbine (Birkinbine on the 1910 sheet; Nath'n B[u]rkenb[u]n[e] in 1860)",
+    "date": "1860-06-26",
+    "date_precision": "day",
+    "place": "Lafayette Township (written 'Lafayett'), Madison County, Indiana (page 84, dwelling 603, family 603; P.O. Anderson)",
+    "source_ids": [
+     "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1860 census, Lafayette Township, Madison County, Indiana, enumerated 26 Jun 1860, line 10: Nath'n [ditto = B[u]rkenb[u]n[e]], 12, male, born [ditto = Indiana], attended school, in the household of David 35 (born Ohio) and Sarah 32 (born Indiana) with Delila 8, John 4 and Francis 11/12. Identity: the Nathaniel, 2, of David Birkinbine's 1850 Henry County household (image 324), ten years on; the family's move to Madison County is where he lives from 1880 to 1912 (images 227, 332, 322). FamilySearch indexed the line 'Nathn Burkenbun' (ark:/61903/1:1:M4N6-J7G).",
+    "quote": "603 603 David B[u]rkenb[u]n[e] 35 M Farmer 150 Ohio / Sarah Do 32 F Ia / Nath'n Do 12 M [ditto] / Delila Do 8 F / John[y?] Do 4 M / Franc[i/e]s Do 11/12 M Ia",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4811x6310); lines 8-13 controlled-read blind (engine target m335-birkinbine-hh603-lines8-13; verdict in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": " Quote corrected after the verifier pass (John[y?], Franc[i/e]s); re-verified on the image.",
+    "person_id": "P0147"
+   },
+   {
     "event_id": "E0115",
     "type": "occupation",
     "person_ahn": 46,
@@ -9398,6 +9476,25 @@
     "person_id": "P0147"
    },
    {
+    "event_id": "E0277",
+    "type": "household",
+    "person_ahn": 46,
+    "person_name": "Nathaniel Birkenbine (Birkinbine on the 1910 sheet; Nath'n B[u]rkenb[u]n[e] in 1860)",
+    "date": "1910-04-28",
+    "date_precision": "day",
+    "place": "Monroe Township, Madison County, Indiana (ED 108, sheet 11B, dwelling 238, family 241; Alexandria and Muncie Pike)",
+    "source_ids": [
+     "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1910 census, Monroe Township, Madison County, Indiana, 28 Apr 1910, line 92: Birkinbine Nathaniel, head, male, white, 62, married once, 35 years, born Indiana, parents born United States, speaks English, farmer on a home farm, own account, reads and writes; the ownership columns carry one letter that does not resolve, a blank free-or-mortgaged column, F[arm] and the farm-schedule number 97; wife Margaret 55. Age 62 in Apr 1910 fits 22 Jun 1848 (E0256) - 61 by the census day, 62 by the enumeration date reckoned loosely; recorded as written. Identity: the man of the 1880 Pipe Creek household (image 227) and the 1912 certificate (image 322), same wife, same county, rare surname.",
+    "quote": "238 241 Birkinbine Nathaniel head M W 62 M1 35 Indiana United States United States English farmer home farm Oa no 0 yes yes",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (3950x2648); lines 92-93 controlled-read blind (engine target m332-birkinbine-lines92-93; verdicts in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "This closes the index-only citation in E0255's basis (FamilySearch MKPV-46G): the page is image 332.",
+    "person_id": "P0147"
+   },
+   {
     "event_id": "E0255",
     "type": "death",
     "person_ahn": 46,
@@ -9413,7 +9510,7 @@
     "basis": "His own certificate: died Dec. 31 1912 at 2 P.M., Madison County, Township field '[scrawled word beginning B, overwritten] Boone'; the attending physician certifies the date and the age at death (64 y 6 m 9 d) is exactly 22 Jun 1848 to 31 Dec 1912, so the date is secure. Identity of the deceased as the chart's ahn 46: the 1880 census page (image 227, Pipe Creek Twp., Madison Co.) has Nathaniel Birkinbine 31, farmer, born Indiana, wife Margaret 24 born North Carolina, daughter Rebecca A. 4; FamilySearch's 1910 census index (ark:/61903/1:1:MKPV-46G, index only, page not yet captured) has Nathaniel Birkinbine 62, born Indiana, head, Monroe Twp., Madison Co., wife Margaret 55 born North Carolina; this certificate has Nathaniel Birkinbine, 64, born 1848 Indiana, married, Boone Twp., Madison Co., informant Margret Birkinbine; FamilySearch's Indiana Death Index 1882-1920 (ark:/61903/1:1:VZ77-VW7) and Find a Grave index (ark:/61903/1:1:QL7R-29DR, Park View Cemetery, Alexandria) carry the same death 31 Dec 1912. One man, one wife, one county across 1880-1912; the surname is rare.",
     "quote": "FULL NAME Nathaniel Birkinbine · County of Madison · Township of Boone · DATE OF DEATH Dec. 31 1912 · death occurred, on the date stated above, at 2 P. M. · CAUSE OF DEATH Neuritis · Contributory Myocarditis",
     "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below. The verifier confirmed the date, the hour, the cause lines and the age arithmetic.",
-    "note": "FIRST DOCUMENT OF HIS OWN ON THIS CARD (the card carried only the 1880 household). The chart spells him Birkenbine (1880 census); this certificate and the 1850 sheet spell Birkinbine.",
+    "note": "FIRST DOCUMENT OF HIS OWN ON THIS CARD (the card carried only the 1880 household). The chart spells him Birkenbine (1880 census); this certificate and the 1850 sheet spell Birkinbine. | 5 SEP 2026 (afternoon): the 1910 census page cited index-only in the basis (FamilySearch MKPV-46G) is now captured at full resolution as image 332 and recorded on E0277.",
     "person_id": "P0147"
    },
    {
@@ -9529,24 +9626,52 @@
   "ahn": [
    47
   ],
-  "name": "Margaret Birkenbine",
+  "name": "Margaret E. (Graves) Birkenbine",
   "living": false,
-  "life_string": "b. ~1856 North Carolina",
+  "life_string": "26 Feb 1855 Davie Co., N.C. - 17 Jul 1935 Alexandria, Madison Co., Ind.",
   "life_parsed": null,
-  "father_id": null,
-  "mother_id": null,
+  "father_id": "P0190",
+  "mother_id": "P0191",
   "source_ids": [
    "familysearch:ark:/61903/1:1:MH9K-1Z8",
+   "familysearch:ark:/61903/1:1:XF7P-D1Y",
    "media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg",
-   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+   "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+   "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+   "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+   "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg",
+   "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg",
+   "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg"
   ],
   "notes": [
    "Named as Rebecca's mother in the 1880 census of Pipe Creek Township. Aged 24 in 1880 and born in NORTH CAROLINA — a state new to this record.",
-   "5 SEP 2026: 'Margret Birkinbine' of Alexandria is the informant on Nathaniel's 1912 death certificate (image 322); the paper does not state her relationship. FamilySearch's 1910 census index (ark:/61903/1:1:MKPV-46G, page not yet captured) has her as his wife, 55, born North Carolina, Monroe Twp."
+   "5 SEP 2026: 'Margret Birkinbine' of Alexandria is the informant on Nathaniel's 1912 death certificate (image 322); the paper does not state her relationship. FamilySearch's 1910 census index (ark:/61903/1:1:MKPV-46G, page not yet captured) has her as his wife, 55, born North Carolina, Monroe Twp.",
+   "5 SEP 2026 (afternoon session): IDENTIFIED ON HER OWN RECORDS. Carried since 1880 as 'Margaret Birkenbine', wife of Nathaniel; she is Margaret E. GRAVES, born 26 Feb 1855 Davie Co., N.C. (1913 marriage index; 1935 certificate 'Feb. 26--1855', N.C.), daughter of JACOB GRAVES (1935 certificate, image 328; 1913 marriage index) and PERLINA P. CASEY (1913 marriage index; the 1860 household, image 330). Widowed 1912, she married Henry Simon 'Suman' Williams at Anderson on 18 Dec 1913 (index XF7P-D1Y; 1920 census as his wife, image 333) and died as Margaret E. Williams at Alexandria on 17 Jul 1935, buried Park View (image 328). Her daughter Emma (Birkinbine) Miller's 1929 certificate (image 329) names the mother 'Margaret Graves', born N. Carolina. The chart name becomes Margaret E. (Graves) Birkenbine (maiden name in parentheses, as Felinda (Johnson) Stephens is carried; the married surname keeps the chart's 1880 spelling, as Nathaniel's card does); 'Elizabeth' rests on the marriage index and Find a Grave only and is not carried in the name. Slots 94 and 95 filled (E0269).",
+   "5 SEP 2026, VERIFIER PASS: a fresh reader blind to the drafting confirmed on her 1935 certificate the father 'Jacob Graves' and the mother's field as a ditto under 'Unknown'; the husband's given name has its first letter struck over the printed word WIFE and is carried as '[S]uman'; the embalmer's licence reads 2885."
   ],
   "kin_raw": null,
   "id": "P0148",
   "events": [
+   {
+    "event_id": "E0268",
+    "type": "birth",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1855-02-26",
+    "date_precision": "day",
+    "place": "Davie County, North Carolina (state on the 1935 certificate and three censuses; county on the 1913 marriage record, index)",
+    "source_ids": [
+     "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+     "familysearch:ark:/61903/1:1:XF7P-D1Y",
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "DATE OF BIRTH 'Feb. 26--1855' and BIRTHPLACE 'N.C.' on her own 1935 death certificate (informant her husband; secondary information: PROBABLE); the same date, 26 Feb 1855, and 'Davy Co, North Carolina' on her own 1913 marriage record (index XF7P-D1Y, her own statement at 58); 'Margaret E', 5, born N.C. [ditto], in Jacob Graves's household in Davie County on 25 Jun 1860 (image 330), which fits a birth in Feb 1855 exactly; 14 in Jul 1870 (image 331), 24 in 1880 (image 227), 55 in Apr 1910 (image 332), 65 in Jan 1920 (image 333) - all consistent. Arithmetic: 26 Feb 1855 to 17 Jul 1935 is 80 y 4 m 21 d; the certificate states 80 y 4 m 22 d, one day apart.",
+    "quote": "DATE OF BIRTH Feb. 26--1855 · AGE 80 years 4 months 22 days · BIRTHPLACE (State or country) N.C.",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (typewritten form; the typed entries are legible letter by letter, the handwritten physician's block is read as marked). Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0148"
+   },
    {
     "event_id": "E0116",
     "type": "birth",
@@ -9565,21 +9690,229 @@
     "note": "NORTH CAROLINA, AND BOTH HER PARENTS TOO. The census records the birthplace of each parent separately and gives N.C. for both. That is the only pointer this record holds to where her family came from, and it is the deepest thing known about her.",
     "read_by": "census page image, read at zoom 31 Aug 2026",
     "person_id": "P0148"
+   },
+   {
+    "event_id": "E0272",
+    "type": "household",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1860-06-25",
+    "date_precision": "day",
+    "place": "Chinquepin District, Davie County, North Carolina (dwelling 391, family 391)",
+    "source_ids": [
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household.",
+    "basis": "1860 census, Chinquepin District, Davie County, N.C., enumerated 25 Jun 1860, dwelling 391, family 391, line 27: Margaret E, 5, female, born N.C. [ditto], in the household of Jacob Graves 32 with Perlina P 26, George W 9, Sarah M 7, Martha J. S. 2 and an infant of 2 months. Identity: the Margaret E. Graves born 26 Feb 1855 in Davie Co. to Jacob Graves and Perlina P. Casey per her own 1913 marriage record (E0269).",
+    "quote": "391 391 Jacob Graves 32 M Farmer 300 [N.C.] / Perlina P 26 F / George W 9 M / Sarah M 7 F / Margaret E 5 F / Martha J. S. 2 F / Baby 2/12 F",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0273",
+    "type": "household",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1870-07-26",
+    "date_precision": "day",
+    "place": "Pipe Creek Township, Madison County, Indiana (dwelling 299, family 294; P.O. Frankton)",
+    "source_ids": [
+     "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1870 census, Pipe Creek Township, Madison County, Indiana, enumerated 26 Jul 1870, dwelling 299, family 294, line 23: Margaret [Graves], 14, female, white, at home, born North Carolina, attended school, cannot write; in the household of Graves [P/E/C]..lina, 37, keeping house, born North Carolina, with Martha 13 and Emma 10. Identity: the same mother and two of the same children as the 1860 Davie County household (Perlina P; Margaret E 5; Martha 2), ten years on and moved to Indiana; the township is where Margaret is Nathaniel Birkinbine's wife in 1880 (image 227).",
+    "quote": "299 294 Graves [P/E/C]..lina 37 F W Keeping house 300 North Carolina / Margaret 14 F W At home North Carolina / Martha 13 F W At home North Carolina / Emma 10 F W At home North Carolina",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (3616x4528); lines 22-25 controlled-read blind (engine target m331-graves-hh299-lines22-25): claude-sonnet passed both controls and read 'Graves Emeline[e/o uncertain at pos 3] | 37 | F | W | Keeping house | 200 | North Carolina // Margaret | 14 | F | W | At home | North Carolina // M[i/a]rtha | 13 // Emma | 10'; claude-opus VOID on a control (unvoted: the mother's given name unresolvable, initial C/E, terminal a; Margaret 14, Martha 13, Emma 10, North Carolina). The mother's given name is therefore read three ways (orchestrator P[u]lina; sonnet Emeline; index Culina) and the personal-estate figure two ways (300 / 200); the daughters' names, ages and birthplaces agree across all readers. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": " Quote corrected after the verifier pass (the personal-estate figure resolves to 300); re-verified on the image.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0274",
+    "type": "household",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1910-04-28",
+    "date_precision": "day",
+    "place": "Monroe Township, Madison County, Indiana (ED 108, sheet 11B, dwelling 238, family 241; Alexandria and Muncie Pike)",
+    "source_ids": [
+     "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1910 census, Monroe Township, Madison County, Indiana, enumerated 28 Apr 1910, line 93: Margaret, wife, F W 55, married once, 35 years, 3 children born, 2 living, born North Carolina, parents born North Carolina; line 92: Birkinbine Nathaniel, head, 62, farmer. The page FamilySearch's index MKPV-46G pointed at (cited index-only on E0255), now captured. 35 years married in 1910 puts the Birkinbine marriage about 1875; three children born, two living in 1910 (Emma and Rebecca alive; the third daughter of 1880, Nellie A., is the one to account for).",
+    "quote": "238 241 Birkinbine Nathaniel head M W 62 M1 35 Indiana United States United States English farmer home farm Oa / Margaret wife F W 55 M1 35 3 2 North Carolina North Carolina North Carolina English none",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (3950x2648); lines 92-93 controlled-read blind (engine target m332-birkinbine-lines92-93; verdicts in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0270",
+    "type": "marriage",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1913-12-18",
+    "date_precision": "day",
+    "place": "Anderson, Madison County, Indiana",
+    "source_ids": [
+     "familysearch:ark:/61903/1:1:XF7P-D1Y",
+     "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg",
+     "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "spouse": "Henry Simon 'Suman' Williams",
+    "spouse_name": "Henry Simon Williams",
+    "basis": "Her second marriage, a year after Nathaniel Birkinbine's death: Madison County marriage record v. 24-26 ref. 385 (FamilySearch index XF7P-D1Y): Margaret Elizabeth Birkinbine, widowed, 58, to Henry Simon Williams, 18 Dec 1913, Anderson. Two images corroborate the marriage: the 1920 census (image 333) has Margaret E., 65, born N. Carolina, wife of Suman Williams, 52, Monroe Twp.; her 1935 certificate (image 328) has husband '[S]uman Williams' (first letter struck over the printed WIFE) and informant 'Henry S. Williams', Alexandria. The Newspapers.com marriage index (via Ancestry) has 'Margaret Burkenbine', Alexandria, m. 18 Dec 1913 Anderson - a notice not yet captured. The record's image is restricted online (image 337).",
+    "quote": "1913 marriage record (index): Margaret Elizabeth Birkinbmi, Widowed, Marriage Date 18 Dec 1913, Marriage Place Anderson, Madison, Indiana, Marriage Age 58, Spouse Henry Simon Williams  ||  1920 census: Williams [S/L]uman head M W 52 M ... / Margaret E. wife F W 65 M ... N. Carolina  ||  1935 certificate: NAME OF HUSBAND OR WIFE [S]uman Williams · INFORMANT Henry S. Williams Alexandria",
+    "read_by": "Index transcription (FamilySearch XF7P-D1Y; Ancestry 60281:297392), NO MAGNIFICATION POSSIBLE - film restricted online. Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4060x2908); lines 71-72 controlled-read blind (engine target m333-williams-lines71-72; verdicts in the source's verified_against_image). Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (typewritten form; the typed entries are legible letter by letter, the handwritten physician's block is read as marked). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "Her first marriage, to Nathaniel Birkinbine (ahn 46), c. 1875 (35 years married in April 1910, image 332), has no record found yet: Madison County marriage records 1865-1877 are the route (FamilySearch catalog 'Marriage supplement, Madison County, Indiana, 1865-1877'). Quote corrected after the verifier pass (the husband's given name hedged: [S]uman on the certificate, [S/L]uman on the 1920 sheet); re-verified on both images.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0275",
+    "type": "household",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1920-01-16",
+    "date_precision": "day",
+    "place": "Monroe Township, Madison County, Indiana (ED 122, sheet 4B, dwelling 95, family 95)",
+    "source_ids": [
+     "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1920 census, Monroe Township, Madison County, Indiana, enumerated 16 Jan 1920, line 72: Margaret E., wife, F W 65, married, reads and writes, born N. Carolina, parents born N. Carolina; line 71: Williams Suman, head, owns free, M W 52, born Indiana (father N. Carolina, mother Indiana), beaterman in a paper mill. Identity: Mrs. Henry Simon Williams per the 1913 marriage record (E0270); the husband's given name is read [S/L]uman here (a script capital and a run of minims) and [S]uman on her 1935 certificate; 'Suman' is the consistent rendering.",
+    "quote": "X 95 95 Williams [S/L]uman head O F M W 52 M yes yes Indiana N. Carolina Indiana yes Beaterman Paper Mill W [right margin: 510] / Margaret E. wife F W 65 M yes yes N. Carolina N. Carolina N. Carolina yes none",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4060x2908); lines 71-72 controlled-read blind (engine target m333-williams-lines71-72; verdicts in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": " Quote corrected after the verifier pass ('510' is a margin note; the given name hedged); re-verified on the image.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0271",
+    "type": "attribute",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1929-07-09",
+    "date_precision": "day",
+    "place": "North Carolina (birthplace as stated on her daughter's certificate)",
+    "source_ids": [
+     "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+     "familysearch:ark:/61903/1:1:XF7P-D1Y",
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "basis": "MAIDEN NAME OF MOTHER 'MARGARET GRAVES', BIRTHPLACE OF MOTHER 'N.CAROLINA' on her daughter Emma (Birkinbine) Miller's 1929 certificate (image 329, typed; informant William E. Miller) - an informant's statement about a parent, which alone would be PROBABLE; it agrees with her own 1913 marriage record (index: Margaret Elizabeth Graves, father Jacob Graves) and with the Graves household she is enumerated in as a child (image 330). Three records, one maiden name: CONFIRMED. Emma's identity as her daughter: 'Emma J.', 6, daughter, in Nathaniel and Margaret's 1880 household (image 227); Emma Miller's certificate gives father 'NATHINAL BERKINBINE' and birth 27 Apr 1874 Indiana.",
+    "quote": "NAME OF FATHER NATHINAL BERKINBINE · BIRTHPLACE OF FATHER INDIANA · MAIDEN NAME OF MOTHER MARGARET GRAVES · BIRTHPLACE OF MOTHER N.CAROLINA",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (typewritten form; the typed entries are legible letter by letter, the handwritten physician's block is read as marked). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0267",
+    "type": "death",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1935-07-17",
+    "date_precision": "day",
+    "place": "Alexandria, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+     "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "A state death certificate is the primary record of the death.",
+    "basis": "Her own certificate: FULL NAME Margaret E. Williams, died July 17th, 1935, Alexandria, Monroe Township, Madison County; the physician certifies the date (attended Jan. 1935 to July 17 1935). IDENTITY of Margaret E. Williams (d. 1935) as the chart's ahn 47, Nathaniel Birkinbine's wife Margaret: (1) the 1880 census (image 227) has Nathaniel Birkinbine with wife Margaret, 24, born North Carolina, and daughters Emma J. 6, Rebecca A. 4, Nellie A. 1; (2) the 1910 census (image 332) has Nathaniel, 62, head, with wife Margaret, 55, born North Carolina, married 35 years, 3 children born, 2 living, Monroe Twp., Madison Co.; (3) Nathaniel's 1912 certificate (image 322) has informant Margret Birkinbine of Alexandria; (4) the Madison County marriage record of 18 Dec 1913 (FamilySearch index XF7P-D1Y of Madison Co. marriage record v. 24-26 p./ref. 385; film restricted, image 337) has Margaret Elizabeth Birkinbine, WIDOWED, born 26 Feb 1855 Davie Co., N.C., parents Jacob Graves and Perlina P. Casey, marrying Henry Simon Williams at Anderson; (5) the 1920 census (image 333) has Suman Williams, 52, head, with wife Margaret E., 65, born North Carolina, Monroe Twp.; (6) her daughter Emma (Birkinbine) Miller's 1929 certificate (image 329) names the mother 'Margaret Graves', born N. Carolina; (7) the 1935 certificate itself: Margaret E. Williams, born Feb. 26 1855 N.C., husband Suman Williams, informant Henry S. Williams, Alexandria, father Jacob Graves, buried Park View, Alexandria - the cemetery of Nathaniel's 1913 burial (image 322) and Emma's 1929 burial (image 329). One woman: the same birth date on the 1913 and 1935 records, the same husband on the 1913, 1920 and 1935 records, the same maiden name on the 1913 and 1929 records, and the same town throughout.",
+    "quote": "FULL NAME Margaret E. Williams · County Madison · Township of Monroe · Town Alexandria · DATE OF DEATH July 17th, 1935 · death occurred, on the date stated above, at 3[:??] P.M. · Chr Endocarditis · Apoplexy",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (typewritten form; the typed entries are legible letter by letter, the handwritten physician's block is read as marked). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "FIRST DOCUMENT OF HER OWN ON THIS CARD, which carried only the 1880 household line. She died as Mrs. Williams: the certificate's husband is Suman Williams and its informant Henry S. Williams. Quote corrected after the verifier pass (the minutes of the hour do not resolve); re-verified on the image.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0269",
+    "type": "parentage",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1935-07-17",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+     "familysearch:ark:/61903/1:1:XF7P-D1Y",
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "parents": [
+     "Jacob Graves",
+     "Perlina P. Casey"
+    ],
+    "basis": "HER OWN RECORDS NAME HER PARENTS. (1) Her own 1935 death certificate (image 328), typed: FATHER 'Jacob Graves', birthplace 'Unknown'; MOTHER a ditto mark under 'Unknown' - the father named, the mother not. (2) Her own 1913 marriage record, Madison County marriage record v. 24-26 ref. 385, through FamilySearch's index XF7P-D1Y: Margaret Elizabeth Birkinbine, widowed, b. 26 Feb 1855 Davie Co., N.C., FATHER Jacob Graves, MOTHER Perlina P Casey. The record's own image is restricted online (FamilySearch Center only, image 337) and is carried as image-pending debt; the index is FamilySearch's transcription of the county record, and Ancestry's copy of it (60281 record 297392) reads the same. (3) An independent record agrees with both: the 1860 census of Chinquepin District, Davie County, N.C. (image 330) enumerates household 391 as Jacob Graves 32, farmer; Perlina P 26; George W 9; Sarah M 7; MARGARET E 5; Martha J. S. 2; Baby 2/12 - a Jacob + Perlina household with a Margaret E born about 1855 in North Carolina, which is this woman's stated birth date and state; and in 1870 the same mother (Graves, 37, given name read three ways, with the daughters Margaret 14, Martha 13, Emma 10 of the 1860 sheet's Margaret E 5, Martha J. S. 2 and infant) heads a Pipe Creek Twp., Madison Co., household (image 331), the township where Margaret is Nathaniel Birkinbine's wife in 1880 (image 227). CONFIDENCE_POLICY: a death certificate naming the deceased's parent and a marriage entry naming the bride's parents confirm the link; the father stands on both of her own records plus the household; the mother stands on the marriage record (index) plus the two households. The mother's MAIDEN NAME Casey rests on the marriage index alone and is graded PROBABLE as an attribute (E0287); her given name Perlina P. is on three records. IDENTITY of Margaret E. Williams (d. 1935) as the chart's ahn 47, Nathaniel Birkinbine's wife Margaret: (1) the 1880 census (image 227) has Nathaniel Birkinbine with wife Margaret, 24, born North Carolina, and daughters Emma J. 6, Rebecca A. 4, Nellie A. 1; (2) the 1910 census (image 332) has Nathaniel, 62, head, with wife Margaret, 55, born North Carolina, married 35 years, 3 children born, 2 living, Monroe Twp., Madison Co.; (3) Nathaniel's 1912 certificate (image 322) has informant Margret Birkinbine of Alexandria; (4) the Madison County marriage record of 18 Dec 1913 (FamilySearch index XF7P-D1Y of Madison Co. marriage record v. 24-26 p./ref. 385; film restricted, image 337) has Margaret Elizabeth Birkinbine, WIDOWED, born 26 Feb 1855 Davie Co., N.C., parents Jacob Graves and Perlina P. Casey, marrying Henry Simon Williams at Anderson; (5) the 1920 census (image 333) has Suman Williams, 52, head, with wife Margaret E., 65, born North Carolina, Monroe Twp.; (6) her daughter Emma (Birkinbine) Miller's 1929 certificate (image 329) names the mother 'Margaret Graves', born N. Carolina; (7) the 1935 certificate itself: Margaret E. Williams, born Feb. 26 1855 N.C., husband Suman Williams, informant Henry S. Williams, Alexandria, father Jacob Graves, buried Park View, Alexandria - the cemetery of Nathaniel's 1913 burial (image 322) and Emma's 1929 burial (image 329). One woman: the same birth date on the 1913 and 1935 records, the same husband on the 1913, 1920 and 1935 records, the same maiden name on the 1913 and 1929 records, and the same town throughout.",
+    "quote": "FULL NAME Margaret E. Williams · FATHER NAME Jacob Graves · FATHER BIRTHPLACE Unknown · MOTHER MAIDEN NAME \" [ditto = Unknown]  ||  1913 marriage record (index): Margaret Elizabeth Birkinbmi, Widowed, 26 Feb 1855, Davy Co, North Carolina, Father Jacob Graves, Mother Perlina P Casey, Spouse Henry Simon Williams  ||  1860 census, Chinquepin Dist., Davie Co., N.C.: 391 391 Jacob Graves 32 M Farmer 300 [N.C.] / Perlina P 26 F / George W 9 M / Sarah M 7 F / Margaret E 5 F / Martha J. S. 2 F / Baby 2/12 F",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (typewritten form; the typed entries are legible letter by letter, the handwritten physician's block is read as marked). Marriage record: index transcription (FamilySearch XF7P-D1Y; Ancestry 60281:297392), NO MAGNIFICATION POSSIBLE - the film is restricted online. Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "THE 94 x 95 -> 47 LINK: two new persons on the chart, ahn 94 Jacob Graves and ahn 95 Perlina P. (Casey) Graves. Departure stated (CONFIDENCE_POLICY, standing obligations): the mother's name enters through the INDEX of her daughter's own marriage record because the record's film is restricted online; the record's image is logged as debt (source image_pending; N042) and its capture at a FamilySearch affiliate library is the named next step. The 1860 and 1870 households corroborate the mother's given name; the 1935 certificate leaves her 'Unknown'.",
+    "person_id": "P0148"
+   },
+   {
+    "event_id": "E0276",
+    "type": "burial",
+    "person_ahn": 47,
+    "person_name": "Margaret E. Graves (chart: Margaret Birkenbine until 5 Sep 2026; Margaret E. Williams on the certificate)",
+    "date": "1935-07-19",
+    "date_precision": "day",
+    "place": "Park View Cemetery, Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "Her own certificate's burial block, completed by the undertaker.",
+    "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'Park View, Alex.', Date 'July 19 1935'; undertaker R[o/y]ger C. [C/G]ipe, Alex.; embalmed Yes, license 2885. The same cemetery as Nathaniel Birkinbine's burial in Jan 1913 (image 322, 'Parkview') and Emma Miller's in Jul 1929 (image 329, 'PARK VIEW, CITY'). Ancestry's Find a Grave index (60525 record 39287859, memorial 73027188: Margaret Elizabeth Williams, maiden name Graves, 1855-1935, Park View Cemetery, Alexandria, spouses Henry Suman Williams and Nathaniel Birkinbine, children Rebecca Ann Stephens, Nellie A. Loosmore, Emma L. Miller) agrees; the stone itself is not yet captured.",
+    "quote": "PLACE OF BURIAL OR REMOVAL Park View, Alex. Date July 19 1935 · UNDERTAKER R[o/y]ger C. [C/G]ipe ADDRESS Alex. · WAS THE BODY EMBALMED? Yes · EMBALMER'S LICENSE No. 2885",
+    "read_by": "Orchestrator read at 1.4x-3x from the full-resolution Ancestry tile capture (typewritten form; the typed entries are legible letter by letter, the handwritten physician's block is read as marked). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": " Quote corrected after the verifier pass (licence 2885, the undertaker's initial C/G); re-verified on the image.",
+    "person_id": "P0148"
    }
   ],
   "birth": {
-   "date": "1856",
-   "precision": "year",
-   "place": "North Carolina",
+   "date": "1855-02-26",
+   "precision": "day",
+   "place": "Davie County, North Carolina (state on the 1935 certificate and three censuses; county on the 1913 marriage record, index)",
    "confidence": "PROBABLE",
    "sources": [
-    "media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg"
+    "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+    "familysearch:ark:/61903/1:1:XF7P-D1Y",
+    "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
    ],
-   "event_id": "E0116"
+   "event_id": "E0268"
   },
-  "death": null,
-  "marriage": null,
-  "burial": null,
+  "death": {
+   "date": "1935-07-17",
+   "precision": "day",
+   "place": "Alexandria, Monroe Township, Madison County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg"
+   ],
+   "event_id": "E0267"
+  },
+  "marriage": {
+   "date": "1913-12-18",
+   "precision": "day",
+   "place": "Anderson, Madison County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "familysearch:ark:/61903/1:1:XF7P-D1Y",
+    "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg",
+    "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg"
+   ],
+   "event_id": "E0270"
+  },
+  "burial": {
+   "date": "1935-07-19",
+   "precision": "day",
+   "place": "Park View Cemetery, Alexandria, Madison County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg"
+   ],
+   "event_id": "E0276"
+  },
   "sourced": true
  },
  {
@@ -10937,10 +11270,12 @@
    "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
    "media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg",
    "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
-   "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg"
+   "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg",
+   "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
   ],
   "notes": [
-   "ADDED 5 Sep 2026 (night shift, lane A): NAME OF FATHER on his son Nathaniel's 1912 Indiana death certificate (image 322), and head of household 42, Jefferson Twp., Henry Co., Ind., 2 Oct 1850, aged 26, farmer, born Ohio, with Sarah Ann 23 and Nathaniel 2 (image 324). Birthplace conflict C052: Ohio (1850 sheet) against 'Heny Co Ind' (1912 informant). Routes: the 1860 census of Lafayette Twp., Madison Co. (FamilySearch index 'Nathn Burkenbun', ark:/61903/1:1:M4N6-J7G, puts the family there); his own death record; his marriage to Sarah Ann Carr, Henry Co., c. 1845-48."
+   "ADDED 5 Sep 2026 (night shift, lane A): NAME OF FATHER on his son Nathaniel's 1912 Indiana death certificate (image 322), and head of household 42, Jefferson Twp., Henry Co., Ind., 2 Oct 1850, aged 26, farmer, born Ohio, with Sarah Ann 23 and Nathaniel 2 (image 324). Birthplace conflict C052: Ohio (1850 sheet) against 'Heny Co Ind' (1912 informant). Routes: the 1860 census of Lafayette Twp., Madison Co. (FamilySearch index 'Nathn Burkenbun', ark:/61903/1:1:M4N6-J7G, puts the family there); his own death record; his marriage to Sarah Ann Carr, Henry Co., c. 1845-48.",
+   "5 SEP 2026 (afternoon session): the 1860 census of Lafayette Twp., Madison Co. (image 335) captured: David B[u]rkenb[u]n[e] 35, farmer, born OHIO, with Sarah 32 (Ind.), Nath'n 12, Delila 8, John 4, Francis 11/12. Two enumerations of his own household (1850, 1860) say Ohio; conflict C052 SETTLED for Ohio."
   ],
   "kin_raw": null,
   "id": "P0188",
@@ -10981,6 +11316,25 @@
     "quote": "42 42 David Birkinbine 26 m w Farmer [blank] Ohio",
     "read_by": "Orchestrator read at 2x from the FamilySearch viewer capture of the sheet (image 324, lines 1-25); household 42 controlled-read blind by two readers each (engine targets m324-hh42-line5 and m324-hh42-lines5-7, controls Farmer/Catharine passed in all four runs, tier B each). Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below. Header read on image 327 at 2x by the orchestrator.",
     "note": "His birthplace here (Ohio) is contradicted by the 1912 certificate's 'Heny Co Ind' - conflict C052.",
+    "person_id": "P0188"
+   },
+   {
+    "event_id": "E0279",
+    "type": "attribute",
+    "person_ahn": 92,
+    "person_name": "David Birkinbine (B[u]rkenb[u]n[e] as the 1860 enumerator wrote it)",
+    "date": "1860-06-26",
+    "date_precision": "day",
+    "place": "Lafayette Township (written 'Lafayett'), Madison County, Indiana (page 84, dwelling 603, family 603)",
+    "source_ids": [
+     "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household.",
+    "basis": "1860 census, Lafayette Township, Madison County, Indiana, 26 Jun 1860, line 8: David B[u]rkenb[u]n[e], 35, male, Farmer, no real estate, personal estate 150, born OHIO; with Sarah 32 (Ind.), Nath'n 12, Delila 8, John 4, Francis 11/12. His second own enumeration, and the second to say Ohio (1850: image 324). Age 35 on 26 Jun 1860 puts the birth between 27 Jun 1824 and 26 Jun 1825, overlapping the 1850 sheet's 1823/1824 at 1824 (E0262). Identity: the David of the 1850 household (same wife's name, same son Nathaniel aged 2 then 12) and the father named on Nathaniel's 1912 certificate (E0257).",
+    "quote": "603 603 David B[u]rkenb[u]n[e] 35 M Farmer 150 Ohio",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4811x6310); lines 8-13 controlled-read blind (engine target m335-birkinbine-hh603-lines8-13; verdict in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "Settles conflict C052 (birthplace): two enumerations of his own household, 1850 and 1860, both Ohio, against one informant statement of 1912.",
     "person_id": "P0188"
    },
    {
@@ -11030,10 +11384,12 @@
    "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
    "media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg",
    "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
-   "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg"
+   "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg",
+   "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
   ],
   "notes": [
-   "ADDED 5 Sep 2026 (night shift, lane A): MAIDEN NAME OF MOTHER 'Sarah Carr' on her son Nathaniel's 1912 death certificate (image 322; pencil: orchestrator's read at 3x; the blind reader who passed controls read '[S/L]ara[h] Le[g?]i[s?]'; Ancestry's indexer 'Larah Carr'), and 'Sarah Ann', 23, born Indiana, in David Birkinbine's household in 1850 (image 324). The surname Carr rests on the certificate alone and is graded PROBABLE (E0266). Routes: the Birkinbine-Carr marriage record, Henry Co., Ind., c. 1845-48; the 1860 census of Lafayette Twp., Madison Co."
+   "ADDED 5 Sep 2026 (night shift, lane A): MAIDEN NAME OF MOTHER 'Sarah Carr' on her son Nathaniel's 1912 death certificate (image 322; pencil: orchestrator's read at 3x; the blind reader who passed controls read '[S/L]ara[h] Le[g?]i[s?]'; Ancestry's indexer 'Larah Carr'), and 'Sarah Ann', 23, born Indiana, in David Birkinbine's household in 1850 (image 324). The surname Carr rests on the certificate alone and is graded PROBABLE (E0266). Routes: the Birkinbine-Carr marriage record, Henry Co., Ind., c. 1845-48; the 1860 census of Lafayette Twp., Madison Co.",
+   "5 SEP 2026 (afternoon session): 'Sarah', 32, born Ia [Indiana], in David's household in the 1860 census of Lafayette Twp., Madison Co. (image 335); children Nath'n 12, Delila 8, John 4, Francis 11/12."
   ],
   "kin_raw": null,
   "id": "P0189",
@@ -11076,6 +11432,24 @@
     "person_id": "P0189"
    },
    {
+    "event_id": "E0280",
+    "type": "attribute",
+    "person_ahn": 93,
+    "person_name": "Sarah Ann Carr (Sarah on the 1860 sheet)",
+    "date": "1860-06-26",
+    "date_precision": "day",
+    "place": "Lafayette Township (written 'Lafayett'), Madison County, Indiana (page 84, dwelling 603, family 603)",
+    "source_ids": [
+     "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1860 census, Lafayette Township, Madison County, Indiana, 26 Jun 1860, line 9: Sarah [ditto = B[u]rkenb[u]n[e]], 32, female, born Ia [Indiana], cannot read or write, in David's household with Nath'n 12, Delila 8, John 4, Francis 11/12. Age 32 puts the birth 1827/1828, against 1826/1827 from the 1850 sheet (E0264) - a year apart, ordinary for census ages. Identity: the Sarah Ann, 23, of the 1850 household.",
+    "quote": "Sarah Do 32 F Ia",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4811x6310); lines 8-13 controlled-read blind (engine target m335-birkinbine-hh603-lines8-13; verdict in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0189"
+   },
+   {
     "event_id": "E0266",
     "type": "attribute",
     "person_ahn": 93,
@@ -11102,6 +11476,170 @@
     "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg"
    ],
    "event_id": "E0264"
+  },
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "ahn": [
+   94
+  ],
+  "name": "Jacob Graves",
+  "living": false,
+  "life_string": "b. ~1828 North Carolina (aged 32 in 1860); not in the 1870 household",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "familysearch:ark:/61903/1:1:XF7P-D1Y",
+   "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+   "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+  ],
+  "notes": [
+   "ADDED 5 Sep 2026 (afternoon session, lane A): NAME OF FATHER 'Jacob Graves' on his daughter Margaret's own 1935 death certificate (image 328; birthplace 'Unknown'), FATHER 'Jacob Graves' on her own 1913 marriage record (FamilySearch index XF7P-D1Y; film restricted), and head of household 391, Chinquepin District, Davie County, N.C., 25 Jun 1860, aged 32, farmer, born N.C., with Perlina P 26, George W 9, Sarah M 7, Margaret E 5, Martha J. S. 2 and an infant (image 330). Not in the 1870 Pipe Creek household (image 331). Routes: his death or estate (Davie Co., N.C., or Madison Co., Ind., 1860-1870); the 1850 census of Davie Co.; the Graves-Casey marriage, Davie Co., c. 1849-51; Perlina's own later records."
+  ],
+  "kin_raw": null,
+  "id": "P0190",
+  "events": [
+   {
+    "event_id": "E0284",
+    "type": "birth",
+    "person_ahn": 94,
+    "person_name": "Jacob Graves",
+    "date": "1828",
+    "date_precision": "year",
+    "place": "North Carolina",
+    "source_ids": [
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Age 32 on 25 Jun 1860 puts the birth between 26 Jun 1827 and 25 Jun 1828; recorded as 1828 for the chart, to be refined by his own record. Born N.C. per the enumerator (a ditto mark under the page's 'N.C.'). His daughter's 1935 certificate gives his birthplace 'Unknown'.",
+    "quote": "391 391 Jacob Graves 32 M Farmer 300 [N.C.]",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0190"
+   },
+   {
+    "event_id": "E0283",
+    "type": "attribute",
+    "person_ahn": 94,
+    "person_name": "Jacob Graves",
+    "date": "1860-06-25",
+    "date_precision": "day",
+    "place": "Chinquepin District, Davie County, North Carolina (dwelling 391, family 391; P.O. Clarksville)",
+    "source_ids": [
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household.",
+    "basis": "1860 census, Chinquepin District, Davie County, N.C., enumerated 25 Jun 1860 by W. H. Anderson, line 23: Jacob Graves, 32, male, Farmer, personal estate 300, born N.C. [ditto]; with Perlina P 26, George W 9, Sarah M 7, Margaret E 5, Martha J. S. 2, Baby 2/12. Identity: the Jacob Graves named as father on his daughter Margaret's own 1913 marriage record and 1935 death certificate (E0269) - the household holds a Margaret E born about 1855 in N.C. with a Perlina. Blind reader (claude-opus, controls passed): 'Jacob Graves 32 M'.",
+    "quote": "391 391 Jacob Graves 32 M Farmer 300 [N.C.]",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0190"
+   }
+  ],
+  "birth": {
+   "date": "1828",
+   "precision": "year",
+   "place": "North Carolina",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+   ],
+   "event_id": "E0284"
+  },
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "ahn": [
+   95
+  ],
+  "name": "Perlina P. (Casey) Graves",
+  "living": false,
+  "life_string": "b. ~1834 North Carolina (aged 26 in 1860; 37 in 1870); living 1870 Pipe Creek Twp., Madison Co., Ind.",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "familysearch:ark:/61903/1:1:XF7P-D1Y",
+   "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+   "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg"
+  ],
+  "notes": [
+   "ADDED 5 Sep 2026 (afternoon session, lane A): MOTHER 'Perlina P Casey' on her daughter Margaret's own 1913 marriage record (FamilySearch index XF7P-D1Y of Madison Co. marriage record v. 24-26 ref. 385; the film is restricted online, image 337 - the record's image is DEBT), 'Perlina P', 26, in Jacob Graves's 1860 household with Margaret E 5 (image 330), and 'Graves [P/E/C]..lina' (the capital and the second letter will not resolve; no m in the word, so the blind reader's 'Emeline' is not supported by the strokes), 37, keeping house, born North Carolina, head of the 1870 Pipe Creek Twp. household with Margaret 14, Martha 13, Emma 10 (image 331). Margaret's 1935 certificate leaves the mother 'Unknown' (image 328). The maiden name CASEY rests on the marriage index alone and is graded PROBABLE (E0287). Routes: the marriage record image at a FamilySearch affiliate library; her own death record (Madison Co., after 1870); the 1880 census; the Graves-Casey marriage in Davie Co., N.C."
+  ],
+  "kin_raw": null,
+  "id": "P0191",
+  "events": [
+   {
+    "event_id": "E0286",
+    "type": "birth",
+    "person_ahn": 95,
+    "person_name": "Perlina P. (Casey) Graves",
+    "date": "1833/1834",
+    "date_precision": "range",
+    "place": "North Carolina",
+    "source_ids": [
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+     "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Age 26 on 25 Jun 1860 puts the birth between 26 Jun 1833 and 25 Jun 1834; age 37 on 26 Jul 1870 puts it between 27 Jul 1832 and 26 Jul 1833 - the two enumerations overlap only at mid-1833 and are a year apart in the ordinary way; carried as 1833/1834. Born North Carolina on both sheets.",
+    "quote": "Perlina P 26 F [N.C.]  ||  Graves [P/E/C]..lina 37 F W ... North Carolina",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (3616x4528); lines 22-25 controlled-read blind (engine target m331-graves-hh299-lines22-25): claude-sonnet passed both controls and read 'Graves Emeline[e/o uncertain at pos 3] | 37 | F | W | Keeping house | 200 | North Carolina // Margaret | 14 | F | W | At home | North Carolina // M[i/a]rtha | 13 // Emma | 10'; claude-opus VOID on a control (unvoted: the mother's given name unresolvable, initial C/E, terminal a; Margaret 14, Martha 13, Emma 10, North Carolina). The mother's given name is therefore read three ways (orchestrator P[u]lina; sonnet Emeline; index Culina) and the personal-estate figure two ways (300 / 200); the daughters' names, ages and birthplaces agree across all readers. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0191"
+   },
+   {
+    "event_id": "E0285",
+    "type": "attribute",
+    "person_ahn": 95,
+    "person_name": "Perlina P. (Casey) Graves (Perlina P on the 1860 sheet)",
+    "date": "1860-06-25",
+    "date_precision": "day",
+    "place": "Chinquepin District, Davie County, North Carolina (dwelling 391, family 391)",
+    "source_ids": [
+     "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+     "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "basis": "1860 census, Chinquepin District, Davie County, N.C., 25 Jun 1860, line 24: Perlina P [Graves], 26, female, born N.C. [ditto], cannot read or write (column 13 marked), in Jacob Graves's household with Margaret E 5 (image 330); and 1870 census, Pipe Creek Township, Madison County, Indiana, 26 Jul 1870, line 22: Graves [P/E/C]..lina, 37, keeping house, personal estate 300, born North Carolina, cannot write, head of the household with Margaret 14, Martha 13, Emma 10 (image 331). Identity: the 'Perlina P Casey' named as mother on her daughter Margaret's own 1913 marriage record (E0269). Two enumerations, one woman by the household: the same daughter Margaret (5, then 14) and Martha (2, then 13), the infant of 1860 as Emma 10, the same birthplace and a consistent age (26, then 37); the 1870 given name is read three ways (orchestrator P[u]lina, blind reader Emeline, index Culina) and is left open. Blind reader on the 1860 line (claude-opus, controls passed): 'Pelina[?] P.|26|F'.",
+    "quote": "Perlina P 26 F [N.C.]  ||  299 294 Graves [P/E/C]..lina 37 F W Keeping house 300 North Carolina",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (4716x6556); household lines 23-29 controlled-read blind (engine target m330-graves-hh391-lines23-29): claude-opus passed both controls (Farmer; Clarksville read 'Clarence[uncertain]', within the engine's tolerance) and read 'Jacob Graves 32 M / Pelina[?] P. 26 F / George W. 1 M / Sarah M. 7 F / Margaret[?] E. 5 F / Martha J[?]. S. 2 F / Baby 2/12 F' (George's age read 1 by the blind reader, 9 by the orchestrator: a 9 with a short flag); claude-sonnet VOID (failed the Clarksville control) - its unvoted reading agreed on every name and age. SINGLE passing reader. Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (3616x4528); lines 22-25 controlled-read blind (engine target m331-graves-hh299-lines22-25): claude-sonnet passed both controls and read 'Graves Emeline[e/o uncertain at pos 3] | 37 | F | W | Keeping house | 200 | North Carolina // Margaret | 14 | F | W | At home | North Carolina // M[i/a]rtha | 13 // Emma | 10'; claude-opus VOID on a control (unvoted: the mother's given name unresolvable, initial C/E, terminal a; Margaret 14, Martha 13, Emma 10, North Carolina). The mother's given name is therefore read three ways (orchestrator P[u]lina; sonnet Emeline; index Culina) and the personal-estate figure two ways (300 / 200); the daughters' names, ages and birthplaces agree across all readers. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": " Quote corrected after the verifier pass (300); re-verified on the image.",
+    "person_id": "P0191"
+   },
+   {
+    "event_id": "E0287",
+    "type": "attribute",
+    "person_ahn": 95,
+    "person_name": "Perlina P. (Casey) Graves",
+    "date": "1913-12-18",
+    "date_precision": "day",
+    "place": "Anderson, Madison County, Indiana (where the statement was recorded)",
+    "source_ids": [
+     "familysearch:ark:/61903/1:1:XF7P-D1Y"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "MAIDEN NAME. 'Perlina P Casey' is the mother's name on her daughter Margaret's own 1913 marriage record, known through FamilySearch's index (XF7P-D1Y) because the county record's film is restricted online (image 337). The surname Casey appears on no other record yet - the 1860 and 1870 sheets give her married name only - so it is graded PROBABLE until the record's image is read at a FamilySearch affiliate library or a Graves-Casey marriage is found in Davie County, N.C. (c. 1849-1851).",
+    "quote": "1913 marriage record (index): Margaret Elizabeth Birkinbmi ... Father Jacob Graves, Mother Perlina P Casey",
+    "read_by": "Index transcription (FamilySearch XF7P-D1Y; Ancestry 60281:297392), NO MAGNIFICATION POSSIBLE - the film is restricted online (image 337). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-24x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0191"
+   }
+  ],
+  "birth": {
+   "date": "1833/1834",
+   "precision": "range",
+   "place": "North Carolina",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+    "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg"
+   ],
+   "event_id": "E0286"
   },
   "death": null,
   "marriage": null,

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Frankton",
+   "name": "f",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "r",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds four consecutive lines (numbered 22 to 25 at the left edge) of an 1870 census population schedule: columns dwelling number, family number, name (surname first on the first line, then given names), age, sex, color, occupation, value of real estate, value of personal estate, place of birth. Transcribe every line in full, one line per row, letter by letter for each name and place and digit by digit for each number; mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

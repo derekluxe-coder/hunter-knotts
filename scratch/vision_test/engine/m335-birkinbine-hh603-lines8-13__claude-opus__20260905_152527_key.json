@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "f",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Anderson",
+   "name": "a",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds six consecutive lines (numbered 8 to 13 at the left edge) of an 1860 census population schedule: columns dwelling number, family number, name (a surname on the first line, then 'Do' for ditto), age, sex. Transcribe every line in full, one line per row, letter by letter for each name (the surname on the first line especially) and digit by digit for each number; mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

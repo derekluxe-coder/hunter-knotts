@@ -4310,5 +4310,301 @@
   },
   "answer": "42 | 42 | David B-i-r-[k/h]-i-n-b-i-[n/r]-e (best fit \"Birkinbine\") | age 2[0?] | M | W | Farmer | real estate blank | Ohio",
   "confidence": "medium"
+ },
+ {
+  "run_id": "tg10-03168-01_0012-Lu__claude-opus__20260905_080420",
+  "target_id": "tg10-03168-01_0012-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_080420",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "no Hei- entries in this band (page is the \"G\" section, header \"16\"); only H-e-i occurrences are the given name \"Heinrich\" on the Geisel rows",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg10-03168-01_0012-Ll__claude-opus__20260905_080523",
+  "target_id": "tg10-03168-01_0012-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_080523",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgÿ"
+  },
+  "answer": "G-section band — no Hei- entries in this band (surnames read Geipel, Geiling, Geiling, and one further G-name I cannot fully resolve; \"Heinrich\" appears only as a given name)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg10-03168-01_0012-Ru__claude-opus__20260905_080736",
+  "target_id": "tg10-03168-01_0012-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_080736",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg10-03168-01_0012-Rl__claude-opus__20260905_080818",
+  "target_id": "tg10-03168-01_0012-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_080818",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "unresolvable (band contains no legible script — only column rule, faint row guides, and stray specks; no Hei- entries visible, no letter-section header visible)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg11-03168-01_0013-Lu__claude-opus__20260905_140743",
+  "target_id": "tg11-03168-01_0013-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_140743",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "unresolvable (band contains no legible script — only ruled lines and specks; no letter header, no surname entries visible)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg11-03168-01_0013-Ll__claude-opus__20260905_140848",
+  "target_id": "tg11-03168-01_0013-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_140848",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[?]"
+  },
+  "answer": "no Hei- entries in this band (band appears blank — ruled grid with no visible handwriting or letter heading)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg11-03168-01_0013-Ru__claude-opus__20260905_140933",
+  "target_id": "tg11-03168-01_0013-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_140933",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "no Hei- entries in this band (rows 1–8 fully read; row 9 cropped/unresolvable)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg11-03168-01_0013-Rl__claude-opus__20260905_141059",
+  "target_id": "tg11-03168-01_0013-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_141059",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "Letter section H; Hei- entries = (1) Heinrich Andreas / Elisabetha Ullrich — nos. 25. 23. ff; (2) Heinrich[?] Elisabetha / Joh. Butheller — nos. 25. 26. 27. ff; no Heinlein/Heindlein/Heinle entries in this band",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m330-graves-hh391-lines23-29__claude-opus__20260905_150355",
+  "target_id": "m330-graves-hh391-lines23-29",
+  "reader": "claude-opus",
+  "ts": "20260905_150355",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Clarence[uncertain]"
+  },
+  "answer": "L23: 391|371|Jacob Graves|32|M; L24: |Pelina[?] P.|26|F; L25: |George W.|1|M; L26: |Sarah M.|7|F; L27: |Margaret[?] E.|5|F; L28: |Martha J[?]. S.|2|F; L29: |Baby|2/12|F",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m330-graves-hh391-lines23-29__claude-sonnet__20260905_150703",
+  "target_id": "m330-graves-hh391-lines23-29",
+  "reader": "claude-sonnet",
+  "ts": "20260905_150703",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Clain"
+  },
+  "answer": "Line 23: dwell 391 fam 391 Jacob Graves 32 m / Line 24: Perl[i]na P. 26 f / Line 25: George W. 9 m / Line 26: Sarah M. 7 f / Line 27: Marg[a]ret E. 5 f / Line 28: Martha J.S. [2] f / Line 29: Baby [2/m] f",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m331-graves-hh299-lines22-25__claude-opus__20260905_151014",
+  "target_id": "m331-graves-hh299-lines22-25",
+  "reader": "claude-opus",
+  "ts": "20260905_151014",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Samuel",
+   "c2": "Frankton"
+  },
+  "answer": "L22 Graves [given name unresolvable, ~6 letters, initial C/E, terminal a] 37 F W \"Keeping House\" — 300 North Carolina; L23 \" Margaret 14 F W \"At Home\" — — North Carolina; L24 \" Martha 13 F W \"At Home\" — — North Carolina; L25 \" Emma 10 F W \"At Home\" — — North Carolina (dwelling 299 / family 294)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m331-graves-hh299-lines22-25__claude-sonnet__20260905_151231",
+  "target_id": "m331-graves-hh299-lines22-25",
+  "reader": "claude-sonnet",
+  "ts": "20260905_151231",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Frankton"
+  },
+  "answer": "Line 22: 299 | 294 | Graves Emeline[e/o uncertain at pos 3] | 37 | F | W | Keeping house | 200 | — | North Carolina // Line 23: — | — | — Margaret | 14 | F | W | At home | — | — | North Carolina // Line 24: — | — | — M[i/a]rtha [2nd letter unresolved] | 13 | F | W | At home | — | — | North Carolina // Line 25: — | — | — Emma | 13 | F | W | At home | — | — | North Carolina",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m332-birkinbine-lines92-93__claude-opus__20260905_151346",
+  "target_id": "m332-birkinbine-lines92-93",
+  "reader": "claude-opus",
+  "ts": "20260905_151346",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "North",
+   "c2": "farmer"
+  },
+  "answer": "238 241 Birkinbine Nathaniel head m w 62 m1 35 — — Indiana United States United States ; \" \" Margaret wife F w 55 m1 35 3 2 North Carolina North Carolina North Carolina",
+  "confidence": "high"
+ },
+ {
+  "run_id": "m332-birkinbine-lines92-93__claude-sonnet__20260905_151500",
+  "target_id": "m332-birkinbine-lines92-93",
+  "reader": "claude-sonnet",
+  "ts": "20260905_151500",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "farmer",
+   "c2": "NorthCarolina"
+  },
+  "answer": "Line 92: 238|74|Birkinbine|Nathaniel|head|m|w|62|m|35|[–][–]|Indiana|UnitedStates|UnitedStates — Line 93: —|—|—|Margaret|wife|[f]|w|55|m|35|3|2|NorthCarolina|NorthCarolina|NorthCarolina",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m333-williams-lines71-72__claude-opus__20260905_151606",
+  "target_id": "m333-williams-lines71-72",
+  "reader": "claude-opus",
+  "ts": "20260905_151606",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Carpenter"
+  },
+  "answer": "L71: 95/95 Williams, Su[m]a[n] (given name uncertain), Head, O F M W 52 M, Yes Yes, Indiana; L72: (—/—) Margaret E. (Williams), Wife, F W 65 M, Yes Yes, N. Carolina",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m333-williams-lines71-72__claude-sonnet__20260905_151742",
+  "target_id": "m333-williams-lines71-72",
+  "reader": "claude-sonnet",
+  "ts": "20260905_151742",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Carpenter",
+   "c2": "Farmer"
+  },
+  "answer": "Line 71 — Dwg 95 Fam 95 | Williams, [S/J]un[m/n]an | Head | O F | M | W | 52 | M | Y Y | Indiana // Line 72 — Dwg [95] Fam [95] | Williams, Margaret E. | Wife | — — | F | W | 65 | M | Y Y | N. Carolina",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m334-stephens-name-block__claude-opus__20260905_152045",
+  "target_id": "m334-stephens-name-block",
+  "reader": "claude-opus",
+  "ts": "20260905_152045",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Fulc[?][?]nan",
+   "c2": "Heritage"
+  },
+  "answer": "SEX=F; COLOR=W; marital=widow; husband=Harry Stephens; DOB year=1876; age=51 years; occupation=unresolvable (crop)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m334-stephens-residence-burial__claude-opus__20260905_152245",
+  "target_id": "m334-stephens-residence-burial",
+  "reader": "claude-opus",
+  "ts": "20260905_152245",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Fulton",
+   "c2": "Heritage"
+  },
+  "answer": "Former/Usual Residence: Madison Co.; Place of Burial: I.O.O.F. Alexandria; Date of Burial: June 18, 1927; Undertaker: Heritage & Son; Embalmed: Yes; Address: Alexandria; Embalmer's License No.: 2072",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m335-birkinbine-hh603-lines8-13__claude-opus__20260905_152527",
+  "target_id": "m335-birkinbine-hh603-lines8-13",
+  "reader": "claude-opus",
+  "ts": "20260905_152527",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Cleveland",
+   "c2": "runners"
+  },
+  "answer": "L8 603|603|David Birkinbine|35|M; L9 ||Sarah|Do|32|F; L10 ||Nathᶫ|Do|12|M; L11 ||Delila|Do|8|F; L12 ||John[y?]|Do|4|M; L13 ||Francis|Do|1/12|M",
+  "confidence": "medium"
  }
 ]

@@ -837,22 +837,6 @@
   ]
  },
  {
-  "ahn": 23,
-  "name": "Rebecca Birkinbine",
-  "found": 1,
-  "negative": 3,
-  "todo": 7,
-  "missing": [
-   "marriage",
-   "burial",
-   "obituary",
-   "state_census",
-   "draft_card",
-   "immigration",
-   "directory_or_news"
-  ]
- },
- {
   "ahn": 35,
   "name": "Mary “Polly” Murphy",
   "found": 0,
@@ -865,22 +849,6 @@
    "census",
    "state_census",
    "immigration",
-   "probate_or_land"
-  ]
- },
- {
-  "ahn": 46,
-  "name": "Nathaniel Birkenbine",
-  "found": 3,
-  "negative": 0,
-  "todo": 7,
-  "missing": [
-   "marriage",
-   "obituary",
-   "census",
-   "state_census",
-   "immigration",
-   "directory_or_news",
    "probate_or_land"
   ]
  },
@@ -1084,17 +1052,17 @@
   ]
  },
  {
-  "ahn": 47,
-  "name": "Margaret Birkenbine",
-  "found": 1,
+  "ahn": 46,
+  "name": "Nathaniel Birkenbine",
+  "found": 4,
   "negative": 0,
   "todo": 6,
   "missing": [
    "marriage",
-   "death",
-   "burial",
-   "census",
+   "obituary",
+   "state_census",
    "immigration",
+   "directory_or_news",
    "probate_or_land"
   ]
  },
@@ -1246,6 +1214,36 @@
    "census",
    "immigration",
    "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 94,
+  "name": "Jacob Graves",
+  "found": 1,
+  "negative": 3,
+  "todo": 6,
+  "missing": [
+   "death",
+   "burial",
+   "obituary",
+   "census",
+   "state_census",
+   "immigration"
+  ]
+ },
+ {
+  "ahn": 95,
+  "name": "Perlina P. (Casey) Graves",
+  "found": 1,
+  "negative": 3,
+  "todo": 6,
+  "missing": [
+   "death",
+   "burial",
+   "obituary",
+   "census",
+   "state_census",
+   "immigration"
   ]
  },
  {
@@ -1924,6 +1922,20 @@
   ]
  },
  {
+  "ahn": 23,
+  "name": "Rebecca Birkinbine",
+  "found": 3,
+  "negative": 3,
+  "todo": 5,
+  "missing": [
+   "obituary",
+   "state_census",
+   "draft_card",
+   "immigration",
+   "directory_or_news"
+  ]
+ },
+ {
   "ahn": 40,
   "name": "George Mehling",
   "found": 3,
@@ -1932,6 +1944,20 @@
   "missing": [
    "birth",
    "obituary",
+   "immigration",
+   "directory_or_news",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 47,
+  "name": "Margaret E. (Graves) Birkenbine",
+  "found": 5,
+  "negative": 0,
+  "todo": 5,
+  "missing": [
+   "obituary",
+   "state_census",
    "immigration",
    "directory_or_news",
    "probate_or_land"
@@ -2284,30 +2310,6 @@
  },
  {
   "ahn": 9999,
-  "name": "Harry N. Stephens",
-  "found": 1,
-  "negative": 5,
-  "todo": 3,
-  "missing": [
-   "marriage",
-   "obituary",
-   "immigration"
-  ]
- },
- {
-  "ahn": 9999,
-  "name": "Frank Stephens",
-  "found": 0,
-  "negative": 3,
-  "todo": 3,
-  "missing": [
-   "marriage",
-   "immigration",
-   "probate_or_land"
-  ]
- },
- {
-  "ahn": 9999,
   "name": "The volume did not end at fiche 08 — fiches 09-12 identified",
   "found": 0,
   "negative": 3,
@@ -2354,6 +2356,28 @@
  {
   "ahn": 9999,
   "name": "Joannes Brünner, shepherd of Humprechtshausen",
+  "found": 0,
+  "negative": 4,
+  "todo": 2,
+  "missing": [
+   "immigration",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "Harry N. Stephens",
+  "found": 1,
+  "negative": 6,
+  "todo": 2,
+  "missing": [
+   "obituary",
+   "immigration"
+  ]
+ },
+ {
+  "ahn": 9999,
+  "name": "Frank Stephens",
   "found": 0,
   "negative": 4,
   "todo": 2,

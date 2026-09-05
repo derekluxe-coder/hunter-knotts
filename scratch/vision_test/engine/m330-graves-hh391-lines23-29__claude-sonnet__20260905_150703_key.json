@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "f",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Clarksville",
+   "name": "c",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds seven consecutive lines (numbered 23 to 29 at the left edge) of an 1860 census population schedule: columns dwelling number, family number, name, age, sex. Transcribe every line in full, one line per row, letter by letter for each name and digit by digit for each number; mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

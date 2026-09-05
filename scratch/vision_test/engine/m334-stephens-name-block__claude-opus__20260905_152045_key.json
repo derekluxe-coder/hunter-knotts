@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Pulmonary",
+   "name": "p",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Heritage",
+   "name": "h",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop is the personal-particulars block of a 1927 death certificate, handwritten entries on a typed form: the fields SEX, COLOR OR RACE, marital status (write the word), NAME OF HUSBAND OR WIFE, DATE OF BIRTH (year), AGE (years), OCCUPATION. Transcribe every handwritten entry field by field, letter by letter for names and words, digit by digit for numbers; mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

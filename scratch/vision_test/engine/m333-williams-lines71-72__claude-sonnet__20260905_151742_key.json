@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Carpenter",
+   "name": "c",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "farmer",
+   "name": "f",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds the left half of two consecutive lines (numbered 71 and 72 at the left edge) of a 1920 census population schedule, with slivers of the lines above and below: columns dwelling number, family number, name (surname then given name), relation to head, home owned or rented, sex, color, age, marital status, then (after several blank columns) whether able to read and write, and place of birth of this person. Transcribe both lines in full, one line per row, letter by letter for names and places and digit by digit for numbers; mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

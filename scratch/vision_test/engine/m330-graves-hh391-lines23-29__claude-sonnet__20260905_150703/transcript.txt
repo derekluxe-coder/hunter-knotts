@@ -1,0 +1,31 @@
+**Control calibration:**
+
+**c1:** The word reads **Farmer** — capital F with tall looping ascender, then a-r-m-e-r, all strokes clean. High confidence.
+
+**c2:** The text appears in two parts. First part: tall looping ascender then l, then what reads as a-i-n → **Cl[a]in** (uncertain whether opening stroke is C+l or b+l). Second part: a clear capital **B**, then r or v, then o-i-c-e → **Br[o]ice** or **Bv[o]ice**. Full reading: **Clain Broice** — does not resolve to a recognizable English word; marking as unresolved.
+
+---
+
+**Target t1 — lines 23–29:**
+
+| Line | Dwell | Fam | Name | Age | Sex |
+|------|-------|-----|------|-----|-----|
+| 23 | 391 | 391 | Jacob Graves | 32 | m |
+| 24 | — | — | Perl[i]na P. | 26 | f |
+| 25 | — | — | George W. | 9 | m |
+| 26 | — | — | Sarah M. | 7 | f |
+| 27 | — | — | Marg[a]ret E. | 5 | f |
+| 28 | — | — | Martha J.S. | [2] | f |
+| 29 | — | — | Baby | [2/m] | f |
+
+**Notes on uncertain strokes:**
+- Line 24, first name: letters 4–5 read l-i but could be d-i → "Perlina" vs "Perdina"; middle initial P confirmed by looped downstroke.
+- Line 27: the letters after "Margar" — the terminal strokes suggest e-t but the "t" is not fully resolved; "Margaret" vs "Margare" possible.
+- Line 28, age: the stroke in the age column has an N-like shape in this scribe's hand; context (family sequence places this child between the infant below and Margaret age 5) supports reading as **2**, but the digit is not cleanly resolved.
+- Line 29, age: very small notation, appears fractional — consistent with infant age in months; strokes suggest **2** but units column not clearly readable.
+
+---
+
+FINAL CONTROLS: c1=Farmer c2=Clain Broice (unresolved) | TARGET: Line 23: dwell 391 fam 391 Jacob Graves 32 m / Line 24: Perl[i]na P. 26 f / Line 25: George W. 9 m / Line 26: Sarah M. 7 f / Line 27: Marg[a]ret E. 5 f / Line 28: Martha J.S. [2] f / Line 29: Baby [2/m] f | CONFIDENCE: medium
+
+--stderr--

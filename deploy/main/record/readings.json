@@ -1034,5 +1034,425 @@
   "scale": 2,
   "text_read": "Jefferson Township / County of Henry / State of Indiana / 2nd day of October 1850 / John W. Grubbs Ass't Marshal / 386 / 771",
   "note": "Sheet header on the zoomed capture; gives the date and place cited for household 42."
+ },
+ {
+  "reading_id": "E0267-fullname",
+  "image": "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+  "image_sha256": "59387d9f81292aa0",
+  "box_fractional": [
+   0.1391,
+   0.2435,
+   0.5307,
+   0.2841
+  ],
+  "scale": 1.5,
+  "text_read": "Margaret E. Williams",
+  "note": "FULL NAME, typed."
+ },
+ {
+  "reading_id": "E0267-deathdate",
+  "image": "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+  "image_sha256": "59387d9f81292aa0",
+  "box_fractional": [
+   0.5198,
+   0.3369,
+   0.9078,
+   0.3815
+  ],
+  "scale": 1.5,
+  "text_read": "July 17th, 1935",
+  "note": "DATE OF DEATH, typed."
+ },
+ {
+  "reading_id": "E0268-dob-age",
+  "image": "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+  "image_sha256": "59387d9f81292aa0",
+  "box_fractional": [
+   0.1391,
+   0.4018,
+   0.5307,
+   0.4911
+  ],
+  "scale": 1.5,
+  "text_read": "Feb. 26--1855 / 80 years 4 months 22 days",
+  "note": "DATE OF BIRTH and AGE, typed; arithmetic gives 80 y 4 m 21 d."
+ },
+ {
+  "reading_id": "E0269-parents",
+  "image": "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+  "image_sha256": "59387d9f81292aa0",
+  "box_fractional": [
+   0.1391,
+   0.5804,
+   0.5307,
+   0.7427
+  ],
+  "scale": 1.6,
+  "text_read": "N.C. / Jacob Graves / Unknown / \" / \"",
+  "note": "BIRTHPLACE, FATHER NAME and BIRTHPLACE, MOTHER MAIDEN NAME and BIRTHPLACE (ditto marks under Unknown), typed."
+ },
+ {
+  "reading_id": "E0271-fullname",
+  "image": "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+  "image_sha256": "24cdaf1f9bf2d156",
+  "box_fractional": [
+   0.2901,
+   0.2242,
+   0.5488,
+   0.263
+  ],
+  "scale": 1.5,
+  "text_read": "EMMA MILLER",
+  "note": "FULL NAME, typed."
+ },
+ {
+  "reading_id": "E0271-parents",
+  "image": "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+  "image_sha256": "24cdaf1f9bf2d156",
+  "box_fractional": [
+   0.1058,
+   0.6123,
+   0.5174,
+   0.7719
+  ],
+  "scale": 1.5,
+  "text_read": "NATHINAL BERKINBINE / INDIANA / MARGARET GRAVES / N.CAROLINA",
+  "note": "Parents block, typed."
+ },
+ {
+  "reading_id": "E0271-deathdate",
+  "image": "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+  "image_sha256": "24cdaf1f9bf2d156",
+  "box_fractional": [
+   0.5135,
+   0.2674,
+   0.9369,
+   0.4312
+  ],
+  "scale": 1.4,
+  "text_read": "7-9-1929 / 7-4-1929 to 7-9-1929 / 7-8-1929",
+  "note": "Emma's DATE OF DEATH and attendance, handwritten."
+ },
+ {
+  "reading_id": "E0272-lines23-29",
+  "image": "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+  "image_sha256": "c4cadb023d5b6b33",
+  "box_fractional": [
+   0.07,
+   0.5918,
+   0.4347,
+   0.72
+  ],
+  "scale": 1,
+  "text_read": "391 391 Jacob Graves 32 M / Perlina P 26 F / George W 9 M / Sarah M 7 F / Margaret E 5 F / Martha J. S. 2 F / Baby 2/12 F",
+  "note": "Lines 23-29, names and ages; engine target m330-graves-hh391-lines23-29 (claude-opus passed; sonnet VOID)."
+ },
+ {
+  "reading_id": "E0283-lines23-29-right",
+  "image": "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+  "image_sha256": "c4cadb023d5b6b33",
+  "box_fractional": [
+   0.4241,
+   0.5918,
+   1.0,
+   0.72
+  ],
+  "scale": 0.7,
+  "text_read": "Farmer / 300 / [ditto N.C.] x7 / school marks",
+  "note": "Lines 23-29, occupation, estate, birthplace dittos, school/literacy columns."
+ },
+ {
+  "reading_id": "E0272-header",
+  "image": "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg",
+  "image_sha256": "c4cadb023d5b6b33",
+  "box_fractional": [
+   0.07,
+   0.0229,
+   1.0,
+   0.1068
+  ],
+  "scale": 0.45,
+  "text_read": "Chinquepin Dist / Davie / N Carolina / 25th June 1860 / W. H. Anderson / Clarksville / Page No. 52",
+  "note": "Sheet header."
+ },
+ {
+  "reading_id": "E0273-header",
+  "image": "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg",
+  "image_sha256": "733e8a929729051e",
+  "box_fractional": [
+   0.0691,
+   0.0442,
+   0.8573,
+   0.1325
+  ],
+  "scale": 0.6,
+  "text_read": "Page No. 42 / Pipe Creek Township / Madison / Indiana / 26 July 1870 / Frankton Indiana / J. W. McMahan",
+  "note": "Sheet header."
+ },
+ {
+  "reading_id": "E0274-lines92-93",
+  "image": "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg",
+  "image_sha256": "421d136bedf9c4fa",
+  "box_fractional": [
+   0.038,
+   0.8044,
+   1.0,
+   0.8686
+  ],
+  "scale": 1,
+  "text_read": "238 241 Birkinbine Nathaniel head M W 62 M1 35 Indiana United States United States English farmer home farm Oa / Margaret wife F W 55 M1 35 3 2 North Carolina x3 English none",
+  "note": "Lines 92-93, full width; engine target m332-birkinbine-lines92-93."
+ },
+ {
+  "reading_id": "E0274-header",
+  "image": "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg",
+  "image_sha256": "421d136bedf9c4fa",
+  "box_fractional": [
+   0.038,
+   0.0302,
+   1.0,
+   0.1133
+  ],
+  "scale": 0.5,
+  "text_read": "Indiana / Madison / Monroe Township / SD 8 / ED 108 / Sheet 11 B / 28th April 1910 / Ben H. Roby",
+  "note": "Sheet header."
+ },
+ {
+  "reading_id": "E0275-header",
+  "image": "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg",
+  "image_sha256": "d3511e1d69fc60b3",
+  "box_fractional": [
+   0.0493,
+   0.0447,
+   1.0,
+   0.1376
+  ],
+  "scale": 0.5,
+  "text_read": "Indiana / Madison / Monroe Township / ED 122 / Sheet 4 B / 16 January 1920 / Jesse T. Peck",
+  "note": "Sheet header."
+ },
+ {
+  "reading_id": "E0281-fullname",
+  "image": "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+  "image_sha256": "4207e2b12044697d",
+  "box_fractional": [
+   0.266,
+   0.2558,
+   0.8397,
+   0.2946
+  ],
+  "scale": 1.4,
+  "text_read": "Rebecca Ann Stephens",
+  "note": "FULL NAME, handwritten."
+ },
+ {
+  "reading_id": "E0281-nameblock",
+  "image": "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+  "image_sha256": "4207e2b12044697d",
+  "box_fractional": [
+   0.1216,
+   0.3062,
+   0.5167,
+   0.5116
+  ],
+  "scale": 1.4,
+  "text_read": "F / W / widow / Harry Stephens / 1876 / 51 / Patient in State Hosp for past 10 yrs.",
+  "note": "Personal particulars; engine target m334-stephens-name-block."
+ },
+ {
+  "reading_id": "E0281-place",
+  "image": "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+  "image_sha256": "4207e2b12044697d",
+  "box_fractional": [
+   0.114,
+   0.1279,
+   0.7827,
+   0.2442
+  ],
+  "scale": 1,
+  "text_read": "Marion / Wayne / Indianapolis Central State Hosp / 17918",
+  "note": "PLACE OF DEATH block."
+ },
+ {
+  "reading_id": "E0281-deathdate",
+  "image": "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+  "image_sha256": "4207e2b12044697d",
+  "box_fractional": [
+   0.5167,
+   0.3023,
+   0.9271,
+   0.345
+  ],
+  "scale": 1.4,
+  "text_read": "June 16 1927",
+  "note": "DATE OF DEATH, handwritten."
+ },
+ {
+  "reading_id": "E0281-parents-unk",
+  "image": "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+  "image_sha256": "4207e2b12044697d",
+  "box_fractional": [
+   0.114,
+   0.5775,
+   0.5205,
+   0.7636
+  ],
+  "scale": 1.4,
+  "text_read": "Unk / Unk / Unk / Unk / Unk",
+  "note": "Birthplace and parents fields, all 'Unk'."
+ },
+ {
+  "reading_id": "E0282-residence-burial",
+  "image": "media/334_Stephens_Rebecca_Ann_Birkinbine_1927_Indiana_death_certificate.jpg",
+  "image_sha256": "4207e2b12044697d",
+  "box_fractional": [
+   0.5205,
+   0.7287,
+   0.9233,
+   0.9341
+  ],
+  "scale": 1.4,
+  "text_read": "10 yrs / Madison Co. / I.O.O.F. Alexandria / June 18 1927 / Heritage & Son / Yes / Alexandria / 2072",
+  "note": "Residence and burial block; engine target m334-stephens-residence-burial."
+ },
+ {
+  "reading_id": "E0279-header",
+  "image": "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg",
+  "image_sha256": "457e5506ab05f832",
+  "box_fractional": [
+   0.052,
+   0.0095,
+   1.0,
+   0.0887
+  ],
+  "scale": 0.4,
+  "text_read": "Page No. 84 / Lafayette Township / Madison / Indiana / 26 June 1860 / Henry J. Pyle / Anderson Ind",
+  "note": "Sheet header."
+ },
+ {
+  "reading_id": "E0277-line92",
+  "image": "media/332_1910_census_Monroe_Twp_Madison_IN_ED108_sheet11B_Birkinbine.jpg",
+  "image_sha256": "421d136bedf9c4fa",
+  "box_fractional": [
+   0.038,
+   0.8044,
+   1.0,
+   0.8384
+  ],
+  "scale": 1,
+  "text_read": "238 241 Birkinbine Nathaniel head M W 62 M1 35 Indiana United States United States English farmer home farm Oa no 0 yes yes [col. 26 unresolved] [col. 27 blank] F 97",
+  "note": "Line 92; engine target m332-birkinbine-lines92-93 (opus + sonnet passed, tier B); verifier confirmed 62 / M1 35."
+ },
+ {
+  "reading_id": "E0278-line10",
+  "image": "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg",
+  "image_sha256": "457e5506ab05f832",
+  "box_fractional": [
+   0.052,
+   0.355,
+   1.0,
+   0.3772
+  ],
+  "scale": 0.6,
+  "text_read": "Nath'n Do 12 M [ditto = Ind.] [attended school 1]",
+  "note": "Line 10 of the 1860 sheet; verifier confirmed."
+ },
+ {
+  "reading_id": "E0280-line9",
+  "image": "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg",
+  "image_sha256": "457e5506ab05f832",
+  "box_fractional": [
+   0.052,
+   0.3352,
+   1.0,
+   0.3582
+  ],
+  "scale": 0.6,
+  "text_read": "Sarah Do 32 F Ia [cannot read & write 1]",
+  "note": "Line 9 of the 1860 sheet; 'Ia' as written; verifier confirmed."
+ },
+ {
+  "reading_id": "E0271-dob-age",
+  "image": "media/329_Miller_Emma_Birkinbine_1929_Indiana_death_certificate.jpg",
+  "image_sha256": "24cdaf1f9bf2d156",
+  "box_fractional": [
+   0.1058,
+   0.3838,
+   0.5174,
+   0.5002
+  ],
+  "scale": 1.5,
+  "text_read": "APRIL 27 [1]874 / 55 2 12",
+  "note": "Emma's DATE OF BIRTH and AGE, typed; the day is 27 (typed 7; first read 21, corrected by the verifier); 27 Apr 1874 to 9 Jul 1929 is exactly 55 y 2 m 12 d."
+ },
+ {
+  "reading_id": "E0270-husband",
+  "image": "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+  "image_sha256": "59387d9f81292aa0",
+  "box_fractional": [
+   0.1391,
+   0.3713,
+   0.5307,
+   0.4058
+  ],
+  "scale": 1.5,
+  "text_read": "[S]uman Williams",
+  "note": "NAME OF HUSBAND OR WIFE, typed; the first letter struck over the printed word WIFE, not resolved."
+ },
+ {
+  "reading_id": "E0276-burial",
+  "image": "media/328_Williams_Margaret_E_Graves_Birkinbine_1935_Indiana_death_certificate.jpg",
+  "image_sha256": "59387d9f81292aa0",
+  "box_fractional": [
+   0.1391,
+   0.7305,
+   0.5307,
+   0.9131
+  ],
+  "scale": 1.4,
+  "text_read": "Henry S. Williams / Alexandria / Park View, Alex. / July 19 1935 / R[o/y]ger C. [C/G]ipe / Alex. / Yes / 2885",
+  "note": "Informant and burial block, typed; licence 2885 per the verifier and the orchestrator's re-read."
+ },
+ {
+  "reading_id": "E0273-lines22-25",
+  "image": "media/331_1870_census_Pipe_Creek_Madison_IN_p42_Graves_hh299.jpg",
+  "image_sha256": "733e8a929729051e",
+  "box_fractional": [
+   0.0691,
+   0.5764,
+   0.8573,
+   0.6625
+  ],
+  "scale": 0.85,
+  "text_read": "299 294 Graves [P/E/C]..lina 37 F W Keeping house 300 North Carolina / Margaret 14 F W At home North Carolina / Martha 13 / Emma 10",
+  "note": "Lines 22-25; engine target m331-graves-hh299-lines22-25 (sonnet passed, opus VOID); verifier: 300, no m in the given name."
+ },
+ {
+  "reading_id": "E0275-lines71-72",
+  "image": "media/333_1920_census_Monroe_Twp_Madison_IN_ED122_sheet4B_Williams.jpg",
+  "image_sha256": "d3511e1d69fc60b3",
+  "box_fractional": [
+   0.0493,
+   0.4952,
+   1.0,
+   0.5468
+  ],
+  "scale": 1,
+  "text_read": "X 95 95 Williams [S/L]uman head O F M W 52 M yes yes Indiana N. Carolina Indiana yes Beaterman Paper Mill W [right margin: 510] / Margaret E. wife F W 65 M yes yes N. Carolina x3 yes none",
+  "note": "Lines 71-72, full width; engine target m333-williams-lines71-72 (opus + sonnet passed, tier B); verifier: 510 is a margin note."
+ },
+ {
+  "reading_id": "E0279-lines8-13",
+  "image": "media/335_1860_census_Lafayette_Twp_Madison_IN_p84_Birkinbine_hh603.jpg",
+  "image_sha256": "457e5506ab05f832",
+  "box_fractional": [
+   0.052,
+   0.317,
+   1.0,
+   0.4358
+  ],
+  "scale": 0.6,
+  "text_read": "603 603 David B[u]rkenb[u]n[e] 35 M Farmer 150 Ohio / Sarah Do 32 F Ia / Nath'n Do 12 M / Delila Do 8 F / John[y?] Do 4 M / Franc[i/e]s Do 11/12 M Ia",
+  "note": "Lines 8-13, full width; engine target m335-birkinbine-hh603-lines8-13 (opus VOID on both controls; unvoted reading agreed); verifier confirmed 35, Ohio, Ia."
  }
 ]

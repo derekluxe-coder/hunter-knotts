@@ -1,0 +1,36 @@
+I'll read the control images first, then transcribe the target.
+
+**Controls:**
+- c1: "North Carolina" (written as one connected word: N-o-r-t-h-C-a-r-o-l-i-n-a)
+- c2: "farmer" (f-a-r-m-e-r)
+
+**Target (t1.jpg):** Four line-fragments visible; the two full middle lines are what the household schedule shows for a Birkinbine family:
+
+**Middle Line A (crop row 2):**
+- Dwelling: 2-3-8
+- Family: 2-4-1
+- Surname: B-i-r-k-i-n-b-i-n-e
+- Given: N-a-t-h-a-n-i-e-l
+- Relation: h-e-a-d
+- Sex: m | Color: w | Age: 6-2 | Marital: m1 | Years married: 3-5
+- Children born / living: (blank — male)
+- POB self: I-n-d-i-a-n-a
+- POB father: U-n-i-t-e-d S-t-a-t-e-s
+- POB mother: U-n-i-t-e-d S-t-a-t-e-s
+
+**Middle Line B (crop row 3):**
+- Dwelling / Family: (ditto — blank)
+- Surname: (ditto)
+- Given: M-a-r-g-a-r-e-t
+- Relation: w-i-f-e
+- Sex: F | Color: w | Age: 5-5 | Marital: m1 | Years married: 3-5
+- Children born: 3 | Children living: 2
+- POB self: N-o-r-t-h C-a-r-o-l-i-n-a
+- POB father: N-o-r-t-h C-a-r-o-l-i-n-a
+- POB mother: N-o-r-t-h C-a-r-o-l-i-n-a
+
+All strokes resolve cleanly; no ambiguous characters. The surrounding context (previous line "Thurman / son / m w 19 s / Indiana / Indiana / Indiana" and following line "239 242 Fuller Edgar / head / m w 31 m1 12 / Indiana / Indiana / Indiana") is consistent with a Birkinbine household of husband + wife at dwelling 238 / family 241.
+
+FINAL CONTROLS: c1=North Carolina c2=farmer | TARGET: 238 241 Birkinbine Nathaniel head m w 62 m1 35 — — Indiana United States United States ; " " Margaret wife F w 55 m1 35 3 2 North Carolina North Carolina North Carolina | CONFIDENCE: high
+
+--stderr--

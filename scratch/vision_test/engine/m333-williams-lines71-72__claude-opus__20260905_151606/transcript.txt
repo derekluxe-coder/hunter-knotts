@@ -1,0 +1,41 @@
+I'll examine each image carefully.
+
+**Control 1 (c1.jpg):** The word reads "Farmer" — F-a-r-m-e-r, a common occupation entry.
+
+**Control 2 (c2.jpg):** The word reads "Carpenter" — C-a-r-p-e-n-t-e-r.
+
+**Target (t1.jpg):** Reading the two lines carefully:
+
+**Line 71:**
+- Enumerator mark: X
+- Dwelling #: 9-5
+- Family #: 9-5
+- Name: Williams, Su[m]a[n] — surname W-i-l-l-i-a-m-s is clear; given name is uncertain, letters appear to be S-u-m-a-n (could also be Sumner or similar)
+- Relation: Head
+- Home owned/rented: O (owned)
+- Free/mortgaged: F (free)
+- Sex: M
+- Color: W
+- Age: 5-2
+- Marital status: M (married)
+- (blank columns)
+- Read: Yes
+- Write: Yes
+- Birthplace: Indiana
+
+**Line 72:**
+- (Dwelling/family blank — same household)
+- Name: (Williams,) Margaret E. — M-a-r-g-a-r-e-t E.
+- Relation: Wife
+- Sex: F
+- Color: W
+- Age: 6-5
+- Marital status: M (married)
+- (blank columns)
+- Read: Yes
+- Write: Yes
+- Birthplace: N. Caroli[na] (North Carolina, abbreviated)
+
+FINAL CONTROLS: c1=Farmer c2=Carpenter | TARGET: L71: 95/95 Williams, Su[m]a[n] (given name uncertain), Head, O F M W 52 M, Yes Yes, Indiana; L72: (—/—) Margaret E. (Williams), Wife, F W 65 M, Yes Yes, N. Carolina | CONFIDENCE: medium
+
+--stderr--
