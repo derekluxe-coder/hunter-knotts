@@ -11400,9 +11400,10 @@
     ],
     "confidence": "CONFIRMED",
     "single_source_reason": "His own certificate's burial block, completed by the undertaker.",
-    "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'Fairview', DATE OF BURIAL 'Oct 7 [19]10', undertaker '[S]ellick Bros[?]', license '118[4]', New Albany, embalmed Yes. Fairview Cemetery, New Albany, is where FamilySearch's Find a Grave index places him ('William H Stephens, burial 1910, New Albany') and his wife ('Filinda Jones Stephens, 1832-1888'); his son Harry was buried there in 1957 (E0237).",
-    "quote": "PLACE OF BURIAL OR REMOVAL Fairview · DATE OF BURIAL Oct 7 [19]10 · UNDERTAKER [S]ellick Bros[?] · No. OF LICENSE 118[4] · ADDRESS New Albany · WAS THE BODY EMBALMED? Yes",
+    "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'Fairview', DATE OF BURIAL 'Oct 7 [19]10', undertaker '[S]ellick Bros[?]', license '118[?]' (the last numeral illegible - verifier), New Albany, embalmed Yes. Fairview Cemetery, New Albany, is where FamilySearch's Find a Grave index places him ('William H Stephens, burial 1910, New Albany') and his wife ('Filinda Jones Stephens, 1832-1888'); his son Harry was buried there in 1957 (E0237).",
+    "quote": "PLACE OF BURIAL OR REMOVAL Fairview · DATE OF BURIAL Oct 7 [19]10 · UNDERTAKER [S]ellick Bros[?] · No. OF LICENSE 118[?] · ADDRESS New Albany · WAS THE BODY EMBALMED? Yes",
     "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "Quote corrected after the verifier pass (the last numeral of the undertaker's licence is illegible, first read as 4; the burial date is secure); re-verified on the image.",
     "person_id": "P0185"
    }
   ],
@@ -11991,7 +11992,7 @@
    "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
   ],
   "notes": [
-   "ADDED 5 Sep 2026 (afternoon session, lane A): MAIDEN NAME OF MOTHER 'Elizabeth [J]ames', born England, on her son William H. Stephens's own 1910 Indiana death certificate (image 338) - the surname faint: James per the orchestrator and Ancestry's indexer, unresolved by the blind reader; carried PROBABLE. Nothing else is known of her yet; the routes are William's baptism and his parents' marriage in England (Stephens x James, c. 1820s).",
+   "ADDED 5 Sep 2026 (afternoon session, lane A): MAIDEN NAME OF MOTHER 'Elizabeth [surname illegible]', born England, on her son William H. Stephens's own 1910 Indiana death certificate (image 338) - the surname a faint x-height word with a terminal s: 'James' is Ancestry's indexer's reading (the orchestrator's first '[J]ames' is withdrawn after the verifier pass), unresolved by the blind reader; carried in brackets, PROBABLE at best. Nothing else is known of her yet; the routes are William's baptism and his parents' marriage in England (Stephens x James, c. 1820s).",
    "5 SEP 2026, VERIFIER PASS: the surname on the certificate is written at x-height with no legible letter but a terminal s - no J, no A. 'James' is Ancestry's index reading of an illegible word; the card carries it in brackets until a second record gives her name."
   ],
   "kin_raw": null,

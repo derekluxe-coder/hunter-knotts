@@ -1498,20 +1498,6 @@
   "note": "Marital status and NAME OF HUSBAND OR WIFE; engine target m338-wife-name."
  },
  {
-  "reading_id": "E0293-burial",
-  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
-  "image_sha256": "678bcee235b9f7ca",
-  "box_fractional": [
-   0.5547,
-   0.8127,
-   0.883,
-   0.999
-  ],
-  "scale": 1.5,
-  "text_read": "Fairview / Oct 7 [19]10 / [S]ellick Bros[?] / 118[4] / New Albany / Yes",
-  "note": "Burial block, faint."
- },
- {
   "reading_id": "E0288-informant",
   "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
   "image_sha256": "678bcee235b9f7ca",
@@ -1678,5 +1664,19 @@
   "scale": 0.6,
   "text_read": "Davie / North Carolina / 5d [5th] September 1850 / Burgess Gaither / 82 / 411",
   "note": "Sheet header; the day written '5d'."
+ },
+ {
+  "reading_id": "E0293-burial",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.5547,
+   0.8127,
+   0.883,
+   0.999
+  ],
+  "scale": 1.5,
+  "text_read": "Fairview / Oct 7 [19]10 / [S]ellick Bros[?] / 118[?] / New Albany / Yes",
+  "note": "Burial block, faint; the last numeral of the licence illegible (verifier)."
  }
 ]
