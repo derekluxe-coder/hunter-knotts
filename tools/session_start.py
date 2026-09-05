@@ -43,6 +43,20 @@ def main():
         growth_queue.print_queue(growth_queue.build(), limit=12)
     except Exception as e:
         print(f"(growth queue unavailable: {e})")
+    section("ROUTES for the top of the queue (tools/routes.py) — name the route before opening a page")
+    try:
+        import routes as _routes
+        q = growth_queue.build()
+        seen = []
+        for r in q["empty_slots"]:
+            if r["child_ahn"] not in seen:
+                seen.append(r["child_ahn"])
+            if len(seen) >= 4:
+                break
+        for a in seen:
+            print("\n".join(_routes.routes_for(a)))
+    except Exception as e:
+        print(f"(routes unavailable: {e})")
     section("conflicts by status")
     try:
         cf = json.load(open(os.path.join(REC, "conflicts.json"), encoding="utf-8"))

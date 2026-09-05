@@ -27,6 +27,39 @@ slot you are on. (Why: the conflict list is the only computed target this record
 ever had, so every session was handed problems and never gaps — 117 empty slots sat
 beside the chart unlisted while 4 Sep and 5 Sep were spent verifying one word.)
 
+DEREK'S LINE PRIORITIES come first (record/priorities.json, his words, his order; the
+queue marks them *): Thomas Hunter (128/129), then the Moore, Stephens and Birkinbine
+lines. Generation order applies after them.
+
+THROUGHPUT — Derek, 5 Sep 03:20: "one to three cards in 24 hours is WAY TOO LOW."
+The design that answers it, and every session runs it this way:
+  LANE A — Derek's Chrome (FamilySearch as DerekMHunter, Ancestry, newspapers.com,
+    Find a Grave). ONE lane, the orchestrator only, serial. It does not read or
+    transcribe there: it LOCATES and CAPTURES — search, open the image, screenshot at
+    zoom, save, move to the next record. A capture is 3-5 minutes. Batch the lane:
+    collect every record the top slots need before reading any of them.
+  LANE B — free archives, no login: catalog.archives.gov, Chronicling America and
+    Hoosier State Chronicles (newspapers, OCR), Internet Archive county histories
+    (leads only), Matricula frames. Parallel research subagents, one per line, each
+    returning URLs + downloaded evidence files + verbatim quotes with page numbers,
+    never conclusions. They do not touch record/.
+  LANE C — reading: blind controlled readers (rule 26) for anything handwritten, in
+    parallel, one target id per question; typed certificates are read by the
+    orchestrator at magnification with the OCR cross-check. Every reading is
+    registered with its crop (rule 22).
+  ONE WRITER — only the orchestrator edits record/ and only through the gates.
+  VERIFIER — before each publish, a fresh subagent that did NOT do the research opens
+    every newly registered image and checks each new quote against it, blind to the
+    researcher's notes. A quote it cannot confirm is withdrawn before the publish.
+  BATCHED PUBLISH — the publish cycle costs ~10 minutes; do not pay it per slot. Publish
+    (READY, --deploy, --verify-live, commit, push) every 90 minutes and at close-out,
+    and immediately after any slot is FILLED.
+  HOURS — a night run goes 1:00 AM to 7:00 AM Eastern (six hours), not three, and
+    stops early only when the priority lines are exhausted or the laptop is gone.
+  TARGET — measured per run and reported: slots FILLED (people added or links
+    confirmed), CLOSED (enumerated negatives), BLOCKED. A run that resolves fewer than
+    five slots reports why, slot by slot, in the same shape.
+
 THE LOOP, per slot:
   1. Name the determinate route BEFORE opening anything (rule 10b): what record,
      created by what body, names this child's parents? Both routes if two exist
@@ -39,7 +72,8 @@ THE LOOP, per slot:
   3. Capture the image, register it (media/ + sources.json), write the events with
      quotes, add the person, link the ahn. Illegible = recorded as illegible.
   4. `python publish.py` must say READY. Then `--deploy`, `--verify-live`, commit
-     (ASCII message), push. Every slot filled is published the same session.
+     (ASCII message), push — batched as above; every FILLED slot is published the
+     same session, after the verifier pass.
   5. Report the scorecard delta in RESUME's shape. Next slot.
   If a slot cannot be filled: log the negative (rule 19/25 coverage), mark it, move
   on. Never spend more than the first hour of a session on tooling; if a tool breaks,
@@ -50,16 +84,19 @@ and logged into FamilySearch / Ancestry / newspapers.com. Everything else is the
 session's job. He does not want to be asked; he wants the scorecard to move.
 
 THE NIGHT SHIFT: a scheduled Cowork task "Hunter-Knotts: complete the chart (nightly)"
-(id trig_014ETCVgmnvK6rhSv3ZZBEES) fires every night at 1:00 AM Eastern, bound to the
-laptop with this folder pre-approved, and runs the loop above for up to three hours
-or three slots. An interactive session must not overlap it: before 1:00-4:30 AM ET
-work, check out\runner.log for a job in flight and stop, or pause the task first.
+(id trig_014ETCVgmnvK6rhSv3ZZBEES) exists but is PAUSED until Derek can approve its
+laptop binding (the approval never surfaced on 5 Sep). Until then the night shift runs
+inside the 5 Sep Cowork session by a self-scheduled reminder at 1:00 AM Eastern, six
+hours, the lanes above. An interactive session must not overlap it: before 1:00-7:30
+AM ET work, check out\runner.log for a job in flight and stop.
 Two sessions editing record/ at once is the one way to corrupt the record.
 
 ## 1. First action
 
 1. `python tools\session_start.py` (on the laptop, via the runner) — last five commits,
-   THE GROWTH QUEUE, conflict counts, engine ledger, runner/token/remote state.
+   THE GROWTH QUEUE (priority lines first), THE ROUTES for its top slots
+   (tools/routes.py: which record names the parents, who holds it, which lane),
+   conflict counts, engine ledger, runner/token/remote state.
 2. Read record/RESUME.md for the rules and the computed scorecard. Never retype either
    computed block.
 3. Run the gate (see §3) and confirm READY.

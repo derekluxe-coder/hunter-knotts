@@ -73,27 +73,50 @@ def build():
                 "negatives_logged": [n.get("negative_id") for n in negs if n.get("negative_id")],
                 "child_open_conflicts": open_conf.get(a, []),
             })
-    slots.sort(key=lambda r: (r["generation"], r["slot"]))
+    # Derek's stated line priorities (record/priorities.json) come first, in his order:
+    # a slot is on a priority line if its child is the named person or that person's
+    # ancestor (child_ahn >> k == named ahn for some k >= 0).
+    pri = [x.get("ahn") for x in (_load("priorities.json", {}) or {}).get("lines", []) if isinstance(x.get("ahn"), int)]
+    def _rank(r):
+        for i, a in enumerate(pri):
+            c = r["child_ahn"]
+            while c >= a:
+                if c == a:
+                    return i
+                c >>= 1
+        return len(pri)
+    for r in slots:
+        r["priority_rank"] = _rank(r)
+        r["priority_line"] = r["priority_rank"] < len(pri)
+    slots.sort(key=lambda r: (r["priority_rank"], r["generation"], r["slot"]))
+    def _urank(a):
+        for i, x in enumerate(pri):
+            c = a
+            while c >= x:
+                if c == x:
+                    return i
+                c >>= 1
+        return len(pri)
     undocumented = [{"ahn": a, "name": p.get("name"), "generation": a.bit_length(),
-                     "living": bool(p.get("living"))}
-                    for a, p in sorted(chart.items()) if not by_ahn.get(a)]
+                     "living": bool(p.get("living")), "priority_line": _urank(a) < len(pri)}
+                    for a, p in sorted(chart.items(), key=lambda kv: (_urank(kv[0]), kv[0])) if not by_ahn.get(a)]
     return {"chart_persons": len(chart), "empty_slots": slots, "undocumented_chart_persons": undocumented}
 
 def print_queue(q, limit=25):
     print(f"GROWTH QUEUE — computed from record/ (chart persons {q['chart_persons']}; "
           f"empty parent slots beside them {len(q['empty_slots'])}; "
           f"chart persons with no sourced event {len(q['undocumented_chart_persons'])})")
-    print("  slot  gen side    child ahn  child                          route              child's events on file / negatives")
+    print("  slot  gen side    child ahn  child                          route              child's events on file / negatives   (* = Derek's priority lines, record/priorities.json)")
     for r in q["empty_slots"][:limit]:
         ev = ",".join(r["child_events"]) if r["child_events"] else "NONE"
         neg = (" neg:" + ",".join(r["negatives_logged"])) if r["negatives_logged"] else ""
         conf = (" conflict:" + ",".join(r["child_open_conflicts"])) if r["child_open_conflicts"] else ""
-        print(f"  {r['slot']:5d}  {r['generation']:2d} {r['side']:7s} {r['child_ahn']:5d}      "
+        print(("* " if r.get("priority_line") else "  ") + f"{r['slot']:5d}  {r['generation']:2d} {r['side']:7s} {r['child_ahn']:5d}      "
               f"{str(r['child'])[:30]:30s} {r['route_hint'][:18]:18s} {ev[:40]}{neg}{conf}")
     if len(q["empty_slots"]) > limit:
         print(f"  ... {len(q['empty_slots']) - limit} more (python tools/growth_queue.py --all)")
     print("  UNDOCUMENTED chart persons (no sourced event; document them or they stay UNVERIFIED):")
-    print("  " + "; ".join(f"{u['ahn']} {u['name']}" + (" (living)" if u["living"] else "")
+    print("  " + "; ".join(("* " if u.get("priority_line") else "") + f"{u['ahn']} {u['name']}" + (" (living)" if u["living"] else "")
                            for u in q["undocumented_chart_persons"]))
 
 if __name__ == "__main__":
