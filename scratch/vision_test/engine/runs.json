@@ -4066,5 +4066,249 @@
   },
   "answer": "no Hei- entries in this band (band is the G-section)",
   "confidence": "high"
+ },
+ {
+  "run_id": "m321-father-name__cowork-fable__20260905_040359",
+  "target_id": "m321-father-name",
+  "reader": "cowork-fable",
+  "ts": "20260905_040359",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Oct",
+   "c2": "alexandria",
+   "c3": "England"
+  },
+  "answer": "James Mom (surname unresolved: M-[o/a]-[m/nn]-[flourish])",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m321-father-name__cowork-opus__20260905_040359",
+  "target_id": "m321-father-name",
+  "reader": "cowork-opus",
+  "ts": "20260905_040359",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "England",
+   "c2": "Alexandra",
+   "c3": "Oct"
+  },
+  "answer": "James Mo[--] (given name \"James\" medium confidence; surname unresolvable past initial \"Mo\")",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m321-mother-name__cowork-fable__20260905_040400",
+  "target_id": "m321-mother-name",
+  "reader": "cowork-fable",
+  "ts": "20260905_040400",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Oct",
+   "c2": "Alexandria",
+   "c3": "England"
+  },
+  "answer": "He[n/u]t Barn[e/a]by (given name unresolved as a name; surname Barneby/Barnaby)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m321-mother-name__cowork-opus__20260905_040400",
+  "target_id": "m321-mother-name",
+  "reader": "cowork-opus",
+  "ts": "20260905_040400",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "England",
+   "c2": "Alexandria",
+   "c3": "Oct"
+  },
+  "answer": "Hen?t Barney",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m322-father-name__cowork-fable__20260905_044125",
+  "target_id": "m322-father-name",
+  "reader": "cowork-fable",
+  "ts": "20260905_044125",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Lardner",
+   "c2": "Madison"
+  },
+  "answer": "David B[a/u]rk[m|in][a/o]n (best-fit David Barkman; B/P, a/u, m/in, terminal s unresolved)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m322-father-name__cowork-opus__20260905_044125",
+  "target_id": "m322-father-name",
+  "reader": "cowork-opus",
+  "ts": "20260905_044125",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Fa[?]t[?]er",
+   "c2": "Madison"
+  },
+  "answer": "David B[a/u]rkh[o]l[d]er (Burkholder / Barkholder; Burkhalter possible)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m322-mother-name__cowork-fable__20260905_044125",
+  "target_id": "m322-mother-name",
+  "reader": "cowork-fable",
+  "ts": "20260905_044125",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Lardner",
+   "c2": "Madison"
+  },
+  "answer": "Louella [C/E/O]g[i/e/a][r/n] — given name tentative, surname unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m324-hh42-lines5-7__cowork-fable__20260905_044126",
+  "target_id": "m324-hh42-lines5-7",
+  "reader": "cowork-fable",
+  "ts": "20260905_044126",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Catharine"
+  },
+  "answer": "[6] — — Sarah Ann \" 23 F W — — Ind. / [7] — — Nathaniel \" 2 M W — — \" / [8] 43 43 George Hoover(v uncertain) 36(6 probable) M W Farmer 5000 Va",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m324-hh42-lines5-7__cowork-opus__20260905_044127",
+  "target_id": "m324-hh42-lines5-7",
+  "reader": "cowork-opus",
+  "ts": "20260905_044127",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Catharine"
+  },
+  "answer": "line 6: [blank dwelling] [blank family] / Sarah Ann [ditto surname] / 23 [2nd digit 3-or-5] / F / W / [no occupation] / [no value] / Ind — line 7: [blank] [blank] / Nathaniel [ditto surname] / 2 / M / W / [no occupation] / [no value] / [ditto = Ind] — line 8: 43 / 43 / George Hoover [H uncertain; 4th letter v-or-p, i.e. Hoover-or-Hooper] / 36 / M / W / Farmer / 5000 / Va [V uncertain]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m322-father-name-fullres__cowork-fable__20260905_052007",
+  "target_id": "m322-father-name-fullres",
+  "reader": "cowork-fable",
+  "ts": "20260905_052007",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Boone",
+   "c2": "Madison"
+  },
+  "answer": "David B[a/u][r/n]?[k/h]??[t/d]??[unresolved]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m322-father-name-fullres__cowork-opus__20260905_052008",
+  "target_id": "m322-father-name-fullres",
+  "reader": "cowork-opus",
+  "ts": "20260905_052008",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Madison",
+   "c2": "Boone"
+  },
+  "answer": "David [surname unresolvable]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m322-mother-name-fullres__cowork-fable__20260905_052008",
+  "target_id": "m322-mother-name-fullres",
+  "reader": "cowork-fable",
+  "ts": "20260905_052008",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Boone",
+   "c2": "Madison"
+  },
+  "answer": "[S/L]ara[h][+unresolved strokes] Le[g?]i[s?] (partial reading; bracketed letters unresolvable)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m322-mother-name-fullres__cowork-opus__20260905_052009",
+  "target_id": "m322-mother-name-fullres",
+  "reader": "cowork-opus",
+  "ts": "20260905_052009",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Boone",
+   "c2": "Michigan"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m324-hh42-line5__cowork-fable__20260905_052009",
+  "target_id": "m324-hh42-line5",
+  "reader": "cowork-fable",
+  "ts": "20260905_052009",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Catharine",
+   "c2": "Farmer"
+  },
+  "answer": "42 | 42 | David Birkinbine | 26 (second digit uncertain, 6 or 0) | M | W | Farmer | [blank] | Ohio",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m324-hh42-line5__cowork-opus__20260905_052010",
+  "target_id": "m324-hh42-line5",
+  "reader": "cowork-opus",
+  "ts": "20260905_052010",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Catharine"
+  },
+  "answer": "42 | 42 | David B-i-r-[k/h]-i-n-b-i-[n/r]-e (best fit \"Birkinbine\") | age 2[0?] | M | W | Farmer | real estate blank | Ohio",
+  "confidence": "medium"
  }
 ]

@@ -712,5 +712,327 @@
   "scale": 6,
   "text_read": "Heinlein[in] [initial H best fit by every reader who named one; K/W/Sch not excluded by one]",
   "note": "Line 3, first word (the maiden surname after 'nata'). Controlled reads 5 Sep 2026, engine targets e0060-mother-name and e0060-mother-surname. The crop is cut at the right edge; the feminine -in ending sits just outside it."
+ },
+ {
+  "reading_id": "E0248-deathdate",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.574,
+   0.2752,
+   0.9596,
+   0.3262
+  ],
+  "scale": 4,
+  "text_read": "Dec 13 1922",
+  "note": "DATE OF DEATH field."
+ },
+ {
+  "reading_id": "E0248-fullname",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.4484,
+   0.2141,
+   0.8072,
+   0.2752
+  ],
+  "scale": 4,
+  "text_read": "Mattie Elyza Word",
+  "note": "FULL NAME field; 'Word' is the clerk's spelling of Ward."
+ },
+ {
+  "reading_id": "E0249-dob",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.2511,
+   0.3976,
+   0.4215,
+   0.4383
+  ],
+  "scale": 4,
+  "text_read": "Oct 20 1867",
+  "note": "DATE OF BIRTH field; same crop served as control 'Oct' in the engine runs."
+ },
+ {
+  "reading_id": "E0250-father",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.2691,
+   0.6116,
+   0.5022,
+   0.6779
+  ],
+  "scale": 4,
+  "text_read": "James Mo[?] [fable: 'James Mom' surname unresolved; opus: 'James Mo[--]']",
+  "note": "NAME OF FATHER. Engine target m321-father-name, two blind readers, controls passed."
+ },
+ {
+  "reading_id": "E0250-mother",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.2691,
+   0.6983,
+   0.5381,
+   0.7594
+  ],
+  "scale": 4,
+  "text_read": "Hen[?]t B[a/o]rn[e/a][?]y [fable: 'He[n/u]t Barn[e/a]by'; opus: 'Hen?t Barney']",
+  "note": "MAIDEN NAME OF MOTHER. Engine target m321-mother-name, two blind readers, controls passed; they differ on one stroke of the surname."
+ },
+ {
+  "reading_id": "E0251-husband",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.2422,
+   0.3517,
+   0.4753,
+   0.4077
+  ],
+  "scale": 4,
+  "text_read": "Chas Word",
+  "note": "NAME OF HUSBAND field."
+ },
+ {
+  "reading_id": "E0252-burial",
+  "image": "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+  "image_sha256": "ee9a64b57dedad98",
+  "box_fractional": [
+   0.565,
+   0.7849,
+   0.9596,
+   0.8512
+  ],
+  "scale": 4,
+  "text_read": "Elwood Ind / Dec 16 1922",
+  "note": "PLACE and DATE OF BURIAL fields."
+ },
+ {
+  "reading_id": "E0255-deathdate",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.581,
+   0.2843,
+   0.9598,
+   0.4454
+  ],
+  "scale": 1.4,
+  "text_read": "Dec. 31 1912 / attended Aug. 28 1912 to Dec. 23 1912 / last saw him alive Dec. 23 1912",
+  "note": "DATE OF DEATH and attendance lines."
+ },
+ {
+  "reading_id": "E0255-fullname",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3284,
+   0.1918,
+   1.0,
+   0.2741
+  ],
+  "scale": 1.2,
+  "text_read": "Nathaniel Birkinbine",
+  "note": "FULL NAME field, ink."
+ },
+ {
+  "reading_id": "E0257-census",
+  "image": "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+  "image_sha256": "a20ecd46761e7f83",
+  "box_fractional": [
+   0.0,
+   0.1473,
+   1.0,
+   0.3253
+  ],
+  "scale": 2,
+  "text_read": "42 42 David Birkinbine 26 m w Farmer [blank] Ohio / Sarah Ann [ditto] 23 f w [blank] [blank] Ind / Nathaniel [ditto] 2 m w [blank] [blank] [ditto] / 43 43 George Hoover 36 m w Farmer 5000 Va",
+  "note": "Lines 5-8 of the 1850 sheet; engine targets m324-hh42-line5 and m324-hh42-lines5-7, four runs, all controls passed."
+ },
+ {
+  "reading_id": "E0259-informant",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.2475,
+   0.7845,
+   0.581,
+   0.8633
+  ],
+  "scale": 2,
+  "text_read": "Margret Birkinbine / Alexandria [rest faint]",
+  "note": "Informant and address."
+ },
+ {
+  "reading_id": "E0261-line5",
+  "image": "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+  "image_sha256": "a20ecd46761e7f83",
+  "box_fractional": [
+   0.0,
+   0.1473,
+   1.0,
+   0.2329
+  ],
+  "scale": 2,
+  "text_read": "42 42 David Birkinbine 26 m w Farmer [blank] Ohio",
+  "note": "Line 5; engine target m324-hh42-line5 (fable, opus), tier B."
+ },
+ {
+  "reading_id": "E0263-lines6-8",
+  "image": "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+  "image_sha256": "a20ecd46761e7f83",
+  "box_fractional": [
+   0.0,
+   0.2123,
+   1.0,
+   0.3253
+  ],
+  "scale": 2,
+  "text_read": "Sarah Ann [ditto] 23 f w [blank] [blank] Ind / Nathaniel [ditto] 2 m w [blank] [blank] [ditto] / 43 43 George Hoover 36 m w Farmer 5000 Va",
+  "note": "Lines 6-8; engine target m324-hh42-lines5-7 (fable, opus), tier B."
+ },
+ {
+  "reading_id": "E0266-bpmother",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3107,
+   0.6989,
+   0.5052,
+   0.7434
+  ],
+  "scale": 3,
+  "text_read": "Henry Co",
+  "note": "BIRTHPLACE OF MOTHER, pencil."
+ },
+ {
+  "reading_id": "E0256-bpdeceased",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3107,
+   0.5276,
+   0.581,
+   0.579
+  ],
+  "scale": 3,
+  "text_read": "Ha[??]ry Co Ind [county word not resolved; 'Co Ind' faint]",
+  "note": "BIRTHPLACE OF DECEASED, pencil. Box widened 5 Sep 2026 after the verifier found 'Ind' outside the first crop; image re-opened."
+ },
+ {
+  "reading_id": "E0257-father",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3107,
+   0.5653,
+   0.5607,
+   0.6201
+  ],
+  "scale": 3,
+  "text_read": "David B[irkinbine] [orchestrator 'David Birkinbine'; blind: fable 'David B[a/u][r/n]?[k/h]??[t/d]??', opus 'David [surname unresolvable]'; verifier 'David B' + unresolved]",
+  "note": "NAME OF FATHER, pencil. Box raised 5 Sep 2026 to include the ascenders (verifier); image re-opened. Engine target m322-father-name-fullres, tier B; surname unresolved to every reader but the orchestrator."
+ },
+ {
+  "reading_id": "E0257-mother",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3157,
+   0.6595,
+   0.5178,
+   0.7006
+  ],
+  "scale": 3,
+  "text_read": "[S/L]ara[h] [C/L/G]a[??] [orchestrator 'Sarah Carr'; blind fable '[S/L]ara[h][+unresolved strokes] Le[g?]i[s?]'; verifier '[S/L]ara[h]' + C/L/G; opus VOID]",
+  "note": "MAIDEN NAME OF MOTHER, pencil. Engine target m322-mother-name-fullres; fable passed controls (SINGLE), opus VOID on the Madison control; verifier could not resolve the surname."
+ },
+ {
+  "reading_id": "E0265-bpfather",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3107,
+   0.6166,
+   0.581,
+   0.6612
+  ],
+  "scale": 3,
+  "text_read": "Heny Co Ind",
+  "note": "BIRTHPLACE OF FATHER, pencil, faint. Box widened 5 Sep 2026 to include 'Ind' (verifier); image re-opened."
+ },
+ {
+  "reading_id": "E0256-dob",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.2475,
+   0.3083,
+   0.581,
+   0.4454
+  ],
+  "scale": 1.5,
+  "text_read": "1848 / June / 22 [a separate heavier '1'-shaped stroke above the second 2] / 64 years 6 months 9 days",
+  "note": "DATE OF BIRTH and AGE fields; the year 1848 is written left of the (Month) label; the stray stroke above the day noted by the verifier."
+ },
+ {
+  "reading_id": "E0259-marital",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.2475,
+   0.4385,
+   0.581,
+   0.5344
+  ],
+  "scale": 1.5,
+  "text_read": "maried / Nathaniel Birkinbine",
+  "note": "Marital status (lower-case m, one r) and NAME OF HUSBAND OR WIFE (carries the deceased's own name)."
+ },
+ {
+  "reading_id": "E0260-occupation",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.3107,
+   0.7434,
+   0.5052,
+   0.7845
+  ],
+  "scale": 3,
+  "text_read": "[F/L]armer [orchestrator: Farmer]",
+  "note": "OCCUPATION OF DECEASED; the capital serves for F and L in this hand (verifier); the word failed as a blind control on the low-resolution stitch."
+ },
+ {
+  "reading_id": "E0258-burial",
+  "image": "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+  "image_sha256": "948984886c1c5b4e",
+  "box_fractional": [
+   0.581,
+   0.7777,
+   0.9598,
+   0.9455
+  ],
+  "scale": 1.4,
+  "text_read": "Parkview / Jan 3 191[2] / W. [A/S]. Heritage / 1309 / Alexandria / Yes",
+  "note": "Burial block; the burial year's last digit reads 2 (sic); the undertaker's second initial A or S."
+ },
+ {
+  "reading_id": "E0261-header",
+  "image": "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg",
+  "image_sha256": "1d097af21182ebca",
+  "box_fractional": [
+   0.0,
+   0.1639,
+   1.0,
+   0.9016
+  ],
+  "scale": 2,
+  "text_read": "Jefferson Township / County of Henry / State of Indiana / 2nd day of October 1850 / John W. Grubbs Ass't Marshal / 386 / 771",
+  "note": "Sheet header on the zoomed capture; gives the date and place cited for household 42."
  }
 ]

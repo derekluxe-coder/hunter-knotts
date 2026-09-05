@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "England",
+   "name": "e",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Alexandria",
+   "name": "a",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Oct",
+   "name": "o",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop is the handwritten entry in the NAME OF FATHER field of a 1922 death certificate. Transcribe it letter by letter: first the given name, then the surname. Describe the strokes of each letter before naming it; note where a letter may be omitted or run together; mark every letter that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

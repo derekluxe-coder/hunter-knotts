@@ -1,0 +1,138 @@
+[external reader: cowork-opus (model claude-opus-5), blind folder only (prompt.txt, c1.jpg, c2.jpg, t1.jpg). Round 1 on media/324 (1850 census, Jefferson Twp, Henry Co., Ind., household 42 detail crop). The target crop was built for lines 5-7 but as built it did not include line 5 (David's line); the reply covers lines 6-8. Reply saved verbatim by the orchestrator from the subagent transcript; reply completed 2026-09-05 05:07 ET. Control readings: c1=Farmer c2=Catharine.]
+
+I've read the prompt and all three images. Here is my analysis.
+
+---
+
+## CONTROL IMAGES
+
+**c1.jpg** — a single word, one line, written on a ruled line with a heavy baseline rule beneath.
+
+Letter by letter:
+- **F** — tall looped ascender with a distinct cross-stroke; the loop closes low and the crossbar runs through it. Consistent with a script capital F of this period (a capital S in the same hand would lack the mid-height bar).
+- **a** — small closed round bowl
+- **r** — low shouldered r, running straight into the next stroke
+- **m** — two-shoulder minim group
+- **e** — small loop, partly filled with ink
+- **r** — terminal r with a short shoulder and flat exit stroke
+
+The middle of the word degrades into an almost undifferentiated minim run (`rmer` = 5 near-identical shoulders), which is characteristic of this clerk's hand rather than a defect in the image. The word count of shoulders and the surrounding letters both support **Farmer**. This is corroborated internally: the same word, in the same hand, appears in the occupation column of line 8 of the target crop.
+
+**c1 = Farmer**
+
+**c2.jpg** — a single word plus the beginning of the adjacent column.
+
+Letter by letter:
+- **C** — capital C, single sweep with a small inner curl at the top
+- **a** — round bowl
+- **t** — ascender with a clear cross-stroke
+- **h** — full looped ascender, taller than the t
+- **a** — round bowl (this is a genuine **a**, not an e: the stroke closes into a bowl and there is no upper loop — so *Cath**a**rine*, not *Catherine*)
+- **r** — shouldered r
+- **i** — short minim, dotted
+- **n** — single shoulder
+- **e** — final loop with exit stroke
+
+To the right of the word, past the column rule, there is a separate small **a**-shaped stroke belonging to the next column — not part of the word. Beneath, the top of the following line is partially visible (an ascender group, illegible in this crop, possibly beginning "Jos-"); not part of the control.
+
+**c2 = Catharine**
+
+---
+
+## TARGET (t1.jpg)
+
+Three consecutive lines; the printed line numbers **6**, **7**, **8** are visible at the right edge, confirming line order and that these are three successive schedule lines. Lines 6 and 7 continue a household begun above the crop; line 8 opens a new dwelling.
+
+### Line 6
+
+- **Dwelling no.:** blank
+- **Family no.:** blank
+- **Name:** first element, letter by letter —
+  - **S** *(ambiguous)* — tall looped capital with a crossing stroke near the baseline. In this hand this glyph is **not** separable from the capital F of "Farmer" (c1 / line 8) at this resolution. I read it as S because of the letters that follow, but **the stroke itself does not decide between S and F.**
+  - **a** — round bowl
+  - **r** — shoulder
+  - **a** — round bowl
+  - **h** — looped ascender
+  - → **Sarah** (initial capital flagged)
+  - **A** — capital A, round bowl with a leading entry stroke
+  - **n** — shoulder
+  - **n** — shoulder with terminal exit
+  - → **Ann** (the two shoulders are a minim pair; "Aun"/"Amn" cannot be excluded on stroke evidence alone, but "Ann" is the reading)
+- **Ditto mark** (a small double tick) follows in the surname position — surname repeats from the line above, which lies outside this crop, so **the surname is not recoverable from this image.**
+- **Age:** two digits — **2** (clear, flat-topped script 2 with a curled base), then **3** *(uncertain)* — the second digit shows a rounded lower bowl and an upper element that does not fully resolve; **3 and 5 are both admissible.** Reading **23**, second digit flagged.
+- **Sex:** **F** — looped script F
+- **Color:** **W**
+- **Occupation:** blank
+- **Value of real estate:** effectively blank. There is a single small isolated dot high in this column; it is a stray mark or the tail of a descender from the line above, **not a digit** — no numeral strokes are present.
+- **Birthplace:** **I-n-d** — capital I in the looped script form (which in this hand could also be traced as a J or S, but the following "nd" fixes the abbreviation), then **n** shoulder, then **d** with a short ascender. → **Ind** (Indiana)
+
+### Line 7
+
+- **Dwelling no.:** blank
+- **Family no.:** blank
+- **Name:** letter by letter —
+  - **N** — capital N, two-humped script form *(at this size the glyph is close to a script H or M; N is the reading given the letters that follow)*
+  - **a** — round bowl
+  - **t** — crossed ascender
+  - **h** — looped ascender, taller
+  - **a** — round bowl
+  - **n** — shoulder
+  - **i** — short minim, dotted
+  - **e** — small loop
+  - **l** — tall final loop
+  - → **Nathaniel**
+- **Ditto mark** in the surname position — same surname as above; again **not recoverable** from this crop.
+- **Age:** a single digit, **2** — script 2 with a curled foot. No second digit follows; the column is otherwise empty. *(Flagged lightly: an 8 in this hand can approach this shape, but the open base favours 2.)*
+- **Sex:** **M**
+- **Color:** **W**
+- **Occupation:** blank
+- **Value of real estate:** blank
+- **Birthplace:** **ditto mark** (double tick), i.e. same as line 6 = **Ind**
+
+### Line 8
+
+- **Dwelling no.:** **4-3** → **43** (the 3 is slightly blunt; 43 is the reading)
+- **Family no.:** **4-3** → **43**
+- **Name:** letter by letter —
+  - **G** — capital G with a looped bowl
+  - **e** — small loop
+  - **o** — round
+  - **r** — shoulder
+  - **g** — descender loop
+  - **e** — terminal loop
+  - → **George**
+  - **H** *(uncertain)* — a two-lobed looped capital with a leading flourish; consistent with a script capital H, but K cannot be firmly excluded at this resolution
+  - **o** — round
+  - **o** — round
+  - **v** *(uncertain)* — a pointed stroke between the second o and the following e. **I cannot confirm whether a descender is present**, so **v** and **p** are both admissible here (i.e. Hoover vs Hooper). I do not see a descender, which favours v, but this is the weakest letter in the crop.
+  - **e** — small loop
+  - **r** — terminal shouldered r *(an -n ending cannot be entirely excluded, but the flat exit stroke favours r)*
+  - → **Hoover** (with the 1st and 4th letters flagged)
+- **Age:** **3-6** → **36** (both digits clear)
+- **Sex:** **M**
+- **Color:** **W**
+- **Occupation:** **F-a-r-m-e-r** → **Farmer** — the same word-image as control c1, matching stroke for stroke
+- **Value of real estate:** **5-0-0-0** → **5000**, written with a raised separating dot between the 5 and the zeros ("5.000" = 5,000). Four numeral positions; no fifth digit.
+- **Birthplace:** **V** *(uncertain)* — rounded left lobe rising to a right upstroke; script capital V, though a script capital P in this hand is a near neighbour — then **a**. → **Va** (Virginia), capital flagged.
+
+### Unresolvable / flagged strokes, collected
+
+| Location | Stroke | Problem |
+|---|---|---|
+| L6 name | initial capital of "Sarah" | S vs F indistinguishable in this hand |
+| L6 name | surname | ditto mark — content lies above the crop, not recoverable |
+| L6 age | 2nd digit | 3 vs 5 |
+| L6 real estate | isolated dot | stray mark, not a numeral |
+| L7 name | initial capital of "Nathaniel" | N vs H/M (resolved by context, not by stroke) |
+| L7 name | surname | ditto mark — above the crop |
+| L7 age | single digit | 2 vs 8 (2 favoured) |
+| L8 surname | initial capital | H vs K |
+| L8 surname | 4th letter | v vs p (Hoover vs Hooper) — weakest stroke in the crop |
+| L8 surname | final letter | r vs n (r favoured) |
+| L8 birthplace | capital | V vs P |
+
+Note on household structure: lines 6 and 7 (both dittoing an unseen surname) belong to the household above; the new dwelling/family 43 opens on line 8 with George Hoover. The two are therefore **different households**, and "Sarah Ann" and "Nathaniel" should **not** be attached to the Hoover surname on the strength of this crop.
+
+**Confidence rationale:** the schedule's structure, the column assignments, the ages 36/2, the occupation, and the 5000 valuation are secure. The occupation matching control c1 exactly is a strong calibration check. Doubt is concentrated in three capitals and one medial letter, none of which resolve further at this magnification — so medium, not high.
+
+FINAL CONTROLS: c1=Farmer c2=Catharine | TARGET: line 6: [blank dwelling] [blank family] / Sarah Ann [ditto surname] / 23 [2nd digit 3-or-5] / F / W / [no occupation] / [no value] / Ind — line 7: [blank] [blank] / Nathaniel [ditto surname] / 2 / M / W / [no occupation] / [no value] / [ditto = Ind] — line 8: 43 / 43 / George Hoover [H uncertain; 4th letter v-or-p, i.e. Hoover-or-Hooper] / 36 / M / W / Farmer / 5000 / Va [V uncertain] | CONFIDENCE: medium

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "f",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Catharine",
+   "name": "c",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds THREE consecutive lines of an 1850 census population schedule (columns: dwelling no., family no., name, age, sex, color, occupation, value of real estate, birthplace). Transcribe each line in full, letter by letter for the names and birthplaces, digit by digit for the ages; a ditto mark means 'same as above'. Mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

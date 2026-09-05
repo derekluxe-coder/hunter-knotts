@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "f",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Catharine",
+   "name": "c",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds ONE line (possibly with slivers of the lines above and below) of an 1850 census population schedule: columns dwelling no., family no., name, age, sex, color, occupation, value of real estate, birthplace. Transcribe the line in full, letter by letter for the name, occupation and birthplace, digit by digit for the numbers. Mark every letter or digit that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

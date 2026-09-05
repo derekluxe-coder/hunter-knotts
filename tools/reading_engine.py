@@ -206,7 +206,10 @@ def parse_final(out: str):
         return None
     line = m.group(1)
     ctrls = dict(re.findall(r"(c\d+)=\s*([^\s|]+)", line))
-    tgt = re.search(r"TARGET:\s*([^|]+)", line)
+    # 5 Sep 2026: a census-row target is itself pipe-delimited ("42 | 42 | David ... | Ohio"),
+    # so take everything up to the CONFIDENCE field first; fall back to the old first-pipe cut.
+    tgt = (re.search(r"TARGET:\s*(.+?)\s*\|\s*CONFIDENCE:", line)
+           or re.search(r"TARGET:\s*([^|]+)", line))
     conf = re.search(r"CONFIDENCE:\s*(\w+)", line)
     return {"controls": ctrls, "target": (tgt.group(1).strip() if tgt else ""),
             "confidence": (conf.group(1).lower() if conf else "")}

@@ -1,0 +1,69 @@
+[external reader: cowork-opus (model claude-opus-5), blind folder only (prompt.txt, c1.jpg, c2.jpg, t1.jpg). Round 2 on the FULL-RESOLUTION media/322 (3959x2919 tile capture), NAME OF FATHER field. Reply saved verbatim by the orchestrator from the subagent transcript; reply completed 2026-09-05 05:29 ET. Control readings: c1=Madison c2=Boone.]
+
+I read the prompt, then the two controls, then the target (with a second pass on c1 and t1). Here is my full reading.
+
+---
+
+## CONTROL 1 (c1.jpg)
+
+Crop sits under the printed header "…CE OF DEATH". One pencil word on the dotted rule; a partial letter from the line below intrudes at bottom right.
+
+- **Stroke 1** (broad, three descending humps with a leading hook, sitting on and slightly above the rule) — cursive capital **M**. The exit off the last hump reads as an extra minim; I discount it.
+- **Stroke 2** — a closed round bowl at x-height, joined at the baseline → **a** (not "c"; the bowl closes).
+- **Stroke 3** — a bowl-plus-tall-looped-ascender written as one unit, ascender to roughly 2× x-height → **d**.
+- **Stroke 4** — a single short minim with a clear dot above it → **i**.
+- **Stroke 5** — a form that rises to a *point* well above x-height, with a rounded left shoulder, then drops to the baseline. Critically, **nothing descends below the rule here** → **s**. (This is the letter that decides the word: a "g" would hang a descender below the line, and the area under this form is clean.)
+- **Stroke 6** — closed round letter at x-height → **o**.
+- **Stroke 7** — arch, two feet → **n**.
+- **Stroke 8** — a long terminal sweep to the right, no letter value.
+
+**c1 = Madison.** My first impression was "Michigan"; I rejected it because that reading requires a descending "g" at stroke 5 and there is no descender. Alternative not fully excluded: *Michigan* (low likelihood).
+
+## CONTROL 2 (c2.jpg)
+
+- Tall stem entered with a small top hook, then two bowls stacked on its right, closing to the baseline → capital **B**.
+- Closed round letter → **o**.
+- Second closed round letter → **o**.
+- Arch with two feet → **n**.
+- Terminal loop rising right, then a long tail → **e**.
+
+**c2 = Boone.** (Both controls are Indiana county names, which is internally consistent for a "place of death" county blank.)
+
+**Calibration learned from the controls:** this scribe writes *d* as bowl + tall loop in one motion; *s* as a peaked, non-descending form; capital *B* as hooked stem + right bowls; and terminates words with a long rightward flourish.
+
+---
+
+## TARGET (t1.jpg) — NAME OF FATHER
+
+Thin, hard pencil, much lighter than the controls. The form's ruled line runs straight through the writing and destroys the lower half of the right portion. There is bleed-through from the line below (marks at the bottom edge, and a "D"-like curl at bottom right).
+
+### Given name (left, ends about ⅓ across)
+
+1. **Large capital**: pen starts high, sweeps left and down into a broad oval, returns to the baseline, and crosses itself in a knot at mid-height on the right before exiting into the next letter at x-height. Broad round loop, not a narrow stem — so not B. Exit from mid-height with a knot, not from the top — so not O. → **D** *(good confidence)*.
+2. Rounded bowl at x-height, closed → **a** *(good confidence)*.
+3. Short minim, ~70px wide, joined top-to-top → **[minim — u / v / n / i]**. *Will not resolve on its own.*
+4. Second short minim, same width → **[minim — i / u / v / n]**. *Will not resolve on its own.*
+5. Small closed bowl at x-height, attached at the baseline to the following ascender → the bowl of a **d**.
+6. Tall ascender from the baseline to the top of the crop, narrow loop, returning down; finished with a stroke that dips below the rule → stem of **d** (or, if stroke 5 is a separate letter, an **l**).
+
+**Reading: D‑a‑?‑?‑d → "David"**, medium confidence. The count is what decides it: there are exactly **two** minim units between the "a" and the final bowl+ascender. "David" (a‑**v‑i**‑d) needs two; "Daniel" (a‑**n‑i‑e**‑l) needs three minim-widths plus a separate bowl and does not fit the measured span. I am reporting the third and fourth letters as minims that *individually* do not resolve — "v" and "i" are inferred from spacing, not from stroke shape.
+
+One loose mark: a small dot sits in the gap between the two words, above x-height. If it is the "i" dot it has drifted ~200px right of where it belongs, which is far; it may equally be a stray. A second dark blob below the line just under it is a stray or bleed-through. **Neither is used as evidence.**
+
+### Surname (right, from about 1/3 across to the crop edge)
+
+1. **Capital**: upstroke, then a tall narrow loop to the top of the crop; a second tall element beside it; then a descent into a bowl that closes on the baseline with a small knot, exiting straight into the next letter at x-height. The bowl sits **low** (mid-height to baseline), and there is **no diagonal leg kicking down-right** across the line. Low bowl + no leg + direct exit → most consistent with capital **B**, matching the c2 control's architecture. **R**, **K** and **H** are not excluded (the doubled tall element is what an H's two stems would also produce). → **[B — probable, not certain]**
+2. Short rounded letter, rounded bottom, exits from the top → **[u / n / a]**, probably **u**.
+3. Tall narrow looped ascender to the full height of the crop → **[l / h / b / k]**. *Unresolved.*
+4. A second tall element, shorter than #3 (about ¾ height), with an angular kick or possible crossbar at mid-height → **[t / k / l]**. *Unresolved.*
+5. **x≈1200–1420**: three to five low, very faint strokes hugging the rule. The printed line runs through them and the graphite is nearly gone. **These will not resolve.** I can say only that they are short (no ascenders, no descenders).
+6. **x≈1420–1750**: a long, low, near-horizontal stroke riding on the rule. I cannot determine whether this is a run of further compressed letters or a single terminal flourish; it is genuinely ambiguous, and it changes the surname's length by several letters.
+7. **x≈1750–1990**: a diagonal rise to about half-height, then a descent through the rule ending in a small hook curling left below the line. Either a final letter with a descender or the writer's pen-off gesture. **Unresolved.**
+
+**Surname verdict: unresolvable.** What I can defend is a skeleton: **B‑u‑[ascender]‑[ascender]‑[3–5 illegible short letters]‑[terminal]**, roughly 7–12 letters. That skeleton is compatible with a large family of names, and I am deliberately not naming one — the middle of the word carries no recoverable stroke detail in this crop, and any name I offered would be supplied by me, not by the document. A higher-resolution or raking-light scan of the segment right of the second ascender is what this needs.
+
+### Summary
+- Given name: **David** — medium confidence; letters 3 and 4 are unresolved minims, inferred from spacing.
+- Surname: **unresolvable** — initial probably **B**, second letter probably **u**, two ascenders following, remainder illegible.
+
+FINAL CONTROLS: c1=Madison c2=Boone | TARGET: David [surname unresolvable] | CONFIDENCE: low

@@ -1,0 +1,48 @@
+[external reader: cowork-fable (model claude-fable-5-1), blind folder only (prompt.txt, c1.jpg, c2.jpg, t1.jpg). Round 1 on media/324 (1850 census, Jefferson Twp, Henry Co., Ind., household 42 detail crop). The target crop was built for lines 5-7 but as built it did not include line 5 (David's line); the reply covers lines 6-8. Reply saved verbatim by the orchestrator from the subagent transcript; reply completed 2026-09-05 05:05 ET. Control readings: c1=Farmer c2=Catharine.]
+
+**Controls**
+
+**c1.jpg** — one word on a ruled line, occupation column style. Letter by letter: **F** (tall 19th‑c. capital with the top bar and the doubled/looped downstroke that makes it look like "Ff") – **a** – **r** – **m** (three minims) – **e** – **r** (final r with the little shoulder). Reading: **Farmer**. No ambiguous strokes.
+
+**c2.jpg** — one name, with a stray mark at right (a ditto/short stroke belonging to the next column, not part of the word) and a second line cut off at the bottom (looks like "Joseph…", not part of the control). Letter by letter: **C** – **a** – **t** (crossed) – **h** (looped ascender) – **a** – **r** – **i** (dotted) – **n** – **e**. Reading: **Catharine** (spelled with ‑a‑, not "Catherine"). No ambiguous strokes.
+
+Calibration: this hand writes a looped, slightly right‑leaning cursive; capitals are ornamental but standard; minims are well separated; t's are crossed, i's dotted. That makes the target hand comparable.
+
+---
+
+**Target t1.jpg** — three lines, right‑margin line numbers 6, 7, 8. Ruled columns in order: dwelling no. | family no. | name | age | sex | color | occupation | real estate | birthplace.
+
+**Line 6**
+- Dwelling / family: blank, blank (continuation of the household above).
+- Name: **S** (ornamental capital with a leading flourish) – **a** – **r** – **a** – **h** = *Sarah*; then **A** (rounded capital) – **n** – **n** = *Ann*; followed by a **ditto mark (")** in the surname position = surname same as the line above (which is outside this crop, so the surname itself cannot be read here).
+- Age: digit 1 = **2**, digit 2 = **3** → **23**. (The second digit has the open two‑bowl form of a 3; I see no flat top that would make it a 5.)
+- Sex: **F** (written as the looped cursive "f" this hand uses for female).
+- Color: **W**.
+- Occupation: blank.
+- Real estate: blank (there is a faint speck in this column, but it is a dot/bleed, not a figure).
+- Birthplace: **I** (written in the J‑like form usual for capital I in this period) – **n** – **d** + period → **Ind.** (Indiana).
+
+**Line 7**
+- Dwelling / family: blank, blank.
+- Name: **N** (capital) – **a** – **t** (crossed) – **h** – **a** – **n** – **i** (dotted) – **e** – **l** (looped) = *Nathaniel*; then **ditto mark (")** = same surname as above.
+- Age: single digit **2** (there is clear space between the 2 and the following m; I do not see a second digit).
+- Sex: **M**.
+- Color: **W**.
+- Occupation: blank.
+- Real estate: blank.
+- Birthplace: **ditto mark (")** = same as line 6, i.e. Ind.
+
+**Line 8**
+- Dwelling no.: **4** – **3** followed by a period → **43.**
+- Family no.: **4** – **3** → **43**.
+- Name: **G** (looped capital) – **e** – **o** – **r** – **g** – **e** = *George*; then **H** (cursive capital with connecting loop) – **o** – **o** – **v** – **e** – **r** = *Hoover*. The two o's are clearly two closed bowls; the letter after them reads as a **v** (open top, joining high into the e). This is the one letter I would flag: at this magnification a v and a slurred s/r can look alike, so **Hoo?er** with **v** as the most likely value — I am not treating it as certain.
+- Age: digit 1 = **3**, digit 2 = **6** → **36**. The second digit has a closed bottom loop with a tail rising from the left, i.e. a 6 rather than a 0 or 8; I would still call this digit "probable," not certain, because of the small scale.
+- Sex: **M**.
+- Color: **W**.
+- Occupation: **F‑a‑r‑m‑e‑r** = **Farmer** — same capital‑F form and letter shapes as control c1, which is a good match.
+- Real estate: **5** – **0** – **0** – **0** → **5000** (a 5 followed by three round zeros; I count three, not two).
+- Birthplace: **V** (capital) – **a** → **Va** (Virginia).
+
+**Summary of unresolved/soft strokes:** the surname for lines 6 and 7 is only a ditto (the antecedent line is outside the crop); the 4th letter of the line‑8 surname (read as **v**) and the second digit of the line‑8 age (read as **6**) are the least secure marks. Everything else resolves cleanly.
+
+FINAL CONTROLS: c1=Farmer c2=Catharine | TARGET: [6] — — Sarah Ann " 23 F W — — Ind. / [7] — — Nathaniel " 2 M W — — " / [8] 43 43 George Hoover(v uncertain) 36(6 probable) M W Farmer 5000 Va | CONFIDENCE: medium

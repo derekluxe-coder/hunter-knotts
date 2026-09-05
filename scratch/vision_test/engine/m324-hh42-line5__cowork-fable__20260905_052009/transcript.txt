@@ -1,0 +1,30 @@
+[external reader: cowork-fable (model claude-fable-5-1), blind folder only (prompt.txt, c1.jpg, c2.jpg, t1.jpg). Round 2 on media/324 (1850 census, Jefferson Twp, Henry Co., Ind.), target = line 5 of the page (household 42, first line) alone. Reply saved verbatim by the orchestrator from the subagent transcript; reply completed 2026-09-05 05:40 ET. Control readings: c1=Catharine c2=Farmer.]
+
+**Control images**
+
+- c1: `C-a-t-h-a-r-i-n-e` — "Catharine". Capital C with an open loop, "th" with a tall ascender pair, "arine" run together with the "r" formed as a low shouldered stroke. Clear. (Below it is a sliver of a name beginning "Jos…", not part of the control; to the right a stray "u"/"a" from the next column.)
+- c2: `F-a-r-m-e-r` — "Farmer". The capital F is the period's double-barred form (looks like a squat "Ff"/"H" shape), then "armer" with the final "r" a small shouldered stroke and a long trailing rule. Clear.
+
+These calibrate: this hand writes "r" low and shouldered, "m/n" with rounded arches, and capital F as a double-stroke form.
+
+**Target t1.jpg — line 5 (line numbers 5 and 6 visible at far right; only a stroke tail from line 4 above)**
+
+Reading column by column, left to right:
+
+1. Dwelling no.: `4` `2` — "42". The "4" is open-topped; the "2" is written with a curled base, less crisp than the family-number "2" but the same form. Second digit: probable 2.
+2. Family no.: `4` `2` — "42". Clear.
+3. Name, letter by letter:
+   - Given: `D` (looped capital D) `a` `v` `i` `d` — "David". Clear.
+   - Surname: `B` (capital B, clear) `i` (dot visible above) `r` (low shouldered r, matches controls) `k` (tall looped ascender with the k-shaped knot at mid height) `i` `n` (rounded arches) `b` (tall looped ascender with a bowl closing to the right — not an "h", whose second stroke would descend to baseline as an arch) `i` `n` `e` — "Birkinbine". Least certain strokes: the `k` (could conceivably be read as `h` if the knot is a flaw, but the mid-height knot is visible) and the final `e` (very small at this resolution; `i` vs `e` distinguished only by the absence of a dot and a slight loop). I read: B-i-r-k-i-n-b-i-n-e.
+4. Age: `2` `6?` — the first digit is a clear "2"; the second is a rounded digit with a short rising stroke at its top, which fits a cursive "6" better than a plain "0", but at this resolution the distinction will not fully resolve. Read: 26, second digit marked uncertain (6, less likely 0).
+5. Sex: `m` — lowercase cursive m (male).
+6. Color: `w` — lowercase cursive w (white).
+7. Occupation: `F` (same double-barred F as c2) `a` `r` `m` `e` `r` — "Farmer", ending in the long trailing rule seen in c2. Clear.
+8. Value of real estate: blank.
+9. Birthplace: `O` (open capital O) `h` (looped ascender) `i` `o` — "Ohio". Clear.
+
+Line 6 sliver (not the target, noted for context only): "Sarah Ann … 23 f w … Ind."
+
+Overall: the name, occupation and birthplace are solid; the age's second digit and the dwelling number's second digit are the strokes I cannot fully resolve, so overall confidence is medium rather than high.
+
+FINAL CONTROLS: c1=Catharine c2=Farmer | TARGET: 42 | 42 | David Birkinbine | 26 (second digit uncertain, 6 or 0) | M | W | Farmer | [blank] | Ohio | CONFIDENCE: medium

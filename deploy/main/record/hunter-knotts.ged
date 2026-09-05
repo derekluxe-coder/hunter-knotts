@@ -171,6 +171,18 @@
 0 @P0021@ INDI
 1 NAME Martha "Mattie" /Moore/
 1 SEX F
+1 BIRT
+2 DATE 20 OCT 1867
+2 PLAC Indiana
+2 SOUR @S229@
+1 DEAT
+2 DATE 13 DEC 1922
+2 PLAC Alexandria, Monroe Township, Madison County, Indiana
+2 SOUR @S229@
+1 BURI
+2 DATE 16 DEC 1922
+2 PLAC Elwood, Madison County, Indiana
+2 SOUR @S229@
 1 FAMC @F0021@
 1 FAMS @F0010@
 0 @P0022@ INDI
@@ -677,9 +689,18 @@
 1 NAME Nathaniel /Birkenbine/
 1 SEX M
 1 BIRT
-2 DATE ABT 1849
-2 PLAC Indiana
-2 SOUR @S124@
+2 DATE 22 JUN 1848
+2 PLAC Indiana (county as written 'Ha[n?]ry Co', not resolved)
+2 SOUR @S230@
+1 DEAT
+2 DATE 31 DEC 1912
+2 PLAC Boone Township, Madison County, Indiana
+2 SOUR @S230@
+1 BURI
+2 DATE 3 JAN 1913
+2 PLAC Parkview [cemetery], Alexandria (undertaker's town), Madison County, Indiana
+2 SOUR @S230@
+1 FAMC @F0058@
 1 FAMS @F0023@
 0 @P0148@ INDI
 1 NAME Margaret /Birkenbine/
@@ -712,7 +733,7 @@
 2 DATE /1776
 2 PLAC Humprechtshausen
 2 SOUR @S125@
-1 FAMC @F0058@
+1 FAMC @F0059@
 1 FAMS @F0057@
 0 @P0152@ INDI
 1 NAME Margaretha Brünner, née /Schäffer/
@@ -725,16 +746,16 @@
 0 @P0135@ INDI
 1 NAME Anna Brünner, née /Bäulein/
 1 SEX F
-1 FAMC @F0059@
+1 FAMC @F0060@
 1 FAMS @F0055@
 0 @P0153@ INDI
 1 NAME Sigismund /Bäumlein/
 1 SEX M
-1 FAMS @F0059@
+1 FAMS @F0060@
 0 @P0154@ INDI
 1 NAME Agatha Bäumlein, née /Schewing/
 1 SEX F
-1 FAMS @F0059@
+1 FAMS @F0060@
 0 @P0155@ INDI
 1 NAME Joannes Brünner, shepherd of /Humprechtshausen/
 1 SEX M
@@ -747,11 +768,11 @@
 0 @P0160@ INDI
 1 NAME Joannes Brünner, shepherd of /Humprechtshausen/
 1 SEX M
-1 FAMS @F0058@
+1 FAMS @F0059@
 0 @P0161@ INDI
 1 NAME Maria /Brünner/
 1 SEX F
-1 FAMS @F0058@
+1 FAMS @F0059@
 0 @P0163@ INDI
 1 NAME Mildred Bybee, née /Wright/
 1 SEX F
@@ -813,6 +834,22 @@
 0 @P0186@ INDI
 1 NAME Oliver F. /Stephens/
 1 FAMC @F0011@
+0 @P0188@ INDI
+1 NAME David /Birkinbine/
+1 SEX M
+1 BIRT
+2 DATE BET 1823 AND 1824
+2 PLAC Ohio (per the 1850 census; disputed, C052)
+2 SOUR @S232@
+1 FAMS @F0058@
+0 @P0189@ INDI
+1 NAME Sarah Ann /Carr/
+1 SEX F
+1 BIRT
+2 DATE BET 1826 AND 1827
+2 PLAC Indiana
+2 SOUR @S232@
+1 FAMS @F0058@
 0 @P0126@ INDI
 1 NAME Ada Zoner /Hunter/
 1 BIRT
@@ -1113,10 +1150,14 @@
 1 WIFE @P0152@
 1 CHIL @P0117@
 0 @F0058@ FAM
+1 HUSB @P0188@
+1 WIFE @P0189@
+1 CHIL @P0147@
+0 @F0059@ FAM
 1 HUSB @P0160@
 1 WIFE @P0161@
 1 CHIL @P0151@
-0 @F0059@ FAM
+0 @F0060@ FAM
 1 HUSB @P0153@
 1 WIFE @P0154@
 1 CHIL @P0135@
@@ -2032,4 +2073,32 @@
 1 TITL 1910 U.S. census, New Albany Ward 6, Floyd Co., Indiana, ED 79, sheet 4A (T624) — INDEX-READ with viewer capture: Harry Stephens, 39, b. Indiana, MARRIED, RELATIONSHIP: BOARDER in the household of…
 1 OBJE
 2 FILE media/320_1910_census_Stephens_Harry_boarder_Farmer_NewAlbany.jpg
+0 @S229@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (night shift, lane A) · MATTIE (MOORE) MEHLING WARD'S OWN DEATH CERTIFICATE, Indiana no. 35934: 'Mattie Elyza Word', female, white, widowed, husband Chas Word; born Oct 20 1867,…
+1 OBJE
+2 FILE media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg
+0 @S230@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (night shift, lane A; full-resolution tile capture, 3959x2919) · NATHANIEL BIRKINBINE'S OWN DEATH CERTIFICATE, Indiana State Board of Health, Madison County, Township '[scrawled…
+1 OBJE
+2 FILE media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg
+0 @S231@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (night shift, lane A; FamilySearch viewer screenshot) · 1850 U.S. CENSUS, Jefferson Township, Henry County, Indiana, sheet stamped 386 (handwritten 771), 'enumerated by me, on the…
+1 OBJE
+2 FILE media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg
+0 @S232@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (night shift, lane A; FamilySearch viewer screenshot) · 1850 U.S. CENSUS, Jefferson Township, Henry County, Indiana, sheet stamped 386 (handwritten 771), 'enumerated by me, on the…
+1 OBJE
+2 FILE media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg
+0 @S233@ SOUR
+1 TITL SEARCH EVIDENCE 5 Sep 2026 · Chronicling America (Library of Congress) collection search filtered to Indiana + city New Albany, display level Titles: two titles - 'Ohio Valley Worker : Official Paper…
+1 OBJE
+2 FILE media/325_negative_Moore_ChroniclingAmerica_NewAlbany_titles_2issues.jpg
+0 @S234@ SOUR
+1 TITL SEARCH EVIDENCE 5 Sep 2026 · Chronicling America (Library of Congress) title list filtered to Indiana + county Madison: 'No results found'. No Alexandria, Elwood or Anderson newspaper is digitized…
+1 OBJE
+2 FILE media/326_negative_Moore_ChroniclingAmerica_MadisonCo_titles_none.jpg
+0 @S235@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (night shift, lane A; FamilySearch viewer at zoom - the viewer would not pan to the top margin, so the sheet was rotated 180 degrees on screen, captured, and rotated back) · 1850…
+1 OBJE
+2 FILE media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg
 0 TRLR

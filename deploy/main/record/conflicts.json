@@ -1064,5 +1064,58 @@
   "resolves_if": "The 1910/1920 censuses (household continuity 1900-1930); Rebecca's death record; a marriage record for Harry x Margaret or Harry x Anna.",
   "note": "Logged to carry the two documented households (1900 Rebecca; 1930 Anna) without silently reconciling them. Esther's obit names her mother Margaret — Esther b. 1932, when Anna was ~25 by the 1930 census age: Anna and Margaret may be the SAME woman (Margaret Anna?) or sequential; not forced.",
   "text": " | 4 SEP EVENING: the sequence now has all its data points — Rebecca (m. 1896; together 1900; 1910 Harry a MARRIED BOARDER in the Farmer household, no wife present, E0247; 1920 Rebecca Ann still wife with son Oliver F 3, E0246) -> Anna (1930 age 23; 1940 census index spouse 'Anna' with children William, Ester L, Nettie M, Henry) -> Margaret (1957 death-certificate informant 'wife'). Open: Rebecca's death/divorce record (would date the Anna union; Frank-of-1930 b.~1917 while Rebecca was still wife in 1920 is consistent with Oliver F = that child)."
+ },
+ {
+  "conflict_id": "C051",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 42,
+  "subject_name": "James W. Moore",
+  "question": "Where was James W. Moore born - Prince Edward Island or England?",
+  "positions": [
+   {
+    "claim": "Prince Edward Island",
+    "support": "The legacy narrative on his daughter Mattie's card (ahn 21): 'daughter of a father from PRINCE EDWARD ISLAND'. Unsourced - member trees only.",
+    "type": "narrative"
+   },
+   {
+    "claim": "England",
+    "support": "Mattie's own 1922 Indiana death certificate (media/321), BIRTHPLACE OF FATHER: England; informant her son, his grandson.",
+    "type": "record (informant statement)"
+   }
+  ],
+  "evidence": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "note": "Neither statement is his own record. Recorded rather than smoothed: the site has published Prince Edward Island; a document now says England.",
+  "resolves_if": "His own record: a census enumeration of James W. Moore (1850, 1860 or 1870) giving his birthplace; his 1875 death record or obituary; or his marriage record. Any of these is senior to a grandson's statement in 1922.",
+  "opened": "2026-09-05"
+ },
+ {
+  "conflict_id": "C052",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 92,
+  "subject_name": "David Birkinbine",
+  "question": "Where was David Birkinbine born - Ohio or Henry County, Indiana?",
+  "positions": [
+   {
+    "claim": "Ohio",
+    "support": "1850 census, Jefferson Twp., Henry Co., Ind. (image 324), line 5: David Birkinbine 26 ... Ohio. The enumerator's entry for his own household, in his lifetime.",
+    "type": "record (census enumeration)"
+   },
+   {
+    "claim": "Henry County, Indiana",
+    "support": "His son Nathaniel's 1912 Indiana death certificate (image 322), BIRTHPLACE OF FATHER 'Heny Co Ind'; informant Margret Birkinbine, 62 years after the census.",
+    "type": "record (informant statement)"
+   }
+  ],
+  "evidence": [
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "note": "The census entry is contemporaneous and about his own household; the certificate's statement is a daughter-in-law's recollection. Recorded rather than smoothed: the chart carries Ohio with the grade PROBABLE (E0262) and the conflict mark.",
+  "resolves_if": "His own later enumeration (1860 Lafayette Twp., Madison Co., where FamilySearch's index places the family; 1870; 1880) giving his birthplace; his own death record; or his marriage record. Two of his own records agreeing would settle it.",
+  "opened": "2026-09-05"
  }
 ]

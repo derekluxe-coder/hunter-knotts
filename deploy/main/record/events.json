@@ -2112,17 +2112,17 @@
   "type": "birth",
   "person_ahn": 46,
   "person_name": "Nathaniel Birkinbine",
-  "date": "1849",
-  "date_precision": "year",
+  "date": "1848/1849",
+  "date_precision": "range",
   "place": "Indiana",
   "source_ids": [
    "media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg"
   ],
   "confidence": "PROBABLE",
   "single_source_reason": "A census age is the enumerator's record of what a household member said, not a birth record.",
-  "basis": "The 1880 census gives his age as 31 and his birthplace as Indiana, which places his birth about 1849.",
+  "basis": "The 1880 census gives his age as 31 and his birthplace as Indiana. Age 31 on the census day (1 Jun 1880) means born between 2 Jun 1848 and 1 Jun 1849; the event carries that range.",
   "quote": "Birkinbine Nathaniel W M 31 farmer Ind.",
-  "note": "YEAR DERIVED FROM AN AGE, not read from a birth record — hence PROBABLE. A birth or death record would fix it.",
+  "note": "YEAR DERIVED FROM AN AGE, not read from a birth record — hence PROBABLE. A birth or death record would fix it. | 5 SEP 2026: date re-expressed from the rounded year '1849' to the range the age implies, 1848/1849, after integrity check A flagged it against his own 1912 death certificate (E0256, born 22 Jun 1848) - a date inside the range, so the two records agree. Quote unchanged.",
   "read_by": "census page image, read at zoom 31 Aug 2026"
  },
  {
@@ -4650,5 +4650,335 @@
   "note": "C050-relevant: the wives sequence is now Rebecca (m.1896; 1900 together; 1910 he boards alone, still 'married'; 1920 together with a 3-year-old) -> Anna (1930 age 23; 1940) -> Margaret (1957 certificate informant 'wife'). Whether Anna followed a divorce or Rebecca's death is UNRESOLVED; Rebecca's death record is a named route (she would be ~46-50 in the mid-1920s).",
   "read_by": "index read 4 Sep evening + engine read fs1910-stephens-boarder (controls passed)",
   "single_source_reason": "Census index read with image captured and page identity engine-confirmed; row-level verification is the named follow-up."
+ },
+ {
+  "event_id": "E0248",
+  "type": "death",
+  "person_ahn": 21,
+  "person_name": "Martha \"Mattie\" Moore (Mehling, then Word)",
+  "date": "1922-12-13",
+  "date_precision": "day",
+  "place": "Alexandria, Monroe Township, Madison County, Indiana",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "A state death certificate is the primary record of the death.",
+  "basis": "Her own certificate: died 13 Dec 1922 at Alexandria, Madison County; the attending physician certifies the date. Identity: name Mattie (Elyza) Word, born 20 Oct 1867 - the exact date the card has carried - husband Chas Word, informant a Mehling son, town Alexandria; FamilySearch's 1900/1910/1920 census index rows (index only) show Mike Mehling + Mattie (1900) and Charles W. Ward + Mattie with the Mehling children (1910, 1920) in Alexandria. Same person: the birth date, the town and the Mehling children agree.",
+  "quote": "DATE OF DEATH Dec 13 1922 · County of Madison, Township Monroe, City Alexandria · FULL NAME Mattie Elyza Word · Widowed · CAUSE OF DEATH Endo-carditis",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed).",
+  "note": "FIRST DOCUMENT ON THIS CARD. The card said 'Her 1922 death certificate is the verification instrument' - this is it. Legacy life string matched on both dates."
+ },
+ {
+  "event_id": "E0249",
+  "type": "birth",
+  "person_ahn": 21,
+  "person_name": "Martha \"Mattie\" Moore",
+  "date": "1867-10-20",
+  "date_precision": "day",
+  "place": "Indiana",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "Date of birth and birthplace as stated on her own death certificate by the informant (her son); secondary information on a death record, so PROBABLE. Arithmetic: 20 Oct 1867 to 13 Dec 1922 is 55 years 1 month 23 days, exactly the age the certificate states - the two numbers on the document agree. The legacy card carried this date from member trees with 'New Albany'; the certificate says only 'Ind'.",
+  "quote": "DATE OF BIRTH Oct 20 1867 · AGE 55 years 1 month 23 days · BIRTHPLACE OF DECEASED Ind",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed)."
+ },
+ {
+  "event_id": "E0250",
+  "type": "parentage",
+  "person_ahn": 21,
+  "person_name": "Martha \"Mattie\" Moore",
+  "date": "1922-12-13",
+  "date_precision": "day",
+  "place": "Alexandria, Madison County, Indiana",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "Her own death certificate names her parents (CONFIDENCE_POLICY: a death certificate naming the deceased's parents confirms the link).",
+  "parents": [
+   "James Moore",
+   "Harriet Barnaby"
+  ],
+  "basis": "Her own death certificate names her father and her mother's maiden name. The handwritten names were controlled-read blind by two readers each (engine targets m321-father-name and m321-mother-name, all controls passed): FATHER - 'James' agreed by both readers; surname 'Mo' with the remaining strokes unresolved (fable 'Mom', opus 'Mo[--]'). MOTHER - given name read 'Hen[?]t' by both (fable 'He[n/u]t', opus 'Hen?t': an abbreviation or the informant's spelling; neither reader could make it 'Harriet' from the strokes); surname fable 'Barn[e/a]by', opus 'Barney' (they differ on one stroke). The chart's James W. Moore (ahn 42) and Harriet Barnaby (ahn 43) - carried until tonight from member trees only - are the persons this certificate identifies: the deceased's identity is not in dispute, and 'James Mo..' and 'Hen?t Barn(e)(b)y' are those two names as her son spelled them. The paper is transcribed as read and NOT normalised; the chart names stay as the chart has them.",
+  "quote": "NAME OF FATHER James Mo[?] · BIRTHPLACE OF FATHER England · MAIDEN NAME OF MOTHER Hen[?]t B[a/o]rn[e/a][?]y · BIRTHPLACE OF MOTHER N.Y.",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed).",
+  "note": "THE 42 x 43 -> 21 LINK ON A PRIMARY RECORD, for the first time. New attributes from the same informant: father born ENGLAND, mother born NEW YORK (E0253, E0254, PROBABLE). The legacy narrative on this card says her father came from Prince Edward Island - contradicted by this document; conflict opened."
+ },
+ {
+  "event_id": "E0251",
+  "type": "marital_history",
+  "person_ahn": 21,
+  "person_name": "Martha \"Mattie\" Moore",
+  "date": "1922-12-13",
+  "date_precision": "day",
+  "place": "Alexandria, Madison County, Indiana",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "Her own certificate states her marital status and husband's name.",
+  "basis": "Certificate: 'Widowed', 'NAME OF HUSBAND Chas Word'. A SECOND marriage: the chart's husband is Michael G. Mehling (ahn 20, d. 1901 per the legacy card) and the informant is a Mehling son. FamilySearch's 1910 and 1920 census index rows list Mattie with Charles W. Ward and the Mehling children (index only, not captured). The Ward marriage record is an open route; the certificate's surname 'Word' is the clerk's spelling of Ward.",
+  "quote": "Widowed · NAME OF HUSBAND Chas Word · FULL NAME Mattie Elyza Word",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed)."
+ },
+ {
+  "event_id": "E0252",
+  "type": "burial",
+  "person_ahn": 21,
+  "person_name": "Martha \"Mattie\" Moore",
+  "date": "1922-12-16",
+  "date_precision": "day",
+  "place": "Elwood, Madison County, Indiana",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "The certificate's undertaker section records the burial.",
+  "basis": "Certificate: place of burial Elwood Ind, date of burial Dec 16 1922, undertaker E. E. Davis[?] of Alexandria. Cemetery not named on the certificate (her daughter May was buried at St. Joseph's, Elwood, in 1974 - not assumed here).",
+  "quote": "PLACE OF BURIAL Elwood Ind · DATE OF BURIAL Dec 16 1922 · UNDERTAKER E. E. Davis[?] Alexandria Ind",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed)."
+ },
+ {
+  "event_id": "E0253",
+  "type": "attribute",
+  "person_ahn": 42,
+  "person_name": "James W. Moore",
+  "date": "1922-12-13",
+  "date_precision": "day",
+  "place": "England (birthplace as stated)",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "BIRTHPLACE OF FATHER: England, on his daughter Mattie's 1922 death certificate, informant her son (his grandson). An informant's statement about a grandparent is secondary: PROBABLE. First sourced statement of any kind on this card; contradicts the legacy narrative's Prince Edward Island (see conflict).",
+  "quote": "NAME OF FATHER James Mo[?] · BIRTHPLACE OF FATHER England",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed)."
+ },
+ {
+  "event_id": "E0254",
+  "type": "attribute",
+  "person_ahn": 43,
+  "person_name": "Harriet Barnaby",
+  "date": "1922-12-13",
+  "date_precision": "day",
+  "place": "New York (birthplace as stated)",
+  "source_ids": [
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "BIRTHPLACE OF MOTHER: N.Y., on her daughter Mattie's 1922 death certificate, informant her grandson. Secondary information: PROBABLE. First sourced statement on this card. The legacy narrative's 'a mother from New York' agrees.",
+  "quote": "MAIDEN NAME OF MOTHER Hen[?]t B[a/o]rn[e/a][?]y · BIRTHPLACE OF MOTHER N.Y.",
+  "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed)."
+ },
+ {
+  "event_id": "E0255",
+  "type": "death",
+  "person_ahn": 46,
+  "person_name": "Nathaniel Birkenbine (Birkinbine on the certificate)",
+  "date": "1912-12-31",
+  "date_precision": "day",
+  "place": "Boone Township, Madison County, Indiana",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "A state death certificate is the primary record of the death.",
+  "basis": "His own certificate: died Dec. 31 1912 at 2 P.M., Madison County, Township field '[scrawled word beginning B, overwritten] Boone'; the attending physician certifies the date and the age at death (64 y 6 m 9 d) is exactly 22 Jun 1848 to 31 Dec 1912, so the date is secure. Identity of the deceased as the chart's ahn 46: the 1880 census page (image 227, Pipe Creek Twp., Madison Co.) has Nathaniel Birkinbine 31, farmer, born Indiana, wife Margaret 24 born North Carolina, daughter Rebecca A. 4; FamilySearch's 1910 census index (ark:/61903/1:1:MKPV-46G, index only, page not yet captured) has Nathaniel Birkinbine 62, born Indiana, head, Monroe Twp., Madison Co., wife Margaret 55 born North Carolina; this certificate has Nathaniel Birkinbine, 64, born 1848 Indiana, married, Boone Twp., Madison Co., informant Margret Birkinbine; FamilySearch's Indiana Death Index 1882-1920 (ark:/61903/1:1:VZ77-VW7) and Find a Grave index (ark:/61903/1:1:QL7R-29DR, Park View Cemetery, Alexandria) carry the same death 31 Dec 1912. One man, one wife, one county across 1880-1912; the surname is rare.",
+  "quote": "FULL NAME Nathaniel Birkinbine · County of Madison · Township of Boone · DATE OF DEATH Dec. 31 1912 · death occurred, on the date stated above, at 2 P. M. · CAUSE OF DEATH Neuritis · Contributory Myocarditis",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below. The verifier confirmed the date, the hour, the cause lines and the age arithmetic.",
+  "note": "FIRST DOCUMENT OF HIS OWN ON THIS CARD (the card carried only the 1880 household). The chart spells him Birkenbine (1880 census); this certificate and the 1850 sheet spell Birkinbine."
+ },
+ {
+  "event_id": "E0256",
+  "type": "birth",
+  "person_ahn": 46,
+  "person_name": "Nathaniel Birkenbine",
+  "date": "1848-06-22",
+  "date_precision": "day",
+  "place": "Indiana (county as written 'Ha[n?]ry Co', not resolved)",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "Date of birth and birthplace as stated on his own death certificate by the informant (Margret Birkinbine); secondary information on a death record, so PROBABLE. Arithmetic: 22 Jun 1848 to 31 Dec 1912 is 64 years 6 months 9 days, exactly the age the certificate states; a separate heavier '1'-shaped stroke sits above the second 2 of the day, and the arithmetic is what settles the day as 22 (12 Jun would give 19 days). The county word after 'BIRTHPLACE OF DECEASED' is H, a, two or three letters lost in an ink blot, minims, then r or y: not resolved by the orchestrator or the verifier; Ancestry's indexer read it 'Hungary Co'; the same hand wrote 'Heny Co Ind' and 'Henry Co' for his parents' birthplaces on the same paper. 'Co Ind' is faint; the state Indiana is what every census gives for him. The 1850 sheet (image 324) has him aged 2: reckoned by the official census day, 1 Jun 1850, that is 2 Jun 1847 - 1 Jun 1848, three weeks short of 22 Jun 1848; reckoned by the enumeration date, 2 Oct 1850, it is 3 Oct 1847 - 2 Oct 1848 and includes it. A census age is what a household member told the enumerator; the certificate's day-precise date with matching age arithmetic stands, and the three-week tension is recorded here, not smoothed.",
+  "quote": "DATE OF BIRTH 1848 (Month) June (Day) 22 [a separate heavier '1'-shaped stroke sits above the second 2] · AGE 64 years 6 months 9 days · BIRTHPLACE OF DECEASED Ha[??]ry Co Ind",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
+ },
+ {
+  "event_id": "E0257",
+  "type": "parentage",
+  "person_ahn": 46,
+  "person_name": "Nathaniel Birkenbine (Birkinbine on the certificate)",
+  "date": "1912-12-31",
+  "date_precision": "day",
+  "place": "Boone Township, Madison County, Indiana",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg",
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "parents": [
+   "David Birkinbine",
+   "Sarah Ann Carr"
+  ],
+  "basis": "His own death certificate names his father and his mother's maiden name (CONFIDENCE_POLICY: a death certificate naming the deceased's parents confirms the link), and an independent record agrees: the 1850 census of Jefferson Township, Henry County, Indiana (image 324) enumerates household 42 as David Birkinbine 26, farmer, born Ohio; Sarah Ann 23, born Indiana; Nathaniel 2, born Indiana - a David + Sarah household with a Nathaniel born about 1848 in Indiana, which is this man's stated birth year and state. THE READINGS. Certificate, pencil: FATHER read 'David Birkinbine' by the orchestrator at 3x on the full-resolution capture; two blind readers on the same crop agreed on 'David' and left the surname unresolved (fable 'David B[a/u][r/n]?[k/h]??[t/d]??', opus 'David [surname unresolvable]'); Ancestry's indexer read 'David Birkinbine'. MOTHER read 'Sarah Carr' by the orchestrator; the one blind reader who passed controls read '[S/L]ara[h][+unresolved strokes] Le[g?]i[s?]' (the other run was VOID on a control); Ancestry's indexer read 'Larah Carr'. THE VERIFIER (a fresh opus reader, 5 Sep 2026) resolved on the certificate 'David' with the surname initial B and nothing after it, and for the mother '[S/L]ara[h]' with a surname initial C, L or G and nothing after it. So the pencil certificate, read by four readers, yields with agreement: father DAVID B..., mother [S/L]ARA[H] [C/L/G]...; the full spellings 'Birkinbine' and 'Carr' are the orchestrator's read and the indexer's. Census, ink: 'David Birkinbine' read by both blind readers (fable 'David Birkinbine', opus 'David B-i-r-[k/h]-i-n-b-i-[n/r]-e'); 'Sarah Ann' and 'Nathaniel' read by both. Identity of the deceased as the chart's ahn 46: the 1880 census page (image 227, Pipe Creek Twp., Madison Co.) has Nathaniel Birkinbine 31, farmer, born Indiana, wife Margaret 24 born North Carolina, daughter Rebecca A. 4; FamilySearch's 1910 census index (ark:/61903/1:1:MKPV-46G, index only, page not yet captured) has Nathaniel Birkinbine 62, born Indiana, head, Monroe Twp., Madison Co., wife Margaret 55 born North Carolina; this certificate has Nathaniel Birkinbine, 64, born 1848 Indiana, married, Boone Twp., Madison Co., informant Margret Birkinbine; FamilySearch's Indiana Death Index 1882-1920 (ark:/61903/1:1:VZ77-VW7) and Find a Grave index (ark:/61903/1:1:QL7R-29DR, Park View Cemetery, Alexandria) carry the same death 31 Dec 1912. One man, one wife, one county across 1880-1912; the surname is rare. The two persons this link creates are named from the documents: David Birkinbine (given name on both records; surname resolved on the census, unresolved to blind readers on the pencil certificate) and Sarah Ann Carr (given names from the census, maiden surname from the certificate alone - PROBABLE as an attribute, E0266).",
+  "quote": "FULL NAME Nathaniel Birkinbine · NAME OF FATHER David B[irkinbine] · BIRTHPLACE OF FATHER Heny Co Ind · MAIDEN NAME OF MOTHER [S/L]ara[h] [C/L/G]a[??] [read 'Sarah Carr' by the orchestrator] · BIRTHPLACE OF MOTHER Henry Co  ||  1850 census, Jefferson Twp., Henry Co., Ind.: 42 42 David Birkinbine 26 m w Farmer [blank] Ohio / Sarah Ann [ditto] 23 f w [blank] [blank] Ind / Nathaniel [ditto] 2 m w [blank] [blank] [ditto]",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Orchestrator read at 2x from the FamilySearch viewer capture of the sheet (image 324, lines 1-25); household 42 controlled-read blind by two readers each (engine targets m324-hh42-line5 and m324-hh42-lines5-7, controls Farmer/Catharine passed in all four runs, tier B each). Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below.",
+  "note": "THE 92 x 93 -> 46 LINK: two new persons on the chart, ahn 92 David Birkinbine and ahn 93 Sarah Ann Carr, on two independent records (the son's death certificate; the 1850 household). David's birthplace is in conflict (C052). The 1850 sheet has no relationship column; what it shows is the household, and the certificate supplies the relationship. The certificate's naming of the parents is secure as to the father's given name and surname initial and the mother's given name; the census supplies the surname Birkinbine in a clear ink hand for the same David-Sarah-Nathaniel household. The maiden name Carr is PROBABLE (E0266)."
+ },
+ {
+  "event_id": "E0258",
+  "type": "burial",
+  "person_ahn": 46,
+  "person_name": "Nathaniel Birkenbine",
+  "date": "1913-01-03",
+  "date_precision": "day",
+  "place": "Parkview [cemetery], Alexandria (undertaker's town), Madison County, Indiana",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'Parkview', DATE OF BURIAL 'Jan 3' with the year written '191[2]' - the final digit reads as 2, which cannot be right for a death on 31 Dec 1912; the physician signed 1/1 1913 and the certificate was filed Jan 3 1913, so the burial is recorded as 3 Jan 1913 and graded PROBABLE because the year digit on the paper is a slip. Undertaker W. [A/S]. Heritage, Alexandria, license 1309; embalmed 'Yes'. FamilySearch's Find a Grave index (ark:/61903/1:1:QL7R-29DR, index only) names Park View Cemetery, Alexandria.",
+  "quote": "PLACE OF BURIAL OR REMOVAL Parkview · DATE OF BURIAL Jan 3 191[2] · UNDERTAKER W. [A/S]. Heritage · No. OF LICENSE 1309 · ADDRESS Alexandria · WAS THE BODY EMBALMED? Yes · Filed Jan 3 1913",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below. The verifier confirmed that the burial year's last digit is the 2 of this hand."
+ },
+ {
+  "event_id": "E0259",
+  "type": "marital_history",
+  "person_ahn": 46,
+  "person_name": "Nathaniel Birkenbine (Birkinbine on the certificate)",
+  "date": "1912-12-31",
+  "date_precision": "day",
+  "place": "Boone Township, Madison County, Indiana",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "His own certificate states his marital status at death.",
+  "basis": "Certificate: 'maried' (lower-case m, one r). The NAME OF HUSBAND OR WIFE field carries 'Nathaniel Birkinbine' - the deceased's own name, in the ink hand: a clerk's slip, so the field does not name the wife. Informant 'Margret Birkinbine' (the address line is faint pencil: an A and an l resolve, the rest does not); relationship not stated on the paper. The wife's identity rests on the 1880 census page (image 227: Margaret, 24, born North Carolina) and FamilySearch's 1910 census index (Margaret, 55, born North Carolina; index only). This certificate adds only the status 'married' at death.",
+  "quote": "FULL NAME Nathaniel Birkinbine · SINGLE, MARRIED, WIDOWED, OR DIVORCED maried · NAME OF HUSBAND OR WIFE Nathaniel Birkinbine · (Informant) Margret Birkinbine · (Address) Alexandria",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
+ },
+ {
+  "event_id": "E0260",
+  "type": "attribute",
+  "person_ahn": 46,
+  "person_name": "Nathaniel Birkenbine",
+  "date": "1912-12-31",
+  "date_precision": "day",
+  "place": "Boone Township, Madison County, Indiana",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "OCCUPATION OF DECEASED: read 'Farmer' by the orchestrator at 3x on the full-resolution capture (a flourished capital); the verifier read '[F/L]armer' - the capital serves for F and L in this hand and it could not settle it. As a blind control on the 1568-px stitch the same word was read 'Lardner' by two readers and 'Fa[?]t[?]er' by a third. Graded PROBABLE. The 1880 census (image 227) has him 'farmer'.",
+  "quote": "OCCUPATION OF DECEASED [F/L]armer",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
+ },
+ {
+  "event_id": "E0261",
+  "type": "attribute",
+  "person_ahn": 92,
+  "person_name": "David Birkinbine",
+  "date": "1850-10-02",
+  "date_precision": "day",
+  "place": "Jefferson Township, Henry County, Indiana",
+  "source_ids": [
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+   "media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg",
+   "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "image 323, image 324 and image 327 are one census sheet (whole, detail and header): a single witness, the enumeration itself, which is the record of the household.",
+  "basis": "1850 census, Jefferson Township, Henry County, Indiana, enumerated 2 Oct 1850, dwelling 42, family 42, line 5: David Birkinbine, 26, male, white, Farmer, no real-estate value, born Ohio; with him Sarah Ann 23 (born Indiana) and Nathaniel 2 (born Indiana). Identity: this is the David Birkinbine named as father on Nathaniel's 1912 certificate (E0257) - the household holds a Nathaniel born about 1848 in Indiana with a Sarah. Read blind by two readers (tier B): fable 'David Birkinbine | 26 (second digit 6 or 0)', opus 'David B-i-r-[k/h]-i-n-b-i-[n/r]-e | 2[0?]'; the orchestrator reads 26 at 2x. The date and place come from the sheet's header, read on the zoomed capture image 327: 'Jefferson Township in the County of Henry State of Indiana enumerated by me, on the 2nd day of October 1850. John W. Grubbs Ass't Marshal', sheet stamped 386.",
+  "quote": "42 42 David Birkinbine 26 m w Farmer [blank] Ohio",
+  "read_by": "Orchestrator read at 2x from the FamilySearch viewer capture of the sheet (image 324, lines 1-25); household 42 controlled-read blind by two readers each (engine targets m324-hh42-line5 and m324-hh42-lines5-7, controls Farmer/Catharine passed in all four runs, tier B each). Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below. Header read on image 327 at 2x by the orchestrator.",
+  "note": "His birthplace here (Ohio) is contradicted by the 1912 certificate's 'Heny Co Ind' - conflict C052."
+ },
+ {
+  "event_id": "E0262",
+  "type": "birth",
+  "person_ahn": 92,
+  "person_name": "David Birkinbine",
+  "date": "1823/1824",
+  "date_precision": "range",
+  "place": "Ohio (per the 1850 census; disputed, C052)",
+  "source_ids": [
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "Age 26 on the sheet. Reckoned by the official census day (1 Jun 1850) that is a birth between 2 Jun 1823 and 1 Jun 1824; reckoned by the enumeration date on the header (2 Oct 1850, image 327), 3 Oct 1823 - 2 Oct 1824. Either way 1823/1824, carried as that range; his own later record will refine it. Birthplace Ohio is the enumerator's entry; the 1912 certificate's informant said 'Heny Co Ind' (C052).",
+  "quote": "42 42 David Birkinbine 26 m w Farmer [blank] Ohio",
+  "read_by": "Orchestrator read at 2x from the FamilySearch viewer capture of the sheet (image 324, lines 1-25); household 42 controlled-read blind by two readers each (engine targets m324-hh42-line5 and m324-hh42-lines5-7, controls Farmer/Catharine passed in all four runs, tier B each). Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
+ },
+ {
+  "event_id": "E0263",
+  "type": "attribute",
+  "person_ahn": 93,
+  "person_name": "Sarah Ann Carr",
+  "date": "1850-10-02",
+  "date_precision": "day",
+  "place": "Jefferson Township, Henry County, Indiana",
+  "source_ids": [
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg",
+   "media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg",
+   "media/327_1850_census_Jefferson_Twp_Henry_IN_p386_header_zoom.jpg"
+  ],
+  "confidence": "CONFIRMED",
+  "single_source_reason": "image 323, image 324 and image 327 are one census sheet (whole, detail and header): a single witness, the enumeration itself, which is the record of the household.",
+  "basis": "1850 census, Jefferson Township, Henry County, Indiana, dwelling 42, family 42, line 6: Sarah Ann [ditto = Birkinbine], 23, female, white, born Indiana, in David Birkinbine's household with Nathaniel 2. Identity: the 'Sarah' named as Nathaniel's mother ('Sarah Carr', maiden name) on his 1912 certificate (E0257). Read blind by two readers (tier B): fable 'Sarah Ann \" 23 F W Ind.', opus 'Sarah Ann [ditto surname] / 23 [2nd digit 3-or-5] / F / W / Ind'; the orchestrator reads 23 at 2x. The date and place come from the sheet's header, read on the zoomed capture image 327: 'Jefferson Township in the County of Henry State of Indiana enumerated by me, on the 2nd day of October 1850. John W. Grubbs Ass't Marshal', sheet stamped 386.",
+  "quote": "Sarah Ann [ditto] 23 f w [blank] [blank] Ind",
+  "read_by": "Orchestrator read at 2x from the FamilySearch viewer capture of the sheet (image 324, lines 1-25); household 42 controlled-read blind by two readers each (engine targets m324-hh42-line5 and m324-hh42-lines5-7, controls Farmer/Catharine passed in all four runs, tier B each). Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below. Header read on image 327 at 2x by the orchestrator."
+ },
+ {
+  "event_id": "E0264",
+  "type": "birth",
+  "person_ahn": 93,
+  "person_name": "Sarah Ann Carr",
+  "date": "1826/1827",
+  "date_precision": "range",
+  "place": "Indiana",
+  "source_ids": [
+   "media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "Age 23 on the sheet. Reckoned by the official census day (1 Jun 1850) that is a birth between 2 Jun 1826 and 1 Jun 1827; by the enumeration date (2 Oct 1850), 3 Oct 1826 - 2 Oct 1827. Either way 1826/1827, carried as that range. Born Indiana per the enumerator; the 1912 certificate's informant said 'Henry Co' (E0266) - the two agree on the state.",
+  "quote": "Sarah Ann [ditto] 23 f w [blank] [blank] Ind",
+  "read_by": "Orchestrator read at 2x from the FamilySearch viewer capture of the sheet (image 324, lines 1-25); household 42 controlled-read blind by two readers each (engine targets m324-hh42-line5 and m324-hh42-lines5-7, controls Farmer/Catharine passed in all four runs, tier B each). Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
+ },
+ {
+  "event_id": "E0265",
+  "type": "attribute",
+  "person_ahn": 92,
+  "person_name": "David Birkinbine",
+  "date": "1912-12-31",
+  "date_precision": "day",
+  "place": "Henry County, Indiana (birthplace as stated: 'Heny Co Ind')",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "BIRTHPLACE OF FATHER 'Heny Co Ind' (the r of Henry is not separately formed) on his son Nathaniel's 1912 death certificate, informant Margret Birkinbine. An informant's statement about the deceased's parent is secondary: PROBABLE. It contradicts the 1850 census, where the enumerator wrote Ohio (E0261) - conflict C052.",
+  "quote": "NAME OF FATHER David B[irkinbine] · BIRTHPLACE OF FATHER Heny Co Ind",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
+ },
+ {
+  "event_id": "E0266",
+  "type": "attribute",
+  "person_ahn": 93,
+  "person_name": "Sarah Ann Carr",
+  "date": "1912-12-31",
+  "date_precision": "day",
+  "place": "Henry County, Indiana (birthplace as stated: 'Henry Co')",
+  "source_ids": [
+   "media/322_Birkinbine_Nathaniel_1912_Indiana_death_certificate.jpg"
+  ],
+  "confidence": "PROBABLE",
+  "basis": "MAIDEN NAME OF MOTHER and BIRTHPLACE OF MOTHER 'Henry Co' on her son Nathaniel's 1912 death certificate, informant Margret Birkinbine; secondary information: PROBABLE. The pencil name is read 'Sarah Carr' by the orchestrator at 3x; the blind reader who passed controls read '[S/L]ara[h] Le[g?]i[s?]'; the verifier read '[S/L]ara[h]' and a surname initial C, L or G with nothing after it; Ancestry's indexer read 'Larah Carr'. The maiden name Carr therefore rests on the orchestrator's read and the index, and is carried as PROBABLE until her own record (a marriage record in Henry County, c. 1845-48) settles it.",
+  "quote": "MAIDEN NAME OF MOTHER [S/L]ara[h] [C/L/G]a[??] [read 'Sarah Carr' by the orchestrator] · BIRTHPLACE OF MOTHER Henry Co",
+  "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (3959x2919, 48 tiles, 5 Sep 2026); the two parent-name fields controlled-read blind on full-resolution crops by two readers each (engine targets m322-father-name-fullres: fable + opus, controls Boone/Madison passed, tier B; m322-mother-name-fullres: fable passed, opus VOID on the Madison control, SINGLE). A first round on the 1568-px screenshot stitch (m322-father-name, m322-mother-name) was VOID: all three readers failed the 'Farmer' control. Independent verifier pass, 5 Sep 2026 (fresh opus subagent, blind to the drafting): re-read every crop at 2x-26x; its findings are recorded field by field below."
  }
 ]

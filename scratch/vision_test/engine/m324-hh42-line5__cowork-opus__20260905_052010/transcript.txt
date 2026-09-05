@@ -1,0 +1,91 @@
+[external reader: cowork-opus (model claude-opus-5), blind folder only (prompt.txt, c1.jpg, c2.jpg, t1.jpg). Round 2 on media/324 (1850 census, Jefferson Twp, Henry Co., Ind.), target = line 5 of the page (household 42, first line) alone. Reply saved verbatim by the orchestrator from the subagent transcript; reply completed 2026-09-05 05:41 ET. Control readings: c1=Farmer c2=Catharine.]
+
+I read the prompt, then the two controls, then the target. Here is my reading.
+
+---
+
+## CONTROL 1 (c1.jpg)
+
+A single word on a ruled line, moderate slant, looped ascenders.
+
+- Stroke 1: tall stem with a leftward hook at top and a distinct crossbar mid-height — a capital **F** in this hand (the crossbar rules out a capital T, which would have no lower loop, and rules out P/B, which would close a bowl).
+- Then a small round bowl closing to the baseline — **a**
+- Then a shoulder-and-drop with a slight flat top — **r**
+- Then a run of connected minims: three humps sharing shoulders — **m**
+- Then a small closed loop at x-height — **e**
+- Terminal: a shoulder that stops without descending, trailing off right — **r**
+
+**c1 = F-a-r-m-e-r → "Farmer"**. All six letters resolve. The `rm` sequence is the only crowded spot (four shoulders in a row) but the letter count is unambiguous.
+
+## CONTROL 2 (c2.jpg)
+
+- Capital **C** — open crescent with a small entry curl at top left.
+- **a** — round bowl
+- **t** — short ascender, crossed
+- **h** — full looped ascender returning to baseline
+- **a** — round bowl
+- **r** — shoulder with the flat-topped break
+- **i** — single minim, dot visible above
+- **n** — two humps
+- **e** — final closed loop, trailing off
+
+**c2 = C-a-t-h-a-r-i-n-e → "Catharine"** (the period spelling with `-ar-`, not `-er-`; the vowel between `th` and `r` is a clear round `a`, not an `e` loop). A second, separate letter `a` sits to the right in the next column sliver — not part of the word.
+
+Calibration taken from these: this hand writes a crossbarred capital F, a flat-topped `r` with a visible shoulder break, undotted or lightly dotted `i`, and `m`/`n` as clean shoulder-joined minims.
+
+---
+
+## TARGET (t1.jpg)
+
+The crop holds one full line (row 5) with a sliver of row 6 below. Working left to right by column.
+
+**Dwelling no.:** two digits — a `4` with open top and crossed stem, then a `2` with a flat base curl. → **4-2 = 42**
+
+**Family no.:** same two forms repeated. → **4-2 = 42**
+
+**Name, given:** 
+- Capital: a stem with a large rounded bowl swinging right and closing low — **D**. (I considered P: a capital P in this hand would close its loop high and leave the baseline clear. The bowl here runs the full height down to the baseline, which favours D.)
+- **a** — round bowl
+- **v** — a shallow v-shape with the connector leaving high
+- **i** — minim
+- **d** — bowl plus a straight, backward-leaning ascender
+
+→ **D-a-v-i-d = "David"**. Only the capital carries any doubt (D, ~85%; P the alternative).
+
+**Name, surname:** this is the weak part of the line and I will not force it.
+- 1: a looped ascender with two stacked bowls on the right — **B** (R is possible but would show a leg kicking right; I see the second bowl closing instead)
+- 2: minim — **i**
+- 3: shoulder with flat-topped break — **r**
+- 4: tall looped ascender with a small break/kick on its right side — **k** or **h**, *unresolved at this resolution*
+- 5: minim — **i**
+- 6: two humps — **n**
+- 7: tall ascender closing into a bowl at the baseline — **b**
+- 8: minim — **i**
+- 9: two humps, but the second shoulder is thin and could be a shoulder-break `r` — **n** or **r**, *unresolved*
+- 10: final closed loop trailing right — **e**
+
+→ **B-i-r-[k/h]-i-n-b-i-[n/r]-e**. Best fit **"Birkinbine"**; the variant **"Birkinbire"** cannot be excluded from the strokes alone. Ten letters is firm; positions 4 and 9 are not.
+
+**Age:** first digit is a clear **2**. Second digit is a rounded oval; I cannot settle whether a stem rises above it. **2-[0?]** — reading **20**, with **26** the live alternative. *Unresolved digit.*
+
+**Sex:** single letter, small looped capital — **M**
+
+**Color:** single letter, doubled shoulder — **W**
+
+**Occupation:** capital **F** with the same crossbar as c1, then **a-r-m-e-r**, the terminal `r` drawn out into a long finishing flourish across the empty column. → **"Farmer"**, matching control 1 letter for letter.
+
+**Value of real estate:** column is **blank** — the long stroke crossing it is the flourish off the final `r` of Farmer, not a figure.
+
+**Birthplace:** capital **O** (single closed oval with entry curl), **h** (full looped ascender), **i** (minim, dot present above), **o** (small closed oval). → **O-h-i-o = "Ohio"**.
+
+**Row 6 sliver (not the target line, offered only as context):** a given name reading roughly `Sarah Ann`, a ditto mark, an age `2-[?]`, `F`, `W`, and a birthplace `Ind.` — too clipped at the top to transcribe letter by letter, so I am not asserting it.
+
+### Unresolvable strokes, collected
+- Surname letter 4: `k` vs `h`
+- Surname letter 9: `n` vs `r`
+- Age, second digit: `0` vs `6`
+- Given-name capital: `D` vs `P` (leaning strongly D)
+
+Everything else in the line resolves. Confidence is held to medium solely because the surname is the identifying datum and two of its letters will not settle at this magnification.
+
+FINAL CONTROLS: c1=Farmer c2=Catharine | TARGET: 42 | 42 | David B-i-r-[k/h]-i-n-b-i-[n/r]-e (best fit "Birkinbine") | age 2[0?] | M | W | Farmer | real estate blank | Ohio | CONFIDENCE: medium
