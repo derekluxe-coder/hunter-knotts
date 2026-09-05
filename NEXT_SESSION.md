@@ -49,6 +49,13 @@ DEREK'S ONLY INPUTS: laptop on, Claude Desktop open, out\runner2.cmd open, Chrom
 and logged into FamilySearch / Ancestry / newspapers.com. Everything else is the
 session's job. He does not want to be asked; he wants the scorecard to move.
 
+THE NIGHT SHIFT: a scheduled Cowork task "Hunter-Knotts: complete the chart (nightly)"
+(id trig_014ETCVgmnvK6rhSv3ZZBEES) fires every night at 1:00 AM Eastern, bound to the
+laptop with this folder pre-approved, and runs the loop above for up to three hours
+or three slots. An interactive session must not overlap it: before 1:00-4:30 AM ET
+work, check out\runner.log for a job in flight and stop, or pause the task first.
+Two sessions editing record/ at once is the one way to corrupt the record.
+
 ## 1. First action
 
 1. `python tools\session_start.py` (on the laptop, via the runner) — last five commits,
