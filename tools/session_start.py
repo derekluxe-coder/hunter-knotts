@@ -36,6 +36,13 @@ def main():
         print(t[a + len("<!--TARGETS-START-->"):b].strip() if a >= 0 and b > a else "(no TARGETS block — publish has not run since the markers were added)")
     except Exception as e:
         print(f"(RESUME.md unreadable: {e})")
+    section("GROWTH QUEUE — the gaps, computed (tools/growth_queue.py); this is the work")
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import growth_queue
+        growth_queue.print_queue(growth_queue.build(), limit=12)
+    except Exception as e:
+        print(f"(growth queue unavailable: {e})")
     section("conflicts by status")
     try:
         cf = json.load(open(os.path.join(REC, "conflicts.json"), encoding="utf-8"))

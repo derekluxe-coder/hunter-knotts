@@ -5,26 +5,62 @@ Written 4 Sep 2026, 11:40 PM (Cowork session, Claude); updated 5 Sep 2026, 02:10
 What is TRUE about the family lives only in record/. If anything here contradicts
 record/, record/ is right and this file is stale — fix the file, not the record.
 
+## 0. THE STANDING ORDER — Derek, 5 Sep 2026, 02:40: "complete the chart"
+
+"I just want to say 'complete the chart', you do it, it's documented, accurate, with
+the GEDCOM and the database and the front-facing sites. Period." That is the whole
+instruction for every session from now on, attended or scheduled. Nothing below
+outranks it except the gates (they are what make "accurate" true).
+
+COMPLETE means, per empty ahn slot beside a chart person: FILLED from a captured,
+registered document that names the relationship for that person — or CLOSED by a
+logged negative search that names every unit opened (negatives.json, coverage
+enumerated) — or BLOCKED with the blocker named (paper-only record, a login the
+session cannot use). Nothing else counts. A slot is never filled from a member tree,
+a compiled genealogy, or a plausible name.
+
+THE QUEUE IS COMPUTED, NOT CHOSEN. `python tools\growth_queue.py` lists every empty
+slot nearest generation first, with what the record already holds for the child, and
+every chart person with no sourced event. session_start.py prints its head. Work it
+from the top. Do not work RESUME.md's conflict targets unless a conflict blocks the
+slot you are on. (Why: the conflict list is the only computed target this record
+ever had, so every session was handed problems and never gaps — 117 empty slots sat
+beside the chart unlisted while 4 Sep and 5 Sep were spent verifying one word.)
+
+THE LOOP, per slot:
+  1. Name the determinate route BEFORE opening anything (rule 10b): what record,
+     created by what body, names this child's parents? Both routes if two exist
+     (rule 11). Write it down in the session notes.
+  2. Open it. German side: Matricula frames via record/archives maps, read through
+     tools/reading_engine.py (controls, blind, one vote per reader). American side:
+     FamilySearch as DerekMHunter through Claude in Chrome (rule 13), NARA free,
+     newspapers.com/Ancestry through Derek's Chrome logins; Indiana marriage records
+     name both sets of parents.
+  3. Capture the image, register it (media/ + sources.json), write the events with
+     quotes, add the person, link the ahn. Illegible = recorded as illegible.
+  4. `python publish.py` must say READY. Then `--deploy`, `--verify-live`, commit
+     (ASCII message), push. Every slot filled is published the same session.
+  5. Report the scorecard delta in RESUME's shape. Next slot.
+  If a slot cannot be filled: log the negative (rule 19/25 coverage), mark it, move
+  on. Never spend more than the first hour of a session on tooling; if a tool breaks,
+  work around it and note it (rule 14).
+
+DEREK'S ONLY INPUTS: laptop on, Claude Desktop open, out\runner2.cmd open, Chrome open
+and logged into FamilySearch / Ancestry / newspapers.com. Everything else is the
+session's job. He does not want to be asked; he wants the scorecard to move.
+
 ## 1. First action
 
 1. `python tools\session_start.py` (on the laptop, via the runner) — last five commits,
-   computed targets, conflict counts, engine ledger, runner/token/remote state.
-2. Read record/RESUME.md: the scorecard and the "Next three targets" are COMPUTED by
-   publish.py from the record (since 4 Sep). Never retype either block.
-3. Open record/conflicts.json for the targets' full text before touching anything.
-4. Run the gate (see §3) and confirm READY before researching.
-5. Then go straight to GROWTH, in this order, unless Derek says otherwise:
-   (a) C019 — the Humprechtshausen family book (03168) household sheet for
-       "Werb Michael / M. Marg. Schmitt" (index p.46 at frame 02_0001 gives the
-       page; the sheet names the householder's own parents). Name the route before
-       opening a page; take both routes (sheet AND baptism register) per rule 11.
-   (b) same volume, the surname index under HEINLEIN (C035 open route, §6).
-   (c) C031 — house 86 forward from the 1749 sheet to 1806.
-   Tonight's E0060 reads are DONE (§6); do not re-run them. The computed targets in
-   RESUME.md still list C025 first — it is blocked on a paper death certificate.
-   The runner window must be open (out\runner2.cmd) — it survives a Claude Desktop
-   restart but not a reboot; if a dropped job sits unrun for 30 s, ask Derek to
-   double-click it.
+   THE GROWTH QUEUE, conflict counts, engine ledger, runner/token/remote state.
+2. Read record/RESUME.md for the rules and the computed scorecard. Never retype either
+   computed block.
+3. Run the gate (see §3) and confirm READY.
+4. Start the loop in §0 at the top of the growth queue. Tonight's E0060 reads (§6)
+   are DONE; do not re-run them. The C035 open route (§6) is worked only when the
+   queue reaches slots 660-663 / 1320-1327 (the Brünner-Bäumlein generations).
+   The runner window survives a Claude Desktop restart but not a reboot; if a dropped
+   job sits unrun for 30 s, ask Derek to double-click out\runner2.cmd.
 
 ## 2. The working setup (changed 4 Sep 2026)
 
