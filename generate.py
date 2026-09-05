@@ -165,7 +165,10 @@ def fact(label, f, quote=None):
     if f.get("precision") == "range" and "/" in str(d):
         # "1741/1776" means dead BY 1776, not dead across 35 years. Rendering it
         # as "1741 – 1776" told the reader something the record does not say.
-        d = "before " + str(d).split("/")[1][:4]
+        # 4 Sep 2026: "1777-02-06/1777-06" was rendered "before 1777" — a window that
+        # STARTS in 1777 became "before 1777". Say the window the record holds.
+        lo, hi = str(d).split("/", 1)
+        d = f"between {lo} and {hi}" if lo else f"by {hi}"
     place = f" \u00b7 {esc(f['place'])}" if f.get("place") else ""
     grade = (f.get("confidence") or "").split(" (")[0]
     line = f"<b>{label}</b> {esc(d)}{place}{f' <i>{esc(grade)}</i>' if grade else ''}"

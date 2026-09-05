@@ -85,27 +85,18 @@ house book. Every other volume in the parish says *Ja*.
 ## Where the work stands
 
 <!--SCORECARD-START-->
-155 people · 247 sourced events · 199 imaged documents · 50 conflicts · 38 logged negative searches. Chart carries ahn 1321. 20 image-pending debts.
+156 people · 247 sourced events · 199 imaged documents · 50 conflicts · 38 logged negative searches. Chart carries ahn 1321. 20 image-pending debts.
 
 Computed 2026-09-04 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
 
-**Next three targets, in order:**
+<!--TARGETS-START-->
+**Next three targets, in order** — computed from record/conflicts.json at every publish (21 open conflicts, 17 legacy untriaged); never typed by hand:
 
-1. **ahn 331 — Anna Dorothea Brünner's mother.** Caspar Brünner married twice;
-   the change falls between Feb 1777 and Jan 1780. Find Agnes Heinlein's burial
-   in that window in the Mechenried death register, and Caspar's second marriage
-   to Anna Bäumlein. Both are in 03160, reachable by folio. See C035.
-2. **C025 — the Brouse/Bouse spelling, and the 2017 death certificate.** The
-   Derek→William→Eldo link is SETTLED (3 Sep 2026): the 1936 birth certificate
-   no. 46323 is captured (media/264), read through the controlled engine, and
-   filed as E0220 with reading `E0220-wlh-1936-cert`. Still open, and only
-   this: the certificate writes BROUSE where the chart publishes Bouse
-   (position recorded on C025, not silently corrected), and the 2017 death
-   certificate (no. 020936) has no image — absent from Ancestry's 2012–2017
-   index; the Indiana State Department of Health paper original is the route.
-3. **The 60-odd people with no document at all**, mostly on American lines with
-   free records. This is the largest and most reachable gap.
+1. **C025 (critical) — BROUSE or BOUSE — and is the Derek to William to Eldo link actually backed by an image?** William Lawson Hunter (1936-2017), ahn 4. Resolves if: The 1936 birth certificate and the 2017 death certificate are captured from Ancestry or the Indiana State Department of Health and attached. Status: OPEN — LINK NOW IMAGED; SPELLING QUESTION REMAINS.
+2. **C036 (critical) — The chart places Valentin Werb the MILLER at ahn 164 as Michael's father. The 1801 marriage shows the miller is Michael's GRANDFATHER. How should the chart be renumbered?** The Werb line — ahn numbering is one generation out, ahn 164. Status: PARTLY ACTIONED.
+3. **C019 (high) — Was her surname Bruenner or Schmitt?** Maria Margaretha, wife of Michael Werb, ahn 83. Resolves if: Her baptism entry (c. 1810, Humprechtshausen) will state her surname and her legitimacy directly. The baptism registers are online in the same Matricula holdings and are now fetchable programmatically. Status: OPEN — EVIDENCE NOW FAVOURS SCHMITT.
+<!--TARGETS-END-->
 
 **Still open and load-bearing:** C019 (the bride of 1831 — her own name column
 and the family-book index both read *Schmitt*, while the chart publishes

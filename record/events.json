@@ -1252,7 +1252,8 @@
   "basis": "Three records name Caspar Brünner of Humprechtshausen with a wife, and they do not all name the same woman. Feb 1777, at his daughter Anna Dorothea's baptism: AGNES née HEINLEIN. Jan 1780, at his son Leonhard's baptism: ANNA née BÄUMLEIN. Nov 1801, at Anna Dorothea's marriage: ANNA née B[EU]LLEIN, which is the same name as 1780.",
   "quote": "1777: 'Kaspari Brünner et Agnes nata Heinlein' || 1780: 'Caspari Brünner et Anna nata Beumleinin' || 1801: 'Caspari Brüners ... et Annae natae B[eu]lleinin'",
   "note": "CASPAR BRÜNNER HAD TWO WIVES, and the change falls between February 1777 and January 1780. What this does NOT settle is which wife bore Anna Dorothea. The 1777 baptism says Agnes Heinlein — that is her own baptism and it is the strongest evidence. The 1801 marriage names Anna Bäumlein, but a clerk recording a marriage in 1801 would naturally name the father's wife of that date, who by then had been his wife for over twenty years. ahn 331 STAYS EMPTY.",
-  "read_by": "Re-read at 3x on 1 Sep 2026."
+  "read_by": "Re-read at 3x on 1 Sep 2026.",
+  "update_4sep": "SUPERSEDED by C035 (RESOLVED 31 Aug 2026): the 1776 marriage E0096 is a FIRST marriage to Anna Bäulein, and ahn 331 is filled by her (E0098). The note's conclusion 'HAD TWO WIVES' and 'ahn 331 STAYS EMPTY' are no longer the record's position. The three-name observation in basis/quote stands as read; the unexplained 1777 'Agnes nata Heinlein' reading is carried under C035, not here."
  },
  {
   "event_id": "E0072",
@@ -3868,20 +3869,21 @@
  {
   "event_id": "E0208",
   "type": "death",
-  "person_ahn": 331,
-  "person_name": "Agnes Heinlein (chart: Agnes Brünner, née Heinlein)",
+  "person_ahn": null,
+  "person_name": "Agnes Heinlein (as read in E0060; NOT ahn 331 — see C035)",
   "date": "1777-02-06/1777-06",
   "date_precision": "range",
   "place": "Mechenried",
   "source_ids": [
    "matricula:03160-deaths-08_0025-08_0026-tt2"
   ],
-  "confidence": "PROBABLE",
+  "confidence": "UNVERIFIED",
   "single_source_reason": "The boundary is arithmetic from three records plus a bounded machine search; the death itself falls in pages that no longer survive, so no direct entry can be cited until an index row is verified at magnification.",
   "basis": "ALIVE 6 Feb 1777: named as mother at Anna Dorothea's baptism (E0060). REPLACED by Jan 1780: the baptism of that month names Anna née Beumlein (E0071), and Caspar's remarriage is recorded (E0096, folio 39). The surviving death register from June 1777 through 1781 was machine-read in full this night with NO Agnes, no Heinlein, and no Brünner woman of the right shape. The register itself is missing March 1776 to June 1777 (E0205). Therefore her death falls in the only uncovered slice of her window: 6 February to June 1777 — inside the lost months.",
   "quote": "1777 baptism: \"Kaspari Brüner et Agnes nata Heinlein\" || register gap: folio 45 ends March 1776, folio 46 begins June 1777",
-  "note": "THIS NARROWS C035'S REMAINING QUESTION TO FOUR MONTHS INSIDE LOST PAGES. Update 2 Sep: the faint index 'Agnes' row on p.128 was row-reconstructed against its neighbours and sits inside a BAUDEMLEIN/Baumerlein surname block (rows above 'Bauerlein mechnerin', below 'Barchen Mich / Bruner Joh. Lorenz') — most likely an Agnes OF THE BAUMLIN FAMILY, not Agnes Heinlein; DOWNGRADED as a pointer for her. The conclusion stands on the window arithmetic alone: alive 6 Feb 1777, absent from every surviving page to 1781, remarriage on record. The machine negative search of June 1777-1781 remains finding-aid grade, not a logged negative under the record's reading rules.",
-  "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md."
+  "note": "WITHDRAWN 4 Sep 2026 — see withdrawn_reasoning. Original note kept below. || THIS NARROWS C035'S REMAINING QUESTION TO FOUR MONTHS INSIDE LOST PAGES. Update 2 Sep: the faint index 'Agnes' row on p.128 was row-reconstructed against its neighbours and sits inside a BAUDEMLEIN/Baumerlein surname block (rows above 'Bauerlein mechnerin', below 'Barchen Mich / Bruner Joh. Lorenz') — most likely an Agnes OF THE BAUMLIN FAMILY, not Agnes Heinlein; DOWNGRADED as a pointer for her. The conclusion stands on the window arithmetic alone: alive 6 Feb 1777, absent from every surviving page to 1781, remarriage on record. The machine negative search of June 1777-1781 remains finding-aid grade, not a logged negative under the record's reading rules.",
+  "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md.",
+  "withdrawn_reasoning": "WITHDRAWN 4 Sep 2026 (Cowork session). This event placed the death of 'Agnes Heinlein' on ahn 331, whose person of record is Anna Brünner née Bäulein (E0098 CONFIRMED; C035 RESOLVED 31 Aug 2026: ONE MAN, ONE WIFE). Its basis called E0096 'Caspar's remarriage'; E0096 is dated 1776, BEFORE the Feb 1777 baptism, and its own quote calls him 'honestus Adolescens' — a first marriage. The window arithmetic assumed a second wife the record does not recognise, and E0070 (22 Jan 1780, CONFIRMED) names Anna née Beumlein alive as Leonhard's mother. On the strength of this event both sites and the GEDCOM published Anna Bäulein dead by June 1777. Detached from ahn 331, downgraded, kept for the audit trail. What remains open is the reading itself: the 1777 baptism's mother, quoted as 'Agnes nata Heinlein' (E0060), is logged under C035 and has not been explained; it must go through a controlled read (rule 26) before anything is built on it again."
  },
  {
   "event_id": "E0209",

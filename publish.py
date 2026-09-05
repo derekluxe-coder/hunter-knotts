@@ -906,6 +906,44 @@ else:
     fail("record/RESUME.md is missing its SCORECARD markers — the counts section "
          "cannot be regenerated. Restore the markers between <!--SCORECARD-START--> "
          "and <!--SCORECARD-END-->.")
+# The "Next three targets" were the one anchor still typed by hand. From 1 to
+# 4 Sep 2026 target #1 queued C035 — RESOLVED since 31 Aug — and three days of
+# reads and credits went to a closed question (integrity.py check T now refuses
+# a queue that names a settled conflict). The queue is computed here from
+# record/conflicts.json: open conflicts, by severity, then id.
+_TS, _TE = "<!--TARGETS-START-->", "<!--TARGETS-END-->"
+_txt = open(_resume, encoding="utf-8").read()
+if _TS in _txt and _TE in _txt:
+    _cf = json.load(open(os.path.join(BUILD, "record", "conflicts.json"), encoding="utf-8"))
+    _rank = {"critical": 0, "high": 1, "medium": 2, "low": 3}
+    _closed = ("RESOLVED", "CLOSED", "SETTLED", "EXPLAINED", "LEGACY")
+    _open = [c for c in _cf if str(c.get("conflict_id") or "").startswith("C")
+             and not any(w in str(c.get("status") or "").upper() for w in _closed)]
+    _open.sort(key=lambda c: (_rank.get(str(c.get("severity") or "").lower(), 4), c.get("conflict_id") or ""))
+    _lines = []
+    for _i, _c in enumerate(_open[:3], 1):
+        _q = " ".join(str(_c.get("question") or _c.get("text") or "").split())
+        _r = " ".join(str(_c.get("resolves_if") or "").split())
+        _who = " ".join(str(_c.get("subject_name") or "").split())
+        _a = _c.get("subject_ahn")
+        _lines.append(f"{_i}. **{_c['conflict_id']} ({_c.get('severity') or 'unrated'}) — {_q[:220]}**"
+                      + (f" {_who}" if _who else "") + (f", ahn {_a}." if _a is not None else ".")
+                      + (f" Resolves if: {_r[:300]}" if _r else "")
+                      + f" Status: {_c.get('status')}.")
+    _legacy = sum(1 for c in _cf if "LEGACY" in str(c.get("status") or "").upper())
+    _tblock = (_TS + "\n**Next three targets, in order** — computed from record/conflicts.json at every "
+               f"publish ({len(_open)} open conflicts, {_legacy} legacy untriaged); never typed by hand:\n\n"
+               + "\n".join(_lines) + "\n" + _TE)
+    _new = _re.sub(_re.escape(_TS) + r".*?" + _re.escape(_TE), lambda _m: _tblock, _txt, count=1, flags=_re.S)
+    if _new != _txt:
+        open(_resume, "w", encoding="utf-8", newline="\n").write(_new)
+        ok("RESUME.md targets block regenerated from conflicts.json")
+    else:
+        ok("RESUME.md targets block already current")
+else:
+    fail("record/RESUME.md is missing its TARGETS markers — the queue cannot be regenerated. "
+         "Restore <!--TARGETS-START--> and <!--TARGETS-END-->.")
+
 print("\n[6] READY. Both trees complete and consistent.")
 
 # ---------------------------------------------------- 6. VERIFY LIVE

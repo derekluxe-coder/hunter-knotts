@@ -463,6 +463,108 @@ for n in negatives:
         err("J", f"negative {n['negative_id']}: records a search with NO image of what was "
                  f"examined. Publish the page that was read.")
 
+# ------------------------------------------ K. EVENT FILED ON THE WRONG PERSON
+# 2 Sep 2026: E0208 recorded the death of "Agnes Heinlein" on ahn 331, whose
+# person of record is Anna Brünner née Bäulein (E0098, and C035 settled it on
+# 31 Aug). Nothing compared the two names. build.py joins by ahn alone, so the
+# chart, database.html and the GEDCOM all published Anna dead by June 1777
+# while E0070 has her baptising a son on 22 Jan 1780 — and every gate passed.
+# An event may only sit on an ahn whose recorded given name appears somewhere
+# in the event's own person_name, and a "(chart: ...)" gloss must agree too.
+_by_ahn = {}
+for _p in persons:
+    for _a in _p.get("ahn") or []:
+        _by_ahn.setdefault(_a, []).append(_p)
+
+def _fold(name):
+    # The clerks write K and C for the same man (E0096 name_note: Kaspar /
+    # Caspar / Kaspari). A spelling is not an identity; fold it before comparing.
+    return norm(name).replace("c", "k")
+
+def _given(name):
+    head = re.split(r"\(|,|\bnee\b|\bnata\b|\bnatae\b|\bgeb\b", _fold(name), maxsplit=1)[0]
+    toks = re.findall(r"[a-z]+", head)
+    return toks[0] if toks else ""
+
+for e in events:
+    a = e.get("person_ahn")
+    if a is None or e.get("subject_is_not_a_person") or a not in _by_ahn:
+        continue
+    ename = _fold(e.get("person_name"))
+    recorded = {_given(p["name"]) for p in _by_ahn[a]} - {""}
+    of_record = " / ".join(p["name"] for p in _by_ahn[a])
+    if recorded and not (recorded & set(re.findall(r"[a-z]+", ename))):
+        err("K", f"{e['event_id']}: {e['type']} for '{e['person_name']}' is filed on ahn {a}, "
+                 f"whose person of record is {of_record} — the event never names that person")
+        continue
+    m = re.search(r"chart:\s*([^)]*)", ename)
+    if m and recorded and _given(m.group(1)) not in recorded:
+        err("K", f"{e['event_id']}: glosses itself '(chart: {m.group(1).strip()})' but ahn {a} "
+                 f"on the chart is {of_record}")
+
+# --------------------------------------------------- M. ACTIVE AFTER DEATH
+# Check B compares a person's own dates with each other. It never asked whether
+# someone recorded dead was afterwards recorded marrying, bearing a child, or
+# standing in a household. Either the death is wrong or the identity is.
+def _bounds(d):
+    d = str(d or "")
+    if "/" in d:
+        lo, hi = d.split("/", 1)
+        return year(lo), year(hi)
+    y = year(d)
+    return y, y
+
+# Pension claims and court records are left out: a widow's claim is filed on
+# the soldier's ahn and is, by nature, made after his death (E0182, E0190).
+_ALIVE = ("marriage", "household", "household_member", "residence", "occupation",
+          "migration", "military_service", "census", "marital_status")
+_dead_by = {}
+for e in events:
+    if e["type"] in ("death", "burial") and e.get("person_ahn") is not None:
+        _hi = _bounds(e.get("date"))[1]
+        if _hi and _hi < _dead_by.get(e["person_ahn"], (9999,))[0]:
+            _dead_by[e["person_ahn"]] = (_hi, e["event_id"])
+for e in events:
+    _lo = _bounds(e.get("date"))[0]
+    if not _lo:
+        continue
+    a, sp = e.get("person_ahn"), e.get("spouse_ahn")
+    if a in _dead_by and e["type"] in _ALIVE and _lo > _dead_by[a][0]:
+        err("M", f"{e['event_id']}: {e['type']} dated {e['date']} on ahn {a}, "
+                 f"but {_dead_by[a][1]} has them dead by {_dead_by[a][0]}")
+    if sp in _dead_by and _lo > _dead_by[sp][0]:
+        err("M", f"{e['event_id']}: {e['type']} dated {e['date']} names ahn {sp} as spouse, "
+                 f"but {_dead_by[sp][1]} has them dead by {_dead_by[sp][0]}")
+    if a is not None and e["type"] in ("birth", "baptism"):
+        for parent, label, slack in ((a * 2, "father", 1), (a * 2 + 1, "mother", 0)):
+            if parent in _dead_by and _lo > _dead_by[parent][0] + slack:
+                err("M", f"{e['event_id']}: ahn {a} born {e['date']}, but the {label} (ahn {parent}) "
+                         f"is dead by {_dead_by[parent][0]} per {_dead_by[parent][1]}")
+
+# --------------------------------------- T. RESUME QUEUES A SETTLED CONFLICT
+# The scorecard in RESUME.md is regenerated at every publish. The "Next three
+# targets" under it were typed by hand and never were. From 1 to 4 Sep 2026 the
+# first target sent every session after Agnes Heinlein's burial, "see C035",
+# while conflicts.json had carried C035 as RESOLVED since 31 Aug. Three days of
+# Transkribus credits and Opus reads went to a question the record had closed.
+# A target that names a settled conflict is a stale instruction; the record
+# exists so that stale instructions lose to it, and this makes that mechanical.
+_resume = os.path.join(REC, "RESUME.md")
+if os.path.exists(_resume):
+    _blk = re.search(r"\*\*Next three targets.*?(?=\n---|\n## )",
+                     open(_resume, encoding="utf-8").read(), re.S)
+    if not _blk:
+        err("T", "RESUME.md has no '**Next three targets' block — the queue is missing")
+    else:
+        _status = {c.get("conflict_id"): str(c.get("status") or "").upper() for c in conflicts}
+        for _cid in sorted(set(re.findall(r"\bC\d{3}\b", _blk.group(0)))):
+            _st = _status.get(_cid)
+            if _st is None:
+                err("T", f"RESUME.md targets name {_cid}, which is not in conflicts.json")
+            elif any(w in _st for w in ("RESOLVED", "CLOSED", "SETTLED", "EXPLAINED")):
+                err("T", f"RESUME.md still queues {_cid} as work, but conflicts.json has it "
+                         f"'{_st}' — the queue is stale and the record wins")
+
 # ------------------------------------------------------------------ REPORT
 print("INTEGRITY — judgement checks")
 print(f"  events {len(events)} · persons {len(persons)} · conflicts {len(conflicts)}")
