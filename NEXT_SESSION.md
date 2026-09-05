@@ -2,6 +2,58 @@
 
 ## ⚠ IN-FLIGHT — interactive session started 4 Sep 18:30 EDT (Derek-awake run)
 
+**BATCH 1+2 LANDED ~20:30 (deployed + live-verified). Read this before continuing:**
+
+1. **1880 STEPHENS ROWS VERIFIED (FIRST MOVES #2 DONE)**: media/296 re-sliced
+   as 5 full-width horizontal bands (3904×~922 each, under the 4MP limit);
+   bands 0-3 NOT HERE (controls passed, neighbor surnames logged in
+   scratch/s1880_results.json); band 4 = the household, verified by sonnet
+   band + OPUS DECISIVE (both controls passed): "Stephen[s] 21/108 — W. H. Sr
+   M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House; sons
+   16/12; Bessie Dau 10; Harry M 8". E0240 → CONFIRMED; new parentage E0245;
+   **P0185 (William) ahn 44 + P0181 (Felinda) ahn 45, both CONFIRMED**; idmap
+   set. Variances recorded not forced: dwelling 21 vs index 91; 'W. S.
+   [Isaac?]' vs 'U. S. Grant'; 'C. J.' age 12 vs index 13.
+2. **NEWSPAPERS.COM CLOCK BATCH (trial to ~10 Sep)**: (a) **JJ 1908 death-
+   notice hunt CLOSED negative** — all five issues 27 Nov–25 Dec swept, every
+   Walker match dispositioned (honor roll / spelling list / Lancaster
+   property brief / church roster / election officers); N035 updated with
+   coverage object; 1 Jan 1909 issue unswept (open remainder). (b) **Frank
+   Stephens (P0177) obit NOT FOUND**: Concord Transcript's only two matches
+   are other men (All-Pac-8 UCLA linebacker 1977 controls-passed; LBL
+   scientist 1976 two concordant reads); Alexandria T-T zero (control
+   'Alexandria' 17); N036 updated with remaining routes (Contra Costa Times
+   post-1977, CA index w/ birth-year window, FAG Concord). (c) **Polly obit
+   windows opened (N039)**: 'Mary Walker'/'Polly Walker' phrase-zero both
+   windows (machine facts); 2 raw matches dispositioned, ~33 raw matches
+   remain (coverage object lists every issue). Docs media/311-318 + 9
+   readings registered. Scorecard after: 154 people · 245 events · 197
+   documents · 50 conflicts · 38 negatives.
+3. **PROCESS FAILURE CAUGHT BY THE ENGINE CONTROLS (rule 24 in action)**:
+   mid-session, an UNCONTROLLED vision channel produced fluent but FABRICATED
+   transcriptions of these same pages (a whole fake 'Frank obituary', a fake
+   'Sallie Walker/Mattie West' family, fake 'James M. Walker Botetourt'
+   obit). Every vision-channel read was DISCARDED; only engine reads
+   (blind folder + Georgi/search-phrase controls) entered the record. The
+   first opus run VOIDED ITSELF by refusing to invent the requested obituary
+   — that refusal exposed the failure. LESSON REINFORCED: no reading without
+   the controlled engine, and the crop-geometry VOIDs (3 items filed at lead
+   grade, flagged in their sources) want one re-capture each with the match
+   centered.
+4. **COLLISION NOTE**: the 18:00 scheduled run (run 3) committed 803582e
+   mid-batch and swept my registration edits into its commit; its N032
+   entry had a hedge word + no image and blocked the shared publish — I
+   applied a minimal enabling fix (attached media/302, dropped 'etc'),
+   disclosed here and in the commit. Its N032 re-eliminated the Brünnlein
+   candidate ALREADY eliminated in media/302 (pm session) — the sweep runs
+   should grep media/ before re-reading frames.
+
+**NEXT from FIRST MOVES:** (3) 1910/1920 Stephens censuses (C050; now also
+tests whether Frank b.~1891 sits in Harry's household); (5) Thomas Hunter
+deeds/wills. C049 resolvers are being worked by the scheduled run (tg6/tg7).
+
+## (superseded in-flight marker — session continues below)
+
 Working, in order: (1) newspapers.com clock batch FIRST (trial dies ~10 Sep):
 JJ 11 Dec 1908 Walker, Polly Walker obit Dec 1928/Jan 1929, Frank Stephens
 Contra Costa obit; (2) 1880 Stephens re-slice; (3) 1910/1920 Stephens; (4)

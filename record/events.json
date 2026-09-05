@@ -4504,12 +4504,14 @@
   "source_ids": [
    "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg"
   ],
-  "confidence": "PROBABLE",
-  "basis": "1880 census index (household list + relationship column), image tile-captured but row-level engine verification still owed (six crop reads unresolvable at tested geometry). Head Wm. H. Stephen, 50, b. ENGLAND; wife Filinda, 47, b. OHIO; children U. S. Grant 16, C. P. Morton 13, Bessie 10, Harry 8 — the last being OUR Harry (ahn 22) in his childhood household, on the same Lower Seventh Street where he lives in 1930. The parents' names are INDEPENDENTLY stated by Harry's own SS-5 application (father William G Stephens, mother Felinda Johnson) — two records agreeing. Link grade PROBABLE pending row-level verification; ahn slots 44/45 stay empty per policy.",
-  "quote": "Wm. H. Stephen self 50 b.England | Filinda wife 47 b.Ohio | U. S. Grant Stephen son 16 | C. P. Morten Stephen son 13 | Bessie Stephen dau 10 | Harry Stephen son 8",
-  "note": "SS-5 middle initial G vs census Wm. H. — variant initial, not forced. NAMED FOLLOW-UP: tighter crops of media/296 (full-width vertical bands at ~1.5x) to verify rows, then the slots can be confirmed.",
-  "read_by": "Ancestry index read 4 Sep 2026; SS-5 index cross-check; row-level engine verification pending",
-  "person_id": "P0185"
+  "confidence": "CONFIRMED",
+  "basis": "1880 census page re-sliced as FIVE full-width horizontal bands (the vertical-strip geometry had failed); the household sits in the bottom band and was read by a CONTROLS-PASSED sonnet band read (s1880-band4) plus a decisive opus re-read (s1880-band4-decisive, controls passed): dwelling 21 [index said 91] family 108, W. H. Stephens Sr (50, Supt Roll Mill, b. England, parents England/England), wife Filinda (47, Keeping House, b. Ohio), sons 16 and 12, daughter Bessie (10), and Harry (8) as son. The parents' names are INDEPENDENTLY stated by Harry's own SS-5 (father William G Stephens, mother Felinda Johnson). Two records agreeing -> CONFIRMED; ahn slots 44/45 may now be set (see P0185/P0181).",
+  "quote": "Stephen[s] 21/108 — W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House; W. S. [Isaac?] Son M 16 Man R. Mill; C. J. [Mo…?] [F?] 12; Bessie Dau F 10; Harry M 8. Above: [Miller?] (Martin 51 / Eliza 51). Below: not on strip.",
+  "note": "VARIANCES recorded, not forced: dwelling reads 21 vs index 91; the 16-year-old son reads 'W. S. [Isaac?]' vs index 'U. S. Grant'; the 12-year-old 'C. J.' vs index 'C. P. Morten 13'. The load-bearing rows — head b. England, wife Filinda b. Ohio, Harry son age 8 — are unambiguous in both the band read and the decisive re-read. Replaces the failed vertical-strip attempt of the prior session.",
+  "read_by": "controlled engine: s1880-band4 (sonnet, controls passed) + s1880-band4-decisive (opus, controls passed); full-width horizontal bands at native resolution",
+  "person_id": "P0185",
+  "reading_id": "E0240-1880-stephens-household",
+  "single_source_reason": "Census page imaged at native resolution and engine-verified in TWO concordant controlled reads (sonnet band s1880-band4 + opus decisive s1880-band4-decisive, controls passed on both); the Ancestry index entry agreed in-session on household composition. One physical source, read twice through independent controlled passes; the parent-link corroboration lives on E0245 (SS-5)."
  },
  {
   "event_id": "E0241",
@@ -4584,5 +4586,28 @@
   "quote": "Register image (FS film 3:1:3QSQ-G9XF-JYWZ img 99): 'Wm Walker · Mary Murphy · age 24 · age 2[0?] · June [28] 1855'",
   "note": "Mary's second age digit unresolved at delivered zoom (index reads 22; image reads 2[0?]) — the C030 age question keeps both readings. Bondsman/consent columns unresolved; higher-zoom re-capture named.",
   "read_by": "controlled engine am-1855-walker-murphy (controls passed) + two prior index reads"
+ },
+ {
+  "event_id": "E0245",
+  "type": "parentage",
+  "person_ahn": 22,
+  "person_name": "Harry Stephens",
+  "date": "1880-06-01",
+  "date_precision": "month",
+  "place": "New Albany, Floyd County, Indiana (dwelling 21[/91], family 108, Lower Seventh St)",
+  "source_ids": [
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+   "ancestry:60901-harry-stephens-ss5"
+  ],
+  "confidence": "CONFIRMED",
+  "reading_id": "E0240-1880-stephens-household",
+  "basis": "Harry Stephens (ahn 22) is the 8-year-old SON in the 1880 New Albany household of W. H. Stephens Sr (50, b. England) and wife Filinda (47, b. Ohio) — engine-verified census rows (E0240). His OWN SS-5 application names father 'William G Stephens' and mother 'Felinda Johnson'. Two independent records, one made by the man himself: the parent links are CONFIRMED. Chart slots 44/45 set on P0185/P0181.",
+  "quote": "1880 census: 'W. H. Sr M 50 … Eng/Eng/Eng; Filinda Wife F 47 Keeping House; … Harry M 8' (son) | SS-5: 'Father: William G Stephens | Mother: Felinda Johnson'",
+  "note": "The initial variant (census 'Wm. H. Stephen' vs SS-5 'William G Stephens') is recorded, not forced. E0238's mother-birthplace variance (1900 image Indiana / index Pennsylvania / 1880 Ohio) remains an informant-variance note on E0238.",
+  "read_by": "E0240 band reads (controls passed) + SS-5 index read 4 Sep (prior session)",
+  "parents": [
+   "William H. Stephens (P0185)",
+   "Felinda 'Filinda' (Johnson) Stephens (P0181)"
+  ]
  }
 ]

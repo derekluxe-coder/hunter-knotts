@@ -3111,5 +3111,515 @@
   },
   "answer": "8 entries Sept–Dec 1904; Fannie Bre[?]est, Henry Jackson, Horace Jackson, Frank Epps, Emily Gray, Emma Lewis, Elizabeth Smith, [J]ohn Mason; NO WALKER",
   "confidence": "medium"
+ },
+ {
+  "run_id": "frank-obit-1977-ct__claude-opus__20260904_193411",
+  "target_id": "frank-obit-1977-ct",
+  "reader": "claude-opus",
+  "ts": "20260904_193411",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Placekicker"
+  },
+  "answer": "unresolvable (image is a sports roster, not an obituary; Frank Stephens appears only as \"Linebackers — Frank Stephens, UCLA\")",
+  "confidence": "high"
+ },
+ {
+  "run_id": "frank-bday-1976-ct__claude-sonnet__20260904_193513",
+  "target_id": "frank-bday-1976-ct",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193513",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "`[eronautics"
+  },
+  "answer": "`Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab, University of California at Berkeley — no birthday/age/town/relatives present; document is a scientific directory, not a community column`",
+  "confidence": "high"
+ },
+ {
+  "run_id": "s1880-band0__claude-sonnet__20260904_193818",
+  "target_id": "s1880-band0",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193818",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgia"
+  },
+  "answer": "NOT HERE (page header only — no data rows; Stephens household absent)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jjr-1112-p2__claude-sonnet__20260904_193753",
+  "target_id": "jjr-1112-p2",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193753",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Walters"
+  },
+  "answer": "Rose Walker, named in the Perry School Roll of Honor for November (full list: Josephine Moss, Waldon Sparks, Daisy Nave, Roy Carter, John Moss, Betress Sparks, Katie Walters, Noah Watts, Nora Corman, John Combs, Mary McCarty, Hugh L Scott, Rose Walker, Gertrude Scott, Fannie Lane, Walter Stull, Lizzie Scott, Pearl Scott, Frances Glass, Fannie Carter, Ray Watts, Wade Nave, Nora Soper, Collis Walter; Teacher: Maggie Reynolds)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jjr-1218-p3__claude-sonnet__20260904_193951",
+  "target_id": "jjr-1218-p3",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193951",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "ish"
+  },
+  "answer": "Alexander Walker has sold the W. O. Bradley homestead, on Lexington avenue, Lancaster, to J. B. Mount for $4,500. Mr. Walker bought this historic and attractive dwelling from United States Senator-elect W. O. Bradley about two months ago.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jj-brooklyn-1908-item__claude-sonnet__20260904_193629",
+  "target_id": "jj-brooklyn-1908-item",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193629",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Maitland"
+  },
+  "answer": "Sulphur Well — Marsha[?], W. T. [U?]nderwood, judg[es]; Walker, sheriff; W. S. Wall[?] // Little Hickman — M. M. [?]; George Walker, judges; B. M[?] [?]ingtor, sheriff; Lewis A. Pe[?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "s1880-band1__claude-sonnet__20260904_193818",
+  "target_id": "s1880-band1",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193818",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgia"
+  },
+  "answer": "NOT HERE — first surname Cotton, last surname Car[nett?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jj-jamesm-walker-obit-1929__claude-sonnet__20260904_194103",
+  "target_id": "jj-jamesm-walker-obit-1929",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194103",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "jjr-1218-p2__claude-sonnet__20260904_194054",
+  "target_id": "jjr-1218-p2",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194054",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "playing"
+  },
+  "answer": "[L./J.] Walker, Mrs. J. H. Lyne; — in a multi-church delegate/membership list, preceded by [L./J.] Campbell; Presbyterian church line",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "s1880-band2__claude-sonnet__20260904_193929",
+  "target_id": "s1880-band2",
+  "reader": "claude-sonnet",
+  "ts": "20260904_193929",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgia"
+  },
+  "answer": "NOT HERE (first surname: Graves; last surname: Howell)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "s1880-band3__claude-sonnet__20260904_194108",
+  "target_id": "s1880-band3",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194108",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgie"
+  },
+  "answer": "not here",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jjr-1225-p1__claude-sonnet__20260904_194257",
+  "target_id": "jjr-1225-p1",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194257",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "RS"
+  },
+  "answer": "Sulphur Well precinct: El[?] Walker, sheriff; Little–Hickman precinct: George Walker, judge — both in Democratic Judicial Primary officer list, Dec 31 1908",
+  "confidence": "high"
+ },
+ {
+  "run_id": "s1880-band4__claude-sonnet__20260904_194313",
+  "target_id": "s1880-band4",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194313",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgia"
+  },
+  "answer": "Stephens household present — Wm.H./Head/M/50/England/Supt.[?]Mills; Filinda/Wife/F/47/Ohio/KeepingHouse; [son?]/M/16; [?]/M/[13?]; Bessie/Dau/F/10; Harry/Son/M/8",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jjr-1928-d1221-p5__claude-sonnet__20260904_194529",
+  "target_id": "jjr-1928-d1221-p5",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194529",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "wear"
+  },
+  "answer": "BAPTIST NOTES / Regular services at the First Baptist church next Sunday. Rev. William Walker of Lexington will preach at both morning and evening services. Sunday school 9:30. Morning worship 11 o'clock. B.Y.P.U. 6:15. Evening service 7:15. Midweek prayer service Wednesday evening 7:15.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jjr-1928-d1228-p1-m1__claude-sonnet__20260904_194805",
+  "target_id": "jjr-1928-d1228-p1-m1",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194805",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "[?]"
+  },
+  "answer": "The Jessamine Journal · Fri, Dec 28, 1928 · Pa[ge cut off] / The [masthead] / VOLUME LV / Capital 10[?]00 Surplus 100,000 TWELV[cut off] — Walker highlight not in frame",
+  "confidence": "low"
+ },
+ {
+  "run_id": "jjr-1928-d1228-p1-m2__claude-sonnet__20260904_194945",
+  "target_id": "jjr-1928-d1228-p1-m2",
+  "reader": "claude-sonnet",
+  "ts": "20260904_194945",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "faintly"
+  },
+  "answer": "Miss Mary H. Walker was called to her home in Andrews, N. C. this week on account of the death of her grandmother.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jjr-1929-j0111-p3__claude-sonnet__20260904_195227",
+  "target_id": "jjr-1929-j0111-p3",
+  "reader": "claude-sonnet",
+  "ts": "20260904_195227",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "s1880-band4-decisive__claude-opus__20260904_195641",
+  "target_id": "s1880-band4-decisive",
+  "reader": "claude-opus",
+  "ts": "20260904_195641",
+  "new_evidence": "re-sliced full-width horizontal band replaces failed vertical strips",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "Stephen[s] 21/108 — W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House; W. S. [Isaac?] Son M 16 Man R. Mill; C. J. [Mo…?] [F?] 12; Bessie Dau F 10; Harry M 8. Above: [Miller?] (Martin 51 / Eliza 51). Below: not on strip.",
+  "confidence": "low"
+ },
+ {
+  "run_id": "frank-obit-1977-ct__claude-sonnet__20260904_195948",
+  "target_id": "frank-obit-1977-ct",
+  "reader": "claude-sonnet",
+  "ts": "20260904_195948",
+  "new_evidence": "wider control crop so the highlighted match is inside the control box",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Frank"
+  },
+  "answer": "All-Pac-8 football team selections article; \"Frank Stephens\" = Second Team All-Pac-8 linebacker — sports roster, not an obituary, no death/identity data",
+  "confidence": "high"
+ },
+ {
+  "run_id": "frank-bday-1976-ct__claude-sonnet__20260904_200102",
+  "target_id": "frank-bday-1976-ct",
+  "reader": "claude-sonnet",
+  "ts": "20260904_200102",
+  "new_evidence": "wider control crop so the highlighted match is inside the control box",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Somorjai"
+  },
+  "answer": "Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab, University of California at Berkeley — in a printed alphabetical endorsement list of scientists, Concord Transcript, 4 Jun 1976, p. 3",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jjr-1218-p3__claude-sonnet__20260904_200249",
+  "target_id": "jjr-1218-p3",
+  "reader": "claude-sonnet",
+  "ts": "20260904_200249",
+  "new_evidence": "wider control crop",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Walker"
+  },
+  "answer": "Alexander Walker has sold the W. O. Bradley homestead, on Lexington avenue, Lancaster, to J. B. Mount for $4,500. Mr. Walker bought this home and attractive dwelling from United States Senator-elect W. O. Bradley about two months ago.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg6-03159-04_0027-Lu__claude-opus__20260904_200323",
+  "target_id": "tg6-03159-04_0027-Lu",
+  "reader": "claude-opus",
+  "ts": "20260904_200323",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "27 Aug 1725 — Hieronymus Baum (s/o Georgii Baum of Kleinsö[?] & Barbara p.m.) x Catharina Bollhauserin [rusticha dorph?]; 30 Nov 1725 — Joannes Brünnlein[?]/Brünner[?] (s/o Melchioris Brünnlein[?] & Eva p.m. of Beumsö[?]) x Dorothea Brücknerin (d/o Melchioris Brückners & Catharinae); then heading \"1726\"",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg6-03159-04_0027-Ll__claude-opus__20260904_200448",
+  "target_id": "tg6-03159-04_0027-Ll",
+  "reader": "claude-opus",
+  "ts": "20260904_200448",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgÿ"
+  },
+  "answer": "14 Januarij, Mechenried — (1) Copulatus est honestus adolescens [N.] Wortmans, filius [N.] Wortmans et Mariae coniug. leg., cum pudica virgine Cunegunda [surname?], filia leg. Mathiae[?] et Barbarae p.m.; testes Caspar Wortman + [?]. (2) Copulatus est honestus adolescens Jacobus [K?]espelther, filius [same surname] et Margarethae coniug. leg., cum pudica virgine Otilia Tollinger[in], filia Caspari Tollingers p.m. et Margarethae coniug. leg.; testes Jacobus [?]enel + Joannes Prechl. NO Brünner/Brüner present.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jjr-1218-p2__claude-sonnet__20260904_200421",
+  "target_id": "jjr-1218-p2",
+  "reader": "claude-sonnet",
+  "ts": "20260904_200421",
+  "new_evidence": "wider control crop",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Walker"
+  },
+  "answer": "church-list item — right-column name roster; highlighted word reads **Walker**, appearing after \"L. Campbell;\" in a denomination-keyed membership/attendance list (Jessamine Journal, 18 Dec 1908, p. 2)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg6-03159-04_0027-Ru__claude-opus__20260904_200622",
+  "target_id": "tg6-03159-04_0027-Ru",
+  "reader": "claude-opus",
+  "ts": "20260904_200622",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgÿ"
+  },
+  "answer": "March entries — (1) Balthasar Wörtman × Dorothea Bru[n]grellin[?] (parents Christoph Wörtman & Magdalena / Nicolaus Bru[n]grell[?] & Barbara); (2) widower Nicolaus Schmid sartor × Catharina Höchnerin (d/o †Georgius Höchner of Rechetshausen & Margaretha); (3) May heading, Michael Wörtman s/o Christoph Wörtman & Magdalena, bride cut off — no unambiguous Brünner/Brüner on this band [?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg6-03159-04_0027-Rl__claude-opus__20260904_200747",
+  "target_id": "tg6-03159-04_0027-Rl",
+  "reader": "claude-opus",
+  "ts": "20260904_200747",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "Two May marriage entries — (1) 3 May: [groom name clipped] Wortman, son of Christianus Wortman & Magdalena, m. Margaretha Roth, daughter of Caspar Roth & Catharina; witnesses Casparus Wortman + Michael Klett/Kleitt. (2) 23 May (Mittwochs): Valentinus Schneider, only son of Petrus Schneider & Anna, m. Margaretha Schreckerin, daughter of Joannes Sch[r]encker & Dorothea Klein[?]; witnesses Valentinus Fischer + Bartholomaeus Jacobi. No Brünner/Brüner present.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jjr-1225-p1__claude-sonnet__20260904_200701",
+  "target_id": "jjr-1225-p1",
+  "reader": "claude-sonnet",
+  "ts": "20260904_200701",
+  "new_evidence": "wider control crop",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "COOPER'S"
+  },
+  "answer": "Walker = sheriff, Sulphur Well precinct, Democratic Judicial Primary officer list (election notice, not death/obit); second match W.J. Walker in Public Sales (land execution)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg6-03159-04_0028-Lu__claude-opus__20260904_200951",
+  "target_id": "tg6-03159-04_0028-Lu",
+  "reader": "claude-opus",
+  "ts": "20260904_200951",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "Two marriages, Mechenried, page 50 — (1) 17 Junii: Joh. Mathaeus Reüß (son of †Reüß & Anna Maria of Rattelsdorff) x Eva Dünnigerin (daughter of shoemaker Dünniger & †Christina); (2) 2 Septembris: Joannes Köhler (son of Michael Köhler & †Margaretha) x Margaretha Jacobin (daughter of Jacobus & †Barbara); no Brünner/Brüner present",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jjr-1928-d1221-p5__claude-sonnet__20260904_201059",
+  "target_id": "jjr-1928-d1221-p5",
+  "reader": "claude-sonnet",
+  "ts": "20260904_201059",
+  "new_evidence": "wider control crop",
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Walker"
+  },
+  "answer": "Baptist Notes church announcement — \"Rev. William Walker of Lexington will preach at both morning and evening services\" at First Baptist Church; not a death notice",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg6-03159-04_0028-Ll__claude-opus__20260904_201152",
+  "target_id": "tg6-03159-04_0028-Ll",
+  "reader": "claude-opus",
+  "ts": "20260904_201152",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "Two marriages dated 25 9bris (25 Nov.): (1) Adamus P[r]uckt[n]er, son of Georgii P[r]uckt[n]er & Eva, married to Elisabetha [A?]ng[?]/[W?]ört[?], daughter of Georgii Lange & Eva; witnesses Joes Adamus [H?]offele[?] and Antonius Wörth[mann?]; (2) a widower [Samuel?] Rebca[?] catholicus married to Elisabetha P[r]uckt[n]erin, daughter of G[?] P[r]uckt[n]er & Catharin[a?]; witnesses Leonhardus [O?]heune[?] and Caspar Wörth Lingg[?]; left-margin \"Brün[?]\" on both entries (likely place abbrev., not a Brünner surname); no clear \"Brünner/Brüner\" surname on principals",
+  "confidence": "low"
+ },
+ {
+  "run_id": "jjr-1928-d1228-p1-m2__claude-sonnet__20260904_201225",
+  "target_id": "jjr-1928-d1228-p1-m2",
+  "reader": "claude-sonnet",
+  "ts": "20260904_201225",
+  "new_evidence": "wider control crop",
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Kntt"
+  },
+  "answer": "Miss Mary D. Walker was called to her home in Andrews, N. C. this week on account of the death of her grandmother — local personal brief",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg6-03159-04_0028-Ru__claude-opus__20260904_201402",
+  "target_id": "tg6-03159-04_0028-Ru",
+  "reader": "claude-opus",
+  "ts": "20260904_201402",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[ÿ]"
+  },
+  "answer": "Nov 1726 — (1) Nicolaus Dornbran[?] s.o. Valentin Dornbran[?] & Maria Barbara × Margaretha Schlö[e]rin d.o. Casp[ar] Schloor & Catharina, ex Koppelshaid; witn. Joannes Kayser, Jo[an]es Adamus Ch[ad?]; (2) Michael Klössel[?] s.o. Jo[an]es Klössel[?] & Cecilia × Catharina Roüsin[?] ex Bildorf; witn. Michael Greüliner ex Mack[?], Jo[an]es Georgius Kayser; (3) 1727 Jan. — Jo[an]es […] Garth, s.o. Joannes Philippi Garth (rest off-band). NO Brünner/Brüner visible in band.",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg6-03159-04_0028-Rl__claude-opus__20260904_201638",
+  "target_id": "tg6-03159-04_0028-Rl",
+  "reader": "claude-opus",
+  "ts": "20260904_201638",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgÿ"
+  },
+  "answer": "two marriage entries — (1) widower [name unresolved] with widow Dorothea Kirschbi[e]gin of Coßelspars; (2) Joës Georgius G[?]rauling, son of Antonius G[?]rauling and Margaretha, with Cunegunda Sche[u]iringin, daughter of Adam Sche[u]irings and Elisabetha; no Brünner/Brüner visible",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg7-03159-04_0027-decisive__claude-opus__20260904_201902",
+  "target_id": "tg7-03159-04_0027-decisive",
+  "reader": "claude-opus",
+  "ts": "20260904_201902",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "place=Reimß[?]; groom=Brünnlein; groom's father=Brünnlein[?]; bride=Brückner",
+  "confidence": "medium"
  }
 ]

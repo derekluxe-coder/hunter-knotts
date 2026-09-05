@@ -5,7 +5,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 04 SEP 2026
+1 DATE 05 SEP 2026
 1 SUBM @SUB1@
 0 @SUB1@ SUBM
 1 NAME Derek Michael Hunter
@@ -800,9 +800,10 @@
 0 @P0177@ INDI
 1 NAME Frank /Stephens/
 1 FAMC @F0011@
-1 FAMS @F0022@
 0 @P0181@ INDI
 1 NAME Felinda 'Filinda' (Johnson) /Stephens/
+1 SEX F
+1 FAMS @F0022@
 0 @P0182@ INDI
 1 NAME Louisa (—) /Brunton/
 0 @P0183@ INDI
@@ -811,6 +812,8 @@
 1 NAME Ada M. /Brunton/
 0 @P0185@ INDI
 1 NAME William H. /Stephens/
+1 SEX M
+1 FAMS @F0022@
 0 @P0126@ INDI
 1 NAME Ada Zoner /Hunter/
 1 BIRT
@@ -969,7 +972,8 @@
 1 WIFE @P0043@
 1 CHIL @P0021@
 0 @F0022@ FAM
-1 HUSB @P0177@
+1 HUSB @P0185@
+1 WIFE @P0181@
 1 CHIL @P0022@
 0 @F0023@ FAM
 1 HUSB @P0147@
@@ -1988,4 +1992,36 @@
 1 TITL Kentucky Land Office, County Court Orders patent series, grantee search 'Hunter' — all 32 results shown: NONE in Jessamine or Madison County, NO Thomas Hunter. The series covers patents from 1835.…
 1 OBJE
 2 FILE media/310_KY_LandOffice_CCO_Hunter_grants_32_results_none_Jessamine.jpg
+0 @S219@ SOUR
+1 TITL The Jessamine Journal (Nicholasville, Ky.), Friday 11 Dec 1908, page 2 — the issue's ONLY 'Walker' match: 'Rose Walker' in the Perry School Roll of Honor for November. NOT a death notice. Third of…
+1 OBJE
+2 FILE media/311_JJ_1908-12-11_p2_Walker_match_PerrySchool_honorroll.jpg
+0 @S220@ SOUR
+1 TITL The Jessamine Journal, 18 Dec 1908, page 3 — Walker match 1 of 2 that issue: Alexander Walker's purchase-and-resale of the W. O. Bradley homestead in LANCASTER (Garrard Co.). A Garrard County item,…
+1 OBJE
+2 FILE media/312_JJ_1908-12-18_p3_Walker_match_AlexanderWalker_property.jpg
+0 @S221@ SOUR
+1 TITL The Jessamine Journal, 18 Dec 1908, page 2 — Walker match 2 of 2 that issue: a denomination-keyed church membership/delegate roster ('[L./J.] Walker' after 'L. Campbell'). Not a death notice.
+1 OBJE
+2 FILE media/313_JJ_1908-12-18_p2_Walker_match_church_list.jpg
+0 @S222@ SOUR
+1 TITL The Jessamine Journal, 25 Dec 1908, page 1 — the issue's ONLY 'Walker' match: an election-notice roster naming 'Walker' as SULPHUR WELL precinct sheriff and (per the second concordant read) 'W. J.…
+1 OBJE
+2 FILE media/314_JJ_1908-12-25_p1_Walker_match_election_officers.jpg
+0 @S223@ SOUR
+1 TITL The Jessamine Journal, 21 Dec 1928, page 5 — Walker match in the Polly-death window (Dec 1928): 'BAPTIST NOTES … Rev. William Walker of Lexington will preach at both morning and evening services.' A…
+1 OBJE
+2 FILE media/315_JJ_1928-12-21_p5_Walker_match_BaptistNotes.jpg
+0 @S224@ SOUR
+1 TITL The Jessamine Journal, 28 Dec 1928, page 1 — one of only TWO 'Mary Walker' phrase matches in the whole Nov 1928–Jan 1930 span: 'Miss Mary H.[/D.] Walker was called to her home in Andrews, N. C. this…
+1 OBJE
+2 FILE media/316_JJ_1928-12-28_p1_Walker_match_AndrewsNC_visit.jpg
+0 @S225@ SOUR
+1 TITL Concord Transcript (Concord, California), 30 Nov 1977, page 11 — one of that paper's only two 'Frank Stephens' matches 1974–1977: the All-Pac-8 COLLEGE FOOTBALL selections article; 'Frank Stephens' =…
+1 OBJE
+2 FILE media/317_ConcordTranscript_1977-11-30_p11_FrankStephens_AllPac8.jpg
+0 @S226@ SOUR
+1 TITL Concord Transcript, 4 Jun 1976, page 3 — the paper's other 'Frank Stephens' match: 'Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab' in a printed alphabetical endorsement list of…
+1 OBJE
+2 FILE media/318_ConcordTranscript_1976-06-04_p3_FrankStephens_scientist_list.jpg
 0 TRLR

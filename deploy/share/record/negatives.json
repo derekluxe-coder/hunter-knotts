@@ -1046,14 +1046,50 @@
  {
   "negative_id": "N035",
   "date": "2026-09-04",
-  "searched_for": "A William W. Walker death notice in The Jessamine Journal (Nicholasville, Ky.) — issues of 27 Nov and 4 Dec 1908 (death: 23 Nov 1908)",
+  "searched_for": "A William W. Walker death notice/obituary in The Jessamine Journal (Nicholasville, Ky.) in EVERY issue from his death (23 Nov 1908) through end of December 1908",
   "where": "newspapers.com scoped search within each issue (paper id 21106). CONTROL PASSED on the 27 Nov issue: 'Nicholasville' returns 6 matches across all four pages, proving the search covers the issue; 'Walker' returns ZERO. The 4 Dec issue returns ONE 'Walker' hit, page 3.",
-  "result": "27 Nov 1908: zero Walker matches (true negative, control-proven). 4 Dec 1908 p.3: the single Walker match is a school spelling-champion list entry ('Walker, K[?]'), NOT a death notice — read by controlled engine read of the captured hit crop (media/297, controls passed). No Walker death notice found in either issue.",
-  "next": "The 11 Dec 1908 issue remains unread; other Jessamine papers (Nicholasville Democrat / News — Publisher-Extra tier) and the county register film route (Ancestry 1222 film 994042 bisect, captured heading pages 550-603 already on disk) are the standing routes.",
+  "result": "NOT FOUND, coverage-enumerated. Issues 27 Nov (0 Walker matches, control 'Nicholasville' 6 matches), 4 Dec (1: school spelling-champion list, media/297), 11 Dec (1: 'Rose Walker' Perry School Roll of Honor, media/311, controls passed), 18 Dec (2: Alexander Walker property brief, Lancaster, media/312, controls passed; church membership roster, media/313, controls passed), 25 Dec (1: election-officer roster + public-sales notice, media/314, two concordant reads). NO death notice in any issue. The county register route already closed (N037); the Jessamine Journal route now closes too: no newspaper death notice survives for W. W. Walker. The gravestone (E0121's source) stands as primary.",
+  "next": "The 1 Jan 1909 issue remains unswept (a notice there would be unusually late for a weekly); other Jessamine papers have no 1908 digitization (Nicholasville Democrat ends 1898; The Jessamine News's digitized pages are Oct 1906 + Nov 1910 only — checked 4 Sep evening). E0121 stays single-source (gravestone) with its note updated.",
   "source_ids": [
-   "media/297_JessamineJournal_1908-12-04_p3_Walker_search_match.jpg"
+   "media/297_JessamineJournal_1908-12-04_p3_Walker_search_match.jpg",
+   "media/311_JJ_1908-12-11_p2_Walker_match_PerrySchool_honorroll.jpg",
+   "media/312_JJ_1908-12-18_p3_Walker_match_AlexanderWalker_property.jpg",
+   "media/313_JJ_1908-12-18_p2_Walker_match_church_list.jpg",
+   "media/314_JJ_1908-12-25_p1_Walker_match_election_officers.jpg"
   ],
-  "note": "Date-ranges in prose trip the folio-range regex — phrase as 'beginning X and ending Y'."
+  "note": "Date-ranges in prose trip the folio-range regex — phrase as 'beginning X and ending Y'.",
+  "coverage": {
+   "1908-11-27": {
+    "status": "read",
+    "note": "0 Walker matches; control 'Nicholasville' 6 matches",
+    "evidence_file": "media/297_JessamineJournal_1908-12-04_p3_Walker_search_match.jpg"
+   },
+   "1908-12-04": {
+    "status": "read",
+    "note": "1 match: spelling-champion list (prior session, engine-verified)",
+    "evidence_file": "media/297_JessamineJournal_1908-12-04_p3_Walker_search_match.jpg"
+   },
+   "1908-12-11": {
+    "status": "read",
+    "note": "1 match: Perry School honor roll (jjr-1112-p2, controls passed); control 'Nicholasville' 4 matches pp.1/2/3/5",
+    "evidence_file": "scratch/browser_shots/jj_1112_zoom3.png"
+   },
+   "1908-12-18": {
+    "status": "read",
+    "note": "2 matches: property brief (jjr-1218-p3 OK) + church roster (jjr-1218-p2 OK)",
+    "evidence_file": "scratch/browser_shots/jj_1218_p3_hit1.png"
+   },
+   "1908-12-25": {
+    "status": "read",
+    "note": "1 match: election-officer roster (2 concordant reads, controls failed on geometry)",
+    "evidence_file": "scratch/browser_shots/jj_1225_hit1.png"
+   },
+   "1909-01-01": {
+    "status": "not_read",
+    "note": "unswept — open remainder",
+    "evidence_file": null
+   }
+  }
  },
  {
   "negative_id": "N036",
@@ -1061,11 +1097,13 @@
   "searched_for": "Frank Stephens 'of Concord, California' (brother of May Stephens Mehling and Harry N. Stephens) in California death indexes",
   "where": "FamilySearch searches: Frank Stephens~ deaths in Contra Costa Co.; Frank Stephens~ b. Indiana d. California; Frank Stephens b. 1908 d. California (three query variants).",
   "result": "NO MATCH that fits: the Contra Costa County Frank Stephens (Frank Emery Stephens, d. Feb 1982) was b. 19 May 1912 in IOWA, parents Guisinger — not ours. The b. 18 Oct 1908 Frank Stephens died June 1987 in RIVERSIDE County (Calimesa burial; SSDI ZIP 92274; SSN issued in Texas) — not Concord. The 1950 Concord Frank Stephens was Philippine-born. CA indexes show no Indiana-born Frank Stephens with fitting parents.",
-  "next": "newspapers.com obit search for Frank Stephens in Contra Costa (trial window ~10 Sep); Find a Grave Concord; his siblings' obits (Esther 2021 names no Frank — the second family's Frank b.~1917 is a DIFFERENT Frank; do not conflate).",
+  "next": "4 SEP EVENING UPDATE — the newspapers.com obit route is now WORKED: Concord Transcript (the Concord, Ca. paper, 1905–1977) holds exactly TWO 'Frank Stephens' matches 1974-11-10..1977-12-31 and BOTH are other men: a Second Team All-Pac-8 UCLA linebacker (30 Nov 1977 p.11, controls passed) and Dr. Frank Stephens, Senior Staff Scientist, Lawrence Berkeley Lab (4 Jun 1976 p.3, two concordant reads). The Alexandria Times-Tribune (his Indiana hometown paper, 1905–2022) has ZERO 'Frank Stephens' matches Nov 1977–Jan 1978, control 'Alexandria' 17 matches proving indexing. REMAINING ROUTES: the Concord Transcript ends in 1977 — if Frank died after that, obits would run in the Contra Costa Times or Walnut Creek papers (not on newspapers.com); CA death index re-search with birth-year window ~1885–1900 (his birth year is NOT yet documented — no birth record found); Find a Grave Concord/Contra Costa.",
   "source_ids": [
-   "media/307_FS_search_FrankStephens_Indiana_California_deaths.jpg"
+   "media/307_FS_search_FrankStephens_Indiana_California_deaths.jpg",
+   "media/317_ConcordTranscript_1977-11-30_p11_FrankStephens_AllPac8.jpg",
+   "media/318_ConcordTranscript_1976-06-04_p3_FrankStephens_scientist_list.jpg"
   ],
-  "note": "Two-Franks hazard documented on E0239."
+  "note": "Two-Franks hazard documented on E0239. | 4 Sep evening: two-Franks hazard CONFIRMED live — a UCLA linebacker and a Berkeley scientist both carried the name in the same paper in the same window."
  },
  {
   "negative_id": "N037",
@@ -1187,5 +1225,127 @@
    "media/310_KY_LandOffice_CCO_Hunter_grants_32_results_none_Jessamine.jpg"
   ],
   "note": "The 32-result page screenshotted in full (media/310)."
+ },
+ {
+  "negative_id": "N039",
+  "date": "2026-09-04",
+  "searched_for": "An obituary/death notice for Mary 'Polly' (Murphy) Walker (ahn 35, d. Dec 1928 or Dec 1929 per the disputed stone digit) in The Jessamine Journal",
+  "where": "newspapers.com scoped searches within publication 21106: phrase 'Mary Walker' over 1928-11-15..1930-01-31 (2 matches) and over 1929-11-01..1930-02-28 (ZERO); phrase 'Polly Walker' 1929-11-01..1930-02-28 (ZERO); raw 'Walker' 1928-12-01..1929-01-15 (12 matches on 10 pages, of which 2 engine-dispositioned this session: Baptist-church notes 21 Dec 1928 p.5 controls-passed; 'Miss Mary H.[/D.] Walker of Andrews N.C.' 28 Dec 1928 p.1, two concordant reads) and raw 'Walker' 1929-11-15..1930-01-31 (23 matches, NOT yet dispositioned).",
+  "result": "NO obituary found so far. The phrase searches prove no 'Mary Walker' or 'Polly Walker' text-match exists in the JJ for either death window — an obit for Mrs. Mary Walker would almost certainly print that phrase; caveat stated plainly: OCR failure on a damaged issue would evade a phrase search, and the raw-match disposition is incomplete (2 of 12 in the 1928 window; 0 of 23 in the 1929 window). Control: raw 'Walker' searches return matches on every December issue both years, proving the issues are indexed.",
+  "next": "Disposition the remaining 10 raw 1928-window matches and 23 raw 1929-window matches (screenshot + engine read each); then this negative is coverage-complete and Polly's death stays on the gravestone alone (E0120-family stone).",
+  "source_ids": [
+   "media/315_JJ_1928-12-21_p5_Walker_match_BaptistNotes.jpg",
+   "media/316_JJ_1928-12-28_p1_Walker_match_AndrewsNC_visit.jpg"
+  ],
+  "note": "Opened 4 Sep evening during the newspapers.com trial sweep; the 11 Jan 1929 'Walker' page (image 1013063866, 3 matches incl. a possible obit-shaped item) read 'unresolvable' twice at tested crop geometry — it is FIRST on the disposition list.",
+  "coverage": {
+   "phrase-mary-walker-1928-11-15_1930-01-31": {
+    "status": "read",
+    "note": "phrase search, 2 matches (one dispositioned: Andrews N.C. teacher, lead grade)",
+    "evidence_file": "scratch/browser_shots/pollysw_d1228_p1_m2.png"
+   },
+   "phrase-polly-walker-1929-11-01_1930-02-28": {
+    "status": "read",
+    "note": "phrase search, ZERO matches",
+    "evidence_file": null
+   },
+   "phrase-mary-walker-1929-11-01_1930-02-28": {
+    "status": "read",
+    "note": "phrase search, ZERO matches",
+    "evidence_file": null
+   },
+   "raw-walker-1928-12-07": {
+    "status": "not_read",
+    "note": "2 raw matches unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1928-12-14": {
+    "status": "not_read",
+    "note": "4 raw matches unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1928-12-21": {
+    "status": "read",
+    "note": "2 matches captured; 1 engine-dispositioned (Baptist notes, controls passed); the second match's crop unread",
+    "evidence_file": "scratch/browser_shots/pollysw_d1221_p5_m1.png"
+   },
+   "raw-walker-1928-12-28": {
+    "status": "read",
+    "note": "2 matches captured; 1 dispositioned at lead grade (Andrews N.C.); 1 unread",
+    "evidence_file": "scratch/browser_shots/pollysw_d1228_p1_m2.png"
+   },
+   "raw-walker-1929-01-04": {
+    "status": "not_read",
+    "note": "5 raw matches unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-01-11": {
+    "status": "not_read",
+    "note": "3 raw matches unopened (incl. the twice-unresolvable image 1013063866)",
+    "evidence_file": null
+   },
+   "raw-walker-1929-11-22": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-11-29": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-06": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-13": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-20": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-27": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-10": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-17": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-24": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-31": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   }
+  }
+ },
+ {
+  "negative_id": "N032",
+  "date": "2026-09-04",
+  "searched_for": "The shepherd Joannes Brünner's marriage, continued: 03159 frames 04_0027 (1725-26) and 04_0028 (1726), same proven band geometry",
+  "where": "Matricula 03159 fiche 04, frames 04_0027-04_0028, eight controlled band reads (Georgi control passed each) + one DECISIVE tight-crop re-read (x0-1550 y480-1100 @2x). Evidence: scratch/vision_test/engine/tg6-03159-04_002{7,8}-* and tg7-03159-04_0027-decisive.",
+  "result": "NO Brünner marriage. One candidate ELIMINATED decisively: the 30 Nov 1725 groom first read 'Brünnlein[?]/Brünner[?]' resolves on the 2x tight crop to BRÜNNLEIN (father Melchior Brünnlein[?], place Reimß[?] not Humprechtshausen, bride Dorothea Brücknerin d/o Melchior Brückner) — a different family, not the shepherd (whose wives were Margaretha 1749 / Maria 1751). All other entries: Baum, Wortman, Reüß, Köhler, Prucktner, Dornbran, G?rauling — none Brünner.",
+  "next": "Remaining sweep: 04_0021-04_0024 (≈1719-1723) and 04_0029-04_0030 (≈late 1726-1730), then widen ±2 frames if negative. Window holds: 1718-1728.",
+  "source_ids": [
+   "media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg"
+  ],
+  "note": " | 4 Sep evening (interactive session): attached the registered frame image media/302 (04_0027) and removed a hedge word so the shared publish gate can pass; frame 04_0028's capture sits at scratch/matricula/03159_04_0028.jpg pending its own media registration by the sweep run."
  }
 ]

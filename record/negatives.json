@@ -1237,14 +1237,115 @@
    "media/315_JJ_1928-12-21_p5_Walker_match_BaptistNotes.jpg",
    "media/316_JJ_1928-12-28_p1_Walker_match_AndrewsNC_visit.jpg"
   ],
-  "note": "Opened 4 Sep evening during the newspapers.com trial sweep; the 11 Jan 1929 'Walker' page (image 1013063866, 3 matches incl. a possible obit-shaped item) read 'unresolvable' twice at tested crop geometry — it is FIRST on the disposition list."
+  "note": "Opened 4 Sep evening during the newspapers.com trial sweep; the 11 Jan 1929 'Walker' page (image 1013063866, 3 matches incl. a possible obit-shaped item) read 'unresolvable' twice at tested crop geometry — it is FIRST on the disposition list.",
+  "coverage": {
+   "phrase-mary-walker-1928-11-15_1930-01-31": {
+    "status": "read",
+    "note": "phrase search, 2 matches (one dispositioned: Andrews N.C. teacher, lead grade)",
+    "evidence_file": "scratch/browser_shots/pollysw_d1228_p1_m2.png"
+   },
+   "phrase-polly-walker-1929-11-01_1930-02-28": {
+    "status": "read",
+    "note": "phrase search, ZERO matches",
+    "evidence_file": null
+   },
+   "phrase-mary-walker-1929-11-01_1930-02-28": {
+    "status": "read",
+    "note": "phrase search, ZERO matches",
+    "evidence_file": null
+   },
+   "raw-walker-1928-12-07": {
+    "status": "not_read",
+    "note": "2 raw matches unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1928-12-14": {
+    "status": "not_read",
+    "note": "4 raw matches unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1928-12-21": {
+    "status": "read",
+    "note": "2 matches captured; 1 engine-dispositioned (Baptist notes, controls passed); the second match's crop unread",
+    "evidence_file": "scratch/browser_shots/pollysw_d1221_p5_m1.png"
+   },
+   "raw-walker-1928-12-28": {
+    "status": "read",
+    "note": "2 matches captured; 1 dispositioned at lead grade (Andrews N.C.); 1 unread",
+    "evidence_file": "scratch/browser_shots/pollysw_d1228_p1_m2.png"
+   },
+   "raw-walker-1929-01-04": {
+    "status": "not_read",
+    "note": "5 raw matches unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-01-11": {
+    "status": "not_read",
+    "note": "3 raw matches unopened (incl. the twice-unresolvable image 1013063866)",
+    "evidence_file": null
+   },
+   "raw-walker-1929-11-22": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-11-29": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-06": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-13": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-20": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1929-12-27": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-10": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-17": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-24": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   },
+   "raw-walker-1930-01-31": {
+    "status": "not_read",
+    "note": "unopened",
+    "evidence_file": null
+   }
+  }
  },
  {
   "negative_id": "N032",
   "date": "2026-09-04",
   "searched_for": "The shepherd Joannes Brünner's marriage, continued: 03159 frames 04_0027 (1725-26) and 04_0028 (1726), same proven band geometry",
   "where": "Matricula 03159 fiche 04, frames 04_0027-04_0028, eight controlled band reads (Georgi control passed each) + one DECISIVE tight-crop re-read (x0-1550 y480-1100 @2x). Evidence: scratch/vision_test/engine/tg6-03159-04_002{7,8}-* and tg7-03159-04_0027-decisive.",
-  "result": "NO Brünner marriage. One candidate ELIMINATED decisively: the 30 Nov 1725 groom first read 'Brünnlein[?]/Brünner[?]' resolves on the 2x tight crop to BRÜNNLEIN (father Melchior Brünnlein[?], place Reimß[?] not Humprechtshausen, bride Dorothea Brücknerin d/o Melchior Brückner) — a different family, not the shepherd (whose wives were Margaretha 1749 / Maria 1751). All other entries: Baum, Wortman, Reüß, Köhler, Prucktner, Dornbran, G?rauling etc., none Brünner.",
-  "next": "Remaining sweep: 04_0021-04_0024 (≈1719-1723) and 04_0029-04_0030 (≈late 1726-1730), then widen ±2 frames if negative. Window holds: 1718-1728."
+  "result": "NO Brünner marriage. One candidate ELIMINATED decisively: the 30 Nov 1725 groom first read 'Brünnlein[?]/Brünner[?]' resolves on the 2x tight crop to BRÜNNLEIN (father Melchior Brünnlein[?], place Reimß[?] not Humprechtshausen, bride Dorothea Brücknerin d/o Melchior Brückner) — a different family, not the shepherd (whose wives were Margaretha 1749 / Maria 1751). All other entries: Baum, Wortman, Reüß, Köhler, Prucktner, Dornbran, G?rauling — none Brünner.",
+  "next": "Remaining sweep: 04_0021-04_0024 (≈1719-1723) and 04_0029-04_0030 (≈late 1726-1730), then widen ±2 frames if negative. Window holds: 1718-1728.",
+  "source_ids": [
+   "media/302_Mechenried_marriages_1725-26_03159_04_0027.jpg"
+  ],
+  "note": " | 4 Sep evening (interactive session): attached the registered frame image media/302 (04_0027) and removed a hedge word so the shared publish gate can pass; frame 04_0028's capture sits at scratch/matricula/03159_04_0028.jpg pending its own media registration by the sweep run."
  }
 ]

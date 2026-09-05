@@ -1,0 +1,74 @@
+**c1.jpg — Control image reading**
+
+The image shows a partial crop of the same newspaper page: blurry upper-left advertisement lines (indistinct), and at the bottom-left the clear phrase:
+
+> **"thy in wear and +"**
+
+Right edge shows: **"Regular servi-"** (cut off)
+
+Clearest single complete word available as calibration anchor: **wear**
+
+---
+
+**t1.jpg — Full transcription, top to bottom**
+
+*Left column — advertisement, partially visible, upper lines blurry:*
+
+> ...s a time would choose the [?] brand...
+> ...o this Christmas more for him...
+> ...[?] every [?] every...
+> ...[?] in advance to his [?] taste, a [?]...
+> ...to others, the patterns that men per-...
+> ...[?] to [?] that the men who...
+> ...seems to be [?]. Did you [?] choos-...
+> ...a [?] doubts, or painted. Or perhaps...
+> ...[?] is artful. We have...
+> ed in style and worthy in wear and
+> lease your taste and his--at every
+> ile selections are at their best, and
+> men appreciate" will be richly re-
+
+*Center column — clearest text, with highlighted match:*
+
+> BAPTIST NOTES
+> Regular services at the First Bap-
+> tist church next Sunday. Rev. Wil-
+> liam **Walker** of Lexington will preach
+> at both morning and evening servi-
+> ces.
+> Sunday school at 9:30.
+> Morning worship 11 o'clock.
+> B. Y. P. U. 6:15.
+> Evening service, 7:15.
+> Midweek prayer service, Wednes-
+> day evening at 7:15.
+> Let every member be present at
+> these services. A cordial welcome
+
+*Right column — partially visible, blurry:*
+
+> spends the wi[nter?]
+> dear old Jess[amine?]
+> knew every fa[ce?]
+> like to be ki[nd?]
+> them. Many o[f?]
+> [']clerk['] for Th[?]
+> Oxley, Louis [?]
+> and Frank Da[?]
+> latter nearly [?]
+> others during
+> Am sending
+
+*Bottom left (advertisement headline, large type):*
+
+> preciate Are Gifts to Wear!!
+
+---
+
+**Item type:** The highlighted "Walker" belongs to a **church organizational notice** — the "BAPTIST NOTES" column, a regular church announcement listing Sunday services and identifying Rev. William Walker of Lexington as visiting preacher.
+
+---
+
+FINAL CONTROLS: c1=wear | TARGET: BAPTIST NOTES / Regular services at the First Baptist church next Sunday. Rev. William Walker of Lexington will preach at both morning and evening services. Sunday school 9:30. Morning worship 11 o'clock. B.Y.P.U. 6:15. Evening service 7:15. Midweek prayer service Wednesday evening 7:15. | CONFIDENCE: high (center column); low (blurry advertisement lines)
+
+--stderr--

@@ -1,0 +1,52 @@
+[
+ {
+  "band": 0,
+  "y": [
+   0,
+   969
+  ],
+  "file": "scratch/s1880_bands/band_0.png",
+  "out": "CONTROLS PASSED \u2014 answer: NOT HERE (page header only \u2014 no data rows; Stephens household absent)  [controls: {'c1': 'Georgia'}]\ntarget s1880-band0: 1 passing vote(s) from 1 family(ies) -> suggested tier SINGLE\n(engine never writes record/readings.json \u2014 register a proposed reading through the house gates)\n\n--stderr--\n",
+  "ts": "2026-09-04T19:39:28"
+ },
+ {
+  "band": 1,
+  "y": [
+   909,
+   1878
+  ],
+  "file": "scratch/s1880_bands/band_1.png",
+  "out": "CONTROLS PASSED \u2014 answer: NOT HERE \u2014 first surname Cotton, last surname Car[nett?]  [controls: {'c1': 'Georgia'}]\ntarget s1880-band1: 1 passing vote(s) from 1 family(ies) -> suggested tier SINGLE\n(engine never writes record/readings.json \u2014 register a proposed reading through the house gates)\n\n--stderr--\n",
+  "ts": "2026-09-04T19:41:08"
+ },
+ {
+  "band": 2,
+  "y": [
+   1818,
+   2787
+  ],
+  "file": "scratch/s1880_bands/band_2.png",
+  "out": "CONTROLS PASSED \u2014 answer: NOT HERE (first surname: Graves; last surname: Howell)  [controls: {'c1': 'Georgia'}]\ntarget s1880-band2: 1 passing vote(s) from 1 family(ies) -> suggested tier SINGLE\n(engine never writes record/readings.json \u2014 register a proposed reading through the house gates)\n\n--stderr--\n",
+  "ts": "2026-09-04T19:43:12"
+ },
+ {
+  "band": 3,
+  "y": [
+   2727,
+   3696
+  ],
+  "file": "scratch/s1880_bands/band_3.png",
+  "out": "CONTROLS PASSED \u2014 answer: not here  [controls: {'c1': 'Georgie'}]\ntarget s1880-band3: 1 passing vote(s) from 1 family(ies) -> suggested tier SINGLE\n(engine never writes record/readings.json \u2014 register a proposed reading through the house gates)\n\n--stderr--\n",
+  "ts": "2026-09-04T19:45:06"
+ },
+ {
+  "band": 4,
+  "y": [
+   3636,
+   4605
+  ],
+  "file": "scratch/s1880_bands/band_4.png",
+  "out": "CONTROLS PASSED \u2014 answer: Stephens household present \u2014 Wm.H./Head/M/50/England/Supt.[?]Mills; Filinda/Wife/F/47/Ohio/KeepingHouse; [son?]/M/16; [?]/M/[13?]; Bessie/Dau/F/10; Harry/Son/M/8  [controls: {'c1': 'Georgia'}]\ntarget s1880-band4: 1 passing vote(s) from 1 family(ies) -> suggested tier SINGLE\n(engine never writes record/readings.json \u2014 register a proposed reading through the house gates)\n\n--stderr--\n",
+  "ts": "2026-09-04T19:46:59"
+ }
+]

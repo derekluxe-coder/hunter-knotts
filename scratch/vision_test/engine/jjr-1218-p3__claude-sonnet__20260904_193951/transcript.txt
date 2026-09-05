@@ -1,0 +1,50 @@
+**CONTROL — c1.jpg**
+
+This image shows printed English newspaper text (not Kurrent handwriting), cropped to the lower portion of a column. The visible text:
+
+> ish policy will be fixed and that the Jews will buy it. Three-fourths of the population of Jerusalem is now Jews and they are increasing very rapidly, many going from all parts of the world. With a Government of their own it would be but a short time when there would be a million Jews in Jerusalem alone.
+
+---
+
+**TARGET — t1.jpg**
+
+Full visible text, top to bottom, left column first then right column fragments:
+
+> ish policy will be fixed and that the Jews will buy it. Three-fourths of the population of Jerusalem is now Jews and they are increasing very rapidly, many going from all parts of the world. With a Government of their own it would be but a short time when there would be a million Jews in Jerusalem alone.
+>
+> Alexander **Walker** has sold the W. O. Bradley homestead, on Lexington avenue, Lancaster, to J. B. Mount for $4,500. Mr. **Walker** bought this historic and attractive dwelling from United States Senator-elect W. O. Bradley about two months ago.
+>
+> PURCHASES FRUIT FARM.—The old Dubourg place, formerly owned by Dr. Robert M. Miller, and situated about
+
+Right column (partially cut, right edge missing):
+
+> property, spiritious, [...]
+> liquors, or anything [...]
+> purpose of promotin[g] [...]
+> my election, and no [...]
+> edge has done any of [...]
+> my benefit. I solem[nly] [...]
+> will not re-imburse a[ny] [...]
+> way whatever, for a[ny] [...]
+> made in the Democra[tic] [...]
+> tion of the Twenty-Fi[rst] [...]
+> trict of Kentucky on [...]
+> that my race has been [...]
+> one."
+>
+> Both Judge Benton [...]
+> declared themselves [...]
+> above resolutions and [...]
+> that he would take [...]
+>
+> Stenogra[pher / phy] [...]
+
+---
+
+**Item type:** The highlighted "Walker" match belongs to a **social/personal note** — a property sale notice reporting that Alexander Walker sold the W. O. Bradley homestead on Lexington Avenue, Lancaster, to J. B. Mount for $4,500.
+
+---
+
+FINAL CONTROLS: c1=ish policy will be fixed [Jerusalem article passage — printed English, no Kurrent control word present] | TARGET: Alexander Walker has sold the W. O. Bradley homestead, on Lexington avenue, Lancaster, to J. B. Mount for $4,500. Mr. Walker bought this historic and attractive dwelling from United States Senator-elect W. O. Bradley about two months ago. | CONFIDENCE: high
+
+--stderr--

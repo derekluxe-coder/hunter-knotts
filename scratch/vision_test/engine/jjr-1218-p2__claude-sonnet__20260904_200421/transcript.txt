@@ -1,0 +1,45 @@
+Reading both images now. These are printed English-language newspaper crops (not Kurrent manuscript), but I'll transcribe what I see carefully and mark uncertainties.
+
+---
+
+**c1.jpg — Control image**
+
+The image shows a newspaper crop, lower portion clearest. The yellow-highlighted area (bottom right) spans the search match. Visible text around the highlight:
+
+- Left: *"The accident occurred shortly after 4 o'clock when the boys were playing with a gun. Archie stood behind a tree, telling his brother to shoot at the"*
+- Right column: *"Vince and Mrs. D. P. Hem[phill?]"* / *"Church, South, J. H. Tur[ner?]"* / **[YELLOW HIGHLIGHT]** *"L. Campbell[?];"* then on the same/next line the beginning of the highlighted match / *": Presbyterian"*
+
+Control word reading: the yellow highlight appears to sit on **Walker** (confirming the search match identity in the zoomed crop).
+
+---
+
+**t1.jpg — Full newspapers.com screenshot**
+
+Interface bar: `Walker` [search] · **1 of 2 matches** · *The Jessamine Journal · Fri, Dec 18, 1908 · Page 2*
+
+**Left/center column — accident article:**
+> "The accident occurred shortly after 4 o'clock when the boys were playing with a gun. Archie stood behind a tree, telling his brother to shoot at the tree. The bullet struck Archie in the shoulder and inflicted a flesh wound. The boys are orphans and make their home with their uncle, Willie White, who lives on Louis Sutton's place."
+
+**Left/center column — political item:**
+> "Everman Cassidy, one of the most popular young Democrats of the county, is announced in this issue of the Journal as a candidate for assessor with Clint S. Woodward as deputy. Mr. Cassidy lives in North Keene precinct and Mr. Woodward in Wilmore is the banner Democratic precinct of the county. Both are young, active men, who have always taken interest in the success of the party, and are well-known throughout the county. If nominated and elected they will make good officials."
+
+**Left column — another candidacy notice (partial):**
+> "Jno. W. Brumfield announces his candidacy for assessor with John V. Wilm[ore?]..."
+
+**Right column — church list (the highlighted match is here):**
+> "Vince and Mrs. D. P. Hemphill; Church, South, J. H. Turner, Mrs. A[?]; **L. Campbell; [WALKER],** Mrs. J. H. Lyne; [?]; Miss Dessie Lowrey; Baptist ch[urch,] Wilmore, J. C. Cox, Mrs. Hen[ry?]; Presbyterian church, Wilmo[re,] G. Harris, Mrs. Tom Lowrey, C[?]; A[?] church, Wilmore, John W[?]; Mrs. Callie Tamlyn; Bethany[,] Riddle, Miss Mattie Duncan; Jesse, E. A. Faris, Mrs. Jan[?]; Hullett; Mt. Pleasant, J. F. Wh[?]; Mrs. Alice Burris; Roberts C[?]; William Combs, Will John[?]; Little Hickman, Melvin Dean[?]; Mattie Picrell; Ambrose, John[?]; Mrs. Charles Cobb; Mt. Lebano[n,?]; Tilford Borden, W. H. Cobb[?]; York, G. B. Peel, Mrs. Phil Fos[ter?]; Zion, Thomas Romer, Mrs. [?]; Dean."
+
+**Bottom of page (partial article):**
+> "Big Fire at Pineville.—Pi[neville?] … was recently visited by one of the … The ground containing a loss of …"
+
+**Navigation bar:** *The Jessamine Journal › Fri, Dec 18, 1908 › Page: 2*
+
+---
+
+**Item type:** The highlighted "Walker" is a **surname in a church roll or subscription/attendance list**, organized by congregation name and location (Methodist Church South, Baptist, Presbyterian, etc.) with members or delegates named after each church heading. "Walker" appears as a bare surname following a semicolon after "L. Campbell," consistent with a list of individual names associated with one of the named congregations.
+
+---
+
+FINAL CONTROLS: c1=Walker | TARGET: church-list item — right-column name roster; highlighted word reads **Walker**, appearing after "L. Campbell;" in a denomination-keyed membership/attendance list (Jessamine Journal, 18 Dec 1908, p. 2) | CONFIDENCE: high
+
+--stderr--

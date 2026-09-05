@@ -1,0 +1,51 @@
+**c1 — calibration read**
+
+The c1 crop shows a wider/smaller view of the same newspaper scan. The bottom lines are legible English newspaper type:
+
+> "The accident occurred shortly after 4 / o'clock when the boys were playing" | (right side) "Vince and Mrs"
+
+Calibration word (clearest single token): **playing**
+
+---
+
+**t1 — full transcription**
+
+*Left column (lower, in focus):*
+
+The accident occurred shortly after 4 o'clock when the boys were playing with a gun. Archie stood behind a tree, telling his brother to shoot at the tree. The bullet struck Archie in the shoulder and inflicted a flesh wound. The boys are orphans and make their home with their uncle, Willis White, who lives on Louis Sutton's place.
+
+Everman Cassidy, one of the most popular young Democrats of the county, is announced in this issue of the JOURNAL as a candidate for assessor with Clint S. Woodward as deputy. Mr. Cassidy lives in North Keene precinct and Mr. Woodward in Wilm[ore — text cut].
+
+---
+
+*Right column (name list; columns cut on right):*
+
+Vince and Mrs. D. P. Hemphill; [?]
+Church, South, J. H. Turner, M[?]
+**[HIGHLIGHT BOX — two lines]:**
+[L./J.] Campbel[l]; Presbyterian chu[rch]
+[L./J.] **Walker**, Mrs. J. H. Lyne; [?]
+**[end highlight]**
+di[st] church, Wilmore, O. C. G[?]
+Miss Dessie Lowrey; Baptist c[hurch?]
+Wilmore, J. C. Cox, Mrs. Hunt[ley?]
+rey; Presbyterian church, Wilm[ore]
+C. Harris, Mrs. Tom Lowrey; [?]
+ian church, Wilmore, John V[?]
+Mrs. Sallie Tamlyn; Bethany,
+Riddle, Miss Mattie Duncan;
+dence, E. A. Farra, Mrs. Jan[?]
+Hullett; Mt. Pleasant, J. F. Wh[?]
+Mrs. Alice Burris; Robert's C[hurch?]
+William Combs, Will Glass[?]
+Little, [?], Malvin [?]
+
+---
+
+**Item type:** The highlighted "Walker" falls inside a semicolon-delimited roster of personal names grouped by church denomination and location (Presbyterian, Baptist, Methodist/dist[rict] church, Bethany, Mt. Pleasant, Robert's C[hurch]) — this is a church-conference delegate or membership roll, **not** a death notice, obituary, or personal note. Type: **other (church/religious organization list)**.
+
+---
+
+FINAL CONTROLS: c1=playing | TARGET: [L./J.] Walker, Mrs. J. H. Lyne; — in a multi-church delegate/membership list, preceded by [L./J.] Campbell; Presbyterian church line | CONFIDENCE: medium
+
+--stderr--
