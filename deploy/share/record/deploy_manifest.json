@@ -8,12 +8,12 @@
   "reason": "These files are written after the manifest is built, so a manifest can never record their final hash. Excluded by construction, not overlooked."
  },
  "database.html": {
-  "bytes": 433587,
-  "sha256": "a7fc77269c3696b7248739639db61f3339c3e8c20353f1621ba0521734c5b41c"
+  "bytes": 457578,
+  "sha256": "00f7c6686872cada616355c442f9e27d17cfa0442f345643cbdacd0eb6d952b7"
  },
  "index.html": {
-  "bytes": 1144923,
-  "sha256": "9139ab62c65dc7176696b8ccb93878955865359169ba7eb3e381b7df1d68d184"
+  "bytes": 1154919,
+  "sha256": "3b0b2c2dee7c2aec158444fd0a487c3666d98a4a47dfbb310f5db06c77b5b511"
  },
  "media/009_Thomas_Reynolds_Catherine_Willis_Marriage_Bond.jpeg": {
   "bytes": 611790,
@@ -871,6 +871,22 @@
   "bytes": 48356,
   "sha256": "bfe3edfab52fb305a9894e8549f0e28c33e8d86f77f2bfe6a3847686aaa377dd"
  },
+ "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg": {
+  "bytes": 2377091,
+  "sha256": "678bcee235b9f7cab995aceb3ed2c768cfa83dc898e6c00b80a323292779a7a9"
+ },
+ "media/339_1850_census_Davie_NC_p82_Graves_hh555.jpg": {
+  "bytes": 2741569,
+  "sha256": "1f4f5d69f6ddced773522513e4e1f15b771ec78fdbfdb7273d593446e8574da0"
+ },
+ "media/340_1850_Davie_NC_male_marriage_register_index_Graves_Casey.jpg": {
+  "bytes": 2429701,
+  "sha256": "84abbfa68717392fa722b1221192e69bdf46304c160a99d0ea869e46899a8b08"
+ },
+ "media/341_1850_Davie_NC_marriage_record_Graves_Casey_b.jpg": {
+  "bytes": 3370292,
+  "sha256": "fa5a94b5893af2bf9360ae337be80c340e454b4bc17d3d21ddaa3a316d5fa7c5"
+ },
  "mediacat/009_t.jpg": {
   "bytes": 21328,
   "sha256": "02be018fe101d749768106b26f306cc9cdbb8161defb01463272bec3cb27bae0"
@@ -1563,6 +1579,22 @@
   "bytes": 11932,
   "sha256": "d845f0824d509b5b2108e89766b6b7540ee368fed1885e5229c4828006a6c55d"
  },
+ "mediacat/338_t.jpg": {
+  "bytes": 44015,
+  "sha256": "34a6dd015c60933603051a10ed1c3b6b81544d1944b72ebf29b41f2e2ea893a1"
+ },
+ "mediacat/339_t.jpg": {
+  "bytes": 67692,
+  "sha256": "f95face7fa371da7d1a8512b0d3995a9e8533681bb3ba896461b3cce0f7ae9b8"
+ },
+ "mediacat/340_t.jpg": {
+  "bytes": 38755,
+  "sha256": "52e69bf7671e56670b94a01a08b39212ff6f568a544588629ddb6b45e524cc86"
+ },
+ "mediacat/341_t.jpg": {
+  "bytes": 57501,
+  "sha256": "ffe2c03a3498d9479a3b3b598610e0942794de461dbc9faeb8a44e0f08b25ea4"
+ },
  "record/.tool_hashes.json": {
   "bytes": 429,
   "sha256": "4247deb0815415a5c5d921a22cc4ff86dc2009e66478202f0875579e4dc7990e"
@@ -1573,7 +1605,7 @@
  },
  "record/RESUME.md": {
   "bytes": 31371,
-  "sha256": "a41b7c3237442dffbc6ba57149e05be67ccb34d0c3c0c19a224fea3c59cef217"
+  "sha256": "b1c8daf6f8e8b5cccc1b3eb28e21300f2f5e4cdbeed86ba9b2ce55dc7b02703d"
  },
  "record/archives/git_history_before_github_2026-09-04.txt": {
   "bytes": 732191,
@@ -1612,20 +1644,20 @@
   "sha256": "8d04575c1461966e3f4c13cd710e9c839cc161ea62b5ce27c438429d55bc74cb"
  },
  "record/completion.json": {
-  "bytes": 36618,
-  "sha256": "1717ab692d78607004ab926b61fda1b9890011f4b34b1fa44d6cec1cb919dee2"
+  "bytes": 37117,
+  "sha256": "b3431b4a831a1bcfbe4da0eb40a5ca638ca821919e5221ac00fb94b3fe15eb57"
  },
  "record/completion.py": {
   "bytes": 6348,
   "sha256": "d937170b94947958cfab94abc8eb9043ec3fa1710f45d9d9c44d71131290f1d9"
  },
  "record/conflicts.json": {
-  "bytes": 100885,
-  "sha256": "57c8dd2cc26fee435f386271345c16b1bdcdbd2110a9fea066316f17ab6543b6"
+  "bytes": 104147,
+  "sha256": "55277021c75814be57617dfff3dc0747952d02fdc76d13c9029142ad6367e13f"
  },
  "record/events.json": {
-  "bytes": 413264,
-  "sha256": "e50d48a9bcb0e2393b3a4a789eb4a2829978d391fb8f795fe4ddb3c1ccfe3978"
+  "bytes": 445282,
+  "sha256": "b9a60cd878bfde991bd505700984f141c5d8f0e9a82f161f84fa147060d869b8"
  },
  "record/generate.py": {
   "bytes": 43419,
@@ -1640,12 +1672,12 @@
   "sha256": "c0c339f78078fc2d21a15fe11a3abee938a06996f60e03f92e7f0b9bbad37447"
  },
  "record/hunter-knotts.ged": {
-  "bytes": 90840,
-  "sha256": "d0dd153365857d617645aaa8b0ccf8232ab7b5317b27d652ff4cb429b7ce05d2"
+  "bytes": 92854,
+  "sha256": "e142e76cc954aaf55ef290dd8a1cb7c3703a7abd2ecc1105982b9fbaecb8c4b2"
  },
  "record/idmap.json": {
-  "bytes": 5692,
-  "sha256": "d05600e63724d224d678a3485216181f5ac33c20687faac309896c7a896bcc96"
+  "bytes": 5728,
+  "sha256": "095689b1451752bf3f4f234dc1f7691f336bf32347a787215656f94aa21a72cb"
  },
  "record/integrity.py": {
   "bytes": 33093,
@@ -1668,12 +1700,12 @@
   "sha256": "e36c0c6ea5783cc188adc8e5abac08e4f21cd2f147e4afea1e0ec363a635929b"
  },
  "record/persons.json": {
-  "bytes": 257843,
-  "sha256": "ff8c28f858654c481fa70de4e8833ef720c29458875788125d0edf74ceda533c"
+  "bytes": 264027,
+  "sha256": "0c36665660108b4a8baa30f7d66861bbd8b1681b73297e3762bb02702edb6e23"
  },
  "record/persons_joined.json": {
-  "bytes": 699385,
-  "sha256": "faa6667c30514179a22c31a7f1e6a6a22323539ec42fe0870ea7c34e48843368"
+  "bytes": 739446,
+  "sha256": "214eddbcc3f91661e799146f214065f17032751380fa47b9e416845bb38aa8da"
  },
  "record/priorities.json": {
   "bytes": 922,
@@ -1692,8 +1724,8 @@
   "sha256": "7f817a6f64913e3b41fd209af0417e7cf4aedb9cb1981583f7daa3a2c420031a"
  },
  "record/readings.json": {
-  "bytes": 57798,
-  "sha256": "6668e370a1da908874b1c4928c47a4e343233f7f2d58b05936b9956760dc2299"
+  "bytes": 64763,
+  "sha256": "2faf97aa4e86451b244618e1fd2c42402f672162e53293f73d6819f74b1f967c"
  },
  "record/review_queue.json": {
   "bytes": 107654,
@@ -1704,12 +1736,12 @@
   "sha256": "4874ffddbc17dfe260d7463f815114d556900df3799f4c73154c8332941e1257"
  },
  "record/sources.json": {
-  "bytes": 317173,
-  "sha256": "b3854f3f6ac575edc5b3d6806cf04f97a9091bb1ee95fb13137400df37047909"
+  "bytes": 338623,
+  "sha256": "24a5c41e17fc0db359cfcfb40d70326ceaa06213045a527d9261e82b82cc76d0"
  },
  "record/verification_ledger.json": {
-  "bytes": 39846,
-  "sha256": "d9b3d56705ef3342a190382d94ff02b4a6d6f67768a1562d88efc39c7a214d14"
+  "bytes": 41588,
+  "sha256": "86b38350df27cdf6e1c7ad54dfd4d8fa4b3c3e583d89918ebd16885047d81924"
  },
  "record/verify.py": {
   "bytes": 4318,

@@ -1178,5 +1178,59 @@
   "what_i_found": "Ordinary census-age variance: the 1880 enumerator's 24 is one year low against a date she stated herself twice and that four other enumerations support. The chart carries 26 Feb 1855 (E0268, PROBABLE) and E0116 stays on the card as the 1880 reading. Named here so that check A sees the two events (E0116, E0268) logged.",
   "resolution": "Explained as informant/enumerator variance; the 26 Feb 1855 date stands (two of her own records).",
   "opened": "2026-09-05"
+ },
+ {
+  "conflict_id": "C055",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 95,
+  "subject_name": "Perlina P. (Casey) Graves",
+  "question": "Was Jacob Graves's wife named Patience Casey (the 1850 county marriage register) or Perlina P. (the 1860 census and her daughter's 1913 marriage record)?",
+  "positions": [
+   {
+    "claim": "Patience",
+    "support": "Davie County's male and female indexed registers of marriages: Graves Jacob x Casey Patience, 7 Sep 1850 (images 340, 341).",
+    "type": "record (county register index compiled from the bond)"
+   },
+   {
+    "claim": "Perlina P.",
+    "support": "1860 census, Chinquepin Dist., Davie Co.: 'Perlina P', 26, in Jacob's household (image 330); her daughter Margaret's 1913 marriage record (index XF7P-D1Y): mother 'Perlina P Casey'; the 1870 census gives an unresolved '[P/E/C]..lina' (image 331).",
+    "type": "records (census enumeration; marriage record index)"
+   }
+  ],
+  "evidence": [
+   "media/340_1850_Davie_NC_male_marriage_register_index_Graves_Casey.jpg",
+   "media/341_1850_Davie_NC_marriage_record_Graves_Casey_b.jpg",
+   "media/330_1860_census_Chinquepin_Davie_NC_p52_Graves_hh391.jpg"
+  ],
+  "note": "Both may be right: 'Perlina Patience Casey' would give the P. of 'Perlina P'. Not forced; the card keeps the form her daughter's own record gives.",
+  "resolves_if": "The original marriage bond (FamilySearch 'North Carolina, County Marriages, 1762-1979', Davie Co., 1850); her own death record (Madison Co., Ind., after 1870); a Casey household in the 1850 census of Davie Co. with a Patience or Perlina of the right age.",
+  "opened": "2026-09-05"
+ },
+ {
+  "conflict_id": "C056",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 44,
+  "subject_name": "William H. Stephens",
+  "question": "Did William H. Stephens die on 4 or 5 October 1910?",
+  "positions": [
+   {
+    "claim": "5 Oct 1910",
+    "support": "His death certificate (image 338): DATE OF DEATH 'Oct [?] 1910' - the day digit is a single faded stroke that neither the orchestrator nor the blind verifier could resolve (it matches neither the clerk's 4 nor his 2 cleanly; the certificate holds no 5 to compare); Ancestry's indexer read 5; the physician attended 'to Oct 4 1910' and last saw him alive Oct 2.",
+    "type": "record (the certificate; the digit unreadable) and its index"
+   },
+   {
+    "claim": "4 Oct 1910",
+    "support": "FamilySearch's Indiana Death Index, 1882-1920 (the WPA's index of the city health office's register, compiled c. 1938-1941): William H. Stephens, died 4 October 1910, New Albany.",
+    "type": "index of the city register"
+   }
+  ],
+  "evidence": [
+   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+  ],
+  "note": "The certificate's age at death (81 y 8 m 23 d from 11 Jan 1829) is exact for 4 Oct and one day short for 5 Oct, which favours the 4th, as does the WPA index of the city register. The certificate itself does not decide. Carried to the MONTH (E0288).",
+  "resolves_if": "A blind read of the day digit at higher magnification; the Fairview Cemetery interment record; the New Albany newspaper obituary (Newspapers.com index: 'William H. Stephens Sr.').",
+  "opened": "2026-09-05"
  }
 ]

@@ -1,12 +1,12 @@
 {
- "generated": "2026-09-05T16:28:27",
+ "generated": "2026-09-05T18:17:10",
  "summary": {
-  "chart_persons": 120,
-  "events_total": 287,
-  "single_witness": 226,
-  "two_docs_plus": 61,
-  "readings_recorded": 104,
-  "imageless_citations": 25
+  "chart_persons": 122,
+  "events_total": 301,
+  "single_witness": 235,
+  "two_docs_plus": 66,
+  "readings_recorded": 120,
+  "imageless_citations": 26
  },
  "events": {
   "E0001": {
@@ -1730,6 +1730,90 @@
    "confidence": "PROBABLE",
    "status": "single_witness",
    "has_reading": false
+  },
+  "E0288": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0289": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0290": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0291": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0292": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0293": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0294": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0295": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0296": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0297": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0298": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0299": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0300": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0301": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
   }
  },
  "audit_overrides": {

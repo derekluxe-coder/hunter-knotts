@@ -4606,5 +4606,133 @@
   },
   "answer": "L8 603|603|David Birkinbine|35|M; L9 ||Sarah|Do|32|F; L10 ||Nathᶫ|Do|12|M; L11 ||Delila|Do|8|F; L12 ||John[y?]|Do|4|M; L13 ||Francis|Do|1/12|M",
   "confidence": "medium"
+ },
+ {
+  "run_id": "m338-father-name__claude-opus__20260905_165154",
+  "target_id": "m338-father-name",
+  "reader": "claude-opus",
+  "ts": "20260905_165154",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "England",
+   "c2": "Widowed"
+  },
+  "answer": "Thomas H. Stephens",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m338-father-name__claude-sonnet__20260905_165254",
+  "target_id": "m338-father-name",
+  "reader": "claude-sonnet",
+  "ts": "20260905_165254",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Howard",
+   "c2": "Garland"
+  },
+  "answer": "Thomas Stephens",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m338-mother-name__claude-opus__20260905_165533",
+  "target_id": "m338-mother-name",
+  "reader": "claude-opus",
+  "ts": "20260905_165533",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Widowed",
+   "c2": "England"
+  },
+  "answer": "Elizabeth [surname unresolvable]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m338-mother-name__claude-sonnet__20260905_165626",
+  "target_id": "m338-mother-name",
+  "reader": "claude-sonnet",
+  "ts": "20260905_165626",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Howard",
+   "c2": "England"
+  },
+  "answer": "Elizabeth Tines",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m338-fullname__claude-opus__20260905_165958",
+  "target_id": "m338-fullname",
+  "reader": "claude-opus",
+  "ts": "20260905_165958",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Widowed",
+   "c2": "England"
+  },
+  "answer": "William H. S[tephens?] (surname middle letters unresolvable — visible: S-t-?-?-?-?-s)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m338-dob__claude-opus__20260905_170054",
+  "target_id": "m338-dob",
+  "reader": "claude-opus",
+  "ts": "20260905_170054",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Widowed",
+   "c2": "England"
+  },
+  "answer": "January 11, 1819",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m338-occupation__claude-opus__20260905_170225",
+  "target_id": "m338-occupation",
+  "reader": "claude-opus",
+  "ts": "20260905_170225",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Widowed",
+   "c2": "England"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m338-wife-name__claude-opus__20260905_170316",
+  "target_id": "m338-wife-name",
+  "reader": "claude-opus",
+  "ts": "20260905_170316",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "England",
+   "c2": "Widowed"
+  },
+  "answer": "Melinda S[t?]it[l?]e[y?] (given name likely \"Melinda\", surname unresolvable — starts with capital S, ~6 letters, ambiguous middle and ending)",
+  "confidence": "low"
  }
 ]

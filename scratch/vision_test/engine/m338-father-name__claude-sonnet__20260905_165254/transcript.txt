@@ -1,0 +1,58 @@
+**CONTROL CALIBRATION**
+
+**c1:**
+- Left-edge marks: partial strokes from adjacent field, not part of the control word
+- Main word strokes, left to right:
+  - Two tall vertical stems bridged at mid-height → **H**
+  - Small round oval, closed → **o**
+  - Three-stroke descending wave → **w**
+  - Looped oval, open top → **a**
+  - Short right-facing bump off baseline → **r**
+  - Tall stroke with closed oval at foot → **d**
+- c1 = **Howard**
+
+**c2:**
+- Opening stroke: wide clockwise loop returning to baseline → capital **G**
+- Next: small connected oval, top-open (looks like 'u' but is a cursive **a**)
+- Short bump off the connecting stroke → **r**
+- Tall vertical, no oval → **l**
+- Looped oval → **a**
+- Two humps off baseline → **n**
+- Tall stroke, closed oval at foot → **d**
+- c2 = **Garland**
+
+---
+
+**TARGET t1 — letter by letter**
+
+*Given name:*
+- Curved ascender with crossbar sweeping left → **T**
+- Tall loop descending right → **h**
+- Small closed oval → **o**
+- Two humps, wider than 'n' → **m**
+- Looped oval, rightward exit → **a**
+- Reversed curve, terminal hook → **s**
+→ **Thomas** — high confidence
+
+*Surname (first letter):*
+- Rounded leftward opening curve, then back right, then right again — this is a cursive **S**, not H or N (H would open with a straight vertical; this curves)
+- Immediately off the S, a crossbar with a descending stroke → **t**
+- The St ligature reads as two tall connected strokes, consistent with the writer's H in c1 — do not confuse them; the opening here curves, the H in c1 is angular
+
+*Continuing the surname:*
+- Small looped stroke off the t descender → **e**
+- Stroke dipping below baseline with rightward cup → **p**
+- Tall looped stroke immediately following → **h**
+- Small loop, mid-height → **e**
+- Two-hump stroke → **n**
+- Reverse-curve terminal → **s**
+
+→ Surname: **Stephens**
+
+The 'ph' pair is the critical zone: 'p' clearly dips below the baseline and 'h' immediately follows with an ascender loop — this is unambiguous once the S/H distinction is settled at the start.
+
+---
+
+FINAL CONTROLS: c1=Howard c2=Garland | TARGET: Thomas Stephens | CONFIDENCE: medium
+
+--stderr--

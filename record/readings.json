@@ -1454,5 +1454,229 @@
   "scale": 0.6,
   "text_read": "603 603 David B[u]rkenb[u]n[e] 35 M Farmer 150 Ohio / Sarah Do 32 F Ia / Nath'n Do 12 M / Delila Do 8 F / John[y?] Do 4 M / Franc[i/e]s Do 11/12 M Ia",
   "note": "Lines 8-13, full width; engine target m335-birkinbine-hh603-lines8-13 (opus VOID on both controls; unvoted reading agreed); verifier confirmed 35, Ohio, Ia."
+ },
+ {
+  "reading_id": "E0288-fullname",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.4302,
+   0.2472,
+   0.8264,
+   0.2845
+  ],
+  "scale": 2,
+  "text_read": "William H. Stephens",
+  "note": "FULL NAME, handwritten; engine target m338-fullname."
+ },
+ {
+  "reading_id": "E0289-dob-age",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.3283,
+   0.3505,
+   0.5547,
+   0.4504
+  ],
+  "scale": 2,
+  "text_read": "January 11 1829 / 81 8 23",
+  "note": "DATE OF BIRTH and AGE; engine target m338-dob."
+ },
+ {
+  "reading_id": "E0291-marital",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.3396,
+   0.4572,
+   0.566,
+   0.535
+  ],
+  "scale": 2,
+  "text_read": "Widowed / Phelinda Stephens",
+  "note": "Marital status and NAME OF HUSBAND OR WIFE; engine target m338-wife-name."
+ },
+ {
+  "reading_id": "E0293-burial",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.5547,
+   0.8127,
+   0.883,
+   0.999
+  ],
+  "scale": 1.5,
+  "text_read": "Fairview / Oct 7 [19]10 / [S]ellick Bros[?] / 118[4] / New Albany / Yes",
+  "note": "Burial block, faint."
+ },
+ {
+  "reading_id": "E0288-informant",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.249,
+   0.789,
+   0.566,
+   0.9143
+  ],
+  "scale": 1.5,
+  "text_read": "Grant Stephens / New Albany",
+  "note": "Informant and address."
+ },
+ {
+  "reading_id": "E0294-household",
+  "image": "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+  "image_sha256": "bdf464f7f316ed0a",
+  "box_fractional": [
+   0.0,
+   0.7999131944444444,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Stephen[s] 21/108 - W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House; W. S. Son M 16 Man R. Mill; C. J. 12; Bessie Dau F 10; Harry M 8",
+  "note": "Bottom fifth of the 1880 page (the E0240 band); engine targets s1880-band4 (sonnet) and s1880-band4-decisive (opus), controls passed 4 Sep 2026."
+ },
+ {
+  "reading_id": "E0295-household",
+  "image": "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+  "image_sha256": "bdf464f7f316ed0a",
+  "box_fractional": [
+   0.0,
+   0.7999131944444444,
+   1.0,
+   1.0
+  ],
+  "scale": 1,
+  "text_read": "Filinda Wife F 47 Keeping House",
+  "note": "The same band, Filinda's line."
+ },
+ {
+  "reading_id": "E0299-entry",
+  "image": "media/340_1850_Davie_NC_male_marriage_register_index_Graves_Casey.jpg",
+  "image_sha256": "84abbfa68717392f",
+  "box_fractional": [
+   0.0913,
+   0.7812,
+   0.5023,
+   0.8155
+  ],
+  "scale": 1,
+  "text_read": "9 7 1850 Graves Jacob / Casey Patience",
+  "note": "The Graves/Casey line of the male register."
+ },
+ {
+  "reading_id": "E0300-entry",
+  "image": "media/341_1850_Davie_NC_marriage_record_Graves_Casey_b.jpg",
+  "image_sha256": "fa5a94b5893af2bf",
+  "box_fractional": [
+   0.1168,
+   0.2189,
+   0.9112,
+   0.255
+  ],
+  "scale": 1,
+  "text_read": "9 7 1850 Casey Patience / Graves Jacob (X) / Nathan Graves (X) / C Harbin",
+  "note": "The Casey/Graves lines of the female register, with the witnesses column."
+ },
+ {
+  "reading_id": "E0288-place",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.249,
+   0.061,
+   0.8603,
+   0.237
+  ],
+  "scale": 1.2,
+  "text_read": "Floyd / New Albany / New Albany, No. 17[2/4]2 Shelby St. / Registered No. [illegible; final 7] / stamp 4[5/6]6",
+  "note": "PLACE OF DEATH block and registration number; verifier: registered number illegible, street number 17[2/4]2."
+ },
+ {
+  "reading_id": "E0288-deathdate",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.5547,
+   0.2878,
+   0.883,
+   0.491
+  ],
+  "scale": 1.5,
+  "text_read": "Oct [?] 1910 / Sept 20 1910 to Oct 4 1910 / Oct 2 1910 / at [??] [A]M / [C/K]atarrhal Pneumonia complicating Bronchial Asthma / 10 / Chronic Cystitis",
+  "note": "DATE OF DEATH, attendance and cause; the day digit will not resolve (C056); verifier: Katarrhal, Oct 2, hour illegible."
+ },
+ {
+  "reading_id": "E0289-year5x",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.4754,
+   0.3488,
+   0.5615,
+   0.3928
+  ],
+  "scale": 5,
+  "text_read": "11 1829",
+  "note": "The year of birth at 5x: the third digit carries the foot of the clerk's 2 (the day's two 1s are plain strokes). Re-read after the blind engine reader's 1819; the AGE line (81) and the 1880 census (50) agree with 1829."
+ },
+ {
+  "reading_id": "E0290-parents",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.3056,
+   0.5418,
+   0.566,
+   0.7484
+  ],
+  "scale": 1.6,
+  "text_read": "England / Thomas Stephens / England / Elizabeth [illegible; terminal s] / England",
+  "note": "BIRTHPLACE OF DECEASED, FATHER, MOTHER fields; engine targets m338-father-name, m338-mother-name; verifier: no middle initial, mother's surname illegible."
+ },
+ {
+  "reading_id": "E0292-occupation",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.3056,
+   0.745,
+   0.566,
+   0.789
+  ],
+  "scale": 2,
+  "text_read": "Iron [illegible]",
+  "note": "OCCUPATION OF DECEASED; the second word sits on the printed rule; engine target m338-occupation returned unresolvable."
+ },
+ {
+  "reading_id": "E0301-lines16-18",
+  "image": "media/339_1850_census_Davie_NC_p82_Graves_hh555.jpg",
+  "image_sha256": "1f4f5d69f6ddced7",
+  "box_fractional": [
+   0.0829,
+   0.4341,
+   1.0,
+   0.4951
+  ],
+  "scale": 0.9,
+  "text_read": "555 555 George W. Graves 50 M Farmer 250 Davie County / Margaret 56 F [ditto] [cols. 12 and 13 marked] / Jacob 22 M [ditto] [ditto]",
+  "note": "Lines 16-18 of the 1850 Davie County sheet; verifier confirmed every value and the col. 13 mark on Margaret's line."
+ },
+ {
+  "reading_id": "E0301-header",
+  "image": "media/339_1850_census_Davie_NC_p82_Graves_hh555.jpg",
+  "image_sha256": "1f4f5d69f6ddced7",
+  "box_fractional": [
+   0.0829,
+   0.0141,
+   1.0,
+   0.0704
+  ],
+  "scale": 0.6,
+  "text_read": "Davie / North Carolina / 5d [5th] September 1850 / Burgess Gaither / 82 / 411",
+  "note": "Sheet header; the day written '5d'."
  }
 ]

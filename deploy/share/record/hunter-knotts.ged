@@ -839,6 +839,11 @@
 0 @P0181@ INDI
 1 NAME Felinda 'Filinda' (Johnson) /Stephens/
 1 SEX F
+1 DEAT
+2 DATE 15 JAN 1888
+2 PLAC New Albany, Floyd County, Indiana
+2 SOUR @S251@
+2 SOUR @S247@
 1 FAMS @F0022@
 0 @P0182@ INDI
 1 NAME Louisa (—) /Brunton/
@@ -849,6 +854,19 @@
 0 @P0185@ INDI
 1 NAME William H. /Stephens/
 1 SEX M
+1 BIRT
+2 DATE 11 JAN 1829
+2 PLAC England
+2 SOUR @S247@
+1 DEAT
+2 DATE OCT 1910
+2 PLAC 17[2/4]2 Shelby Street, New Albany, Floyd County, Indiana
+2 SOUR @S247@
+1 BURI
+2 DATE 7 OCT 1910
+2 PLAC Fairview Cemetery, New Albany, Floyd County, Indiana
+2 SOUR @S247@
+1 FAMC @F0062@
 1 FAMS @F0022@
 0 @P0186@ INDI
 1 NAME Oliver F. /Stephens/
@@ -886,6 +904,14 @@
 2 SOUR @S238@
 2 SOUR @S239@
 1 FAMS @F0059@
+0 @P0192@ INDI
+1 NAME Thomas /Stephens/
+1 SEX M
+1 FAMS @F0062@
+0 @P0193@ INDI
+1 NAME Elizabeth /[James]/
+1 SEX F
+1 FAMS @F0062@
 0 @P0126@ INDI
 1 NAME Ada Zoner /Hunter/
 1 BIRT
@@ -1201,6 +1227,10 @@
 1 HUSB @P0153@
 1 WIFE @P0154@
 1 CHIL @P0135@
+0 @F0062@ FAM
+1 HUSB @P0192@
+1 WIFE @P0193@
+1 CHIL @P0185@
 0 @S1@ SOUR
 1 TITL GARRARD COUNTY, KENTUCKY — the clerk's MARRIAGE LICENCE WARRANT, 21 October 1800, certifying that bond and security had been taken in his office according to law for a licence to issue for the…
 1 OBJE
@@ -2185,4 +2215,24 @@
 1 TITL INDEX ENTRY (image restricted online) · Madison County, Indiana, marriage record: Henry Simon Williams and Margaret Elizabeth Birkinbine, 18 December 1913, Anderson, Madison County. FamilySearch's…
 1 OBJE
 2 FILE familysearch:ark:/61903/1:1:XF7P-D1Y
+0 @S247@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 4417x2953) · WILLIAM H. STEPHENS'S OWN DEATH CERTIFICATE - the chart's ahn 44, Harry Stephens's father. Indiana State…
+1 OBJE
+2 FILE media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg
+0 @S248@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 3618x4262) · 1850 U.S. CENSUS, Davie County, North Carolina, page 82 (stamped 411), enumerated 5 September 1850 by…
+1 OBJE
+2 FILE media/339_1850_census_Davie_NC_p82_Graves_hh555.jpg
+0 @S249@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 4380x5248) · MALE INDEXED REGISTER OF MARRIAGES, Davie County, North Carolina (the county's typed Cott index - 'No. 96'…
+1 OBJE
+2 FILE media/340_1850_Davie_NC_male_marriage_register_index_Graves_Casey.jpg
+0 @S250@ SOUR
+1 TITL CAPTURED 5 Sep 2026 (afternoon session, lane A; full-resolution tile capture, 4280x4980) · FEMALE INDEXED REGISTER OF MARRIAGES, Davie County, North Carolina, sheet 13 (C surnames), the entry '9 7…
+1 OBJE
+2 FILE media/341_1850_Davie_NC_marriage_record_Graves_Casey_b.jpg
+0 @S251@ SOUR
+1 TITL INDEX ENTRY (no image online) · Indiana Death Index, 1882-1920 (WPA index of the New Albany City Health Office death register): Felinda Stephens, female, white, aged 55, died 15 Jan 1888, New Albany,…
+1 OBJE
+2 FILE familysearch:ark:/61903/1:1:VZ7V-MCJ
 0 TRLR
