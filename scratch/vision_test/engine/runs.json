@@ -3931,5 +3931,140 @@
   },
   "answer": "F. section header — no Hei- (Heinlein/Heindlein/Heinle) entries present; band contains only F-surnames (Fisser, Fleder, Friedrich, Fambach, Fritz, Ferling)",
   "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0009-Rl__claude-opus__20260905_021545",
+  "target_id": "tg8-03168-01_0009-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_021545",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "unresolvable (band contains no legible handwriting — appears to be a blank/margin area of the page)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0010-Lu__claude-opus__20260905_021635",
+  "target_id": "tg8-03168-01_0010-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_021635",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "no Hei- entries in this band (band is blank/unwritten; no section letter or surname ink resolves)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg8-03168-01_0010-Ll__claude-opus__20260905_021800",
+  "target_id": "tg8-03168-01_0010-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_021800",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Herr"
+  },
+  "answer": "unresolvable (band shows ruled grid and paper artifacts only; no legible writing, no letter header, no Hei- entries visible)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg8-03168-01_0010-Ru__claude-opus__20260905_021852",
+  "target_id": "tg8-03168-01_0010-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_021852",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "no Hei- entries in this band (G section)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0010-Rl__claude-opus__20260905_022016",
+  "target_id": "tg8-03168-01_0010-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_022016",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "G-section band (Ge-/Gr-/Gü-); no Hei- entries in this band",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg9-03168-01_0011-Lu__claude-opus__20260905_022134",
+  "target_id": "tg9-03168-01_0011-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_022134",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "no Hei- entries in this band (band is the G-section of the surname index)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg9-03168-01_0011-Ll__claude-opus__20260905_022240",
+  "target_id": "tg9-03168-01_0011-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_022240",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "no Hei- entries in this band (G-section: Gerhard/Gerneth/Glückert/Gobler/Geiling/Greuling/Gehring only)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg9-03168-01_0011-Ru__claude-opus__20260905_022426",
+  "target_id": "tg9-03168-01_0011-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_022426",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "G-section of surname index — no Hei- entries in this band",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg9-03168-01_0011-Rl__claude-opus__20260905_022543",
+  "target_id": "tg9-03168-01_0011-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_022543",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii"
+  },
+  "answer": "no Hei- entries in this band (band is the G-section)",
+  "confidence": "high"
  }
 ]
