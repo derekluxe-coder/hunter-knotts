@@ -1,0 +1,43 @@
+[external reader: cowork-fable — Cowork subagent (model fable), blind folder only: prompt.txt, c1.jpg, c2.jpg, c3.jpg, t1.jpg. Round 2: word-level crop at 6x with same-hand exemplar control. Reply saved verbatim by the orchestrator, 2026-09-05 01:44 ET]
+
+# Blind paleography reading — readerE
+
+## Controls
+
+**c1** — Capital: tall stem on the LEFT with a foot, and the arm/leg drawn as a curly loop to the RIGHT of the stem at mid-height: a Kurrent **K**. Then a (loop + minim), a long ſ with a descender below the baseline, p, a, r, and a final single minim with a dot at the far upper right (i). There is a stray dot above the ſ/p junction that I take as an ink spot, not a letter. Reading: **Kaspari** (Latin genitive of Kaspar).
+
+**c2** — Capital: upper loop over a lower bowl with a tail exiting at the lower left: a Kurrent **B**. Then a rounded a (its own minim makes the short bump before the ascender), a tall ascender loop (l), and a final rounded letter with a bottom loop and hook: the Kurrent round final s. The final letter could alternatively be read as z or ß, and I cannot exclude "Balz"; I read **Bals**.
+
+**c3** — Capital: looped G with a descending tail. Then e (small double bump), o (closed loop), r (short stroke with a tick), g (descender loop), then two minims with two dots above (ii). Reading: **Georgii** (Latin genitive of Georgius). The right edge of the crop shows the first strokes of the next word (a tall looped stem with a diagonal), which I did not use as a control.
+
+## Target t1
+
+### Strokes of the initial capital
+1. Far left: a short curved stroke starting near the baseline and bowing up to the right.
+2. A long diagonal rising from lower-left (baseline level) to the upper right, which runs **without a break** into
+3. a small loop at the very top (touching the crop edge) of
+4. a tall straight stem on the RIGHT of the diagonal, descending to the baseline and slightly below, finishing with a leftward curl.
+
+There is no small hook at x-height between the diagonal and the stem, and there is no bowl to the right of the stem. The stem is noticeably taller than the lowercase l-loop later in the word.
+
+### Which capitals these strokes fit
+- **Kurrent H** — best fit. The H is built exactly this way: a bowed left stroke, a crossbar sweep rising from the lower left straight into the top loop of the right stem, then the stem down.
+- **Kurrent K** — possible in its one-stroke form (entry diagonal up into a top loop, stem down, then arm/leg to the right). But this hand's K in c1 puts the stem on the left and the arm-loop to the right; here the tall looped stem sits to the right of the diagonal, the reverse arrangement. If this were K, the small bump immediately right of the stem would have to be the K's arm rather than a letter. I mark K as the unexcluded alternative.
+- Kurrent N — poor fit: N's connecting diagonal descends left-to-right; this one rises.
+- "Sch" ligature (S + c + h) — poor fit: an S diagonal loops back on itself rather than running into a stem; no small c is visible; and the stem is taller than the later l-loop, so it reads as part of a capital rather than a lowercase h.
+- R, P, B — excluded: no bowl on the right.
+
+### Letter by letter
+1. **[H]** — capital; H preferred, **K not excluded** (marked).
+2. **e** — a small compact bump immediately right of the stem; probable. **Under the K reading this bump is the arm of the K and not a letter** (marked).
+3. **i** — a single minim with a dot above, displaced to the right (typical of this hand, cf. c1). Fairly secure.
+4. **n** — two rounded arches, but drawn wide; **a third minim (m) cannot be excluded** (marked).
+5. **l** — tall ascender loop. Secure.
+6. **e** — small compact letter after the l; probable. Alternative: no e, giving "-lin" (marked lightly).
+7. **i** — a minim; **no dot visible** (possibly cut by the crop or omitted). As the first letter of the feminine ending it is probable, not secure.
+8. **n** — final two-minim letter with an upward exit flick. Secure as a nasal.
+
+### Whole word
+H-e-i-n-l-e-i-n → **Heinlein** (base name Heinle/Heinl + feminine -in). Alternatives that the strokes also allow: **Heimlein** (if letter 4 is m); **Kinlein / Kienlein** (if the capital is K and the bump after the stem is its arm). The capital is the crux and it does not resolve beyond H-preferred / K-possible, so I hold the overall confidence low rather than forcing either name.
+
+FINAL CONTROLS: c1=Kaspari c2=Bals c3=Georgii | TARGET: Heinlein | CONFIDENCE: low

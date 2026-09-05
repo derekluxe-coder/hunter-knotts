@@ -1,0 +1,92 @@
+[external reader: cowork-opus — Cowork subagent (model opus), blind folder only: prompt.txt, c1.jpg, c2.jpg, c3.jpg, t1.jpg. Round 2: word-level crop at 6x with same-hand exemplar control. Reply saved verbatim by the orchestrator, 2026-09-05 01:47 ET]
+
+I read the prompt, then the three controls, then the target (each image twice, second pass for stroke detail). Here is my reading.
+
+---
+
+## Hand characteristics (from the controls)
+
+Latin-hand capitals mixed with German Kurrent minuscule. Long ſ carries a descender below the baseline (visible in c1 and again in c3). Minim letters (n/u/i/r) run together and are ink-heavy; the scan resolution is low enough that individual minims blur into a single dark mass at x-height. Superscript dots are present and reasonably reliable.
+
+## CONTROL 1 — c1.jpg
+
+- **K** — long low entry stroke along the baseline rising into a tall pointed loop leaning right, then a downstroke, with a short right arm and leg. Fits K; H is the only competitor and is weaker (the right arm is too tight).
+- **a** — closed round bowl, ink-filled.
+- **ſ** — tall stroke rising above x-height and descending below the baseline with a leftward hook. Long s, not f (no crossbar resolvable).
+- **p** — bowl plus descender, ligatured to the preceding ſ.
+- **a** — round bowl.
+- **r** — final shouldered stroke with a rising exit.
+- A round dot sits high at the **far right edge**, past the last stroke. It may belong to an **i** that is mostly outside the crop (giving *Kaspari*, the Latin genitive), or it may be bleed from the line above. **[unresolved]**
+
+Reading: **Kaspar** (possibly *Kaspari*). Confidence: medium-high for K-a-ſ-p-a-r.
+
+## CONTROL 2 — c2.jpg
+
+The crop holds two lines; the target word is on the lower one (the upper line is cut off mid-word and I ignore it).
+
+- **G** — large open loop with a tail curving left below the baseline.
+- **e**, **o** — two rounded letters.
+- **r** — shouldered stroke.
+- **g** — bowl with a looped descender.
+- **i i** — two short strokes at the end with dotting above. Whether this is written *ii*, *ij*, or *ÿ* does not resolve at this resolution, but the Latin genitive is unambiguous.
+
+Reading: **Georgii**. Confidence: high for the word, low for the orthography of the final -ii/-ij/-ÿ.
+
+## CONTROL 3 — c3.jpg
+
+- **B** — looped ascender curving left at the top, descending into a closed belly that returns to the baseline. Fits B; P and V are possible but weaker (the belly closes).
+- **o** — single closed round bowl. Could be **a**, and an umlaut over it cannot be excluded because the top of the crop carries ink from the line above. **[vowel not fully resolved: o / a / ö]**
+- **ſ** — long s with a descender looping below the line. A **g** is possible here; the two are not separable in this blob. **[unresolved: ſ / g]**
+- **c** — small connector-sized rounded letter.
+- **h** — tall narrow loop coming down into a broad rightward bow with an upward hook.
+
+The last three elements read most naturally as the **-sch** ligature. If the descender is a g instead, the word would end -gk (i.e. *Bogk* = Bock); if the tall loop plus bow is instead a sharp-s, it would end -ß (*Boß*).
+
+Reading: **Bosch** (alternatives *Busch*, *Bösch*, *Bogk*, *Boß* — not excluded).
+
+---
+
+## TARGET — t1.jpg
+
+### Strokes of the initial capital
+
+Two joined elements:
+
+1. **Left element:** a stroke entering at mid-x-height on the far left, rising to a peak, then descending steeply down-right across the baseline and continuing below the bottom edge of the crop (the foot is cut off). It crosses itself near the baseline, forming a small eye. The bow is **pointed, not round**.
+2. **Right element:** a second shaft climbing to the very top of the crop, then turning right into a long, slightly convex **canopy stroke that sails rightward over the next two or three letters** before thinning, descending, and hooking down into the word at x-height.
+
+Capitals this combination fits, in rough order of plausibility:
+
+- **H** — the standard Kurrent form is exactly left loop + shaft + long right-sweeping headstroke. Best fit.
+- **K** — same left loop and shaft, but a K's arm normally kicks back down to the baseline rather than arcing over the following letters. Possible, not favoured.
+- **W** — possible if what I read as a canopy is actually the second bow's exit stroke; but here the stroke clearly passes *above* following letters rather than returning to the baseline. Weak.
+- **St-/Sch- ligature** — a long headstroke carried over the following letters is characteristic of these. Cannot be excluded.
+- **D / B** — excluded-ish: the left bow is pointed and descends below the line rather than closing into a belly.
+- **N / M** — only one shaft is visible, so weak.
+
+**The capital does not resolve.** I can narrow it to {H, K, W, S-ligature} but not choose.
+
+### Letter by letter
+
+| # | Strokes seen | Reading |
+|---|---|---|
+| 1 | as described above | **[?]** — H / K / W / Sch-St ligature, unresolved |
+| 2 | short minim under a clear round dot | **i** (a u-hook is possible but the mark is round, not a stroke) — probable |
+| 3 | minim descending, turning up; possibly two minims fused | **[?]** — n / u / r / ri, unresolved |
+| 4 | tall narrow looped ascender reaching near the top of the crop | **[?]** — l / b / h / k; no bowl or crossbar resolvable |
+| 5 | small rounded letter | **[?]** — e / c / o |
+| 6 | rounded letter with a rising exit stroke | **[?]** — e / r / a |
+| 7 | terminal strokes at the extreme right, running into the crop edge | **[?]** — cut off or merged; I cannot say how many letters remain |
+
+So the recoverable skeleton is roughly **[H/K/W/Sch] – i – [n/u/r] – [l/b/h/k] – [e/c/o] – [e/r] – [?]**, with five of about seven positions unresolved.
+
+### Why I am not naming it
+
+Two independent problems:
+
+1. **The capital carries the identity of a surname, and it is exactly the letter that will not resolve.** Four families of capitals fit the same two strokes.
+2. **The prompt states the word carries the German feminine ending (-in), and I do not see one.** The dot I can see sits near the *middle* of the word, around 45–50% of its width, not at the end; the final visible letters are rounded, not the i+n minim pair that -in would produce. Either the ending lies outside the right edge of the crop, or my minim parse of the middle of the word is wrong. Either way, the expectation stated in the prompt is not confirmed by the ink, and I will not reshape my reading to satisfy it.
+
+Any specific surname I offered here (and several plausible Franconian ones fit the skeleton) would be produced by the expectation of a name, not by the strokes. I am declining to do that.
+
+FINAL CONTROLS: c1=Kaspar c2=Georgii c3=Bosch | TARGET: unresolvable | CONFIDENCE: low

@@ -1,14 +1,26 @@
 {
  "claude-opus": {
-  "runs": 101,
-  "controls_passed": 143,
-  "controls_failed": 30,
-  "voided_runs": 10
+  "runs": 112,
+  "controls_passed": 153,
+  "controls_failed": 31,
+  "voided_runs": 11
  },
  "claude-sonnet": {
   "runs": 150,
   "controls_passed": 134,
   "controls_failed": 26,
   "voided_runs": 26
+ },
+ "cowork-fable": {
+  "runs": 3,
+  "controls_passed": 8,
+  "controls_failed": 0,
+  "voided_runs": 0
+ },
+ "cowork-opus": {
+  "runs": 3,
+  "controls_passed": 8,
+  "controls_failed": 0,
+  "voided_runs": 0
  }
 }

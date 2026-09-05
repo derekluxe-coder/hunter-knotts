@@ -684,5 +684,33 @@
   "scale": 1,
   "text_read": "page confirmed correct (Indiana 1910, img 296/950); Harry indexed in sidebar age 3[?] M; full handwritten row transcription unresolvable at this zoom level",
   "note": "Engine read fs1910-stephens-boarder (controls passed; tier SINGLE). Column-level crop is the named follow-up."
+ },
+ {
+  "reading_id": "E0060-mother-given",
+  "image": "media/216_Mechenried_baptisms_folio97_AnnaDorothea_Bruenner_1777.jpg",
+  "image_sha256": "5ce4782cad45e04b",
+  "box_fractional": [
+   0.8206,
+   0.4017,
+   0.869,
+   0.4207
+  ],
+  "scale": 6,
+  "text_read": "Agnes [DISPUTED: fable 6x 'Agnes'; opus 6x unresolvable; fable 3x whole entry 'Anna'; opus 3x whole entry 'Agnet[?]æ[?]']",
+  "note": "Line 2, the word between 'et' and 'nata'. Controlled reads 5 Sep 2026, engine targets e0060-mother-name and e0060-mother-given. No reader read Bäulein/Bäumlein here."
+ },
+ {
+  "reading_id": "E0060-mother-surname",
+  "image": "media/216_Mechenried_baptisms_folio97_AnnaDorothea_Bruenner_1777.jpg",
+  "image_sha256": "5ce4782cad45e04b",
+  "box_fractional": [
+   0.6706,
+   0.4229,
+   0.7264,
+   0.4396
+  ],
+  "scale": 6,
+  "text_read": "Heinlein[in] [initial H best fit by every reader who named one; K/W/Sch not excluded by one]",
+  "note": "Line 3, first word (the maiden surname after 'nata'). Controlled reads 5 Sep 2026, engine targets e0060-mother-name and e0060-mother-surname. The crop is cut at the right edge; the feminine -in ending sits just outside it."
  }
 ]

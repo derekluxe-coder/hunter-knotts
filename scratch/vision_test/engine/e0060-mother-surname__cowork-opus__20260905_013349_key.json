@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "B",
+   "name": "b",
+   "mode": "capital"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Kaspari",
+   "name": "k",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds ONE word: the mother's maiden surname at the start of a line, written with the German feminine ending. First describe the strokes of the initial capital and say which capitals they fit. Then give the whole word letter by letter, marking every letter that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

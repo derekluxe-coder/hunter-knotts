@@ -3666,5 +3666,270 @@
   },
   "answer": "page confirmed correct (Indiana 1910, img 296/950); Harry indexed in sidebar age 3[?] M; full handwritten row transcription unresolvable at this zoom level",
   "confidence": "low"
+ },
+ {
+  "run_id": "e0060-mother-name__cowork-fable__20260905_011134",
+  "target_id": "e0060-mother-name",
+  "reader": "cowork-fable",
+  "ts": "20260905_011134",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgius",
+   "c2": "Bock"
+  },
+  "answer": "Ibidem 6 Febr. nata est Anna Dorothea Kaspari Grünner et Anna nata Heinleinin conjugum filia legitima, Levante Anna Endressin soluta, Baptizante ut supra — father Kaspar Grünner (initial G, B not excluded), mother Anna née Heinlein (Heinleinin)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "e0060-mother-name__cowork-opus__20260905_011136",
+  "target_id": "e0060-mother-name",
+  "reader": "cowork-opus",
+  "ts": "20260905_011136",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii",
+   "c2": "B[?]ögl[?]"
+  },
+  "answer": "Ibidem 6. Febr: nata est Anna Dorothea, Kaspari [***]ümmer[?] et Agnet[?]æ[?] natæ H[?]einleinin[?] [***] filia baptizata; Levante[?] Anna [***] — lines 4–5 unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "e0060-mother-given__cowork-fable__20260905_013345",
+  "target_id": "e0060-mother-given",
+  "reader": "cowork-fable",
+  "ts": "20260905_013345",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Anna",
+   "c2": "Kaspari",
+   "c3": "Georgii"
+  },
+  "answer": "Agnes",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "e0060-mother-given__cowork-opus__20260905_013346",
+  "target_id": "e0060-mother-given",
+  "reader": "cowork-opus",
+  "ts": "20260905_013346",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Anna",
+   "c2": "Caspar",
+   "c3": "Georgii"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "e0060-mother-surname__cowork-fable__20260905_013347",
+  "target_id": "e0060-mother-surname",
+  "reader": "cowork-fable",
+  "ts": "20260905_013347",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Kaspari",
+   "c2": "Bals",
+   "c3": "Georgii"
+  },
+  "answer": "Heinlein",
+  "confidence": "low"
+ },
+ {
+  "run_id": "e0060-mother-surname__cowork-opus__20260905_013349",
+  "target_id": "e0060-mother-surname",
+  "reader": "cowork-opus",
+  "ts": "20260905_013349",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Kaspar",
+   "c2": "Georgii",
+   "c3": "Bosch"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg8-03168-01_0006-Lu__claude-opus__20260905_020505",
+  "target_id": "tg8-03168-01_0006-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_020505",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "no Hei- entries in this band (all surnames begin with B — Burkard, Bayer, Bulheller, Burkhardt, Benkert, Bayer, Bayer, Bahlheller, Bayer)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0006-Ll__claude-opus__20260905_020601",
+  "target_id": "tg8-03168-01_0006-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_020601",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgÿ"
+  },
+  "answer": "no Hei- entries in this band",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0006-Ru__claude-opus__20260905_020728",
+  "target_id": "tg8-03168-01_0006-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_020728",
+  "new_evidence": null,
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Görgi"
+  },
+  "answer": "no Hei- entries in this band",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg8-03168-01_0006-Rl__claude-opus__20260905_020842",
+  "target_id": "tg8-03168-01_0006-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_020842",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg[?]"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "tg8-03168-01_0007-Lu__claude-opus__20260905_020927",
+  "target_id": "tg8-03168-01_0007-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_020927",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "no Hei- entries in this band (page area is blank of readable text)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0007-Ll__claude-opus__20260905_021017",
+  "target_id": "tg8-03168-01_0007-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_021017",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "no Hei- entries in this band (page appears blank — only ruling lines, staining, and binding shadow visible; no ink writing present)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0007-Ru__claude-opus__20260905_021103",
+  "target_id": "tg8-03168-01_0007-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_021103",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "no Hei- entries in this band (band is the D-section of the index)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0007-Rl__claude-opus__20260905_021156",
+  "target_id": "tg8-03168-01_0007-Rl",
+  "reader": "claude-opus",
+  "ts": "20260905_021156",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "no Hei- entries in this band (visible entries are Denner Eva / Nicolaus Rader — 109. ei. 67. 74 [?]; and Depleth[?] Sybilla / Nicolaus Schüßler — 134[?])",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "tg8-03168-01_0009-Lu__claude-opus__20260905_021309",
+  "target_id": "tg8-03168-01_0009-Lu",
+  "reader": "claude-opus",
+  "ts": "20260905_021309",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgii[?]"
+  },
+  "answer": "no Hei- entries in this band (band is effectively blank — no legible section header or entries visible)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0009-Ll__claude-opus__20260905_021409",
+  "target_id": "tg8-03168-01_0009-Ll",
+  "reader": "claude-opus",
+  "ts": "20260905_021409",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georg"
+  },
+  "answer": "blank band — no visible entries, no Hei- surnames present",
+  "confidence": "high"
+ },
+ {
+  "run_id": "tg8-03168-01_0009-Ru__claude-opus__20260905_021457",
+  "target_id": "tg8-03168-01_0009-Ru",
+  "reader": "claude-opus",
+  "ts": "20260905_021457",
+  "new_evidence": null,
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Georgi"
+  },
+  "answer": "F. section header — no Hei- (Heinlein/Heindlein/Heinle) entries present; band contains only F-surnames (Fisser, Fleder, Friedrich, Fambach, Fritz, Ferling)",
+  "confidence": "high"
  }
 ]

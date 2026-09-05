@@ -1,6 +1,7 @@
 # NEXT SESSION — read this, then the record. The record wins.
 
-Written 4 Sep 2026, 11:40 PM (Cowork session, Claude). This file says HOW to work.
+Written 4 Sep 2026, 11:40 PM (Cowork session, Claude); updated 5 Sep 2026, 02:10 AM
+(Cowork session, Claude Fable 5.1). This file says HOW to work.
 What is TRUE about the family lives only in record/. If anything here contradicts
 record/, record/ is right and this file is stale — fix the file, not the record.
 
@@ -44,9 +45,23 @@ record/, record/ is right and this file is stale — fix the file, not the recor
   same ledger. The orchestrator that built the run knows the control answers and must
   not read the target itself. `--script` names the hand (default German Kurrent);
   a question that repeats a control word or pre-states the answer is refused (26a).
-  As of 4 Sep the ledger holds 189 targets with ONE passing reader and ZERO with two:
-  scan-tier and decisive reads were filed under different target ids, so the engine
-  has never recorded an agreement. Use one target id per question from now on.
+  As of 5 Sep the ledger holds 192 targets with a passing reader and 3 with two (the
+  three E0060 targets below). Use one target id per question.
+  TWO ENGINE FLAWS, KNOWN AND NOT FIXED (rule 14 — noted, worked around, reported):
+  (i) the "suggested tier" line counts PASSING votes, not AGREEING ones: a reader
+  answering 'unresolvable', or contradicting the other reader, still makes "tier B".
+  Read the answers in `reading_engine.py log`; never quote the tier line as a verdict.
+  (ii) a control taken from a LOCAL image (`image=...;region=...`) is built at native
+  size — a 107-px word nobody can read. Pre-scale same-hand exemplars by hand (6x,
+  LANCZOS) and pass the file with no region; scratch/e0060_r2/ask_e0060_r2.py shows how.
+- Cowork's Linux-VM shell (the "device" shell) mounts the repo read/write. Use it for
+  reading the record, PIL crops, column/row ink profiles to place crop boxes, and for
+  staging blind-folder images up to the cloud readers. Do NOT run git or the pipeline
+  from it (index.lock, 4 Sep) — those go through the runner. It cannot delete files on
+  the mount (only move them); temp files go in out\_tmp (gitignored). Blind readers are
+  fresh subagents (model fable / opus) given ONLY prompt.txt + the .jpg files, copied to
+  a neutral folder; their replies are saved verbatim as <run>/transcript.txt and
+  ingested with `reading_engine.py answer --run <id>` through the runner.
 
 ## 3. Publish
 
@@ -83,13 +98,37 @@ Still open (in order):
    reads (E0228/E0230 NARA text, E0231 FTDNA JSON) — mark them as such.
 4. Living people's names and an FTDNA kit number appear in sources.json and on
    the public sites — Derek to decide what stays public.
+5. reading_engine.py tier line (see §2): count agreeing answers, exclude
+   'unresolvable', or delete the line.
+6. reading_engine.py local-image controls get no --scale (see §2).
+7. sources.json, media/216: the transcription names the godmother twice and
+   differently ("levante Anna Endressin" / "Levante Anna [Bäumleinin]"); the 5 Sep
+   whole-entry readers gave "Endressin" (fable) and unresolvable (opus). Needs its
+   own controlled read before either form is kept.
+8. publish.py does not rebuild record/verification_ledger.json; run
+   `python tools\build_ledger.py` before a publish that added readings, or the
+   scorecard's "readings recorded" count is stale (it said 49 with 51 on disk).
+9. Four abandoned PENDING folders from the first round-2 attempt (native-size
+   controls, never shown to a reader) sit in out\_tmp\abandoned_r2 — outside the
+   engine dir and outside git; they never entered the ledger.
 
-## 6. The open research question this correction exposed
+## 6. The C035 reading question — RUN 5 Sep 2026, result recorded
 
-C035 was resolved on the 1776 marriage (E0096: Kaspar Brüner, "honestus Adolescens",
-married Anna Bäulein). The 1777 baptism of Anna Dorothea (E0060) names the mother
-as "Agnes nata Heinlein" AS READ, and that reading has never been through a
-controlled read at magnification. An uncontrolled look on 4 Sep saw the given name
-begin "Ag-" (worth nothing until controlled). Either the clerk erred, or the
-resolution is wrong. Run it properly: blind folder, Georgi/B controls, two readers,
-one vote each, and record the result under C035 whichever way it falls.
+E0060's "Agnes nata Heinlein" went through six controlled reads (rule 26) on 5 Sep:
+two whole-entry reads at 3x and four word-level reads at 6x with the entry's own
+"Anna" and "Kaspari" as same-hand controls. All six passed their controls. Given
+name: fable 'Agnes' (6x) and opus 'Agnet[?]æ[?]' (3x) against fable 'Anna' (3x, page
+scale) and opus 'unresolvable' (6x) — DISPUTED, leaning Agn-. Surname: -einlein-
+from three of four readers, H the initial from every reader who named one; nobody
+read Bäulein. So the 1777 entry was not misread: the register itself disagrees with
+E0070, E0096 and the 1801 marriage. Recorded under C035 (update_5sep), on E0060
+(note), and as readings E0060-mother-given / E0060-mother-surname. The chart did not
+change (ahn 331 stays Anna Bäulein on three records; E0060 stays on ahn 165 on the
+index argument). Transcripts: scratch/vision_test/engine/e0060-*/transcript.txt.
+
+Open route (rule 11, not worked): (a) an 'Agnes' written by this clerk on a nearby
+folio as a same-hand exemplar for one more word-level read; (b) the Humprechtshausen
+family book (03168) surname index under HEINLEIN — a Heinlein household with a
+daughter Agnes married to a Brünner would make this a two-Kaspars question; none
+would leave clerk error as the only reading standing. Both are Matricula work the
+existing frame maps can reach.

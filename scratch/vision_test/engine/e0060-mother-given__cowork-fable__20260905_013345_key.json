@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Georgi",
+   "name": "g",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Anna",
+   "name": "a",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Kaspari",
+   "name": "k",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds ONE word: the mother's given name in a Latin baptism entry. It stands between 'et' on its left and 'nata' on its right; fragments of those neighbours may be visible at the edges and are not part of the word. First count the letters. Then describe every stroke in order, stating for each letter whether it has an ascender, a descender below the baseline, or neither. Only after that, give the word letter by letter, marking every letter that will not resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}
