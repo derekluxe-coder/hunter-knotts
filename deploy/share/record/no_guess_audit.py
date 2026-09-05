@@ -33,7 +33,13 @@ def main():
     failures = []
 
     if not os.path.exists(SKIP_LOG) and not os.path.exists(READ_LOG):
-        print('  ok    no-guess: no machine-reading logs this workspace — nothing to audit')
+        # 4 Sep 2026: a missing log is only innocent if no machine reading is
+        # claimed anywhere. If the coverage ledger exists, reads were claimed
+        # and the logs that would prove them are gone — that is a failure.
+        if os.path.exists(os.path.join(SCRATCH, 'tk_results', 'coverage_ledger.json')):
+            print('  FAIL  no-guess: coverage ledger present but NO read/skip logs — reads claimed, proof missing')
+            return 1
+        print('  WARN  no-guess: no machine-reading logs and no coverage ledger in this workspace — audit had nothing to check')
         return 0
 
     # ---- rule 1+2: every skip carries a dimension proof ----

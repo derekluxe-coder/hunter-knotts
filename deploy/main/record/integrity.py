@@ -73,13 +73,40 @@ conflicts = json.load(open(f"{REC}/conflicts.json"))
 negatives = json.load(open(f"{REC}/negatives.json"))
 sources = {s["id"]: s for s in json.load(open(f"{REC}/sources.json"))}
 
-conflicted_ahn = {c.get("subject_ahn") for c in conflicts}
+# 4 Sep 2026: this set used to hold EVERY ahn that ever had a conflict, resolved
+# or not, so check A stayed silent for a person for ever after their first
+# question was settled. A settled conflict is not a licence to contradict.
+_SETTLED = ("RESOLVED", "CLOSED", "SETTLED", "EXPLAINED")
+conflicted_ahn = {c.get("subject_ahn") for c in conflicts
+                  if not any(w in str(c.get("status") or "").upper() for w in _SETTLED)}
 conflict_text = norm(json.dumps(conflicts, ensure_ascii=False))
 
 # ---------------------------------------------------------- A. CONTRADICTION
+# 4 Sep 2026, when the silencing above was removed: only the once-in-a-life events
+# can contradict each other. Service, residence, migration and the like recur.
+# A point date inside a recorded range agrees with it. And a contradiction is
+# "logged" when an OPEN conflict sits on the person, or when any conflict, whatever
+# its status, names one of the events involved (C037 settled ahn 10's birth date;
+# the losing event stays in the record, marked, and the conflict is its explanation).
+_ONCE = ("birth", "baptism", "death", "burial", "marriage")
+
+def _yr_span(d):
+    d = str(d)
+    if "/" in d:
+        lo, hi = d.split("/", 1)
+        return year(lo) or 0, year(hi) or 9999
+    y = year(d)
+    return y, y
+
+def _dates_compatible(dates):
+    spans = [_yr_span(d) for d in dates]
+    lo = max(a for a, _ in spans)
+    hi = min(b for _, b in spans)
+    return lo <= hi and any("/" in str(d) for d in dates)
+
 by_key = {}
 for e in events:
-    if e.get("person_ahn") is None or not e.get("date"):
+    if e.get("person_ahn") is None or not e.get("date") or e["type"] not in _ONCE:
         continue
     by_key.setdefault((e["person_ahn"], e["type"]), []).append(e)
 for (ahn, typ), evs in by_key.items():
@@ -99,9 +126,13 @@ for (ahn, typ), evs in by_key.items():
         ys = {d[:4] for d in dates}
         precise = sorted(dates, key=len, reverse=True)
         if len(ys) > 1 or not all(precise[0].startswith(d) for d in dates):
-            if ahn not in conflicted_ahn:
+            if _dates_compatible(dates):
+                continue
+            ids = [i for v in dates.values() for i in v]
+            logged = ahn in conflicted_ahn or any(norm(i) in conflict_text for i in ids)
+            if not logged:
                 err("A", f"ahn {ahn} has conflicting {typ} dates {sorted(dates)} "
-                         f"({[i for v in dates.values() for i in v]}) and NO conflict is logged")
+                         f"({ids}) and NO conflict is logged")
 
 # ------------------------------------------------------------- B. IMPOSSIBLE
 fact = {}
@@ -180,11 +211,17 @@ for eid in single:
 for c in conflicts:
     st = str(c.get("status", "")).upper()
     cid = c.get("conflict_id", "?")
-    if "RESOLVED" in st:
+    # 4 Sep 2026: CLOSED and SETTLED are RESOLVED by another name and carry the
+    # same duty; EXPLAINED must say what was found. Before this, both fell
+    # through every branch and were checked for nothing.
+    if any(w in st for w in ("RESOLVED", "CLOSED", "SETTLED")):
         if not c.get("resolution"):
-            err("E", f"{cid}: marked RESOLVED with no resolution written")
+            err("E", f"{cid}: marked {st.split()[0]} with no resolution written")
         if not c.get("evidence"):
-            err("E", f"{cid}: marked RESOLVED citing no evidence")
+            err("E", f"{cid}: marked {st.split()[0]} citing no evidence")
+    elif "EXPLAINED" in st:
+        if not (c.get("resolution") or c.get("what_i_found")):
+            err("E", f"{cid}: marked EXPLAINED but records no explanation (resolution / what_i_found)")
     elif "OPEN" in st or "NARROWED" in st:
         if not (c.get("resolves_if") or c.get("next") or c.get("candidate_explanations")):
             err("E", f"{cid}: open with no resolves_if — a dead end with no route out")

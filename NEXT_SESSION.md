@@ -6,7 +6,8 @@ record/, record/ is right and this file is stale — fix the file, not the recor
 
 ## 1. First action
 
-1. `git log -5` — the last five commits are the true recent history (not any summary).
+1. `python tools\session_start.py` (on the laptop, via the runner) — last five commits,
+   computed targets, conflict counts, engine ledger, runner/token/remote state.
 2. Read record/RESUME.md: the scorecard and the "Next three targets" are COMPUTED by
    publish.py from the record (since 4 Sep). Never retype either block.
 3. Open record/conflicts.json for the targets' full text before touching anything.
@@ -35,6 +36,17 @@ record/, record/ is right and this file is stale — fix the file, not the recor
   runner, but it downsizes big images and cannot crop; feed it crops under ~1500 px.
   Rule 26 stands: blind folder, controls first, one vote per reader, VOID on a
   failed control. A reading that did not pass through that is not a reading.
+- Controlled reads with Cowork readers (added 4 Sep): `reading_engine.py ask ...
+  --reader cowork-fable|cowork-opus|cowork-sonnet` builds the blind folder and prints
+  PENDING. Give a fresh subagent ONLY prompt.txt and the .jpg files (never the
+  _key.json), save its full reply as <run>/transcript.txt, then
+  `reading_engine.py answer --run <run_id>` — same control check, same one-vote rule,
+  same ledger. The orchestrator that built the run knows the control answers and must
+  not read the target itself. `--script` names the hand (default German Kurrent);
+  a question that repeats a control word or pre-states the answer is refused (26a).
+  As of 4 Sep the ledger holds 189 targets with ONE passing reader and ZERO with two:
+  scan-tier and decisive reads were filed under different target ids, so the engine
+  has never recorded an agreement. Use one target id per question from now on.
 
 ## 3. Publish
 
@@ -53,20 +65,24 @@ so deploy-then-verify passes without a gate-only run first.
 - publish.py computes the RESUME targets from conflicts.json; generate.py renders
   a date range as "between A and B".
 
-## 5. Engineering debts still open (in order)
+## 5. Engineering debts
 
-1. tworead.py reads record/tworead.json, which does not exist — the two-read gate
-   reports "0 crops read twice" every run. Make a missing store a FAILURE.
-2. no_guess_audit.py passes when its scratch logs are absent (fresh machine).
-3. tools/build_ledger.py re-grandfathers every unbacked CONFIRMED single-source
-   event on each rebuild.
-4. integrity.py line 76: check A is silenced for any ahn that ever had a conflict,
-   resolved or not. Filter to open statuses.
-5. integrity.py check E treats CLOSED/LEGACY as neither resolved nor open.
-6. Duplicate persons ("Joannes Brünner, shepherd" twice), 27 persons without ids,
+Closed 4 Sep late: tworead.py now says the truth (nothing read twice through it;
+reports the engine ledger instead); no_guess_audit fails when a coverage ledger
+exists without logs; build_ledger's grandfather set is frozen; integrity check A
+is no longer silenced for people with settled conflicts (once-in-a-life events
+only, ranges containing a point agree, a conflict naming the events counts as
+logged); check E covers CLOSED/SETTLED/EXPLAINED.
+
+Still open (in order):
+1. Duplicate persons ("Joannes Brünner, shepherd" twice), 27 persons without ids,
    idmap by_ahn entries pointing at ids absent from persons.json.
-7. idmap: P0187 was minted from the withdrawn E0208 on 4 Sep and then unlinked;
+2. idmap: P0187 was minted from the withdrawn E0208 on 4 Sep and then unlinked;
    the id is burned, not reused.
+3. Readings in record/readings.json that are transcriptions rather than image
+   reads (E0228/E0230 NARA text, E0231 FTDNA JSON) — mark them as such.
+4. Living people's names and an FTDNA kit number appear in sources.json and on
+   the public sites — Derek to decide what stays public.
 
 ## 6. The open research question this correction exposed
 

@@ -1,18 +1,18 @@
 {
- "generated": "2026-09-03T02:55:30",
+ "generated": "2026-09-04T23:49:03",
  "summary": {
-  "chart_persons": 112,
-  "events_total": 209,
-  "single_witness": 184,
-  "two_docs_plus": 25,
-  "readings_recorded": 4,
-  "imageless_citations": 18
+  "chart_persons": 116,
+  "events_total": 247,
+  "single_witness": 195,
+  "two_docs_plus": 52,
+  "readings_recorded": 49,
+  "imageless_citations": 24
  },
  "events": {
   "E0001": {
    "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "two_docs_plus",
+   "status": "verified_two_ways",
    "has_reading": false
   },
   "E0002": {
@@ -112,9 +112,9 @@
    "has_reading": false
   },
   "E0018": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0019": {
@@ -190,9 +190,9 @@
    "has_reading": false
   },
   "E0031": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0032": {
@@ -208,9 +208,9 @@
    "has_reading": false
   },
   "E0034": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0035": {
@@ -220,9 +220,9 @@
    "has_reading": false
   },
   "E0036": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "PROBABLE",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0037": {
@@ -288,7 +288,7 @@
   "E0047": {
    "sources": 1,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "verified_two_ways",
    "has_reading": false
   },
   "E0048": {
@@ -550,9 +550,9 @@
    "has_reading": false
   },
   "E0091": {
-   "sources": 2,
+   "sources": 3,
    "confidence": "CONFIRMED",
-   "status": "two_docs_plus",
+   "status": "verified_two_ways",
    "has_reading": false
   },
   "E0092": {
@@ -562,10 +562,10 @@
    "has_reading": false
   },
   "E0093": {
-   "sources": 1,
+   "sources": 3,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
-   "has_reading": false
+   "status": "two_docs_plus",
+   "has_reading": true
   },
   "E0094": {
    "sources": 1,
@@ -736,9 +736,9 @@
    "has_reading": false
   },
   "E0122": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0123": {
@@ -798,7 +798,7 @@
   "E0132": {
    "sources": 1,
    "confidence": "PROBABLE",
-   "status": "single_witness",
+   "status": "verified_two_ways",
    "has_reading": false
   },
   "E0133": {
@@ -838,9 +838,9 @@
    "has_reading": false
   },
   "E0139": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0140": {
@@ -934,10 +934,10 @@
    "has_reading": false
   },
   "E0155": {
-   "sources": 2,
+   "sources": 1,
    "confidence": "CONFIRMED",
-   "status": "two_docs_plus",
-   "has_reading": false
+   "status": "verified_two_ways",
+   "has_reading": true
   },
   "E0156": {
    "sources": 1,
@@ -1096,15 +1096,15 @@
    "has_reading": false
   },
   "E0182": {
-   "sources": 1,
+   "sources": 3,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0183": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0184": {
@@ -1114,9 +1114,9 @@
    "has_reading": false
   },
   "E0185": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0186": {
@@ -1126,21 +1126,21 @@
    "has_reading": false
   },
   "E0187": {
-   "sources": 1,
+   "sources": 6,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "verified_two_ways",
    "has_reading": false
   },
   "E0188": {
-   "sources": 1,
+   "sources": 5,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "verified_two_ways",
    "has_reading": false
   },
   "E0189": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": false
   },
   "E0190": {
@@ -1168,9 +1168,9 @@
    "has_reading": false
   },
   "E0194": {
-   "sources": 1,
+   "sources": 2,
    "confidence": "CONFIRMED",
-   "status": "single_witness",
+   "status": "two_docs_plus",
    "has_reading": true
   },
   "E0195": {
@@ -1253,7 +1253,7 @@
   },
   "E0208": {
    "sources": 1,
-   "confidence": "PROBABLE",
+   "confidence": "UNVERIFIED",
    "status": "single_witness",
    "has_reading": false
   },
@@ -1262,6 +1262,234 @@
    "confidence": "UNVERIFIED",
    "status": "single_witness",
    "has_reading": false
+  },
+  "E0210": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "verified_two_ways",
+   "has_reading": false
+  },
+  "E0211": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0212": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0213": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0214": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0215": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0216": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0217": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0218": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0219": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0220": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0221": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0222": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0223": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0224": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0225": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0226": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0227": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0228": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0229": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0230": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0231": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0232": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0233": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0234": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0235": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0236": {
+   "sources": 2,
+   "confidence": "PROBABLE",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0237": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0238": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0239": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0240": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0241": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": false
+  },
+  "E0242": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0243": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0244": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0245": {
+   "sources": 2,
+   "confidence": "CONFIRMED",
+   "status": "two_docs_plus",
+   "has_reading": false
+  },
+  "E0246": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0247": {
+   "sources": 1,
+   "confidence": "PROBABLE",
+   "status": "single_witness",
+   "has_reading": true
   }
  },
  "audit_overrides": {

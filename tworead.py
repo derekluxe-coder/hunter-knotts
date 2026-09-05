@@ -127,9 +127,29 @@ if __name__ == "__main__":
         print(prepare(sys.argv[2], box, sys.argv[4], out))
     else:
         bad = compare()
-        print(f"TWO-READ COMPARISON \u2014 {len(_load())} crops\n")
-        if not bad:
+        rows = _load()
+        print(f"TWO-READ COMPARISON \u2014 {len(rows)} crops\n")
+        # 4 Sep 2026: with no store on disk this printed "every crop read twice,
+        # both passes agree" over an empty set, every publish, for weeks. Say
+        # what is true. The reading engine (rule 26) is where second reads now
+        # live; report its ledger here so the gate line means something.
+        if not rows:
+            print("  NOTHING has been read twice through this tool"
+                  + ("" if os.path.exists(STORE) else " (record/tworead.json does not exist)"))
+        elif not bad:
             print("  every crop read twice, both passes agree on years, numbers and names")
+        _eng = os.path.join(ROOT, "scratch", "vision_test", "engine", "runs.json")
+        if os.path.exists(_eng):
+            _runs = json.load(open(_eng, encoding="utf-8"))
+            _votes = {}
+            for _r in _runs:
+                if _r.get("controls_ok"):
+                    _votes.setdefault(_r["target_id"], set()).add(_r["reader"])
+            _two = sum(1 for v in _votes.values() if len(v) >= 2)
+            print(f"  reading engine: {len(_votes)} targets with a passing controlled read, "
+                  f"{_two} with two or more independent passing readers")
+        else:
+            print("  reading engine ledger not present in this workspace")
         for rid, kind, detail in bad:
             print(f"  {kind:18} {rid}")
             print(f"     {detail}")

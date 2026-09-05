@@ -797,9 +797,11 @@ if _tr.returncode != 0:
     print(_tr.stdout)
     fail("tworead.py: two passes over the same crop disagree \u2014 the reading is not settled")
 else:
-    _n = re.search(r"(\d+) crops", _tr.stdout or "")
-    ok(f"two-read: {_n.group(1) if _n else '0'} crops read twice from differently processed "
-       f"images, both passes agreeing")
+    # 4 Sep 2026: this line used to say "0 crops read twice ... both passes agreeing"
+    # — a sentence composed here, true of an empty set. Print what tworead.py says.
+    for _l in (_tr.stdout or "").splitlines():
+        if _l.strip():
+            print("      " + _l.rstrip())
 
 # no image reference anywhere may 404
 for site in SITES:
@@ -868,7 +870,14 @@ import time as _time
 _resume = os.path.join(BUILD, "record", "RESUME.md")
 _txt = open(_resume, encoding="utf-8").read()
 _START, _END = "<!--SCORECARD-START-->", "<!--SCORECARD-END-->"
-if _START in _txt and _END in _txt:
+# --verify-live compares the live sites with the trees AS DEPLOYED. Regenerating the
+# dated scorecard here would change the tree copy after the fact (it did, across
+# midnight on 4/5 Sep 2026) and fail a deploy that was correct. Verify reads; it
+# does not rewrite.
+_VERIFY_ONLY = "--verify-live" in sys.argv
+if _VERIFY_ONLY:
+    ok("RESUME.md left as deployed (verify-live mode)")
+elif _START in _txt and _END in _txt:
     _max_ahn = max((a for _p in persons for a in (_p.get("ahn") or [])), default=0)
     _chart_ahns = [c.get("ahn") for c in (charts.get("main") or [])
                    if isinstance(c.get("ahn"), int)]
@@ -902,7 +911,9 @@ else:
 # record/conflicts.json: open conflicts, by severity, then id.
 _TS, _TE = "<!--TARGETS-START-->", "<!--TARGETS-END-->"
 _txt = open(_resume, encoding="utf-8").read()
-if _TS in _txt and _TE in _txt:
+if _VERIFY_ONLY:
+    pass
+elif _TS in _txt and _TE in _txt:
     _cf = json.load(open(os.path.join(BUILD, "record", "conflicts.json"), encoding="utf-8"))
     _rank = {"critical": 0, "high": 1, "medium": 2, "low": 3}
     _closed = ("RESOLVED", "CLOSED", "SETTLED", "EXPLAINED", "LEGACY")
@@ -938,9 +949,10 @@ else:
 # sites received was always one publish stale — and a --verify-live run that
 # followed a --deploy failed on it (4 Sep 2026, job_005). Copy the current file
 # into both trees now, then build the manifest over the final trees.
-for _site in SITES:
-    shutil.copy(_resume, os.path.join(DEPLOY, _site, "record", "RESUME.md"))
-ok("RESUME.md copied into both trees after regeneration")
+if not _VERIFY_ONLY:
+    for _site in SITES:
+        shutil.copy(_resume, os.path.join(DEPLOY, _site, "record", "RESUME.md"))
+    ok("RESUME.md copied into both trees after regeneration")
 # THE MANIFEST IS WRITTEN AFTER THE SYNC, SO ITS DEPLOYED COPY WAS ALWAYS ONE
 # ROUND STALE. Same ordering fault as completion.json: a file regenerated after
 # the copy step never reaches the sites in its current form. Build it, then

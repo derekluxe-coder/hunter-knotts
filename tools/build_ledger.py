@@ -64,7 +64,12 @@ def main():
             status = overrides[eid].get("status", status)
         ev_map[eid] = {"sources": n, "confidence": e.get("confidence", "?"), "status": status,
                        "has_reading": eid in reading_event_ids}
-        if (e.get("confidence") == "CONFIRMED" and n < 2 and eid not in reading_event_ids):
+        # 4 Sep 2026: this added EVERY unbacked CONFIRMED single-source event to the
+        # grandfather set on EVERY rebuild, so the verification gate in publish.py
+        # could never catch a new one once the ledger was rebuilt. The set is
+        # frozen: it fills only when no ledger exists yet.
+        if (not prev and e.get("confidence") == "CONFIRMED" and n < 2
+                and eid not in reading_event_ids):
             grandfathered.add(eid)
 
     imageless = sum(1 for s in src_list
