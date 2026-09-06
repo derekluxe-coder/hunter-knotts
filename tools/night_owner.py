@@ -26,8 +26,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--minutes", type=int, default=45)
-    ap.add_argument("--ignore", default="", help="comma-separated job names that are THIS session's own (probe, a failed first attempt); "
-                                                 "they do not count as another session. Naming them here is the audit trail.")
+    ap.add_argument("--ignore", default="", help="comma-separated names that are THIS session's own: runner job names and engine target ids "
+                                                 "(e.g. job_068_probe,m157-age-days); they do not count as another session. Naming them is the audit trail.")
     a = ap.parse_args()
     now = dt.datetime.now()
     window = dt.timedelta(minutes=a.minutes)
@@ -66,6 +66,8 @@ def main():
     eng = os.path.join(ROOT, "scratch", "vision_test", "engine")
     if os.path.isdir(eng):
         for d in os.listdir(eng):
+            if any(d == x or d.startswith(x + "__") for x in own):
+                continue   # this session's own engine runs (named in --ignore by target id)
             m = re.search(r"__(\d{8}_\d{6})$", d)
             if m:
                 try:

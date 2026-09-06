@@ -104,3 +104,16 @@ Routes to open (tools/route.py, then capture) — all Lane A, all determinate:
 
 ---
 *Images re-read today:* 157, 158, 159, 160, 161, 163, 165, 168, 177, 269, 123 (crops at 3–6× in `audit/`). *Not re-read:* 162, 164, 166, 169, 171, 173, 174, 178 (their captions were not in question). *Method note:* single-reader (this session) magnified reads; nothing above is entered in the record on my say-so — the queued fixes that change a reading go through the blind engine first.
+
+---
+
+## 8. Amendment, 6 Sep 2026 — the blind reads corrected the auditor
+
+Two strong readers were given only magnified crops of certificate 157 with three control figures each (engine runs `m157-age-days`, `m157-death-day`):
+
+- **Age, DAYS box:** Fable, controls passed — **"2"**; Opus failed a control (read the clerk's 5 as 6) and casts no vote. So 57 y 2 m **2 d** stands on one strong controlled read plus a blind verifier's agreement; from 16 Aug 1860 that is 18 Oct 1917.
+- **Date of death, DAY box:** Opus, controls passed — **unresolvable** (a single thin figure); Fable, controls passed — a single figure **"6"** with a faint unreadable mark to its left. Neither reader saw "18". A "[1]6" is therefore a defensible reading of the box — the earlier reading behind C048 was not baseless — and this auditor's own uncontrolled "resembles 18" (§1, §3 W3) was wrong.
+
+Net: the certificate disagrees with itself at the held resolution (day box ≈ 16; its own age → 18; the obituary's Thursday = 18). The chart keeps the month; C048 is restated with all of it; E0017's quote regains the "2 days". The queued item "E0018 → 1917-10-18 PROBABLE" is withdrawn. A blind verifier (Opus) then checked the five corrected quotes (E0017, E0016, E0020, E0001, E0031) against the images: five AGREES.
+
+Tool changes made to get here (reported per rule 8): `reading_engine.py` — figure controls kept and matched exactly (the first version stripped digits, so any numeric control was void by construction, and its word tolerance would have let 16 pass for 18); control crops magnified like the target. `night_owner.py` — the runner's `running/` directory and the session's own jobs are not "another session" (`--ignore`). And a delivery rule: a changed file must be sent to the laptop under a NEW staged path — re-sending an old path delivers the old bytes (happened twice tonight, caught by the hash check both times).

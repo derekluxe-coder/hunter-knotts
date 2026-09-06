@@ -160,13 +160,20 @@ def fetch_crop(spec, dest):
 
 
 def _norm(s: str) -> str:
-    return re.sub(r"[^a-záàäöüß]", "", (s or "").lower())
+    # 6 Sep 2026: digits kept. The first version stripped them, so a NUMERIC control (a year, a
+    # day, an age) normalized to "" and could never pass - every run with figure controls was
+    # VOID by construction. Certificates and censuses are mostly figures.
+    return re.sub(r"[^a-z0-9áàäöüß]", "", (s or "").lower())
 
 
 def _agrees(read: str, expect: str, mode: str = "word") -> bool:
     a, b = _norm(read), _norm(expect)
     if not a or not b:
         return False
+    if b.isdigit():
+        # a FIGURE control is exact: the word tolerance below (two letters off) would let
+        # 16 pass for 18, which is the whole question on a certificate (6 Sep 2026)
+        return a == b
     if mode == "capital":
         # capital-exemplar control: judge the INITIAL LETTER only (a hard word
         # body must not fail a control that calibrates letter identification)
@@ -293,9 +300,11 @@ def cmd_ask(a):
         target["image"] = a.image
     else:
         target["base"] = a.base
+    # controls are magnified like the target (6 Sep 2026: unscaled 60x45 px control crops would
+    # have voided every reader on a certificate's figures); scale=N in the --control string overrides
     controls = [{"name": c.get("name"), "base": c.get("base"), "image": c.get("image"),
                  "region": [int(v) for v in c["region"].split(",")] if c.get("region") else None,
-                 "expect": c["expect"]} for c in a.control]
+                 "expect": c["expect"], "scale": int(c.get("scale", a.scale))} for c in a.control]
     if not (a.base or a.image):
         print("need --base or --image"); sys.exit(2)
     if a.reader not in READERS:

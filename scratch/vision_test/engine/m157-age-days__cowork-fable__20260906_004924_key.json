@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "16",
+   "name": "dobday",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "1860",
+   "name": "dobyear",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "57",
+   "name": "ageyrs",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "read the figure written in the DAYS box of the AGE line; give the digit(s) only, or unresolvable"
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -4734,5 +4734,257 @@
   },
   "answer": "Melinda S[t?]it[l?]e[y?] (given name likely \"Melinda\", surname unresolvable — starts with capital S, ~6 letters, ambiguous middle and ending)",
   "confidence": "low"
+ },
+ {
+  "run_id": "m157-age-days__cowork-opus__20260906_004921",
+  "target_id": "m157-age-days",
+  "reader": "cowork-opus",
+  "ts": "20260906_004921",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "base": null,
+   "region": [
+    640,
+    540,
+    110,
+    50
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     690,
+     490,
+     60,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     750,
+     490,
+     110,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     430,
+     540,
+     110,
+     50
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c3': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "16",
+   "c2": "67",
+   "c3": "1860"
+  },
+  "answer": "2",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m157-age-days__cowork-fable__20260906_004924",
+  "target_id": "m157-age-days",
+  "reader": "cowork-fable",
+  "ts": "20260906_004924",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "base": null,
+   "region": [
+    640,
+    540,
+    110,
+    50
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     690,
+     490,
+     60,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     750,
+     490,
+     110,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     430,
+     540,
+     110,
+     50
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "16",
+   "c2": "57",
+   "c3": "1860"
+  },
+  "answer": "2",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m157-death-day__cowork-opus__20260906_004923",
+  "target_id": "m157-death-day",
+  "reader": "cowork-opus",
+  "ts": "20260906_004923",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "base": null,
+   "region": [
+    1130,
+    385,
+    125,
+    60
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     690,
+     490,
+     60,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     750,
+     490,
+     110,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     430,
+     540,
+     110,
+     50
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "16",
+   "c2": "57",
+   "c3": "1860"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m157-death-day__cowork-fable__20260906_004925",
+  "target_id": "m157-death-day",
+  "reader": "cowork-fable",
+  "ts": "20260906_004925",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "base": null,
+   "region": [
+    1130,
+    385,
+    125,
+    60
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     690,
+     490,
+     60,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     750,
+     490,
+     110,
+     45
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+    "base": null,
+    "region": [
+     430,
+     540,
+     110,
+     50
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "57",
+   "c2": "1860",
+   "c3": "16"
+  },
+  "answer": "6",
+  "confidence": "medium"
  }
 ]

@@ -1,0 +1,36 @@
+## Transcript
+
+**prompt.txt** — Instructions: magnified crops of a 1917 Indiana death certificate, clerk's cursive figures. Read controls c1, c2, c3 to calibrate, then read t1 (the DAYS box of the AGE line), digits only or "unresolvable". End with the specified FINAL line.
+
+**c1.jpg** — Two dark ink figures on a white field, with faint printed form text beneath (a small parenthetical caption, something like "(Day)"), and a ruled line below that.
+- Figure 1: a single tall stroke slanting from upper-right to lower-left, with a slight hook at the top. No base bar, no loop. Reads as **1**.
+- Figure 2: begins at the upper-right, sweeps down and to the left in a long curve, then curls back to the right at the bottom, closing a small bowl. That is the clerk's **6** — a hook top with a closed bottom loop.
+Reading: **16**
+
+**c2.jpg** — Two figures, larger and more spaced out, with faint printed text to the lower right (probably a form caption such as "(years)").
+- Figure 1: a short flag/bar at the top-left, a downstroke, and a rounded bowl at the bottom that curls back toward the stem. The bowl is closed and sits below the top flag. Reads as **5**.
+- Figure 2: a small hook/curl at the upper-left, a short top bar running to the right, then a long, straight diagonal descending to the lower-left, ending well below the baseline of the 5. No cross-bar, no tail. Reads as **7**.
+Reading: **57**
+
+**c3.jpg** — Four figures in a row, with faint printed caption beneath (something like "(Year)"), a vertical printed rule to the right, and fragments of printed text ("tl", "a.") beyond it — form boilerplate.
+- Figure 1: a thin slanted stroke, lighter than the others, no hook. Reads as **1**.
+- Figure 2: two stacked loops, the upper one smaller, with the stroke crossing itself in the middle. Reads as **8**.
+- Figure 3: the same hook-top, sweep-down, closed-bottom-bowl form seen in c1's second figure. Reads as **6** — consistent with the c1 calibration.
+- Figure 4: a closed oval, slightly slanted. Reads as **0**.
+Reading: **1860**
+
+**t1.jpg** — The DAYS box. To the far left there is a period/dot and a dotted rule line; to the lower right the printed word "days" is legible. In the box there is a **single** written figure. Describing its strokes:
+1. The stroke begins at the left-center, rises and arcs over to the right in a rounded hump (a clear curve, not a flat bar).
+2. From the right end of the hump, the pen descends in a long diagonal toward the lower-left, ending near the baseline at the far left of the box.
+3. A long, nearly straight tail then runs to the right, rising slightly, and extends well past the right edge of the top hump. This tail crosses the lower part of the diagonal rather than springing from its very foot — it sits somewhat higher than a textbook baseline tail.
+
+Assessment against the calibrated digits:
+- Not a 7: the top is a rounded hump, not a bar with a hook (compare the 7 in c2), and a 7 carries no long rightward tail at the bottom.
+- Not a 1, 6, 8, 0, or 5: no loops, no bowls.
+- The rounded top + diagonal descent to lower-left + long rightward base tail is the form of a cursive **2**. The only oddity is that the tail is elevated and crosses the diagonal, as if the clerk looped at the foot and drew the tail out from slightly above the baseline. That anomaly does not suggest any other digit; it affects confidence in the stroke reading, not the identity.
+
+Reading: **2**. Single digit only — no second figure is present in the box.
+
+Confidence: medium — the identification as 2 is the only digit that fits the strokes, but the crop is blurry and the tail origin is atypical.
+
+FINAL CONTROLS: c1=16 c2=57 c3=1860 | TARGET: 2 | CONFIDENCE: medium

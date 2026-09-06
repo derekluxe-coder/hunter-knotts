@@ -583,6 +583,17 @@ by two strong readers with geometry (tools/negative.py template), then stamped; 
 queue prints them as open routes. The other session may have used Sonnet after 16:45 without
 knowing - such runs stay on the ledger as history, count for nothing, and are reported.
 
+INTEGRATED 6 SEP 2026 00:45 ET (commit 95279e9; cutoffs E0301 / 341 / N042). Three things learned
+in the integration itself: (1) tools/night_owner.py — out/jobs/running/ is a directory the runner keeps;
+only a .cmd inside it means a job is executing, and a session names its own earlier jobs with
+--ignore; (2) tools/reading_engine.py — FIGURE controls (a year, a day, an age) are kept and matched
+exactly, and control crops are magnified like the target (before this every numeric control was
+void by construction and 16 would have passed for 18); (3) DELIVERY: a changed file goes to the
+laptop under a NEW staged path, and its md5 is checked there before any job runs — re-sending an
+old path delivered the old bytes twice on 6 Sep. The audit of ahn 16/17 and its corrections are in
+scratch/integration/AUDIT_Levi_Hunter_Martha_Walker_2026-09-05.md (section 8: the blind reads
+corrected the auditor; the chart keeps October 1917 for Martha's death) and scratch/fix_16_17/.
+
 INTEGRATION (after the other session closed): scratch/integration/ holds the file list,
 the md5 manifest, the merge helper (3-way against snapshot adb840c for files both
 sessions touched) and the runner job template. The sequence is: night_owner QUIET ->

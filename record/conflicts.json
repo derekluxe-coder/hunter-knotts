@@ -442,7 +442,7 @@
   "subject_ahn": 16,
   "subject_name": "Levi L. Hunter — the 'possible tenth child' question",
   "question": "How many children did Levi and Martha have, and was Thurman one of them?",
-  "resolution": "The 1900 census states Martha bore NINE children, seven then living, as of June 1900. Eldo was born September 1901, after that enumeration. So the couple had at least TEN children. Thurman is not a 'possible' child: he is named as a surviving son in both Levi's 1948 obituary and Eldo's 1940 obituary, and a son born August 1889 in Kentucky stands in the 1900 household, matching a Thurman aged about 21 and Kentucky-born in the 1910 household.",
+  "resolution": "The 1900 census states Martha bore NINE children, seven then living, as of June 1900. Eldo was born September 1901, after that enumeration. So the couple had at least TEN children. Thurman is not a 'possible' child: he is named as a surviving son in both Levi's 1948 obituary and Eldo's 1940 obituary, and a son born August 1889 in Kentucky stands in the 1900 household, matching a Thurman aged about 21 and Kentucky-born in the 1910 household. || 6 SEP 2026 audit: the 1900 'children born' figure is NOT legible in the held capture (8 or 9 - E0031). The count of at least ten rests on the 1910 census (10 borne, 9 living) and the ten named children, not on a 1900 'nine'.",
   "evidence": [
    "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
    "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
@@ -997,8 +997,8 @@
   "status": "OPEN",
   "severity": "low",
   "subject_name": "Martha Ellen Walker Hunter (ahn 17) — day of death",
-  "question": "Did she die on Tuesday 16 Oct 1917 (the certificate) or Thursday 18 Oct 1917 (the obituary's 'Thursday morning')?",
-  "observation": "Her Indiana death certificate (Registered No. 81) carries October 16 (E0018). Her obituary, published Friday 19 Oct 1917, says she was found dead 'Thursday morning about 4 o'clock' — Thursday was 18 Oct. Both dates are in the same week; the certificate is the registrar's record, the obit the family's.",
+  "question": "Did she die on 16 October 1917 (the certificate's day box, read '[1]6') or on 18 October 1917 (the certificate's own age arithmetic, the obituary's 'Thursday morning', and the cemetery list)?",
+  "observation": "Her Indiana death certificate (Reg. No. 81, image 157) carries two statements that do not agree at the resolution held. The DAY box of DATE OF DEATH: read blind on 6 Sep 2026 by two strong readers with controls - cowork-fable reads a single figure '6' with a faint unreadable mark to its left; cowork-opus, controls passed, calls it unresolvable (a thin single figure; 6, 1 or 4 possible). The AGE line reads 57 years 2 months 2 DAYS (cowork-fable, controls passed; E0017), which from her birth on 16 Aug 1860 computes to 18 Oct 1917. Her obituary (image 269), printed Friday 19 Oct, says she was found dead 'Thursday morning about 4 o'clock' - Thursday was 18 Oct. The record's notes also cite the Salem reading list and the Kokomo Tribune obituary index as 18 Oct (neither re-examined). An earlier version of this conflict stated the certificate 'carries October 16' as if it were a clean read.",
   "evidence": [
    "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
    "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
@@ -1006,17 +1006,18 @@
   "positions": [
    {
     "claim": "16 Oct 1917 (Tuesday)",
-    "support": "Indiana death certificate Registered No. 81 (media/157)",
+    "support": "the DAY box of the certificate if its single figure is '6' preceded by a faint '1' (engine m157-death-day: fable '6' + faint mark; opus unresolvable)",
     "type": "record"
    },
    {
     "claim": "18 Oct 1917 (Thursday)",
-    "support": "obituary 'found dead in bed Thursday morning about 4 o'clock', Noblesville Ledger 19 Oct 1917 (media/269)",
+    "support": "the certificate's own age, 57y 2m 2d from 16 Aug 1860 (engine m157-age-days, fable, controls passed); the obituary's 'Thursday morning'; the Salem reading list and Tribune obit index per the record's notes",
     "type": "record"
    }
   ],
-  "note": "Not resolved — both dates stand. The chart publishes the certificate date (registrar's record); the obit's Thursday may reflect when she was FOUND rather than the registered date of death.",
-  "resolves_if": "The Tipton County registrar book page (the certificate register itself) or a funeral-home/cemetery record naming the date of burial would decide; until such a document is imaged, the certificate date (16 Oct) publishes and the obit Thursday (18 Oct) stands beside it."
+  "note": "Not resolved - the chart publishes the MONTH (E0018, 1917-10) and neither day. The registrar's date and the family's date may both be true of different things (registration vs finding), or the day box is a '1' with a flourish and the age is exact; nothing held decides it.",
+  "resolves_if": "A native-resolution capture of the certificate (Ancestry tiles) read blind by two strong readers, or the Tipton County registrar's book, or a funeral-home record naming the day.",
+  "updated": "2026-09-06"
  },
  {
   "conflict_id": "C049",
@@ -1232,5 +1233,60 @@
   "note": "The certificate's age at death (81 y 8 m 23 d from 11 Jan 1829) is exact for 4 Oct and one day short for 5 Oct, which favours the 4th, as does the WPA index of the city register. The certificate itself does not decide. Carried to the MONTH (E0288).",
   "resolves_if": "A blind read of the day digit at higher magnification; the Fairview Cemetery interment record; the New Albany newspaper obituary (Newspapers.com index: 'William H. Stephens Sr.').",
   "opened": "2026-09-05"
+ },
+ {
+  "conflict_id": "C057",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 16,
+  "subject_name": "Clery Willard Hunter, eldest son of Levi and Martha - birth year",
+  "question": "Was Clery Willard Hunter born in November 1881 or on 7 November 1882?",
+  "positions": [
+   {
+    "claim": "Nov 1881",
+    "support": "1900 census (image 159): 'Clery W. Son W M Nov 188[1?] 18' - age 18 in June 1900 requires 1881",
+    "type": "record"
+   },
+   {
+    "claim": "7 Nov 1882",
+    "support": "his own 1942 draft registration card (image 163): 'Nov. 7 1882, Jesman. Co. Ketucky', in his own hand",
+    "type": "record"
+   }
+  ],
+  "evidence": [
+   "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+   "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+  ],
+  "note": "Opened by the 6 Sep 2026 audit. Both are his family's statements twenty years apart; neither is a birth record. Bears on the marriage date (C058): a Nov 1881 birth is eleven months after a Dec 1880 wedding.",
+  "resolves_if": "A Kentucky birth or baptism record, or his 1952 death certificate's stated birth date (already cited on the record for his identity) read against both.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C058",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 16,
+  "subject_name": "Levi L. Hunter x Martha Ellen Walker - year of marriage",
+  "question": "Were they married on 1 December 1880 (the transcribed Jessamine County register) or in 1881 (both censuses' duration statements and her obituary)?",
+  "positions": [
+   {
+    "claim": "1 Dec 1880",
+    "support": "KYGenWeb transcription of the Jessamine County marriage register, cited in record/log.md (16 Aug 2026): 'Walker, Martha Ellen - daughter of William Walker', m. L. L. Hunter 1 Dec 1880 - a derivative source, no image held",
+    "type": "index"
+   },
+   {
+    "claim": "1881",
+    "support": "1900 census 'M 19' and 1910 census 'M1 29' (E0032); her obituary: 'united in marriage to L. L. Hunter in 1881'",
+    "type": "record"
+   }
+  ],
+  "evidence": [
+   "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+   "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
+   "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
+  ],
+  "note": "Opened by the 6 Sep 2026 audit. A December 1880 wedding and '1881' are one month apart and both may be honest; the register image decides.",
+  "resolves_if": "The Jessamine County marriage register / bond, Hunter x Walker, Dec 1880 - FamilySearch 'Kentucky, County Marriages, 1797-1954' (the same series as the standing dig's Hunter x Rentfroe bond) - captured and read.",
+  "opened": "2026-09-06"
  }
 ]
