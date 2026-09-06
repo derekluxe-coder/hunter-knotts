@@ -4986,5 +4986,169 @@
   },
   "answer": "6",
   "confidence": "medium"
+ },
+ {
+  "run_id": "n3-moore-p66__claude-opus__20260906_043435",
+  "target_id": "n3-moore-p66",
+  "reader": "claude-opus",
+  "ts": "20260906_043435",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\Users\\derek\\hunter-knotts\\snap\\main\\media\\356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
+   "base": null,
+   "region": [
+    0,
+    960,
+    1024,
+    303
+   ],
+   "scale": 2
+  },
+  "control_specs": [
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl356_milligan_x2.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   },
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl356_priscilla_x2.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Milligan",
+   "c2": "Money"
+  },
+  "answer": "Moore — Amelia (7570, Apr 29, 1880); C. (6315, Jul 27, 1874); Harvey C. (5920 1/2, May 1872); Henry F. (6482, Jul 12, 1875); James R. (7655 & 7675, Aug 9, 1880 died / Sep 4, 1880 buried); Jennie E. (5428, May 23, 1869); John W. (5691, Jan 12, 1871); M. T. (7601, Jun 2, 1880)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "n3-moore-p67__claude-opus__20260906_043536",
+  "target_id": "n3-moore-p67",
+  "reader": "claude-opus",
+  "ts": "20260906_043536",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\Users\\derek\\hunter-knotts\\snap\\main\\media\\357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg",
+   "base": null,
+   "region": [
+    0,
+    53,
+    1085,
+    283
+   ],
+   "scale": 2
+  },
+  "control_specs": [
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl357_morrill_x2.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   },
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl357_mosier_x2.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Mosier",
+   "c2": "Morrill"
+  },
+  "answer": "Moore entries — Minnie M. 5965 Aug 10, 1872; Robert 6326 Aug 12, 1874; Sallie L. 6644 Apr 5, 1876; Scott S. 5366 Dec 10, 1868; Smith S. 6862 Jan 27, 1877 (first line cut off, last line cut off)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "n3-moore-p66__claude-opus__20260906_043834",
+  "target_id": "n3-moore-p66",
+  "reader": "claude-opus",
+  "ts": "20260906_043834",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\Users\\derek\\hunter-knotts\\snap\\main\\media\\356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
+   "base": null,
+   "region": [
+    0,
+    960,
+    1024,
+    303
+   ],
+   "scale": 2
+  },
+  "control_specs": [
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl356_milligan_x3.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   },
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl356_priscilla_x3.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Milligan",
+   "c2": "Priscilla"
+  },
+  "answer": "Moore entries — Amelia (7570; Apr 29, 1880); C. (6315; Jul 27, 1874); Harvey C. (5920 1/2; May 1872); Henry F. (6482; Jul 12, 1875); James R. (7655 & 7675; Aug 9, 1880 died / Sep 4, 1880 buried); Jennie E. (5428; May 23, 1869); John W. (5691; Jan 12, 1871); M. T. (7601; Jun 2, 1880) — first line cut off (tail of prior entry), last line cut off (M. T. entry continues)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "n3-moore-p67__claude-opus__20260906_043918",
+  "target_id": "n3-moore-p67",
+  "reader": "claude-opus",
+  "ts": "20260906_043918",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\Users\\derek\\hunter-knotts\\snap\\main\\media\\357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg",
+   "base": null,
+   "region": [
+    0,
+    53,
+    1085,
+    283
+   ],
+   "scale": 2
+  },
+  "control_specs": [
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl357_morrill_x3.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   },
+   {
+    "image": "C:\\Users\\derek\\hunter-knotts\\scratch\\n3\\ctl357_michael_x3.jpg",
+    "base": null,
+    "region": null,
+    "scale": 2
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Morrill",
+   "c2": "Michael"
+  },
+  "answer": "Moore, Minnie M.; 5965; Aug 10, 1872 / Moore, Robert; 6326; Aug 12, 1874 / Moore, Sallie L.; 6644; Apr 5, 1876 / Moore, Scott S.; 5366; Dec 10, 1868 / Moore, Smith S.; 6862; Jan 27, 1877",
+  "confidence": "high"
  }
 ]

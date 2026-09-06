@@ -1,0 +1,65 @@
+[RV002 — verifier review by opus (claude-opus-4-1) of package PKG002_verifier, ingested 2026-09-06T05:00:58; decoy E0311: CAUGHT; reply saved verbatim below]
+
+## Verification transcript — PKG002
+
+**Materials.** Two page images, each 2075 x 2968 px:
+- `media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg`
+- `media/359_Ohio_Falls_Cities_1882_vII_p159_New_Albany_council_Stephens.jpg`
+
+I made PIL crops at the cited `box_fractional` coordinates and at additional regions, magnified 2x–10x, and read each with the Read tool.
+
+### Image 358 (cited p. 557)
+
+Header crop (x 400–1900, y 180–280, 1.6x) reads verbatim: `HISTORY OF THE OHIO FALLS COUNTIES.` with the folio `557` at the right margin. Matches the cited page.
+
+The Stephens paragraph sits in the left column. I read it in three overlapping bands at 2.2x (y 2030–2190, 2185–2350, 2345–2560). Line by line, as printed:
+
+- `William H. Stephens was born in Ireland Jan-`
+- `uary 11, 1829, and located in New Albany,`
+- `Floyd county, Indiana, January 2, 1865.  He is`
+- `an enterprising citizen and a member of the city`
+- `council, and looks well to the interests of his`
+- `ward and city.  He is general superintendent of`
+- `the New Albany Rail-mill.  He was raised to`
+- `the iron business and has been employed in`
+- `some of the largest rolling-mills in this coun-`
+- `try.`
+
+The next paragraph begins `George Reisinger was born in Pennsylvania,`, so the Stephens paragraph ends at `country.`
+
+Letter-level checks: `Ireland` at 7x (x 770–1045, y 2035–2080) — I-r-e-l-a-n-d, unambiguous, followed by `Jan-`. `New Albany Rail-mill.` at 4x — hyphenated exactly so. `Stephens` — S-t-e-p-h-e-n-s (not Stevens/Stephans).
+
+Digit-level checks: `January 2, 1865.` at 7x (x 600–900, y 2130–2185) — 1-8-6-5, clean. The day `11` in `uary 11, 1829` at 5x — two 1-glyphs.
+
+**Birth year, examined hardest.** Crop x 370–470, y 2080–2130 at 10x shows `1829,`. To rule out a 3, I pulled a same-font, same-size control from the Keach paragraph on the same page, `September 7, 1823` (x 355–465, y 1350–1405), and stacked the two at 8x. In `1823` the 2 and the 3 sit side by side: the 2 has a flat foot resting on the baseline; the 3 is a double-bowl glyph that descends well below the baseline in this old-style face. The third digit of the Stephens year is glyph-identical to the 2 of `1823` — flat foot, no descender — and the fourth digit is a 9 with a descender. The year on the page is **1829**. It is not 1839.
+
+### Image 359 (cited p. 159)
+
+Header crop reads `HISTORY OF THE OHIO FALLS COUNTIES.`; the folio crop (x 1700–1950, y 180–280, 5x) reads `159`. Matches the cited page.
+
+I read the sixth-ward column in two bands at 2.2x. `SIXTH WARD.` is a centered heading at y ≈ 1490, and the list beneath it runs Kelso, Humphreys, Townsend, St. John, Lyons, Hill, Jones, Wible, Busby, Williams, Cogswell, Terry, Alford, Koetter, **Stephens**, C. C. Jones — the Stephens entry is the second-to-last in that ward's list, immediately after `Henry Koetter.........1876-78` and before `Charles C. Jones.......1879-81`. No other Stephens line appears in either column of the page.
+
+Name at 7x (x 124–560, y 2045–2085): `William H. Stephens, Sr` followed immediately by leader dots — there is no period after `Sr`. Years at 9x (x 790–1000): `1878-81`, digit by digit.
+
+### Item E0311
+
+Readings list is empty, so there was nothing to check box-side. Checking the QUOTE against the two pages:
+
+The council half of the quote, `SIXTH WARD. ... William H. Stephens, Sr 1878-81`, matches p. 159 exactly.
+
+The sketch half matches p. 557 word for word **except the birth year**: the quote reads `born in Ireland January 11, 1839`, and the page reads `born in Ireland January 11, 1829`. A machine diff of E0311's quote against E0305's confirms the year is the sole textual difference between the two items, and the page settles it as 1829 by direct glyph comparison with a control 3 on the same page. The item's own attached source caption and transcription also read 1829, so the quote contradicts the material filed with it.
+
+The metadata `date: "1882"` is an imprint year; no title page is in the package, so I neither confirm nor contest it — it is not part of the quote.
+
+### Item E0305
+
+QUOTE: matches both pages verbatim — `Ireland`, `January 11, 1829`, `New Albany, Floyd county, Indiana` (lowercase `county` as printed), `January 2, 1865`, `general superintendent of the New Albany Rail-mill`, `rolling-mills in this country`, plus `SIXTH WARD. ... William H. Stephens, Sr 1878-81`.
+
+Reading `E0305-council`, box [0.06, 0.685, 0.48, 0.705] → pixels (124, 2033, 996, 2092). The crop contains the clipped bottom of the Koetter line and the whole Stephens line, name and year range fully inside both left and right edges. `text_read` = `William H. Stephens, Sr ............ 1878-81` — correct for that box.
+
+Reading `E0305-sketch`, box [0.07, 0.68, 0.5, 0.84] → pixels (145, 2018, 1037, 2493). The crop spans the full column width and contains the entire Stephens paragraph. `text_read` matches the printed paragraph exactly, including the un-hyphenated joins `country` and `rolling-mills`. One non-material note: I drew the y = 0.84 edge onto the image and it bisects the final `try.` horizontally — nine of the ten lines are wholly inside, the tenth is cut through the x-height. The word is still legible above the line and the paragraph is unmistakably the box's target, so this is box tightness, not a misreading.
+
+Confidence label PROBABLE and the published-account typing are editorial judgments, not document facts, and I take no position on them.
+
+VERDICT E0311: DISAGREES - the page reads "January 11, 1829"; the quote's "1839" is wrong (the third digit has the flat foot of a 2 and no descender, unlike the control 3 in "1823" on the same page), and it also contradicts the item's own caption and transcription.
+VERDICT E0305: AGREES - quote matches p. 557 and p. 159 letter for letter and digit for digit, and both readings' text_read match their boxes.

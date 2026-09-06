@@ -85,13 +85,13 @@ house book. Every other volume in the parish says *Ja*.
 ## Where the work stands
 
 <!--SCORECARD-START-->
-161 people · 301 sourced events · 220 imaged documents · 56 conflicts · 41 logged negative searches. Chart carries ahn 1321. 22 image-pending debts.
+161 people · 305 sourced events · 234 imaged documents · 61 conflicts · 42 logged negative searches. Chart carries ahn 1321. 22 image-pending debts.
 
-Computed 2026-09-05 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
+Computed 2026-09-06 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
 
 <!--TARGETS-START-->
-**Next three targets, in order** — computed from record/conflicts.json at every publish (25 open conflicts, 17 legacy untriaged); never typed by hand:
+**Next three targets, in order** — computed from record/conflicts.json at every publish (30 open conflicts, 17 legacy untriaged); never typed by hand:
 
 1. **C025 (critical) — BROUSE or BOUSE — and is the Derek to William to Eldo link actually backed by an image?** William Lawson Hunter (1936-2017), ahn 4. Resolves if: The 1936 birth certificate and the 2017 death certificate are captured from Ancestry or the Indiana State Department of Health and attached. Status: OPEN — LINK NOW IMAGED; SPELLING QUESTION REMAINS.
 2. **C036 (critical) — The chart places Valentin Werb the MILLER at ahn 164 as Michael's father. The 1801 marriage shows the miller is Michael's GRANDFATHER. How should the chart be renumbered?** The Werb line — ahn numbering is one generation out, ahn 164. Status: PARTLY ACTIONED.
@@ -520,3 +520,82 @@ If a session cannot do these, it should say so plainly rather than proceed.
         verification aid. It enters the record through the gates and
         never outranks the human magnified readings (the 1703 word:
         five human reads stand above any machine's say-so).
+
+27. **IDENTITY IS DATA. Derek, 5 Sep 2026: "wherever there's prose, hard code it."**
+    "This document is about our person" is written as an identity block
+    (record/identities.json: facts with types and cited sources), never
+    only as a paragraph. integrity.py check N refuses a CONFIRMED event
+    after the policy cutoff whose document has no legal block for that
+    person: at least three facts, at least one not a name, every fact
+    traceable to a cited source. Same name is not same person — as
+    arithmetic. `python tools\identity.py` writes a block and refuses an
+    illegal one. Numbers: record/policy.json → identity.
+
+28. **THE SECOND OPINION IS A RECORD WITH A DECOY. Derek, 5 Sep 2026.**
+    "Ask the Fable helper if unsure" cannot be checked; conditions can.
+    A CONFIRMED link, or any CONFIRMED event with a thin identity block,
+    unresolved letters in a reading, a single source, or an open conflict
+    on the person, must carry a second-opinion review; every new quoted
+    event must carry a verifier review. Reviews are blind packages
+    (tools\review_pack.py) with ONE planted, legible alteration; a
+    reviewer that does not flag the decoy is VOID and covers nothing
+    (tools\review_ingest.py, record/reviews.json). Check O refuses the
+    publish otherwise. This is rule 24 applied to judgement.
+
+29. **THE ROUTE IS A LOG LINE, WRITTEN BEFORE THE CAPTURE.** Rule 10b was
+    prose on the live record. Now `python tools\route.py` appends a
+    timestamped route; every document registered after the cutoff carries
+    route_id and captured; check P refuses a document whose route is
+    missing or later than its capture.
+
+30. **THE MODEL TABLE IS ENFORCED WHERE THE LEDGER CAN SEE IT.** A new
+    handwritten reading names its engine targets and check Q demands a
+    passing run by every required reader (policy: one cowork-opus + one
+    cowork-fable); a Sonnet vote never counts on a decisive word. The
+    other roles (verifier opus, second opinion fable, Lane B research
+    opus, route design fable, ZCode external reader/fetcher only,
+    orchestrator chosen by Derek) are in record/policy.json → roles and
+    printed at every session start; stamped UNENFORCED where no artifact
+    can prove them (rule 12b).
+
+31. **ONE SESSION ON THE RECORD; ROUND-ROBIN ACROSS DEREK'S LINES.** Before
+    touching record/, before scheduling a night run and at 1 AM, run
+    `python tools\night_owner.py`; ACTIVE means stop. The growth queue works
+    the top open slot of every priority line before the second of any
+    (record/priorities.json lines: Thomas Hunter, Moore, Stephens,
+    Birkinbine, the whole Knotts/maternal side); standing digs (Thomas
+    Hunter's parents, one hour) come first; veins (record/veins.json) are
+    exhausted unit by unit under the coverage law (check V).
+    `python tools\night_report.py --since <run start>` prints, per line,
+    what was attempted and what came of it; NOT ATTEMPTED is a finding.
+
+32. **A NEGATIVE IS COMPUTED, NOT WRITTEN. Derek, 5 Sep 2026: "a cheap model's
+    wrong 'nothing in this band' closes a lead forever - we 100% have to avoid
+    this."** N020 said "NO HEINLEIN CELL EXISTS" over a coverage ledger that marked
+    every frame not_read; the only thing that had looked at the unflagged cells was
+    a Sonnet scan that FAILED its controls. Now (check R, record/policy.json ->
+    negatives): a unit is READ only by a strong reader (opus / fable) whose
+    controlled engine runs provably cover it - the engine records every crop's
+    geometry; a Sonnet or OCR pass makes a unit SCANNED, which can point at a
+    candidate and can never rule one out. The verdict (STRONG / WEAK / PARTIAL /
+    NONE) is computed from the units and stamped as the first thing in `result`
+    (`python tools\negative.py stamp`); "no such record exists" and its kin are
+    refused unless STRONG; a negative that closes a slot needs two strong readers
+    on every unit; every negative lists `reopen_when`. Nothing below STRONG
+    closes anything: the growth queue prints each negative's strength, names the
+    legacy overclaims (N019, N020, N034, N035, N037 as of 5 Sep), and
+    `tools\negative.py open-routes` lists the strong re-reads still owed.
+
+33. **SONNET IS REMOVED. Derek, 5 Sep 2026: "Yes, let's remove Sonnet."** Rule 26c's
+    "bulk scans run at the cheaper tier" is void from this date. There is no cheap
+    tier: a sweep runs at opus / fable with controls or it does not run.
+    record/policy.json -> readers.banned_readers; the engine refuses to ask a
+    banned reader; its 153 past votes count for nothing in any tally; check Q
+    refuses any reading that cites one. What still leans on a Sonnet read is
+    debt, listed by tools/build_ledger.py (banned_reader_dependencies) - on 5 Sep:
+    E0240 (the 1880 Stephens household, the ahn 44 link: owes a second strong
+    read of band 4 to keep two votes), readings E0226-samuel-1944-obit (the
+    Sonnet run there was VOID and never counted) and E0240-1880-stephens-household,
+    negatives N019 / N020 (the Heinlein H-block: owes a two-strong-reader read of
+    every cell, with geometry; until then they are open routes).
+

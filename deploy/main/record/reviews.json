@@ -1,0 +1,49 @@
+[
+ {
+  "review_id": "RV001",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-4-1",
+  "package": "PKG001_verifier",
+  "transcript": "scratch/reviews/RV001.txt",
+  "decoy_id": "E0310",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1889 -> 1879",
+  "covered": [
+   "E0302",
+   "E0303",
+   "E0304"
+  ],
+  "flagged": [
+   "E0305"
+  ],
+  "verdicts": {
+   "E0310": "DISAGREES",
+   "E0304": "AGREES",
+   "E0302": "AGREES",
+   "E0305": "DISAGREES",
+   "E0303": "AGREES"
+  },
+  "date": "2026-09-06T04:52:51"
+ },
+ {
+  "review_id": "RV002",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-4-1",
+  "package": "PKG002_verifier",
+  "transcript": "scratch/reviews/RV002.txt",
+  "decoy_id": "E0311",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1829 -> 1839",
+  "covered": [
+   "E0305"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0311": "DISAGREES",
+   "E0305": "AGREES"
+  },
+  "date": "2026-09-06T05:00:58"
+ }
+]

@@ -1666,6 +1666,81 @@
   "note": "Sheet header; the day written '5d'."
  },
  {
+  "reading_id": "E0302-entry",
+  "image": "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg",
+  "image_sha256": "8e75a007500cca6a",
+  "box_fractional": [
+   0.05,
+   0.355,
+   0.97,
+   0.395
+  ],
+  "scale": 1.0,
+  "text_read": "STEPHENS, Wm. H.; 14917; 81 yrs; bur 7 Oct 1910; p 7 r 6 lot 6 grave 1; William H. Stephens trans. to Wm. H. Stephens, Jr. N 12' 20 Jun 1907; Catarrhal pneumonia; Dr. Wm. Moore; Lottich Bros.",
+  "note": "The Wm. H. Stephens entry, printed page 112, vol. 6.",
+  "hand": "printed"
+ },
+ {
+  "reading_id": "E0302-grant",
+  "image": "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg",
+  "image_sha256": "8e75a007500cca6a",
+  "box_fractional": [
+   0.05,
+   0.275,
+   0.97,
+   0.32
+  ],
+  "scale": 1.0,
+  "text_read": "STEPHENS, Ulysisis Grant; 16760; 53 yrs; bur 22 Sep 1917; p 7 r 6 lot 6 grave 5 - 7ft.; Wm. H. Stephens to Wm H. Stephens, Jr. N 12' 20 Jun 1907, priveledge to Grant Stephens and wife 16 Aug 1917; Pulm. TB; Dr. W. C. Winstandley; Lottich Bros.",
+  "note": "The Ulysses Grant Stephens entry on the same page (the son-informant of the certificate).",
+  "hand": "printed"
+ },
+ {
+  "reading_id": "E0303-entry",
+  "image": "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg",
+  "image_sha256": "3b4a5766ea982fc5",
+  "box_fractional": [
+   0.08,
+   0.805,
+   0.92,
+   0.845
+  ],
+  "scale": 1.0,
+  "text_read": "Stephens, Felindia/Filindea; 9457; born Penn.; 55; 24 May 1888; P7 R6 L6 (William H. Stephens); Consumption; Dr. Cook ** died 16 Jan 1888",
+  "note": "The Felindia/Filindea Stephens entry, printed page 83, vol. III.",
+  "hand": "printed"
+ },
+ {
+  "reading_id": "E0304-entry",
+  "image": "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg",
+  "image_sha256": "1eeb39a0b80f0df4",
+  "box_fractional": [
+   0.08,
+   0.085,
+   0.92,
+   0.13
+  ],
+  "scale": 1.0,
+  "text_read": "Moore, Harriet; 9770; born New York; 63; 24 Jul 1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); Typhoid Fever; Needham",
+  "note": "The Harriet Moore entry, first on printed page 59, vol. III.",
+  "hand": "printed"
+ },
+ {
+  "reading_id": "E0305-council",
+  "image": "media/359_Ohio_Falls_Cities_1882_vII_p159_New_Albany_council_Stephens.jpg",
+  "image_sha256": "7bdd4929b8b7cf7d",
+  "box_fractional": [
+   0.06,
+   0.685,
+   0.48,
+   0.705
+  ],
+  "scale": 1.0,
+  "text_read": "William H. Stephens, Sr ............ 1878-81",
+  "note": "Sixth Ward list, p. 159, left column.",
+  "hand": "printed"
+ },
+ {
   "reading_id": "E0293-burial",
   "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
   "image_sha256": "678bcee235b9f7ca",
@@ -1676,7 +1751,38 @@
    0.999
   ],
   "scale": 1.5,
-  "text_read": "Fairview / Oct 7 [19]10 / [S]ellick Bros[?] / 118[?] / New Albany / Yes",
-  "note": "Burial block, faint; the last numeral of the licence illegible (verifier)."
+  "text_read": "Fairview / Oct 7 [19]10 / [L]ottich Bros / 118[?] / New Albany / Yes",
+  "note": "Burial block, faint; the last numeral of the licence illegible (verifier). UNDERTAKER re-read 6 Sep 2026 with the cemetery register's 'Lottich Bros.' as the key (image 353): a faint capital, o, two tall letters, i, c, h; 'Bros'. First reading '[S]ellick Bros[?]' withdrawn. A keyed reading, not an independent one.",
+  "hand": "handwritten"
+ },
+ {
+  "reading_id": "E0288-physician-keyed",
+  "image": "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+  "image_sha256": "678bcee235b9f7ca",
+  "box_fractional": [
+   0.5547,
+   0.6,
+   0.95,
+   0.8
+  ],
+  "scale": 2,
+  "text_read": "Wm. Moore M.D. / New Albany Ind.",
+  "note": "The physician's signature re-read 6 Sep 2026 with the register's 'Dr. Wm. Moore' as the key (image 353): 'Wm', a large flourished capital M, 'oore', 'M.D.'. First reading 'Wm. [?]ilgore M.D.' withdrawn. A keyed reading, not an independent one.",
+  "hand": "handwritten"
+ },
+ {
+  "reading_id": "E0305-sketch",
+  "image": "media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg",
+  "image_sha256": "f396bf791da5a958",
+  "box_fractional": [
+   0.07,
+   0.68,
+   0.5,
+   0.84
+  ],
+  "scale": 1.0,
+  "text_read": "William H. Stephens was born in Ireland January 11, 1829, and located in New Albany, Floyd county, Indiana, January 2, 1865. He is an enterprising citizen and a member of the city council, and looks well to the interests of his ward and city. He is general superintendent of the New Albany Rail-mill. He was raised to the iron business and has been employed in some of the largest rolling-mills in this country.",
+  "note": "The Stephens paragraph, p. 557, left column (re-recorded on the corrected image, leaf 0653).",
+  "hand": "printed"
  }
 ]

@@ -1388,5 +1388,67 @@
   ],
   "coverage": null,
   "note": "The same restriction covers the whole Madison County marriage series of 1880 to 1951 (30 microfilm rolls); every Madison County marriage record this project needs is FamilySearch-Center work."
+ },
+ {
+  "negative_id": "N043",
+  "date": "2026-09-06",
+  "searched_for": "A burial entry for James W. Moore (ahn 42, died 1875, husband of Harriet (Barnaby) Moore who was buried at Fairview in 1889) among the MOORE burials in the Fairview Cemetery (New Albany, Indiana) burial register for 7 January 1866 through 31 December 1880, as transcribed by the Southern Indiana Genealogical Society (vol. 2, 1991).",
+  "where": "Archive.org, item fairview-cemetery-volume-2-1866-01-07-1880-12-31 (the SIGS typed transcription of the cemetery register): the alphabetical Moore block, which begins on printed page 66 after Moody and ends on printed page 67 before Moorecraft; image 356 holds the first part and image 357 the second; both units read whole by a strong controlled reader (claude-opus, controls passed, regions recorded on the engine ledger) and by the orchestrator at native width.",
+  "result": "[STRONG: 2/2 units read by a strong reader] Thirteen Moore burials in the block, none of them James W. Moore; the only 1875 Moore is Henry F. (6482, Jul 12, 1875, City Row next to R.R.). Both pages read whole by claude-opus under controls and by the orchestrator at native width; the transcription is derivative and the register for 1866 and early 1867 does not exist.",
+  "what_was_found": "Thirteen Moore burials in the block: Amelia (7570, Apr 29 1880), C. (6315, Jul 27 1874), Harvey C. (5920 1/2, May 1872), Henry F. (6482, Jul 12 1875, City Row next to R.R.), James R. (7655 and 7675, Aug 9 1880, died Elizabethtown KY, 31), Jennie E. (5428, May 23 1869), John W. (5691, Jan 12 1871, born Scott Co. KY, 3), M. T. (7601, Jun 2 1880, 20 months), Minnie M. (5965, Aug 10 1872), Robert (6326, Aug 12 1874, 37), Sallie L. (6644, Apr 5 1876), Scott S. (5366, Dec 10 1868), Smith S. (6862, Jan 27 1877). The only 1875 Moore is Henry F. There is no entry named James W. Moore, and no Moore aged about 62 in 1875.",
+  "what_this_bounds": "Only the Moore entries of this transcription, which the editors say was made from the cemetery's own records and which has no register for 1866 and early 1867. It says nothing about a burial under another spelling of the surname (the OCR text of the volume also has a 'Mavure/Moore, Sarah M.' entry, not in this block), about New Albany's other burial grounds, or about a burial outside New Albany.",
+  "source_ids": [
+   "media/356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
+   "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg"
+  ],
+  "route_id": "RT0010",
+  "closes_slot": null,
+  "reopen_when": [
+   "a James W. Moore entry is found in the register under another form of the name (Moor, More, Mavure) or under a burial without a number (1866 to early 1867)",
+   "the cemetery office's own register book for 1875 is read (the transcription is derivative)",
+   "another New Albany burial ground of 1875 (the Catholic cemeteries, the Northern Burial Ground, a churchyard) is searched"
+  ],
+  "coverage": {
+   "kind": "images",
+   "unit": "printed page of the SIGS transcription, Fairview Cemetery Volume 2",
+   "range_declared": [
+    66,
+    67
+   ],
+   "units": {
+    "66": {
+     "status": "read",
+     "image": "media/356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
+     "evidence_file": "media/356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
+     "roi": [
+      0,
+      960,
+      1024,
+      303
+     ],
+     "read_by": [
+      "n3-moore-p66__claude-opus__20260906_043834"
+     ]
+    },
+    "67": {
+     "status": "read",
+     "image": "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg",
+     "evidence_file": "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg",
+     "roi": [
+      0,
+      53,
+      1085,
+      283
+     ],
+     "read_by": [
+      "n3-moore-p67__claude-opus__20260906_043918"
+     ]
+    }
+   }
+  },
+  "engine_answers": {
+   "n3-moore-p66__claude-opus__20260906_043834": "Moore entries — Amelia (7570; Apr 29, 1880); C. (6315; Jul 27, 1874); Harvey C. (5920 1/2; May 1872); Henry F. (6482; Jul 12, 1875); James R. (7655 & 7675; Aug 9, 1880 died / Sep 4, 1880 buried); Jennie E. (5428; May 23, 1869); John W. (5691; Jan 12, 1871); M. T. (7601; Jun 2, 1880) — first line cut off (tail of prior entry), last line cut off (M. T. entry continues)",
+   "n3-moore-p67__claude-opus__20260906_043918": "Moore, Minnie M.; 5965; Aug 10, 1872 / Moore, Robert; 6326; Aug 12, 1874 / Moore, Sallie L.; 6644; Apr 5, 1876 / Moore, Scott S.; 5366; Dec 10, 1868 / Moore, Smith S.; 6862; Jan 27, 1877"
+  }
  }
 ]

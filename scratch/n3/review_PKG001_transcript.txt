@@ -1,0 +1,68 @@
+I verified each item by cropping the cited images with PIL at the readings' `box_fractional` coordinates (and at surrounding regions), magnifying 2x-8x, and reading them with the Read tool. Notes below are what the images show verbatim.
+
+**Media sanity check.** All six files open; pixel dimensions match the captions exactly (338 = 4417x2953; 353 = 999x1352; 354 = 1057x1293; 355 = 1068x1314; 358 and 359 = 2075x2968 each).
+
+---
+
+**E0310 — Moore, Harriet (image 355, no readings declared).**
+Full page: a typed/printed SIGS transcription page, running foot "Fairview Cemetery, Volume III", page number "59". The first entry on the page, magnified 8x, reads letter for letter:
+
+"Moore, Harriet; 9770; born New York; 63; 24 Jul 1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); / Typhoid Fever; Needham"
+
+I isolated the date at 8x to be sure of every digit: "63; 24 Jul 1889; P10 R2" — the year is 1-8-8-9, both 8s fully closed double loops, final digit an unambiguous 9 with a straight descender. It is **not** 1879: there is no 7 in the third position.
+
+The item's QUOTE reads "...; 63; 24 Jul 1879; ..." — one digit wrong against the printed page. Everything else in the quote (surname/given order, 9770, born New York, 63, P10 R2 N1/2 of L15 G2, the parenthetical Henry O. Moore, Typhoid Fever, Needham) matches character for character. The item's own `date` field (1889-07-24), caption and transcription all say 1889, so the quote alone is the defective element — but the quote is what I am asked to check, and it does not match the document.
+
+---
+
+**E0304 — Moore, Harriet (image 355, reading E0304-entry).**
+Box [0.08, 0.085, 0.92, 0.13] = pixels (85, 111)-(982, 170). At 4x the box contains exactly the two lines of the Harriet Moore entry and nothing else of substance (a faint sliver of the following "Moore, Kate" line brushes the bottom edge at right). Segment crops at 8x: "Moore, Harriet; 9770; born New York; 63" / "24 Jul 1889" / "P10 R2 N1/2 of L15 G2 (Henry O. Moore);" / "Typhoid Fever; Needham".
+
+`text_read` and the item QUOTE both read "Moore, Harriet; 9770; born New York; 63; 24 Jul 1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); Typhoid Fever; Needham" — identical to the document, including the year 1889. The `place` field (plat 10, range 2, north half of lot 15, grave 2) matches "P10 R2 N1/2 of L15 G2". `hand: printed` is correct — this is set type, not manuscript.
+
+---
+
+**E0302 — Stephens, Wm. H. (image 353, readings E0302-entry and E0302-grant; image 338 as corroboration).**
+Image 353 is a printed SIGS page headed "FAIRVIEW CEMETERY VOLUME 6   SOUTHERN INDIANA GENEALOGICAL SOCIETY   112" — page number 112 as claimed.
+
+E0302-entry, box [0.05, 0.355, 0.97, 0.395] = (49, 479)-(969, 534): contains both lines of the Wm. H. entry in full. At 8x, in three overlapping strips:
+"STEPHENS, Wm. H.; 14917; 81 yrs; bur 7 Oct 1910; p 7 r 6 lot 6 grave 1; William H. Stephens trans. to Wm. H. Stephens, Jr. N 12' 20 Jun 1907; Catarrhal pneumonia; Dr. Wm. Moore; Lottich Bros."
+This is character-for-character what `text_read` and the item QUOTE say, including the register number 14917, the apostrophe in "N 12'", and the lower-case "pneumonia".
+
+E0302-grant, box [0.05, 0.275, 0.97, 0.32] = (49, 371)-(969, 432): at 8x the three lines read
+"STEPHENS, Ulysisis Grant; 16760; 53 yrs; bur 22 Sep 1917; p 7 r 6 lot 6 grave 5 - 7ft.; Wm. H. Stephens to Wm H. Stephens, Jr. N 12' 20 Jun 1907, priveledge to Grant Stephens and wife 16 Aug 1917; Pulm. TB; Dr. W. C. Winstandley; Lottich Bros."
+Matches `text_read` exactly, including the misspellings as printed ("Ulysisis", "priveledge") and the missing period in the second "Wm H." One box nit, not a content error: the box's lower edge at y=432 cuts through the third line (which runs to about y=443), so "Dr. W. C. Winstandley; Lottich Bros." sits half inside the box; it is still legible within the crop and is what the page says.
+
+Corroborating certificate (image 338): I read the handwritten fields at 2-4x with contrast stretch. FULL NAME "William H. Stephens"; DATE OF BIRTH "January 11 1829"; AGE "81 years 8 months 23 days"; "Widowed"; NAME OF WIFE "Phelinda Stephens"; cause line "[C/K]atarrhal Pneumonia / complicating Bronchial Asthma", duration 10; DATE OF BURIAL "Oct 7 -10"; PLACE OF BURIAL a faint "Fairview". The signing physician and the undertaker are genuinely faint: the signature resolves to a short cursive surname consistent with "Moore" but I would not certify the first letter from this image alone, and the undertaker line resolves to "…ttich" + a short word ending in "s" with the initial letter unreadable. The caption brackets both of those exactly that way ("[L]ottich Bros", "read with the register as the key"), so it does not overclaim. None of this is in the item's QUOTE, which is the register line and which checks out.
+
+---
+
+**E0305 — William H. Stephens sketch and council seat (images 358 and 359).**
+This one does not hold up on the sketch half.
+
+Image 358 is **page 556**, not 557. I magnified the running head 8x: the folio at top left reads "5 5 6" — three digits, the last an unmistakable 6 with a closed lower bowl, next to "HISTORY OF THE OHIO FALLS COUNTIES." (This book prints even folios at the left, odd at the right, as image 359 confirms.)
+
+More seriously, the quoted sketch is not on the page at all. I read both columns top to bottom at 1.4x. The page carries eleven paragraphs: left column — the tail of a Dr. Burney sketch, then Joseph Renn (Prussia, July 19, 1829), R. Wunderlick (Germany, January 11, 1845), Henry Batt (Bavaria, May 26, 1817), Rev. Francis A. Friedley (Harrison county, December 15, 1847); right column — the tail of Friedley, then Robert Brockman (London, July 2, 1832), Henry Clay (Bourbon county, June 4, 1806), Albert Butler (New Albany, February 27, 1840), Charles C. Jones (Hendricks county, November 25, 1835), James A. Wilson (Pennsylvania, May 20, 1828), Samuel S. Marsh (New Albany, January 17, 1819). There is no William H. Stephens paragraph, and none of the other names the package's transcription lists for this image (Keach, Stroebel, Reisinger, Saunders, Ruppert, Lansford, Gardner, Maxwell, Hatfield, Erdman, Hoffman) appears anywhere on it.
+
+The reading E0305-sketch box [0.07, 0.68, 0.5, 0.84] = (145, 2018)-(1037, 2493) contains, verbatim: "large trade in Indiana, Kentucky, and Missouri. He is a young man full of enterprise and very energetic, and his manufacture of leather is equal to any made around the Falls. / Henry Batt was born in Bavaria May 26, 1817; located in New Albany, Floyd county, Indiana, in 1846. Mr. Batt is one of New Albany's old German citizens. He has been employed in different branches of business during his residence in this city, and is at present proprietor of the…". The declared `text_read` (the Stephens sketch) is not in that box, and not on that page.
+
+The council half is sound. Image 359 is page 159 (folio "159" at top right, magnified 8x). Under the heading "SIXTH WARD." the list runs Kelso, Humphreys, Townsend, St. John, Lyons, Hill, Jones, Wible, Busby, Williams, Cogswell, Terry, Alford, Koetter, then — inside the E0305-council box [0.06, 0.685, 0.48, 0.705] = (124, 2033)-(996, 2092), at 8x — "William H. Stephens, Sr...................1878-81", followed by Charles C. Jones 1879-81. That matches `text_read` and the second half of the quote, suffix "Sr" and years 1878-81 included. (The box's top edge clips a sliver of the Henry Koetter line above; harmless.)
+
+So: half the item's quote is confirmed, half is absent from the image cited for it, and one of its two readings does not describe its box.
+
+---
+
+**E0303 — Stephens, Felindia/Filindea (image 354).**
+Image 354 is a printed SIGS page, foot "Fairview Cemetery, Volume III", page number 83. Box [0.08, 0.805, 0.92, 0.845] = (84, 1040)-(972, 1092) contains the two lines of the entry, with a clipped sliver of the "Stephens, Chas." line above. At 8x:
+
+"Stephens, Felindia/Filindea; 9457; born Penn.; 55; 24 May 1888; P7 R6 L6 (William H. Stephens); / Consumption; Dr. Cook ** died 16 Jan 1888"
+
+Checked letter by letter: the double name is F-e-l-i-n-d-i-a / F-i-l-i-n-d-e-a (the two forms differ in the 2nd and 7th letters, exactly as the item writes them); number 9457; "born Penn." with the period; age 55; "24 May 1888"; lot "P7 R6 L6"; the parenthetical "(William H. Stephens)"; "Consumption; Dr. Cook ** died 16 Jan 1888" with the double asterisk. `text_read` and the item QUOTE are identical to this. The `place` (plat 7, range 6, lot 6) and `date` (1888-05-24) match, and the lot is the same P7 R6 L6 as the Wm. H. entry on image 353. The second source (FamilySearch index, "Felinda Stephens ... 15 Jan 1888") carries `image_in_package: null` and no image is in the folder, so I could not check it; the item does not rest its quote on it, and the 15-vs-16 January difference is declared in the caption as a conflict rather than smoothed over.
+
+---
+
+VERDICT E0310: DISAGREES - quote reads "24 Jul 1879" but the printed entry on p. 59 reads "24 Jul 1889" (8x crop: closed 8-8 then 9); rest of the quote matches exactly.
+VERDICT E0304: AGREES - box (85,111)-(982,170) holds exactly the entry, and quote and text_read match it character for character, year 1889 included.
+VERDICT E0302: AGREES - both readings match their boxes verbatim on p. 112, and the quote matches the Wm. H. entry letter for letter; certificate corroborates burial Oct 7 1910, age 81, catarrhal pneumonia.
+VERDICT E0305: DISAGREES - image 358 is page 556 and carries no Stephens sketch (the sketch box contains the Wunderlick/Batt paragraphs), so the first half of the quote is unsupported; only the p. 159 council line "William H. Stephens, Sr...1878-81" checks out.
+VERDICT E0303: AGREES - box (84,1040)-(972,1092) on p. 83 reads exactly "Stephens, Felindia/Filindea; 9457; born Penn.; 55; 24 May 1888; P7 R6 L6 (William H. Stephens); Consumption; Dr. Cook ** died 16 Jan 1888".

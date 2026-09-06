@@ -1,0 +1,32 @@
+I'll transcribe the controls first, then read the target crop.
+
+## Controls
+
+**c1.jpg** shows two lines:
+- Line 1 (continuation): `Morton); C. L.`
+- Line 2 (new entry, primary calibration word): **`Mosier`**, Michael; 6851; born Germany; 46 yr 7 m...
+
+**c2.jpg** shows two lines:
+- Line 1 (new entry, primary calibration word): **`Morrill`**, Mary C.; 7152; 45; May 14, 1878; P1 R...
+- Line 2 (continuation): `Crawford); Pyemia; Dr. Alexander`
+
+## Target t1.jpg — Moore entries (in order)
+
+| # | Given name | Burial no. | Date (as printed) |
+|---|---|---|---|
+| 1 | Minnie M. | 5965 | Aug 10, 1872 |
+| 2 | Robert | 6326 | Aug 12, 1874 |
+| 3 | Sallie L. | 6644 | Apr 5, 1876 |
+| 4 | Scott S. | 5366 | Dec 10, 1868 |
+| 5 | Smith S. | 6862 | Jan 27, 1877 |
+
+(The line following the last Moore entry begins `Moorecraft, Richard Patton; 5078; ...` — a different surname, not included above.)
+
+## First / last line completeness
+
+- **First line** (`Gwin); Flux; Dr. Murer`): **cut off** — it is a continuation of the previous entry whose head is above the crop (the surname/given name are not visible in the crop).
+- **Last line** (`Moorecraft, Richard Patton; 5078; born Cinn.. OH; 1; Jul 29,`): **cut off** — text ends on a trailing comma after `Jul 29,`; the year and remaining fields fall below the crop boundary.
+
+FINAL CONTROLS: c1=Mosier c2=Morrill | TARGET: Moore entries — Minnie M. 5965 Aug 10, 1872; Robert 6326 Aug 12, 1874; Sallie L. 6644 Apr 5, 1876; Scott S. 5366 Dec 10, 1868; Smith S. 6862 Jan 27, 1877 (first line cut off, last line cut off) | CONFIDENCE: high
+
+--stderr--

@@ -1,0 +1,53 @@
+{
+ "run_id": "kn1900-rel-line70__cowork-opus__20260906_050652",
+ "target_id": "kn1900-rel-line70",
+ "reader": "cowork-opus",
+ "ts": "20260906_050652",
+ "new_evidence": null,
+ "target_spec": {
+  "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+  "base": null,
+  "region": [
+   854,
+   1985,
+   285,
+   42
+  ],
+  "scale": 6
+ },
+ "control_specs": [
+  {
+   "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    854,
+    1920,
+    285,
+    38
+   ],
+   "scale": 6
+  },
+  {
+   "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    854,
+    1953,
+    285,
+    36
+   ],
+   "scale": 6
+  },
+  {
+   "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    854,
+    2025,
+    285,
+    38
+   ],
+   "scale": 6
+  }
+ ]
+}

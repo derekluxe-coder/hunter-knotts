@@ -4434,10 +4434,13 @@
   "father_id": null,
   "mother_id": null,
   "source_ids": [
-   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+   "media/356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
+   "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg"
   ],
   "notes": [
-   "Colonial-era Moore claim. Probate queued."
+   "Colonial-era Moore claim. Probate queued.",
+   "6 SEP 2026 (morning session, lane B): the Fairview Cemetery burial register (SIGS transcription, vol. 2, images 356 and 357) holds thirteen Moore burials for 1866 through 1880 and no James W. Moore; the only 1875 Moore is 'Henry F.; 6482; Jul 12, 1875; City Row next to R.R.' (N043). His 1875 burial is elsewhere or under another form of the name; New Albany's other burial grounds and the Floyd County probate index are the routes."
   ],
   "kin_raw": [
    [
@@ -4569,10 +4572,12 @@
   "father_id": null,
   "mother_id": null,
   "source_ids": [
-   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+   "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
   ],
   "notes": [
-   "Barnaby colonial claims. Published genealogies queued."
+   "Barnaby colonial claims. Published genealogies queued.",
+   "6 SEP 2026 (morning session, lane B): FIRST RECORD OF HER OWN - the Fairview Cemetery burial register (SIGS transcription, image 355): 'Moore, Harriet; 9770; born New York; 63; 24 Jul 1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); Typhoid Fever; Needham'. Born New York (as her daughter's 1922 certificate says), aged 63 in 1889 (born about 1826), buried 24 Jul 1889. No maiden name, no husband named. The lot owner Henry O. Moore (buried in the same lot 1907, aged 55, volume 5 - not captured) is the lead for the Moore family; James W. Moore (ahn 42) is NOT among the Moore burials of the register for 1866 through 1880 (N043)."
   ],
   "kin_raw": null,
   "page": {
@@ -4582,6 +4587,25 @@
    "src": "Member trees only"
   },
   "events": [
+   {
+    "event_id": "E0304",
+    "type": "burial_index",
+    "person_ahn": 43,
+    "person_name": "Harriet Barnaby",
+    "date": "1889-07-24",
+    "date_precision": "day",
+    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana (plat 10, range 2, north half of lot 15, grave 2)",
+    "source_ids": [
+     "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "Moore, Harriet; 9770; born New York; 63; 24 Jul 1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); Typhoid Fever; Needham",
+    "basis": "The Fairview Cemetery burial register, SIGS transcription vol. III (image 355): Harriet Moore, burial number 9770, born New York, aged 63, buried 24 July 1889 in plat 10 range 2, the north half of lot 15, grave 2, lot owner (the editors' addition) Henry O. Moore, typhoid fever, 'Needham' in the physician's field. IDENTITY with the chart's ahn 43: the card carried Harriet (Barnaby) Moore as born 1826 and died 1889 in New Albany (legacy prose) and her daughter Mattie's own 1922 certificate names the mother 'Hen[?]t B[a/o]rn[e/a][?]y', born N.Y. (image 321, E0254); this entry has a Harriet Moore of New York, 63 in July 1889 (born about 1826), buried at New Albany in July 1889. Name, birthplace, year of death and age all agree; the entry names no husband and no maiden name, and the register holds two other Moore widows' lots (Mary A. Moore, Nat Moore) - the match rests on the four agreements. Her first document of her own. A transcription, so PROBABLE. LEAD: the lot owner Henry O. Moore (buried in the same lot 26 Apr 1907, aged 55, per the OCR text of volume 5, not captured) - a son born about 1852? not assumed.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
+    "route_id": "RT0009",
+    "note": "First record of her own; the family lot's owner Henry O. Moore is a route for the Moore line (84-87).",
+    "person_id": "P0043"
+   },
    {
     "event_id": "E0254",
     "type": "attribute",
@@ -4618,9 +4642,13 @@
   "father_id": null,
   "mother_id": null,
   "source_ids": [
+   "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "media/352_Vannatter_Lelia_Knotts_1900_Indiana_death_certificate_Delaware_Co.jpg",
    "prose:card-narrative"
   ],
-  "notes": [],
+  "notes": [
+   "6 SEP 2026 (night shift): THE 1900 SHEET ITSELF IS NOW ON FILE (image 351) - E0165 had rested on prose. CAUTION RAISED, NOT YET DECIDED: Ancestry's index (and this record's earlier prose) call the household's third person 'P. Knotts, MOTHER'; on the sheet the orchestrator reads that line as 'Pear[l?] M', relation a long word resembling 'Daughter', 'W F Dec 1880 20 S'. If the blind readers confirm 'Daughter', the 'paternal grandmother in the house' claim falls and slot 97 loses that lead; the cell is in the reading engine (runs kn1900-rel-line70 / kn1900-name-line70). ALSO: Lelia (Knotts) Vannatter, 27, d. 19 Apr 1900 Delaware Co. IN, father 'Joseph Knotts' (b. Ind), mother 'Susana' (b. Ind), physician of Alexandria - a daughter of a Joseph and Susana Knotts of the Alexandria neighbourhood (image 352); the certificate's mother's-maiden-name line carries the given name only, so Susanna's surname is still unknown. Ancestry's death-certificate index lists further children of a 'Joseph Knotts' and 'Susan(n)a': Cora Fanny, Flora Cona, Pearl W., and a 'Susan' - their certificates (later decades, which do carry the mother's maiden surname) are the next captures for slot 99."
+  ],
   "kin_raw": null,
   "page": {
    "id": "jk48",
@@ -4666,9 +4694,13 @@
   "life_parsed": null,
   "father_id": null,
   "mother_id": null,
-  "source_ids": [],
+  "source_ids": [
+   "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "media/352_Vannatter_Lelia_Knotts_1900_Indiana_death_certificate_Delaware_Co.jpg"
+  ],
   "notes": [
-   "Mother of Grover — 1900 census, Monroe Twp, Madison Co., IN: wife of Joseph, born Indiana. Maiden name UNKNOWN — nothing assumed. Recovery path: the Joseph × Susanna marriage record and the mother line of the 1967 death certificate. Age not yet transcribed — sheet image capture queued."
+   "Mother of Grover — 1900 census, Monroe Twp, Madison Co., IN: wife of Joseph, born Indiana. Maiden name UNKNOWN — nothing assumed. Recovery path: the Joseph × Susanna marriage record and the mother line of the 1967 death certificate. Age not yet transcribed — sheet image capture queued.",
+   "6 SEP 2026 (night shift): daughter Lelia's 1900 death certificate (image 352) writes the mother's maiden name as 'Susana' - given name only, no surname - so this document does NOT supply her maiden name; the later children's certificates (Cora Fanny, Flora Cona, Pearl W. per Ancestry's index under father Joseph Knotts) are the route. The 1900 sheet (image 351) is on file; her line reads 'Susanna - Wife' with Indiana nativity on the orchestrator's look."
   ],
   "kin_raw": null,
   "page": {
@@ -4682,7 +4714,7 @@
   "death": null,
   "marriage": null,
   "burial": null,
-  "sourced": false
+  "sourced": true
  },
  {
   "id": "P0046",
@@ -5355,7 +5387,12 @@
    "media/153_1820_Madison_John_Hunter_leaf78.jpg",
    "media/155_1850_Jessamine_Thomas_Hunter_dw325.jpg",
    "media/156_1850_Jessamine_RichmondP_Hunter_dw324.jpg",
-   "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg"
+   "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg",
+   "media/346_Jessamine_KY_General_Index_Wills_H_p1_frame038_Hunter_Henry.jpg",
+   "media/347_Jessamine_KY_General_Index_Wills_H_p2_frame039_Hunter_John_F.jpg",
+   "media/348_Jessamine_KY_General_Index_Wills_H_p3_frame040_Hunter_Jno_Saml.jpg",
+   "media/349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "media/350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg"
   ],
   "notes": [
    "TENNESSEE 1805, CONTEXT PROVEN, NAME STILL UNREAD: the Brewer–Drake company on that signature line is now firmly anchored — Dickson County, Tennessee, formed 25 Oct 1803 from Montgomery and Robertson, organized 19 Mar 1804, with <b>Sterling Brewer among the first justices and Robert Drake appointed county court clerk pro tempore and Commissioner of Revenue</b> (verbatim from the county's own bicentennial history and the General Assembly directory). But NO free transcription yet shows Peter Rentfroe's name on the instrument — the decision still lives in opening OUR OWN Full-Text hit and reading the page. One same-name fence erected: Robert \"Black Bob\" Renfro, emancipated by Tennessee act of 10 Nov 1801, is a documented DIFFERENT person.",
@@ -5375,7 +5412,8 @@
    "TEAM A, 12 Aug 2026. THE JACOB HUNTER THEORY IS NOW LEANING THE WRONG WAY. The obvious candidate for Thomas’s father has always been JACOB HUNTER, the Jessamine pioneer of 1779 — a Revolutionary soldier who guarded Boone’s Station, rode with George Rogers Clark, and helped bury the dead after Blue Licks, and who has a Kentucky state historical marker to prove it. But his documented children were all born after 1820, and his marriages are recorded in 1821 and 1831. Thomas was born about 1800. The arithmetic does not work. Not disproven — an earlier, unrecorded family is possible — but no longer the leading answer, and it is not being written down as fact. A SECOND NEGATIVE, and a telling one: Bennett Young’s 1898 History of Jessamine County was searched end to end. It names the Hunter pioneers John, Jacob, Samuel and Joseph — and never once a Thomas or a Richmond. This family was in the county and simply was not written about. THE DISCOVERY THAT EXPLAINS TWO CENTURIES OF CONFUSION: Thomas married Polly Rentfroe in Madison County in 1822, and four years later Richmond P. Hunter married RHODA Rentfroe — Polly’s sister. Two Hunter men married two Rentfroe sisters; by 1850 both households sat in the same division of Jessamine County, giving their children the same names — James, Richmond, Mary, William. Every researcher who welded the two Richmonds together was not being careless. The families really were that entangled. Whether Thomas and Richmond P. were themselves brothers is UNVERIFIED. THE TEST, and it is a page nobody has turned: Owen County probate for Jacob’s 1856 estate, and Jessamine tax books from 1799 showing when a Thomas first appears on his own poll.",
    "TEAM D DEEP RECONSTRUCTION, 12 Aug 2026. FIRST, WHO HE WAS AS A MAN: he signed the 1822 marriage bond BY HIS MARK. He could not write. That is not a footnote — it governs which records can exist for him. There will be no letters, no signature, no personally written will. He is findable only in what others wrote down about him: bonds, tax polls, deeds, court orders, and the census. And yet his father-in-law’s family chose HIM to administer Peter Rentfroe’s estate in 1834 — an illiterate son-in-law trusted with the settlement, which says something about the man that no document states outright. THE JACOB HUNTER THEORY IS NOW CLOSE TO DEAD. Two Revolutionary War pension files exist for two of the three pioneer brothers, and pension files typically enumerate wives and children. Jacob’s names his wife Elizabeth and his documented marriages are 1821 and 1831; John’s names his children — Charles, Rebecca, Mary, John Jr., Moses. NEITHER LIST CONTAINS A THOMAS OR A RICHMOND. Two child lists, and this family is in neither. The single remaining opening is a reputed first wife named Sophia, and even she is unreliable: the same compilation lists Sophia as BOTH Jacob’s first wife AND his daughter. That is not evidence, that is a muddle. THE DOOR NOBODY HAS TRIED — SAMUEL. There were three pioneer brothers: John, Jacob and Samuel. John’s children are documented and exclude this line. Jacob’s are documented and exclude this line. <b>Samuel’s child list does not exist anywhere.</b> He received 100 acres on Hickman Creek from Jacob by deed in 1799 (Jessamine Deed Book A, p.33) and then, genealogically, goes quiet. A blank is not proof — but it is the only space on the board where Thomas can still fit inside the pioneer family, and nobody appears to have worked it. THE WORKING HYPOTHESIS remains that Thomas and Richmond P. Hunter were BROTHERS: two Hunter men marrying two Rentfroe sisters four years apart, then living in the same 1850 Jessamine division. Graded LOW-to-MODERATE. Any specific named father: LOW. This is not proven and is not being published as though it were.",
    "3 SEP 2026 — THE 1840 CENSUS (media/276, E0227): household of 10 in Jessamine County — himself 40-49 (BORN 1791-1800), wife 40-49, EIGHT children under 20 (2 boys under 5, boys 5-9 / 10-14 / two 15-19, girls 5-9 and 10-14), 4 in agriculture, 1 over-20 illiterate. NEIGHBOR: Thomas RENFRO at row 23 of the same page (decisive read) — the Rentfroe connection (his wife Polly née Rentfroe, m. 1822 Madison Co.) visible in the census geography itself. Next routes for his parents stand: Jessamine deeds/probate (FS catalog), the Madison-Co. Hunter cohort (John/Harmon-era wills), KY land grants and tax lists.",
-   "4 SEP 2026 — KY LAND OFFICE CCO SERIES NEGATIVE (N038): no Hunter took a county-court land patent in Jessamine or Madison County (all 32 Hunter CCO grants are in other counties; no Thomas at all). His land was private-market — the Jessamine deed indexes are the next land route."
+   "4 SEP 2026 — KY LAND OFFICE CCO SERIES NEGATIVE (N038): no Hunter took a county-court land patent in Jessamine or Madison County (all 32 Hunter CCO grants are in other counties; no Thomas at all). His land was private-market — the Jessamine deed indexes are the next land route.",
+   "6 SEP 2026 (night shift): PARENT SEARCH, the record-class route. Madison Co. KY Order Book E (1819-27) clerk's index, letter H, was opened BEFORE its route line was written (check P) and its four frames were withdrawn unpublished at 04:40 ET; it is re-opened only after a route line, with two strong readers. Jessamine Co. KY General Index to Wills etc., letter H, read entire (images 346-350): the county's Hunter probates 1799-1870s are Henry (Will A 304, 1810 - excluded earlier), John (F 115/116/290, intestate, c. 1838), Jno. (G 98/217, c. 1844), SAMUEL (WILL G 526, appraisement G 529, sale bill G 544, settlements H 108-328, c. 1848), Nath'l (H 380/382, I 237, H 575), Mary E. (guardian H 413), Henry's children (guardian H 422), Athy, Moses (Will I 192/185), Mary (Will I 469), Jos., Henry (Will J 140), Squire, Jacob M., Chas. (Will J 479), G. B., Jno. P, Jas. (Will L 504). No 'Hunter, Thomas' entry. Samuel Hunter's will (G 526) and the John Hunter settlements (F 290, G 217) are the next captures; a will naming 'my son Thomas' is the only record that would fill slot 128."
   ],
   "kin_raw": [
    [
@@ -11087,12 +11125,14 @@
    "ancestry:60901-harry-stephens-ss5",
    "familysearch:ark:/61903/1:1:VZ7V-MCJ",
    "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
-   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+   "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
   ],
   "notes": [
    "4 SEP 2026 — MOTHER OF HARRY STEPHENS (ahn 22) per his OWN SS-5 application (index: mother Felinda Johnson) and the 1880 New Albany household wife-column (Filinda, 47, b. Ohio). 1900 census of Harry gives mother b. Pennsylvania (image) / Indiana (index) — informant variance, recorded not forced. AHN 45 stays EMPTY pending row verification (PROBABLE links do not extend the chart).",
    "4 SEP 2026 (evening) — LINK RAISED TO CONFIRMED, AHN 45 SET: 'Filinda Wife F 47 Keeping House b. Ohio' engine-verified in the 1880 household beside our Harry (8) as son (E0240, controls passed), and Harry's own SS-5 names 'Felinda Johnson'. The 1900 mother-birthplace variance (Indiana/Pennsylvania) stays recorded on E0238 as informant variance.",
-   "5 SEP 2026 (afternoon session): her death - Felinda Stephens, 55, New Albany, 15 Jan 1888 - is in FamilySearch's Indiana Death Index 1882-1920 (City Health Office book CH-15 p. 90; no image online, E0296), and her husband is 'Widowed' with wife 'Phelinda Stephens' on his 1910 certificate (image 338). Find a Grave (compiled) has her as 'Filinda Jones Stephens, 1832-1888, Fairview Cemetery' - JONES against the SS-5's JOHNSON; noted, not forced. The 1880 household line is now her own event (E0295). Her parents (90/91): no record names them yet; routes - the 1888 register entry itself, the Stephens marriage (a West Virginia marriage index entry for a William H Stephens is Ancestry's hint), the 1850/1860 censuses of Ohio for a Johnson household."
+   "5 SEP 2026 (afternoon session): her death - Felinda Stephens, 55, New Albany, 15 Jan 1888 - is in FamilySearch's Indiana Death Index 1882-1920 (City Health Office book CH-15 p. 90; no image online, E0296), and her husband is 'Widowed' with wife 'Phelinda Stephens' on his 1910 certificate (image 338). Find a Grave (compiled) has her as 'Filinda Jones Stephens, 1832-1888, Fairview Cemetery' - JONES against the SS-5's JOHNSON; noted, not forced. The 1880 household line is now her own event (E0295). Her parents (90/91): no record names them yet; routes - the 1888 register entry itself, the Stephens marriage (a West Virginia marriage index entry for a William H Stephens is Ancestry's hint), the 1850/1860 censuses of Ohio for a Johnson household.",
+   "6 SEP 2026 (morning session, lane B): the Fairview Cemetery burial register (SIGS transcription, image 354): 'Stephens, Felindia/Filindea; 9457; born Penn.; 55; 24 May 1888; P7 R6 L6 (William H. Stephens); Consumption; Dr. Cook ** died 16 Jan 1888'. Born PENNSYLVANIA here and on her son Harry's 1900 census image, OHIO on the 1880 census - C059 open; died 16 Jan (editors' note) against 15 Jan (the index) - C060 open; buried 24 May 1888 in her husband's lot."
   ],
   "events": [
    {
@@ -11123,12 +11163,33 @@
     "place": "New Albany, Floyd County, Indiana",
     "source_ids": [
      "familysearch:ark:/61903/1:1:VZ7V-MCJ",
-     "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+     "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+     "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "FamilySearch's Indiana Death Index, 1882-1920 (the WPA index of the New Albany City Health Office register, book CH-15 p. 90): Felinda Stephens, female, white, 55, died 15 Jan 1888, New Albany. Identity: Felinda, 47 in June 1880 (image 296), is 55 in Jan 1888 within the usual year; the given name is rare and the city is hers; her husband is 'Widowed' on his 1910 certificate (image 338). PROBABLE: the register page itself is not imaged online (the source is image-pending) and the index carries no parents or informant. Find a Grave's index (compiled) has 'Filinda Jones Stephens, 1832-1888, Fairview Cemetery, New Albany'.",
+    "basis": "FamilySearch's Indiana Death Index, 1882-1920 (the WPA index of the New Albany City Health Office register, book CH-15 p. 90): Felinda Stephens, female, white, 55, died 15 Jan 1888, New Albany. Identity: Felinda, 47 in June 1880 (image 296), is 55 in Jan 1888 within the usual year; the given name is rare and the city is hers; her husband is 'Widowed' on his 1910 certificate (image 338). PROBABLE: the register page itself is not imaged online (the source is image-pending) and the index carries no parents or informant. Find a Grave's index (compiled) has 'Filinda Jones Stephens, 1832-1888, Fairview Cemetery, New Albany'. SECOND RECORD 6 Sep 2026: the Fairview Cemetery register (SIGS transcription, image 354, E0303) has her aged 55, born Penn., buried 24 May 1888 in her husband's lot, with the editors' note 'died 16 Jan 1888' - a day later than this index (C060); her birthplace is in conflict too (C059). The date here stays the index's 15 Jan 1888.",
     "quote": "Indiana Death Index: Felinda Stephens | Female | 55 yr | W | Death | 15 Jan 1888 | New Albany, Indiana | book CH-15 page 90 | City Health Office, New Albany  ||  1910 certificate: Widowed · NAME OF HUSBAND OR WIFE Phelinda Stephens",
     "read_by": "Index transcription (FamilySearch VZ7V-MCJ), NO MAGNIFICATION POSSIBLE - the register is not imaged online. Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "person_id": "P0181"
+   },
+   {
+    "event_id": "E0303",
+    "type": "burial_index",
+    "person_ahn": 45,
+    "person_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+    "date": "1888-05-24",
+    "date_precision": "day",
+    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana (plat 7, range 6, lot 6)",
+    "source_ids": [
+     "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg",
+     "familysearch:ark:/61903/1:1:VZ7V-MCJ"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "Stephens, Felindia/Filindea; 9457; born Penn.; 55; 24 May 1888; P7 R6 L6 (William H. Stephens); Consumption; Dr. Cook ** died 16 Jan 1888",
+    "basis": "The Fairview Cemetery burial register, SIGS transcription vol. III (image 354): 'Felindia/Filindea' Stephens, burial number 9457, born Penn., aged 55, the date-of-burial field 24 May 1888, in plat 7 range 6 lot 6 (lot owner, added by the editors: William H. Stephens), consumption, Dr. Cook, and the editors' note '** died 16 Jan 1888'. IDENTITY: the lot is her husband's (image 353: his own 1910 burial in P7 R6 L6 G1), the age 55 is the Indiana Death Index's 55 (E0296), the year is 1888, and the given name is the Filinda/Felinda/Phelinda of the 1880 census, the SS-5 and her husband's certificate. WHAT IS NEW AND CONFLICTS: birthplace 'Penn.' against 'Ohio' on the 1880 census (E0295) - C059 (her son Harry's 1900 census gives his mother's birthplace as Pennsylvania on the image, Indiana in the index); 'died 16 Jan 1888' against the index's 15 Jan 1888 (E0296) - C060; the burial date, 24 May 1888, four months after the death - recorded as the register gives it, with no explanation supplied (the volume names vault holdings in other entries and not in hers). A transcription, so PROBABLE; the register book and the city health office's 1888 death register are the images owed.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
+    "route_id": "RT0006",
+    "note": "Her second record; it opens C059 (birthplace) and C060 (day of death) and gives the burial date.",
     "person_id": "P0181"
    }
   ],
@@ -11140,7 +11201,8 @@
    "confidence": "PROBABLE",
    "sources": [
     "familysearch:ark:/61903/1:1:VZ7V-MCJ",
-    "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+    "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+    "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
    ],
    "event_id": "E0296"
   },
@@ -11241,14 +11303,18 @@
   "source_ids": [
    "ancestry:60901-harry-stephens-ss5",
    "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
-   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+   "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg",
+   "media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg",
+   "media/359_Ohio_Falls_Cities_1882_vII_p159_New_Albany_council_Stephens.jpg"
   ],
   "notes": [
    "4 SEP 2026 — FATHER OF HARRY STEPHENS (ahn 22), named by Harry's OWN SS-5 application (index: father William G Stephens) and head of the 1880 New Albany household where Harry (8) is son (dw.91, Lower Seventh St; index-read, image held as media/296 pending row verification). Born ~1830 ENGLAND per that census; wife Filinda (P0181). Children: U. S. Grant, C. P. Morton, Bessie, Harry. AHN 44 stays EMPTY until the census rows verify or an SS-5 image is obtained (PROBABLE links do not extend the chart).",
    "SS-5 index spells the father 'William G Stephens'; the 1880 census head reads 'Wm. H. Stephen' — variant initial recorded, not forced.",
    "4 SEP 2026 (evening) — LINK RAISED TO CONFIRMED, AHN 44 SET: the 1880 census rows engine-verified by the full-width horizontal band re-read (E0240, controls passed on both the sonnet band and the opus decisive): head 'W. H. Sr M 50 Supt Roll Mill b. England', with our Harry (8) as son; Harry's own SS-5 names 'William G Stephens'. Two records, one his own application — the strongest parent proof available short of a birth register.",
    "5 SEP 2026 (afternoon session): HIS OWN DEATH CERTIFICATE captured at full resolution (image 338): William H. Stephens, born January 11 1829 England, died in Oct 1910 (the day digit unreadable; 4 per the city's death index, 5 per Ancestry's indexer - C056) at 17[2/4]2 Shelby St., New Albany, widowed, wife Phelinda Stephens, iron worker; NAME OF FATHER Thomas Stephens, born England; MAIDEN NAME OF MOTHER Elizabeth James, born England; informant Grant Stephens (his son U. S. Grant of the 1880 household). Slots 88 and 89 filled (E0290). The day of death is in conflict with FamilySearch's death index (4 Oct) - C056. The 1880 household line is now his own event as well (E0294).",
-   "5 SEP 2026, VERIFIER PASS (fresh reader, blind): confirmed 11 Jan 1829, 81 y 8 m 23 d, Widowed, Phelinda Stephens, England x3, Thomas Stephens WITHOUT a middle initial, Grant Stephens, Oct 4 attendance, Fairview, Oct 7 1910; corrected the cause to [C/K]atarrhal Pneumonia, 'last saw alive' to Oct 2, and found the day of death, the registered number, the hour, the mother's surname and the occupation's second word illegible. The blind engine reads (job_060) dissented on the birth year (1819 - ruled out by the certificate's own age line and the 1880 census) and read the wife as 'Melinda S...' (partial)."
+   "5 SEP 2026, VERIFIER PASS (fresh reader, blind): confirmed 11 Jan 1829, 81 y 8 m 23 d, Widowed, Phelinda Stephens, England x3, Thomas Stephens WITHOUT a middle initial, Grant Stephens, Oct 4 attendance, Fairview, Oct 7 1910; corrected the cause to [C/K]atarrhal Pneumonia, 'last saw alive' to Oct 2, and found the day of death, the registered number, the hour, the mother's surname and the occupation's second word illegible. The blind engine reads (job_060) dissented on the birth year (1819 - ruled out by the certificate's own age line and the 1880 census) and read the wife as 'Melinda S...' (partial).",
+   "6 SEP 2026 (morning session, lane B): TWO FREE RECORDS. (1) The Fairview Cemetery burial register (SIGS transcription, image 353): bur 7 Oct 1910, 81 yrs, P7 R6 L6 G1, Catarrhal pneumonia, Dr. Wm. Moore, Lottich Bros. - it named the physician and the undertaker the certificate's hand had defeated (re-read: 'Wm. Moore M.D.', '[L]ottich Bros'; the earlier '[?]ilgore' and '[S]ellick' withdrawn); his son Ulysses Grant Stephens (1864-1917) lies in the same lot. (2) History of the Ohio Falls Cities (1882), p. 557 (image 358): born 'in Ireland January 11, 1829', came to New Albany 2 Jan 1865, general superintendent of the New Albany Rail-mill, city council (Sixth Ward, 1878-81, p. 159, image 359). IRELAND against ENGLAND (1880 census; his certificate, parents England) is C061, open: the origin route (176-179) now has two countries to search."
   ],
   "events": [
    {
@@ -11308,6 +11374,26 @@
     "person_id": "P0185"
    },
    {
+    "event_id": "E0305",
+    "type": "published_account",
+    "person_ahn": 44,
+    "person_name": "William H. Stephens",
+    "date": "1882",
+    "date_precision": "year",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+     "media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg",
+     "media/359_Ohio_Falls_Cities_1882_vII_p159_New_Albany_council_Stephens.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "William H. Stephens was born in Ireland January 11, 1829, and located in New Albany, Floyd county, Indiana, January 2, 1865. He is an enterprising citizen and a member of the city council, and looks well to the interests of his ward and city. He is general superintendent of the New Albany Rail-mill. He was raised to the iron business and has been employed in some of the largest rolling-mills in this country.  ||  SIXTH WARD. ... William H. Stephens, Sr 1878-81",
+    "basis": "History of the Ohio Falls Cities and Their Counties, vol. II (L. A. Williams & Co., 1882), p. 557 (image 358) and p. 159 (image 359). IDENTITY: the birth date is exactly his certificate's (11 Jan 1829, E0289); the trade is the 1880 census's 'Supt Roll Mill' (E0294) and the certificate's 'Iron [...]' (E0292); the council seat 1878-81 is listed under the Sixth Ward with the suffix 'Sr', as the 1880 census wrote him ('W. H. Sr'). One man. WHAT IT SAYS THAT THE RECORD DID NOT HAVE: he 'located in New Albany ... January 2, 1865' (no record on the card places him before 1880); he sat on the city council 1878-81. WHAT IT CONTRADICTS: born in IRELAND, where the 1880 census (E0294) and his own 1910 certificate (E0289, with both parents 'England') say England - C061, OPEN. A published subscription history written in his lifetime, informant unnamed: under rule NN-1 a narrative proves nothing; PROBABLE as an account, a lead for the origin route (slot 176/177) and a conflict on the record.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q). Printed book page; two page images. Image 358 replaced after the PKG001 verifier finding (page 556 -> 557); re-verified.",
+    "route_id": "RT0008",
+    "note": "The first account of his origin; it splits England/Ireland (C061) and dates his arrival in New Albany to 2 Jan 1865. IMAGE CORRECTED 6 Sep 2026: the verifier (PKG001) found page 556 registered as image 358; replaced by page 557, the page the quote comes from; re-verified on the image and sent back to a fresh verifier.",
+    "person_id": "P0185"
+   },
+   {
     "event_id": "E0288",
     "type": "death",
     "person_ahn": 44,
@@ -11319,7 +11405,7 @@
      "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "His own certificate: William H. Stephens died at 17[2/4]2 Shelby St., New Albany, in October 1910; the physician attended him from Sept 20 to Oct 4 1910, last saw him alive on Oct 2, and certifies death 'on the date stated above'. THE DAY: the DATE OF DEATH day digit is a single faded stroke that neither the orchestrator's re-read nor the blind verifier can resolve (it matches neither this clerk's 4 nor his 2 cleanly, and the certificate holds no 5 to compare); Ancestry's indexer read 5, FamilySearch's Indiana Death Index, 1882-1920 (the WPA's index of the city health office's register) has 4 Oct 1910, and the certificate's own age at death (81 y 8 m 23 d from 11 Jan 1829) is exact for 4 Oct. Carried to the MONTH; conflict C056 holds the day. IDENTITY of the deceased as the chart's ahn 44: the 1880 census of New Albany (image 296) has 'W. H. Sr', 50, born England, superintendent of a rolling mill, with wife Filinda, 47, and son Harry, 8 (our Harry, ahn 22, whose own SS-5 names his father William G Stephens and mother Felinda Johnson); this certificate has William H. Stephens, born England 11 Jan 1829 (aged 50 in 1880 fits), widowed, wife Phelinda Stephens, an iron worker, at 17[2/4]2 Shelby St., New Albany, informant Grant Stephens of New Albany - U. S. Grant, the son aged 16 in the 1880 household. One man: same name, same birthplace, same wife's name, same trade, same city, and his son as informant.",
+    "basis": "His own certificate: William H. Stephens died at 17[2/4]2 Shelby St., New Albany, in October 1910; the physician attended him from Sept 20 to Oct 4 1910, last saw him alive on Oct 2, and certifies death 'on the date stated above'. THE DAY: the DATE OF DEATH day digit is a single faded stroke that neither the orchestrator's re-read nor the blind verifier can resolve (it matches neither this clerk's 4 nor his 2 cleanly, and the certificate holds no 5 to compare); Ancestry's indexer read 5, FamilySearch's Indiana Death Index, 1882-1920 (the WPA's index of the city health office's register) has 4 Oct 1910, and the certificate's own age at death (81 y 8 m 23 d from 11 Jan 1829) is exact for 4 Oct. Carried to the MONTH; conflict C056 holds the day. IDENTITY of the deceased as the chart's ahn 44: the 1880 census of New Albany (image 296) has 'W. H. Sr', 50, born England, superintendent of a rolling mill, with wife Filinda, 47, and son Harry, 8 (our Harry, ahn 22, whose own SS-5 names his father William G Stephens and mother Felinda Johnson); this certificate has William H. Stephens, born England 11 Jan 1829 (aged 50 in 1880 fits), widowed, wife Phelinda Stephens, an iron worker, at 17[2/4]2 Shelby St., New Albany, informant Grant Stephens of New Albany - U. S. Grant, the son aged 16 in the 1880 household. One man: same name, same birthplace, same wife's name, same trade, same city, and his son as informant. The physician's signature, first read 'Wm. [?]ilgore M.D.', is 'Wm. Moore M.D.' - re-read 6 Sep 2026 with the cemetery register's 'Dr. Wm. Moore' as the key (image 353).",
     "quote": "FULL NAME William H. Stephens · County of Floyd · Township of New Albany · City of New Albany, No. 17[2/4]2 Shelby St. · DATE OF DEATH Oct [?] 1910 · attended deceased from Sept 20 1910 to Oct 4 1910 · last saw h[im] alive on Oct 2 1910 · death occurred, on the date stated above, at [??] [A]M · [C/K]atarrhal Pneumonia complicating Bronchial Asthma · Chronic Cystitis",
     "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
     "note": "FIRST DOCUMENT OF HIS OWN ON THIS CARD (it carried only the 1880 household and his son's SS-5). C056 tracks the day (4 or 5 Oct). Quote corrected after the verifier pass (cause of death Katarrhal, not Lobar; last seen Oct 2, not 3; the hour and the day digit illegible; street number 17[2/4]2); re-verified on the image.",
@@ -11397,14 +11483,35 @@
     "date_precision": "day",
     "place": "Fairview Cemetery, New Albany, Floyd County, Indiana",
     "source_ids": [
-     "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+     "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+     "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg"
     ],
     "confidence": "CONFIRMED",
     "single_source_reason": "His own certificate's burial block, completed by the undertaker.",
-    "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'Fairview', DATE OF BURIAL 'Oct 7 [19]10', undertaker '[S]ellick Bros[?]', license '118[?]' (the last numeral illegible - verifier), New Albany, embalmed Yes. Fairview Cemetery, New Albany, is where FamilySearch's Find a Grave index places him ('William H Stephens, burial 1910, New Albany') and his wife ('Filinda Jones Stephens, 1832-1888'); his son Harry was buried there in 1957 (E0237).",
-    "quote": "PLACE OF BURIAL OR REMOVAL Fairview · DATE OF BURIAL Oct 7 [19]10 · UNDERTAKER [S]ellick Bros[?] · No. OF LICENSE 118[?] · ADDRESS New Albany · WAS THE BODY EMBALMED? Yes",
+    "basis": "Certificate: PLACE OF BURIAL OR REMOVAL 'Fairview', DATE OF BURIAL 'Oct 7 [19]10', undertaker '[S]ellick Bros[?]', license '118[?]' (the last numeral illegible - verifier), New Albany, embalmed Yes. Fairview Cemetery, New Albany, is where FamilySearch's Find a Grave index places him ('William H Stephens, burial 1910, New Albany') and his wife ('Filinda Jones Stephens, 1832-1888'); his son Harry was buried there in 1957 (E0237). CORROBORATED 6 Sep 2026 by the cemetery register's own entry (image 353, E0302): 'bur 7 Oct 1910 ... Lottich Bros.' - the register named the undertaker and the physician the certificate's hand had defeated; the certificate's undertaker line re-read as '[L]ottich Bros' and the signature as 'Wm. Moore M.D.' (keyed readings; the first readings '[S]ellick', '[?]ilgore' withdrawn).",
+    "quote": "PLACE OF BURIAL OR REMOVAL Fairview · DATE OF BURIAL Oct 7 [19]10 · UNDERTAKER [L]ottich Bros · No. OF LICENSE 118[?] · ADDRESS New Albany · WAS THE BODY EMBALMED? Yes",
     "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
-    "note": "Quote corrected after the verifier pass (the last numeral of the undertaker's licence is illegible, first read as 4; the burial date is secure); re-verified on the image.",
+    "note": "Quote corrected after the verifier pass (the last numeral of the undertaker's licence is illegible, first read as 4; the burial date is secure); re-verified on the image. Undertaker re-read as [L]ottich Bros with the cemetery register as the key (6 Sep 2026); re-verified on the image.",
+    "person_id": "P0185"
+   },
+   {
+    "event_id": "E0302",
+    "type": "burial_index",
+    "person_ahn": 44,
+    "person_name": "William H. Stephens",
+    "date": "1910-10-07",
+    "date_precision": "day",
+    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana (plat 7, range 6, lot 6, grave 1)",
+    "source_ids": [
+     "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg",
+     "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "STEPHENS, Wm. H.; 14917; 81 yrs; bur 7 Oct 1910; p 7 r 6 lot 6 grave 1; William H. Stephens trans. to Wm. H. Stephens, Jr. N 12' 20 Jun 1907; Catarrhal pneumonia; Dr. Wm. Moore; Lottich Bros.",
+    "basis": "The Fairview Cemetery burial register, in the Southern Indiana Genealogical Society's typed transcription (image 353): William H. Stephens, burial number 14917, aged 81, buried 7 October 1910 in plat 7 range 6 lot 6 grave 1, cause 'Catarrhal pneumonia', physician Dr. Wm. Moore, undertaker Lottich Bros.; the lot 'William H. Stephens trans. to Wm. H. Stephens, Jr. N 12' 20 Jun 1907'. IT AGREES WITH HIS CERTIFICATE (image 338; E0293, E0288) on the date of burial (Oct 7 1910), the age (81), the cemetery (Fairview) and the cause ([C/K]atarrhal Pneumonia), and it supplied the two names the certificate's hand had defeated: re-read with 'Moore' and 'Lottich' as the key, the signature is 'Wm. Moore M.D.' (first read '[?]ilgore') and the undertaker '[L]ottich Bros' (first read '[S]ellick'). A transcription, so PROBABLE: the register itself is at the cemetery office. IDENTITY: the same lot holds 'Stephens, Felindia/Filindea' (1888, image 354, lot owner William H. Stephens) and 'Ulysisis Grant' Stephens (1917, same page) - the wife and the son-informant of the certificate.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
+    "route_id": "RT0007",
+    "note": "Second record of his burial; the family lot P7 R6 L6 ties the three Stephens entries of the register together.",
     "person_id": "P0185"
    }
   ],
@@ -11435,7 +11542,8 @@
    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana",
    "confidence": "CONFIRMED",
    "sources": [
-    "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+    "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+    "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg"
    ],
    "event_id": "E0293"
   },

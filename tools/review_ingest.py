@@ -56,7 +56,7 @@ def main():
              "package": a.pack, "transcript": os.path.relpath(tpath, ROOT).replace(os.sep, "/"),
              "decoy_id": decoy, "decoy_caught": decoy_caught, "decoy_alteration": (key.get("decoy") or {}).get("alteration"),
              "covered": covered if decoy_caught else [], "flagged": flagged if decoy_caught else key["items"],
-             "verdicts": verdicts, "date": dt.date.today().isoformat()}
+             "verdicts": verdicts, "date": dt.datetime.now().isoformat(timespec="seconds")}
     if a.reviewer not in allowed:
         entry["note"] = f"reviewer {a.reviewer} is not in policy {sorted(allowed)}: recorded, covers nothing"
     reviews.append(entry)

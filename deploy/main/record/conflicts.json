@@ -442,7 +442,7 @@
   "subject_ahn": 16,
   "subject_name": "Levi L. Hunter — the 'possible tenth child' question",
   "question": "How many children did Levi and Martha have, and was Thurman one of them?",
-  "resolution": "The 1900 census states Martha bore NINE children, seven then living, as of June 1900. Eldo was born September 1901, after that enumeration. So the couple had at least TEN children. Thurman is not a 'possible' child: he is named as a surviving son in both Levi's 1948 obituary and Eldo's 1940 obituary, and a son born August 1889 in Kentucky stands in the 1900 household, matching a Thurman aged about 21 and Kentucky-born in the 1910 household.",
+  "resolution": "The 1900 census states Martha bore NINE children, seven then living, as of June 1900. Eldo was born September 1901, after that enumeration. So the couple had at least TEN children. Thurman is not a 'possible' child: he is named as a surviving son in both Levi's 1948 obituary and Eldo's 1940 obituary, and a son born August 1889 in Kentucky stands in the 1900 household, matching a Thurman aged about 21 and Kentucky-born in the 1910 household. || 6 SEP 2026 audit: the 1900 'children born' figure is NOT legible in the held capture (8 or 9 - E0031). The count of at least ten rests on the 1910 census (10 borne, 9 living) and the ten named children, not on a 1900 'nine'.",
   "evidence": [
    "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
    "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
@@ -517,7 +517,8 @@
   "note": "THIS IS NOT A CLAIM AND MUST NOT BE PROMOTED TO ONE. Same name is not same person — the record's own first rule. What is recorded here is only that (a) Martha's 1917 death certificate names her mother as Mary 'Polly' Murphy of Kentucky, and (b) a Polly Murphy of a plausible age lived in the dwelling immediately adjoining the Hunters in Jessamine County in 1850. Adjacency raises a question; it proves nothing. Murphy is a common surname and Jessamine County will hold several. || 3 SEP 2026 UPDATE — A NEW DISCRIMINATOR: the 1855 marriage index (ark 1:1:Q284-LY8Z) gives Mary Murphy's age as 22 at 28 June 1855 -> born ~1833. If the 1850 Polly-13 of the adjacent Murphy household were the bride, she would have been ~17-18 — possible but not what the clerk recorded. The marriage age supports a birth ~1831-1833 (beside the chart's 1831), NOT the census Polly's ~1837 and NOT the monument's 1839. The C030 adjacency lead is weakened, not killed: the certificate image (image_pending debt) will state her age again and may name a bondsman.",
   "resolves_if": "The marriage record of William W. Walker to a Mary/Polly Murphy is located, or Martha appears in the 1870/1880 census in her parents' household with her mother's age and birthplace stated.",
   "opened": "2026-08-30",
-  "update_1sep": "THE STONE'S DATE WAS MISREAD. It was entered as 1839; at 8x it reads 1829. The gap to this chart's 1831 is therefore TWO YEARS, not eight, which makes the stone far more likely to be hers. STILL NOT ADOPTED — two years is a real disagreement and the cemetery remains unrecorded, so the stone cannot be revisited."
+  "update_1sep": "THE STONE'S DATE WAS MISREAD. It was entered as 1839; at 8x it reads 1829. The gap to this chart's 1831 is therefore TWO YEARS, not eight, which makes the stone far more likely to be hers. STILL NOT ADOPTED — two years is a real disagreement and the cemetery remains unrecorded, so the stone cannot be revisited.",
+  "subject_ahn": 35
  },
  {
   "conflict_id": "C031",
@@ -997,8 +998,8 @@
   "status": "OPEN",
   "severity": "low",
   "subject_name": "Martha Ellen Walker Hunter (ahn 17) — day of death",
-  "question": "Did she die on Tuesday 16 Oct 1917 (the certificate) or Thursday 18 Oct 1917 (the obituary's 'Thursday morning')?",
-  "observation": "Her Indiana death certificate (Registered No. 81) carries October 16 (E0018). Her obituary, published Friday 19 Oct 1917, says she was found dead 'Thursday morning about 4 o'clock' — Thursday was 18 Oct. Both dates are in the same week; the certificate is the registrar's record, the obit the family's.",
+  "question": "Did she die on 16 October 1917 (the certificate's day box, read '[1]6') or on 18 October 1917 (the certificate's own age arithmetic, the obituary's 'Thursday morning', and the cemetery list)?",
+  "observation": "Her Indiana death certificate (Reg. No. 81, image 157) carries two statements that do not agree at the resolution held. The DAY box of DATE OF DEATH: read blind on 6 Sep 2026 by two strong readers with controls - cowork-fable reads a single figure '6' with a faint unreadable mark to its left; cowork-opus, controls passed, calls it unresolvable (a thin single figure; 6, 1 or 4 possible). The AGE line reads 57 years 2 months 2 DAYS (cowork-fable, controls passed; E0017), which from her birth on 16 Aug 1860 computes to 18 Oct 1917. Her obituary (image 269), printed Friday 19 Oct, says she was found dead 'Thursday morning about 4 o'clock' - Thursday was 18 Oct. The record's notes also cite the Salem reading list and the Kokomo Tribune obituary index as 18 Oct (neither re-examined). An earlier version of this conflict stated the certificate 'carries October 16' as if it were a clean read.",
   "evidence": [
    "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
    "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
@@ -1006,17 +1007,19 @@
   "positions": [
    {
     "claim": "16 Oct 1917 (Tuesday)",
-    "support": "Indiana death certificate Registered No. 81 (media/157)",
+    "support": "the DAY box of the certificate if its single figure is '6' preceded by a faint '1' (engine m157-death-day: fable '6' + faint mark; opus unresolvable)",
     "type": "record"
    },
    {
     "claim": "18 Oct 1917 (Thursday)",
-    "support": "obituary 'found dead in bed Thursday morning about 4 o'clock', Noblesville Ledger 19 Oct 1917 (media/269)",
+    "support": "the certificate's own age, 57y 2m 2d from 16 Aug 1860 (engine m157-age-days, fable, controls passed); the obituary's 'Thursday morning'; the Salem reading list and Tribune obit index per the record's notes",
     "type": "record"
    }
   ],
-  "note": "Not resolved — both dates stand. The chart publishes the certificate date (registrar's record); the obit's Thursday may reflect when she was FOUND rather than the registered date of death.",
-  "resolves_if": "The Tipton County registrar book page (the certificate register itself) or a funeral-home/cemetery record naming the date of burial would decide; until such a document is imaged, the certificate date (16 Oct) publishes and the obit Thursday (18 Oct) stands beside it."
+  "note": "Not resolved - the chart publishes the MONTH (E0018, 1917-10) and neither day. The registrar's date and the family's date may both be true of different things (registration vs finding), or the day box is a '1' with a flourish and the age is exact; nothing held decides it.",
+  "resolves_if": "A native-resolution capture of the certificate (Ancestry tiles) read blind by two strong readers, or the Tipton County registrar's book, or a funeral-home record naming the day.",
+  "updated": "2026-09-06",
+  "subject_ahn": 17
  },
  {
   "conflict_id": "C049",
@@ -1232,5 +1235,141 @@
   "note": "The certificate's age at death (81 y 8 m 23 d from 11 Jan 1829) is exact for 4 Oct and one day short for 5 Oct, which favours the 4th, as does the WPA index of the city register. The certificate itself does not decide. Carried to the MONTH (E0288).",
   "resolves_if": "A blind read of the day digit at higher magnification; the Fairview Cemetery interment record; the New Albany newspaper obituary (Newspapers.com index: 'William H. Stephens Sr.').",
   "opened": "2026-09-05"
+ },
+ {
+  "conflict_id": "C057",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 16,
+  "subject_name": "Clery Willard Hunter, eldest son of Levi and Martha - birth year",
+  "question": "Was Clery Willard Hunter born in November 1881 or on 7 November 1882?",
+  "positions": [
+   {
+    "claim": "Nov 1881",
+    "support": "1900 census (image 159): 'Clery W. Son W M Nov 188[1?] 18' - age 18 in June 1900 requires 1881",
+    "type": "record"
+   },
+   {
+    "claim": "7 Nov 1882",
+    "support": "his own 1942 draft registration card (image 163): 'Nov. 7 1882, Jesman. Co. Ketucky', in his own hand",
+    "type": "record"
+   }
+  ],
+  "evidence": [
+   "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+   "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+  ],
+  "note": "Opened by the 6 Sep 2026 audit. Both are his family's statements twenty years apart; neither is a birth record. Bears on the marriage date (C058): a Nov 1881 birth is eleven months after a Dec 1880 wedding.",
+  "resolves_if": "A Kentucky birth or baptism record, or his 1952 death certificate's stated birth date (already cited on the record for his identity) read against both.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C058",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 16,
+  "subject_name": "Levi L. Hunter x Martha Ellen Walker - year of marriage",
+  "question": "Were they married on 1 December 1880 (the transcribed Jessamine County register) or in 1881 (both censuses' duration statements and her obituary)?",
+  "positions": [
+   {
+    "claim": "1 Dec 1880",
+    "support": "KYGenWeb transcription of the Jessamine County marriage register, cited in record/log.md (16 Aug 2026): 'Walker, Martha Ellen - daughter of William Walker', m. L. L. Hunter 1 Dec 1880 - a derivative source, no image held",
+    "type": "index"
+   },
+   {
+    "claim": "1881",
+    "support": "1900 census 'M 19' and 1910 census 'M1 29' (E0032); her obituary: 'united in marriage to L. L. Hunter in 1881'",
+    "type": "record"
+   }
+  ],
+  "evidence": [
+   "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+   "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
+   "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
+  ],
+  "note": "Opened by the 6 Sep 2026 audit. A December 1880 wedding and '1881' are one month apart and both may be honest; the register image decides.",
+  "resolves_if": "The Jessamine County marriage register / bond, Hunter x Walker, Dec 1880 - FamilySearch 'Kentucky, County Marriages, 1797-1954' (the same series as the standing dig's Hunter x Rentfroe bond) - captured and read.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C059",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 45,
+  "subject_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+  "question": "Was Felinda (Johnson) Stephens born in Ohio or in Pennsylvania?",
+  "positions": [
+   {
+    "claim": "Ohio",
+    "support": "The 1880 census of New Albany (image 296, E0295): 'Filinda Wife F 47 Keeping House', birthplace Ohio (the household's own statement, informant unknown).",
+    "type": "census"
+   },
+   {
+    "claim": "Pennsylvania",
+    "support": "The Fairview Cemetery burial register, SIGS transcription (image 354, E0303): 'born Penn.'; and her son Harry Stephens's 1900 census entry gives his mother's birthplace as Pennsylvania on the image (Indiana in Ancestry's index) - noted on his card, the page not registered for this question.",
+    "type": "cemetery register (transcription) and a later census"
+   }
+  ],
+  "evidence": [
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+   "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
+  ],
+  "note": "Two statements each way, none from her own mouth; the register is a transcription. Not weighed.",
+  "resolves_if": "Her own 1888 death entry in the New Albany city health office register (Floyd Co.; FamilySearch index only, image at the health department / Indiana Archives), her marriage record (c. 1855-60, place unknown), or an 1860/1870 census entry of the household naming her birthplace.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C060",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 45,
+  "subject_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+  "question": "Did Felinda Stephens die on 15 or on 16 January 1888?",
+  "positions": [
+   {
+    "claim": "15 Jan 1888",
+    "support": "FamilySearch's Indiana Death Index 1882-1920 (familysearch:ark:/61903/1:1:VZ7V-MCJ, E0296): Felinda Stephens, 55, died 15 Jan 1888, New Albany (City Health Office book CH-15 p. 90).",
+    "type": "index of the city register"
+   },
+   {
+    "claim": "16 Jan 1888",
+    "support": "The Fairview Cemetery burial register, SIGS transcription (image 354, E0303): the editors' note '** died 16 Jan 1888' (information 'gleaned from local church records, newspapers, editor's personal files, etc.', source not named).",
+    "type": "editors' note in a transcription"
+   }
+  ],
+  "evidence": [
+   "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
+  ],
+  "note": "A one-day difference between an index and an editors' note; neither is the register page. Not weighed.",
+  "resolves_if": "The city health office's 1888 register page (book CH-15 p. 90) or a New Albany newspaper death notice of January 1888.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C061",
+  "status": "OPEN",
+  "severity": "medium",
+  "subject_ahn": 44,
+  "subject_name": "William H. Stephens",
+  "question": "Was William H. Stephens born in England or in Ireland?",
+  "positions": [
+   {
+    "claim": "England",
+    "support": "The 1880 census of New Albany (image 296, E0294): 'W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng' - himself and both parents born England; his own 1910 death certificate (image 338, E0289, E0290): BIRTHPLACE OF DECEASED England, BIRTHPLACE OF FATHER England, BIRTHPLACE OF MOTHER England (informant his son Grant).",
+    "type": "census and death certificate"
+   },
+   {
+    "claim": "Ireland",
+    "support": "History of the Ohio Falls Cities and Their Counties, vol. II (1882), p. 557 (image 358, E0305): 'William H. Stephens was born in Ireland January 11, 1829' - a subscription county history written in his lifetime, informant unnamed; its birth date is exactly the certificate's.",
+    "type": "published account"
+   }
+  ],
+  "evidence": [
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+   "media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg"
+  ],
+  "note": "Two records say England (one of them his family's statement at his death), one published sketch says Ireland with the right day and year. An English family could have been living in Ireland in 1829, or the compiler erred; nothing on the record decides it. Not weighed.",
+  "resolves_if": "His baptism (England or Ireland, 1829), a naturalization record or passenger list naming his birthplace, his marriage record (c. 1855-60), or a New Albany obituary of October 1910 (the Fairview register's editors note none for him).",
+  "opened": "2026-09-06"
  }
 ]

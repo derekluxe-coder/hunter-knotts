@@ -602,6 +602,107 @@ if os.path.exists(_resume):
                 err("T", f"RESUME.md still queues {_cid} as work, but conflicts.json has it "
                          f"'{_st}' — the queue is stale and the record wins")
 
+# --------------------------------------------------- V. VEINS ARE COVERAGE OBJECTS
+# 5 Sep 2026. A "vein" (record/veins.json) is a resource rich enough to exhaust on
+# purpose - a parish register series, a family book, a county's marriage books. Its
+# sweep is subject to the same law as a negative search: every unit carries a status
+# read / not_read / not_applicable; a unit marked read names an evidence file that
+# exists; a hedge word in the description fails. Prose like "most of the volume" is
+# refused here for the same reason it is refused in negatives.
+_vp = os.path.join(REC, "veins.json")
+if os.path.exists(_vp):
+    try:
+        _veins = (json.load(open(_vp, encoding="utf-8")) or {}).get("veins") or []
+    except Exception as _e:
+        _veins = []
+        err("V", f"record/veins.json unreadable: {_e!r}")
+    for _v in _veins:
+        _vid = _v.get("vein_id", "?")
+        _blob = " ".join(str(_v.get(k) or "") for k in ("name", "description", "result", "targets"))
+        _m = HEDGE.search(_blob)
+        if _m:
+            err("V", f"vein {_vid}: uses the hedge word '{_m.group(0)}' - state the units read and the units not read")
+        _units = _v.get("units")
+        if not isinstance(_units, dict) or not _units:
+            err("V", f"vein {_vid}: has no units - a vein is a list of units with a status each, not a description")
+            continue
+        for _u, _rec in _units.items():
+            if not isinstance(_rec, dict) or _rec.get("status") not in ("read", "not_read", "not_applicable"):
+                err("V", f"vein {_vid}: unit {_u} has no legal status (read / not_read / not_applicable)")
+                continue
+            if _rec.get("status") == "read":
+                _ev = _rec.get("evidence_file")
+                if not _ev:
+                    err("V", f"vein {_vid}: unit {_u} is marked READ but names no evidence_file")
+                elif not any(os.path.exists(os.path.join(_p, _ev)) for _p in SEARCH_DIRS) and str(_u) not in OPENED:
+                    err("V", f"vein {_vid}: unit {_u} is marked READ citing {_ev}, which is not on disk and has no read_log line")
+
+# ------------------------------------------- N / O / P / Q. PROSE MADE INTO CHECKS
+# 5 Sep 2026. Derek: "wherever there's prose, hard code it." Four rules that lived
+# only in NEXT_SESSION.md / RESUME.md became data with checks (rules/checks/, each
+# proven on a planted violation by rules_gate.py). record/policy.json holds every
+# number; the checks apply to work registered AFTER the cutoffs there, so the
+# record written before the checks existed is grandfathered and listed as debt.
+#   N. IDENTITY   a CONFIRMED event citing a document for a person needs an identity
+#                 block (record/identities.json): >= 3 facts, >= 1 not a name, each
+#                 traceable to a cited source. "Same name is not same person" as code.
+#   O. REVIEW     link types and escalation conditions need a second-opinion review;
+#                 every new quoted event needs a verifier review; a review that missed
+#                 its planted decoy is VOID (record/reviews.json).
+#   P. ROUTE LOG  every new document carries route_id + captured, and the route in
+#                 record/routes_log.jsonl was written BEFORE the capture (rule 10b).
+#   Q. READERS    a new handwritten reading names engine targets with passing runs by
+#                 every required reader (policy: cowork-opus + cowork-fable).
+#   L. CUTOFF LOCK the cutoffs above are set once (tools/set_gate_cutoffs.py, at integration)
+#                 and never move while the gates are in use: any identity block, review or
+#                 route dated before cutoffs.set_on means the cutoff was moved to skip a gate.
+#   R. NEGATIVES  a "not there" is computed from controlled STRONG reads that provably cover
+#                 every unit (engine runs with geometry); Sonnet/OCR passes only ever "scan";
+#                 the result must begin with the computed verdict; categorical phrases are
+#                 refused unless STRONG; every negative lists what would reopen it. Derek,
+#                 5 Sep 2026: a cheap model's wrong "nothing here" must never close a lead.
+sys.path.insert(0, os.path.join(ROOT, "rules", "checks"))
+try:
+    import check_identity as _ci, check_review as _cr, check_route_log as _cl, check_reader_policy as _cq, check_cutoff_lock as _ck, check_negatives as _cn
+    _pol_path = os.path.join(REC, "policy.json")
+    if not os.path.exists(_pol_path):
+        err("N", "record/policy.json is missing - the judgement gates have no numbers to apply")
+    else:
+        _pol = json.load(open(_pol_path, encoding="utf-8"))
+        _ids = json.load(open(os.path.join(REC, "identities.json"), encoding="utf-8")) if os.path.exists(os.path.join(REC, "identities.json")) else []
+        _rvs = json.load(open(os.path.join(REC, "reviews.json"), encoding="utf-8")) if os.path.exists(os.path.join(REC, "reviews.json")) else []
+        _rds = json.load(open(os.path.join(REC, "readings.json"), encoding="utf-8")) if os.path.exists(os.path.join(REC, "readings.json")) else []
+        _src_list = list(sources.values())
+        for _x in _ck.evaluate(_pol, _ids, _rvs, _ck._routes(os.path.join(ROOT, (_pol.get("routes") or {}).get("log", "record/routes_log.jsonl")))):
+            err("L", _x)
+        _errs, _thin, _cov = _ci.evaluate(events, _ids, _src_list, _pol)
+        for _x in _errs:
+            err("N", _x)
+        _errs, _notes, _covby, _flag = _cr.evaluate(events, _rvs, _rds, conflicts, _ids, _src_list, _pol, ROOT)
+        for _x in _notes:
+            warn("O", _x)
+        for _x in _errs:
+            err("O", _x)
+        _routes = _cl.load_routes(os.path.join(ROOT, (_pol.get("routes") or {}).get("log", "record/routes_log.jsonl")))
+        _errs, _oks = _cl.evaluate(_src_list, _routes, _pol)
+        for _x in _errs:
+            err("P", _x)
+        _runs_p = os.path.join(ROOT, "scratch", "vision_test", "engine", "runs.json")
+        _runs = json.load(open(_runs_p, encoding="utf-8")) if os.path.exists(_runs_p) else []
+        if not _runs:
+            warn("Q", "engine ledger (scratch/vision_test/engine/runs.json) not in this workspace - reader policy cannot be checked here")
+        _errs, _oks = _cq.evaluate(_rds, _runs, _pol)
+        for _x in _errs:
+            err("Q", _x)
+        _errs, _warns, _nstr = _cn.evaluate(negatives, _runs, _pol)
+        _errs += _cn.evaluate_event_claims(events, negatives, _pol)   # absence claims hidden in events
+        for _x in _warns:
+            warn("R", _x)
+        for _x in _errs:
+            err("R", _x)
+except Exception as _e:  # a check that dies is not a check that passed (rule 20)
+    err("N", f"the judgement gates CRASHED: {_e!r}")
+
 # ------------------------------------------------------------------ REPORT
 print("INTEGRITY — judgement checks")
 print(f"  events {len(events)} · persons {len(persons)} · conflicts {len(conflicts)}")

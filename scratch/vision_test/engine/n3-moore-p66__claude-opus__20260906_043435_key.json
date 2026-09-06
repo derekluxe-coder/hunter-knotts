@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Milligan",
+   "name": "a",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Priscilla",
+   "name": "b",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop is part of a printed page from a typed transcription of a cemetery burial register, an alphabetical list of burials, one entry per line with the fields separated by semicolons. List EVERY entry in the crop whose surname is Moore, in order, and for each give the given name or names, the burial number and the date exactly as printed. Then say whether the first line and the last line of the crop are complete or cut off."
+  }
+ },
+ "NOT_FOR_READER": true
+}

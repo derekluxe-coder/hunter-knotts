@@ -1290,5 +1290,86 @@
   "note": "Opened by the 6 Sep 2026 audit. A December 1880 wedding and '1881' are one month apart and both may be honest; the register image decides.",
   "resolves_if": "The Jessamine County marriage register / bond, Hunter x Walker, Dec 1880 - FamilySearch 'Kentucky, County Marriages, 1797-1954' (the same series as the standing dig's Hunter x Rentfroe bond) - captured and read.",
   "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C059",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 45,
+  "subject_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+  "question": "Was Felinda (Johnson) Stephens born in Ohio or in Pennsylvania?",
+  "positions": [
+   {
+    "claim": "Ohio",
+    "support": "The 1880 census of New Albany (image 296, E0295): 'Filinda Wife F 47 Keeping House', birthplace Ohio (the household's own statement, informant unknown).",
+    "type": "census"
+   },
+   {
+    "claim": "Pennsylvania",
+    "support": "The Fairview Cemetery burial register, SIGS transcription (image 354, E0303): 'born Penn.'; and her son Harry Stephens's 1900 census entry gives his mother's birthplace as Pennsylvania on the image (Indiana in Ancestry's index) - noted on his card, the page not registered for this question.",
+    "type": "cemetery register (transcription) and a later census"
+   }
+  ],
+  "evidence": [
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+   "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
+  ],
+  "note": "Two statements each way, none from her own mouth; the register is a transcription. Not weighed.",
+  "resolves_if": "Her own 1888 death entry in the New Albany city health office register (Floyd Co.; FamilySearch index only, image at the health department / Indiana Archives), her marriage record (c. 1855-60, place unknown), or an 1860/1870 census entry of the household naming her birthplace.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C060",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 45,
+  "subject_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+  "question": "Did Felinda Stephens die on 15 or on 16 January 1888?",
+  "positions": [
+   {
+    "claim": "15 Jan 1888",
+    "support": "FamilySearch's Indiana Death Index 1882-1920 (familysearch:ark:/61903/1:1:VZ7V-MCJ, E0296): Felinda Stephens, 55, died 15 Jan 1888, New Albany (City Health Office book CH-15 p. 90).",
+    "type": "index of the city register"
+   },
+   {
+    "claim": "16 Jan 1888",
+    "support": "The Fairview Cemetery burial register, SIGS transcription (image 354, E0303): the editors' note '** died 16 Jan 1888' (information 'gleaned from local church records, newspapers, editor's personal files, etc.', source not named).",
+    "type": "editors' note in a transcription"
+   }
+  ],
+  "evidence": [
+   "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
+  ],
+  "note": "A one-day difference between an index and an editors' note; neither is the register page. Not weighed.",
+  "resolves_if": "The city health office's 1888 register page (book CH-15 p. 90) or a New Albany newspaper death notice of January 1888.",
+  "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C061",
+  "status": "OPEN",
+  "severity": "medium",
+  "subject_ahn": 44,
+  "subject_name": "William H. Stephens",
+  "question": "Was William H. Stephens born in England or in Ireland?",
+  "positions": [
+   {
+    "claim": "England",
+    "support": "The 1880 census of New Albany (image 296, E0294): 'W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng' - himself and both parents born England; his own 1910 death certificate (image 338, E0289, E0290): BIRTHPLACE OF DECEASED England, BIRTHPLACE OF FATHER England, BIRTHPLACE OF MOTHER England (informant his son Grant).",
+    "type": "census and death certificate"
+   },
+   {
+    "claim": "Ireland",
+    "support": "History of the Ohio Falls Cities and Their Counties, vol. II (1882), p. 557 (image 358, E0305): 'William H. Stephens was born in Ireland January 11, 1829' - a subscription county history written in his lifetime, informant unnamed; its birth date is exactly the certificate's.",
+    "type": "published account"
+   }
+  ],
+  "evidence": [
+   "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg",
+   "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+   "media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg"
+  ],
+  "note": "Two records say England (one of them his family's statement at his death), one published sketch says Ireland with the right day and year. An English family could have been living in Ireland in 1829, or the compiler erred; nothing on the record decides it. Not weighed.",
+  "resolves_if": "His baptism (England or Ireland, 1829), a naturalization record or passenger list naming his birthplace, his marriage record (c. 1855-60), or a New Albany obituary of October 1910 (the Fairview register's editors note none for him).",
+  "opened": "2026-09-06"
  }
 ]

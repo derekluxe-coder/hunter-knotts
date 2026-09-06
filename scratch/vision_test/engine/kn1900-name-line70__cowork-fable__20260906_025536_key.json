@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Head",
+   "name": "relhead",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Wife",
+   "name": "relwife",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Son",
+   "name": "relson",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "read the given name and any initial written in the NAME column on this line (the surname is not repeated on this line); letter by letter where uncertain, or unresolvable"
+  }
+ },
+ "NOT_FOR_READER": true
+}
