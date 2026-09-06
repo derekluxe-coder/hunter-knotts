@@ -19,77 +19,77 @@ enumerated) — or BLOCKED with the blocker named (paper-only record, a login th
 session cannot use). Nothing else counts. A slot is never filled from a member tree,
 a compiled genealogy, or a plausible name.
 
-THE QUEUE IS COMPUTED, NOT CHOSEN. `python tools\growth_queue.py` lists every empty
-slot nearest generation first, with what the record already holds for the child, and
-every chart person with no sourced event. session_start.py prints its head. Work it
-from the top. Do not work RESUME.md's conflict targets unless a conflict blocks the
-slot you are on. (Why: the conflict list is the only computed target this record
-ever had, so every session was handed problems and never gaps — 117 empty slots sat
-beside the chart unlisted while 4 Sep and 5 Sep were spent verifying one word.)
+FROM 5 SEP 2026 PM THE PROCEDURE IS NOT PROSE. Derek: "wherever there's prose, let's
+take that prose and hard code it." Everything that used to be described here is now
+a file the machine reads or a check the gate runs (RESUME rules 27-31; rules.json
+entries N-IDENTITY, O-REVIEW, P-ROUTE-LOG, Q-READER-POLICY, V-VEINS, RR-ROUND-ROBIN,
+SD-STANDING-DIG, OWNER-ONE-SESSION, MODEL-ROLES; numbers in record/policy.json):
 
-DEREK'S LINE PRIORITIES come first (record/priorities.json, his words, his order; the
-queue marks them *): Thomas Hunter (128/129), then the Moore, Stephens and Birkinbine
-lines. Generation order applies after them.
+  WHAT TO WORK      python tools\growth_queue.py — STANDING DIG first (Thomas Hunter's
+                    parents, one hour), then the top open slot of EVERY priority line in
+                    turn (round-robin: Thomas Hunter, Moore, Stephens, Birkinbine, the whole
+                    Knotts/maternal side — record/priorities.json), then the chart nearest
+                    generation first; open VEIN units (record/veins.json) print underneath.
+  WHO IS ON IT      python tools\night_owner.py first. ACTIVE = another session is on the
+                    record: stop, touch nothing. QUIET = work.
+  BEFORE OPENING    python tools\route.py ... — the record, its holder, why it can answer
+                    (or a declared hypothesis with confirm_if / kill_if). Check P refuses a
+                    document whose route is missing or written after its capture.
+  CAPTURE           Ancestry at native resolution through the research browser
+                    (scratch/anc_capture.py, tools\venv\Scripts\python.exe); FamilySearch by
+                    Chrome screenshots at zoom (rotate 180 to reach the top margin). Register
+                    with "route_id" and "captured" (ISO). Every citation gets its image.
+  READ              typed/printed: orchestrator at magnification (crop.record(..., hand=
+                    "typed")) + the OCR cross-check. Handwritten: reading_engine.py ask with
+                    --reader cowork-opus AND --reader cowork-fable (fresh subagents, blind
+                    folder only), answer --run; crop.record(..., hand="handwritten",
+                    engine_targets=[...]). Check Q refuses a handwritten reading without both.
+  IDENTIFY          python tools\identity.py — the facts that make THIS record about THIS
+                    person (>= 3, >= 1 not a name, each in a cited source). Check N refuses a
+                    CONFIRMED event on a document with no legal block.
+  WRITE             one writer, only the orchestrator, only through the gates; CONFIDENCE_POLICY
+                    unchanged (a link is CONFIRMED when a document names the relationship for
+                    the person themselves; PROBABLE links never extend the chart).
+  REVIEW            python tools\review_pack.py --kind verifier (every new quoted event) and
+                    --kind second_opinion (every CONFIRMED link / escalated event); a fresh
+                    subagent (verifier = Opus, second opinion = Fable) gets ONLY the blind
+                    folder; save its reply; python tools\review_ingest.py. A reviewer that
+                    misses the planted decoy is VOID. Check O refuses the publish otherwise.
+  PUBLISH           python tools\build_ledger.py; python publish.py READY; --deploy;
+                    --verify-live; git add/commit (ASCII)/push — one runner job — every 90
+                    minutes, after any FILLED slot, and at close-out.
+  REPORT            python tools\night_report.py --since <run start> --persons-before
+                    <snapshot>: per line, attempted / NOT ATTEMPTED, documents, identity
+                    blocks, reviews (valid/void), negatives, slots FILLED. Errors first.
+  MODELS            record/policy.json -> roles. Readers opus + fable (enforced); verifier
+                    opus and second opinion fable (recorded, checked); Lane B free-archive
+                    research opus; route design for stuck slots fable; ZCode only as an
+                    external blind reader (second model family) and inbox fetcher, never a
+                    writer, never on a timer. The orchestrator's own model is Derek's choice.
+  LANES             A = Derek's logins (his Chrome; the research browser), one lane, serial,
+                    batched. B = free archives, parallel subagents, evidence only, never
+                    touch record/. C = blind readers, parallel. Never a plausible name; never a
+                    member tree; same name is not same person; illegible is recorded as
+                    illegible.
 
-THROUGHPUT — Derek, 5 Sep 03:20: "one to three cards in 24 hours is WAY TOO LOW."
-The design that answers it, and every session runs it this way:
-  LANE A — Derek's Chrome (FamilySearch as DerekMHunter, Ancestry, newspapers.com,
-    Find a Grave). ONE lane, the orchestrator only, serial. It does not read or
-    transcribe there: it LOCATES and CAPTURES — search, open the image, screenshot at
-    zoom, save, move to the next record. A capture is 3-5 minutes. Batch the lane:
-    collect every record the top slots need before reading any of them.
-  LANE B — free archives, no login: catalog.archives.gov, Chronicling America and
-    Hoosier State Chronicles (newspapers, OCR), Internet Archive county histories
-    (leads only), Matricula frames. Parallel research subagents, one per line, each
-    returning URLs + downloaded evidence files + verbatim quotes with page numbers,
-    never conclusions. They do not touch record/.
-  LANE C — reading: blind controlled readers (rule 26) for anything handwritten, in
-    parallel, one target id per question; typed certificates are read by the
-    orchestrator at magnification with the OCR cross-check. Every reading is
-    registered with its crop (rule 22).
-  ONE WRITER — only the orchestrator edits record/ and only through the gates.
-  VERIFIER — before each publish, a fresh subagent that did NOT do the research opens
-    every newly registered image and checks each new quote against it, blind to the
-    researcher's notes. A quote it cannot confirm is withdrawn before the publish.
-  BATCHED PUBLISH — the publish cycle costs ~10 minutes; do not pay it per slot. Publish
-    (READY, --deploy, --verify-live, commit, push) every 90 minutes and at close-out,
-    and immediately after any slot is FILLED.
-  HOURS — a night run goes 1:00 AM to 7:00 AM Eastern (six hours), not three, and
-    stops early only when the priority lines are exhausted or the laptop is gone.
-  TARGET — measured per run and reported: slots FILLED (people added or links
-    confirmed), CLOSED (enumerated negatives), BLOCKED. A run that resolves fewer than
-    five slots reports why, slot by slot, in the same shape.
+THROUGHPUT — Derek, 5 Sep 03:20: "one to three cards in 24 hours is WAY TOO LOW." A night
+run is 1:00-7:00 AM Eastern; target five or more slots resolved (FILLED / CLOSED /
+BLOCKED); fewer is explained slot by slot in the report. Time on tooling: the first hour
+of a session at most (rule 14); if a tool breaks, work around it and note it.
 
-THE LOOP, per slot:
-  1. Name the determinate route BEFORE opening anything (rule 10b): what record,
-     created by what body, names this child's parents? Both routes if two exist
-     (rule 11). Write it down in the session notes.
-  2. Open it. German side: Matricula frames via record/archives maps, read through
-     tools/reading_engine.py (controls, blind, one vote per reader). American side:
-     FamilySearch as DerekMHunter through Claude in Chrome (rule 13), NARA free,
-     newspapers.com/Ancestry through Derek's Chrome logins; Indiana marriage records
-     name both sets of parents.
-  3. Capture the image, register it (media/ + sources.json), write the events with
-     quotes, add the person, link the ahn. Illegible = recorded as illegible.
-  4. `python publish.py` must say READY. Then `--deploy`, `--verify-live`, commit
-     (ASCII message), push — batched as above; every FILLED slot is published the
-     same session, after the verifier pass.
-  5. Report the scorecard delta in RESUME's shape. Next slot.
-  If a slot cannot be filled: log the negative (rule 19/25 coverage), mark it, move
-  on. Never spend more than the first hour of a session on tooling; if a tool breaks,
-  work around it and note it (rule 14).
+DEREK'S ONLY INPUTS: laptop on and awake, Claude Desktop open, out\runner2.cmd open, Chrome
+open and logged into FamilySearch / Ancestry / newspapers.com; the research browser logged
+into Ancestry. He does not want to be asked; he wants the scorecard to move.
 
-DEREK'S ONLY INPUTS: laptop on, Claude Desktop open, out\runner2.cmd open, Chrome open
-and logged into FamilySearch / Ancestry / newspapers.com. Everything else is the
-session's job. He does not want to be asked; he wants the scorecard to move.
-
-THE NIGHT SHIFT: a scheduled Cowork task "Hunter-Knotts: complete the chart (nightly)"
-(id trig_014ETCVgmnvK6rhSv3ZZBEES) exists but is PAUSED until Derek can approve its
-laptop binding (the approval never surfaced on 5 Sep). Until then the night shift runs
-inside the 5 Sep Cowork session by a self-scheduled reminder at 1:00 AM Eastern, six
-hours, the lanes above. An interactive session must not overlap it: before 1:00-7:30
-AM ET work, check out\runner.log for a job in flight and stop.
-Two sessions editing record/ at once is the one way to corrupt the record.
+THE NIGHT SHIFT: the cloud task "Hunter-Knotts: complete the chart (nightly)"
+(trig_014ETCVgmnvK6rhSv3ZZBEES) exists but is PAUSED: its laptop binding was never
+approved (no card surfaced for Derek). Until it is, a night run is an in-session
+reminder at 1:00 AM ET that first runs night_owner.py and stands down if ACTIVE. ONE
+NIGHT OWNER: before scheduling a night run, list the existing triggers; if any night
+owner exists (enabled cloud task, or another session's reminder), do not schedule
+another. Two sessions editing record/ at once is the one way to corrupt the record —
+it nearly happened on 5 Sep PM (two Claude sessions + the retired ZCode timer, since
+killed by Derek).
 5 Sep 14:45 ET: Derek STOPPED the retired ZCode automation (it had still fired at 08:0x and 14:0x that day and
 ran publish.py at 14:12 concurrently with this session's gate). Nothing else touches record/ now.
 
@@ -514,3 +514,78 @@ ROUTES FOR THE NEXT RUN (rule 10b; §8's list stands, these are added or reorder
 4. ahn 47's 1913 remarriage notice and Park View stone; Rebecca's 1896 record (BLOCKED online) - unchanged from §8.
 5. ahn 42/43 James W. Moore + Harriet Barnaby (84-87) - unchanged from §8.
 6. Thomas Hunter 128/129 per tools/routes.py (unchanged).
+
+## 10. THE CHECKS THAT REPLACED THE PROSE (built 5 Sep 2026 PM, off-line on a snapshot; integrated after the other session closed)
+
+New files: record/policy.json (every number), record/identities.json, record/reviews.json,
+record/routes_log.jsonl, record/veins.json; rules/checks/check_identity.py, check_review.py,
+check_route_log.py, check_reader_policy.py (+ rules/fixtures/gates/, each proven to fire on a
+planted violation by rules_gate.py); tools/route.py, tools/identity.py, tools/review_pack.py,
+tools/review_ingest.py, tools/night_owner.py, tools/night_report.py. Changed: integrity.py
+(checks N, O, P, Q, V), rules_gate.py (four more fixture proofs), crop.py (record() takes
+hand= and engine_targets=), tools/growth_queue.py (round-robin, standing digs, veins),
+tools/session_start.py (night owner + policy first), tools/build_ledger.py (counts the
+grandfathered debt), tools/reading_engine.py (zcode-glm external reader, family glm),
+publish.py (tool ledger covers every helper and the policy), record/priorities.json
+(maternal line; standing Thomas Hunter dig), record/rules.json (+9 entries), RESUME rules 27-31.
+
+CUTOFFS: the gates apply to events after E0266 and media after 327 — the record written
+before the checks existed is grandfathered and counted by build_ledger.py
+("CONFIRMED before the judgement gates"). Never move a cutoff forward to skip a gate.
+
+THE FIRST NIGHT UNDER THE GATES will be slower: every new document needs a route line
+first, an identity block, and two blind reviews with decoys before it publishes. That
+is the point. Report the count of VOID reviews and NOT ATTEMPTED lines without softening.
+
+ZCODE AS A READER (facts from ZCode's own report to Derek, 5 Sep 2026 PM, recorded in
+record/policy.json -> readers.external_reader_candidates.zcode-glm): zcode 0.16.5 has a CLI
+(node "C:\Program Files\ZCode\resources\glm\zcode.cjs" --prompt/--attach/...) but every
+headless run dies with "Model config is missing" (schema unknown); only the desktop app
+runs. Its core model GLM-5.3 is TEXT-ONLY; it sees an image only by uploading the file to
+z.ai's CDN and calling its analyze_image (GLM-V) tool - proven on clean printed text,
+UNTESTED on handwriting. Therefore zcode-glm is a COURIER reader: `reading_engine.py ask
+--reader zcode-glm` writes courier_paste.txt in the blind folder; Derek pastes it into the
+ZCode desktop app, saves the whole reply as transcript.txt, runs `answer`. The reply must
+carry a "SEEN BY:" line naming the vision model/tool or the run is VOID (tested). The
+engine REFUSES to build a zcode-glm run while policy readers.offsite_upload_ok is false -
+whether family-record crops may be uploaded to a third-party server is Derek's decision,
+made in policy.json (reported by the tool ledger), never a session's. ZCode never writes
+record/, never runs publish.py or git, never runs on a timer (its own automation list held
+one entry on 5 Sep, an Oct 1 "Transkribus credit reset check"; Derek decides its fate).
+
+CUTOFF LOCK (check L, added the same night): tools/set_gate_cutoffs.py --confirm sets the
+cutoffs from the record ONLY while identities.json, reviews.json and routes_log.jsonl are
+empty (i.e. at integration). rules/checks/check_cutoff_lock.py refuses the publish if any
+identity block, review or route is dated before cutoffs.set_on. So the cutoff cannot be
+bumped to let a refused event through; the debt behind it is fixed the moment the gates
+go live.
+
+NEGATIVES (check R, added the same night after Derek: "we 100% have to avoid" a cheap
+model's wrong "nothing here" closing a lead): tools/negative.py template shows the shape. A
+unit is READ only when its read_by engine runs are by a strong reader (opus/fable), passed
+controls, and their crops (now recorded as target_spec on every run) cover >= 98% of the
+unit's declared roi. Sonnet/OCR = "scanned", never "read". The verdict header is computed
+(`python tools\negative.py stamp --id N0xx`) and must open the result; "NEGATIVE", "no such
+record exists", "closed", "exhausted" are refused unless STRONG; `reopen_when` is required;
+`closes_slot` needs two strong readers per unit. Legacy negatives are labelled (an
+uncontrolled look.py pass counts as a scan) and N019, N020, N034, N035, N037 are printed
+under the growth queue as OPEN routes - the Heinlein H-block (03161 fiche 03 frames 16-18)
+still owes a two-strong-reader read of every cell, with geometry.
+
+SONNET REMOVED (Derek, 5 Sep 2026 ~16:45 ET: "Yes, let's remove Sonnet"): policy
+readers.banned_readers; `reading_engine.py ask --reader claude-sonnet|cowork-sonnet` is
+REFUSED; fan_out.py runs at claude-opus only; the consensus tally ignores banned runs; check Q
+refuses any reading that cites one. The record's remaining leans on Sonnet reads are debt for
+the first night under the gates: (1) E0240 / reading E0240-1880-stephens-household - the 1880
+census band 4 (media/296) needs a cowork-fable controlled read so the ahn 44 link keeps two
+strong votes; (2) N019 / N020 - the Heinlein H-block frames 16-18 need every surname cell read
+by two strong readers with geometry (tools/negative.py template), then stamped; until then the
+queue prints them as open routes. The other session may have used Sonnet after 16:45 without
+knowing - such runs stay on the ledger as history, count for nothing, and are reported.
+
+INTEGRATION (after the other session closed): scratch/integration/ holds the file list,
+the md5 manifest, the merge helper (3-way against snapshot adb840c for files both
+sessions touched) and the runner job template. The sequence is: night_owner QUIET ->
+files on the laptop and md5-verified -> set_gate_cutoffs --confirm -> rules_gate ->
+build_ledger -> publish (READY) -> deploy -> verify-live -> ASCII commit -> push -> report
+every CHANGED tool (rule 8). Nothing of this touches record/ except policy.json cutoffs.

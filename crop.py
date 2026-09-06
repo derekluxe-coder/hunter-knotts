@@ -50,13 +50,17 @@ def _load():
     return []
 
 
-def record(image, box, scale, text, reading_id, note=None):
+def record(image, box, scale, text, reading_id, note=None, hand=None, engine_targets=None):
     """Record a reading with the exact pixels it came from.
 
     image     path to the published image, relative to a deploy tree
     box       (x0, y0, x1, y1) as FRACTIONS of width/height, 0-1
     scale     the factor the crop was enlarged by when read
     text      exactly what was read
+    hand      5 Sep 2026 (check Q): "handwritten" | "typed" | "printed" | "mixed" - REQUIRED for
+              readings registered after the policy cutoff; the gate cannot tell type from script
+    engine_targets  list of reading_engine target ids whose blind controlled runs read this crop -
+              REQUIRED when hand is handwritten or mixed (policy: cowork-opus + cowork-fable passing)
     """
     src = None
     for base in BASES:
@@ -78,6 +82,10 @@ def record(image, box, scale, text, reading_id, note=None):
         "text_read": text,
         "note": note,
     })
+    if hand is not None:
+        rows[-1]["hand"] = hand
+    if engine_targets:
+        rows[-1]["engine_targets"] = list(engine_targets)
     json.dump(rows, open(READS, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     return rows[-1]
 

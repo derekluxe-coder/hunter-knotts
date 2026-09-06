@@ -80,7 +80,15 @@ def extract_P(html):
 # 31 Aug 2026 a session proposed fixing tools "silently"; the answer is that the
 # machine reports the changes whether the session mentions them or not.
 _tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
-          "completion.py", "audit.py", "no_guess_audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "rules_gate.py", "prose.json"]
+          "completion.py", "audit.py", "no_guess_audit.py", "bootstrap.py", "verify.py", "generate.py", "harvest.py", "rules_gate.py", "prose.json",
+          # 5 Sep 2026: the R8 debt named in rules/HOOK_INSTRUCTIONS.md, closed — every reading/checking
+          # helper and every tool that shapes the work is on the ledger, plus the machine-read policy.
+          "crop.py", "sweep.py", "arith.py", "look.py", "tworead.py", "htr.py", "glyph.py", "ocrcheck.py",
+          "tools/reading_engine.py", "tools/growth_queue.py", "tools/routes.py", "tools/session_start.py", "tools/build_ledger.py",
+          "tools/route.py", "tools/identity.py", "tools/review_pack.py", "tools/review_ingest.py", "tools/night_owner.py", "tools/night_report.py", "tools/set_gate_cutoffs.py", "tools/negative.py",
+          "rules/checks/check_identity.py", "rules/checks/check_review.py", "rules/checks/check_route_log.py", "rules/checks/check_reader_policy.py", "rules/checks/check_cutoff_lock.py", "rules/checks/check_negatives.py",
+          "rules/checks/check_route.py", "rules/checks/check_claims.py", "rules/checks/check_reading_form.py",
+          "record/policy.json", "record/priorities.json"]
 _hf = os.path.join(BUILD, "record", ".tool_hashes.json")
 _prev = json.load(open(_hf)) if os.path.exists(_hf) else {}
 _now, _changed = {}, []

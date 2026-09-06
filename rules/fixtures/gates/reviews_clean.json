@@ -1,0 +1,31 @@
+[
+ {
+  "review_id": "RV901",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "fixture",
+  "transcript": "rules/fixtures/gates/transcripts/RV901.txt",
+  "decoy_id": "E0398",
+  "decoy_caught": true,
+  "covered": [
+   "E0301",
+   "E0305"
+  ],
+  "flagged": [],
+  "date": "2026-09-05"
+ },
+ {
+  "review_id": "RV902",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "fixture",
+  "transcript": "rules/fixtures/gates/transcripts/RV902.txt",
+  "decoy_id": "E0398",
+  "decoy_caught": true,
+  "covered": [
+   "E0301"
+  ],
+  "flagged": [],
+  "date": "2026-09-05"
+ }
+]

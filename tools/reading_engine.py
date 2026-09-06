@@ -49,7 +49,9 @@ UA = {"User-Agent": "Mozilla/5.0 (hunter-knotts reading-engine)"}
 
 READERS = {
     "claude-opus":   {"family": "claude", "model": "opus",   "effort": "max",    "cost": "max-plan"},
-    "claude-sonnet": {"family": "claude", "model": "sonnet", "effort": None,    "cost": "max-plan"},
+    # 5 Sep 2026, Derek: "Yes, let's remove Sonnet." Kept on the table so the ledger's history still
+    # parses; BANNED: ask refuses it, its votes count for nothing (see _banned / consensus below).
+    "claude-sonnet": {"family": "claude", "model": "sonnet", "effort": None,    "cost": "max-plan", "banned": True},
     # EXTERNAL readers (4 Sep 2026): the engine builds the blind folder and the
     # prompt, then STOPS. A Cowork subagent reads the folder at full resolution
     # and its transcript comes back through `answer`, which applies exactly the
@@ -57,7 +59,22 @@ READERS = {
     # the run knows the control answers and therefore never reads itself.
     "cowork-fable":  {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True},
     "cowork-opus":   {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True},
-    "cowork-sonnet": {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True},
+    "cowork-sonnet": {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True, "banned": True},
+    # 5 Sep 2026: z.ai ZCode as an EXTERNAL blind reader — a second model FAMILY, which the
+    # tier-A rule (three passing votes from two families) has never had. Same blind folder,
+    # same controls, same one vote; its transcript comes back through `answer`. It earns
+    # votes on control words or it gets none.
+    # 5 Sep 2026 PM, from ZCode's own report to Derek (zcode 0.16.5): headless runs
+    # ("node .../resources/glm/zcode.cjs --prompt ...") die with "Model config is missing";
+    # only the desktop app runs. Its core model GLM-5.3 is TEXT-ONLY; the app can see an
+    # image only by uploading it to z.ai's CDN and calling its analyze_image (GLM-V) tool.
+    # So the reader is a COURIER: the engine writes courier_paste.txt, Derek pastes it into
+    # the desktop app, saves the full reply as transcript.txt, and runs `answer`. The reply
+    # must carry a SEEN BY: line naming the vision model/tool that looked, or it is VOID.
+    # The upload leaves the machine: refused unless record/policy.json readers.offsite_upload_ok
+    # is true (Derek's decision, on the tool ledger). Unproven on handwriting until controls pass.
+    "zcode-glm":     {"family": "glm", "model": None, "effort": None, "cost": "zcode", "external": True,
+                      "courier": True, "needs_seen_by": True, "images_leave_machine": True},
 }
 
 # rule 26a as code: a question may not carry the answer. Refused outright when it
@@ -191,6 +208,51 @@ def make_prompt(entries, question, script="18th-century German Kurrent handwriti
     return "\n".join(lines)
 
 
+def _policy_readers():
+    p = os.path.join(WORKSPACE, "record", "policy.json")
+    try:
+        return (json.load(open(p, encoding="utf-8")).get("readers") or {})
+    except Exception:
+        return {}
+
+
+def _banned():
+    """Readers Derek removed (record/policy.json readers.banned_readers; the READERS table's
+    'banned' flag is the fallback if the policy is unreadable)."""
+    pol = _policy_readers()
+    b = set(pol.get("banned_readers") or [])
+    b |= {k for k, v in READERS.items() if v.get("banned")}
+    return b
+
+
+def make_courier_paste(prompt, run_dir, entries):
+    """One message Derek pastes into the ZCode desktop app (5 Sep 2026). The core model
+    cannot see; it must call its image tool on every file and say so in a SEEN BY line."""
+    files = [os.path.join(run_dir, f) for f in sorted(os.listdir(run_dir)) if f.lower().endswith(".jpg")]
+    lines = [
+        "PASTE THIS WHOLE MESSAGE INTO THE ZCODE DESKTOP APP. Reply in full; the whole reply is saved as the transcript.",
+        "",
+        "You are one reader in a BLIND controlled test. Your core model cannot see images, so for EACH file below",
+        "call your image-analysis tool on that file (one call per file) and transcribe from what it returns.",
+        "Do not open any other file. Do not write, move or delete anything. Do not look for answer keys.",
+        "",
+        "Files:",
+    ] + [f"  {f}" for f in files] + [
+        "",
+        prompt,
+        "",
+        "Before the FINAL line add exactly one line:",
+        "SEEN BY: <vision model and tool that actually looked at the images, e.g. glm-4.6v via analyze_image>; CORE: <your own model id>",
+        "If a file could not be viewed, say so in the SEEN BY line and answer 'unresolvable' for it. Never describe an image you did not see.",
+    ]
+    return "\n".join(lines)
+
+
+def parse_seen_by(out: str):
+    m = re.search(r"SEEN BY:\s*(.+)", out)
+    return m.group(1).strip() if m else None
+
+
 def run_claude(reader, prompt, run_dir):
     cmd = ["claude", "-p", prompt, "--model", READERS[reader]["model"], "--allowedTools", "Read"]
     eff = READERS[reader]["effort"]
@@ -238,9 +300,16 @@ def cmd_ask(a):
         print("need --base or --image"); sys.exit(2)
     if a.reader not in READERS:
         print(f"unknown reader {a.reader}; known: {sorted(READERS)}"); sys.exit(2)
+    if a.reader in _banned():
+        print(f"REFUSED: reader {a.reader} was removed on Derek's word (5 Sep 2026; record/policy.json readers.banned_readers). "
+              f"There is no cheap tier: use cowork-opus / cowork-fable / claude-opus. No folder was built."); sys.exit(2)
     leak = question_leaks(a.question, controls)
     if leak:
         print(f"REFUSED (rule 26a): {leak}. Rephrase the question without the answer."); sys.exit(2)
+    if READERS[a.reader].get("images_leave_machine") and not _policy_readers().get("offsite_upload_ok"):
+        print(f"REFUSED: reader {a.reader} can only see an image by uploading it to a third-party server "
+              f"(z.ai CDN), and record/policy.json readers.offsite_upload_ok is not true. That is Derek's "
+              f"decision, made in policy.json (on the tool ledger), not here. No folder was built."); sys.exit(2)
     entries = build_blind_folder(run_dir, target, controls)
     prompt = make_prompt(entries, a.question, a.script)
     open(os.path.join(run_dir, "prompt.txt"), "w", encoding="utf-8").write(prompt)
@@ -248,18 +317,27 @@ def cmd_ask(a):
     if READERS[a.reader].get("external"):
         _save(os.path.join(run_dir, "pending.json"),
               {"run_id": run_id, "target_id": a.id, "reader": a.reader, "ts": ts,
-               "new_evidence": a.new_evidence or None})
+               "new_evidence": a.new_evidence or None,
+               "target_spec": _spec(target), "control_specs": [_spec(c) for c in controls]})
         files = sorted(f for f in os.listdir(run_dir) if f.endswith(".jpg"))
         print(f"PENDING {run_id}")
         print(f"  folder : {run_dir}")
         print(f"  images : {', '.join(files)}   (the key is NOT in this folder)")
         print(f"  prompt : {os.path.join(run_dir, 'prompt.txt')}")
+        if READERS[a.reader].get("courier"):
+            paste = make_courier_paste(prompt, run_dir, entries)
+            open(os.path.join(run_dir, "courier_paste.txt"), "w", encoding="utf-8").write(paste)
+            print(f"  paste  : {os.path.join(run_dir, 'courier_paste.txt')}   (Derek pastes this into the ZCode desktop app)")
+            print("  next   : save ZCode's whole reply as transcript.txt in the folder and run:  reading_engine.py answer --run " + run_id)
+            print("           the reply must contain a 'SEEN BY:' line or the run is VOID")
+            return
         print("  next   : give the reader ONLY the prompt and the images; save its full reply as")
         print(f"           {os.path.join(run_dir, 'transcript.txt')} and run:  reading_engine.py answer --run {run_id}")
         return
     out, err = run_claude(a.reader, prompt, run_dir)
     open(os.path.join(run_dir, "transcript.txt"), "w", encoding="utf-8").write(out + "\n--stderr--\n" + err)
-    _finish_run(run_id, a.id, a.reader, ts, a.new_evidence, entries, out)
+    _finish_run(run_id, a.id, a.reader, ts, a.new_evidence, entries, out,
+                target_spec=_spec(target), control_specs=[_spec(c) for c in controls])
 
 
 def cmd_answer(a):
@@ -285,16 +363,36 @@ def cmd_answer(a):
         open(os.path.join(run_dir, "transcript.txt"), "w", encoding="utf-8").write(out)
     os.remove(pend_path)
     _finish_run(pend["run_id"], pend["target_id"], pend["reader"], pend["ts"],
-                pend.get("new_evidence"), key["entries"], out)
+                pend.get("new_evidence"), key["entries"], out,
+                target_spec=pend.get("target_spec"), control_specs=pend.get("control_specs"))
 
 
-def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out):
+def _spec(d):
+    """The geometry of a crop, kept on the ledger (5 Sep 2026): which image or IIIF base, which
+    region (native pixels), which scale. Without it a run can say WHAT it read but not WHERE, and
+    a negative search cannot prove its crops covered the unit it claims to have read (check R)."""
+    if not d:
+        return None
+    return {"image": d.get("image"), "base": d.get("base"), "region": d.get("region"), "scale": d.get("scale")}
+
+
+def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, target_spec=None, control_specs=None):
     parsed = parse_final(out)
     a_id = target_id
     record = {"run_id": run_id, "target_id": target_id, "reader": reader, "ts": ts,
-              "new_evidence": new_evidence or None}
+              "new_evidence": new_evidence or None,
+              "target_spec": target_spec, "control_specs": control_specs}
     checks = {}
-    if parsed is None:
+    seen_by = parse_seen_by(out)
+    if seen_by:
+        record["seen_by"] = seen_by
+    if READERS.get(reader, {}).get("needs_seen_by") and not seen_by:
+        # a text-only core model that never called its vision tool would still write a FINAL
+        # line; without the declaration the run does not count, whatever the controls say
+        record.update(status="VOID", reason="no SEEN BY line - the reader did not declare which vision model looked at the images",
+                      controls_ok=False, answer=None)
+        print("VOID: no 'SEEN BY:' line in the transcript; a reader that cannot show it saw the images casts no vote.")
+    elif parsed is None:
         record.update(status="VOID", reason="no FINAL line parsed",
                       controls_ok=False, answer=None)
         print("VOID: reader produced no parseable FINAL line; no verdict.")
@@ -327,7 +425,8 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out):
         _save(os.path.join(ENG, "runs.json"), runs)
 
     # consensus across OK runs for this target
-    ok_runs = [x for x in runs if x["target_id"] == a_id and x.get("controls_ok")]
+    _b = _banned()
+    ok_runs = [x for x in runs if x["target_id"] == a_id and x.get("controls_ok") and x.get("reader") not in _b]
     fams = {READERS.get(x["reader"], {}).get("family", "?") for x in ok_runs}
     if len(ok_runs) >= 3 and len(fams) >= 2:
         tier = "A"
@@ -344,9 +443,10 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out):
 def cmd_log(_a):
     runs = _load(os.path.join(ENG, "runs.json"), [])
     rel = _load(os.path.join(ENG, "reliability.json"), {})
+    _b = _banned()
     for x in runs:
         print(f"{x['ts']}  {x['target_id']:28s} {x['reader']:14s} {x['status']:5s} "
-              f"{str(x.get('answer'))[:40]:40s} {x.get('reason') or ''}")
+              f"{str(x.get('answer'))[:40]:40s} {x.get('reason') or ''}" + ("  [BANNED reader - counts for nothing]" if x.get("reader") in _b else ""))
     print("\nreliability:", json.dumps(rel, indent=1))
 
 

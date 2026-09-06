@@ -1,0 +1,104 @@
+{
+ "cutoffs": {
+  "event_id_after": "E0300",
+  "media_number_after": 400,
+  "set_on": "2026-09-07T00:00:00",
+  "_comment": "FIXTURE for check_cutoff_lock: set_on is later than ID901/RV901/RT9001 -> the cutoff moved while the gates were in use",
+  "negative_id_after": "N900"
+ },
+ "identity": {
+  "min_facts": 3,
+  "min_non_name_facts": 1,
+  "thin_below_facts": 4,
+  "thin_below_non_name_facts": 2,
+  "exempt_event_types": [
+   "method_finding",
+   "date_correction",
+   "CORRECTION",
+   "identity_statement"
+  ]
+ },
+ "review": {
+  "link_types": [
+   "parentage",
+   "marriage",
+   "identity_statement",
+   "index_entry"
+  ],
+  "escalate_when": {
+   "identity_thin": true,
+   "reading_has_unresolved_letters": true,
+   "single_source": true,
+   "open_conflict_on_person": true
+  },
+  "reviewer_models_allowed": [
+   "opus",
+   "fable"
+  ],
+  "verifier_model": "opus",
+  "second_opinion_model": "fable",
+  "transcript_dir": "scratch/reviews"
+ },
+ "routes": {
+  "log": "record/routes_log.jsonl",
+  "required_source_fields": [
+   "route_id",
+   "captured"
+  ]
+ },
+ "readers": {
+  "required_readers_handwriting": [
+   "cowork-opus",
+   "cowork-fable"
+  ],
+  "forbidden_readers_decisive": [
+   "claude-sonnet",
+   "cowork-sonnet"
+  ],
+  "hand_values": [
+   "handwritten",
+   "typed",
+   "printed",
+   "mixed"
+  ],
+  "banned_readers": [
+   "claude-sonnet",
+   "cowork-sonnet"
+  ],
+  "banned_on": "2026-09-05T16:45:00",
+  "bulk_scan_readers": []
+ },
+ "negatives": {
+  "_comment": "Check R (5 Sep 2026, Derek: a wrong 'nothing here' from a cheap model must never close a lead). A negative's verdict is COMPUTED from controlled strong reads on every unit; the result text must begin with that header; categorical phrases are refused unless STRONG; every negative lists what would reopen it. Sonnet and OCR passes make a unit 'scanned', never 'read'.",
+  "strong_readers": [
+   "claude-opus",
+   "cowork-opus",
+   "cowork-fable"
+  ],
+  "scan_only_readers": [
+   "claude-sonnet",
+   "cowork-sonnet",
+   "ocr",
+   "text-titan"
+  ],
+  "min_strong_readers_per_unit": 1,
+  "min_strong_readers_closing": 2,
+  "min_area_fraction": 0.98,
+  "categorical_phrases": [
+   "^\\s*NEGATIVE\\b",
+   "\\bno \\w+ (?:cell|entry|record|row|notice|mention) exists\\b",
+   "\\bdoes not exist\\b",
+   "\\bnowhere\\b",
+   "\\bexhausted\\b",
+   "\\bnone exists\\b",
+   "\\bnot anywhere\\b",
+   "\\bno such\\b",
+   "\\bconclusively\\b",
+   "\\bdefinitively\\b",
+   "\\bruled out\\b",
+   "\\bcannot be (?:in|there|here)\\b",
+   "\\bclosed\\b"
+  ],
+  "reopen_when_required": true
+ }
+}

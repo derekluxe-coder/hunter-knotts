@@ -10,8 +10,8 @@ record/RESUME.md and record/CONFIDENCE_POLICY.md) and refuses to pass unless:
   2. every required field is present (id, source, verbatim, plain_meaning,
      type, becomes, failure_mode, proof);
   3. no duplicate ids exist;
-  4. the three fixture-proven checks (R10b route, R-YAHOO claims, R10a/R5
-     reading form) still FIRE on their fixtures' deliberate violations and
+  4. the fixture-proven checks (R10b route, R-YAHOO claims, R10a/R5 reading
+     form; and since 5 Sep 2026 identity N, review O, route-log P, reader policy Q) still FIRE on their fixtures' deliberate violations and
      PASS CLEAN on the clean variants — a check that proves itself in the
      same run, per rule 24. A check that crashes is reported as a crash,
      not a pass (rule 20).
@@ -54,6 +54,55 @@ FIXTURE_PROOFS = [
     ("check_reading_form.py",
      [os.path.join(FIXTURES, "readings_fixture.json")], ["RD-007", "RD-102"],
      [os.path.join(FIXTURES, "readings_clean.json")]),
+    # 5 Sep 2026 — "wherever there's prose, hard code it" (Derek). Four judgement
+    # rules became checks with planted violations: identity blocks (N), second-
+    # opinion reviews with decoys (O), route-before-open log (P), reader policy (Q).
+    ("check_identity.py",
+     [os.path.join(FIXTURES, "gates", "events_fixture.json"), os.path.join(FIXTURES, "gates", "identities_fixture.json"),
+      os.path.join(FIXTURES, "gates", "sources_fixture.json"), os.path.join(FIXTURES, "gates", "policy_fixture.json")],
+     ["E0303", "E0304"],
+     [os.path.join(FIXTURES, "gates", "events_clean.json"), os.path.join(FIXTURES, "gates", "identities_clean.json"),
+      os.path.join(FIXTURES, "gates", "sources_clean.json"), os.path.join(FIXTURES, "gates", "policy_fixture.json")]),
+    ("check_review.py",
+     [os.path.join(FIXTURES, "gates", "events_fixture.json"), os.path.join(FIXTURES, "gates", "reviews_fixture.json"),
+      os.path.join(FIXTURES, "gates", "readings_fixture.json"), os.path.join(FIXTURES, "gates", "conflicts_fixture.json"),
+      os.path.join(FIXTURES, "gates", "identities_fixture.json"), os.path.join(FIXTURES, "gates", "sources_fixture.json"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json"), HERE],
+     ["RV903", "E0302", "E0304"],
+     [os.path.join(FIXTURES, "gates", "events_clean.json"), os.path.join(FIXTURES, "gates", "reviews_clean.json"),
+      os.path.join(FIXTURES, "gates", "readings_clean.json"), os.path.join(FIXTURES, "gates", "conflicts_fixture.json"),
+      os.path.join(FIXTURES, "gates", "identities_clean.json"), os.path.join(FIXTURES, "gates", "sources_clean.json"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json"), HERE]),
+    ("check_route_log.py",
+     [os.path.join(FIXTURES, "gates", "sources_fixture.json"), os.path.join(FIXTURES, "gates", "routes_fixture.jsonl"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json")],
+     ["media/403_test_no_route.jpg", "media/404_test_late_route.jpg"],
+     [os.path.join(FIXTURES, "gates", "sources_clean.json"), os.path.join(FIXTURES, "gates", "routes_fixture.jsonl"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json")]),
+    ("check_reader_policy.py",
+     [os.path.join(FIXTURES, "gates", "readings_fixture.json"), os.path.join(FIXTURES, "gates", "runs_fixture.json"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json")],
+     ["E0302-father", "E0304-burial", "E0305-occ", "BANNED reader claude-sonnet", "run AFTER the ban"],
+     [os.path.join(FIXTURES, "gates", "readings_clean.json"), os.path.join(FIXTURES, "gates", "runs_fixture.json"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json")]),
+    # 5 Sep 2026 (later) — the cutoffs the four gates depend on are themselves locked (L):
+    # a gate artifact older than cutoffs.set_on proves the cutoff was moved to skip a gate.
+    ("check_cutoff_lock.py",
+     [os.path.join(FIXTURES, "gates", "policy_cutoff_moved_fixture.json"), os.path.join(FIXTURES, "gates", "identities_fixture.json"),
+      os.path.join(FIXTURES, "gates", "reviews_fixture.json"), os.path.join(FIXTURES, "gates", "routes_fixture.jsonl")],
+     ["ID901", "RV903", "RT9001"],
+     [os.path.join(FIXTURES, "gates", "policy_cutoff_clean.json"), os.path.join(FIXTURES, "gates", "identities_clean.json"),
+      os.path.join(FIXTURES, "gates", "reviews_clean.json"), os.path.join(FIXTURES, "gates", "routes_fixture.jsonl")]),
+    # 5 Sep 2026 (later still) — Derek: a cheap model's wrong "nothing here" must never close a lead.
+    # A negative's verdict is computed from strong controlled reads with geometry (R): the fixture
+    # plants a Sonnet-only "read", a half-covered unit, a controls-failed run, a categorical claim
+    # with no support, a missing reopen_when and a one-reader closing negative.
+    ("check_negatives.py",
+     [os.path.join(FIXTURES, "gates", "negatives_fixture.json"), os.path.join(FIXTURES, "gates", "runs_fixture.json"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json"), os.path.join(FIXTURES, "gates", "events_fixture.json")],
+     ["N901", "N902", "claude-sonnet", "50%", "reopen_when", "closes_slot 331", "E0306"],
+     [os.path.join(FIXTURES, "gates", "negatives_clean.json"), os.path.join(FIXTURES, "gates", "runs_fixture.json"),
+      os.path.join(FIXTURES, "gates", "policy_fixture.json"), os.path.join(FIXTURES, "gates", "events_clean.json")]),
 ]
 
 

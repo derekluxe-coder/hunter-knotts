@@ -2,8 +2,9 @@
 
 Takes a JSON job list, runs N concurrent headless Claude readers (each in its
 own blind folder, controls first, per reading_engine), and writes results to
-a JSONL. Bulk tier = sonnet (finding aid). Decisive words still go through
-reading_engine.py ONE at a time at opus — fan_out never spends opus votes.
+a JSONL. Since 5 Sep 2026 there is NO cheap tier (Sonnet removed on Derek's word):
+every job runs at claude-opus with controls. Decisive words still go through
+reading_engine.py ONE at a time so the one-vote rule holds.
 
 Job shape:
   {"id": "...", "image": "path.jpg" | "base": "IIIFID", "region": [x,y,w,h],
@@ -50,7 +51,9 @@ def run_job(job: dict, tier: str, results_path: str) -> dict:
         entries = re_eng.build_blind_folder(run_dir, target, controls)
         prompt = re_eng.make_prompt(entries, job["question"])
         open(os.path.join(run_dir, "prompt.txt"), "w", encoding="utf-8").write(prompt)
-        reader = "claude-sonnet" if tier != "decisive" else "claude-opus"
+        # 5 Sep 2026: Sonnet removed on Derek's word - there is no bulk tier. Every fan-out job runs
+        # at a strong reader with controls, or it does not run. (A cheap "nothing here" once closed a lead.)
+        reader = "claude-opus"
         out, err = re_eng.run_claude(reader, prompt, run_dir)
         open(os.path.join(run_dir, "transcript.txt"), "w", encoding="utf-8").write(out)
         parsed = re_eng.parse_final(out) or {}

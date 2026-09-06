@@ -1,12 +1,62 @@
 {
- "generated": "2026-09-05T18:39:40",
+ "generated": "2026-09-06T00:29:35",
  "summary": {
   "chart_persons": 122,
   "events_total": 301,
   "single_witness": 235,
   "two_docs_plus": 66,
   "readings_recorded": 120,
-  "imageless_citations": 26
+  "imageless_citations": 26,
+  "identity_blocks": 0,
+  "reviews": 0,
+  "reviews_void": 0,
+  "routes_logged": 0,
+  "grandfathered_confirmed_before_gates": 228,
+  "gates_cutoff_event": "E0301",
+  "negatives_by_strength": {
+   "UNSTRUCTURED": 23,
+   "WEAK": 2,
+   "NONE": 4,
+   "PARTIAL": 4
+  },
+  "legacy_negative_overclaims": [
+   "N019",
+   "N020",
+   "N034",
+   "N035",
+   "N037"
+  ],
+  "banned_reader_dependencies": {
+   "events": [
+    "E0240",
+    "E0268",
+    "E0269",
+    "E0272",
+    "E0273",
+    "E0283",
+    "E0284",
+    "E0285",
+    "E0286",
+    "E0290",
+    "E0291",
+    "E0292",
+    "E0294",
+    "E0295"
+   ],
+   "readings": [
+    "E0226-samuel-1944-obit",
+    "E0240-1880-stephens-household",
+    "E0272-lines23-29",
+    "E0273-lines22-25",
+    "E0275-lines71-72",
+    "E0277-line92",
+    "E0294-household"
+   ],
+   "negatives": [
+    "N019",
+    "N020"
+   ]
+  }
  },
  "events": {
   "E0001": {

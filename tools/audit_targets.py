@@ -2,7 +2,7 @@
 
 For every chart person (ahn set), enumerate the LINK events that attach them
 to the tree (the documents establishing parentage / marriage / identity that
-carry their quote), and emit one fan_out job per event: a sonnet bulk read of
+carry their quote), and emit one fan_out job per event: a controlled strong-reader (opus) read of
 the cited document asking "is the quoted text actually on this page, and do
 the load-bearing names/dates read as recorded?" Mismatches become follow-up
 decisive jobs (opus, one vote) for the orchestrator.

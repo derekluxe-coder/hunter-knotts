@@ -1,0 +1,83 @@
+[
+ {
+  "reading_id": "E0301-fullname",
+  "image": "media/401_test_certificate.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 2,
+  "text_read": "Testman Example",
+  "hand": "typed"
+ },
+ {
+  "reading_id": "E0302-father",
+  "image": "media/401_test_certificate.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 3,
+  "text_read": "Test F[a/o]ther",
+  "hand": "handwritten",
+  "engine_targets": [
+   "t-father"
+  ]
+ },
+ {
+  "reading_id": "E0303-line5",
+  "image": "media/402_test_census.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 2,
+  "text_read": "Testman Example 31",
+  "hand": "handwritten",
+  "engine_targets": [
+   "t-line5"
+  ]
+ },
+ {
+  "reading_id": "E0304-burial",
+  "image": "media/403_test_no_route.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 2,
+  "text_read": "Parkview"
+ },
+ {
+  "reading_id": "E0305-occ",
+  "image": "media/401_test_certificate.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 3,
+  "text_read": "Farmer",
+  "hand": "handwritten",
+  "engine_targets": [
+   "t-occ"
+  ]
+ },
+ {
+  "reading_id": "E0306-late-word",
+  "hand": "handwritten",
+  "engine_targets": [
+   "E0306-late"
+  ],
+  "text": "TEST banned reader after the ban"
+ }
+]

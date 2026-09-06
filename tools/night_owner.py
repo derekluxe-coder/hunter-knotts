@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""night_owner.py — ONE session on the record at a time (5 Sep 2026).
+
+Two Claude sessions and a retired ZCode timer were found working the same repo on the
+afternoon of 5 Sep. The one-writer rule was prose. This makes the observable half of
+it a command every session runs before it touches record/, before it schedules a night
+run, and at 1 AM before a night run starts:
+
+    python tools/night_owner.py            # exit 0 = QUIET (no other session active), exit 1 = ACTIVE
+    python tools/night_owner.py --minutes 45
+    python tools/night_owner.py --ignore job_068_probe,job_069_integrate   # my own earlier jobs
+
+ACTIVE means: out/runner.log shows a job started within the window, or out/jobs/running/ holds
+an executing .cmd, or a .cmd is queued and unexecuted, or a reading-engine run folder was
+created within the window (ZCode's 8 AM / 2 PM firings showed up only there). A session
+that sees ACTIVE does not edit record/, run the runner, or touch Chrome; it says so and
+waits. The scheduling half (do not create a second night trigger) lives in the reminder
+text and NEXT_SESSION section 0 and cannot be checked from the repo; that is recorded as
+UNENFORCED in record/rules.json.
+"""
+import argparse, datetime as dt, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--minutes", type=int, default=45)
+    ap.add_argument("--ignore", default="", help="comma-separated job names that are THIS session's own (probe, a failed first attempt); "
+                                                 "they do not count as another session. Naming them here is the audit trail.")
+    a = ap.parse_args()
+    now = dt.datetime.now()
+    window = dt.timedelta(minutes=a.minutes)
+    signs = []
+    # When this runs INSIDE a runner job, that job is us, not another session: out/runner.ps1
+    # exports JOB=<path of the executing .cmd>; ignore that one job everywhere below.
+    self_job = os.path.splitext(os.path.basename(os.environ.get("JOB", "")))[0]
+    own = {x.strip() for x in a.ignore.split(",") if x.strip()} | ({self_job} if self_job else set())
+    rl = os.path.join(ROOT, "out", "runner.log")
+    if os.path.exists(rl):
+        lines = open(rl, encoding="utf-8", errors="replace").read().strip().splitlines()
+        for ln in lines[-40:]:
+            m = re.match(r"\[(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)\]\s+running\s+(\S+)", ln)
+            if m:
+                if m.group(2) in own:
+                    continue
+                t = dt.datetime.fromisoformat(m.group(1))
+                if now - t <= window:
+                    signs.append(f"runner job {m.group(2)} started {m.group(1)}")
+    jobs = os.path.join(ROOT, "out", "jobs")
+    if os.path.isdir(jobs):
+        # out/runner.ps1 keeps a permanent out/jobs/running/ DIRECTORY and moves the executing
+        # .cmd into it; the directory's existence means nothing, a .cmd inside it means a job
+        # is executing right now (5 Sep 2026: the first version of this check read the bare
+        # directory as ACTIVE and would have blocked every session forever).
+        running = os.path.join(jobs, "running")
+        if os.path.isfile(running):
+            signs.append("out/jobs/running marker file present (a job is executing)")
+        elif os.path.isdir(running):
+            executing = [f for f in os.listdir(running) if f.endswith(".cmd") and os.path.splitext(f)[0] not in own]
+            if executing:
+                signs.append(f"job executing now: {executing[:3]}")
+        queued = [f for f in os.listdir(jobs) if f.endswith(".cmd")]
+        if queued:
+            signs.append(f"queued unexecuted job(s): {queued[:5]}")
+    eng = os.path.join(ROOT, "scratch", "vision_test", "engine")
+    if os.path.isdir(eng):
+        for d in os.listdir(eng):
+            m = re.search(r"__(\d{8}_\d{6})$", d)
+            if m:
+                try:
+                    t = dt.datetime.strptime(m.group(1), "%Y%m%d_%H%M%S")
+                except ValueError:
+                    continue
+                if now - t <= window:
+                    signs.append(f"engine run folder {d} created {m.group(1)}")
+    if signs:
+        print(f"NIGHT OWNER: ACTIVE — another session appears to be working the record (window {a.minutes} min):")
+        for s in signs[:8]:
+            print("   - " + s)
+        print("   -> do not edit record/, do not drop runner jobs, do not touch Chrome or the research browser. Wait or hand off.")
+        return 1
+    print(f"NIGHT OWNER: QUIET — no runner job, marker, queued job or engine run in the last {a.minutes} min. Clear to work.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

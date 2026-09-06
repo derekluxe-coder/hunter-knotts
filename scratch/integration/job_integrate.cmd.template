@@ -1,0 +1,37 @@
+@echo off
+REM job_NNN_integrate.cmd - integrate the off-line build (cloud snapshot commit 3bcad4a) - 5 Sep 2026
+REM Runs ONLY through out\runner2.cmd, ONLY after: Derek says the other session has published and closed,
+REM tools\night_owner.py says QUIET, every file in scratch\integration\files.txt is on disk and md5-verified.
+REM ASCII only. No token is printed: netlify.py reads NETLIFY_AUTH_TOKEN from the environment / secrets.env.
+set PYTHONUTF8=1
+cd /d C:\Users\derek\hunter-knotts
+echo === [1] status before (must show only the integration files)
+git status --short
+echo === [2] cutoffs from the record (refuses if the gates are already in use)
+python tools\set_gate_cutoffs.py --confirm
+if errorlevel 1 goto fail
+echo === [3] rules gate
+python rules_gate.py
+if errorlevel 1 goto fail
+echo === [4] ledger, then publish gate (must be READY)
+python tools\build_ledger.py
+if errorlevel 1 goto fail
+python publish.py
+if errorlevel 1 goto fail
+echo === [5] deploy + live check
+python publish.py --deploy
+if errorlevel 1 goto fail
+python publish.py --verify-live
+if errorlevel 1 goto fail
+echo === [6] commit (ASCII) and push
+git add -A -- NEXT_SESSION.md crop.py integrity.py publish.py rules_gate.py record rules tools scratch\integration
+git commit -m "prose to checks: identity, review, route-log, reader-policy, cutoff-lock and negatives gates; Sonnet removed on Derek word; round-robin lines; standing dig; night owner; zcode courier reader (built 5 Sep 2026 PM, integrated after the other session closed)"
+if errorlevel 1 goto fail
+git push origin main
+if errorlevel 1 goto fail
+git log -3 --oneline
+echo === INTEGRATION DONE
+exit /b 0
+:fail
+echo === INTEGRATION STOPPED - see above; nothing after the failing step ran
+exit /b 1

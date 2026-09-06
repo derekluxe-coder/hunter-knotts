@@ -1,0 +1,31 @@
+[
+ {
+  "reading_id": "E0301-fullname",
+  "image": "media/401_test_certificate.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 2,
+  "text_read": "Testman Example",
+  "hand": "typed"
+ },
+ {
+  "reading_id": "E0303-line5",
+  "image": "media/402_test_census.jpg",
+  "box_fractional": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "scale": 2,
+  "text_read": "Testman Example 31",
+  "hand": "handwritten",
+  "engine_targets": [
+   "t-line5"
+  ]
+ }
+]

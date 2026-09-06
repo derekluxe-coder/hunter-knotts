@@ -1,0 +1,79 @@
+[
+ {
+  "event_id": "E0299",
+  "type": "death",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "quote": "old - before cutoff, exempt"
+ },
+ {
+  "event_id": "E0301",
+  "type": "death",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "quote": "FULL NAME Testman Example",
+  "note": "VIOLATION: no identity block for ahn 46 x media/401 - wait, ID901 covers 401; see E0304"
+ },
+ {
+  "event_id": "E0302",
+  "type": "parentage",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/401_test_certificate.jpg",
+   "media/402_test_census.jpg"
+  ],
+  "quote": "NAME OF FATHER Test Father",
+  "parents": [
+   "Test Father",
+   "Test Mother"
+  ]
+ },
+ {
+  "event_id": "E0303",
+  "type": "attribute",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/402_test_census.jpg"
+  ],
+  "quote": "Testman Example 31 farmer"
+ },
+ {
+  "event_id": "E0304",
+  "type": "burial",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/403_test_no_route.jpg"
+  ],
+  "quote": "Parkview"
+ },
+ {
+  "event_id": "E0305",
+  "type": "attribute",
+  "person_ahn": 46,
+  "confidence": "PROBABLE",
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "quote": "OCCUPATION Farmer"
+ },
+ {
+  "event_id": "E0306",
+  "person_ahn": 64,
+  "person_name": "Thomas Hunter",
+  "type": "census",
+  "date": "1850",
+  "place": "Jessamine Co.",
+  "confidence": "PROBABLE",
+  "source_ids": [],
+  "basis": "TEST: no other Hunter household in the county appears on this page"
+ }
+]

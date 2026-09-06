@@ -1,0 +1,122 @@
+[
+ {
+  "negative_id": "N901",
+  "date": "2026-09-06",
+  "searched_for": "TEST Hein- surnames in the H-block of frames 16-19",
+  "where": "test",
+  "result": "NEGATIVE: NO HEINLEIN CELL EXISTS IN FRAMES 16-19. Sonnet scanned 17; Opus read 16 and half of 18.",
+  "source_ids": [],
+  "coverage": {
+   "kind": "images",
+   "unit": "frame",
+   "range_declared": [
+    16,
+    19
+   ],
+   "units": {
+    "16": {
+     "status": "read",
+     "image": "frame16.jpg",
+     "roi": [
+      1800,
+      0,
+      600,
+      2400
+     ],
+     "read_by": [
+      "neg-f16-a__claude-opus__x",
+      "neg-f16-b__claude-opus__x",
+      "neg-f16-a__cowork-fable__x"
+     ]
+    },
+    "17": {
+     "status": "read",
+     "image": "frame17.jpg",
+     "roi": [
+      1800,
+      0,
+      600,
+      2400
+     ],
+     "read_by": [
+      "neg-f17__claude-sonnet__x"
+     ]
+    },
+    "18": {
+     "status": "read",
+     "image": "frame18.jpg",
+     "roi": [
+      1800,
+      0,
+      600,
+      2400
+     ],
+     "read_by": [
+      "neg-f18__claude-opus__x"
+     ]
+    },
+    "19": {
+     "status": "read",
+     "image": "frame19.jpg",
+     "roi": [
+      1800,
+      0,
+      600,
+      2400
+     ],
+     "read_by": [
+      "neg-f19__claude-opus__x"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "negative_id": "N902",
+  "date": "2026-09-06",
+  "searched_for": "TEST closing negative without two readers",
+  "where": "test",
+  "result": "[STRONG: 1/1 units read by a strong reader] nothing in the column.",
+  "source_ids": [],
+  "closes_slot": 331,
+  "reopen_when": [
+   "a native-resolution scan of frame 16 becomes available"
+  ],
+  "coverage": {
+   "kind": "images",
+   "unit": "frame",
+   "units": {
+    "16": {
+     "status": "read",
+     "image": "frame16.jpg",
+     "roi": [
+      1800,
+      0,
+      600,
+      1200
+     ],
+     "read_by": [
+      "neg-f16-a__claude-opus__x"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "negative_id": "N800",
+  "date": "2026-09-02",
+  "searched_for": "TEST legacy overclaim (before the cutoff)",
+  "where": "test",
+  "result": "NEGATIVE: NO HEINLEIN CELL EXISTS.",
+  "source_ids": [],
+  "coverage": {
+   "kind": "images",
+   "unit": "frame",
+   "units": {
+    "16": {
+     "status": "not_read"
+    }
+   }
+  }
+ }
+]

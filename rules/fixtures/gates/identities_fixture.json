@@ -1,0 +1,77 @@
+[
+ {
+  "identity_id": "ID901",
+  "person_ahn": 46,
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "facts": [
+   {
+    "type": "name",
+    "claim": "Testman Example",
+    "from": [
+     "media/401_test_certificate.jpg",
+     "media/402_test_census.jpg"
+    ]
+   },
+   {
+    "type": "relationship",
+    "claim": "wife Margaret born North Carolina",
+    "from": [
+     "media/401_test_certificate.jpg",
+     "media/402_test_census.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "Madison County",
+    "from": [
+     "media/401_test_certificate.jpg",
+     "media/402_test_census.jpg"
+    ]
+   },
+   {
+    "type": "date",
+    "claim": "born 1848",
+    "from": [
+     "media/401_test_certificate.jpg"
+    ]
+   }
+  ],
+  "established": "2026-09-05",
+  "by": "E0302"
+ },
+ {
+  "identity_id": "ID902",
+  "person_ahn": 46,
+  "source_ids": [
+   "media/402_test_census.jpg"
+  ],
+  "facts": [
+   {
+    "type": "name",
+    "claim": "Testman Example",
+    "from": [
+     "media/402_test_census.jpg"
+    ]
+   },
+   {
+    "type": "name",
+    "claim": "Testman",
+    "from": [
+     "media/402_test_census.jpg"
+    ]
+   },
+   {
+    "type": "name",
+    "claim": "Example",
+    "from": [
+     "media/402_test_census.jpg"
+    ]
+   }
+  ],
+  "established": "2026-09-05",
+  "by": "E0303",
+  "note": "ILLEGAL: names only"
+ }
+]

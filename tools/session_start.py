@@ -24,6 +24,19 @@ def section(title):
 
 def main():
     print(f"SESSION START — {dt.datetime.now():%Y-%m-%d %H:%M} — {ROOT}")
+    section("ONE SESSION AT A TIME (tools/night_owner.py) — if ACTIVE, stop here")
+    print(sh(sys.executable, os.path.join(ROOT, "tools", "night_owner.py")) or "(night_owner unavailable)")
+    section("THE MACHINE-READ POLICY (record/policy.json) — who does what; the gates enforce the numbers")
+    try:
+        pol = json.load(open(os.path.join(REC, "policy.json"), encoding="utf-8"))
+        for k, v in (pol.get("roles") or {}).items():
+            if not k.startswith("_"):
+                print(f"  {k:40s} {v}")
+        c = pol.get("cutoffs") or {}
+        print(f"  gates N/O/P/Q apply to events after {c.get('event_id_after')} and media after {c.get('media_number_after')} (set {c.get('set_on')})")
+        print("  tools: route.py (name the route FIRST) · identity.py (identity block) · review_pack.py / review_ingest.py (blind reviews with a decoy) · negative.py (computed verdicts; open-routes) · night_report.py (per-line report)")
+    except Exception as e:
+        print(f"  (policy.json unreadable: {e})")
     section("last five commits (the true recent history)")
     print(sh("git", "log", "-5", "--format=%h %ci  %s") or "(no git)")
     section("branch / remote / sync")

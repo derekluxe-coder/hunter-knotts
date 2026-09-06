@@ -9,11 +9,11 @@
  },
  "database.html": {
   "bytes": 457708,
-  "sha256": "08332a78828ef5c14181149acdd2081199c71992edf09cd03a4de5a29cb38287"
+  "sha256": "1f177a1b4b185237c8ef8841cdc6e5467b934cf8eb1e30ccd389896aca3d2e5f"
  },
  "index.html": {
   "bytes": 1154919,
-  "sha256": "fdde4fed51a9a6d67453fa53c31c173412dd092a73b7882fffaa38eb2c21e759"
+  "sha256": "42bb3d0418fe79f2ba9b53faa3cc70fdf43b6c823df21a785e0e8a65fd5b7c4e"
  },
  "media/009_Thomas_Reynolds_Catherine_Willis_Marriage_Bond.jpeg": {
   "bytes": 611790,
@@ -1596,16 +1596,16 @@
   "sha256": "ffe2c03a3498d9479a3b3b598610e0942794de461dbc9faeb8a44e0f08b25ea4"
  },
  "record/.tool_hashes.json": {
-  "bytes": 429,
-  "sha256": "4247deb0815415a5c5d921a22cc4ff86dc2009e66478202f0875579e4dc7990e"
+  "bytes": 1773,
+  "sha256": "2ccf48cb008208557e420904308197b1e641ea3d57af1e3ef1d37761b36678bc"
  },
  "record/CONFIDENCE_POLICY.md": {
   "bytes": 5341,
   "sha256": "a22dbbb24871531572f1ea964e87d1ab048beb07fff313027e2b6008ac896ae3"
  },
  "record/RESUME.md": {
-  "bytes": 31371,
-  "sha256": "b1c8daf6f8e8b5cccc1b3eb28e21300f2f5e4cdbeed86ba9b2ce55dc7b02703d"
+  "bytes": 36557,
+  "sha256": "4f7b6b4eafb661ee5a9f91adabbbb720d9ba3d96bc0d248ff2d920b8cc233d04"
  },
  "record/archives/git_history_before_github_2026-09-04.txt": {
   "bytes": 732191,
@@ -1673,15 +1673,19 @@
  },
  "record/hunter-knotts.ged": {
   "bytes": 92854,
-  "sha256": "e142e76cc954aaf55ef290dd8a1cb7c3703a7abd2ecc1105982b9fbaecb8c4b2"
+  "sha256": "0fa4727afc71b2f15c7d65cb25e6e9b934133214ceb1ba5dae55c450bb1eb8d8"
+ },
+ "record/identities.json": {
+  "bytes": 2,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
  },
  "record/idmap.json": {
   "bytes": 5728,
   "sha256": "095689b1451752bf3f4f234dc1f7691f336bf32347a787215656f94aa21a72cb"
  },
  "record/integrity.py": {
-  "bytes": 33093,
-  "sha256": "af2b44f5f3d257800f574778ca2fb3fdcdff32d3d15c9a031325a4d19dcfa434"
+  "bytes": 39839,
+  "sha256": "476378027602705fbc4986a851eb5b4b48f2688f11afcc5075fc029637bbe2ea"
  },
  "record/log.md": {
   "bytes": 459004,
@@ -1707,17 +1711,21 @@
   "bytes": 739803,
   "sha256": "25f08e8dba1a8d6aab35ce861eaa102581595cce87c21e781e62151629711e74"
  },
+ "record/policy.json": {
+  "bytes": 10298,
+  "sha256": "93e7e9e0cbce606033820deb69e470b44ebb62bcc839e437f961ad3a4372c4aa"
+ },
  "record/priorities.json": {
-  "bytes": 922,
-  "sha256": "98ab07501a717e802fa1ffbadb6ff8c0f9027a65fc797bd364f4043330ed1b03"
+  "bytes": 2343,
+  "sha256": "d0b83dadb0f292bc8a264ce2370fef1ffcb65f669989587e18b8745f0c786186"
  },
  "record/prose.json": {
   "bytes": 511699,
   "sha256": "c173df660ce1b42efb360f82cac45030a32046a5c2a47d7ab325b33d6b251a00"
  },
  "record/publish.py": {
-  "bytes": 54907,
-  "sha256": "b6b3043369a5b55b456c481d5e6651540a58eeb4cf05551dcca8f3de939cc5d4"
+  "bytes": 55953,
+  "sha256": "8307e0bd48dd7e90a908304d86224b2b4523db3b9c66b206171fa167fe087fed"
  },
  "record/read_log.jsonl": {
   "bytes": 40553,
@@ -1731,17 +1739,29 @@
   "bytes": 107654,
   "sha256": "60e1ecabe6db16ab7a48ffe70b64e5060303a4221e99cb91e4289a4332aa9c3c"
  },
+ "record/reviews.json": {
+  "bytes": 2,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ "record/routes_log.jsonl": {
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
  "record/rules.json": {
-  "bytes": 62170,
-  "sha256": "4874ffddbc17dfe260d7463f815114d556900df3799f4c73154c8332941e1257"
+  "bytes": 76591,
+  "sha256": "f0cd1245be4d16d46af78ac04083a722ac13dae7dbe1f1635c2a631a57dfc828"
  },
  "record/sources.json": {
   "bytes": 338753,
   "sha256": "c935eae5390128b7b8d62ac53502dfa4f4cc129024dcd38b37d6e1d3eed5d634"
  },
+ "record/veins.json": {
+  "bytes": 462,
+  "sha256": "7f2e6892cefb64b644ce78a3212f02031b2408572732e45a8569c3787ef38f12"
+ },
  "record/verification_ledger.json": {
-  "bytes": 41588,
-  "sha256": "2389beb499e8ca2d1b729b34dbfc22a383d4416ebba97810baa85e2a40174c2f"
+  "bytes": 42486,
+  "sha256": "85b778675202a9fa43f2539d08e088a88995262232fd4db589dc83463a183ee2"
  },
  "record/verify.py": {
   "bytes": 4318,

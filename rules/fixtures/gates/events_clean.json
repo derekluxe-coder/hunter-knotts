@@ -1,0 +1,43 @@
+[
+ {
+  "event_id": "E0299",
+  "type": "death",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "quote": "old"
+ },
+ {
+  "event_id": "E0301",
+  "type": "death",
+  "person_ahn": 46,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "quote": "FULL NAME Testman Example"
+ },
+ {
+  "event_id": "E0305",
+  "type": "attribute",
+  "person_ahn": 46,
+  "confidence": "PROBABLE",
+  "source_ids": [
+   "media/401_test_certificate.jpg"
+  ],
+  "quote": "OCCUPATION Farmer"
+ },
+ {
+  "event_id": "E0306",
+  "person_ahn": 64,
+  "person_name": "Thomas Hunter",
+  "type": "census",
+  "date": "1850",
+  "place": "Jessamine Co.",
+  "confidence": "PROBABLE",
+  "source_ids": [],
+  "basis": "TEST: no other Hunter household in the county appears on this page (search recorded as N901)"
+ }
+]

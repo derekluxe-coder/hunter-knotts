@@ -1,0 +1,173 @@
+[
+ {
+  "run_id": "t-father__cowork-opus__x",
+  "target_id": "t-father",
+  "reader": "cowork-opus",
+  "status": "OK",
+  "controls_ok": true
+ },
+ {
+  "run_id": "t-line5__cowork-opus__x",
+  "target_id": "t-line5",
+  "reader": "cowork-opus",
+  "status": "OK",
+  "controls_ok": true
+ },
+ {
+  "run_id": "t-line5__cowork-fable__x",
+  "target_id": "t-line5",
+  "reader": "cowork-fable",
+  "status": "OK",
+  "controls_ok": true
+ },
+ {
+  "run_id": "t-occ__cowork-opus__x",
+  "target_id": "t-occ",
+  "reader": "cowork-opus",
+  "status": "OK",
+  "controls_ok": true
+ },
+ {
+  "run_id": "t-occ__claude-sonnet__x",
+  "target_id": "t-occ",
+  "reader": "claude-sonnet",
+  "status": "OK",
+  "controls_ok": true
+ },
+ {
+  "run_id": "t-occ__cowork-fable__x",
+  "target_id": "t-occ",
+  "reader": "cowork-fable",
+  "status": "VOID",
+  "controls_ok": false
+ },
+ {
+  "run_id": "neg-f16-a__claude-opus__x",
+  "target_id": "neg-f16-a",
+  "reader": "claude-opus",
+  "ts": "20260906_010000",
+  "status": "OK",
+  "controls_ok": true,
+  "answer": "no Hei- entries",
+  "target_spec": {
+   "image": "frame16.jpg",
+   "base": null,
+   "region": [
+    1800,
+    0,
+    600,
+    1200
+   ],
+   "scale": 3
+  }
+ },
+ {
+  "run_id": "neg-f16-b__claude-opus__x",
+  "target_id": "neg-f16-b",
+  "reader": "claude-opus",
+  "ts": "20260906_010100",
+  "status": "OK",
+  "controls_ok": true,
+  "answer": "no Hei- entries",
+  "target_spec": {
+   "image": "frame16.jpg",
+   "base": null,
+   "region": [
+    1800,
+    1150,
+    600,
+    1250
+   ],
+   "scale": 3
+  }
+ },
+ {
+  "run_id": "neg-f16-a__cowork-fable__x",
+  "target_id": "neg-f16-a",
+  "reader": "cowork-fable",
+  "ts": "20260906_010200",
+  "status": "OK",
+  "controls_ok": true,
+  "answer": "no Hei- entries",
+  "target_spec": {
+   "image": "frame16.jpg",
+   "base": null,
+   "region": [
+    1800,
+    0,
+    600,
+    2400
+   ],
+   "scale": 3
+  }
+ },
+ {
+  "run_id": "neg-f17__claude-sonnet__x",
+  "target_id": "neg-f17",
+  "reader": "claude-sonnet",
+  "ts": "20260906_010300",
+  "status": "OK",
+  "controls_ok": true,
+  "answer": "none",
+  "target_spec": {
+   "image": "frame17.jpg",
+   "base": null,
+   "region": [
+    1800,
+    0,
+    600,
+    2400
+   ],
+   "scale": 3
+  }
+ },
+ {
+  "run_id": "neg-f18__claude-opus__x",
+  "target_id": "neg-f18",
+  "reader": "claude-opus",
+  "ts": "20260906_010400",
+  "status": "OK",
+  "controls_ok": true,
+  "answer": "none",
+  "target_spec": {
+   "image": "frame18.jpg",
+   "base": null,
+   "region": [
+    1800,
+    0,
+    600,
+    1200
+   ],
+   "scale": 3
+  }
+ },
+ {
+  "run_id": "neg-f19__claude-opus__x",
+  "target_id": "neg-f19",
+  "reader": "claude-opus",
+  "ts": "20260906_010500",
+  "status": "VOID",
+  "controls_ok": false,
+  "answer": null,
+  "target_spec": {
+   "image": "frame19.jpg",
+   "base": null,
+   "region": [
+    1800,
+    0,
+    600,
+    2400
+   ],
+   "scale": 3
+  }
+ },
+ {
+  "run_id": "t-late__claude-sonnet__20260906_010000",
+  "target_id": "E0306-late",
+  "reader": "claude-sonnet",
+  "ts": "20260906_010000",
+  "status": "OK",
+  "controls_ok": true,
+  "answer": "x"
+ }
+]
