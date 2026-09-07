@@ -108,6 +108,11 @@
 0 @P0014@ INDI
 1 NAME Fred /Kilgore/
 1 SEX M
+1 BIRT
+2 DATE 14 FEB 1908
+2 PLAC Alexandria, Monroe Township, Madison County, Indiana
+2 SOUR @S266@
+2 SOUR @S267@
 1 FAMC @F0014@
 1 FAMS @F0007@
 0 @P0015@ INDI
@@ -2293,4 +2298,12 @@
 1 TITL CAPTURED 6 Sep 2026 (morning session, lane B; Archive.org page image, native JP2, 2075x2968) - HISTORY OF THE OHIO FALLS CITIES AND THEIR COUNTIES, vol. II (1882), p. 159: the lists of New Albany…
 1 OBJE
 2 FILE media/359_Ohio_Falls_Cities_1882_vII_p159_New_Albany_council_Stephens.jpg
+0 @S266@ SOUR
+1 TITL CAPTURED 7 Sep 2026 (night run, lane A; Ancestry native tile capture, 2580x2176) - INDIANA STATE BOARD OF HEALTH, CERTIFICATE OF BIRTH, Registered No. 27970: 'FULL NAME OF CHILD Frederick Earle…
+1 OBJE
+2 FILE media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg
+0 @S267@ SOUR
+1 TITL CAPTURED 7 Sep 2026 (night run, lane A; Ancestry native tile capture, 4004x2648) - THIRTEENTH CENSUS OF THE UNITED STATES, 1910, State Indiana, County Madison, Monroe Township, Alexandria Ward 3,…
+1 OBJE
+2 FILE media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg
 0 TRLR

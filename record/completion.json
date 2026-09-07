@@ -40,26 +40,6 @@
   ]
  },
  {
-  "ahn": 28,
-  "name": "Elmer L. Kilgore",
-  "found": 0,
-  "negative": 0,
-  "todo": 11,
-  "missing": [
-   "birth",
-   "marriage",
-   "death",
-   "burial",
-   "obituary",
-   "census",
-   "state_census",
-   "draft_card",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
   "ahn": 9999,
   "name": "Clara L. Hunter",
   "found": 0,
@@ -93,25 +73,6 @@
    "state_census",
    "draft_card",
    "ssdi",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
-  "ahn": 14,
-  "name": "Fred Kilgore",
-  "found": 0,
-  "negative": 2,
-  "todo": 10,
-  "missing": [
-   "birth",
-   "marriage",
-   "burial",
-   "obituary",
-   "census",
-   "state_census",
-   "draft_card",
    "immigration",
    "directory_or_news",
    "probate_or_land"
@@ -169,6 +130,25 @@
    "obituary",
    "census",
    "state_census",
+   "immigration",
+   "directory_or_news",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 28,
+  "name": "Elmer L. Kilgore",
+  "found": 1,
+  "negative": 0,
+  "todo": 10,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "obituary",
+   "state_census",
+   "draft_card",
    "immigration",
    "directory_or_news",
    "probate_or_land"
@@ -679,6 +659,23 @@
    "burial",
    "obituary",
    "ssdi",
+   "immigration",
+   "directory_or_news",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 14,
+  "name": "Fred Kilgore",
+  "found": 2,
+  "negative": 2,
+  "todo": 8,
+  "missing": [
+   "marriage",
+   "burial",
+   "obituary",
+   "state_census",
+   "draft_card",
    "immigration",
    "directory_or_news",
    "probate_or_land"

@@ -1,0 +1,31 @@
+I've completed the stroke analysis. Here is my reading.
+
+## CONTROL WORDS
+
+**c1** — `B u t c h e r` → **Butcher**
+Capital B (top loop + bulging bowl); `u` (two pointed minims, rounded bottom); `t` (tall unlooped stem with a long crossbar sweeping left over the `u` and far right over the rest); `c` (large round letter); `h` (tall looped ascender + shoulder); `e` (loop with a partly-inked eye); word-final `r` (rise -> shoulder mass extending right -> downstroke landing to the *left* of the shoulder, blunt stop). High confidence.
+
+**c3** — `M a d i s o n` → **Madison**
+Capital M; `a` (closed oval); `d` (oval + tall stem, top at y~44); `i` with a clear separate dot (x~803); `s` (narrow pointed, small eye); `o`; final `n` (arch + collapsed second arch running out into a long exit). Good confidence.
+
+**c2** — `M o n r o e` → **Monroe** (moderate confidence)
+Capital M; closed oval; **two pointed minims** (apexes x~435, 525); `r` (minim at 630 + flat shoulder 645-745 + downstroke landing back left at ~710); a letter whose exit leaves at **x-height** with a small top flag (750-768) — that high exit is an `o`, not an `e`; then a terminal letter with a filled top loop, a down-left descent and a bottom sweep dipping below the line. I considered and rejected "Maurer" (it would require the 5th letter to be an `e`, but an `e` in this hand exits at the *baseline*, not at x-height). The terminal letter is the weakest link: its form does not match this hand's other `e`s, but its position after a high `o` exit explains that.
+
+## TARGET (t1, FATHER Full name box)
+
+**First name**, letter by letter:
+1. Ornate capital: small upper "z"-like loop + hairline flourish up-right, over a **large lower oval** with the connecting stroke crossing through it → **E**. (Not the same construction as the middle initial `L`, which rules that out; `O`/`S` cannot be *fully* excluded but fit worse.)
+2. **l** — tall looped ascender (top y~26), descends and sweeps right low into the next letter; no bowl (not `b`), no shoulder (not `h`).
+3. **[n | u] — unresolved.** Exactly **two** minims: apexes at x~575 and x~640, pointed tops, rounded bottoms, joined at the baseline. Roundness ratios 0.28 / 0.31 sit exactly between this hand's attested `n` (Monroe 0.14-0.18; Madison 0.27) and its `u` (Butcher 0.28). The strokes will not decide between `n` and `u`.
+4. **e** — round letter, roundness 0.45 (rounder than the confirmed `e` in *Kilgore*); eye filled with ink.
+5. **r** — rise → shoulder extending right (x 824-882) → downstroke landing left at x~805; identical construction to the word-final `r` of *Butcher*.
+
+**"Elmer" is not supported by the strokes.** An `m` requires three minims; horizontal cuts at y = 205/210/215 show exactly **three** letter-bodies between the `l` and the `r`, the third being the round `e`, and the top-edge profile from the `l`'s foot to the first apex is strictly monotonic — there is no lost hump hiding in the connector.
+
+**Middle initial:** `L` + period (clear top loop, diagonal, basal horizontal loop).
+
+**Surname:** `K` (stem + arms) - `i` (with its dot at x~1690) - `l` (tall loop) - `g` (small bowl + the only descender, dropping below the rule at x 1780-1860) - `o` (closed oval; `a` not fully excludable — both are closed ovals in this hand) - `r` (flat shoulder + downstroke) - `e` (clear eye, two ink runs at mid-height) → **Kilgore**.
+
+**Unresolvable strokes marked:** first-name letter 3 (n/u); the capital `E` is a reading, not a certainty; surname letter 5 is a closed oval read as `o`.
+
+FINAL CONTROLS: c1=Butcher c2=Monroe c3=Madison | TARGET: El[n|u]er L. Kilgore | CONFIDENCE: medium

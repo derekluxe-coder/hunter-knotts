@@ -5339,5 +5339,761 @@
   },
   "answer": "unresolvable",
   "confidence": "high"
+ },
+ {
+  "run_id": "bc1908-father-name__cowork-opus__20260907_073111",
+  "target_id": "bc1908-father-name",
+  "reader": "cowork-opus",
+  "ts": "20260907_073111",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    445,
+    812,
+    840,
+    130
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Butcher",
+   "c2": "Monroe",
+   "c3": "Madison"
+  },
+  "answer": "El[n|u]er L. Kilgore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "bc1908-father-name__cowork-fable__20260907_073112",
+  "target_id": "bc1908-father-name",
+  "reader": "cowork-fable",
+  "ts": "20260907_073112",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    445,
+    812,
+    840,
+    130
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Madison",
+   "c2": "Monroe",
+   "c3": "Butcher"
+  },
+  "answer": "Elmer L. Kilyare",
+  "confidence": "low"
+ },
+ {
+  "run_id": "bc1908-father-bplace__cowork-opus__20260907_073113",
+  "target_id": "bc1908-father-bplace",
+  "reader": "cowork-opus",
+  "ts": "20260907_073113",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    470,
+    1110,
+    800,
+    130
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Madison",
+   "c2": "Butcher",
+   "c3": "Monroe"
+  },
+  "answer": "Tipton - Co Ind.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "bc1908-father-bplace__cowork-fable__20260907_073113",
+  "target_id": "bc1908-father-bplace",
+  "reader": "cowork-fable",
+  "ts": "20260907_073113",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    470,
+    1110,
+    800,
+    130
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Butcher",
+   "c2": "Monroe",
+   "c3": "Madison"
+  },
+  "answer": "Tipton Co Ind.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "bc1908-mother-maiden__cowork-opus__20260907_073114",
+  "target_id": "bc1908-mother-maiden",
+  "reader": "cowork-opus",
+  "ts": "20260907_073114",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    1490,
+    815,
+    780,
+    125
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Butcher",
+   "c2": "Madison",
+   "c3": "Monroe"
+  },
+  "answer": "Hazel Walker",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "bc1908-mother-maiden__cowork-fable__20260907_073114",
+  "target_id": "bc1908-mother-maiden",
+  "reader": "cowork-fable",
+  "ts": "20260907_073114",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    1490,
+    815,
+    780,
+    125
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Madison",
+   "c2": "Butcher",
+   "c3": "Monroe"
+  },
+  "answer": "Hazel Walker",
+  "confidence": "high"
+ },
+ {
+  "run_id": "bc1908-mother-bplace__cowork-opus__20260907_073115",
+  "target_id": "bc1908-mother-bplace",
+  "reader": "cowork-opus",
+  "ts": "20260907_073115",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    1390,
+    1105,
+    855,
+    135
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c3': False, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "[B/D]utcher",
+   "c2": "Madison",
+   "c3": "Ma[u/n]ns"
+  },
+  "answer": "Howard Co. Ind.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "bc1908-mother-bplace__cowork-fable__20260907_073116",
+  "target_id": "bc1908-mother-bplace",
+  "reader": "cowork-fable",
+  "ts": "20260907_073116",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    1390,
+    1105,
+    855,
+    135
+   ],
+   "scale": 3
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     530,
+     292,
+     435,
+     92
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     600,
+     365,
+     340,
+     110
+    ],
+    "scale": 3
+   },
+   {
+    "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+    "base": null,
+    "region": [
+     650,
+     1225,
+     350,
+     115
+    ],
+    "scale": 3
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Madison",
+   "c2": "Butcher",
+   "c3": "Monroe"
+  },
+  "answer": "Howard Co Ind.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "cen1910-head-name__cowork-opus__20260907_091606",
+  "target_id": "cen1910-head-name",
+  "reader": "cowork-opus",
+  "ts": "20260907_091606",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+   "base": null,
+   "region": [
+    430,
+    1918,
+    480,
+    59
+   ],
+   "scale": 4
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1797,
+     210,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     930,
+     1958,
+     165,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1999,
+     290,
+     58
+    ],
+    "scale": 4
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Daughter",
+   "c2": "Wife",
+   "c3": "Head"
+  },
+  "answer": "Hilg??r, Elmer[+1 looped letter, f or J] — surname letters 5-6 unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "cen1910-head-name__cowork-fable__20260907_091606",
+  "target_id": "cen1910-head-name",
+  "reader": "cowork-fable",
+  "ts": "20260907_091606",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+   "base": null,
+   "region": [
+    430,
+    1918,
+    480,
+    59
+   ],
+   "scale": 4
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1797,
+     210,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     930,
+     1958,
+     165,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1999,
+     290,
+     58
+    ],
+    "scale": 4
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Head",
+   "c2": "Wife",
+   "c3": "Daughter"
+  },
+  "answer": "Kilgor, Elmer [surname ends in r + exit flick, no e formed; trailing tall mark after Elmer unresolved]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "cen1910-fredrick-relation__cowork-opus__20260907_091607",
+  "target_id": "cen1910-fredrick-relation",
+  "reader": "cowork-opus",
+  "ts": "20260907_091607",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+   "base": null,
+   "region": [
+    915,
+    2079,
+    220,
+    59
+   ],
+   "scale": 4
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1797,
+     210,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     930,
+     1958,
+     165,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1999,
+     290,
+     58
+    ],
+    "scale": 4
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Head",
+   "c2": "Wife",
+   "c3": "Daughter"
+  },
+  "answer": "Son",
+  "confidence": "high"
+ },
+ {
+  "run_id": "cen1910-fredrick-relation__cowork-fable__20260907_091608",
+  "target_id": "cen1910-fredrick-relation",
+  "reader": "cowork-fable",
+  "ts": "20260907_091608",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+   "base": null,
+   "region": [
+    915,
+    2079,
+    220,
+    59
+   ],
+   "scale": 4
+  },
+  "control_specs": [
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1797,
+     210,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     930,
+     1958,
+     165,
+     59
+    ],
+    "scale": 4
+   },
+   {
+    "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+    "base": null,
+    "region": [
+     915,
+     1999,
+     290,
+     58
+    ],
+    "scale": 4
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Head",
+   "c2": "Wife",
+   "c3": "Daughter"
+  },
+  "answer": "Son",
+  "confidence": "high"
  }
 ]

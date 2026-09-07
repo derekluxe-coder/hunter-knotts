@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Head",
+   "name": "hd",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Wife",
+   "name": "wf",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Daughter",
+   "name": "dt",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "read the surname and given name written in the NAME column on this line; letter by letter where uncertain, or unresolvable"
+  }
+ },
+ "NOT_FOR_READER": true
+}

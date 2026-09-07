@@ -1086,7 +1086,10 @@
   },
   "father_id": "P0028",
   "mother_id": "P0029",
-  "source_ids": [],
+  "source_ids": [
+   "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+   "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+  ],
   "notes": [
    "Born Windfall. Sibling set confirmed via Jerry Lee Kilgore's 2015 obituary. Buried Park View, Alexandria — FG 96796430, wife Margaret and four children linked there (contributor links, certificates queued). New conflict logged: FG shows the 1936 daughter as 1936–2022 against the living-person baseline — unreconciled."
   ],
@@ -1097,12 +1100,81 @@
    "yr": "1908 – 1979",
    "src": "FG 96796430 · Herald Bulletin 2015"
   },
-  "events": [],
-  "birth": null,
+  "events": [
+   {
+    "event_id": "E0306",
+    "type": "birth",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Alexandria, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "Registered No. 27970 | FULL NAME OF CHILD Frederick Earle Kilgore | County of Madison | Township of Monroe | City of Alexandria | Date of Birth Feb 14 1908  ||  1910: Fredrick - Son - M W 2 S",
+    "basis": "His own Indiana birth certificate, image 360, captured at native resolution. The name, the county, the township, the city and the date are on the certificate's face. Fred Kilgore (ahn 14) had no document of his own before this. CORROBORATION: the 1910 census (image 361) enters him aged 2 in April 1910, which is exactly consistent with a birth on 14 February 1908 and is an independent witness to the year. The DAY and the month rest on the certificate alone - a state birth certificate filed three weeks after the birth is the primary record of the event and nothing of equal rank exists to set beside it.",
+    "read_by": "Printed form text and the child's name read by the orchestrator at magnification; the handwritten parent fields carry two strong blind readers each (check Q).",
+    "person_id": "P0014"
+   },
+   {
+    "event_id": "E0307",
+    "type": "parentage",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Alexandria, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "FATHER Full Name El[?]er [Elmer or Elener] L. Kilgore [given name disputed on this document] | MOTHER Full Maiden Name Hazel Walker  ||  1910: Kilgore, Elmer - Head; Hazel - Wife; Fredrick - Son",
+    "basis": "TWO documents name the relationship for Fred himself. (1) His own 1908 birth certificate (image 360) names the father and the mother by full maiden name. (2) The 1910 census (image 361), whose schedule states, in the printed column header, 'Relationship of this person to the head of the family', enters him as SON in the household of the head Elmer Kilgore, with Hazel as Wife - 'Son' agreed by both strong readers. So the link 14 -> 28 and 14 -> 29 is CONFIRMED under CONFIDENCE_POLICY on a record that names the relationship for the person themselves, and it is corroborated by a second independent document rather than resting on one. NAME DISPUTE, carried openly: on the certificate the two strong readers split on the father's given name (cowork-opus 'El[n|u]er', matching Ancestry's index 'Elener'; cowork-fable 'Elmer'); on the census BOTH read 'Elmer'. ELMER is adopted on that agreement. The surname is disputed letter by letter in single reads (Kilgore / Kilyare / Hilg??r / Kilgor) and rests on the two documents together with both indexes. CORRECTED after review: the quote had presented the adopted reading as the certificate's own text. It does not read that way to everyone. Four independent looks at the certificate's father line split two and two - cowork-opus (blind) and the second-opinion reviewer RV004 read 'El[n|u]er' / 'Elener', both counting an e and a two-peak letter after the l, which is also how Ancestry's index renders it; cowork-fable (blind) and the verifier RV003 read 'Elmer', both counting three arcade humps. The certificate does NOT settle the given name. The 1910 census does: there the given name is read 'Elmer' by both blind readers AND by both reviewers, unanimously. ELMER therefore stands on the census, not on this certificate, and the certificate's line is carried as disputed.",
+    "read_by": "Blind engine reads: bc1908-father-name, bc1908-mother-maiden, cen1910-head-name, cen1910-fredrick-relation - each with a passing cowork-opus and cowork-fable run.",
+    "parents": [
+     "Elmer L. Kilgore",
+     "Hazel Walker"
+    ],
+    "person_id": "P0014"
+   },
+   {
+    "event_id": "E0311",
+    "type": "household",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1910-04",
+    "date_precision": "month",
+    "place": "Alexandria Ward 3, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg",
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "Fredrick - Son - M W 2 S  ||  FATHER Full Name El[?]er [Elmer or Elener] L. Kilgore [given name disputed on that document] | MOTHER Full Maiden Name Hazel Walker",
+    "basis": "The 1910 schedule states, in the printed column header, 'Relationship of this person to the head of the family'. Fredrick, aged 2, is entered as SON of the head Elmer Kilgore (image 361). 'Son' was read blind by cowork-opus and cowork-fable, controls passed, both agreeing. Aged 2 in April 1910 agrees with his birth on 14 Feb 1908 (image 360). CORROBORATION: his own 1908 birth certificate (image 360) names the same two people as his parents, so the relationship is stated for him on two independent records two years apart.",
+    "read_by": "Blind engine read cen1910-fredrick-relation: cowork-opus and cowork-fable, controls passed, agreed.",
+    "person_id": "P0014"
+   }
+  ],
+  "birth": {
+   "date": "1908-02-14",
+   "precision": "day",
+   "place": "Alexandria, Monroe Township, Madison County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+    "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+   ],
+   "event_id": "E0306"
+  },
   "death": null,
   "marriage": null,
   "burial": null,
-  "sourced": false
+  "sourced": true
  },
  {
   "id": "P0015",
@@ -3109,7 +3181,10 @@
   },
   "father_id": "P0048",
   "mother_id": "P0049",
-  "source_ids": [],
+  "source_ids": [
+   "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+   "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+  ],
   "notes": [
    "Widowed at 38 with nine children — Eldo's mirror across the aisle."
   ],
@@ -3120,12 +3195,48 @@
    "yr": "1882 – 1937",
    "src": "FG · record work"
   },
-  "events": [],
+  "events": [
+   {
+    "event_id": "E0308",
+    "type": "attribute",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Tipton County, Indiana (birthplace as stated)",
+    "source_ids": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FATHER ... Birthplace Tipton Co Ind.",
+    "basis": "His son's 1908 birth certificate (image 360) gives the father's birthplace as TIPTON CO. IND. - read blind by cowork-opus and cowork-fable, both controls passed, both agreeing (bc1908-father-bplace). PROBABLE and not CONFIRMED because a birthplace on a child's certificate is an informant statement about a third person, not that person's own record. This is the first statement of any kind about where Elmer L. Kilgore was born, and it points at the county the chart's Charles Kilgore (ahn 56) sits in. NOT blind-read, and so named as the orchestrator's own magnified read: the same line gives his age as 25 and his occupation as Butcher, which would put his birth about 1882-83; the 1910 census (image 361) gives his age as 27, agreeing.",
+    "read_by": "Blind engine read bc1908-father-bplace: cowork-opus and cowork-fable, controls passed, agreed.",
+    "person_id": "P0028"
+   },
+   {
+    "event_id": "E0310",
+    "type": "household",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1910-04",
+    "date_precision": "month",
+    "place": "Alexandria Ward 3, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "Kilgore, Elmer - Head - M W 27 M1 7 | Hazel - Wife - F W 25 M1 7 - 4 - 4 | Imogene - Daughter - F W 5 S | Russel - Son - M W 4 S | Fredrick - Son - M W 2 S | Ah[?]nah - Daughter - F W [6?]/12 S",
+    "basis": "1910 census, Alexandria Ward 3, E.D. 0114, sheet 9A, West Washington Street, house 808, dwelling 286, family 292 (image 361). The head's given name ELMER was read blind by cowork-opus and cowork-fable and both read it the same; the surname is disputed between them and rests on the two documents together. Three children beside Fred - Imogene, Russel and Ahwanah - each of whom has records of their own naming the same parents: the cheapest corroboration route for ahn 28 and 29. NOT blind-read: the ages, the marriage year and the child counts are the orchestrator's magnified read. CORRECTED after review: the youngest child's line was written up by the orchestrator from an unblind read as 'Ahwanah ... 3/12'. Neither reviewer supports that. The verifier (RV003) resolves the given name only as 'Ah[?]nah' and calls the age numerator unreadable at this resolution; the second opinion (RV004) reads the numerator as 6, matching that enumerator's 6 in '62', '65' and '26' and unlike his 3. The orchestrator's '3/12' is WITHDRAWN; the name and the numerator are carried as unresolved and owe a blind read. IDENTITY, added by the second-opinion reviewer: the census gives the head's occupation as 'Salesman, Butcher shop' - the certificate two years earlier gives the father's occupation as 'Butcher'. Same trade, same street, same wife, same son. DISCREPANCY, recorded: the 1908 certificate calls Frederick the 4th child of this mother with 3 then living; the 1910 census gives her 4 children born and 4 living after a fifth child, Ah[?]nah, appears in the household. The two counts cannot both be complete. Not resolved here. AFTER RE-REVIEW (RV005, RV006 - both AGREED): the surname's capital on the census is itself contested by the reviewers - the verifier matches it to this enumerator's H (as in Head, Hazel, Herron), the second opinion to his kick-leg K - so KILGORE on this sheet rests on the birth certificate, where the capital is unambiguously K, and not on the census hand. The verifier also reads the youngest child's given name as about seven letters (Ah...anah), longer than the bracket allows, and reports the dwelling and family numbers as struck through by tally marks and unverifiable from this image - the caption's 286 and 292 come from the index, not from the page.",
+    "read_by": "Blind engine read cen1910-head-name: cowork-opus and cowork-fable, controls passed; given name agreed, surname disputed.",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household. The father-mother-child triad inside it is independently corroborated by the 1908 birth certificate (image 360); the other three children, the ages and the marriage year are on this sheet alone and each child's own records are the named corroboration route.",
+    "person_id": "P0028"
+   }
+  ],
   "birth": null,
   "death": null,
   "marriage": null,
   "burial": null,
-  "sourced": false
+  "sourced": true
  },
  {
   "id": "P0029",
@@ -3142,6 +3253,7 @@
   "father_id": "P0050",
   "mother_id": "P0051",
   "source_ids": [
+   "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
    "prose:card-narrative"
   ],
   "notes": [
@@ -3155,6 +3267,23 @@
    "src": "Death cert 4117461 · 1900 census"
   },
   "events": [
+   {
+    "event_id": "E0309",
+    "type": "attribute",
+    "person_ahn": 29,
+    "person_name": "Hazel M. Walker",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "MOTHER Full Maiden Name Hazel Walker",
+    "basis": "Her son's 1908 birth certificate (image 360) gives the mother's full maiden name as HAZEL WALKER - read blind by cowork-opus and cowork-fable, both controls passed, both agreeing (bc1908-mother-maiden). The chart carried her as Hazel M. Walker on family prose with no document; this is her first. The middle initial M is NOT on this certificate. OWED, and deliberately not registered as a reading: the mother's BIRTHPLACE field on the same certificate reads 'Howard Co Ind.' to cowork-fable, but the cowork-opus run was VOID because a control crop clipped a capital, so it has one strong reader only and is a LEAD, not a fact. Re-ask with a re-cut control. NOT blind-read: her age 22 and occupation House Keeper are the orchestrator's magnified read; the 1910 census gives her age as 25. NOTED by the verifier: the chart carries her as 'Hazel M. Walker'; the MIDDLE INITIAL M is on neither document and comes from family prose. Only 'Hazel Walker' is documented.",
+    "read_by": "Blind engine read bc1908-mother-maiden: cowork-opus and cowork-fable, controls passed, agreed.",
+    "person_id": "P0029"
+   },
    {
     "event_id": "E0141",
     "type": "death",

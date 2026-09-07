@@ -1,0 +1,51 @@
+I have completed the stroke analysis. Here is my reading.
+
+## CONTROL WORDS
+
+**c1** — 7 letters, fine pen, right-slanted.
+- Initial capital: entry stroke from lower left, upper lobe and a closed lower lobe on the right → **B**
+- Two rounded valleys with pointed tops → **u**
+- Tall narrow looped ascender carrying a very long horizontal bar that overruns the whole word → **t**
+- Round letter, small hook at top-left, open bowl, no interior loop → **c** (not e: the counter is open on the right)
+- Tall looped ascender + shoulder arch → **h**
+- Small closed loop at x-height → **e**
+- Pointed shoulder with rising exit → **r**
+→ **Butcher**
+
+**c2** — thick pen; printed "of" precedes it.
+- Capital with initial hook + two arches → **M**
+- Closed bowl, one counter → **a**
+- Bowl + tall straight stem → **d**
+- Short V-stroke with a clear dot above → **i**
+- Narrow pointed filled stroke descending to baseline → **s**
+- Flattened closed form → **o**
+- Arch + long flat terminal → **n**
+→ **Madison**
+
+**c3** — same thick pen/hand as c2.
+- Capital M (initial hook + arches)
+- Bowl letter with **two** counters, exit leaving at mid/upper height → **o** (the exit height and top loop rule against a)
+- Two minims, rounded valleys at baseline → **n**
+- One minim with flat top and high exit → **r**
+- Short thick blob, counter inked shut, flat exit at x-height → **o**
+- Terminal: over the top, down-left, curl right along the baseline → **e**
+→ **Monroe**
+
+## TARGET (t1, MOTHER Full Maiden Name)
+
+Two words, clear word-space (a gap of ~250 px between them). Reference levels: baseline y~275, x-height top y~215, ascender top y~120.
+
+**Word 1:** capital with left stem, long crossbar, right stem → **H**; closed bowl → **a**; "3"-shaped top with a descender looping below the line → **z**; narrow loop at x-height → **e**; looped ascender with exit sweep → **l** → **Hazel** (secure — every letter has an unambiguous form).
+
+**Word 2:** capital with three peaks, last sweeping right → **W**; closed bowl with overhang → **a**; then **three** tall strokes, then a loop, then a shouldered stroke with a long rising terminal flourish.
+- Tall stroke 1: top y=135, visible open loop → **l** (matches this hand's looped l in "Hazel")
+- Tall stroke 2: top y=165 (~60% of ascender height), unlooped, foot ~1755
+- Tall stroke 3: top y=124 (full ascender height), unlooped single up-stroke, blunt inked tip, **pen lift at the top** (verified: clean white gap y~181-205), foot ~1815
+- Then: up-stroke to a peak, loop turning back down-left, crossing at baseline → **e**
+- Then: up-stroke, small shoulder, descent to baseline, long rising exit → **r**
+
+The two middle strokes are the only unresolved part. Their even 60-70 px spacing reads like two separate letters, but no real surname results from three separate ascenders (Wa-l-l-l-er, Wa-l-t-l-er, etc.). Reading them as a single **k** (unlooped stem + bow) gives the only coherent word and matches the baseline-foot count (l - k - e - r). Against it: the bow (y=124) is drawn taller than its stem (y=165), which is inverted from the normal form. "Walther" is excluded — an h would require an arch between stroke 3 and the e, and there is no ink at x-height between x=1850 and x=1940. "Walter"/"Waller" leave the third tall stroke unaccounted for.
+
+Reading: **Hazel Walker**, with the surname's middle cluster (the k) the weak point.
+
+FINAL CONTROLS: c1=Butcher c2=Madison c3=Monroe | TARGET: Hazel Walker | CONFIDENCE: medium

@@ -45,5 +45,101 @@
    "E0305": "AGREES"
   },
   "date": "2026-09-06T05:00:58"
+ },
+ {
+  "review_id": "RV003",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG003_verifier",
+  "transcript": "scratch/reviews/RV003.txt",
+  "decoy_id": "E0315",
+  "decoy_caught": true,
+  "decoy_alteration": "name Full -> Fall",
+  "covered": [
+   "E0306",
+   "E0307",
+   "E0308",
+   "E0309",
+   "E0310",
+   "E0311"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0309": "AGREES",
+   "E0311": "AGREES",
+   "E0315": "DISAGREES",
+   "E0306": "AGREES",
+   "E0307": "AGREES",
+   "E0310": "AGREES",
+   "E0308": "AGREES"
+  },
+  "date": "2026-09-07T10:33:26"
+ },
+ {
+  "review_id": "RV004",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG004_second_opinion",
+  "transcript": "scratch/reviews/RV004.txt",
+  "decoy_id": "E0313",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1910 -> 1911",
+  "covered": [],
+  "flagged": [
+   "E0307",
+   "E0310"
+  ],
+  "verdicts": {
+   "E0313": "DISAGREES",
+   "E0310": "DISAGREES",
+   "E0307": "DISAGREES"
+  },
+  "date": "2026-09-07T10:33:27"
+ },
+ {
+  "review_id": "RV005",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG009_verifier",
+  "transcript": "scratch/reviews/RV005.txt",
+  "decoy_id": "E0314",
+  "decoy_caught": true,
+  "decoy_alteration": "number 27 -> 28",
+  "covered": [
+   "E0307",
+   "E0310"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0314": "DISAGREES",
+   "E0310": "AGREES",
+   "E0307": "AGREES"
+  },
+  "date": "2026-09-07T11:00:16"
+ },
+ {
+  "review_id": "RV006",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG010_second_opinion",
+  "transcript": "scratch/reviews/RV006.txt",
+  "decoy_id": "E0316",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1910 -> 1920",
+  "covered": [
+   "E0307",
+   "E0310"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0316": "DISAGREES",
+   "E0310": "AGREES",
+   "E0307": "AGREES"
+  },
+  "date": "2026-09-07T11:00:16"
  }
 ]

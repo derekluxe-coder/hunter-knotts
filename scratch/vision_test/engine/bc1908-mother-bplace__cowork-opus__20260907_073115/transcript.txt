@@ -1,0 +1,60 @@
+I have completed the analysis. Here is my reading.
+
+---
+
+## Method
+
+All four images were read only as strokes: magnified crops (up to 900%), contrast-normalised renderings, plus column/row ink profiles and ASCII stroke maps to locate baselines, x-height, minim feet, arch tops, and connector heights. No external assumptions were used.
+
+---
+
+## CONTROL c1
+
+**Certain:** the six letters after the capital are **u - t - c - h - e - r**.
+- `u`: two rounded valleys with a sharp reversal at the top.
+- `t`: looped stem with a long crossbar that runs right, over the following letters.
+- `c`: Palmer-style c — small top curl over an open bowl.
+- `h`: tall ascender loop + shoulder; `e`: small loop; `r`: shoulder + terminal.
+
+**Unresolved: the capital.** Its top loop is cut off by the crop edge (ink runs to y=0). What survives: a thin up-stroke on the upper left; a heavy stroke descending from the top and bulging right into a single **closed oval sitting on the baseline**; and a heavy diagonal running from the oval's top-left down-left across the oval's left wall, ending in a small leftward curl at the base with **no exit stroke to the following "u"**.
+
+- Single continuous oval, no mid-height pinch, terminal at the bottom-left → **D**.
+- Oval occupies only the lower ~50-60% of the letter height, with a wedge/junction at mid-left → **B**.
+
+These cut opposite ways and the decisive top of the letter is missing. Reading: **[B or D]utcher** — I will not choose between them.
+
+## CONTROL c2
+
+**Madison.** M (three feet), a (bowl + right stem + counter), d (bowl + tall straight ascender, y_top~45), then a short minim, a long rising connector, a narrow baseline dip, a small ink-filled letter, and two arches with a long flat exit. An i-dot is present at x~806, y~50. The middle group (i-s-o) is compressed and partly filled with ink, so it is read from position and gestalt more than from separated strokes; the outer letters M-a-d ... n are secure.
+
+## CONTROL c3
+
+**Partly unresolved.** Secure: capital **M** (three descending strokes), then **a** (closed bowl with counter — it matches c2's "a" side-by-side, not c2's small filled "o"), then a run of **four minim strokes**, then a terminal letter (flat top, rounded cap, back-slanted descent to ~18px below the baseline, then a long rightward tail) which I read as a terminal **s**.
+
+The four minims split into two different pairs:
+- minims 1-2: deep **rounded valleys** with a sharp apex between → u-like
+- minims 3-4: **flat/arched tops** with pointed wedge bottoms → n-like
+
+But c2's own final "n" also has pointed tops, so the u/n distinction in this hand is not reliable. Reading: **Ma[u/n]ns** — i.e. "Mauns" or "Manns"; I cannot resolve the middle. There is no i-dot, no ascender, and no true descender in the word, which rules out any reading requiring b/d/f/h/k/l/t, i, or g/y/j.
+
+---
+
+## TARGET t1 — the Birthplace box
+
+The crop contains a single Birthplace field (one printed "...irthplace" label at the left; the only vertical rule, at x~1305, belongs to the row above and stops at the horizontal rule — the handwriting crosses that position, so this row is undivided).
+
+Letter by letter:
+- **H** — two stems joined by a crossbar that runs on into the next letter.
+- **o** — closed oval, small loop at the top-right, **high** exit connector.
+- **w** — two valleys, then a rise to a hooked top and a high flat exit.
+- **a** — narrow bowl: left stroke (680,250)→(640,300), bottom curve, right stroke (718,253)→(700,283), enclosed counter ~16px; top-right gap only ~10px, and the two arms lean at different angles (bowl, not a "u").
+- **r** — rising connector, top shoulder, downstroke to the baseline.
+- **d** — bowl at x~860-920 plus tall ascender x~910-990 (y_top~156) forming the bowl's right wall, then a long terminal stroke.
+- Then a capital **C** with a small closed **o** at its lower right = **Co**.
+- Then capital **I** (top loop, bottom loop at the baseline, no descender — not J), **n** (two arches), **d** (bowl + ascender), and a **period**.
+
+**Reading: Howard Co. Ind.**
+
+I found no stroke in the target that resists reading; the ambiguity in this set is confined to c1's capital and c3's minim run.
+
+FINAL CONTROLS: c1=[B/D]utcher c2=Madison c3=Ma[u/n]ns | TARGET: Howard Co. Ind. | CONFIDENCE: high

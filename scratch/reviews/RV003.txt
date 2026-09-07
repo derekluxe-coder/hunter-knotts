@@ -1,0 +1,36 @@
+[RV003 — verifier review by opus (claude-opus-5) of package PKG003_verifier, ingested 2026-09-07T10:33:26; decoy E0315: CAUGHT; reply saved verbatim below]
+
+I have completed the verification. Here are my findings.
+
+## Documents examined
+
+- media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg (2580x2176)
+- media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg (4004x2648)
+
+Crops written to /tmp/.../rev/pkg_a/crops/.
+
+## What the images actually show
+
+**Birth certificate (image 360).** Registered No. **27970** (digit by digit: 2-7-9-7-0). County of **Madison**, Township of **Monroe**, City of **Alexandria**. FULL NAME OF CHILD **Frederick Earle Kilgore**. Date of Birth **Feb**, day **14**, printed "190" + handwritten **8**. FATHER printed label is **"Full Name"**; entry **Elmer L. Kilgore** (capital cursive L + period for the middle initial). Father's Birthplace: **Tipton - Co Ind.** (there is a dash between "Tipton" and "Co" that the quote omits; no letters differ). MOTHER printed label is **"Full Maiden Name"**; entry **Hazel Walker**.
+
+**The disputed father's given name.** I worked this stroke by stroke rather than by eye. Isolating the x-height band (y 858-896) and tracing the top envelope, there are exactly **five arch-tops after the "l" ascender**, at x ~ 602, 636, 658, 679, 710, each of roughly equal height (16-20 px above the locally rising baseline), with the pen returning to baseline between each. The last has the shoulder-plus-long-exit form of this hand's "r"; the fourth shows a small closed loop ("e"). That leaves **three arcade humps for a single letter - "m"**. A "u" or "n" would produce four arch-tops total, not five, and I do not see that. Calibrating against the same hand's "on" in "Tipton" (peaks at 740/770/797) confirms the arcade form and pitch. There are no i-dots above the cluster. **My independent reading is "Elmer"** - agreeing with cowork-fable and with the package, and disagreeing with cowork-opus's rejection of "Elmer". The surname reads **Kilgore**, matching letter for letter the "Kilgore" written by the same hand on the child's-name line above (K-i-l-g-o-r-e, "g" descender below the rule, closed "o", "r", looped "e"); I do not support "Kilyare".
+
+**1910 census (image 361).** Header confirms State **Indiana**, County **Madison**, **Monroe Township**, incorporated place **Alexandria City (pt of)**, **Ward of city 3**, Supervisor's District 8, **Enumeration District 114**, enumerated **21 April 1910** by Chester F. Peck. Line 36 house 808, dwelling 286, family 292.
+
+Household lines 36-41, all columns checked: **Kilgore, Elmer - Head - M W 27 M1 7**; **Hazel - Wife - F W 25 M1 7 - 4 - 4** (both children cells are the open-top "4"); **Imogene - Daughter - F W 5 S**; **Russel - Son - M W 4 S**; **Fredrick - Son - M W 2 S** (spelled *Fredrick*, no "e" between d and r - the quote is right); sixth child - **Daughter - F W [fraction] S**. The printed column header reads "RELATION. Relationship of this person to the head of the **family**."
+
+## Findings (disagreements and unreadables)
+
+1. **E0315 - quote misstates the printed label.** The quote reads "MOTHER **Fall** Maiden Name Hazel Walker". The printed form label under MOTHER is unambiguously **"Full / Maiden / Name"** (see crops/mother_label.png). One letter wrong. The substantive content - Hazel Walker as the mother's maiden name - is correct; only the field label is misquoted. Separately: E0315 duplicates E0309 (same person, date, place, source, same substance) but carries no readings, which looks like a stray copy of E0309 with a typo introduced.
+
+2. **E0310 - two sub-elements are unreadable, not wrong.** The sixth child's given name is quoted as "Ahwanah". At source resolution I can resolve only **"Ah...nah"**; the middle letter(s) will not resolve - I can neither confirm nor rule out a "w" (crops/ahw_name_norm.png). Likewise the age cell on that line is a **fraction over 12** consistent with 3/12, but the numerator (30x40 px of ink) will not resolve to distinguish 3 from 5 (crops/ahw_age_th140.png). Nothing in either cell contradicts the quote; I simply cannot certify those characters.
+
+3. **Minor, not verdict-bearing:** the E0311/E0306 source caption says the 1910 schedule states "RELATION TO HEAD OF HOUSE"; the printed header actually says "head of the **family**". The item's own transcription has it right. Also, "Hazel **M.** Walker" as a person_name has no support in either image - neither document gives her a middle initial. Neither quote claims one, so this is an identity-record note only. And E0308's quote drops the dash the clerk wrote in "Tipton - Co Ind.", which is punctuation, not a letter.
+
+VERDICT E0309: AGREES - printed label reads "Full Maiden Name" under MOTHER and the hand reads Hazel Walker; box and text_read match.
+VERDICT E0311: AGREES - census line 40 is Fredrick / Son / M W 2 S, box holds that row's "Son"; birth certificate reads Elmer L. Kilgore and Hazel Walker.
+VERDICT E0315: DISAGREES - the printed label is "Full Maiden Name", not "Fall Maiden Name"; the quote is off by one letter (name itself correct).
+VERDICT E0306: AGREES - 27970, Frederick Earle Kilgore, Madison, Monroe, Alexandria, Feb 14 1908, and the 1910 "Fredrick - Son - M W 2 S" all verify.
+VERDICT E0307: AGREES - I independently read Elmer (three arcade humps, five arch-tops after the l) and Kilgore, matching the child's surname in the same hand; census names verify.
+VERDICT E0310: AGREES - every readable element of the six lines matches; the sixth child's given name resolves only to "Ah...nah" and her age numerator is unreadable, but nothing contradicts the quote.
+VERDICT E0308: AGREES - the father's birthplace field reads Tipton [dash] Co Ind., matching the quote letter for letter.

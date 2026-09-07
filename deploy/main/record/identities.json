@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "identity_id": "ID001",
+  "person_ahn": 14,
+  "source_ids": [
+   "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+   "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+  ],
+  "facts": [
+   {
+    "type": "name",
+    "claim": "Frederick Earle Kilgore on the certificate; Fredrick Kilgore on the census",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   },
+   {
+    "type": "date",
+    "claim": "born 14 February 1908, and aged 2 in April 1910 - the two agree",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "Alexandria, Madison County, Indiana - born there, living there two years later on West Washington Street",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   },
+   {
+    "type": "relationship",
+    "claim": "child of El[?]er L. Kilgore (given name disputed on that document) and Hazel Walker on the certificate; entered as Son of the head Elmer Kilgore on the census",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   }
+  ],
+  "established": "2026-09-07",
+  "by": "E0307",
+  "note": "One boy: same rare surname, same small city, same street name on both records, the age on the second exactly consistent with the birth date on the first, and the same two parents named on both."
+ },
+ {
+  "identity_id": "ID002",
+  "person_ahn": 28,
+  "source_ids": [
+   "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+   "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+  ],
+  "facts": [
+   {
+    "type": "name",
+    "claim": "El[?]er L. Kilgore, father, on his son's birth certificate (the given name is disputed there; the census reads Elmer); Elmer Kilgore, head of household, on the census",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   },
+   {
+    "type": "date",
+    "claim": "aged 25 in February 1908 and 27 in April 1910, so born about 1882-83 - the two agree",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "resident at Alexandria, Madison County, Indiana on both records, West Washington Street on both",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   },
+   {
+    "type": "relationship",
+    "claim": "father of Fredrick on both records; named as husband of Hazel on the census only - the certificate names him as father, not as husband",
+    "from": [
+     "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+     "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ]
+   }
+  ],
+  "established": "2026-09-07",
+  "by": "E0310",
+  "note": "One man: the certificate names him as father of a Fredrick born Feb 1908 with a wife Hazel, and the census two years later has him as head with a wife Hazel and a son Fredrick aged 2 at the same street in the same city. The given name Elmer is agreed by both strong readers on the census."
+ }
+]

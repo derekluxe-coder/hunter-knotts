@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Madison",
+   "name": "mad",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Monroe",
+   "name": "mon",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Butcher",
+   "name": "but",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "read the place written in the FATHER Birthplace box; letter by letter where uncertain, or unresolvable"
+  }
+ },
+ "NOT_FOR_READER": true
+}

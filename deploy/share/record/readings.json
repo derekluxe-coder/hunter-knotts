@@ -1784,5 +1784,95 @@
   "text_read": "William H. Stephens was born in Ireland January 11, 1829, and located in New Albany, Floyd county, Indiana, January 2, 1865. He is an enterprising citizen and a member of the city council, and looks well to the interests of his ward and city. He is general superintendent of the New Albany Rail-mill. He was raised to the iron business and has been employed in some of the largest rolling-mills in this country.",
   "note": "The Stephens paragraph, p. 557, left column (re-recorded on the corrected image, leaf 0653).",
   "hand": "printed"
+ },
+ {
+  "reading_id": "E0307-father-name",
+  "image": "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+  "image_sha256": "344a787d8c66b8bd",
+  "box_fractional": [
+   0.1725,
+   0.3732,
+   0.4981,
+   0.4329
+  ],
+  "scale": 3,
+  "text_read": "El[?]er [Elmer or Elener] L. Kilgore [DISPUTED 2-2 on this document: cowork-opus blind and reviewer RV004 read El[n|u]er/Elener; cowork-fable blind and reviewer RV003 read Elmer. Adopted as Elmer on the 1910 census, where all four looks agree.]",
+  "note": "Two strong blind readers disagreed; the two reviewers then split the same way. The certificate does not settle this given name. It is settled on the census (reading E0310-head-name), where cowork-opus, cowork-fable, RV003 and RV004 all read Elmer.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "bc1908-father-name"
+  ]
+ },
+ {
+  "reading_id": "E0308-father-birthplace",
+  "image": "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+  "image_sha256": "344a787d8c66b8bd",
+  "box_fractional": [
+   0.1822,
+   0.5101,
+   0.4922,
+   0.5699
+  ],
+  "scale": 3,
+  "text_read": "Tipton Co Ind.",
+  "note": "cowork-opus and cowork-fable, controls passed, agreed (one read the dash after Tipton as a t-bar, the other as a hyphen).",
+  "hand": "handwritten",
+  "engine_targets": [
+   "bc1908-father-bplace"
+  ]
+ },
+ {
+  "reading_id": "E0309-mother-maiden-name",
+  "image": "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+  "image_sha256": "344a787d8c66b8bd",
+  "box_fractional": [
+   0.5775,
+   0.3745,
+   0.8798,
+   0.432
+  ],
+  "scale": 3,
+  "text_read": "Hazel Walker",
+  "note": "cowork-opus and cowork-fable, controls passed, agreed; both flag the writer's idiosyncratic k as the weak letter.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "bc1908-mother-maiden"
+  ]
+ },
+ {
+  "reading_id": "E0310-head-name",
+  "image": "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg",
+  "image_sha256": "88052633f3cc10bd",
+  "box_fractional": [
+   0.1074,
+   0.7243,
+   0.2273,
+   0.7466
+  ],
+  "scale": 4,
+  "text_read": "Elmer [surname disputed: cowork-fable Kilgor, cowork-opus Hilg??r]",
+  "note": "Two strong readers, controls passed. They AGREE on the given name Elmer and disagree on the surname's capital and its fifth and sixth letters; the surname rests on the birth certificate and both indexes as well.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "cen1910-head-name"
+  ]
+ },
+ {
+  "reading_id": "E0311-relation",
+  "image": "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg",
+  "image_sha256": "88052633f3cc10bd",
+  "box_fractional": [
+   0.2285,
+   0.7851,
+   0.2835,
+   0.8074
+  ],
+  "scale": 4,
+  "text_read": "Son",
+  "note": "cowork-opus and cowork-fable, controls passed, both high confidence, agreed.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "cen1910-fredrick-relation"
+  ]
  }
 ]

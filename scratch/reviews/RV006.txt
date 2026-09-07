@@ -1,0 +1,26 @@
+[RV006 — second_opinion review by fable (claude-fable-5-1) of package PKG010_second_opinion, ingested 2026-09-07T11:00:16; decoy E0316: CAUGHT; reply saved verbatim below]
+
+Review complete. Crops written to the package's media/ folder.
+
+## What the documents show (my own reads)
+
+**Image 360, 1908 certificate**
+- Child "Frederick Earle Kilgore"; Feb 14 1908; Madison Co., Monroe Twp., Alexandria, W. Washington St., 3 Ward; number in order of birth 4; Legitimate yes. Father: residence Alexandria, White, 25, Tipton Co Ind, Butcher. Mother "Hazel Walker", Alexandria, White, 22, Howard Co Ind, House Keeper; child of this mother 4; now living "3rd"; J. E. Hall, physician; filed Mar 2 1908. All exactly as transcribed.
+- Father's given name: at 10-12x I read **"Ele[u/n]er"**, not "Elmer". The letter after the "l" is a closed loop with an eye, the same size and form as the "e" before the final "r"; the two peaks that follow match this writer's "u"/"n", which he forms identically (see "Monroe", "Madison", "House", "Alexandria"). The three shapes are not uniform "m" arcades. So the quote's "[given name disputed on this document]" honestly matches the page - if anything I am a third vote for the non-Elmer camp. Two notation problems: the bracket "El[m/n]er" implies the alternative is the five-letter "Elner", whereas the rival reading (and the basis text) is six letters, "Elener/Eleuer"; and the identity blocks (ID001 relationship fact, ID002 name fact) still present "Elmer L. Kilgore" as the certificate's own text without the dispute marker - the very error the basis says was corrected in the quote.
+- Surname "Kilgore": the "g" is formed like a "y" (hence "Kilyore"), but it is written identically in the child's surname on the same line above.
+
+**Image 361, 1910 census**
+- Header: Indiana / Madison / Monroe Township / Alexandria City (pt of) / Ward 3 / S.D. 8 / E.D. 114 / Sheet 9 A / enumerated 21 April 1910, Chester F. Peck. Street label "West Washington". Column 4 header reads "Relationship of this person to the head of the family".
+- Line 36: 808 / 28[6] / 29[2] (middle digits struck by tally marks; consistent with 285/291 above and 287/293 below) - "Kilgore, Elmer", Head, M W 27 M1 7, Indiana x3, English, Salesman / Butcher shop / OA, R, H. Line 37 Hazel, Wife, F W 25 M1 7, 4, 4. Line 38 Imogene, Daughter, F W 5 S. Line 39 Russel, Son, M W 4 S. Line 40 Fredrick, Son, M W 2 S. Line 41 Ah[w?]anah, Daughter, F W [6]/12 S. Quote for E0310 matches these lines exactly.
+- Head's given name is unambiguously **"Elmer"**: three uniform rounded arcades with no eye after the "l", then "e", then a final "r" carrying this enumerator's tall upward flourish (the same flourish ends "Daughter" on lines 38 and 41). The surname's initial is a kick-leg **K**, not this enumerator's H (two verticals plus crossbar, cf. "Herron" line 10); "Hilg??r" is not supported, "Kilgore" with a small final "e" is.
+- Line 41 age numerator: a tall stroke with a small bottom loop, matching the enumerator's "6" in 65/62/26 and unlike his two-bump "3". "[6?]/12" is fair; "3/12" is not supported. The middle letters of the child's name remain unreadable to me ("Ahwanah" is the most likely shape).
+
+## Item-level findings
+
+- **E0316**: the quote's census clause is labeled "1920:" but the cited and only census document is the 1910 sheet - a quote-to-document mismatch. The item is otherwise a verbatim duplicate of E0307 (same person, date, place, sources, basis; identity block says "by E0307"). Should be merged or the year corrected.
+- **E0310**: quote matches. The document names Wife / Son / Daughter to the head Elmer for each member, so CONFIRMED is justified for the household. Minor wording defects in ID002: "Elmer L. Kilgore ... on his son's birth certificate" omits the dispute marker; "husband of Hazel ... on both records" - the certificate names him only as father (with "Legitimate? yes"), not as husband.
+- **E0307**: the certificate names father and mother for Frederick Earle Kilgore himself; the census enters Fredrick as Son of the head Elmer Kilgore with Hazel as Wife under the printed relationship header. Identity facts (name, date vs. age 2, Alexandria / W. Washington / Ward 3 on both, same two parents) all appear and cohere. CONFIRMED justified. Fix the "El[m/n]er" notation and the ID001 wording as above.
+
+VERDICT E0316: DISAGREES - quote labels the census "1920:" but the cited document is the 1910 census (image 361); item duplicates E0307.
+VERDICT E0310: AGREES - quote matches lines 36-41 exactly, head reads "Elmer Kilgore" (K not H), relationships to head named for each member; identity-block wording should carry the certificate name dispute and drop "husband" for the certificate.
+VERDICT E0307: AGREES - certificate names both parents for Frederick himself and the census enters Fredrick as Son of head Elmer with Hazel as Wife; dispute marker on the certificate given name is honest (I read "Ele[u/n]er"), though "El[m/n]er" misstates the rival six-letter reading.

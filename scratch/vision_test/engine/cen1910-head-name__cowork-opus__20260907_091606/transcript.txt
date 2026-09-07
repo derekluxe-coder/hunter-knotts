@@ -1,0 +1,39 @@
+I've completed the stroke analysis. Here is my reading.
+
+## Method
+
+All four crops share one ruled schedule (top rule ~ row 36, baseline rule ~ row 195) and one hand. The pen is a broad nib held shallow: **shallow/horizontal strokes are heavy and black; steep down-strokes are thin and often nearly lost**. I worked from magnified crops plus per-column ink profiles, top-envelope traces (to locate arch peaks and valleys), baseline-foot runs (to count letters), and below-baseline runs (to find descenders).
+
+## Controls
+
+**c1 = "Daughter"** — D, a, u, g (single arch + long looped descender curving down-left), h, t (crossed), e (closed loop), r (peak with a heavy blob below-right, then a long rising terminal flourish).
+
+**c2 = "Wife"** — W, i (dot set high and well to the *right* of the letter), f (ascender loop + descender crossing the baseline), e.
+
+**c3 = "Head"** — H (two full-height stems joined by a heavy bar at mid-height), e (closed loop), a (closed oval + adjacent down-stroke), d (oval + straight ascender). A dash and a smaller "or" follow in the same crop; the control word itself is *Head*.
+
+## Target (t1) — one name line, surname + comma (col ~ 915) + given name
+
+**Surname, letter by letter**
+
+1. **H** — two full-height strokes from the top rule to the baseline joined by a heavy horizontal bar at ~50% height. I tested this against c3's *H* at matched scale: same steep upper segment on the second stroke, same near-vertical lower segment below the bar, same bar-joins-both-stems geometry, and the second stem's foot sits ~65 px right of the first and *left* of the bar's right end (c3: 64 px, also left). **K was considered and rejected**: a K's leg would splay to the right of the junction, not fall left of it, and its arm would not start level with (slightly above) the stem top.
+2. **i** — short minim with a dot set high and to the right (identical dot placement to the *i* of c2 "Wife").
+3. **l** — ascender loop reaching the top rule, straight down-stroke to the baseline, no bowl or second minim.
+4. **g** — one x-height arch with a long descender that crosses the baseline and curves down-left into a loop; matches c1's *g* closely.
+5. **[unresolved]** — a rounded arch, ~50 px wide, with two faint closely-spaced descenders and a large but not-fully-enclosed white area beneath. Most consistent with **o**, but the outline has gaps and no counter survives, so I will not assert it.
+6. **[unresolved]** — a plain open minim: up, over at the peak, down to the baseline. No dot, no closed loop, no flag. Could be an undotted minim letter or one half of a two-minim letter; **not resolvable**.
+7. **r** — peak, small blob below-right, down-stroke, then a long straight rising terminal flourish. Same signature as c1's terminal *r* and as the *r* in this line's own given name.
+
+So: **H i l g ? ? r**.
+
+**Given name**
+
+**E** (two-lobed Spencerian capital) - **l** (ascender loop — the only clearly closed counter on the line) - **m** (three minims, valleys deep to rows 151-178) - **e** (minim carrying the line's only other closed counter, cols 1440-1446) - **r** (peak + flag below-right) → **Elmer**.
+
+Then **one further full-height character**: a narrow ascender loop to the top rule, a down-stroke through the baseline into a descender loop curving left (below-baseline ink at cols 1486-1545), then a high terminal flourish ending in a heavy blob. That is the shape of a cursive **f** (cf. c2's *f*) or of a capital **J** used as a middle initial. Its loop is the same width as the *l* loops (~50 px), which leans lowercase; its position and oversized flourish lean initial. **I cannot decide between them from the strokes.**
+
+## Notes on what would not resolve
+
+The surname's fifth and sixth letters sit where the pen laid heavy ink on the shoulders and almost nothing on the down-strokes; the shoulders merge into a near-continuous top line and the valley depths are unreliable there. Three arch-units are present between the *g* and the terminal flourish; only the last (r) has a diagnostic signature. Nothing in the image resolves whether the two remaining units are one two-minim letter or two one-minim letters.
+
+FINAL CONTROLS: c1=Daughter c2=Wife c3=Head | TARGET: Hilg??r, Elmer[+1 looped letter, f or J] — surname letters 5-6 unresolvable | CONFIDENCE: low

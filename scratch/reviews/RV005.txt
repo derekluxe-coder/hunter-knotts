@@ -1,0 +1,41 @@
+[RV005 — verifier review by opus (claude-opus-5) of package PKG009_verifier, ingested 2026-09-07T11:00:16; decoy E0314: CAUGHT; reply saved verbatim below]
+
+I've completed the verification. Here is what I found.
+
+## Method
+Both cited images were opened and examined via magnified PIL crops (up to 25x), plus column/row ink-profile analysis to count strokes, and side-by-side letterform comparisons against known letters written by the same hand on the same page.
+
+## E0314 - the age is wrong
+The quote reads "Kilgore, Elmer - Head - M W 28 M1 7". At 16x magnification the head's age cell (orig. x~1195-1265, y~1925-1975) shows **27** unambiguously: a "2" followed by a "7" (flat top bar plus a descending diagonal, no closed loops anywhere - an "8" is excluded). Every other element of the quote matches the sheet.
+
+This item is also internally inconsistent: its own attached caption and transcription both say "M W 27". E0314 and E0310 are byte-identical in every field except this one digit (I diffed them), so the age is the whole of the disagreement.
+
+## E0310 - checks out line by line
+- L36 "Kilgore, Elmer - Head - M W 27 M1 7" - 27 confirmed; "M" with a faint superscript 1; years-married 7 in the next column.
+- L37 "Hazel - Wife - F W 25 M1 7 - 4 - 4" - confirmed, including both "4"s.
+- L38 "Imogene - Daughter - F W 5 S" - confirmed.
+- L39 "Russel - Son - M W 4 S" - confirmed, single terminal "l".
+- L40 "Fredrick - Son - M W 2 S" - confirmed; letter-by-letter F-r-e-d-r-i-c-k, no "e" between d and r.
+- L41 "Ah[?]nah - Daughter - F W [6?]/12 S" - relation and "F W .../12 S" confirmed; the fraction numerator is blotted and the [6?] hedge is fair.
+
+Reading E0310-head-name: the box (x 430-910, y 1917-1976) does contain "Kilgore, Elmer", and text_read "Elmer" is correct - I traced E-l-m(3 minims)-e-r plus a terminal flourish.
+
+Two observations that do not overturn the item:
+1. **The surname-dispute flag is warranted, and if anything understated.** The capital in "?ilgore" is a left stem + heavy mid-height horizontal crossbar + right stem - the same construction this enumerator uses for **H** in "Head", "Hazel" and "Herron". His **K** (in "Kansas", line 10, mother's-birthplace column) is built differently: a diagonal arm descending into a knot against the stem, then a kicked leg. The body "ilgore" is clear. So H/K is genuinely arguable on shape alone, and the reading's "surname disputed" note honestly reflects the page. The quote itself renders it "Kilgore" unqualified.
+2. **L41's given name looks longer than Ah[?]nah.** At 14-18x it reads to me as roughly 7 letters, something like "Ahsanah"/"Ansanah" - capital A, tall h, then a middle group, then "...anah" with a final tall h. The leading "Ah" and trailing "nah" do match; [?] appears to absorb more than one character. Since both E0310 and E0314 carry identical text here, this doesn't discriminate between them, and a marked-unreadable middle is not a fabrication.
+
+Also noted (not in any quote): the dwelling/family numbers on L36 read "808 2?6 2?2" - the middle digit of each is overwritten and I cannot read either one, so the caption's "dwelling 286, family 292" is not verifiable from this image.
+
+## E0307 - the "disputed" marking is honest
+- "L." and "Kilgore" on the father's line are clear. On this document the surname's capital **is** unambiguously the writer's K - it is a looped form plainly different from his H in "Hazel"/"Howard" - so "Kilgore" is solid here.
+- "Hazel Walker" (mother, "Full Maiden Name") - confirmed.
+- 1910 cross-reference "Kilgore, Elmer - Head; Hazel - Wife; Fredrick - Son" - confirmed against image 361.
+- Reading E0307-father-name: the box (x 445-1285, y 812-941) contains the printed FATHER label and the handwritten given name + "L. Kilgore"; text_read matches the box.
+
+On the disputed given name, I could not resolve it either, and the ambiguity is real rather than manufactured. Stroke tracing after "El" gives four x-height units (peaks at x~603, 636, 657, 679) followed by a terminal "r" (peak x~710 with the long exit sweep to x~738). That count fits **m+e+r** ("Elmer") and **e+n+e+r** ("Elener") equally well. The discriminator would be which units are this writer's "e" - a narrow, near-filled loop - but the evidence is contradictory: unit 1 is narrow and full-height like an "e" yet is drawn as a thin single stroke, not the fat filled blob his "e" takes in "Frederick"; and the connector before unit 2 (~15 px) is much wider than the gaps between units 2-3 and 3-4 (~4-5 px), which argues for a letter break where "Elmer" wants an even three-minim "m". I report this as unresolvable at this resolution - which is what the item says.
+
+One minor notational point: "El[m/n]er" literally denotes a 5-letter name (Elmer/Elner), while the attached note's rival reading is the 6-letter "Elener". The bracket shorthand is looser than the note, but the note makes the actual dispute plain.
+
+VERDICT E0314: DISAGREES - quote says head "M W 28"; the sheet clearly reads 27 (also contradicting the item's own caption and transcription).
+VERDICT E0310: AGREES - every quoted name, relation, sex, race, age, marital and children figure matches the sheet, including the head's age 27; the surname's H/K ambiguity is honestly flagged in the reading.
+VERDICT E0307: AGREES - "L. Kilgore" and "Hazel Walker" are clear and the 1910 cross-reference holds; the father's given name is genuinely undecidable between Elmer and Elener, so the DISPUTED marking honestly matches the page.
