@@ -91,7 +91,7 @@ Computed 2026-09-07 by publish.py. These lines are regenerated at every publish 
 <!--SCORECARD-END-->
 
 <!--TARGETS-START-->
-**Next three targets, in order** — computed from record/conflicts.json at every publish (30 open conflicts, 17 legacy untriaged); never typed by hand:
+**Next three targets, in order** — computed from record/conflicts.json at every publish (30 open conflicts, 16 legacy untriaged); never typed by hand:
 
 1. **C025 (critical) — BROUSE or BOUSE — and is the Derek to William to Eldo link actually backed by an image?** William Lawson Hunter (1936-2017), ahn 4. Resolves if: The 1936 birth certificate and the 2017 death certificate are captured from Ancestry or the Indiana State Department of Health and attached. Status: OPEN — LINK NOW IMAGED; SPELLING QUESTION REMAINS.
 2. **C036 (critical) — The chart places Valentin Werb the MILLER at ahn 164 as Michael's father. The 1801 marriage shows the miller is Michael's GRANDFATHER. How should the chart be renumbered?** The Werb line — ahn numbering is one generation out, ahn 164. Status: PARTLY ACTIONED.

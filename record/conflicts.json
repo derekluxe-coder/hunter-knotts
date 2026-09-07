@@ -102,12 +102,20 @@
   "person_id": "IB588365249",
   "ahn": 57,
   "name": "Mary J. Leer",
-  "status": "LEGACY — UNTRIAGED",
+  "status": "RESOLVED 7 Sep 2026 - KILGORE",
   "block": 0,
   "text": "Wife of Charles. Carries the same transposition conflict as his card: the only Tipton record joining these two surnames, 1844–1905, is Charles M. LEER × Mary J. KILGORE, 9 Sept 1889, Book 7 p.69 (items 140/141) — names reversed from this chart. Leer/Lear/Lehr variants tracked. Nothing changes until the 1900 household settles which surname the children carry.",
   "conflict_id": "L010",
   "resolves_if": "Triage: this was auto-extracted from the old prose cards in the Stage-1 rebuild and has never been read by a person. Read the text, decide whether it is a genuine conflict, a note, or already resolved, then either restate it as a proper conflict with evidence and a route out, or close it and move the text to log.md.",
-  "origin": "Stage-1 extraction from the pre-30-Aug prose cards, 30 Aug 2026"
+  "origin": "Stage-1 extraction from the pre-30-Aug prose cards, 30 Aug 2026",
+  "resolution": "KILGORE. Derek (living family informant, 7 Sep 2026) confirms the direct line is Kilgore: his grandmother Carolyn Sue Kilgore (ahn 7) <- Fred Kilgore (ahn 14) <- Elmer Kilgore (ahn 28) <- Charles Kilgore (ahn 56). The descendants carry Kilgore - exactly what this conflict awaited (\"which surname the children carry\"). So the chart (Charles Kilgore x Mary Leer) stands, and the 1889 Tipton marriage index transposed the two surnames. Open separately and NOT a surname question: Elmer shows b.1882 but the marriage is 1889 - a date/linkage question for the verification pass.",
+  "evidence": [
+   "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
+   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg",
+   "family informant: Derek Hunter, 7 Sep 2026; corroborated by descendant surnames Fred Kilgore (ahn 14), Elmer Kilgore (ahn 28)"
+  ],
+  "opened": "2026-08-30",
+  "closed": "2026-09-07"
  },
  {
   "person_id": "I4670F9FD45",
