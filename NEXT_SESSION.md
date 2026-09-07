@@ -818,3 +818,88 @@ pixel-md5 verified (the desktop link adds its C2PA block, so the byte md5 differ
    already on the laptop unregistered - scratch/jess_pr_FG_img*.jpg, captured 6 Sep 02:23-02:55 ET, AFTER
    RT0002 (02:00:39), so check P is satisfied and they need no re-capture. Samuel Hunter's will (Will Book G
    526) and the John Hunter settlements (F 290, G 217) are the pages to read, two strong readers each.
+
+## 13. DAY RUN - 7 SEP 2026, 07:00-11:20 ET (the same session, after Derek asked why the research was being handed back to him)
+
+WHY IT HAPPENED: the night run (section 12) closed by asking Derek to work Find a Grave and Hoosier State
+Chronicles by hand, because the cloud research agent had been refused by their robots.txt. Derek's answer -
+"can't you get everything that you need on your own?" - was right. The block was on the cloud fetcher, not on
+the sites. Driven through his own Chrome (and the in-app browser for one domain) every one of them opened.
+
+SCORECARD DELTA: chart persons 122 (unchanged - no NEW person was added). UNDOCUMENTED CHART PERSONS 32 -> 30:
+ahn 28 ELMER L. KILGORE and ahn 29 HAZEL M. WALKER came off that list. events 305 -> 311; imaged documents
+234 -> 236; readings 127 -> 132; identity blocks 0 -> 2; reviews 2 -> 6 (all valid, no VOID); routes 10 -> 15.
+Commit b5be0c9, deployed, live-verified on both sites, verify_all ALL PASS (393 attribution placements).
+
+### WHAT WAS FOUND
+  360  INDIANA BIRTH CERTIFICATE no. 27970 - Frederick Earle Kilgore, b. 14 Feb 1908, Alexandria, Monroe Twp,
+       Madison Co., W. Washington St, 3rd Ward, 4th child. FATHER El[?]er L. Kilgore, res. Alexandria, White,
+       aged 25, BIRTHPLACE TIPTON CO. IND., occupation Butcher. MOTHER full maiden name HAZEL WALKER, res.
+       Alexandria, White, aged 22, birthplace Howard Co. Ind., House Keeper. Physician J. E. Hall; filed 2 Mar
+       1908.                                                                            route RT0015
+  361  1910 CENSUS, Alexandria Ward 3, Madison Co., E.D. 0114, sheet 9A, West Washington St, house 808 -
+       Kilgore, Elmer, Head, 27, married 7 years; Hazel, Wife, 25; Imogene 5; Russel 4; FREDRICK, SON, 2;
+       Ah[?]nah, Daughter, [6?]/12. Occupation Salesman, Butcher shop.                   route RT0014
+  Both captured at native tile resolution through the research browser AFTER their route lines (check P).
+
+### WHAT IT SETTLES, AND WHAT IT DOES NOT
+  ahn 28 and ahn 29 were carried on family prose with NO document of any kind. They are now named together on
+  their son's own birth certificate and again as head and wife of the same household two years later. The link
+  14 -> 28/29 is CONFIRMED on a record that states the relationship FOR FRED HIMSELF (the 1910 schedule's
+  printed header is 'Relationship of this person to the head of the family'; he is entered as Son), and it is
+  corroborated by a second independent document rather than resting on one.
+  ELMER'S BIRTHPLACE IS TIPTON COUNTY, INDIANA, and his age on both records puts his birth about 1882-83.
+  That is the county the chart's Charles Kilgore (ahn 56) sits in - the first evidence of any kind connecting
+  the Alexandria Kilgores to the Tipton Kilgores. It does NOT name Elmer's parents, and it does not rescue the
+  1889 Tipton marriage: a couple marrying in 1889 cannot be the parents of a boy born in 1882-83. Section 12's
+  question for Derek stands unchanged.
+  THE GIVEN NAME IS DISPUTED ON THE CERTIFICATE AND SETTLED ON THE CENSUS. Four independent looks at the
+  certificate's father line split two and two: cowork-opus (blind) and the second-opinion reviewer read
+  El[n|u]er / Elener / Ele[u/n]er, counting an e and a two-peak letter after the l - which is how Ancestry's
+  index renders it; cowork-fable (blind) and the verifier read Elmer, counting three arcade humps. On the
+  census all four looks read ELMER. The name stands on the census; the certificate's line is carried disputed.
+  The SURNAME is contested on the census too - the verifier matches its capital to that enumerator's H, the
+  second opinion to his kick-leg K - so KILGORE rests on the certificate, where the capital is unambiguously K.
+
+### THE READS AND THE REVIEWS (the point of the night, and the expensive part)
+  12 blind engine runs, every one with a padded control after the section 12 defect: bc1908-father-name
+  (DISPUTED), bc1908-father-bplace (AGREED Tipton Co Ind.), bc1908-mother-maiden (AGREED Hazel Walker),
+  bc1908-mother-bplace (ONE strong reader only - the cowork-opus run VOID on a control crop that still clipped
+  a capital; NOT registered, owes a re-ask), cen1910-head-name (given name AGREED, surname disputed),
+  cen1910-fredrick-relation (AGREED Son).
+  FOUR reviews, every decoy caught, none VOID: RV003 verifier (6 items, all AGREE), RV004 second opinion
+  (flagged 2), RV005 verifier and RV006 second opinion on the repairs (both AGREE).
+  THE ORCHESTRATOR'S ERRORS, NAMED: the youngest child's line was written up from an unblind read as
+  'Ahwanah ... 3/12' - the verifier can resolve neither and the second opinion reads the numerator as 6, so
+  both are WITHDRAWN and carried unresolved; the quote presented the adopted 'Elmer' as the certificate's own
+  text (corrected); the withdrawn name survived a first fold-in in the certificate's full transcription and in
+  E0311's quote, found only by scanning the whole record for the string (the 5 Sep lesson, repeated); the
+  bracket 'El[m/n]er' implied a five-letter alternative where the rival reading is the six-letter Elener (both
+  reviewers said so independently); the identity blocks still stated the disputed name as the document's text
+  and called him 'husband' on a certificate that names him only as father; the caption's dwelling and family
+  numbers come from the index, not from the page, where tally marks strike them out.
+
+### LANE NOTES
+  FamilySearch had signed Derek out and no credential was entered; Ancestry was still logged in and carried
+  everything. Find a Grave: Carolyn Sue Kilgore Knotts memorial 184319066 gives b. 6 Jul 1931 Alexandria,
+  d. 11 May 1998 ANDERSON (the record says only 'May 1998, Alexandria' - a day and a place to correct), buried
+  Park View; parents Fred Kilgore 1908-1979 and Margaret Hatton Kilgore 1912-1980; spouse Cecil Duane Knotts
+  1930-2018, m. 1950; siblings Jerry Lee, Sandra Ann, William Dale. Fred's memorial 96796430 lists NO parents.
+  No Elmer Kilgore b. ~1882 on Find a Grave in Indiana. Hoosier State Chronicles holds no Alexandria or
+  Anderson paper for 1979 or 1998 - "Fred Kilgore" returns ten hits, none of them ours.
+
+### ROUTES FOR THE NEXT RUN
+1. Re-ask bc1908-mother-bplace with a re-cut control (Howard Co. Ind. currently has one strong reader).
+2. The two 1950 census sheets from section 12 are still banked and unregistered (scratch/n4/): they document
+   ahn 6 and ahn 7, who are still on the undocumented list. Same padded-crop method.
+3. ELMER'S OWN RECORDS, in this order: his Indiana death certificate (he is absent from the whole Indiana 1950
+   index, so he died before Apr 1950; a certificate names BOTH his parents and would settle ahn 56/57 from
+   evidence instead of by decision); then the 1900 census of Tipton County for an Elmer Kilgore aged ~18 in his
+   father's household; then his marriage to Hazel Walker about 1902-03 (Madison or Howard Co.).
+4. HAZEL'S OWN RECORDS: born Howard County about 1885-86 - the 1900 census of Howard County, and her own death
+   certificate, name ahn 58/59.
+5. The three siblings - Imogene, Russel and Ah[?]nah Kilgore - each have records of their own naming the same
+   two parents: the cheapest corroboration route on this line and the way to fix the name dispute for good.
+6. Carolyn's day of death (11 May 1998) and place (Anderson) against the record's 'May 1998, Alexandria'.
+7. STANDING DIG STILL NOT ATTEMPTED, two runs running: the Jessamine will-book images are on the laptop
+   unregistered (scratch/jess_pr_FG_img*.jpg, captured after RT0002, so check P is satisfied).
