@@ -1,6 +1,6 @@
 {
  "build.py": "8d04575c1461",
- "publish.py": "8307e0bd48dd",
+ "publish.py": "c167c3e9b53e",
  "integrity.py": "476378027602",
  "netlify.py": "3edd79e5e464",
  "view.py": "0ab3f2b8c45f",
@@ -11,7 +11,7 @@
  "verify.py": "30d93948b4e2",
  "generate.py": "3b4379ebddfb",
  "harvest.py": "c0c339f78078",
- "rules_gate.py": "15746ad68343",
+ "rules_gate.py": "4943ee22638e",
  "crop.py": "0e9aaff33022",
  "sweep.py": "a3287f0b65e3",
  "arith.py": "7d2fe2bfae10",
@@ -42,6 +42,7 @@
  "rules/checks/check_route.py": "0cb4adbe9586",
  "rules/checks/check_claims.py": "fcb51593d282",
  "rules/checks/check_reading_form.py": "cc2f9921ba07",
+ "rules/checks/check_attribution.py": "10820da813cf",
  "record/policy.json": "93e7e9e0cbce",
  "record/priorities.json": "d0b83dadb0f2"
 }

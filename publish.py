@@ -87,7 +87,7 @@ _tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
           "tools/reading_engine.py", "tools/growth_queue.py", "tools/routes.py", "tools/session_start.py", "tools/build_ledger.py",
           "tools/route.py", "tools/identity.py", "tools/review_pack.py", "tools/review_ingest.py", "tools/night_owner.py", "tools/night_report.py", "tools/set_gate_cutoffs.py", "tools/negative.py",
           "rules/checks/check_identity.py", "rules/checks/check_review.py", "rules/checks/check_route_log.py", "rules/checks/check_reader_policy.py", "rules/checks/check_cutoff_lock.py", "rules/checks/check_negatives.py",
-          "rules/checks/check_route.py", "rules/checks/check_claims.py", "rules/checks/check_reading_form.py",
+          "rules/checks/check_route.py", "rules/checks/check_claims.py", "rules/checks/check_reading_form.py", "rules/checks/check_attribution.py",
           "record/policy.json", "record/priorities.json"]
 _hf = os.path.join(BUILD, "record", ".tool_hashes.json")
 _prev = json.load(open(_hf)) if os.path.exists(_hf) else {}
@@ -191,6 +191,19 @@ _rg = subprocess.run([sys.executable, os.path.join(BUILD, "rules_gate.py")], cap
 print(_rg.stdout, end="")
 if _rg.returncode:
     fail("rules_gate FAILED — an unstamped rule is prose, and prose is not a rule")
+
+# ATTRIBUTION GATE (Check S, 7 Sep 2026): no document renders on a person it is
+# not attributed to in that source's own `people` list, and a `named` placement
+# must name that person. Stops the Adam-Bouse-on-Alexis misfiling class.
+sys.path.insert(0, os.path.join(BUILD, "rules", "checks"))
+import check_attribution as _attr
+_attr_errors = _attr.evaluate(persons, sources)
+if _attr_errors:
+    for _e in _attr_errors[:8]:
+        print("      REFUSED " + _e)
+    fail("attribution gate: %d document(s) sit on a person they are not attributed to (Check S)" % len(_attr_errors))
+else:
+    ok("attribution: every rendered document is attributed to the person it names or contextualises")
 
 # VERIFICATION GATE (ironclad plan C0, 3 Sep 2026): a CONFIRMED event on a
 # single source must carry a reading_id into record/readings.json unless it
