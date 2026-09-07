@@ -5150,5 +5150,194 @@
   },
   "answer": "Moore, Minnie M.; 5965; Aug 10, 1872 / Moore, Robert; 6326; Aug 12, 1874 / Moore, Sallie L.; 6644; Apr 5, 1876 / Moore, Scott S.; 5366; Dec 10, 1868 / Moore, Smith S.; 6862; Jan 27, 1877",
   "confidence": "high"
+ },
+ {
+  "run_id": "kn1900-name-line70__cowork-opus__20260906_025535",
+  "target_id": "kn1900-name-line70",
+  "reader": "cowork-opus",
+  "ts": "20260906_025535",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    455,
+    1985,
+    400,
+    42
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     1920,
+     285,
+     38
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     1953,
+     285,
+     36
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     2025,
+     285,
+     38
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c3': False, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "unresolvable",
+   "c3": "unresolvable"
+  },
+  "answer": "given name unresolvable (large open-oval capital + cut-off looped ascender + 3-4 illegible letters); middle initial = W (probable; M not excluded)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "kn1900-name-line70__cowork-fable__20260906_025536",
+  "target_id": "kn1900-name-line70",
+  "reader": "cowork-fable",
+  "ts": "20260906_025536",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    455,
+    1985,
+    400,
+    42
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     1920,
+     285,
+     38
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     1953,
+     285,
+     36
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     2025,
+     285,
+     38
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c3': False, 'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "Wife?",
+   "c3": "Wife?"
+  },
+  "answer": "P[e/l]a?r?[l/t/d] W (unconfirmed gestalt \"Pearl W\")",
+  "confidence": "low"
+ },
+ {
+  "run_id": "kn1900-rel-line70__cowork-opus__20260906_050652",
+  "target_id": "kn1900-rel-line70",
+  "reader": "cowork-opus",
+  "ts": "20260906_050652",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    854,
+    1985,
+    285,
+    42
+   ],
+   "scale": 6
+  },
+  "control_specs": [
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     1920,
+     285,
+     38
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     1953,
+     285,
+     36
+    ],
+    "scale": 6
+   },
+   {
+    "image": "snap\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     854,
+     2025,
+     285,
+     38
+    ],
+    "scale": 6
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c2': False, 'c3': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "unresolvable",
+   "c3": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "high"
  }
 ]

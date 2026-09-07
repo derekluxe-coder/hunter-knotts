@@ -83,4 +83,19 @@ Ran across the entire record (144/161 persons, 305 events, 265 sources, 61 confl
    **Build:** `source.people` = list of `{id, basis}` keyed by stable person id (P0xxx; handles pedigree-collapse multi-ahn and non-chart people). basis ∈ event / named / context. Check S enforces: rendered placement ⟺ `people` membership; a `named` placement re-verifies the name is in the doc; a placement absent from `people` fails. `attached_to` retired.
 3. **Stage 3 — research-context:** move the Category-C docs into a labeled research bucket.
 4. **Stage 4 — identities:** investigate Jacob Brünner, Valentin Werb, Thomas Hunter as evidence questions (no guessing; withdraw only what the records don't support).
-5. Fix `media/141` after confirming the Kilgore line direction.
+5. **`media/141` (Kilgore/Leer): ✅ RESOLVED (`3cf8099`, 7 Sep).** Derek confirmed the direct line is **Kilgore** (grandmother Carolyn Sue Kilgore → Fred → Elmer → Charles Kilgore, ahn 7/14/28/56). Conflict **L010** resolved with evidence; the chart stands; the 1889 Tipton index transposed the surnames. One date wrinkle left for the verification pass: Elmer b.1882 predates the 1889 marriage.
+
+---
+
+## Forward protocol — how runs should work now (7 Sep 2026)
+Priority is **ACCURACY FIRST, then careful growth** — two verified results beat five thin ones.
+1. **Prove the base first:** run `python verify_all.py` through the runner (on Windows). It must print **ALL PASS** (attribution on record · structural integrity · live==record on both sites · attribution on live). If any stage FAILS, stop and fix before growing. Run it on Windows — recorded read-paths are Windows paths and a Linux shell mis-scores the negatives check.
+2. **Keep the guard green:** when you attach a document to a person, add that person to the source's `people` list in `record/sources.json` — basis `named` if the document names them, `context` if it is a spouse/household/cemetery/negative/research placement — or `check_attribution.py` refuses the publish.
+3. **Accuracy work (first each night):** `integrity.py` reports ~159 of 228 CONFIRMED facts resting on a single uncorroborated document. Take a batch (priority lines, closest generations first) and corroborate each with a second independent source or a two-reader blind re-read. A fact a second look contradicts becomes a conflict, never a silent change.
+4. **Growth (second):** priority lines, quality over quota; a slot is FILLED only from a captured, registered document that NAMES the relationship.
+5. **Finish:** publish → deploy → commit (ASCII) → push, then `verify_all.py` must print ALL PASS.
+
+**SETTLED — Kilgore vs Leer:** Derek's line is Kilgore; the chart stands; do not re-question (L010 RESOLVED).
+**NIGHTLY:** the scheduled-task laptop binding does not auto-approve here (a scheduled task comes up "cloud only"), so a nightly run is **Derek-started** — laptop on, runner + Chrome open, he sends "run the nightly." The old paused trigger was deleted; a disabled "verify + grow" trigger holds the full accuracy-first prompt for if/when binding is fixed.
+
+**Scaffolding committed:** attribution guard `7de6ab7` · `verify_all.py` `790ec0d` · Kilgore + `attached_to` removal `3cf8099` — all on GitHub, all on the laptop, all live-verified on both sites.

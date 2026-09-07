@@ -1,0 +1,39 @@
+I have everything I need. All four crops share one geometry, and I've exhausted contrast-stretching, local normalization, and morphological reconstruction on each.
+
+## Method
+
+All four files are 1710 px wide, ~216-252 px tall, and share identical column geometry: printed vertical rules at x~358-377 and x~1544-1563, bounding one wide cell (~1160 px) that is the column presented for reading. Each crop contains exactly one printed horizontal row rule. The scans are effectively bitonal: the printed rules survive as solid black, but the pen strokes survive only as sparse grey remnants. I worked from windowed contrast stretches, Gaussian-background local normalization, and blur-threshold-plus-closing reconstructions of these same four files - no other material.
+
+## c1
+
+Printed dashed rule across the top (y~4-20). Ink in the cell is negligible until y~150, then rises monotonically and is still increasing at the bottom edge (row-ink counts 435 -> 496 -> 606 -> 745 across the last 24 rows). The word runs off the bottom of the crop.
+
+Inside the frame there are only stroke tops: two faint rising fragments near cell-x~480-700, a darker beaded diagonal near x~900-1050, and one isolated dark spot. No x-height body, no baseline, no closed forms, no letter separable from its neighbour. Nothing to letter - unresolvable.
+
+## c2
+
+The printed row rule is at y~117-135; the writing sits above it and runs off the top edge (ink is already 411 px at row 0 and rising). What survives is the word's lower half: a heavy limb descending to the baseline at lower left, joined by a curve at the very bottom, a second heavy limb descending beside it, and a lighter stroke rising to the right; the remainder fades to ghosting and the right half of the cell is blank.
+
+Two baseline-terminating limbs joined low are equally consistent with the feet of many forms (a two-legged capital, a bowl bottom, or two minims). The discriminating upper portion is outside the frame. Unresolvable - assigning letters here would be inventing the missing half.
+
+## c3
+
+Heavy printed rule across the top (y~0-23). Ink begins ~y146 and again runs off the bottom edge (rising to 666 in the final rows). The entire surviving content is two faint near-vertical smudges in the left half and one bold, blunt-ended diagonal rising left-to-right at about mid-cell (ink x-extent stops at cell-x~711; the right third is empty). Three stroke fragments, no letterform. Unresolvable.
+
+## t1 (target - relation column)
+
+Different failure mode, same result. The printed row rule is at the bottom (y~232-251) and the entry sits above it, vertically complete: an upper zone y~96-120 and a baseline zone y~162-216, separated by a blank gap y~126-158 that contains no printed rule (mean stays ~253) - so this is one line of writing, not two rows.
+
+The problem is ink survival, not cropping. In the densest rows only ~10% of pixels fall below 235 and ~1% below 200; the strokes came through the scan's thresholding as disconnected specks. Stretching the 238-252 ghost band, local-background normalization, and a blur-threshold-plus-closing pass (19% ink coverage) all converge on the same picture: a field of separate blobs, not letters.
+
+What is genuinely observable: a cluster in the left third (a short vertical bar with a tick to its left, two bold rising diagonals, a few upper-zone fragments); a sparse middle; a second cluster right of centre carrying one heavy horizontal dash in the upper zone (original x~1180-1300); an essentially empty right quarter. No capital, no closed bowl, no countable minim run, no terminal. I cannot give a letter-by-letter reading because no individual letter resolves.
+
+The dash and the two-cluster layout are the kind of cue that invites completion into a short abbreviated relation term, and the cluster count is loosely compatible with several. That is pattern-matching on blob positions, not stroke reading, so I am not offering it as a reading.
+
+## Note on the calibration
+
+The controls did not calibrate anything: three of three are bisected by their crop boundary (c1 and c3 lose everything below the stroke tops, c2 everything above the baseline zone). Since the control set yields no verified readings, there is no established hand, letterform, or contrast baseline against which a target reading could be checked - which is independent reason to distrust any confident output here.
+
+Confidence below is high in the determination that nothing is legible, not in any word.
+
+FINAL CONTROLS: c1=unresolvable c2=unresolvable c3=unresolvable | TARGET: unresolvable | CONFIDENCE: high

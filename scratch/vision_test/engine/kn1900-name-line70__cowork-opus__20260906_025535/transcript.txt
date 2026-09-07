@@ -1,0 +1,47 @@
+I have completed the reading. Here is my full report.
+
+## Method note
+
+All four files are extremely low-contrast (ink sits at grey 200-250 against paper at 254). I worked only from the pixels in the four supplied images - morphological background subtraction (closing-minus-image) to lift the ink off the paper, then per-region contrast stretch, nearest-neighbour binarisation at several thresholds, and column-wise top/bottom ink profiling to trace stroke paths. No external references, no name lists, no web.
+
+## c1.jpg
+
+Frame geometry. Cell bounded by vertical rules at x~372 and x~1553; a dashed ruled line runs across the top (y 0-23). Writing occupies x~480-1150, from y~120 down to the bottom edge (y=227).
+
+Critical finding: the crop is truncated. There is no horizontal ruled line below the writing anywhere in the frame (c3 and t1 both show theirs), and the ink count per row increases monotonically to the final row (rows 216-227 carry the most ink of any writing row). The word's baseline lies below the bottom edge. What survives is only the ascender zone and the upper part of the x-height.
+
+Letter by letter. I can isolate: a faint cluster of short strokes rising right at x~500-560; a dark node with a short rising stroke at x~600-640; an angular stroke at x~680-760 that turns sharply (a "v"-like apex, or the top of a looped letter); a faint upright at x~840-860; a distinct isolated dark oval at x~930, y~120 (an i/j dot, or a pen-set blob); a longer diagonal with dark nodes at x~1010-1080. No two of these join into a closeable letterform, and every one of them is missing its lower half. Unresolvable.
+
+## c2.jpg
+
+Frame geometry. Same cell; a solid black ruled line across the top (y 0-20). Ink begins only at y~150 and again runs to the bottom edge - the same truncation, and worse: only ~78 rows of the word survive.
+
+Letter by letter. At the working threshold the cell is essentially empty apart from one bold stroke rising left-to-right at x~950-1090 (the top of a tall letter or an ascender upstroke), plus faint smudge fragments near x~400-500 and x~820-900. One stroke is not a letter. Unresolvable.
+
+## c3.jpg
+
+Frame geometry. Here the baseline is present - a ruled line at y~120-132 - but the crop is truncated at the top: ink is present in row 0, and strokes visibly exit the upper edge. Word spans x~400-1120; nothing below the ruled line (no descenders in frame).
+
+Letter by letter (bottom halves only). Two long, bold, near-parallel strokes rising to the right, each springing from the baseline: stroke 1 from (434,101) to (563,35) where it tapers out; stroke 2 from (552,101) rising through the top edge at x~708. A small blob sits between their upper ends at (569-601, 6-28). To the right: a low horizontal on the baseline at x~795-852; a chain of dark nodes climbing from (874,73) to (953,28); then a cluster with a short horizontal bar at x~1013-1073, y~47-60. The two long strokes are consistent with the upstrokes of two looped ascenders, but their loops - the part that would identify them - are outside the frame, and the material to the right is broken into disconnected nodes. Unresolvable.
+
+Calibration result: the three controls do not calibrate. All three are cropped through the letter bodies.
+
+## t1.jpg
+
+This one is genuinely legible in part. Ink column-runs in the NAME cell (vertical rule at x~112-141; baseline y~212; ruled line y~228-240):
+
+1. Surname position, x~340-836. A single long, thin, near-horizontal stroke at y~86-134 - riding well above the baseline and thickening to a blob at its right end (pen lift). No letters in it. This is a ditto/"same as above" dash, matching the prompt's statement that the surname is not repeated here.
+
+2. Given-name capital, x~1005-1120. Traced from the column profile: a bold arc beginning at the upper right (~1110, 37), running left and down to the left extremity at x~1005 (spanning y 107-196), rounding the bottom at (1050, 213) - i.e. touching the baseline - and rising back out to the right, exiting at (1120, 110). A large oval/C-form, open only at the upper right, occupying the full capital height. That family - C, O, G, E, L, S - is as far as the strokes go; the entry hook that separates them is lost in the noise.
+
+3. Second element, x~1123-1240. A tall looped ascender. Its upstroke climbs steeply from (1121, 117) and crosses the top edge of the crop; the loop's apex is above the frame. Three separate strands cross y=0 (x 1123-1142, 1164-1183, 1194-1237) - two would mean one loop, so a second loop or stroke is interleaved here and I cannot separate them. A stem descends at x~1145-1160 from y~110 but breaks up between y~145 and y~194 before the baseline.
+
+4. Remainder, x~1160-1516. Written tiny and flat - x-height only ~55 px against a ~180 px capital - in a rapid, half-dry scrawl. The upper contour undulates: a short ascender-ish peak at x~1290 rising to y~109 (~1.8x x-height, so a t-height letter or an e-loop); a flat baseline ligature x~1305-1330; a peak at x~1405 (y~138); a baseline dip at x~1435; then a final upstroke rising to the right and ending at x~1516 (exit stroke). Roughly three to four letters. Each unit is a rise to a small hook or bar and a fall to the baseline; none closes into an identifiable form. The given name does not resolve.
+
+5. Middle initial, x~1911-2218. This is the clearest thing on the page. Three bold, right-slanted strokes (right-slanted stems read as lines rising left-to-right), with apexes at x~1996/y77, x~2065/y52, x~2155/y43, and the valleys between them dropping to the baseline (lowest ink y~205 and ~196). The letter starts at the baseline on the left, and ends at the top right with a short bold horizontal ear at x~2190-2215, y~26-39 - verified by a dedicated crop of x 2120-2250: after that ear there is no descending stroke at all, only blank paper down to the ruled line.
+
+Three apexes plus a terminal ear at cap height with no final descent points to W. The alternative, M, normally finishes with a downstroke to the baseline, which this letter does not have. I read it as W, probable - not certain.
+
+Summary: the three control words are all cropped through the letter bodies and cannot be read; the target's surname slot holds a ditto dash, its given name is a large C/O/G-family capital followed by a cut-off looped ascender and three-to-four unreadable scrawled letters, and the middle initial reads W.
+
+FINAL CONTROLS: c1=unresolvable c2=unresolvable c3=unresolvable | TARGET: given name unresolvable (large open-oval capital + cut-off looped ascender + 3-4 illegible letters); middle initial = W (probable; M not excluded) | CONFIDENCE: low

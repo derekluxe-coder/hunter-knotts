@@ -322,6 +322,13 @@ Still open (in order):
 18. The review package copies the cited images but not an index source's page (FS45 in E0303 had image_in_package null);
     the reviewer said so. Fine for now; a package could carry the index text instead.
 
+19. tools/reading_engine.py builds every CONTROL and TARGET crop from the caller's region exactly as
+    given, with no padding. A region one row-pitch high (36-38 px on media/351, pitch ~33) cannot hold a
+    word that has ascenders and descenders, so the control is bisected and EVERY reader voids by
+    construction - four runs on the 1900 Knotts sheet were lost that way (7 Sep, section 12; the 6 Sep
+    multi-word controls were the same class of error). Pad vertically by at least half a row pitch each
+    way, or place crops from a column ink profile, and prove the padding on a known control first.
+
 ## 6. The C035 reading question — RUN 5 Sep 2026, result recorded
 
 E0060's "Agnes nata Heinlein" went through six controlled reads (rule 26) on 5 Sep:
@@ -710,3 +717,104 @@ ROUTES FOR THE NEXT RUN (rule 10b; §9's list stands, these are added or reorder
    Hunter's will (Will Book G 526) and the John Hunter settlements (F 290, G 217) - captured to scratch/jess_*.jpg by its batches
    087-093 but NOT registered; write the route line first, then register from those files only if a fresh capture is not needed
    (they were captured after RT0002, 02:00:39 - check their mtimes against the route before registering).
+
+## 12. NIGHT RUN - 7 SEP 2026, 04:18-06:45 ET (Cowork, Claude Opus 5; Derek-started, "run the nightly")
+
+BASE PROVEN FIRST (the 7 Sep forward protocol): job_127 - night_owner QUIET (with --ignore of the previous
+session's jobs 121-126, its own audit trail), verify_all.py ALL PASS (attribution on record; structural
+integrity; live == record on both sites; attribution on live), HEAD 3cf8099, tree clean.
+
+SCORECARD DELTA: NONE. 0 slots FILLED, 0 documents registered, 0 events, 0 conflicts, 0 reviews. The record
+is byte-identical to 3cf8099 at close-out. Three routes were written (RT0011-RT0013) and two documents were
+captured under them and BANKED, not registered. The standing dig was NOT ATTEMPTED. This is reported without
+softening: the night produced two findings and no growth.
+
+### FINDING 1 - the four PENDING kn1900 runs were VOID BY CONSTRUCTION (engine defect)
+The 6 Sep night session left four blind runs PENDING on the 1900 Monroe Twp sheet (media/351): targets
+kn1900-name-line70 and kn1900-rel-line70, each for cowork-opus and cowork-fable. All four were built with
+control crops of region height 36-38 px against a row pitch of about 33 px and NO vertical padding, so every
+control word (Head / Wife / Son) is sliced through its letter bodies - c1 and c3 lose everything below the
+stroke tops, c2 everything above the baseline. Both strong readers reported this independently and unprompted
+("the crop is truncated ... the word's baseline lies below the bottom edge"; "three of three are bisected by
+their crop boundary"). Three runs were answered and are recorded VOID on the ledger (0 passing votes, tier
+NONE); the fourth (kn1900-rel-line70, cowork-fable) could not be run at all - the reader aborted twice with a
+model-side safeguard error on the image task while succeeding on a text-only task the same minute, so treat
+that as transient and simply re-ask it.
+  NOTE, and it matters: the VOID readings are not nothing. Both name-cell readers, blind and independent,
+  read the surname slot as a DITTO DASH and the middle initial as W (opus: W probable, M not excluded;
+  fable: cursive W, "an M would need a third heavy downstroke, which is absent"). Neither resolved the given
+  name. Those are leads for the re-ask, not readings; nothing may be recorded from a voided run.
+  ENGINEERING DEBT (see section 5, new item 19): tools/reading_engine.py builds every control crop from the
+  caller's region as given. A region of one row pitch cannot contain a word that has ascenders and
+  descenders. Before any further 1900-census read: pad control and target crops vertically by at least half
+  a row pitch each way, or place them from an ink profile of the column, and prove the padding on a control
+  the orchestrator already knows.
+
+### FINDING 2 - ahn 56/57: two CONFIRMED events rest on an identity nothing establishes
+NOT a re-opening of the surname question. L010 is RESOLVED - Derek's line is KILGORE, on his own word as the
+family informant, and this session did not re-question it and does not propose to. This is the OTHER question
+L010's own resolution named and handed to the verification pass: "Elmer shows b.1882 but the marriage is 1889
+- a date/linkage question."
+  The facts, all already in the record: E0130 (ahn 56, Charles Kilgore) and E0155 (ahn 57, Mary J. Leer) are
+  CONFIRMED marriage events dated 1889-09-09. Both quote the Slevin Tipton index (media/140, media/141),
+  whose entry reads "7-69 | 9 Sept 1889 | LEER, Charles M. | KILGORE, Mary J." Their supposed son Elmer L.
+  Kilgore (ahn 28) carries b. 1882 and has NO sourced event of his own - the growth queue lists him among the
+  undocumented chart persons; the 1882 is prose. A couple cannot marry seven years after their son is born,
+  so at most two of these three can stand: (a) Elmer's 1882 birth year; (b) the identification of the 1889
+  couple as ahn 56 x 57; (c) the 56/57 -> 28 parent link. Nothing in the record decides which fails.
+  RE-VERIFIED TONIGHT (independent, orchestrator, printed text, no engine read owed): the Archive.org page
+  image of the same volume was re-fetched (leaf 0517 - the page media/141 already holds) and read at
+  magnification: "7-69   9 Sept 1889   LEER, Charles M.   KILGORE, Mary J." The page's own alphabetical sort
+  proves the column order - the last column runs KILGORE, Ida A. / KILGORE, Mary J. / KILGORE, Nettie F., so
+  the last column is the BRIDE and the third is the GROOM. media/141's caption reading is correct as it
+  stands. NO new source was registered: leaf 0517 IS media/141, and registering it again would have put a
+  duplicate document in the record.
+  DECISION FOR DEREK, deliberately not taken by this session: whether E0130 and E0155 keep CONFIDENCE
+  CONFIRMED while the couple's identity as ahn 56 x 57 rests on an unsourced birth year. Detaching or
+  downgrading two CONFIRMED events on his direct maternal line is not a 6 a.m. judgement call. The
+  preparatory work is done; the decision is one sentence from him.
+
+### BANKED CAPTURES - registered next run, NOT this one (routes written BEFORE the captures, check P satisfied)
+RT0011 and RT0012 were written 05:33:37 ET; both files were fetched 05:34:19 ET and delivered to the laptop,
+pixel-md5 verified (the desktop link adds its C2PA block, so the byte md5 differs by design):
+  scratch/n4/n1950_monroe_ed4884_s32.jpg     4024x4791  1950 U.S. census, Monroe Twp, Madison Co., Indiana,
+      E.D. 48-84, sheet 32, lines 10-11: the Duane C. Knotts household - CECIL DUANE KNOTTS (ahn 6) and
+      CAROLYN SUE KILGORE (ahn 7), who today have NO document at all; both are sourced to prose:card-narrative.
+  scratch/n4/n1950_alexandria_ed4877_s22.jpg 4354x5089  1950 U.S. census, Alexandria, Madison Co., Indiana,
+      E.D. 48-77, sheet 22, lines 20-24: the Frederick E. Kilgore household - FRED KILGORE (ahn 14), also
+      undocumented today, with wife Margaret and children Jerry L., Sandra A., William D.
+  Source: NARA, 1950census.archives.gov, free public IIIF, no login. Both sheets are ENUMERATOR'S HANDWRITING:
+  every household line owes two strong readers under check Q, with the padded controls of finding 1. Register
+  nothing from them until that is done.
+  (RT0013 produced no registration - see finding 2. The route line stands as the audit trail of why.)
+
+### LANE B, ENUMERATED - what is NOT there (leads and coverage only; none of this is registered as an N-entry)
+  Elmer L. Kilgore is absent from the NARA 1950 census name index for the WHOLE of Indiana (85 Kilgore-family
+  matches across 30 counties; Madison County returns Roy, William, Laura, Milo, John Arthur, Carl, Frank,
+  Olive, Harold, Andy, Frederick - no Elmer). He very likely died before April 1950. Indiana Digital Archives
+  (1,557,781 records): nameLast KILGORE + nameFirst ELMER = 0 hits. Chronicling America "Elmer Kilgore" = 6
+  hits nationally, none Indiana. Madison County cemetery records vols 1-2 (DAC 1950): 0 Kilgore hits, but OCR
+  usability is only 22-24% of lines - a WEAK negative, not a closure. Madison County rural directory 1916:
+  Kilgore Lafayette and Lester only.
+  BLOCKED TO AUTOMATION, so lane A by hand: Find a Grave (robots.txt disallows this agent outright) and
+  Hoosier State Chronicles (robots.txt disallows queries) - which is exactly where a Carolyn Knotts May-1998
+  obituary and a Fred Kilgore 1979 obituary would live. Chronicling America holds NO Madison or Tipton county
+  newspaper (the "Madison Daily Courier" there is Madison, JEFFERSON County - not ours).
+  LEAD, not a fact: Lafayette Kilgore, m. Emma Nash, Tipton Co., 13 Oct 1900 (Slevin 9-272), farming 60 acres
+  on RFD 17 out of Alexandria, Monroe Twp, Madison Co. by 1916 with 6 children (Madison County rural
+  directory 1916, archive.org madisoncountyind00unse). The documented thread joining Tipton County Kilgores
+  to Alexandria. Nothing ties him to Elmer or Fred.
+
+### ROUTES FOR THE NEXT RUN (in this order)
+1. Recut the kn1900 controls WITH padding, re-ask both readers on the relation cell and the name cell of
+   media/351 line 70 (finding 1). Then the same padded method for the two banked 1950 sheets, and register
+   them: three chart persons (ahn 6, 7, 14) go from no document to a federal census in one batch.
+2. Elmer L. Kilgore's Indiana death certificate, died before Apr 1950 - it names both parents and is the one
+   record that would settle finding 2 from the evidence side rather than by decision.
+3. Fred Kilgore's 1979 obituary and Carolyn Sue (Kilgore) Knotts's May 1998 obituary - Hoosier State
+   Chronicles, lane A in Derek's own Chrome; an obituary names a father, a mother's maiden name and siblings
+   in one place.
+4. STANDING DIG, NOT ATTEMPTED TONIGHT and owed an hour first: the Jessamine County will-book images are
+   already on the laptop unregistered - scratch/jess_pr_FG_img*.jpg, captured 6 Sep 02:23-02:55 ET, AFTER
+   RT0002 (02:00:39), so check P is satisfied and they need no re-capture. Samuel Hunter's will (Will Book G
+   526) and the John Hunter settlements (F 290, G 217) are the pages to read, two strong readers each.
