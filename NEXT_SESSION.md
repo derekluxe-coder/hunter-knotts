@@ -1155,3 +1155,17 @@ ROUTES FOR THE NEXT RUN, in order (supersedes section 15's list):
 3. Marriage bonds Goin x Hunter, Posey x Hunter, Stafford x Hunter, Jessamine c. 1815-1850 (FamilySearch Kentucky County Marriages).
 4. The opus re-asks owed since 7 Sep and the two round-3 exemplar runs still pending (section 14 verification block).
 5. Elmer Kilgore's death certificate; Carolyn's day and place of death; the kn1900 re-ask.
+
+ADDENDUM 06:48-07:10 ET - RT0019 (Moses Hunter's will) written and captured, NOT registered.
+  Route RT0019 written 06:48 ET; frames 400/430/460 probed (Book I is printed-foliated: frame 400 = pp. 52-53, 460 = pp. 172-173,
+  page = 2F - 748), then frames 466-471 captured 06:53-06:58 ET (scratch/jess_pr_HI_img466-471.jpg; frame 466 = pp. 184-185).
+  Page 185 IS the will of MOSES HUNTER, 30 June 1855, proven August Court 1855 (M. T. Lowry, clerk; witnesses John C. Welch, James H.
+  Bronaugh; a codicil 'not being fully proven' follows - the index's second reference, p. 192, is presumably its proof). Read once at
+  screen resolution, NOT blind, NOT quoted in the record: it names his wife (unnamed), the home place 'Summers tract' 147 1/2 acres,
+  sons JAMES A., ROBERT H. and RYLAN D. (a hundred dollars extra each 'provided they never touch a drop of Intoxicating Spirits'),
+  daughters SARAH A. PHELPS and KITTY WHITSITE, a son-in-law Mr Whitsite, Sally Woods, Lucy Jane Davis, executors his wife, William C.
+  Phelps and Benjamin Davis; no parent, no sibling, no Thomas. RT0019's kill condition is met at face value. It bears on nothing in
+  slot 128, so the 45-minute registration (two frames, blind reads, N046) was NOT spent; the frames stay banked under a valid route
+  (check P) for whichever session wants Moses Hunter's family in the record.
+  RT0018 (the deed): FamilySearch's session in Derek's Chrome had expired (sign-in page, 07:05 ET); the catalog search for the
+  Jessamine general index to deeds needs him logged in first. Nothing else was tried.
