@@ -87,7 +87,7 @@ _tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
           "tools/reading_engine.py", "tools/growth_queue.py", "tools/routes.py", "tools/session_start.py", "tools/build_ledger.py",
           "tools/route.py", "tools/identity.py", "tools/review_pack.py", "tools/review_ingest.py", "tools/night_owner.py", "tools/night_report.py", "tools/set_gate_cutoffs.py", "tools/negative.py",
           "rules/checks/check_identity.py", "rules/checks/check_review.py", "rules/checks/check_route_log.py", "rules/checks/check_reader_policy.py", "rules/checks/check_cutoff_lock.py", "rules/checks/check_negatives.py",
-          "rules/checks/check_route.py", "rules/checks/check_claims.py", "rules/checks/check_reading_form.py", "rules/checks/check_attribution.py",
+          "rules/checks/check_route.py", "rules/checks/check_claims.py", "rules/checks/check_reading_form.py", "rules/checks/check_attribution.py", "rules/checks/check_exhaustion.py",
           "record/policy.json", "record/priorities.json"]
 _hf = os.path.join(BUILD, "record", ".tool_hashes.json")
 _prev = json.load(open(_hf)) if os.path.exists(_hf) else {}
@@ -204,6 +204,19 @@ if _attr_errors:
     fail("attribution gate: %d document(s) sit on a person they are not attributed to (Check S)" % len(_attr_errors))
 else:
     ok("attribution: every rendered document is attributed to the person it names or contextualises")
+
+# EXHAUSTION GATE (Check T, 8 Sep 2026): a reading may not be parked as UNRESOLVED or
+# DISPUTED unless it records the search that would have resolved it - the same hand
+# elsewhere, a second instance in the same document, and the route that answers the
+# question without the word. Recording a dispute is not exhausting the evidence.
+import check_exhaustion as _exh
+_exh_problems = _exh.evaluate(json.load(open(os.path.join(BUILD, "record", "readings.json"), encoding="utf-8")))
+if _exh_problems:
+    for _e in _exh_problems[:8]:
+        print("      REFUSED " + _e)
+    fail("exhaustion gate: %d disputed reading(s) with no record of the search (Check T)" % len(_exh_problems))
+else:
+    ok("exhaustion: every disputed reading records the search that would have resolved it")
 
 # VERIFICATION GATE (ironclad plan C0, 3 Sep 2026): a CONFIRMED event on a
 # single source must carry a reading_id into record/readings.json unless it

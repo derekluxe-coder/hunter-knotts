@@ -1801,7 +1801,12 @@
   "hand": "handwritten",
   "engine_targets": [
    "bc1908-father-name"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "the same certificate's own hand elsewhere on the form (the mother's line, the physician's signature) and the 1910 census of the same household in a DIFFERENT hand (media/361), where both strong readers read the given name ELMER. The dispute is between two hands, not inside one.",
+   "second_instance": "the father's given name appears once on this certificate. The surname recurs in the child's own name at the head of the form, where it is unambiguous.",
+   "independent_route": "Elmer L. Kilgore's Indiana death certificate - he is absent from the whole Indiana 1950 index, so he died before April 1950. It names him in full and names both his parents, which settles the given name and the ahn 56/57 question together."
+  }
  },
  {
   "reading_id": "E0308-father-birthplace",
@@ -1855,7 +1860,12 @@
   "hand": "handwritten",
   "engine_targets": [
    "cen1910-head-name"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "the same enumerator's other households on the same sheet: the reviewers matched the contested capital to his H in 'Head', 'Hazel' and 'Herron' on one reading and to his kick-leg K on the other, which is why the surname rests on the birth certificate (media/360) and not on this hand.",
+   "second_instance": "the surname is written once on this line and carried by ditto for the rest of the household, so this sheet offers no second full instance.",
+   "independent_route": "the 1908 birth certificate (media/360), where the capital is unambiguously K."
+  }
  },
  {
   "reading_id": "E0311-relation",
@@ -1891,7 +1901,12 @@
   "hand": "handwritten",
   "engine_targets": [
    "kn1950-mon-l10"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "the same enumerator's own hand across sheet 32: the verifier settled the serial 294 against her 293 and 295, and read her s in 'Yes' against her open-bowl a to fix the last letter of 'Knotts'. The only thing left disputed is the marginal distance note, which no other line repeats.",
+   "second_instance": "the marginal note occurs once; the surname recurs as a ditto rule on line 11, which carries no letters.",
+   "independent_route": "nothing on the chart turns on the marginal note - it is a distance to the dwelling. The household itself is corroborated by his 1950 marriage record, still to be captured."
+  }
  },
  {
   "reading_id": "E0313-line11",
@@ -1927,7 +1942,12 @@
   "hand": "handwritten",
   "engine_targets": [
    "kn1950-alx-l20"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "the same enumerator's other addresses on sheet 22 - W. Jefferson, 716 and 724 W. Adams - which the verifier matched to the contested initial, plus her capital W in the race column. That is what W now rests on, not the blotted glyph itself.",
+   "second_instance": "'W. Adams' recurs at houses 716 and 724 on the same sheet in the same hand; the household's own address is written once.",
+   "independent_route": "an Alexandria city directory for 1950, or his 1979 obituary, either of which gives the street name in print."
+  }
  },
  {
   "reading_id": "E0314-household",
@@ -1963,7 +1983,12 @@
   "hand": "handwritten",
   "engine_targets": [
    "sh1848-will-testator"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "the facing opening, Benjamine Mitchell's will at Will Book G pp. 524-525 (frame 643), same December 1848 court and the same clerk. His terminal r and terminal n were compared there. The same page also carries HUNTER twice lower down (Mary Hunter, Hannah Hunter) where both readers agree on the r, which is what the surname rests on.",
+   "second_instance": "yes - the surname is written three times in this will. The two later instances are agreed by both readers as Hunter; only the opening line's terminal is contested.",
+   "independent_route": "the General Index to Wills (media/348) prints the testator as 'Hunter, Sam'l' in type, against Will Book G page 526 - the same page this document is. The index settles the surname without the ink."
+  }
  },
  {
   "reading_id": "SH1848-daughters",
@@ -1981,7 +2006,12 @@
   "hand": "handwritten",
   "engine_targets": [
    "sh1848-will-daughters"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "the facing opening (frame 643, same clerk) was searched for the letterforms of the contested surname: it holds no 'law', no 'widow' and no comparable Gib- name, so no exemplar of that name exists in this hand nearby. The b, the o and the terminal y were compared against 'body', 'feble', 'Mary' and 'Nancy' in the will itself.",
+   "second_instance": "Nancy's surname is written once. Mary Hunter and Hannah Hunter each appear once and are agreed by both readers.",
+   "independent_route": "Jessamine County marriage records for a Nancy Hunter marrying a Gib- surname before 1848, and the estate settlement at RT0016, which must name the distributees including married daughters under their husbands' names."
+  }
  },
  {
   "reading_id": "SH1848-relword",
@@ -1994,12 +2024,17 @@
    0.3202
   ],
   "scale": 4,
-  "text_read": "my [Law / saw - UNRESOLVED; both readers exclude 'son']",
-  "note": "The word standing between 'my' and 'Saml Hunter'. cowork-opus and cowork-fable on a dedicated high-magnification crop, three word controls each, all passed. They disagree on the first letter (opus: a looped ascender with a closed basal loop, so L; fable: a pointed initial s matching the s of 'settlement' on the line above) and AGREE on the rest: a closed bowl (a) and a final letter of two downstrokes turning at the BASELINE with a terminal that stops at x-height, which is this writer's w and the inverse of his n. Both state independently and unprompted that the word is NOT 'son' - a son reading needs a top-turning n, and the strokes turn at the bottom. Two earlier readers on the wider crop reached the same conclusion by the same route. NO PARENT-CHILD LINK IS TAKEN FROM THIS PAGE. The orchestrator's own unblind read of this line had been 'my son Saml Hunter'; four strong readers refused it.",
+  "text_read": "my [SECOND WORD UNRESOLVED - 'son' is neither established nor excluded; see exhausted]",
+  "note": "The word standing between 'my' and 'Saml Hunter'. SIX blind reads over THREE rounds. Rounds 1 and 2: cowork-opus read 'Law'/'law', cowork-fable read 'saw', both on the full line and again on a dedicated high-magnification crop, and all four looks stated that the final letter turns at the baseline and ends at x-height, which is this writer's w and not his n. On that basis the reading was first registered as UNRESOLVED WITH 'son' EXCLUDED. THAT EXCLUSION IS WITHDRAWN, and this is the correction: at the time it was made, no reader had been shown a single example of this clerk writing the word. ROUND 3, after an exemplar hunt on the facing opening (Benjamine Mitchell's will, Will Book G pp. 524-525, frame 643, the same December 1848 court and the same clerk), which holds SIX standalone instances of 'son', three of them immediately before a capital letter and one isolated at the start of a line with nothing joined to it: (a) cowork-opus, given the p.525 instance as an unlabelled control, transcribed BOTH the control and the target as the same word - it read the known 'son' as 'Law' too, and also turned 'Mitchell' into 'Hitchell', so its model of this hand is not calibrated, but it states outright that the target and a known 'son' are indistinguishable; (b) cowork-fable, shown the isolated instance and the p.524 instance beside the target, read the two exemplars CORRECTLY as 'son' and 'my son William J Mitchell' and then measured the target's terminal at 23 percent below the x-height line against 78 and 90 percent for the exemplars' terminal n - one whole extra stroke - and reads the target as 'sow'. SO THE TWO POSITIONS ARE: a reader that cannot tell the target from a known 'son', and a reader that reads the exemplars correctly and measures a difference. The word does not resolve on the ink, and it is not going to. Nothing is claimed from it in either direction: no parent-child link is taken, and none is refused. The question it was being asked to answer is settled elsewhere - see independent_route.",
   "hand": "handwritten",
   "engine_targets": [
    "sh1848-will-relword"
-  ]
+  ],
+  "exhausted": {
+   "same_hand_search": "DONE, and it is what corrected this entry. Jessamine Will Book G pp. 524-525 (frame 643), Benjamine Mitchell's will - the facing opening, the same December 1848 court, therefore the same clerk. Six standalone instances of 'son' located and boxed; three sit immediately before a capital letter, where this clerk's terminal runs long into that capital; one stands alone at the start of a line with nothing joined to it and is the cleanest s-o-n on the page. Three of the six were put to blind readers as unlabelled controls. The hunt should have been run before the first registration and was not.",
+   "second_instance": "None. The word occurs once in this will. Samuel Hunter Senior names no child individually anywhere else in it - 'Children' appears three times as a collective - so the document offers nothing to compare the word against internally.",
+   "independent_route": "RT0016: the estate settlements of Samuel Hunter Senior at Jessamine Will Book H pages 108 and 328, given by the General Index (media/348). A settlement must name the distributees in order to pay them, so it establishes or refutes a son named Samuel - and every other child - independently of this word. Once that is captured the word is a footnote, not a blocker."
+  }
  },
  {
   "reading_id": "E0315-household-line21",

@@ -898,6 +898,19 @@
     "status": "UNENFORCED",
     "test": "Which model a helper subagent ran is recorded for readers (engine ledger) and reviewers (reviews.json model_id + transcript header) and checked there; for researchers and route design there is no artifact to check - stated per rule 12(b)."
    }
+  },
+  {
+   "id": "T-EXHAUSTION",
+   "source": "Derek, 8 Sep 2026: \"You said 'There's a decisive test I haven't run.' You gave up. How do we prevent this in the future?\"",
+   "verbatim": "You gave up. We're not making any progress and I don't know why.",
+   "plain_meaning": "A reading may not be parked as UNRESOLVED or DISPUTED until the search that would resolve it has been made and written down. Recording a dispute is a claim that the evidence does not settle the word; the claim has to survive a hunt for the same hand elsewhere, a check for a second instance in the same document, and the naming of a route that answers the question without the word at all.",
+   "type": "DATA",
+   "becomes": "readings after the media cutoff whose text or note carries a dispute marker must carry an `exhausted` object with non-empty same_hand_search, second_instance and independent_route; rules/checks/check_exhaustion.py, live in publish.py and fixture-proven in rules_gate.py.",
+   "failure_mode": "publish fails: '[T] <reading_id>: records a dispute but carries no `exhausted` block' or '`exhausted` is missing or empty for: ...'.",
+   "proof": {
+    "status": "ENFORCED",
+    "test": "rules/checks/check_exhaustion.py on rules/fixtures/gates/exhaustion_fixture.json: fires on E9001-name (no block) and E9002-word (empty same_hand_search), ignores E9003-ok (no dispute) and E9004-old (pre-cutoff); exhaustion_clean.json passes. Live in publish.py."
+   }
   }
  ]
 }

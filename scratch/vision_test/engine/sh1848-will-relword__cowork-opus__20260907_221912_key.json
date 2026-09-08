@@ -1,0 +1,33 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "William",
+   "name": "exemplar",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "God",
+   "name": "heading",
+   "mode": "word"
+  },
+  "c4": {
+   "role": "control",
+   "expect": "Amen",
+   "name": "closing",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Witnesses",
+   "name": "footer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds two short words. Transcribe both exactly as written. One control image is a longer phrase written by the same hand; after transcribing that phrase, compare the SECOND word of the target against it letter by letter and report every letterform match or mismatch you find, saying in particular what the second word's final stroke does and whether anything in the control phrase does the same thing."
+  }
+ },
+ "NOT_FOR_READER": true
+}

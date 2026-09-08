@@ -940,24 +940,43 @@ overrides it (--pad 0 disables, which is almost always wrong). Fixture scratch/n
   ID003-ID006, none thin. Readings E0312-line10, E0313-line11, E0314-line20, E0314-household,
   E0315-household-line21, SH1848-testator, SH1848-daughters, SH1848-relword.
 
-### THE WILL DOES NOT SAY "SON", AND THAT IS THE FINDING
-The orchestrator's own unblind read of Will Book G p. 526 was "I wish my son Saml Hunter to
-Remain here with the girls". FOUR independent strong readers over two rounds - cowork-opus and
-cowork-fable on the full line, then both again on a dedicated high-magnification crop of the word
-alone - read that word as "Law" or "saw" and EVERY ONE OF THEM AFFIRMATIVELY EXCLUDED "son", each
-by the same route: this hand's n turns broad at the top and points at the foot, and the letter on
-the page does the opposite, turning at the baseline and ending in a terminal that stops at
-x-height, which is this writer's w. The word is registered UNRESOLVED. No parent-child link is
-taken from that page. This is the gate doing exactly what it was built for: the orchestrator's
-plausible reading was the wrong one, and it never reached the record.
-  What the will DOES name, both readers agreed and both passed controls: MARY HUNTER, HANNAH
-  HUNTER, and a NANCY whose married surname begins Gib- (cowork-fable resolves GIBONY letter by
-  letter; cowork-opus gets "Gib" plus a vowel plus a nasal and refuses to pick, and rules out a
-  terminal y because the word carries no descender where this hand's y always does). NO THOMAS
-  appears in any blind-read region. The testator's own surname is DISPUTED on the opening line
-  (opus Hunter, fable Hunten) and reads HUNTER twice lower on the same page where both agree.
-  NO NEGATIVE IS CLAIMED: four line-regions of about fifteen were read under controls. Coverage
-  is partial and is stated as partial.
+### THE WILL'S DISPUTED WORD - WHAT I GOT WRONG, AND THE CHECK THAT CAME OUT OF IT
+FIRST WRITTEN, AND WRONG: "four independent strong readers over two rounds read the word before
+'Saml Hunter' as 'Law' or 'saw' and every one of them affirmatively excluded 'son'." That exclusion
+is WITHDRAWN. Not one of those four readers had been shown a single example of this clerk writing
+the word. They excluded their own model of a terminal n, not the word.
+DEREK PUSHED - "you gave up" - and the obvious next move, never made, was made: an exemplar hunt on
+the FACING OPENING. Benjamine Mitchell's will, Will Book G pp. 524-525 (frame 643), same December
+1848 court, same clerk, holds SIX standalone instances of "son", three of them immediately before a
+capital letter and one isolated at the start of a line. Round 3, with those in front of the readers:
+  - cowork-opus, given the p.525 instance as an UNLABELLED control, transcribed BOTH the control and
+    the target as the same word - it read the known "son" as "Law" as well - and also turned
+    "Mitchell" into "Hitchell". Its model of this hand is not calibrated, and it says outright that
+    the target and a known "son" are indistinguishable.
+  - cowork-fable, shown the isolated instance and the p.524 instance beside the target, read both
+    exemplars CORRECTLY ("son", "my son William J Mitchell") and then measured the target's terminal
+    at 23 percent below the x-height line against 78 and 90 percent for the exemplars' terminal n -
+    one whole extra stroke - and reads the target "sow".
+So: one reader cannot tell the target from a known "son"; the other reads the exemplars correctly and
+measures a difference. THE WORD DOES NOT RESOLVE ON THE INK. Nothing is claimed from it either way -
+no parent-child link is taken, and none is refused. What matters is that the question does not need
+the word: see the route below.
+
+### CHECK T - NO DISPUTE WITHOUT AN EXHAUSTION RECORD (new, live, fixture-proven)
+The failure was not the reading. It was stopping. A dispute was recorded, written up as a finding and
+handed on while the search that would have settled it had never been run - and the gates said nothing,
+because every gate in this record polices what may be CLAIMED and none of them police whether the work
+is finished. That gap is now closed. rules/checks/check_exhaustion.py refuses to publish any reading
+after the media cutoff whose text or note carries a dispute marker unless it also carries an
+`exhausted` block with three non-empty fields:
+    same_hand_search   which other pages in the SAME HAND were searched, and what was found.
+                       "No exemplar exists" is a legal answer. Not having looked is not.
+    second_instance    whether the same word occurs elsewhere in THIS document, and what it shows.
+    independent_route  the route that settles the underlying question WITHOUT the disputed word.
+Fixture-proven in rules_gate.py (fires on a missing block and on an empty field, ignores pre-cutoff
+readings and undisputed ones), live in publish.py, registered as T-EXHAUSTION in record/rules.json.
+All seven disputed readings in the record now carry the block, written retrospectively; three of them
+turned out to have real exemplar evidence nobody had written down.
 
 ### THE ROUTE THAT COMES OUT OF IT - this is the standing dig's next move, and it needs no search
 The will leaves the place to be sold at the death of the three women and "Equally divided amongst
