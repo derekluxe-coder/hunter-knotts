@@ -1,0 +1,497 @@
+"""reading_engine — RESUME rule 26 as code. The consensus reading protocol.
+
+One command per reading question. Assembles a BLIND folder (randomized
+neutral filenames, nothing else in it), puts CONTROL words before the target,
+runs the required independent readers, checks every reader's controls FIRST,
+voids the reader on control failure, enforces ONE VOTE per reader per target
+(a re-ask requires --new-evidence, which is logged), and writes:
+  scratch/vision_test/engine/runs.json        — append-only run index
+  scratch/vision_test/engine/reliability.json — per-reader control pass rates
+  scratch/vision_test/engine/<run_id>/...     — crops, prompts, transcripts
+
+Verdicts (suggested; final call stays with the record's human process):
+  TIER A  — >=3 passing readers from >=2 families agree (chart-worthy)
+  TIER B  — exactly 2 passing readers agree (probable only)
+  SINGLE  — one passing reader (lead only; hard gate: no chart extension)
+  DISPUTED/DISPUTED-VOID — passing readers disagree / all controls failed
+
+The engine does NOT write record/readings.json (crop.py regeneration needs
+properly registered media + sources entries); it emits a proposed_reading
+block to register by hand through the house gates.
+
+Usage:
+  python tools/reading_engine.py ask --id e0210-anton \
+      --base JXKQ... --region 100,200,300,80 --scale 3 \
+      --question "transcribe the surname letter by letter" \
+      --control name=g --base JXKQ... --region 1989,2197,191,69 --expect Georgi \
+      --control name=b --base JXKQ... --region 882,1205,162,67 --expect Barth \
+      --reader claude-opus
+  python tools/reading_engine.py log
+  python tools/reading_engine.py ask ... --reader cowork-fable   # builds the folder, prints PENDING
+  python tools/reading_engine.py answer --run <run_id>          # ingests <run>/transcript.txt
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import random
+import re
+import shutil
+import subprocess
+import sys
+import urllib.request
+
+WORKSPACE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ENG = os.path.join(WORKSPACE, "scratch", "vision_test", "engine")
+UA = {"User-Agent": "Mozilla/5.0 (hunter-knotts reading-engine)"}
+
+READERS = {
+    "claude-opus":   {"family": "claude", "model": "opus",   "effort": "max",    "cost": "max-plan"},
+    # 5 Sep 2026, Derek: "Yes, let's remove Sonnet." Kept on the table so the ledger's history still
+    # parses; BANNED: ask refuses it, its votes count for nothing (see _banned / consensus below).
+    "claude-sonnet": {"family": "claude", "model": "sonnet", "effort": None,    "cost": "max-plan", "banned": True},
+    # EXTERNAL readers (4 Sep 2026): the engine builds the blind folder and the
+    # prompt, then STOPS. A Cowork subagent reads the folder at full resolution
+    # and its transcript comes back through `answer`, which applies exactly the
+    # same control check, one-vote rule and ledger. The orchestrator that built
+    # the run knows the control answers and therefore never reads itself.
+    "cowork-fable":  {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True},
+    "cowork-opus":   {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True},
+    "cowork-sonnet": {"family": "claude", "model": None, "effort": None, "cost": "cowork", "external": True, "banned": True},
+    # 5 Sep 2026: z.ai ZCode as an EXTERNAL blind reader — a second model FAMILY, which the
+    # tier-A rule (three passing votes from two families) has never had. Same blind folder,
+    # same controls, same one vote; its transcript comes back through `answer`. It earns
+    # votes on control words or it gets none.
+    # 5 Sep 2026 PM, from ZCode's own report to Derek (zcode 0.16.5): headless runs
+    # ("node .../resources/glm/zcode.cjs --prompt ...") die with "Model config is missing";
+    # only the desktop app runs. Its core model GLM-5.3 is TEXT-ONLY; the app can see an
+    # image only by uploading it to z.ai's CDN and calling its analyze_image (GLM-V) tool.
+    # So the reader is a COURIER: the engine writes courier_paste.txt, Derek pastes it into
+    # the desktop app, saves the full reply as transcript.txt, and runs `answer`. The reply
+    # must carry a SEEN BY: line naming the vision model/tool that looked, or it is VOID.
+    # The upload leaves the machine: refused unless record/policy.json readers.offsite_upload_ok
+    # is true (Derek's decision, on the tool ledger). Unproven on handwriting until controls pass.
+    "zcode-glm":     {"family": "glm", "model": None, "effort": None, "cost": "zcode", "external": True,
+                      "courier": True, "needs_seen_by": True, "images_leave_machine": True},
+}
+
+# rule 26a as code: a question may not carry the answer. Refused outright when it
+# repeats a control word or pre-states what the target "should" say.
+_LEAK = re.compile(r"\b(expected|should read|probably reads|is probably|we think|the name is|expect(?:ed)? shape)\b", re.I)
+
+def question_leaks(question, controls):
+    if _LEAK.search(question or ""):
+        return "the question pre-states an answer (" + _LEAK.search(question).group(0) + ")"
+    for c in controls:
+        w = _norm(c.get("expect", ""))
+        if len(w) >= 3 and w in _norm(question):
+            return f"the question contains the control word {c.get('expect')!r}"
+    return None
+
+
+def _load(path, default):
+    if os.path.exists(path):
+        return json.load(open(path, encoding="utf-8"))
+    return default
+
+
+import contextlib, time
+
+@contextlib.contextmanager
+def _locked(path, timeout=120.0):
+    """Cross-process lock for the append-only ledgers. cmd_ask loads the
+    ledger, then spends MINUTES inside the reader; anything it saves from
+    that stale copy clobbers concurrent writers (lost 10 run entries on
+    3 Sep 2026). Acquire -> RELOAD -> mutate -> save -> release."""
+    lock = path + ".lock"
+    deadline = time.time() + timeout
+    while True:
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode()); os.close(fd)
+            break
+        except FileExistsError:
+            if time.time() > deadline:
+                raise TimeoutError(f"lock busy >{timeout}s: {lock}")
+            time.sleep(0.25)
+    try:
+        yield
+    finally:
+        with contextlib.suppress(FileNotFoundError):
+            os.unlink(lock)
+
+
+def _save(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(obj, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+
+def iiif_crop(base_id, region, scale, dest):
+    x, y, w, h = region
+    url = f"https://files.transkribus.eu/iiif/2/{base_id}/{x},{y},{w},{h}/full/0/default.jpg"
+    data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+    open(dest, "wb").write(data)
+    if scale and scale > 1:
+        from PIL import Image
+        im = Image.open(dest)
+        im.resize((im.width * scale, im.height * scale), Image.LANCZOS).save(dest, quality=95)
+    return dest
+
+
+def local_crop(path, region, scale, dest):
+    """Crop from a local image (Matricula scans, preprocessed variants)."""
+    from PIL import Image
+    im = Image.open(path)
+    if region:
+        x, y, w, h = region
+        im = im.crop((x, y, x + w, y + h))
+    if scale and scale > 1:
+        im = im.resize((im.width * scale, im.height * scale), Image.LANCZOS)
+    im.save(dest, quality=95)
+    return dest
+
+
+def fetch_crop(spec, dest):
+    if spec.get("image"):
+        return local_crop(spec["image"], spec.get("region"), spec.get("scale", 1), dest)
+    return iiif_crop(spec["base"], spec["region"], spec.get("scale", 3), dest)
+
+
+def _norm(s: str) -> str:
+    # 6 Sep 2026: digits kept. The first version stripped them, so a NUMERIC control (a year, a
+    # day, an age) normalized to "" and could never pass - every run with figure controls was
+    # VOID by construction. Certificates and censuses are mostly figures.
+    return re.sub(r"[^a-z0-9áàäöüß]", "", (s or "").lower())
+
+
+def _agrees(read: str, expect: str, mode: str = "word") -> bool:
+    a, b = _norm(read), _norm(expect)
+    if not a or not b:
+        return False
+    if b.isdigit():
+        # a FIGURE control is exact: the word tolerance below (two letters off) would let
+        # 16 pass for 18, which is the whole question on a certificate (6 Sep 2026)
+        return a == b
+    if mode == "capital":
+        # capital-exemplar control: judge the INITIAL LETTER only (a hard word
+        # body must not fail a control that calibrates letter identification)
+        return a[0] == b[0]
+    if b.startswith(a[:4]) or a.startswith(b[:4]):
+        return True
+    return abs(len(a) - len(b)) <= 2 and sum(1 for x, y in zip(a, b) if x != y) <= 2
+
+
+def build_blind_folder(run_dir, target, controls):
+    os.makedirs(run_dir, exist_ok=True)
+    entries = {}
+    order = [f"c{i+1}" for i in range(len(controls))]
+    random.shuffle(order)  # control position randomized; names never encode answers
+    for ctrl, fname in zip(controls, order):
+        fetch_crop(ctrl, os.path.join(run_dir, fname + ".jpg"))
+        entries[fname] = {"role": "control", "expect": ctrl["expect"], "name": ctrl["name"],
+                          "mode": "capital" if len(_norm(ctrl["expect"])) == 1 else "word"}
+    fetch_crop(target, os.path.join(run_dir, "t1.jpg"))
+    entries["t1"] = {"role": "target", "question": target["question"]}
+    _save(os.path.join(run_dir, "key.json"), {"entries": entries, "NOT_FOR_READER": True})
+    os.rename(os.path.join(run_dir, "key.json"), os.path.join(run_dir, "..", os.path.basename(run_dir) + "_key.json"))
+    return entries
+
+
+def make_prompt(entries, question, script="18th-century German Kurrent handwriting"):
+    # 4 Sep 2026: every target used to be introduced as German Kurrent, including
+    # American census rows in English cursive. --script names the hand.
+    ctrl_files = [f for f, e in entries.items() if e["role"] == "control"]
+    lines = [
+        f"You are reading magnified crops of {script}.",
+        f"First read the CONTROL images ({', '.join(sorted(ctrl_files))}): single words whose readings calibrate you.",
+        "Transcribe each control word. Then read t1.jpg — " + question,
+        "Letter by letter where uncertain; mark strokes that will not resolve; do not guess and do not",
+        "force a familiar name onto ambiguous strokes. End with exactly this line:",
+        "FINAL CONTROLS: " + " ".join(f"{f}=<word>" for f in sorted(ctrl_files))
+        + " | TARGET: <your reading of t1, or 'unresolvable'> | CONFIDENCE: <low/medium/high>",
+    ]
+    return "\n".join(lines)
+
+
+def _policy_readers():
+    p = os.path.join(WORKSPACE, "record", "policy.json")
+    try:
+        return (json.load(open(p, encoding="utf-8")).get("readers") or {})
+    except Exception:
+        return {}
+
+
+def _banned():
+    """Readers Derek removed (record/policy.json readers.banned_readers; the READERS table's
+    'banned' flag is the fallback if the policy is unreadable)."""
+    pol = _policy_readers()
+    b = set(pol.get("banned_readers") or [])
+    b |= {k for k, v in READERS.items() if v.get("banned")}
+    return b
+
+
+def make_courier_paste(prompt, run_dir, entries):
+    """One message Derek pastes into the ZCode desktop app (5 Sep 2026). The core model
+    cannot see; it must call its image tool on every file and say so in a SEEN BY line."""
+    files = [os.path.join(run_dir, f) for f in sorted(os.listdir(run_dir)) if f.lower().endswith(".jpg")]
+    lines = [
+        "PASTE THIS WHOLE MESSAGE INTO THE ZCODE DESKTOP APP. Reply in full; the whole reply is saved as the transcript.",
+        "",
+        "You are one reader in a BLIND controlled test. Your core model cannot see images, so for EACH file below",
+        "call your image-analysis tool on that file (one call per file) and transcribe from what it returns.",
+        "Do not open any other file. Do not write, move or delete anything. Do not look for answer keys.",
+        "",
+        "Files:",
+    ] + [f"  {f}" for f in files] + [
+        "",
+        prompt,
+        "",
+        "Before the FINAL line add exactly one line:",
+        "SEEN BY: <vision model and tool that actually looked at the images, e.g. glm-4.6v via analyze_image>; CORE: <your own model id>",
+        "If a file could not be viewed, say so in the SEEN BY line and answer 'unresolvable' for it. Never describe an image you did not see.",
+    ]
+    return "\n".join(lines)
+
+
+def parse_seen_by(out: str):
+    m = re.search(r"SEEN BY:\s*(.+)", out)
+    return m.group(1).strip() if m else None
+
+
+def run_claude(reader, prompt, run_dir):
+    cmd = ["claude", "-p", prompt, "--model", READERS[reader]["model"], "--allowedTools", "Read"]
+    eff = READERS[reader]["effort"]
+    if eff:
+        cmd += ["--effort", eff]
+    p = subprocess.run(cmd, cwd=run_dir, capture_output=True, text=True, encoding="utf-8", timeout=900)
+    return p.stdout or "", p.stderr or ""
+
+
+def parse_final(out: str):
+    m = re.search(r"FINAL CONTROLS:\s*(.+)", out)
+    if not m:
+        return None
+    line = m.group(1)
+    ctrls = dict(re.findall(r"(c\d+)=\s*([^\s|]+)", line))
+    # 5 Sep 2026: a census-row target is itself pipe-delimited ("42 | 42 | David ... | Ohio"),
+    # so take everything up to the CONFIDENCE field first; fall back to the old first-pipe cut.
+    tgt = (re.search(r"TARGET:\s*(.+?)\s*\|\s*CONFIDENCE:", line)
+           or re.search(r"TARGET:\s*([^|]+)", line))
+    conf = re.search(r"CONFIDENCE:\s*(\w+)", line)
+    return {"controls": ctrls, "target": (tgt.group(1).strip() if tgt else ""),
+            "confidence": (conf.group(1).lower() if conf else "")}
+
+
+def cmd_ask(a):
+    runs = _load(os.path.join(ENG, "runs.json"), [])
+    prior = [r for r in runs if r["target_id"] == a.id and r["reader"] == a.reader and r.get("status") == "OK"]
+    if prior and not a.new_evidence:
+        print(f"REFUSED: {a.reader} already voted on {a.id} ({len(prior)} run(s)). "
+              f"One vote per reader per target (rule 26c). Re-ask needs --new-evidence '<why>'.")
+        sys.exit(2)
+    ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+    run_id = f"{a.id}__{a.reader}__{ts}"
+    run_dir = os.path.join(ENG, run_id)
+    target = {"region": [int(v) for v in a.region.split(",")] if a.region else None,
+              "scale": a.scale, "question": a.question}
+    if a.image:
+        target["image"] = a.image
+    else:
+        target["base"] = a.base
+    # controls are magnified like the target (6 Sep 2026: unscaled 60x45 px control crops would
+    # have voided every reader on a certificate's figures); scale=N in the --control string overrides
+    controls = [{"name": c.get("name"), "base": c.get("base"), "image": c.get("image"),
+                 "region": [int(v) for v in c["region"].split(",")] if c.get("region") else None,
+                 "expect": c["expect"], "scale": int(c.get("scale", a.scale))} for c in a.control]
+    if not (a.base or a.image):
+        print("need --base or --image"); sys.exit(2)
+    if a.reader not in READERS:
+        print(f"unknown reader {a.reader}; known: {sorted(READERS)}"); sys.exit(2)
+    if a.reader in _banned():
+        print(f"REFUSED: reader {a.reader} was removed on Derek's word (5 Sep 2026; record/policy.json readers.banned_readers). "
+              f"There is no cheap tier: use cowork-opus / cowork-fable / claude-opus. No folder was built."); sys.exit(2)
+    leak = question_leaks(a.question, controls)
+    if leak:
+        print(f"REFUSED (rule 26a): {leak}. Rephrase the question without the answer."); sys.exit(2)
+    if READERS[a.reader].get("images_leave_machine") and not _policy_readers().get("offsite_upload_ok"):
+        print(f"REFUSED: reader {a.reader} can only see an image by uploading it to a third-party server "
+              f"(z.ai CDN), and record/policy.json readers.offsite_upload_ok is not true. That is Derek's "
+              f"decision, made in policy.json (on the tool ledger), not here. No folder was built."); sys.exit(2)
+    entries = build_blind_folder(run_dir, target, controls)
+    prompt = make_prompt(entries, a.question, a.script)
+    open(os.path.join(run_dir, "prompt.txt"), "w", encoding="utf-8").write(prompt)
+
+    if READERS[a.reader].get("external"):
+        _save(os.path.join(run_dir, "pending.json"),
+              {"run_id": run_id, "target_id": a.id, "reader": a.reader, "ts": ts,
+               "new_evidence": a.new_evidence or None,
+               "target_spec": _spec(target), "control_specs": [_spec(c) for c in controls]})
+        files = sorted(f for f in os.listdir(run_dir) if f.endswith(".jpg"))
+        print(f"PENDING {run_id}")
+        print(f"  folder : {run_dir}")
+        print(f"  images : {', '.join(files)}   (the key is NOT in this folder)")
+        print(f"  prompt : {os.path.join(run_dir, 'prompt.txt')}")
+        if READERS[a.reader].get("courier"):
+            paste = make_courier_paste(prompt, run_dir, entries)
+            open(os.path.join(run_dir, "courier_paste.txt"), "w", encoding="utf-8").write(paste)
+            print(f"  paste  : {os.path.join(run_dir, 'courier_paste.txt')}   (Derek pastes this into the ZCode desktop app)")
+            print("  next   : save ZCode's whole reply as transcript.txt in the folder and run:  reading_engine.py answer --run " + run_id)
+            print("           the reply must contain a 'SEEN BY:' line or the run is VOID")
+            return
+        print("  next   : give the reader ONLY the prompt and the images; save its full reply as")
+        print(f"           {os.path.join(run_dir, 'transcript.txt')} and run:  reading_engine.py answer --run {run_id}")
+        return
+    out, err = run_claude(a.reader, prompt, run_dir)
+    open(os.path.join(run_dir, "transcript.txt"), "w", encoding="utf-8").write(out + "\n--stderr--\n" + err)
+    _finish_run(run_id, a.id, a.reader, ts, a.new_evidence, entries, out,
+                target_spec=_spec(target), control_specs=[_spec(c) for c in controls])
+
+
+def cmd_answer(a):
+    """Ingest an external reader's transcript for a PENDING run (4 Sep 2026)."""
+    run_dir = os.path.join(ENG, a.run)
+    pend_path = os.path.join(run_dir, "pending.json")
+    if not os.path.exists(pend_path):
+        print(f"REFUSED: {a.run} is not a pending external run"); sys.exit(2)
+    pend = _load(pend_path, None)
+    key = _load(os.path.join(ENG, a.run + "_key.json"), None)
+    if not key:
+        print("REFUSED: key file missing for this run"); sys.exit(2)
+    runs = _load(os.path.join(ENG, "runs.json"), [])
+    prior = [r for r in runs if r["target_id"] == pend["target_id"] and r["reader"] == pend["reader"]
+             and r.get("status") == "OK"]
+    if prior and not pend.get("new_evidence"):
+        print(f"REFUSED: {pend['reader']} already voted on {pend['target_id']} (rule 26c)."); sys.exit(2)
+    tpath = a.transcript or os.path.join(run_dir, "transcript.txt")
+    if not os.path.exists(tpath):
+        print(f"REFUSED: no transcript at {tpath}"); sys.exit(2)
+    out = open(tpath, encoding="utf-8").read()
+    if tpath != os.path.join(run_dir, "transcript.txt"):
+        open(os.path.join(run_dir, "transcript.txt"), "w", encoding="utf-8").write(out)
+    os.remove(pend_path)
+    _finish_run(pend["run_id"], pend["target_id"], pend["reader"], pend["ts"],
+                pend.get("new_evidence"), key["entries"], out,
+                target_spec=pend.get("target_spec"), control_specs=pend.get("control_specs"))
+
+
+def _spec(d):
+    """The geometry of a crop, kept on the ledger (5 Sep 2026): which image or IIIF base, which
+    region (native pixels), which scale. Without it a run can say WHAT it read but not WHERE, and
+    a negative search cannot prove its crops covered the unit it claims to have read (check R)."""
+    if not d:
+        return None
+    return {"image": d.get("image"), "base": d.get("base"), "region": d.get("region"), "scale": d.get("scale")}
+
+
+def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, target_spec=None, control_specs=None):
+    parsed = parse_final(out)
+    a_id = target_id
+    record = {"run_id": run_id, "target_id": target_id, "reader": reader, "ts": ts,
+              "new_evidence": new_evidence or None,
+              "target_spec": target_spec, "control_specs": control_specs}
+    checks = {}
+    seen_by = parse_seen_by(out)
+    if seen_by:
+        record["seen_by"] = seen_by
+    if READERS.get(reader, {}).get("needs_seen_by") and not seen_by:
+        # a text-only core model that never called its vision tool would still write a FINAL
+        # line; without the declaration the run does not count, whatever the controls say
+        record.update(status="VOID", reason="no SEEN BY line - the reader did not declare which vision model looked at the images",
+                      controls_ok=False, answer=None)
+        print("VOID: no 'SEEN BY:' line in the transcript; a reader that cannot show it saw the images casts no vote.")
+    elif parsed is None:
+        record.update(status="VOID", reason="no FINAL line parsed",
+                      controls_ok=False, answer=None)
+        print("VOID: reader produced no parseable FINAL line; no verdict.")
+    else:
+        checks = {f: _agrees(parsed["controls"].get(f, ""), entries[f]["expect"],
+                             entries[f].get("mode", "word"))
+                  for f, e in entries.items() if e["role"] == "control"}
+        ok = all(checks.values())
+        record.update(status="OK" if ok else "VOID",
+                      reason=None if ok else f"control failure: {checks}",
+                      controls_ok=ok,
+                      control_readings=parsed["controls"],
+                      answer=parsed["target"], confidence=parsed["confidence"])
+        print(("CONTROLS PASSED — answer: " if ok else "VOID (control failure): ")
+              + f"{parsed['target']}  [controls: {parsed['controls']}]")
+    # ledger writes: reload under the lock so concurrent engine invocations
+    # cannot clobber each other's entries (lost 10 entries to this on 3 Sep 2026)
+    with _locked(os.path.join(ENG, "runs.json")):
+        runs = _load(os.path.join(ENG, "runs.json"), [])
+        rel = _load(os.path.join(ENG, "reliability.json"), {})
+        r = rel.setdefault(reader, {"runs": 0, "controls_passed": 0, "controls_failed": 0, "voided_runs": 0})
+        r["runs"] += 1
+        if record.get("status") == "VOID":
+            r["voided_runs"] += 1
+        if checks:
+            r["controls_passed"] += sum(checks.values())
+            r["controls_failed"] += (len(checks) - sum(checks.values()))
+        _save(os.path.join(ENG, "reliability.json"), rel)
+        runs.append(record)
+        _save(os.path.join(ENG, "runs.json"), runs)
+
+    # consensus across OK runs for this target
+    _b = _banned()
+    ok_runs = [x for x in runs if x["target_id"] == a_id and x.get("controls_ok") and x.get("reader") not in _b]
+    fams = {READERS.get(x["reader"], {}).get("family", "?") for x in ok_runs}
+    if len(ok_runs) >= 3 and len(fams) >= 2:
+        tier = "A"
+    elif len(ok_runs) == 2:
+        tier = "B"
+    elif len(ok_runs) == 1:
+        tier = "SINGLE"
+    else:
+        tier = "NONE"
+    print(f"target {a_id}: {len(ok_runs)} passing vote(s) from {len(fams)} family(ies) -> suggested tier {tier}")
+    print("(engine never writes record/readings.json — register a proposed reading through the house gates)")
+
+
+def cmd_log(_a):
+    runs = _load(os.path.join(ENG, "runs.json"), [])
+    rel = _load(os.path.join(ENG, "reliability.json"), {})
+    _b = _banned()
+    for x in runs:
+        print(f"{x['ts']}  {x['target_id']:28s} {x['reader']:14s} {x['status']:5s} "
+              f"{str(x.get('answer'))[:40]:40s} {x.get('reason') or ''}" + ("  [BANNED reader - counts for nothing]" if x.get("reader") in _b else ""))
+    print("\nreliability:", json.dumps(rel, indent=1))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    q = sub.add_parser("ask")
+    q.add_argument("--id", required=True, help="stable target id, e.g. e0210-anton")
+    q.add_argument("--base", default=None, help="IIIF base id of the target page")
+    q.add_argument("--image", default=None, help="local image file instead of --base (region optional)")
+    q.add_argument("--region", required=True, help="x,y,w,h native pixels")
+    q.add_argument("--scale", type=int, default=3)
+    q.add_argument("--question", required=True)
+    q.add_argument("--script", default="18th-century German Kurrent handwriting",
+                   help="what hand/document the crops are, e.g. 'an 1880 U.S. census page in English cursive'")
+    q.add_argument("--reader", default="claude-opus", choices=sorted(READERS))
+    q.add_argument("--new-evidence", dest="new_evidence", default=None,
+                   help="required to re-ask a decided target: state the new evidence")
+    q.add_argument("--control", action="append", default=[],
+                   help="name=<n>;base=<ID>;region=x,y,w,h;expect=<word> (repeatable)")
+    q.set_defaults(fn=cmd_ask)
+    l = sub.add_parser("log")
+    l.set_defaults(fn=cmd_log)
+    w = sub.add_parser("answer", help="ingest an external reader's transcript for a PENDING run")
+    w.add_argument("--run", required=True, help="run id printed by ask (PENDING ...)")
+    w.add_argument("--transcript", default=None, help="file holding the reader's full reply (default: <run>/transcript.txt)")
+    w.set_defaults(fn=cmd_answer)
+    a = ap.parse_args()
+    parsed_controls = []
+    for c in a.control if getattr(a, "control", None) else []:
+        parts = dict(p.split("=", 1) for p in c.split(";"))
+        parsed_controls.append(parts)
+    if getattr(a, "control", None) is not None:
+        a.control = parsed_controls
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()

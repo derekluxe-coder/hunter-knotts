@@ -79,25 +79,6 @@
   ]
  },
  {
-  "ahn": 15,
-  "name": "Margaret Hatton",
-  "found": 0,
-  "negative": 2,
-  "todo": 10,
-  "missing": [
-   "birth",
-   "marriage",
-   "burial",
-   "obituary",
-   "census",
-   "state_census",
-   "draft_card",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
   "ahn": 18,
   "name": "Alexis Asberry Bouse",
   "found": 0,
@@ -338,6 +319,24 @@
    "burial",
    "obituary",
    "ssdi",
+   "immigration",
+   "directory_or_news",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 15,
+  "name": "Margaret Hatton",
+  "found": 1,
+  "negative": 2,
+  "todo": 9,
+  "missing": [
+   "birth",
+   "marriage",
+   "burial",
+   "obituary",
+   "state_census",
+   "draft_card",
    "immigration",
    "directory_or_news",
    "probate_or_land"

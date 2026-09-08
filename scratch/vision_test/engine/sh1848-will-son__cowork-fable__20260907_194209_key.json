@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "God",
+   "name": "heading",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Amen",
+   "name": "closing",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Witnesses",
+   "name": "footer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe this passage word for word, exactly as written. Then describe, letter by letter, the short word that stands between 'my' and the capital that follows it: how many downstrokes it has, where each one begins and ends, and which letters those strokes can and cannot be."
+  }
+ },
+ "NOT_FOR_READER": true
+}

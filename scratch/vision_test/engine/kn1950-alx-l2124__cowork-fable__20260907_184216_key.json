@@ -1,0 +1,33 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Indiana",
+   "name": "state",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Madison",
+   "name": "county",
+   "mode": "word"
+  },
+  "c4": {
+   "role": "control",
+   "expect": "Alexandria",
+   "name": "place",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "48-77",
+   "name": "edno",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "These are four consecutive rows of a printed form filled in by hand. For each row in turn, transcribe the handwritten personal name and the handwritten word in the column immediately to its right, exactly as written. Mark anything you cannot read as [illegible]."
+  }
+ },
+ "NOT_FOR_READER": true
+}

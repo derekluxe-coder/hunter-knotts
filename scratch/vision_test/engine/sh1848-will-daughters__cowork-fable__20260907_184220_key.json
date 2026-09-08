@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "526",
+   "name": "folio",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Amen",
+   "name": "closing",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Witnesses",
+   "name": "heading",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe these lines word for word, exactly as written. Give every personal name in full, and say which of them you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

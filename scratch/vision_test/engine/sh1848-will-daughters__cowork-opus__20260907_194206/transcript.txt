@@ -1,0 +1,27 @@
+c1 = Witnesses - Note: the capital is three steep parallel limbs (W or M in isolation); the reading is fixed by the interior, a "t" with a long right-running crossbar in position 3, then two minim letters, then one letter carrying both a looped ascender and a long descender running down-left below the baseline (a long-s), then two short letters. "Witnesses" fits that skeleton exactly; "M-" yields nothing.
+c2 = Amen - Note: cursive capital A (left bowl plus tall right stem), then m, e, n; underlined below the baseline.
+c3 = God - Note: capital formed as a tall narrow right-leaning loop dropping into a bowl that opens right, then o, then d with a straight leaning ascender. This capital is my calibration for G.
+
+t1 - transcription, line by line
+1. being of sound minde but feble in body do divise this my
+2. last Will and Testament,, Towit, I wish Nancy [caret]G?b??? Mary
+3. Hunter and Hannah Hunter to Retain possision of the place during
+4. their life time, and at their death the place must be sold and
+
+Persons, written out as written
+- Nancy ---- (surname NOT resolvable; see below)
+- Mary Hunter (given name ends line 2, surname opens line 3)
+- Hannah Hunter
+The one I cannot resolve is Nancy's surname.
+
+Letter-level analysis of the unresolved surname
+Preceding mark: a small caret-like figure - two dots and a short rising stroke - sitting at x-height, clearly detached from the first letter. It is either an insertion caret or stray pointing; nothing is written above the line at that point.
+- L1 (capital): long narrow loop climbing steeply to the upper right, returning down the left side, curling into a rounded bowl on the baseline that opens right, then exiting upward to the right. Construction is identical to the c3 capital, so G. In isolation it could also be S; the control decides it.
+- L2: one short unit, a single down-and-up valley, undotted. i, u, or r - the width (about 64 px vs about 90 for the neighbours) favours a single narrow letter, but nothing distinguishes i from u here.
+- L3: tall right-leaning looped ascender dropping to the baseline and turning right at x-height. b or h; the turn closes at x-height rather than arching down, which leans to b.
+- L4: a rounded, closed body. a or o, possibly e.
+- L5-L6: two minim units, feet on the baseline, followed by a long straight terminal stroke that rises to the right and stops. Reads as n+n, n+u, r+n, or a single m if the two units are one letter. The two long parallel diagonals below and right of this belong to line 3's ascenders, not to this word.
+- Terminal: no descender. Compare the y of Nancy and of Mary in the same line, which both drop a clear tail below the baseline; this word has none. So the name does not end in y or g.
+Constraints: only one tall letter, so a doubled -bb- is not supported; and no long-s, while this writer uses long-s medially (see possision, line 3), so a medial s as in -bs- would be expected as a tall s and is absent. What the strokes leave open is Gib + vowel + nasal - Gibam, Gibom, Giban, Gibon, Giborn, Gibarn are all equally consistent. I will not pick one.
+
+FINAL CONTROLS: c1=Witnesses c2=Amen c3=God | TARGET: being of sound minde but feble in body do divise this my last Will and Testament, Towit, I wish Nancy [surname unresolved, Gib + vowel + nasal] Mary Hunter and Hannah Hunter to Retain possision of the place during their life time, and at their death the place must be sold and | CONFIDENCE: medium

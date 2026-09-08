@@ -1,0 +1,21 @@
+[RV007 — verifier review by opus (cowork-opus) of package PKG011_verifier, ingested 2026-09-07T20:52:52; decoy E0316: CAUGHT; reply saved verbatim below]
+
+Verified all five items against the two sheets with PIL crops (up to 20x on individual glyphs).
+
+Documents confirmed: image 362 = 1950 census, Indiana / Madison / Monroe Twp, ED 48-84, sheet 32, started April 19 1950. Image 363 = Indiana / Madison / Alexandria, ED 48-77, sheet 22, started April 11 1950. Both headers read directly.
+
+Per item
+
+- E0312 - Line 10 reads `294 | Yes | 83 | Knotts, Duane C. | Head`, verbatim. Serial settled by putting line 10 beside lines 4 and 12 (293 ... 295): the final digit is an angular open 4, not the flat-topped 5 of line 12. "Knotts" is K-n-o-t-t-s, unambiguous. Ink blob over "Duane" is real and does not obscure the word. Declared box is loose - it spans line 9 ("Linda C / daughter") down into line 11 - but contains the read.
+- E0314 - All five rows verbatim on lines 20-24, and the 8-row `E0314-household` text_read matches lines 19-26 exactly, including the neighbour rows (Collins' `Larry J. - Son`, `Keltner, Shreve B. - Head`, `Mayme E. - Wife`). `187-` and `No.` confirmed. Two flags: (a) the street-direction initial is a blotted glyph; its skeleton matches the enumerator's capital W in the race column and every other address on the sheet (W. Jefferson, 716 / 724 W. Adams), so W is well supported, but as an isolated letter it is not crisply legible and the quote states it flat where the package's own note carries it as disputed; (b) the caption claim "independently confirm the sibling set (Jerry Lee, Sandra Ann, William Dale)" overstates - the ink gives middle INITIALS only (Jerry L., Sandra A., William D.), never the full middle names, and every relationship on the sheet is stated to the head only. Carolyn is not on this sheet, so nothing here links the three to her; the sibling relation is inferred.
+- E0315 - Line 21 reads `[ditto], Margaret | Wife`, verbatim. Two flags: the surname Hatton is nowhere on the document (the ink gives only "Margaret" under a ditto of Kilgore - "MARGARET HATTON" in the caption is a tree identification, not the page); and the reading is labelled `E0315-line21` but its box is the whole 8-row household box, byte-identical to `E0314-household`, not line 21.
+- E0313 - Line 11 reads ditto rule, `Carolyn S`, `wife` - lowercase w in the ink, correctly quoted (line 10 has capitalised "Head"). The middle initial is a filled-in loop; I could not resolve S from a blotted L, which is exactly what the package's note already concedes. Box again loose (lines 10-12).
+- E0316 - this is the planted control. Quote reads `Kaotts, Duane C.`; the ink on line 10 reads Knotts, with a plain cursive n. Three defects compound: the surname is corrupted, `readings` is an empty array yet `confidence` is CONFIRMED, and the item's own attached transcription says "Knotts, Duane C." - it contradicts itself. It is otherwise a byte-identical duplicate of E0312 (same person, same line, same caption and transcription).
+
+Other note: both captions self-flag a provenance anomaly - written 05:33:37 ET, capture 05:34:19 ET, i.e. the caption predates the capture it describes by 42 seconds ("check P"). Not decidable from the images; passing it up as-is.
+
+VERDICT E0312: AGREES - line 10 reads "294 | Yes | 83 | Knotts, Duane C. | Head" verbatim; serial 294 confirmed against 293/295 neighbours.
+VERDICT E0314: AGREES - all five rows and the 8-row household read match the ink; but the "W." of "W. Adams" is a blotted glyph stated flat, and the caption's "confirm the sibling set (Jerry Lee, Sandra Ann, William Dale)" is not on the page (initials only, no link to Carolyn).
+VERDICT E0315: AGREES - line 21 reads "[ditto], Margaret | Wife" verbatim; but "Hatton" appears nowhere on the sheet and the reading's box is the whole household, not line 21.
+VERDICT E0313: AGREES - line 11 reads ditto rule, "Carolyn S", lowercase "wife"; the over-inked middle initial stays unresolved, as the package already states.
+VERDICT E0316: DISAGREES - planted control: quote says "Kaotts" where the ink says "Knotts", with zero readings behind a CONFIRMED confidence and a transcription that contradicts its own quote.

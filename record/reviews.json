@@ -141,5 +141,57 @@
    "E0307": "AGREES"
   },
   "date": "2026-09-07T11:00:16"
+ },
+ {
+  "review_id": "RV007",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "cowork-opus",
+  "package": "PKG011_verifier",
+  "transcript": "scratch/reviews/RV007.txt",
+  "decoy_id": "E0316",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [
+   "E0312",
+   "E0313",
+   "E0314",
+   "E0315"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0312": "AGREES",
+   "E0314": "AGREES",
+   "E0315": "AGREES",
+   "E0313": "AGREES",
+   "E0316": "DISAGREES"
+  },
+  "date": "2026-09-07T20:52:52"
+ },
+ {
+  "review_id": "RV008",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "cowork-fable",
+  "package": "PKG012_second_opinion",
+  "transcript": "scratch/reviews/RV008.txt",
+  "decoy_id": "E0321",
+  "decoy_caught": true,
+  "decoy_alteration": "name Carolyn -> Corolyn",
+  "covered": [
+   "E0312",
+   "E0313",
+   "E0314",
+   "E0315"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0321": "DISAGREES",
+   "E0315": "AGREES",
+   "E0313": "AGREES",
+   "E0314": "AGREES",
+   "E0312": "AGREES"
+  },
+  "date": "2026-09-07T20:52:52"
  }
 ]

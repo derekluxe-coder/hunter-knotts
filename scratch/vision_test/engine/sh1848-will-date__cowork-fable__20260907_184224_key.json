@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "526",
+   "name": "folio",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Amen",
+   "name": "closing",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Witnesses",
+   "name": "heading",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe this line word for word, including every numeral exactly as written."
+  }
+ },
+ "NOT_FOR_READER": true
+}

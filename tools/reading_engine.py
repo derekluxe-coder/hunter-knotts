@@ -128,6 +128,28 @@ def _save(path, obj):
     json.dump(obj, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 
+# 7 Sep 2026 - CROPS ARE PADDED HERE, NOT BY WHOEVER REMEMBERS TO.
+# Crops used to be cut exactly on the region given, so a control cut to a word's ink box
+# clipped its ascenders, descenders and capitals. The reader then failed the control and the
+# whole run went VOID - not because it read badly, but because the crop was unreadable by
+# construction. That cost four runs on 6 Sep (kn1900) and one on 7 Sep (bc1908-mother-bplace).
+# Padding is now applied to EVERY crop, target and control alike, and the padded region is what
+# goes on the ledger (check R coverage is only ever helped by a larger region).
+PAD_FRACTION = 0.35   # of the region's SHORT side
+PAD_MIN = 14          # native pixels; whichever is larger wins
+
+
+def pad_region(region, frac=PAD_FRACTION, mn=PAD_MIN):
+    """Grow a region outward on all four sides. Clamped at 0; the right/bottom edge is clamped
+    to the image in local_crop and by the IIIF server for remote bases."""
+    if not region:
+        return None
+    x, y, w, h = region
+    p = int(max(mn, round(min(w, h) * frac)))
+    nx, ny = max(0, x - p), max(0, y - p)
+    return [nx, ny, w + (x - nx) + p, h + (y - ny) + p]
+
+
 def iiif_crop(base_id, region, scale, dest):
     x, y, w, h = region
     url = f"https://files.transkribus.eu/iiif/2/{base_id}/{x},{y},{w},{h}/full/0/default.jpg"
@@ -146,6 +168,8 @@ def local_crop(path, region, scale, dest):
     im = Image.open(path)
     if region:
         x, y, w, h = region
+        x, y = max(0, int(x)), max(0, int(y))
+        w, h = min(int(w), im.width - x), min(int(h), im.height - y)
         im = im.crop((x, y, x + w, y + h))
     if scale and scale > 1:
         im = im.resize((im.width * scale, im.height * scale), Image.LANCZOS)
@@ -154,6 +178,11 @@ def local_crop(path, region, scale, dest):
 
 
 def fetch_crop(spec, dest):
+    # pad once, in place: _spec() runs after this and must record the region actually read
+    if spec.get("region") and not spec.get("padded"):
+        pad = spec.get("pad")
+        spec["region"] = spec["region"] if pad == 0 else pad_region(spec["region"], mn=(pad or PAD_MIN))
+        spec["padded"] = (pad != 0)
     if spec.get("image"):
         return local_crop(spec["image"], spec.get("region"), spec.get("scale", 1), dest)
     return iiif_crop(spec["base"], spec["region"], spec.get("scale", 3), dest)
@@ -295,7 +324,7 @@ def cmd_ask(a):
     run_id = f"{a.id}__{a.reader}__{ts}"
     run_dir = os.path.join(ENG, run_id)
     target = {"region": [int(v) for v in a.region.split(",")] if a.region else None,
-              "scale": a.scale, "question": a.question}
+              "scale": a.scale, "question": a.question, "pad": a.pad}
     if a.image:
         target["image"] = a.image
     else:
@@ -304,7 +333,8 @@ def cmd_ask(a):
     # have voided every reader on a certificate's figures); scale=N in the --control string overrides
     controls = [{"name": c.get("name"), "base": c.get("base"), "image": c.get("image"),
                  "region": [int(v) for v in c["region"].split(",")] if c.get("region") else None,
-                 "expect": c["expect"], "scale": int(c.get("scale", a.scale))} for c in a.control]
+                 "expect": c["expect"], "scale": int(c.get("scale", a.scale)),
+                 "pad": int(c["pad"]) if c.get("pad") is not None else a.pad} for c in a.control]
     if not (a.base or a.image):
         print("need --base or --image"); sys.exit(2)
     if a.reader not in READERS:
@@ -382,7 +412,8 @@ def _spec(d):
     a negative search cannot prove its crops covered the unit it claims to have read (check R)."""
     if not d:
         return None
-    return {"image": d.get("image"), "base": d.get("base"), "region": d.get("region"), "scale": d.get("scale")}
+    return {"image": d.get("image"), "base": d.get("base"), "region": d.get("region"),
+            "scale": d.get("scale"), "padded": bool(d.get("padded"))}
 
 
 def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, target_spec=None, control_specs=None):
@@ -468,6 +499,9 @@ def main():
     q.add_argument("--image", default=None, help="local image file instead of --base (region optional)")
     q.add_argument("--region", required=True, help="x,y,w,h native pixels")
     q.add_argument("--scale", type=int, default=3)
+    q.add_argument("--pad", type=int, default=None,
+                   help="native px of padding around every crop (default: max(14, 35%% of the short side); "
+                        "0 disables padding and is almost always wrong - see PAD_FRACTION)")
     q.add_argument("--question", required=True)
     q.add_argument("--script", default="18th-century German Kurrent handwriting",
                    help="what hand/document the crops are, e.g. 'an 1880 U.S. census page in English cursive'")

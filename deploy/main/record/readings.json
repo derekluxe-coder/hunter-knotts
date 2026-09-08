@@ -1874,5 +1874,149 @@
   "engine_targets": [
    "cen1910-fredrick-relation"
   ]
+ },
+ {
+  "reading_id": "E0312-line10",
+  "image": "media/362_1950_census_Monroe_Twp_Madison_IN_ED48-84_sheet32_Knotts_household.jpg",
+  "image_sha256": "fc37c82c1d41c65f",
+  "box_fractional": [
+   0.0524,
+   0.3605,
+   0.37,
+   0.3997
+  ],
+  "scale": 3,
+  "text_read": "294 | Yes | 83 | Knotts, Duane C. | Head",
+  "note": "cowork-opus and cowork-fable, four padded controls each (Indiana, Madison, Monroe, 48-84), all passed, agreed. Both readers derived the surname's final letter from the writer's own s in 'Yes' against his open-bowl a. The marginal distance note on the same line is disputed ('3.6 mi / on left' against '3 1/2 mi / on le[y/f]t') and is not registered.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "kn1950-mon-l10"
+  ]
+ },
+ {
+  "reading_id": "E0313-line11",
+  "image": "media/362_1950_census_Monroe_Twp_Madison_IN_ED48-84_sheet32_Knotts_household.jpg",
+  "image_sha256": "fc37c82c1d41c65f",
+  "box_fractional": [
+   0.0524,
+   0.3713,
+   0.37,
+   0.4106
+  ],
+  "scale": 3,
+  "text_read": "[ditto rule], Carolyn S | wife",
+  "note": "cowork-opus and cowork-fable, four padded controls each, all passed, agreed on Carolyn and on wife. The middle initial is over-inked: both read S; one records that a blotted L cannot be excluded. Both independently noted that the surname box holds a ditto rule and not writing.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "kn1950-mon-l11"
+  ]
+ },
+ {
+  "reading_id": "E0314-line20",
+  "image": "media/363_1950_census_Alexandria_Madison_IN_ED48-77_sheet22_Kilgore_household.jpg",
+  "image_sha256": "e68de6db7ed2f7ab",
+  "box_fractional": [
+   0.0829,
+   0.4689,
+   0.381,
+   0.5058
+  ],
+  "scale": 3,
+  "text_read": "720 W. Adams | 187- | No. | Kilgore, Frederick E. | Head",
+  "note": "cowork-opus and cowork-fable, four padded controls each (Indiana, Madison, Alexandria, 48-77), all passed, agreed on the surname, the given name and initial, the serial and the relationship word. The street initial before 'Adams' is disputed (W or N against W or a looped H) and is carried as read.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "kn1950-alx-l20"
+  ]
+ },
+ {
+  "reading_id": "E0314-household",
+  "image": "media/363_1950_census_Alexandria_Madison_IN_ED48-77_sheet22_Kilgore_household.jpg",
+  "image_sha256": "e68de6db7ed2f7ab",
+  "box_fractional": [
+   0.0673,
+   0.4687,
+   0.3966,
+   0.5706
+  ],
+  "scale": 2,
+  "text_read": "19 [ditto], Larry J. - Son // 20 Kilgore, Frederick E. - Head // 21 [ditto], Margaret - Wife // 22 [ditto], Jerry L. - Son // 23 [ditto], Sandra A. - Daughter // 24 [ditto], William D. - Son // 25 Keltner, Shreve B. - Head // 26 [ditto], Mayme E. - Wife",
+  "note": "cowork-opus and cowork-fable, four padded controls each, all passed, both CONFIDENCE high, agreed row for row. Both reported unprompted that the crop held eight rows and not the four the orchestrator intended, and both read the extra rows rather than guessing at the boundary; rows 19 and 25-26 belong to the neighbouring households and fix where the Kilgore household begins and ends.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "kn1950-alx-l2124"
+  ]
+ },
+ {
+  "reading_id": "SH1848-testator",
+  "image": "media/364_1848_will_Samuel_Hunter_Senr_Jessamine_KY_Will_Book_G_p526.jpg",
+  "image_sha256": "34deccded28c7a08",
+  "box_fractional": [
+   0.1257,
+   0.0814,
+   0.509,
+   0.1143
+  ],
+  "scale": 3,
+  "text_read": "Know all men by these presents that I Samuel Hunte[r/n] Senr",
+  "note": "cowork-opus and cowork-fable, three word controls each (God, Amen, Witnesses), all passed. They DISAGREE on the surname's final letter: opus counts one shoulder and reads r, fable counts two full peaks matching the writer's n in 'men' and reads n. Recorded as disputed. The surname reads HUNTER twice elsewhere on the same page (Mary Hunter, Hannah Hunter), where both readers agree. The first round of this target was VOID on a flourished folio numeral used as a control - the orchestrator's error, re-asked with word controls.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "sh1848-will-testator"
+  ]
+ },
+ {
+  "reading_id": "SH1848-daughters",
+  "image": "media/364_1848_will_Samuel_Hunter_Senr_Jessamine_KY_Will_Book_G_p526.jpg",
+  "image_sha256": "34deccded28c7a08",
+  "box_fractional": [
+   0.1201,
+   0.1104,
+   0.5207,
+   0.1786
+  ],
+  "scale": 3,
+  "text_read": "being of sound minde but feble in body do d[i/e]vise this my last Will & Testament, Towit, I wish Nancy Gib[ony / -unresolved-] Mary Hunter and Hannah Hunter to Retain possission of the place during their life time, and at their death the place must be sold and",
+  "note": "cowork-opus and cowork-fable, three word controls each, all passed, agreed on every word but Nancy's surname. Fable reads GIBONY letter by letter; opus resolves only 'Gib' plus a vowel plus a nasal and refuses to pick, ruling out a terminal y or g on the ground that the word carries no descender where this hand's y always does - the two readers therefore also disagree about whether the name ends in y. Carried unresolved. MARY HUNTER and HANNAH HUNTER are agreed by both.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "sh1848-will-daughters"
+  ]
+ },
+ {
+  "reading_id": "SH1848-relword",
+  "image": "media/364_1848_will_Samuel_Hunter_Senr_Jessamine_KY_Will_Book_G_p526.jpg",
+  "image_sha256": "34deccded28c7a08",
+  "box_fractional": [
+   0.1743,
+   0.2761,
+   0.2448,
+   0.3202
+  ],
+  "scale": 4,
+  "text_read": "my [Law / saw - UNRESOLVED; both readers exclude 'son']",
+  "note": "The word standing between 'my' and 'Saml Hunter'. cowork-opus and cowork-fable on a dedicated high-magnification crop, three word controls each, all passed. They disagree on the first letter (opus: a looped ascender with a closed basal loop, so L; fable: a pointed initial s matching the s of 'settlement' on the line above) and AGREE on the rest: a closed bowl (a) and a final letter of two downstrokes turning at the BASELINE with a terminal that stops at x-height, which is this writer's w and the inverse of his n. Both state independently and unprompted that the word is NOT 'son' - a son reading needs a top-turning n, and the strokes turn at the bottom. Two earlier readers on the wider crop reached the same conclusion by the same route. NO PARENT-CHILD LINK IS TAKEN FROM THIS PAGE. The orchestrator's own unblind read of this line had been 'my son Saml Hunter'; four strong readers refused it.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "sh1848-will-relword"
+  ]
+ },
+ {
+  "reading_id": "E0315-household-line21",
+  "image": "media/363_1950_census_Alexandria_Madison_IN_ED48-77_sheet22_Kilgore_household.jpg",
+  "image_sha256": "e68de6db7ed2f7ab",
+  "box_fractional": [
+   0.0673,
+   0.4687,
+   0.3966,
+   0.5706
+  ],
+  "scale": 2,
+  "text_read": "[ditto], Margaret | Wife",
+  "note": "Line 21 of the eight-row crop that was actually read, and the box below is that eight-row crop - not a line-21 box. The verifier (RV007) caught the earlier id 'E0315-line21' as implying a tighter crop than the one the readers saw; renamed rather than given an invented box. cowork-opus and cowork-fable, four padded controls each, all passed, both CONFIDENCE high, agreed.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "kn1950-alx-l2124"
+  ]
  }
 ]

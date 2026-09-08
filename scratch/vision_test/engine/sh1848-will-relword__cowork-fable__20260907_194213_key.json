@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "God",
+   "name": "heading",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Amen",
+   "name": "closing",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Witnesses",
+   "name": "footer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This crop holds two words. Transcribe both. Then describe the SECOND word letter by letter: how many downstrokes, whether each ends at the baseline or rises above it, and which letters those strokes can and cannot be. Compare it with the other letterforms visible in the crop before deciding."
+  }
+ },
+ "NOT_FOR_READER": true
+}

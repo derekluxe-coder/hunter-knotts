@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "526",
+   "name": "folio",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Amen",
+   "name": "closing",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Witnesses",
+   "name": "heading",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe this passage word for word. Then state which family-relationship word, if any, stands immediately before a personal name in it."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,18 @@
+c1: Monroe - six cursive letters m-o-n-r-o-e; the initial is a three-hump m taller than x-height but without a capital's entry loop, so capital/lowercase is ambiguous; rest clear.
+c2: Madison - looped capital M, a, d (tall ascender), dotted i, s, o, n with the final n trailing below the baseline.
+c3: Indiana - looped capital I, n, d (tall ascender), dotted i, a, n, a; all letters distinct.
+c4: 48-84 - open-top 4, looped 8, hyphen, looped 8, open-top 4; a small tick at the far left edge before the first 4 and a clipped cursive tail at the top are not part of the entry.
+
+Target t1 notes: the strip shows three ruled lines numbered 10, 11, 12; 10 is clipped at top and 12 at bottom, so the fully visible middle line 11 is read as the row. Box by box, left to right:
+- Line-number column: printed 11.
+- Margin column: part of a large hand-drawn brace that spans lines 10-12; no letters.
+- Next box (has a printed dotted line): blank.
+- Next box: blank.
+- Next box: one greyer vertical stroke from mid-row down through the bottom rule; no letters. It sits directly under the "Yes" of line 10 and above the "Yes" of line 12, so a ditto stroke; it could also be read as a bare "1".
+- Next two boxes: blank (line 10 has "83" in the second of these; line 11 has nothing).
+- Surname box: a single long horizontal dash with a small hook at its left end, followed by a comma at the column rule. No letters.
+- Given-name box: Carolyn S. - C open capital; a closed bowl; r small pointed; o closed; l tall loop; y with a below-baseline loop; n two arches. Then a separate capital: heavily inked, a top loop set to the upper right, a thick diagonal down to the left, and a closed lower loop at bottom left with a pinhole gap. That construction fits a cursive capital S; L is less likely because there is no tail running right along the baseline; B is excluded because there is no left-hand stem. Reading S, medium.
+- Relationship box: wife - w two cups, dotted i, f formed with a descender loop only (no upper loop), e. Clear.
+- Last column: blank.
+
+FINAL CONTROLS: c1=Monroe c2=Madison c3=Indiana c4=48-84 | TARGET: line 11: [brace stroke] ; [blank] ; [blank] ; [vertical ditto stroke] ; [blank] ; [blank] ; [ditto dash], ; Carolyn S ; wife ; [blank] | CONFIDENCE: medium

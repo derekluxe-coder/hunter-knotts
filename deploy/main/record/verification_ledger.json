@@ -1,14 +1,14 @@
 {
- "generated": "2026-09-07T11:00:17",
+ "generated": "2026-09-07T20:54:36",
  "summary": {
   "chart_persons": 122,
-  "events_total": 311,
-  "single_witness": 238,
+  "events_total": 315,
+  "single_witness": 242,
   "two_docs_plus": 73,
-  "readings_recorded": 132,
+  "readings_recorded": 140,
   "imageless_citations": 26,
-  "identity_blocks": 2,
-  "reviews": 6,
+  "identity_blocks": 6,
+  "reviews": 8,
   "reviews_void": 0,
   "routes_logged": 15,
   "grandfathered_confirmed_before_gates": 228,
@@ -1924,6 +1924,30 @@
    "sources": 2,
    "confidence": "CONFIRMED",
    "status": "two_docs_plus",
+   "has_reading": true
+  },
+  "E0312": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0313": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0314": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
+   "has_reading": true
+  },
+  "E0315": {
+   "sources": 1,
+   "confidence": "CONFIRMED",
+   "status": "single_witness",
    "has_reading": true
   }
  },
