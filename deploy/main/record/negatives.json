@@ -1450,5 +1450,102 @@
    "n3-moore-p66__claude-opus__20260906_043834": "Moore entries — Amelia (7570; Apr 29, 1880); C. (6315; Jul 27, 1874); Harvey C. (5920 1/2; May 1872); Henry F. (6482; Jul 12, 1875); James R. (7655 & 7675; Aug 9, 1880 died / Sep 4, 1880 buried); Jennie E. (5428; May 23, 1869); John W. (5691; Jan 12, 1871); M. T. (7601; Jun 2, 1880) — first line cut off (tail of prior entry), last line cut off (M. T. entry continues)",
    "n3-moore-p67__claude-opus__20260906_043918": "Moore, Minnie M.; 5965; Aug 10, 1872 / Moore, Robert; 6326; Aug 12, 1874 / Moore, Sallie L.; 6644; Apr 5, 1876 / Moore, Scott S.; 5366; Dec 10, 1868 / Moore, Smith S.; 6862; Jan 27, 1877"
   }
+ },
+ {
+  "negative_id": "N044",
+  "date": "2026-09-08",
+  "searched_for": "A THOMAS HUNTER (ahn 64, b. c. 1800 Jessamine County) among the heirs or distributees named in the settlements of the estate of SAMUEL HUNTER SENIOR (will 29 Nov 1848, media/364): the two settlement references the General Index to Wills gives for 'Hunter, Sam'l' (media/348) - Will Book H page 108 and page 328 - read in full, with the continuation on page 329. This is route RT0016 worked to its own confirm/kill condition.",
+  "where": "Ancestry collection 9066 ('Kentucky, U.S., Wills and Probate Records, 1774-1989'), browse Jessamine County will books H-I, media 004818852: frame 87 (pages 107-108), frame 204 (pages 327-328) and frame 205 (pages 329-330), captured at native resolution 8 Sep 2026 03:31-03:36 ET after RT0016 was written (7 Sep 21:37 ET); bracket frames 86, 88, 89, 203 and 206 were captured to fix the pagination and hold no Hunter entry (not read blind, not claimed). The three registered images are byte-identical copies of the captures the engine runs were made on (scratch/jess_pr_HI_img087/204/205.jpg). Every unit below was read by cowork-opus AND cowork-fable under three same-hand word controls; fourteen runs, fourteen passes.",
+  "result": "[STRONG: 3/3 units read by a strong reader] Page 108 (25 Mar 1850, confirmed May Court 1850) is the administrator's interim account - Samuel R. Hunter, admr - and names only creditors, commissioners and the clerk: no heir, no Thomas. Page 328 (4 Nov 1851, continued on 329, confirmed December Court 1851) is the final settlement and DOES name the distributees: 'By distributed to Daniel Hunter $33.00, Archibald Goin $33.00, Harrison Posey $33.00, Enoch Hunter $33.00, Jessa [Jesse] Hunter $33.00', then fees and commission to a total of $175.75 3/4 against the $170.27 3/4 balance. Both strong readers give the same five names. NO THOMAS HUNTER IS NAMED AMONG THE DISTRIBUTEES OF THE PERSONALTY, and the settlement states that no person interested in the estate was resident in Jessamine County in November 1851. RT0016's kill condition ('both settlement pages captured and read and enumerate the heirs without a Thomas among them') is met on its own terms. WHAT THAT DOES AND DOES NOT ESTABLISH: the will left the personalty 'Equally divided amongst the other Children' after saying that some children had already received more than others and were to be placed on an equality at the final settlement - so a son fully advanced in his father's lifetime could lawfully be absent from a $33-each distribution; and the land was to be sold only after the deaths of the three women, so the record that must name every child is the heirs' deed or the suit to sell (route RT0018, written 8 Sep 2026). The hypothesis that Samuel Hunter Senior is the father of Thomas Hunter (ahn 64) is therefore WEAKENED by a primary record that lists his distributee-children without a Thomas, not disproved; nothing is written to the chart from it.",
+  "what_was_found": "Interim account H 108: administrator Samuel R. Hunter; sale bill $271.89 3/4; note on A A Miller $13.71; nine creditors paid; balance $170.27 3/4; commissioners Wm Scott and H C Huggins; clerk Daniel B Price. Final settlement H 328-329: distributees Daniel Hunter, Archibald Goin, Harrison Posey, Enoch Hunter, Jessa/Jesse Hunter, $33.00 each (vouchers 1-5); clerk's fee bill $0.89; administrator's fee $1.50; 5 per cent commission $8.36 3/4 on $167.39; total $175.75 3/4; balance in favour of the administrator $5.48; certified by A. Wake and by M. T. Lowry, clerk, December Court 1851. New persons of the Jessamine Hunter family, not on the chart: Samuel R. Hunter (administrator), Daniel Hunter, Enoch Hunter, Jesse Hunter, and the distributees Archibald Goin and Harrison Posey.",
+  "what_this_bounds": "Only the two settlement entries the General Index cites for Samuel Hunter, read in full. It says nothing about children who had received their share as an advancement before 1848, about heirs of a child who died before Nov 1851, about the sale of the land after the three women's deaths, or about the identities of Goin and Posey (sons-in-law or assignees).",
+  "source_ids": [
+   "media/365_1850_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p108_admr_account.jpg",
+   "media/366_1851_final_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p328_distributees.jpg",
+   "media/367_1851_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p329_certificate.jpg"
+  ],
+  "route_id": "RT0016",
+  "closes_slot": null,
+  "reopen_when": [
+   "a Jessamine record shows Thomas Hunter received his share of Samuel Hunter Senior's estate as an advancement, or assigned or sold it, before 4 Nov 1851 (the will says some children had been given more than others)",
+   "the deed or the suit selling the home place after the deaths of Nancy Gib-, Mary and Hannah Hunter is found (RT0018) and its list of heirs differs from the five distributees",
+   "evidence appears that Thomas Hunter (ahn 64) died before 4 Nov 1851 leaving no issue, in which case his absence from the distribution is uninformative",
+   "Archibald Goin or Harrison Posey proves to be the assignee of a son's share rather than a son-in-law, which changes the count of children the list implies"
+  ],
+  "coverage": {
+   "kind": "images",
+   "unit": "one settlement entry, identified by its Will Book H page number, on a frame of Ancestry 9066 media 004818852 (Jessamine will books H-I); roi = the entry's full text block in native pixels. Three entries are enumerated - the two the General Index cites (108, 328) and the continuation page (329) - and nothing else is claimed.",
+   "units": {
+    "108": {
+     "status": "read",
+     "image": "scratch/jess_pr_HI_img087.jpg",
+     "evidence_file": "media/365_1850_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p108_admr_account.jpg",
+     "roi": [
+      2720,
+      690,
+      2100,
+      2020
+     ],
+     "read_by": [
+      "sh1850-h108-heading__cowork-opus__20260908_034411",
+      "sh1850-h108-heading__cowork-fable__20260908_034413",
+      "sh1850-h108-account__cowork-opus__20260908_034415",
+      "sh1850-h108-account__cowork-fable__20260908_034418",
+      "sh1850-h108-certificates__cowork-opus__20260908_034421",
+      "sh1850-h108-certificates__cowork-fable__20260908_034423"
+     ]
+    },
+    "328": {
+     "status": "read",
+     "image": "scratch/jess_pr_HI_img204.jpg",
+     "evidence_file": "media/366_1851_final_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p328_distributees.jpg",
+     "roi": [
+      2540,
+      2360,
+      2100,
+      1280
+     ],
+     "read_by": [
+      "sh1851-h328-heading__cowork-opus__20260908_034351",
+      "sh1851-h328-heading__cowork-fable__20260908_034354",
+      "sh1851-h328-debits__cowork-opus__20260908_034356",
+      "sh1851-h328-debits__cowork-fable__20260908_034358",
+      "sh1851-h328-credits__cowork-opus__20260908_034401",
+      "sh1851-h328-credits__cowork-fable__20260908_034403"
+     ]
+    },
+    "329": {
+     "status": "read",
+     "image": "scratch/jess_pr_HI_img205.jpg",
+     "evidence_file": "media/367_1851_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p329_certificate.jpg",
+     "roi": [
+      380,
+      150,
+      2220,
+      720
+     ],
+     "read_by": [
+      "sh1851-h329-certificate__cowork-opus__20260908_034405",
+      "sh1851-h329-certificate__cowork-fable__20260908_034408"
+     ]
+    }
+   }
+  },
+  "engine_answers": {
+   "sh1851-h328-heading__cowork-opus__20260908_034351": "Nov.r 4th 1851. = Samuel R[?]. Hunter Admr of Samuel / Hunter dec.d this day made application to Settle / his accounts of the said administration and there being / no person Resident in this County to be Summoned / as interested in the Estate of the decedant: / . The Said accounts and Settled & Stated as follows: / Debits:",
+   "sh1851-h328-heading__cowork-fable__20260908_034354": "Nov^r 4^th 1851. = Samuel R. Hunter Adm^r of Samuel / Hunter dec^d. this day made application to settle / his accounts of the said administration and there being / no person resident in this County to be summoned / as interested in the Estate of the decedant: / . The said accounts ard settled & stated as follows: / Debits: / [next line cut off — unresolvable]",
+   "sh1851-h328-debits__cowork-opus__20260908_034356": "[illegible] persons Resident in this County to be Commissioned / are interested in the Estate of the decedant: / . The said accounts and settled &Stated as follows: / Debits: / To Amount of ballanced On Settlement made / by Commissioners March 25th 1850. | 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 7. | 33 | 00",
+   "sh1851-h328-debits__cowork-fable__20260908_034358": "[?] persons Resident in this County to be summoned / as interested in the Estate of the decedant: / . The said accounts are settled & Stated as follows: / Debits: [column headings: $ c $ c] / To Amount of ballance On Settlement made / by Commissioners March 25.th 1850. [170 | 27 3/4] / Credits: / By distributed to Daniel Hunter Vouchr N.o 7. [33 | 00] [small tick in last column]",
+   "sh1851-h328-credits__cowork-opus__20260908_034401": "The paid accounts and settled Stated as follows: / Debits; [column headings: $ C $ C] / To Amount of ballanced On Settlement made / by Commiſsioners March 25th 1850. — 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 1[?]. — 33 | 00 / ″ Archibald [G?]oin — 2 — 33 | 00 / ″ Harrison Posey — 3 — 33 | 00 / ″ Enoch Hunter — 4 — 33 | 00 / ″ Jeſsa Hunter — 5 — 33 | 00 / ″ Clerks Fee Bill — 6 — | 89 / My fee for this Settlement.(paid) — 7 — 1 | 50 / [struck through: By 5[?] percent Commiſsioners 167.39] — $167. | 39 / ″ 5 per Cent Commiſsion on $167.39 — 8 | 36 3/4 / [total] $175. |",
+   "sh1851-h328-credits__cowork-fable__20260908_034403": "The said accounts ar[e?] settled Stated as follows: / Debits: [$ c $ c] / To Amount of ballanc[e?] On Settlement made / by Commissioners March 25.th 1850. [170 | 27 3/4] / Credits: / By distributed to Daniel Hunter Vouch N.o 1. [33 | 00] / \" Archibald Go[e?]in 2 [33 | 00] / \" Harrison Posey 3 [33 | 00] / \" Enoch Hunter 4 [33 | 00] / \" Jessa Hunter 5 [33 | 00] / \" Clerks Fee Bill 6 [ | 89] / My fee for this Settlement.(paid) 7 [1 | 50] / [STRUCK THROUGH:] By 5 percent Commissioner[s?] [$?]167.39 [$ 167. | 39] / \" 5 per Cent Commission on $167. 39. [8 | 36 3/4] / [total] [$ 175. | 75 3/4]",
+   "sh1851-h329-certificate__cowork-opus__20260908_034405": "329. The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P.J.J.C.C, / State of Kentuchey / Jessamine County Court Set: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd, h[?][?]eing laid over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M.T. Lowry C.J.C.C. / [below rule, next entry] Leonard Caſsell & Samuel H Lewis Erecutors of Abram Caſsell Decd. / [clipped line, lett",
+   "sh1851-h329-certificate__cowork-fable__20260908_034408": "329. / The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P, J, J, C, C, / State of Kentuckey / Jessamine County Court Sct: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd. having laid Over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M. T. Lowry c. J. c. c. / [double rule] / [check-mark] Leonard Capell & Samuel H Lewis Executors of Abram Capell Decd. / [cut off at ",
+   "sh1850-h108-heading__cowork-opus__20260908_034411": "The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter dec.d",
+   "sh1850-h108-heading__cowork-fable__20260908_034413": "The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter decd —",
+   "sh1850-h108-account__cowork-opus__20260908_034415": "The following settlement was this day made with Samuel / R Hunter admr of the estate of Samuel Hunter decd — / Admr [   ] Dr / To amt of sale Bill $271 89¾ / „ amt of Note on A A Millen, 13,,71$ 13 71 / Contra Cr / By John Bryant medical bill No 1 9 00 / „ Saml N[?] Moseley &Co acct Rect 2 3 20 / „ J C Christophen[?] Rect 3 3 00 / „ Isaac Sparks Curding[?] act & Rect 4 3 97 / „ J & J Wallers acct & Rect 5 18 00 / „ Masters & Hendrix acct & Rect 6 1 37 / „ Anthony Phelps acct 7 2 50 / „ Dudlay Portwood acct & Rect 8 5 27 / „ David Arm[?]a rect for note & Int 9 60 53 / „ 2 Comrs fees for this se",
+   "sh1850-h108-account__cowork-fable__20260908_034418": "the Guardian of Mary C Cravens, having laid over one term / no exceptions being taken thereto, was at this Court ap= / proved & confirmed & ordered by the Court to be recorded, / which is done —— Att Dan B, Price, c, J,c,c ~ / The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter decd — / Admr Dr. / To amt of sale Bill … $271 89 3/4 / \" amt of Note on A A Miller, 13,71$ … 13 71. / Contra Cr / By John Bryant medical bill … No 1 … 9 00 / \" Saml H Ma[?]sela[?]y & Co acct Rect … 2 … 3 20 / \" J[?] C Christopher Rect … 3 … 3 00 / \" Isaac Sparks Cu[?]r",
+   "sh1850-h108-certificates__cowork-opus__20260908_034421": "[top line cut off by image edge — illegible] / [right margin figures] $285.6[3?]¾ [struck] | $109 84 | 5-49 | 115-33 | 115 33 | $170 27¾ / By 5 ᵽr Comˢ on $109,84 Cts / 1 Deduct disbursments / Balance in Admr hands – / Jessamine County Sct / We Certify that the fore going Settlement is Correctly made to the / best of our Knowledged & belief – Given under our hand this / 25ᵗʰ day of March 1850 – [signed] Wm Scott } Comrs / H C Huggins / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afsᵈ / do Certify that the foregoing Settlement with the Admr of",
+   "sh1850-h108-certificates__cowork-fable__20260908_034423": "[top line cut off, unreadable] $285 [6?]3 3/4 // 109 84 / By 5 pr Com^r[?] on $109,84 cts — 5 49 / Deduct disbursments — 115 33 (ticked) 115 33 / Balance in Adm^r hands — $170 27 3/4 / Jessamine County Sct / We Certify that the foregoing settlement is correctly made to the / best of our Knowledged & belief — Given under our hand this / 25th day of March 1850 — Wm Scott } Comrs — / H C Huggins } / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afs^d / do Certify that the foregoing settlement with the Adm^r — of / Sam^l Hunter dec^d having laid ov"
+  }
  }
 ]

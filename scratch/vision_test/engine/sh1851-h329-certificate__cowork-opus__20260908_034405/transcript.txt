@@ -1,0 +1,40 @@
+I have everything I need. Here is my reading.
+
+## Control words
+
+- **c1 = December** — capital D, then `ecember`; the "b" is a looped ascender. Unambiguous.
+- **c2 = Office** — capital O, double long-f ligature (`ff`), then `ice`. Unambiguous.
+- **c3 = State** — see note below; this word also opens line 4 of t1, where it is legible at higher resolution.
+
+**Why c3 is "State" and not "Stale/Stole":** letters 2 and 4 are the *same* letterform, and I measured both against this hand's own alphabet on the same lines. On line 4 the baseline is y≈906; the two tall letters top out at y=824 and y=830 (ascent 83 and 78 px), while the "h" of the next word tops at ascent 116 px and the "K" at 121. In "Settlement" (line 6) the two t's have ascent 80 and the "l" has ascent 105. So both tall letters in this word are **t-height, not l/h-height** → `S-t-a-t-e`. The long t-bar crosses the first t and stops ~20 px short of the second (this hand routinely over-runs t-bars far to the right, e.g. "deducted", "Kentuchey", "Settlement"). Letter 3 is a filled bowl with a right-side downstroke to the baseline = `a`.
+
+## Transcription of t1 (page 329 entry)
+
+```
+329.        The Debits deducted from the Credits leaves the ballance of
+            in favor of the admr. of  $5:48
+                                          A. Wake  P.J.J.C.C,
+State of Kentuchey
+Jessamine County Court Set: December Court 1851.
+     I certify that the foregoing Settlement with the Admr. of Saml. Hu=
+nter decd, h[?][?]eing laid over One Court for exceptions and none being taken
+was at this Court approved Confirmed and Ordered to reccord which with
+this Certificate is duly recorded in my Office
+                                    M.T. Lowry  C.J.C.C.
+```
+
+Below the ruled line, the head of the next entry (partly in frame):
+`Leonard Caſsell & Samuel H Lewis Erecutors of Abram Caſsell Decd.` — the word after "Lewis" is written `Erecutors` (r-form, not x) for "Executors"; then a line clipped by the image edge showing only letter-tops: `...  Summons to attend Settlem[ent]`. At the right edge of the sheet is the facing-page number `330.`
+
+## Uncertain / notable letters
+
+- **Line 7, the word between "decd," and "laid" — unresolved.** It carries **three** ascender-height looped letters (measured ascents 108, ≥113, ≥113 against a baseline of 1276; this line's t = 75–81, d = 73–81, l = 108, b = 99). Connected-component analysis gives: looped ascender + shoulder (`h`), then a looped ascender with a filled bowl at its base, then a looped ascender running into `e`, then `i` (dotted) `n` `g`. Letter-by-letter that reads **"hbleing."** The sense requires *having / haveing*, but this hand's `v` is x-height (verified in "Over", "favor", "leaves"), so the strokes do **not** support a `v`. I am leaving it as `h[?][?]eing`.
+- **"Kentuchey"** — the 7th letter is the h-form (loop + rounded shoulder arch), not the k-form used in "taken" (loop + knot + short leg). There is also a clear `e` before the final `y`. So as written: `Kentuchey`. `Kentuckey` cannot be entirely excluded at this resolution; `Kentucky` cannot be read (the `e` is there).
+- **"Set:"** — S + a large looped letter with a visible eye (reads `e`) + crossed `t` + colon. Could be the legal `Sct.` (scilicet) with a c formed like an e.
+- **Signature 1: "A. Wake  P.J.J.C.C,"** — the surname's capital is formed of arcs, read `W`; `Wake` is my reading but `Uake/Wahe` are not excludable. The suffix's first character is an oval-with-knot capital, read `P[?]`; the following four are clearly `J J C C`, with a terminal comma.
+- **Signature 2: "M.T. Lowry  C.J.C.C."** — the M is a three-stroke cursive capital; the suffix letters are written small (`c. j. c. c.`).
+- **"$5:48"** — dollar sign, 5, a true colon (two dots), 48.
+- Spellings kept as written: `ballance`, `reccord` (line 8, double c) vs `recorded` (line 9, single c), `Admr.` (raised r), `Saml.`, `decd`, and the line-break `Hu=` / `nter`.
+- `and` in lines 7 and 8 begins with an outsized `a` that may be intended as capital `A`; `Over`, `One`, `Court`, `Confirmed`, `Ordered`, `Settlement`, `Certificate` are capitalized mid-sentence.
+
+FINAL CONTROLS: c1=December c2=Office c3=State | TARGET: 329. The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P.J.J.C.C, / State of Kentuchey / Jessamine County Court Set: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd, h[?][?]eing laid over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M.T. Lowry C.J.C.C. / [below rule, next entry] Leonard Caſsell & Samuel H Lewis Erecutors of Abram Caſsell Decd. / [clipped line, letter-tops only] ... Summons to attend Settlem[ent] / [facing page number at right edge] 330. | CONFIDENCE: medium

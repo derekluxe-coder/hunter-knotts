@@ -7941,5 +7941,943 @@
   },
   "answer": "my saw",
   "confidence": "high"
+ },
+ {
+  "run_id": "sh1851-h328-heading__cowork-opus__20260908_034351",
+  "target_id": "sh1851-h328-heading",
+  "reader": "cowork-opus",
+  "ts": "20260908_034351",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2418,
+    2238,
+    2344,
+    594
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3026,
+     2716,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3052,
+     3272,
+     181,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     2866,
+     2911,
+     348,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bill",
+   "c2": "Credits",
+   "c3": "Debits"
+  },
+  "answer": "Nov.r 4th 1851. = Samuel R[?]. Hunter Admr of Samuel / Hunter dec.d this day made application to Settle / his accounts of the said administration and there being / no person Resident in this County to be Summoned / as interested in the Estate of the decedant: / . The Said accounts and Settled & Stated as follows: / Debits:",
+  "confidence": "high"
+ },
+ {
+  "run_id": "sh1851-h328-heading__cowork-fable__20260908_034354",
+  "target_id": "sh1851-h328-heading",
+  "reader": "cowork-fable",
+  "ts": "20260908_034354",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2418,
+    2238,
+    2344,
+    594
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3026,
+     2716,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3052,
+     3272,
+     181,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     2866,
+     2911,
+     348,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Debits:",
+   "c2": "Credits:",
+   "c3": "Bill"
+  },
+  "answer": "Nov^r 4^th 1851. = Samuel R. Hunter Adm^r of Samuel / Hunter dec^d. this day made application to settle / his accounts of the said administration and there being / no person resident in this County to be summoned / as interested in the Estate of the decedant: / . The said accounts ard settled & stated as follows: / Debits: / [next line cut off — unresolvable]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "sh1851-h328-debits__cowork-opus__20260908_034356",
+  "target_id": "sh1851-h328-debits",
+  "reader": "cowork-opus",
+  "ts": "20260908_034356",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2446,
+    2596,
+    2288,
+    458
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3026,
+     2716,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3052,
+     3272,
+     181,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     2866,
+     2911,
+     348,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Debits",
+   "c2": "Credits",
+   "c3": "Bill"
+  },
+  "answer": "[illegible] persons Resident in this County to be Commissioned / are interested in the Estate of the decedant: / . The said accounts and settled &Stated as follows: / Debits: / To Amount of ballanced On Settlement made / by Commissioners March 25th 1850. | 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 7. | 33 | 00",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1851-h328-debits__cowork-fable__20260908_034358",
+  "target_id": "sh1851-h328-debits",
+  "reader": "cowork-fable",
+  "ts": "20260908_034358",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2446,
+    2596,
+    2288,
+    458
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3026,
+     2716,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3052,
+     3272,
+     181,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     2866,
+     2911,
+     348,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Debits",
+   "c2": "Credits",
+   "c3": "Bill"
+  },
+  "answer": "[?] persons Resident in this County to be summoned / as interested in the Estate of the decedant: / . The said accounts are settled & Stated as follows: / Debits: [column headings: $ c $ c] / To Amount of ballance On Settlement made / by Commissioners March 25.th 1850. [170 | 27 3/4] / Credits: / By distributed to Daniel Hunter Vouchr N.o 7. [33 | 00] [small tick in last column]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "sh1851-h328-credits__cowork-opus__20260908_034401",
+  "target_id": "sh1851-h328-credits",
+  "reader": "cowork-opus",
+  "ts": "20260908_034401",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2299,
+    2709,
+    2582,
+    1172
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3026,
+     2716,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3052,
+     3272,
+     181,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     2866,
+     2911,
+     348,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Credits",
+   "c2": "Debits",
+   "c3": "Bill"
+  },
+  "answer": "The paid accounts and settled Stated as follows: / Debits; [column headings: $ C $ C] / To Amount of ballanced On Settlement made / by Commiſsioners March 25th 1850. — 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 1[?]. — 33 | 00 / ″ Archibald [G?]oin — 2 — 33 | 00 / ″ Harrison Posey — 3 — 33 | 00 / ″ Enoch Hunter — 4 — 33 | 00 / ″ Jeſsa Hunter — 5 — 33 | 00 / ″ Clerks Fee Bill — 6 — | 89 / My fee for this Settlement.(paid) — 7 — 1 | 50 / [struck through: By 5[?] percent Commiſsioners 167.39] — $167. | 39 / ″ 5 per Cent Commiſsion on $167.39 — 8 | 36 3/4 / [total] $175. | 75 3/4",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1851-h328-credits__cowork-fable__20260908_034403",
+  "target_id": "sh1851-h328-credits",
+  "reader": "cowork-fable",
+  "ts": "20260908_034403",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2299,
+    2709,
+    2582,
+    1172
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3026,
+     2716,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     3052,
+     3272,
+     181,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img204.jpg",
+    "base": null,
+    "region": [
+     2866,
+     2911,
+     348,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Credits",
+   "c2": "Debits",
+   "c3": "Bill"
+  },
+  "answer": "The said accounts ar[e?] settled Stated as follows: / Debits: [$ c $ c] / To Amount of ballanc[e?] On Settlement made / by Commissioners March 25.th 1850. [170 | 27 3/4] / Credits: / By distributed to Daniel Hunter Vouch N.o 1. [33 | 00] / \" Archibald Go[e?]in 2 [33 | 00] / \" Harrison Posey 3 [33 | 00] / \" Enoch Hunter 4 [33 | 00] / \" Jessa Hunter 5 [33 | 00] / \" Clerks Fee Bill 6 [ | 89] / My fee for this Settlement.(paid) 7 [1 | 50] / [STRUCK THROUGH:] By 5 percent Commissioner[s?] [$?]167.39 [$ 167. | 39] / \" 5 per Cent Commission on $167. 39. [8 | 36 3/4] / [total] [$ 175. | 75 3/4]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1851-h329-certificate__cowork-opus__20260908_034405",
+  "target_id": "sh1851-h329-certificate",
+  "reader": "cowork-opus",
+  "ts": "20260908_034405",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img205.jpg",
+   "base": null,
+   "region": [
+    128,
+    0,
+    2724,
+    1122
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img205.jpg",
+    "base": null,
+    "region": [
+     622,
+     382,
+     206,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img205.jpg",
+    "base": null,
+    "region": [
+     1407,
+     447,
+     306,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img205.jpg",
+    "base": null,
+    "region": [
+     1672,
+     695,
+     206,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "December",
+   "c2": "Office",
+   "c3": "State"
+  },
+  "answer": "329. The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P.J.J.C.C, / State of Kentuchey / Jessamine County Court Set: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd, h[?][?]eing laid over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M.T. Lowry C.J.C.C. / [below rule, next entry] Leonard Caſsell & Samuel H Lewis Erecutors of Abram Caſsell Decd. / [clipped line, letter-tops only] ... Summons to attend Settlem[ent] / [facing page number at right edge] 330.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1851-h329-certificate__cowork-fable__20260908_034408",
+  "target_id": "sh1851-h329-certificate",
+  "reader": "cowork-fable",
+  "ts": "20260908_034408",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img205.jpg",
+   "base": null,
+   "region": [
+    128,
+    0,
+    2724,
+    1122
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img205.jpg",
+    "base": null,
+    "region": [
+     622,
+     382,
+     206,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img205.jpg",
+    "base": null,
+    "region": [
+     1407,
+     447,
+     306,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img205.jpg",
+    "base": null,
+    "region": [
+     1672,
+     695,
+     206,
+     111
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "State",
+   "c2": "Office",
+   "c3": "December"
+  },
+  "answer": "329. / The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P, J, J, C, C, / State of Kentuckey / Jessamine County Court Sct: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd. having laid Over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M. T. Lowry c. J. c. c. / [double rule] / [check-mark] Leonard Capell & Samuel H Lewis Executors of Abram Capell Decd. / [cut off at bottom edge] i[?] [?] [?] Summons to attend Settlement[?] / [right edge, facing page: 330. + unreadable cut-off fragments]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "sh1850-h108-heading__cowork-opus__20260908_034411",
+  "target_id": "sh1850-h108-heading",
+  "reader": "cowork-opus",
+  "ts": "20260908_034411",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2659,
+    629,
+    2222,
+    297
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1808,
+     323,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1869,
+     313,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2854,
+     1979,
+     302,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Certify",
+   "c2": "Balance",
+   "c3": "Deduct"
+  },
+  "answer": "The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter dec.d",
+  "confidence": "high"
+ },
+ {
+  "run_id": "sh1850-h108-heading__cowork-fable__20260908_034413",
+  "target_id": "sh1850-h108-heading",
+  "reader": "cowork-fable",
+  "ts": "20260908_034413",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2659,
+    629,
+    2222,
+    297
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1808,
+     323,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1869,
+     313,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2854,
+     1979,
+     302,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Certify",
+   "c2": "Balance",
+   "c3": "Deduct"
+  },
+  "answer": "The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter decd —",
+  "confidence": "high"
+ },
+ {
+  "run_id": "sh1850-h108-account__cowork-opus__20260908_034415",
+  "target_id": "sh1850-h108-account",
+  "reader": "cowork-opus",
+  "ts": "20260908_034415",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2314,
+    434,
+    2912,
+    1972
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1808,
+     323,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1869,
+     313,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2854,
+     1979,
+     302,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Certify",
+   "c2": "Deduct",
+   "c3": "Balance"
+  },
+  "answer": "The following settlement was this day made with Samuel / R Hunter admr of the estate of Samuel Hunter decd — / Admr [   ] Dr / To amt of sale Bill $271 89¾ / „ amt of Note on A A Millen, 13,,71$ 13 71 / Contra Cr / By John Bryant medical bill No 1 9 00 / „ Saml N[?] Moseley &Co acct Rect 2 3 20 / „ J C Christophen[?] Rect 3 3 00 / „ Isaac Sparks Curding[?] act & Rect 4 3 97 / „ J & J Wallers acct & Rect 5 18 00 / „ Masters & Hendrix acct & Rect 6 1 37 / „ Anthony Phelps acct 7 2 50 / „ Dudlay Portwood acct & Rect 8 5 27 / „ David Arm[?]a rect for note & Int 9 60 53 / „ 2 Comrs fees for this settlement 3 00 / $285 63[?]¾ 109 84 / By 5 per Cent on $109,84 Cts 5 49 / „ Deduct disbursments 115 33 115 33 / Balance in Admr hands — $170 27¾ / Jessamine County Sct / We Certify that the fore going settlement is correctly made to the / best of our Knowledge & belief — Given under our hand this / 25th day of March 1850 — Wm J Scott } / H C Henggin[s?] } Comrs",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1850-h108-account__cowork-fable__20260908_034418",
+  "target_id": "sh1850-h108-account",
+  "reader": "cowork-fable",
+  "ts": "20260908_034418",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2314,
+    434,
+    2912,
+    1972
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1808,
+     323,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1869,
+     313,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2854,
+     1979,
+     302,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Certify",
+   "c2": "Deduct",
+   "c3": "Balance"
+  },
+  "answer": "the Guardian of Mary C Cravens, having laid over one term / no exceptions being taken thereto, was at this Court ap= / proved & confirmed & ordered by the Court to be recorded, / which is done —— Att Dan B, Price, c, J,c,c ~ / The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter decd — / Admr Dr. / To amt of sale Bill … $271 89 3/4 / \" amt of Note on A A Miller, 13,71$ … 13 71. / Contra Cr / By John Bryant medical bill … No 1 … 9 00 / \" Saml H Ma[?]sela[?]y & Co acct Rect … 2 … 3 20 / \" J[?] C Christopher Rect … 3 … 3 00 / \" Isaac Sparks Cu[?]rding acct & Rect … 4 … 3 97 / \" P[?] & J[?] Wallers acct & Rect … 5 … 18 00 / \" Masters & He[?]ndrix acct & Rect … 6 … 1 37 / \" Anthony Phelpss acct … 7 … 2 50 / \" Dudla[?]y Portwood acct & Rect … 8 … 5 27 / \" David Am[?]d[?]a Rect for note & Int … 9 … 60 53 / \" 2 Comrs fees for this Settlement … 3 00 / $285 [?]3 3/4 … 109 84 / By 5 pr Comr on $109,84 cts … 5 49 / Deduct disbursments … 115 33 … 115 33 / Balance in Admr hands — … $170 27 3/4 / Jessamine County Sct / We Certify that the foregoing settlement is correctly made to the / best of our Knowledge & belief - Given under our hand this / 25th day of March 1850 — Wm Scott } Comrs / H C Hu[?]ggins } / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afsd / [final line cut off at bottom edge, not legible]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1850-h108-certificates__cowork-opus__20260908_034421",
+  "target_id": "sh1850-h108-certificates",
+  "reader": "cowork-opus",
+  "ts": "20260908_034421",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2458,
+    1698,
+    2624,
+    1274
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1808,
+     323,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1869,
+     313,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2854,
+     1979,
+     302,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Balance",
+   "c2": "Certify",
+   "c3": "Deduct"
+  },
+  "answer": "[top line cut off by image edge — illegible] / [right margin figures] $285.6[3?]¾ [struck] | $109 84 | 5-49 | 115-33 | 115 33 | $170 27¾ / By 5 ᵽr Comˢ on $109,84 Cts / 1 Deduct disbursments / Balance in Admr hands – / Jessamine County Sct / We Certify that the fore going Settlement is Correctly made to the / best of our Knowledged & belief – Given under our hand this / 25ᵗʰ day of March 1850 – [signed] Wm Scott } Comrs / H C Huggins / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afsᵈ / do Certify that the foregoing Settlement with the Admr of / Saml Hunter decᵈ having laid over one Court, and no exceptions / being taken thereto, was at this term approved & Confirmed / and ordered by the Court to be recorded – Which is done – / Att Dan̲ B Price, C J C C / The following Settlement was this day made with Malinda / Burdine admrx [of struck through] and John Burdine Burdine admr of Lindsay / Burdine decᵈ towit – / To amt of the P[?]… $[?]68 1[?] [line cut off at bottom edge]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1850-h108-certificates__cowork-fable__20260908_034423",
+  "target_id": "sh1850-h108-certificates",
+  "reader": "cowork-fable",
+  "ts": "20260908_034423",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2458,
+    1698,
+    2624,
+    1274
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1808,
+     323,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2811,
+     1869,
+     313,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_HI_img087.jpg",
+    "base": null,
+    "region": [
+     2854,
+     1979,
+     302,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Deduct",
+   "c2": "Balance",
+   "c3": "Certify"
+  },
+  "answer": "[top line cut off, unreadable] $285 [6?]3 3/4 // 109 84 / By 5 pr Com^r[?] on $109,84 cts — 5 49 / Deduct disbursments — 115 33 (ticked) 115 33 / Balance in Adm^r hands — $170 27 3/4 / Jessamine County Sct / We Certify that the foregoing settlement is correctly made to the / best of our Knowledged & belief — Given under our hand this / 25th day of March 1850 — Wm Scott } Comrs — / H C Huggins } / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afs^d / do Certify that the foregoing settlement with the Adm^r — of / Sam^l Hunter dec^d having laid over one Court, and no exceptions / being taken thereto, was at this term approved & confirmed / and ordered by the Court to be recorded — Which is done — / Att Dan, B, Price, c, J c c, ~ / [✓] The following settlement was this day made with Malinda / Burdine adm^rx [of, struck through] and John Burdine [Burdine, struck through] adm^r — of Lindsay / Burdine dec^d towit — / [bottom line cut off, upper halves only] To am^t of Sale[?] Bill[?] … $258 13",
+  "confidence": "high"
  }
 ]

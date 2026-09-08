@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Debits",
+   "name": "debits",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Bill",
+   "name": "bill",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Credits",
+   "name": "credits",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every line word for word, exactly as written: each personal name in full, each voucher number and each amount, and the struck-through line as struck. Mark any letters you cannot resolve and do not normalize spellings."
+  }
+ },
+ "NOT_FOR_READER": true
+}

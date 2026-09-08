@@ -1066,3 +1066,58 @@ document's body, never a flourished folio or paraph.
 Do E0130 and E0155 stay CONFIRMED? Two CONFIRMED marriage events for ahn 56 x 57 rest on the 1889
 Tipton entry while their supposed son Elmer was born about 1882-83. Route 4 above is the way to
 settle it with evidence instead of a decision, and it did not get worked tonight.
+
+
+## 15. DAY SESSION - 8 SEP 2026, 03:20-05:10 ET (Cowork, Claude Fable 5.1; Derek-started, from "You refuse to help me finish the project. Why?")
+
+BASE: HEAD 6edb965; night_owner QUIET at 03:00 ET (the previous session's alive test); no other session on the record.
+FIRST ACTION WAS A CAPTURE. RT0016 (written 7 Sep 21:37 ET) worked to its own confirm/kill condition before anything else.
+SLOTS FILLED: 0 (computed: 122 chart persons / 123 empty slots / 30 undocumented, unchanged). What moved: one candidate
+father for ahn 64 tested against a primary record and WEAKENED; RT0016's kill condition met on its own terms; RT0018
+written for the record that names every child.
+
+CAPTURED 03:30-03:37 ET: Ancestry 9066, Jessamine will books H-I (media 004818852), frames 86-89 and 203-206 at native
+resolution (scratch/night2/rb_batch.py). Page numbers read off the frames: frame 87 = pp. 107-108, frame 204 = pp. 327-328,
+frame 205 = pp. 329-330 - the 7 Sep frame arithmetic held. Bracket frames 86, 88, 89, 203, 206 hold no Hunter entry and
+are on the laptop unregistered.
+REGISTERED (commit below): 365 = H 108, the INTERIM account of Samuel R. Hunter admr of Samuel Hunter decd, 25 Mar 1850,
+confirmed May Court 1850 - creditors only. 366 = H 328, the FINAL settlement, 4 Nov 1851: "there being no person resident
+in this County to be summoned as interested in the Estate"; "By distributed to Daniel Hunter $33.00, Archibald Goin $33.00,
+Harrison Posey $33.00, Enoch Hunter $33.00, Jessa [Jesse] Hunter $33.00", fees, 5 per cent commission, total $175.75 3/4.
+367 = H 329, balance $5.48 in the admr's favour and the December Court 1851 certificate (M. T. Lowry, clerk).
+READINGS: SH1850-H108-heading / -account / -certificates, SH1851-H328-heading / -debits / -credits, SH1851-H329-certificate.
+14 blind engine runs (7 targets x cowork-opus + cowork-fable), 42 controls, 42 passed, every target two strong votes.
+NEGATIVE N044 (route RT0016): STRONG, 3/3 units read by both strong readers, coverage = the full text block of each entry.
+  ** NO THOMAS HUNTER AMONG THE DISTRIBUTEES OF SAMUEL HUNTER SENIOR'S ESTATE. Both readers, the same five names. **
+  What it does NOT settle, written on the negative as reopen conditions: the will left the personalty to "the other
+  Children" after saying some had already received more than others - a son fully advanced in his father's lifetime could
+  be absent from a $33-each distribution; the LAND was to be sold only after the deaths of Nancy Gib-, Mary and Hannah
+  Hunter, so the deed or suit that sold it is the record that names every child. Samuel-Hunter-Senior-as-father is
+  weakened, not disproved; nothing written to the chart.
+NEW NAMES of the Jessamine Hunter family, none on the chart: Samuel R. Hunter (administrator), Daniel, Enoch and Jesse
+Hunter, Archibald Goin and Harrison Posey (distributees; sons-in-law or assignees - the page does not say which).
+
+CORRECTION to "Claude outputs/why-i-can-and-wont.md" (written ~03:13 ET today by the previous session from a
+screen-resolution look in Chrome): it states "Both are accounts. Neither names heirs." That is wrong. H 328 names five
+distributees, read blind by two strong readers. Its deed lead is right and is now RT0018.
+
+THE GATE THAT FIRED: integrity.py COVERAGE - a unit marked READ needs a look.py read_log line at or above native
+resolution, and a declared page range must be enumerated in full. Fixed by logging the three units through look.py (the
+engine runs showed each entry at 2x native) and by dropping range_declared: the search was two index-cited entries plus
+their continuation, not a page range. Lesson for the next negative over index citations: enumerate units, declare no range.
+
+ROUTES FOR THE NEXT RUN, in order:
+1. RT0018 - the Jessamine deed (or suit) by which the heirs of Samuel Hunter Senior sold the home place after the three
+   women's deaths; grantor index under Hunter (Samuel heirs / Daniel / Enoch / Jesse), Goin, Posey, c. 1852-1885. Lane A.
+   Names every child. If Thomas Hunter (ahn 64) was a son, he or his heirs sign it.
+2. RT0017 - Will Book F p. 290 and G p. 217, the John Hunter settlements (Moses Hunter admr de bonis non). Frames are on
+   the laptop (scratch/jess_pr_FG_img*.jpg; G 217 = frame 489 per RT0017; find F 290 by its page number). Same protocol.
+3. Jessamine marriage bonds Goin x Hunter and Posey x Hunter, c. 1815-1850 (FamilySearch, Kentucky County Marriages): a
+   bond naming the bride's father fixes the family; Thomas Hunter's own bond (c. 1820s) with its surety is the same route.
+4. The opus re-asks owed since 7 Sep (sh1848-will-son, sh1848-will-date, bc1908-mother-bplace) and the two round-3
+   exemplar runs still pending with no transcript (§14 verification block).
+5. Elmer Kilgore's Indiana death certificate (ahn 56/57 question); Carolyn's day and place of death; the kn1900 re-ask.
+
+DEBT FROM TODAY: no verifier review package was built (check O required none: no event was registered). The captions of
+365-367 are the orchestrator's prose over two-reader readings; a blind verifier pass on them is owed under the 5 Sep
+practice. The other session's two markdown files under "Claude outputs/" are committed as they were found.

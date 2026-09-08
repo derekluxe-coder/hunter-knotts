@@ -1,0 +1,47 @@
+I've read the controls and worked through the target in magnified crops. Here are my results.
+
+## Control words
+
+- **c1** = `Credits` (written `Credits :` — capital C, long crossbar/flourish over the "-its", followed by a colon)
+- **c2** = `Debits` (written `Debits;` — same long overbar flourish, followed by a semicolon)
+- **c3** = `Bill` (capital B, i, l, l)
+
+## Transcription of t1, line by line
+
+The page is a two-column money ruling; I give the text, then the voucher no., then the `$ | C` figures.
+
+| # | Text as written | Vou. | $ | C |
+|---|---|---|---|---|
+| 1 | `The paid accounts and settled Stated as follows:` | | | |
+| 2 | `Debits;` *(column headings at right:* `$` `C` `$` `C` *)* | | | |
+| 3 | `To Amount of ballanced On Settlement made` | | | |
+| 4 | `by Commiſsioners March 25`^`th`` 1850.` | | `170` | `27 ¾` |
+| 5 | `Credits:` | | | |
+| 6 | `By distributed to Daniel Hunter Vouch`^`r`` N`^`o`` 1.` | | `33` | `00` |
+| 7 | `″ Archibald Goin` | `2` | `33` | `00` |
+| 8 | `″ Harrison Posey` | `3` | `33` | `00` |
+| 9 | `″ Enoch Hunter` | `4` | `33` | `00` |
+| 10 | `″ Jeſsa Hunter` | `5` | `33` | `00` |
+| 11 | `″ Clerks Fee Bill` | `6` | | `89` |
+| 12 | `My fee for this Settlement.(paid)` | `7` | `1` | `50` |
+| 13 | ~~`By 5 percent Commiſsioners 167.39`~~ *(struck through with a single horizontal stroke, whole line)* | | `$167.` | `39` |
+| 14 | `″ 5 per Cent Commiſsion on $167.39` | | `8` | `36 ¾` |
+| 15 | *(ruled total)* | | `$175.` | `75 ¾` |
+
+Lines 7–11 and 14 begin with a ditto mark (`″`) in the left margin; lines 6, 12 and 13 do not. A rule runs under line 12 (above the `167.39` subtotal) and another under line 14 (above the `175.75¾` total).
+
+## Notes on uncertain letters
+
+- **Line 1, "settled"** — the initial is a long-s (`ſ`) with a descender, not the scribe's capital S (compare the S of "Settlement" on lines 3 and 12, which has no descender), so I read it lowercase: `ſettled`.
+- **Line 1, "Stated"** — the tops of this whole line are clipped by the image edge (the line runs to y=0), so the initial is partly missing. After the `St` I can count exactly four strokes: `a`, tall stroke, `e`, `d`. Read `S[?]tated`; the initial could conceivably be an `H` form.
+- **Line 1, "paid"** — big looped initial with a descender; `p` vs `P` not determinable.
+- **Line 6, `Vouch`^`r`` N`^`o`` 1.`** — abbreviated with a long superscript stroke. Two glyphs follow, each with its own period. The final numeral has an arched top plus a long diagonal; in isolation it is nearly identical to this scribe's `7` (cf. the voucher on line 12) and to the `1` of `1850` on line 4, which is also written with a flagged top. I read `1[?]`; the voucher column below runs 2, 3, 4, 5, 6, 7, and the arithmetic (5 × 33.00 + 0.89 + 1.50 = 167.39) requires seven vouchers, but I am flagging the glyph as unresolved rather than settled by sequence.
+- **Line 7, surname** — the terminal letters are unambiguous: `o`, dotted `i`, `n`. The capital is a loop leaning right with a descender crossing the entry stroke; it is **not** the same form as the initial of the line-10 given name. Read `[G?]oin` — `G`, `J` or `S` are all constructible from these strokes.
+- **Line 10, given name** — `J`/`ſ` + `e` + long-s + s + final vowel: `Je`+`ſs`+`a`. The final glyph is a closed oval with an upward tail, which matches this hand's `a` rather than `e`, so `Jeſsa`; but `Jeſse` cannot be excluded. The initial has the same construction as the `f` of "for" (line 12), so `J` is inferred from position, not from letterform.
+- **Line 13, second token** — a rounded body with a thin ascender and a raised tick, struck through. Read `5[?]`; it does not match the clean `5` written on line 14 directly beneath it.
+- **Line 13, struck amount** — the leading digit is crossed by the strikethrough, producing a `+` shape; I read it as a struck `1`, giving `167.39`. No `$` is visible in the struck text itself (the `$` appears only in the money column).
+- **"Commissioners" / "Commission"** (lines 4, 13, 14) — all use the long-s ligature `ſs`; I have preserved it above rather than normalising.
+- **Line 4, `ballanced`** — double-l spelling as written; not normalised.
+- Numbers cross-check internally: 33.00 × 5 = 165.00, + 0.89 + 1.50 = **167.39**; 5% of 167.39 = 8.3695 ≈ **8.36¾**; 167.39 + 8.36¾ = **175.75¾**.
+
+FINAL CONTROLS: c1=Credits c2=Debits c3=Bill | TARGET: The paid accounts and settled Stated as follows: / Debits; [column headings: $ C $ C] / To Amount of ballanced On Settlement made / by Commiſsioners March 25th 1850. — 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 1[?]. — 33 | 00 / ″ Archibald [G?]oin — 2 — 33 | 00 / ″ Harrison Posey — 3 — 33 | 00 / ″ Enoch Hunter — 4 — 33 | 00 / ″ Jeſsa Hunter — 5 — 33 | 00 / ″ Clerks Fee Bill — 6 — | 89 / My fee for this Settlement.(paid) — 7 — 1 | 50 / [struck through: By 5[?] percent Commiſsioners 167.39] — $167. | 39 / ″ 5 per Cent Commiſsion on $167.39 — 8 | 36 3/4 / [total] $175. | 75 3/4 | CONFIDENCE: medium

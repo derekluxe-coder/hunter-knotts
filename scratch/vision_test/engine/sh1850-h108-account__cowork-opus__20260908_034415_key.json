@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Deduct",
+   "name": "deduct",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Balance",
+   "name": "balance",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Certify",
+   "name": "certify",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every line of this account word for word, exactly as written: each name, each voucher number and each amount. Mark any letters you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}
