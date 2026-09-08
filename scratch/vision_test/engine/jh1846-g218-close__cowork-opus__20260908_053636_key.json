@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Witness",
+   "name": "witness",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "January",
+   "name": "january",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Balance",
+   "name": "balance",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe these lines word for word, exactly as written, including every name, figure, date and signature. Mark any letters you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

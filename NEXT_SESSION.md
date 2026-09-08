@@ -1121,3 +1121,37 @@ ROUTES FOR THE NEXT RUN, in order:
 DEBT FROM TODAY: no verifier review package was built (check O required none: no event was registered). The captions of
 365-367 are the orchestrator's prose over two-reader readings; a blind verifier pass on them is owed under the 5 Sep
 practice. The other session's two markdown files under "Claude outputs/" are committed as they were found.
+
+
+## 16. SAME SESSION, 05:25-06:20 ET - RT0017 worked to its own kill condition
+
+CAPTURED 05:29-05:31 ET (Ancestry 9066, Jessamine will books F-G, media 004818851): frames 183-185 (pp. 287-292) and 490-491 (pp.
+218-221); frame 489 (pp. 216-217) was already on the laptop from 6 Sep (RT0002). Page numbers read off the frames: F 290 = frame 184,
+G 217 = frame 489. The 7 Sep note "frame 489 shows the G 217 entry" held.
+REGISTERED: 368 = F 290 (the 1840 settlement of Ann Hunter, admrx of John Hunter decd, at the instance of Hiram B. Stafford "one of the
+heirs", Moses Hunter present as heir); 369 = F 291 (its close: $2456.77 left in her hands - NO distribution); 370 = G 217 (Moses
+Hunter admr de bonis non, 1846, slave hires; registered under RT0002, its capture route); 371 = G 218 (its close: receipts John
+Portwood $29.44 and John Hunter $14.72). Readings JH1840-F290-heading / -debits / -credits, JH1840-F291-close, JH1846-G217-entry,
+JH1846-G218-close: 12 blind runs, 36 controls, 36 passed. NEGATIVE N045 (RT0017): STRONG, 4/4 units read by both strong readers.
+  ** NO THOMAS HUNTER ON ANY OF THE FOUR PAGES; NOTHING TIES THIS JOHN HUNTER TO SAMUEL HUNTER SENIOR. ** Kill condition met on its
+  own terms - but neither settlement distributes among heirs, so the pages name only the heirs who acted (Stafford, Moses, a John
+  Hunter) and cannot enumerate the children; the hypothesis is neither supported nor excluded. No division or dower is indexed
+  for him (media/347-348). Reopen conditions on N045.
+NEW NAMES, none on the chart: this John Hunter (d. by 1840), Ann (Hunter) Portwood, Hiram B. Stafford, John Portwood, a younger
+John Hunter; H. M. Chrisman and James Soper "Comt." of John Hunter (four readers, none reading Exrs). Moses Hunter stands in BOTH
+Hunter estates (heir here; appraiser of Samuel Hunter Senior's estate in 1849) - and his own will is indexed at I 185/192 (media/349).
+N044 gained one labelled observation from the record's own events: E0035/E0227 put Thomas Hunter in Jessamine County in 1840 and
+1850, while the 4 Nov 1851 settlement says no interested person was resident in the county.
+
+SLOTS FILLED TODAY: 0. Both Jessamine Hunter probate candidates for ahn 64's father are now tested against the settlements the index
+cites. The routes that can still ENUMERATE children: RT0018 (Samuel Senior's heirs' land deed) and, for John Hunter, a division or
+suit that is not in the will-book index (deed books, circuit court). Thomas Hunter's own 1822 Madison County bond (E-line of ahn 65)
+gives no parent: he was of age and the surety was the bride's father.
+
+ROUTES FOR THE NEXT RUN, in order (supersedes section 15's list):
+1. RT0018 - the Jessamine deed or suit by which the heirs of Samuel Hunter Senior sold the home place. Deed books, grantor index
+   Hunter / Goin / Posey, c. 1852-1885. Lane A. Names every child.
+2. Moses Hunter's will, Will Book I pp. 185/192 (media/349) - if childless, it names siblings; either way it fixes his family.
+3. Marriage bonds Goin x Hunter, Posey x Hunter, Stafford x Hunter, Jessamine c. 1815-1850 (FamilySearch Kentucky County Marriages).
+4. The opus re-asks owed since 7 Sep and the two round-3 exemplar runs still pending (section 14 verification block).
+5. Elmer Kilgore's death certificate; Carolyn's day and place of death; the kn1900 re-ask.

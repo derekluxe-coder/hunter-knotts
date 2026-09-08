@@ -8879,5 +8879,809 @@
   },
   "answer": "[top line cut off, unreadable] $285 [6?]3 3/4 // 109 84 / By 5 pr Com^r[?] on $109,84 cts — 5 49 / Deduct disbursments — 115 33 (ticked) 115 33 / Balance in Adm^r hands — $170 27 3/4 / Jessamine County Sct / We Certify that the foregoing settlement is correctly made to the / best of our Knowledged & belief — Given under our hand this / 25th day of March 1850 — Wm Scott } Comrs — / H C Huggins } / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afs^d / do Certify that the foregoing settlement with the Adm^r — of / Sam^l Hunter dec^d having laid over one Court, and no exceptions / being taken thereto, was at this term approved & confirmed / and ordered by the Court to be recorded — Which is done — / Att Dan, B, Price, c, J c c, ~ / [✓] The following settlement was this day made with Malinda / Burdine adm^rx [of, struck through] and John Burdine [Burdine, struck through] adm^r — of Lindsay / Burdine dec^d towit — / [bottom line cut off, upper halves only] To am^t of Sale[?] Bill[?] … $258 13",
   "confidence": "high"
+ },
+ {
+  "run_id": "jh1840-f290-heading__cowork-opus__20260908_053619",
+  "target_id": "jh1840-f290-heading",
+  "reader": "cowork-opus",
+  "ts": "20260908_053619",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2496,
+    1256,
+    2408,
+    798
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     2727,
+     2902,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3312,
+     2700,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3396,
+     3261,
+     248,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Lawyers",
+   "c2": "coffin",
+   "c3": "Sheriff"
+  },
+  "answer": "The following Settlement was this day made (at the instance of / Hiram B Stafford one of the heirs of John Hunter dec'd) with Ann / Hunter the Administratrix of the Estate of John Hunter dec'd ^ and [interlined above the line at the caret: Jno Portwood] / Henry M. Chrisman ating under Power of Attorney for s'd Ann Hun- / nter and being personally present, also Moses Hunter him being pres- / ent / To amount recieved from H. M. Chrisman & James Soper Cont. [columns:] $ | Cts. | $ | Cts. / of John Hunter, as pr Cert. of M^t[?] Jessamine cty Court 1722 | 48½ / To amount of Sale Bill by the administratrix pr cert 34[?] | 92",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1840-f290-heading__cowork-fable__20260908_053620",
+  "target_id": "jh1840-f290-heading",
+  "reader": "cowork-fable",
+  "ts": "20260908_053620",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2496,
+    1256,
+    2408,
+    798
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     2727,
+     2902,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3312,
+     2700,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3396,
+     3261,
+     248,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "coffin",
+   "c2": "Lawyers",
+   "c3": "Sheriff"
+  },
+  "answer": "The following Settlement was this day made (at the instance of / Hiram B[?] Stafford one of the heirs of John Hunter dec^d) with Ann / Hunter the Administratrix of the Estate of John Hunter dec^d ^[interlined above: Jno Portwood] and / Henry M. Chrisman cting under Power of Attorney for s^d Ann Hu= / nter and being personally present, also Moses Hunter him being pres- / ent / To amount recieved from H M Chrisman & James Soper Comt. [column heads: $ Cts. $ Cts.] / of John Hunte[y?] as pr certf. of Clk Jessamine Cty Court [1722 | 48½] / To amount of Sale Bill by the administratrix pr cert [struck through: 3[1?]5 | 9[?]2]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1840-f290-debits__cowork-opus__20260908_053621",
+  "target_id": "jh1840-f290-debits",
+  "reader": "cowork-opus",
+  "ts": "20260908_053621",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2429,
+    1604,
+    2602,
+    1122
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     2727,
+     2902,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3312,
+     2700,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3396,
+     3261,
+     248,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Lawyers",
+   "c2": "Sheriff",
+   "c3": "coffin"
+  },
+  "answer": "[line 1 clipped by top edge — unresolvable] / Henry M. Chrisman actng under Power of Attorney for sd Ann Hu= / nter and being personally present, also Moses Hunter him being pres= / ent / To amount recieved from H.M. Chrisman & James Soper Co[n?]t. — $ | Cts. | $ | Cts. / of John Hunter as pr Certf. of Cl[k?] Jessamine Cty Court — 1722 | 48½ / To amount of Sale Bill by the administratrix pr Cert — 3[1?]3 | 92 (struck through) / left Jessamine County Court — 313 | 92 / To hire of negroes for the year 1839. — 556 | 25 / To Interest on $1722,48½ Cts from the 23d day of / August 1838 to this time — 163 | 63 / To Interest on $556„25Cts. from the 25th Decr. 1839. / to this time. — 8 | 34 / The Administratrix Cr. / By Jas. Trotter's acct. & Re[c?]t. — No 1 — 4 | 37½ / [line 16 clipped by bottom edge — unresolvable]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1840-f290-debits__cowork-fable__20260908_053623",
+  "target_id": "jh1840-f290-debits",
+  "reader": "cowork-fable",
+  "ts": "20260908_053623",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2429,
+    1604,
+    2602,
+    1122
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     2727,
+     2902,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3312,
+     2700,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3396,
+     3261,
+     248,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Sheriff",
+   "c2": "coffin",
+   "c3": "Lawyers"
+  },
+  "answer": "[top line cut off: ...unter the Administratrix of the Estate of J[?] Hunter [?]...] / Henry M. Chrisman Acting under Power of Attorney for s^d Ann Hu= / nter and being personally present, also Moses Hunter him being pres= / ent / To amount recieved from H M Chrisman & James Soper Comt. [$ | Cts. | $ | Cts.] / of John Hunter as pr certf. of Clk Jeſsamine Cty Court [1722 | 48½] / To amount of Sale Bill by the administratrix pr cert [313 | 92 struck through] / Clk Jeſsamine County Court [313 | 92] / To hire of negroes for the year 1839. [556 | 25] / To Interest on $1722,48½ cts from the 23d. day of / August 1838 to this time [163 | 63] / To Interest on $556„25 Cts. from the 25th Decr. 1839. / to this time. [8 | 34] / The Administratrix Cr. / By. Jas. Trotter's acct. & Rect. No 1 [4 | 37½ in right-hand columns] / [bottom line cut off: By [?] ... No 2[?] ... 2[?] | 1[?] — unresolvable]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jh1840-f290-credits__cowork-opus__20260908_053624",
+  "target_id": "jh1840-f290-credits",
+  "reader": "cowork-opus",
+  "ts": "20260908_053624",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2272,
+    2162,
+    2916,
+    1886
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     2727,
+     2902,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3312,
+     2700,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3396,
+     3261,
+     248,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Lawyers",
+   "c2": "coffin",
+   "c3": "Sheriff"
+  },
+  "answer": "To hire of negroes for the year 1837. — 556|25 / To Interest on $1722,48½ ctt[?] from the 23d day of / August 1838 to this time — 163|63 / To Interest on $556„25cts from the 25th Decr. 1839 / to this time — 8|34 / The Administratrix Cr. / By Jas. Trotter's acct. & Rct. — No 1 — 4|37½ / \" S[?]. William [?]elo[?]kes Lawyers fee — 2 — 20|00 / \" Robt. Youngs acct & Rct. — 3 — 8|00 / \" Cyrus[?] F[?]. Treadaway Rct. — 4 — 1|00 / \" Sheriff Jessamine County Rct tax 1839. — 5 — 10|43 / \" John G. Baxter's Rct. — 6 — 12|00 / \" Isgae[?]. Bryant rect Comr[?]. — 7 — 1|00 / \" Sheriff fee bill — 8 — 4|12½ / \" Berry & Rutherford acct ⟨& Rct struck through⟩. taken by agmt. parties — 9 — 1|00 / \" S[?] & J Waller's acct for coffin — 10 — 25|00 / \" D.B. Price Clk. Jessamine County Ct. — 11 — 2|69 / \" D.B. Price Clk. do Circt. Ct. — 12 — 2|03 / \" D.B. Price Clk. do Jessamine Cty. Ct. — 13 — 1|12½ / \" Dr. W. J. Ballard acct & Rct. — 14 — 3|50 / $2572|65½ $96|27½",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1840-f290-credits__cowork-fable__20260908_053626",
+  "target_id": "jh1840-f290-credits",
+  "reader": "cowork-fable",
+  "ts": "20260908_053626",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2272,
+    2162,
+    2916,
+    1886
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     2727,
+     2902,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3312,
+     2700,
+     376,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img184.jpg",
+    "base": null,
+    "region": [
+     3396,
+     3261,
+     248,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "coffin",
+   "c2": "Sheriff",
+   "c3": "Lawyers"
+  },
+  "answer": "To hire of negroes for the year 183[?]. [336?] | [25?] (top edge cut) / To Interest on $1722,48½ cts from the 23d day of / August 1838 to this time 163 | 63 / To Interest on $556„25cts. from the 25th Decr. 1839. / to this time 8 | 34 / The Administratrix Cr. / By Jas. Trotter's acct. & Rect. No 1 — 4 | 37½ / „ William Clarkes Lawyers fee 2 — 20 | 00 / „ Robt Youngs acct & Rect. 3 — 8 | 00 / „ Danl F Treadaway Rect. 4 — 1 | 00 / „ Sheriff Jessamine County Rect tax 1839. 5 — 10 | 43 / „ John G. Ba[x?]ter's Rect. 6 — 12 | 00 / „ Isaac. Bryant rect. Comr. 7 — 1 | 00 / „ Sheriff fee bill 8. — 4 | 12½ / „ Berry & Rutherford acct [& Rect. struck through] taken by ag[m?]t. parties 9 — 1 | 00 / „ S & J Waller's acct for coffin 10 — 25 | 00 / „ D B Price Clk. Jessamine County Ct. 11 — 2 | 69 / „ D B. Price Clk. do Circt. Ct. 12 — 2 | 03 / „ D B. Price Clk. do Jessamine Cty. Ct 13 — 1 | 12½ / „ Dr W. J. Ballard acct. & Rect. 14 — 3 | 50 / $ 2572 | 65½ | 96 | 27½",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jh1840-f291-close__cowork-opus__20260908_053627",
+  "target_id": "jh1840-f291-close",
+  "reader": "cowork-opus",
+  "ts": "20260908_053627",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img185.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    3168,
+    3038
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img185.jpg",
+    "base": null,
+    "region": [
+     972,
+     357,
+     356,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img185.jpg",
+    "base": null,
+    "region": [
+     834,
+     862,
+     432,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img185.jpg",
+    "base": null,
+    "region": [
+     617,
+     497,
+     316,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Sheriff",
+   "c2": "Commission",
+   "c3": "vouchers"
+  },
+  "answer": "291 / [$ | cts | $ | cts] / Amts. Brot over — 2592 | 65½ | 9[?]6[?] | 27½ / The following vouchers presented by H.M. Chrisman towit / D. B Price Clk Jessamine Circt. Ct. fee Bill 15 — 1 | 62 / [a?] Sheriff Jessamine County tax Rect. 16 — 18 | 27 / Thomas F. Marshall Lawyers fee 17 — 10 | 00 / Jno. Portwood p.d Clk for two Certificat[?]s — 25 / 2 Commissioners fees for setling — 3 | 00 / [struck through] 5 pr cent Commission on $[?],,[4?]1cts Amt d[?] — $2592 | 65½ | 129 | 41 / 5 pr cent Commission on $129,,41cts amt disbursed — 6 | 47 / 135 | 88 || $135 | 88 / amount in hand of admrx. $2456,,77 / Jessamine County towit. / We certify that the foregoing is correctly made from the / vouchers exhibitted to us, and said Settlement was made on the / 23d. of March 1840, and held up for the parties to files other vouchers / Given under our hands this 17th day of August 1840 / Wm J Scott / J. B Sparks } Comrs / Jessamine County Sct. Septr. Court 1840. / I certify that the foregoing Settlement by the County Comrs. / with Ann Hunter Admrx. of Jno Hunter dec.d was this day / examined and approved by the Court, and the same having been / returned to the Court and ordered to lie over one Court for excep= / tions and none taken was ordered to be recorded which is done / Att. [Dan?] D B Price Clk / The following Settlement was this day made with Thos. Ash= / ford and America Singleton Administrator and Adminis= / tratrix of the Estate of James Singleton dec.d — Dr — Cr / [$ | cts. | $ | cts.] / To amount of Notes as pr. appraisement & accompts } [42½] / and cash on hand — $110. | 42½ / To amount of Sale Bill pr. Certf. Clk. J.C. — 2725 | 00 / [final line cut off by image edge, illegible]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1840-f291-close__cowork-fable__20260908_053629",
+  "target_id": "jh1840-f291-close",
+  "reader": "cowork-fable",
+  "ts": "20260908_053629",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img185.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    3168,
+    3038
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img185.jpg",
+    "base": null,
+    "region": [
+     972,
+     357,
+     356,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img185.jpg",
+    "base": null,
+    "region": [
+     834,
+     862,
+     432,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img185.jpg",
+    "base": null,
+    "region": [
+     617,
+     497,
+     316,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Commission",
+   "c2": "Sheriff",
+   "c3": "vouchers"
+  },
+  "answer": "291 / Amts. Brot over [col. heads $ | cts | $ | cts] 2592 | 65½ | $96 | 27½ / The following vouchers presented by H. M. Chrisman towit / D.B Price Clk Jeſsamine Circt. Ct. fee Bill 15 [1 | 62] / Sheriff Jeſsamine County tax Rect. 16 [18 | 27] / Thomas F. Marshall Lawyers fee 17 [10 | 00] / Jno. Portwood pd. Clk for two certificates [25] / 2 Commiſsioners' fees for settling [3 | 00] / [struck through:] 5 pr Cent Commiſsion on $129,41 cts Amt d[?]s [$ 2592 | 65½ | 129 | 41] / 5 pr Cent Commiſsion on $129„41 cts amt disbursed [6 | 47] / [totals] 135 | 88 | $135 | 88 / amount in hand of admrx. $2456„77 / Jeſsamine County Court / We certify that the foregoing is correctly made from the / vouchers exhibitted to us, and said Settlement was made on the / 23d of March 1840, and held up for the parties to files other vouchers. / Given under our hands this 17th day of August 1840 / Wm. J. Scott } / J. B Sparks } Comrs / Jeſsamine County Sct. Septr. Court 1840. / I certify that the foregoing Settlement by the County Comrs. / with Ann Hunter Admrx. of Jno Hunter decd. was this day / examined and approved by the Court, and the same having been / returned to the Court and ordered to lie over one Court for excep= / tions and none taken was ordered to be recorded which is done. / Att. Dan. B Price Clk / [margin: struck scribble, unresolvable; small tick mark] / The following Settlement was this day made with Thos. Ash= / ford and America Singleton Administrator and Adminis= / tratrix of the Estate of James Singleton decd. Dr Cr / [col. heads $ | cts. | $ | cts.] / To amount of Notes as pr. appraisement & accounts } [faint 42½ above rule] / and cash on hands } [3110. | 42½] / To amount of Sale Bill pr. Certf. Clk J.C. [2725 | 00] / [bottom line cut off, unresolvable] / [facing page 292 at right edge, all lines cut off: John Bradford a…, Peter G. Smith's Re…, By Jane Hamil…, Note given to J…, D B Price fee b…, J. Swigert fee bill…, Sheriff Jeſsamin… (x2), Jeſse Stone's accou…, Amounts…, By Jeſse Stones… (x2), Richd Wood…, John Lancast…, George Clevelan… (x2), John McMurtry…, H. C. Huggin…, H. C. Higgins…, Sheriff Jeſsamine…, Wm. C. George's acc…, James Singleton's…, Seth Mgee's a…, James Singleton's…, Francis Lewis a…, Whitfield Hay…, Wm. Reynolds…, James Singleton's…, Elijah Singlet…, Robt. Mosby's a…, John Lancaster…, Hugh's & Camp…, D. B Price fee…, D. B. Price fe…, James Singleto…, David Neal…]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1846-g217-entry__cowork-opus__20260908_053632",
+  "target_id": "jh1846-g217-entry",
+  "reader": "cowork-opus",
+  "ts": "20260908_053632",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img489.jpg",
+   "base": null,
+   "region": [
+    2327,
+    2097,
+    2746,
+    2006
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img489.jpg",
+    "base": null,
+    "region": [
+     2781,
+     1741,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img489.jpg",
+    "base": null,
+    "region": [
+     2739,
+     1576,
+     412,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img489.jpg",
+    "base": null,
+    "region": [
+     2806,
+     2376,
+     288,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "record",
+   "c2": "notified",
+   "c3": "Executor"
+  },
+  "answer": "Jessamine County Sa.t May Court 1846 / I certify that the foregoing Settl[?]ment [struck: and appraisement] / was this day ^again produced in Court and having lain over one / for exception And none being taken was approved and ordered / to record Att Dan.l B. Price Clk / The following Settl[?]ment was this day made with Moses / Hunter administrator De bonis nn of the estate of John / Hunter dec.d agreeable to a Summons herewith filed / To hire of negro man Henry for the year 1845 84 00 / To hire of same negro part year 1844 from the 25th / day of October to 25th of December — 16 25 / To hire of negro man Tom and Alsey for 1845 30 00 / Aministrators Contra Cr / By Dan.l B. Price Clk for bill No 1 1 44 / H. Daniel Rect hireing out Daves 2 50 / S. Spragins Rect Const 3 50 / Clarke & Price attys Rect 4 5 00",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1846-g217-entry__cowork-fable__20260908_053634",
+  "target_id": "jh1846-g217-entry",
+  "reader": "cowork-fable",
+  "ts": "20260908_053634",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img489.jpg",
+   "base": null,
+   "region": [
+    2327,
+    2097,
+    2746,
+    2006
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img489.jpg",
+    "base": null,
+    "region": [
+     2781,
+     1741,
+     308,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img489.jpg",
+    "base": null,
+    "region": [
+     2739,
+     1576,
+     412,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img489.jpg",
+    "base": null,
+    "region": [
+     2806,
+     2376,
+     288,
+     118
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Executor",
+   "c2": "record",
+   "c3": "notified"
+  },
+  "answer": "Jessamine County S[a/c]t May Court 1846 / I certify that the foregoing Settlement [struck: and appraisment] / was this day [interlined: again] produced in Court and having lain over one / for exception and none being taken was approved and ordered / to record Att Danl B. Price Clk / The following Settlement was this day made with Moses / Hunter administrator Debonis non of the estate of John / Hunter decd agreeable to a Summons herewith filed / To hire of negro man Henry for the year 1845 84 00 / To hire of same negro part year 1844 from the 25th / day of October to 25th of December 16 25 / To hire of negro man Tom and Al[s]ey for 1845 30 00 / Aministrator Contra Cr / By Danl B. Price clk fee bill No 1 1 44 / H. Daniel Rect hireing out Daves 2 50 / S. Spragins Rect Const 3 50 / Clarke & Price attys Rect 4 5 00",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "jh1846-g218-close__cowork-opus__20260908_053636",
+  "target_id": "jh1846-g218-close",
+  "reader": "cowork-opus",
+  "ts": "20260908_053636",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img490.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    3244,
+    2754
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img490.jpg",
+    "base": null,
+    "region": [
+     1749,
+     649,
+     292,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img490.jpg",
+    "base": null,
+    "region": [
+     702,
+     1502,
+     306,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img490.jpg",
+    "base": null,
+    "region": [
+     702,
+     947,
+     316,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Witness",
+   "c2": "January",
+   "c3": "Balance"
+  },
+  "answer": "218 / Moses Hunters. acct Keeping old negro – 1843 | 5 | 15 | 25 / Moses Hunters acct Keeping old negro 1844 | 6 | 17 | 00 / 2 Commissioners fees for Settling | 3 | 00 / Danl B. Price Clk fee bill | 7 | 93 / Henry. M. Chrisman attendance as Witness | 8 | 2 | 00 / Henry. M. Chrisman attendance as Witness | 9 | 1 | 00 / By 5 pr cent commission on $130.25cts the | 130 | 25 | 46 | 62 / amount received and an Extra allowance – | 10 | 00 / Disbursments deducted ——— | 56 | 62 | $56 | 62 / Balance in hands of the Admr – | $73 | 63 / By John Portwoods Receipt.— No 10. $29.44 / John Hunters Receipt – No 11 – 14. 72 | 44 | 16 / Balance in hands admr | $29 | 47 / Jessamine County Set / We certify that the foregoing Settlement is correctly / made from the date and vouchers filed to the best of our / Knowledg &belief – given under our hands this 17th day of / January 1846 W. S. Scott ⎫ / H. C. Huggins ⎬ Comrs / Jessamine County Set march Court 1846 / I certify that the foregoing Settlement was this day ^(again) produced / in Court and having lain over one Court for exceptions / and none being taken was approved and ^(confirmed &) ordered to record / Att Danl B. Price . Clk / Sale Bill of the Estate of Philip G Smith decd / made by H. C. Huggins adm. do bonis non of said Smith / Sept 24th 1845 / Persons | Articles / Wm A Sallee | Small Beadstead &c | 50 / Do | 1 Wheel Reflector &c | 1 | 12½ / D. G. Sisk | 1 Small wheel Reel &c | 31 / Jas. Smith | Carpeting B[?]ox &c | 50 [image cut off]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "jh1846-g218-close__cowork-fable__20260908_053638",
+  "target_id": "jh1846-g218-close",
+  "reader": "cowork-fable",
+  "ts": "20260908_053638",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img490.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    3244,
+    2754
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img490.jpg",
+    "base": null,
+    "region": [
+     1749,
+     649,
+     292,
+     127
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img490.jpg",
+    "base": null,
+    "region": [
+     702,
+     1502,
+     306,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img490.jpg",
+    "base": null,
+    "region": [
+     702,
+     947,
+     316,
+     136
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Witness",
+   "c2": "Balance",
+   "c3": "January"
+  },
+  "answer": "Moses Hunters acct Keeping old negro – 1843 | 5 | 15 | 25 / Moses Hunters acct Keeping old negro 1844 | 6 | 17 | 00 / 2 Commiſsioners fees for Settling | 3 | 00 / Danl. B. Price Clk fee bill | 7 | | 93 / Henry M. Chrisman attendance as Witness | 8 | 2 | 00 / Henry. M. Chrisman attendance as Witness | 9 | 1 | 00 / By 5 pr cent commiſsion on $130.25cts the | 130 | 25 | 46 | 62 / amount received and an Extra allowance – | 10 | 00 / Disbursments deducted —— | 56 | 62 | $56 | 62 / Balance in hands of the Admr – — | $73 | 63 / By John Portwoods Receipt. — No 10. $29.44 / John Hunters Receipt – No 11 – 14. 72 | 44 | 16 / Balance in hands admr | $29 | 47 / Jeſsamine County Sct / We certify that the foregoing Settlement is correctly / made from the date and vouchers filed to the best of our / Knowledg &belief – given under our hands this 17th day of / January 1846 — Wm. S. Scott } / H. C. Huggins } Coms / Jeſsamine County Sct march Court 1846 / I certify that the foregoing Settlement was this day ^again produced / in Court and having lain over one Court for exceptions / and none being taken was approved and ^co[m?]firmed & ordered to record / Att Danl. B. Price. Clk / [double rule; faint illegible smudge] / Sale Bill of the Estate of Philip G Smith decd / made by H. C. Huggins adm. do bonis non of said Smith / Sept 24th 1845 / Persons | Articles / Wm A Sallee | Small Beadstead &c[?] | 50 / Do | 1 Wheel Reflector &c[?] | 1 | 12½ / D. G. Sisk | 1 Small wheel Reel &c[?] | 31 / Jas. Smith | Carpeting Box &c[?] | 50 / [last line cut off at bottom edge — unresolvable] / [page 219 sliver, all cut at right edge: 219 / Jos. E. Wi[cut] / Peter Kna[cut] / Jas Smith / Wm A. Sallee / Jas S. Long / Do / Jas Smithey / Robt. Mosel[cut] / Lewis. S. C[cut] / Geo Clevela[cut] / Do / Do / Do / Wm. A. S[cut] / Samuel. G[cut] / Wm Wood[cut] / Jas Smit[cut] / Jas. Berry / Jas S. Barkl[cut] / H. C. Hi[cut] / Jasper D R[cut] / Whitfield [cut] / John Wood[cut] / Whitfield [cut] / And. Ha[cut] / Sam Pagu[cut] / Robt. Mos[cut] / H. C. Hug[cut] / Jas S Barkl[cut] / Holeman C[cut] / James Mosel[cut] / Jerry Singlet[cut] / James. J. Lo[cut] / Richard W[cut]]",
+  "confidence": "high"
  }
 ]

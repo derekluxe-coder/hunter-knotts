@@ -2194,5 +2194,118 @@
   "engine_targets": [
    "sh1850-h108-certificates"
   ]
+ },
+ {
+  "reading_id": "JH1840-F290-heading",
+  "image": "media/368_1840_settlement_John_Hunter_estate_Jessamine_KY_Will_Book_F_p290_Ann_Hunter_admrx.jpg",
+  "image_sha256": "012b009110c95793",
+  "box_fractional": [
+   0.5447,
+   0.3676,
+   0.9707,
+   0.4893
+  ],
+  "scale": 2,
+  "text_read": "The following Settlement was this day made (at the instance of / Hiram B Stafford one of the heirs of John Hunter decd) with Ann / Hunter the Administratrix of the Estate of John Hunter decd [interlined at a caret: Jno Portwood] and / Henry M. Chrisman a[c]ting under Power of Attorney for sd Ann Hu= / nter and being personally present, also Moses Hunter him being pres- / ent / To amount recieved from H. M. Chrisman & James Soper Co[m/n]t. / of John Hunter as pr Certf. of Clk Jessamine Cty Court | 1722 | 48 1/2",
+  "note": "cowork-opus and cowork-fable, three same-hand word controls each, all passed. THE PARTIES TO THE 1840 SETTLEMENT. Both readers give Hiram B Stafford 'one of the heirs of John Hunter decd' (one marks the B uncertain, R possible), Ann Hunter administratrix, the interlineation 'Jno Portwood' at a caret after 'decd' (both readers, independently, with the caret), Henry M. Chrisman under power of attorney, and Moses Hunter present. The word after 'James Soper' is read C-o-n-t / C-o-m-t by the two readers of this crop and by the two readers of the debits crop - four strong readers, none reading Exrs or Comrs; carried as written.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "jh1840-f290-heading"
+  ]
+ },
+ {
+  "reading_id": "JH1840-F290-debits",
+  "image": "media/368_1840_settlement_John_Hunter_estate_Jessamine_KY_Will_Book_F_p290_Ann_Hunter_admrx.jpg",
+  "image_sha256": "012b009110c95793",
+  "box_fractional": [
+   0.5447,
+   0.475,
+   0.983,
+   0.6459
+  ],
+  "scale": 2,
+  "text_read": "Henry M. Chrisman acting under Power of Attorney for sd Ann Hu= / nter and being personally present, also Moses Hunter him being pres= / ent / To amount recieved from H M Chrisman & James Soper Co[m/n]t. [$ | Cts. | $ | Cts.] / of John Hunter as pr certf. of Clk Jessamine Cty Court | 1722 | 48 1/2 / To amount of Sale Bill by the administratrix pr cert [313 | 92 struck through] / Clk Jessamine County Court | 313 | 92 / To hire of negroes for the year 1839. | 556 | 25 / To Interest on $1722,48 1/2 cts from the 23d day of / August 1838 to this time | 163 | 63 / To Interest on $556,25 Cts. from the 25th Decr. 1839. / to this time. | 8 | 34 / The Administratrix Cr. / By Jas. Trotter's acct. & Rect. No 1 | 4 | 37 1/2",
+  "note": "cowork-opus and cowork-fable, three same-hand word controls each, all passed. Agreed on every figure and name; 'acting' is read actng by one and Acting by the other; the word after 'Soper' as above. The clipped first line of the crop belongs to the heading reading.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "jh1840-f290-debits"
+  ]
+ },
+ {
+  "reading_id": "JH1840-F290-credits",
+  "image": "media/368_1840_settlement_John_Hunter_estate_Jessamine_KY_Will_Book_F_p290_Ann_Hunter_admrx.jpg",
+  "image_sha256": "012b009110c95793",
+  "box_fractional": [
+   0.5447,
+   0.6601,
+   0.983,
+   0.9475
+  ],
+  "scale": 2,
+  "text_read": "To hire of negroes for the year 1839. | 556 | 25 / To Interest on $1722,48 1/2 cts from the 23d day of / August 1838 to this time | 163 | 63 / To Interest on $556,25cts from the 25th Decr. 1839 / to this time | 8 | 34 / The Administratrix Cr. / By Jas. Trotter's acct. & Rect. No 1 | 4 | 37 1/2 / \" [S.] William Clarkes Lawyers fee 2 | 20 | 00 / \" Robt Youngs acct & Rect. 3 | 8 | 00 / \" Danl F Treadaway Rect. 4 | 1 | 00 / \" Sheriff Jessamine County Rect tax 1839. 5 | 10 | 43 / \" John G. Baxter's Rect. 6 | 12 | 00 / \" Isaac Bryant rect. Comr. 7 | 1 | 00 / \" Sheriff fee bill 8 | 4 | 12 1/2 / \" Berry & Rutherford acct [& Rect. struck through] taken by agmt. parties 9 | 1 | 00 / \" S & J Waller's acct for coffin 10 | 25 | 00 / \" D B Price Clk. Jessamine County Ct. 11 | 2 | 69 / \" D B. Price Clk. do Circt. Ct. 12 | 2 | 03 / \" D B. Price Clk. do Jessamine Cty. Ct 13 | 1 | 12 1/2 / \" Dr W. J. Ballard acct. & Rect. 14 | 3 | 50 / $2592 | 65 1/2 | 96 | 27 1/2",
+  "note": "cowork-opus and cowork-fable, three same-hand word controls each, all passed. THE FOURTEEN CREDITS - all creditors, no heir among them. Agreed on every voucher number and amount (both readers summed the credits to 96.27 1/2 unprompted). The readers differ on three creditor names, none a Hunter: the lawyer's surname (Clarkes / not resolved letter by letter, with a possible initial S. before William), the fourth voucher's given name (Danl / Cyrus), the seventh (Isaac / Isgae), and the year of the hire line (1839 / 1837 - the debits crop's readers both give 1839). The total's third digit is read 9 by one and 7 by the other; page 291 carries 2592 forward.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "jh1840-f290-credits"
+  ],
+  "exhausted": {
+   "same_hand_search": "Same clerk (D. B. Price's hand) on the facing pages: 'Clarke & Price attys' on G 217 in the same hand; the given names Danl and Isaac occur in this hand on G 218 (Danl B. Price) and elsewhere in the book.",
+   "second_instance": "Each creditor is named once in this settlement; the lawyer's fee recurs on p. 291 as Thomas F. Marshall's, a different lawyer.",
+   "independent_route": "Immaterial to RT0017: the creditors' names do not bear on whether a Thomas Hunter or a link to Samuel Hunter appears; no reading of them changes N045."
+  }
+ },
+ {
+  "reading_id": "JH1840-F291-close",
+  "image": "media/369_1840_settlement_John_Hunter_estate_Jessamine_KY_Will_Book_F_p291_close.jpg",
+  "image_sha256": "e24278fa6f4900ef",
+  "box_fractional": [
+   0.0806,
+   0.0711,
+   0.5063,
+   0.6105
+  ],
+  "scale": 2,
+  "text_read": "291 / Amts. Brot over 2592 | 65 1/2 | $96 | 27 1/2 / The following vouchers presented by H. M. Chrisman towit / D.B Price Clk Jessamine Circt. Ct. fee Bill 15 | 1 | 62 / Sheriff Jessamine County tax Rect. 16 | 18 | 27 / Thomas F. Marshall Lawyers fee 17 | 10 | 00 / Jno. Portwood pd. Clk for two certificates | 25 / 2 Commissioners fees for settling | 3 | 00 / [struck through: 5 pr Cent Commission on $129,41 cts Amt d-s] $2592 | 65 1/2 | 129 | 41 / 5 pr Cent Commission on $129,41 cts amt disbursed | 6 | 47 / 135 | 88 | $135 | 88 / amount in hand of admrx. $2456,77 / Jessamine County towit / We certify that the foregoing is correctly made from the / vouchers exhibitted to us, and said Settlement was made on the / 23d of March 1840, and held up for the parties to files other vouchers / Given under our hands this 17th day of August 1840 / Wm J Scott / J. B Sparks } Comrs / Jessamine County Sct. Septr. Court 1840. / I certify that the foregoing Settlement by the County Comrs. / with Ann Hunter Admrx. of Jno Hunter decd was this day / examined and approved by the Court, and the same having been / returned to the Court and ordered to lie over one Court for excep= / tions and none taken was ordered to be recorded which is done / Att. Dan. B Price Clk",
+  "note": "cowork-opus and cowork-fable, three same-hand word controls each, all passed. Agreed throughout on the vouchers, the balance of $2456.77 left in the administratrix's hands, the commissioners' date of 17 Aug 1840, the settlement date of 23 March 1840 and the clerk's certificate naming 'Ann Hunter Admrx. of Jno Hunter decd'. One reader marks the brought-over 96 and the attestation's 'Dan.' as resolved on arithmetic and shape. NO DISTRIBUTION on this page.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "jh1840-f291-close"
+  ]
+ },
+ {
+  "reading_id": "JH1846-G217-entry",
+  "image": "media/370_1846_settlement_John_Hunter_estate_Jessamine_KY_Will_Book_G_p217_Moses_Hunter_admr_dbn.jpg",
+  "image_sha256": "1d8fc1e85c575cb1",
+  "box_fractional": [
+   0.5513,
+   0.6456,
+   0.9376,
+   0.9491
+  ],
+  "scale": 2,
+  "text_read": "Jessamine County Sct May Court 1846 / I certify that the foregoing Settlement [struck: and appraisment] / was this day [interlined: again] produced in Court and having lain over one / for exception and none being taken was approved and ordered / to record Att Danl B. Price Clk / The following Settlement was this day made with Moses / Hunter administrator De bonis non of the estate of John / Hunter decd agreeable to a Summons herewith filed / To hire of negro man Henry for the year 1845 | 84 | 00 / To hire of same negro part year 1844 from the 25th / day of October to 25th of December | 16 | 25 / To hire of negro man Tom and Alsey for 1845 | 30 | 00 / Aministrator[s] Contra Cr / By Danl B. Price Clk fee bill No 1 | 1 | 44 / H. Daniel Rect hireing out Daves 2 | | 50 / S. Spragins Rect Const 3 | | 50 / Clarke & Price attys Rect 4 | 5 | 00",
+  "note": "cowork-opus and cowork-fable, three same-hand word controls each, all passed. Agreed on MOSES HUNTER 'administrator De bonis non of the estate of John Hunter decd', on every hire and every credit. The readers differ only on the abbreviation Sct (Sa.t / S[a/c]t), on 'non' (nn / non) and on the letters of 'Alsey' (Alsey / Alcey allowed); carried as read.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "jh1846-g217-entry"
+  ]
+ },
+ {
+  "reading_id": "JH1846-G218-close",
+  "image": "media/371_1846_settlement_John_Hunter_estate_Jessamine_KY_Will_Book_G_p218_receipts_Portwood_Hunter.jpg",
+  "image_sha256": "cf40f03b73ee3547",
+  "box_fractional": [
+   0.0835,
+   0.0695,
+   0.5167,
+   0.5433
+  ],
+  "scale": 2,
+  "text_read": "218 / Moses Hunters acct Keeping old negro - 1843 | 5 | 15 | 25 / Moses Hunters acct Keeping old negro 1844 | 6 | 17 | 00 / 2 Commissioners fees for Settling | 3 | 00 / Danl B. Price Clk fee bill | 7 | | 93 / Henry M. Chrisman attendance as Witness | 8 | 2 | 00 / Henry. M. Chrisman attendance as Witness | 9 | 1 | 00 / By 5 pr cent commission on $130.25cts the | 130 | 25 | 46 | 62 / amount received and an Extra allowance - | 10 | 00 / Disbursments deducted | 56 | 62 | $56 | 62 / Balance in hands of the Admr - | $73 | 63 / By John Portwoods Receipt. - No 10. $29.44 / John Hunters Receipt - No 11 - 14. 72 | 44 | 16 / Balance in hands admr | $29 | 47 / Jessamine County Sct / We certify that the foregoing Settlement is correctly / made from the date and vouchers filed to the best of our / Knowledg & belief - given under our hands this 17th day of / January 1846 W. S. Scott } / H. C. Huggins } Comrs / Jessamine County Sct march Court 1846 / I certify that the foregoing Settlement was this day [interlined: again] produced / in Court and having lain over one Court for exceptions / and none being taken was approved and [interlined: confirmed &] ordered to record / Att Danl B. Price Clk",
+  "note": "cowork-opus and cowork-fable, three same-hand word controls each, all passed. Agreed on every name and figure, both CONFIDENCE high, both checked the arithmetic unprompted (130.25 - 56.62 = 73.63; 29.44 + 14.72 = 44.16; 73.63 - 44.16 = 29.47). THE TWO RECEIPTS - John Portwood $29.44 and John Hunter $14.72 - are the only payments to persons other than creditors on either settlement of this estate. 'Sct' read Set by one reader; 'Wm. S.' / 'W. S.' Scott.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "jh1846-g218-close"
+  ]
  }
 ]

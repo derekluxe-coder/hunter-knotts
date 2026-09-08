@@ -1,0 +1,41 @@
+**Control readings**
+
+- c1 = Sheriff
+- c2 = coffin
+- c3 = Lawyers
+
+**Transcription of t1.jpg, line by line** (ruled account page; four money columns headed `$ | Cts. | $ | Cts.` at the right; figures given in [brackets])
+
+0. [Top line cut off by the crop edge — only the lower halves of the letters survive; what can be made out: `...unter the Administratrix of the Estate of J[?] Hunter [?]...` — not fully resolvable]
+1. Henry M. Chrisman Acting under Power of Attorney for s^d Ann Hu=
+2. nter and being personally present, also Moses Hunter him being pres=
+3. ent
+4. To amount recieved from H M Chrisman & James Soper Comt. [column heads: $ | Cts. | $ | Cts.]
+5. of John Hunter as pr certf. of Clk Jeſsamine Cty Court [1722 | 48½]
+6. To amount of Sale Bill by the administratrix pr cert [313 | 92 — both figures struck through]
+7. Clk Jeſsamine County Court [large looped flourish after "Court"] [313 | 92]
+8. To hire of negroes for the year 1839. [556 | 25]
+9. To Interest on $1722,48½ cts from the 23d. day of
+10. August 1838 to this time [163 | 63]
+11. To Interest on $556„25 Cts. from the 25th Decr. 1839.
+12. to this time. [8 | 34]
+13. The Administratrix Cr.
+14. By. Jas. Trotter's acct. & Rect. No 1 [4 | 37½ — entered in the right-hand $/Cts pair]
+15. [Bottom line cut off by the crop edge — only the tops of the letters survive; begins `By`, ends with something like `No 2[?]` and figures `2[?] | 1[?]` — unresolvable]
+
+**Notes on uncertain letters / strokes**
+
+- Line 1 "Acting": letters c‑t‑i‑n‑g are clear (dotted i, two-hump n, looped g). The initial glyph is a compact looped form — same curved-loop A the writer uses in "August" — so I read capital A, but it could be taken as lowercase "acting". Not "Actg".
+- Line 1 "s^d": the superscript after s is a small raised loop; read as d (i.e. "said"), marked [?] in spirit.
+- Line 1 "Ann": four minims after the A, read nn.
+- Line 4 "H M": no periods visible between the initials. "Comt.": C‑o‑m‑t with the t‑bar drawn long over "mt", period/comma below; the o is a small open form (Cumt. not excluded).
+- Line 4 "recieved": written with i before e, transcribed as is.
+- Line 5 "certf.": c‑e‑r‑t followed by a tall looped letter with descender identical to the f in "of"; read certf.
+- Lines 5 and 7 "Jeſsamine": written with the long‑s + short‑s ligature.
+- Line 6 struck figures: 313 clear; cents read 92 (the first digit has a 9's top loop, but the strike-through makes 4 possible).
+- Line 9 "$1722,48½ cts": separator is a comma-like tick; "cts" has the t‑bar extended over the group. Line 11 uses a double-comma „ separator and "Cts." with a looped capital-form C.
+- Line 11 "1839.": last digit has the same looped-top 9 form as line 8's 1839.
+- Line 14 "By." carries a dot after it; "Jas." has superscript s; "Trotter's" has an apostrophe before the s.
+- All crops I made were written to a temporary `crops/` subfolder inside the engine folder and deleted afterward; the folder is as found (c1–c3, t1, prompt.txt).
+
+FINAL CONTROLS: c1=Sheriff c2=coffin c3=Lawyers | TARGET: [top line cut off: ...unter the Administratrix of the Estate of J[?] Hunter [?]...] / Henry M. Chrisman Acting under Power of Attorney for s^d Ann Hu= / nter and being personally present, also Moses Hunter him being pres= / ent / To amount recieved from H M Chrisman & James Soper Comt. [$ | Cts. | $ | Cts.] / of John Hunter as pr certf. of Clk Jeſsamine Cty Court [1722 | 48½] / To amount of Sale Bill by the administratrix pr cert [313 | 92 struck through] / Clk Jeſsamine County Court [313 | 92] / To hire of negroes for the year 1839. [556 | 25] / To Interest on $1722,48½ cts from the 23d. day of / August 1838 to this time [163 | 63] / To Interest on $556„25 Cts. from the 25th Decr. 1839. / to this time. [8 | 34] / The Administratrix Cr. / By. Jas. Trotter's acct. & Rect. No 1 [4 | 37½ in right-hand columns] / [bottom line cut off: By [?] ... No 2[?] ... 2[?] | 1[?] — unresolvable] | CONFIDENCE: high

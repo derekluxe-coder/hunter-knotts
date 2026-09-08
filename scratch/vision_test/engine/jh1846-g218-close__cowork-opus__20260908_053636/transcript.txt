@@ -1,0 +1,69 @@
+I have read all controls and the full target page. Here are my findings.
+
+## Control readings
+
+- **c1** = `Witness` (second, partial line below shows "the")
+- **c2** = `January`
+- **c3** = `Balance` (second, partial line below shows "By John")
+
+## Target (t1.jpg) — full transcription, line by line
+
+Page 218 of the will book (left leaf; the right leaf, p. 219, is only a partial edge and is not transcribed). Vertical bars mark the ruled money columns.
+
+```
+218
+ 1  Moses Hunters. acct Keeping old negro – 1843    5 |     | 15 | 25
+ 2  Moses Hunters  acct Keeping old negro 1844   6  |     | 17 | 00
+ 3  2 Commissioners fees for Settling               |     |  3 | 00
+ 4  Danl B. Price Clk fee bill                  7   |     |    | 93
+ 5  Henry. M. Chrisman attendance as Witness    8   |     |  2 | 00
+ 6  Henry. M. Chrisman attendance as Witness    9   |     |  1 | 00
+ 7  By 5 pr cent commission on $130.25cts the       | 130 | 25 | 46 | 62
+ 8  amount received and an Extra allowance  –       |     |    | 10 | 00
+ 9       Disbursments deducted  ———             56  | 62  |$56 | 62
+10  Balance in hands of the Admr  –             $73 | 63
+11  By John Portwoods Receipt.—  No 10. $29.44
+12    John Hunters Receipt –   No 11 –  14. 72   44 | 16
+13            Balance in hands admr             $29 | 47
+14  Jessamine County   Set
+15          We certify that the foregoing Settlement is correctly
+16  made from the date and vouchers filed to the best of our
+17  Knowledg &belief – given under our hands this 17th day of
+18  January 1846                    W. S. Scott  ⎫
+19                                  H. C. Huggins ⎬ Comrs
+
+20      Jessamine County   Set march Court 1846
+21   I certify that the foregoing Settlement was this day ^(again) produced
+22  in Court and having lain over one Court for exceptions
+23  and none being taken was approved and ^(confirmed &) ordered to record
+24                  Att Danl B. Price . Clk
+
+25      Sale Bill of the   Estate of  Philip G Smith decd
+26  made by H. C. Huggins adm. do bonis non of said Smith
+27  Sept 24th 1845
+28            Persons              |  Articles
+29  Wm A Sallee                    |  Small Beadstead  &c   |    | 50
+30       Do                        |  1 Wheel Reflector &c  |  1 | 12½
+31  D. G. Sisk                     |  1 Small wheel Reel &c |    | 31
+32  Jas. Smith                     |  Carpeting Box &c      |    | 50
+                                                    [image cut off here]
+```
+
+## Notes on uncertain / non-standard forms
+
+- **Long-s digraph**: "Commiſſioners" (l. 3) and "Jeſſamine" (ll. 14, 20) are written with the long-s pair. Transcribed as `Commissioners` / `Jessamine`.
+- **`Knowledg`** (l. 17) — written K‑n‑o‑w‑l‑e‑d‑g with no terminal `e`; the ampersand of "&belief" follows directly with no space. Not normalized.
+- **`Disbursments`** (l. 9) — no `e` after `burs`. As written.
+- **`Beadstead`** (l. 29) — spelled with `ea`, not `Bedstead`. As written.
+- **`do bonis non`** (l. 26) — the vowel after `d` is an unambiguous closed round `o`, not the `e` of the usual Latin *de bonis non*. Left as written.
+- **`Set`** (ll. 14, 20) — the scilicet abbreviation; middle letter reads as `e` rather than `c`, so `Set` not `Sct`.
+- **`march`** (l. 20) — written with a minuscule three-arch `m`, unlike the clearly capitalized `Court` beside it.
+- **Cents "00"** — the writer's second zero often carries a terminal flourish that can look like a `7` (ll. 3, 6). Comparison against the plain `oo` in ll. 2 and 5 confirms all are `00`.
+- **Voucher number `5`** (l. 1) — written small and high, tight against the column rule, continuing the run 5‑6‑7‑8‑9 down ll. 1, 2, 4, 5, 6.
+- **`Box`** (l. 32) — B[?]ox: the initial letter is a tall loop with the bowl on the right, matching this hand's `b`, not the left-bowled `d` seen in "do bonis". Final `x` has a trailing hook. Reading `Box`, initial letter ~85% certain.
+- **`12½`** (l. 30) — the fraction glyph is a slash with a small companion stroke; reads `½`, could conceivably be a `4`, but arithmetic context is absent.
+- **Interlineations**: `again` inserted above the caret between "day" and "produced" (l. 21); `confirmed &` inserted above between "and" and "ordered" (l. 23).
+
+**Arithmetic cross-check (supports the figure readings):** 130.25 − 56.62 = 73.63 ✓; 29.44 + 14.72 = 44.16 ✓; 73.63 − 44.16 = 29.47 ✓; 46.62 + 10.00 = 56.62 ✓. All four column totals reconcile, which independently confirms the digits in ll. 7–13.
+
+FINAL CONTROLS: c1=Witness c2=January c3=Balance | TARGET: 218 / Moses Hunters. acct Keeping old negro – 1843 | 5 | 15 | 25 / Moses Hunters acct Keeping old negro 1844 | 6 | 17 | 00 / 2 Commissioners fees for Settling | 3 | 00 / Danl B. Price Clk fee bill | 7 | 93 / Henry. M. Chrisman attendance as Witness | 8 | 2 | 00 / Henry. M. Chrisman attendance as Witness | 9 | 1 | 00 / By 5 pr cent commission on $130.25cts the | 130 | 25 | 46 | 62 / amount received and an Extra allowance – | 10 | 00 / Disbursments deducted ——— | 56 | 62 | $56 | 62 / Balance in hands of the Admr – | $73 | 63 / By John Portwoods Receipt.— No 10. $29.44 / John Hunters Receipt – No 11 – 14. 72 | 44 | 16 / Balance in hands admr | $29 | 47 / Jessamine County Set / We certify that the foregoing Settlement is correctly / made from the date and vouchers filed to the best of our / Knowledg &belief – given under our hands this 17th day of / January 1846 W. S. Scott ⎫ / H. C. Huggins ⎬ Comrs / Jessamine County Set march Court 1846 / I certify that the foregoing Settlement was this day ^(again) produced / in Court and having lain over one Court for exceptions / and none being taken was approved and ^(confirmed &) ordered to record / Att Danl B. Price . Clk / Sale Bill of the Estate of Philip G Smith decd / made by H. C. Huggins adm. do bonis non of said Smith / Sept 24th 1845 / Persons | Articles / Wm A Sallee | Small Beadstead &c | 50 / Do | 1 Wheel Reflector &c | 1 | 12½ / D. G. Sisk | 1 Small wheel Reel &c | 31 / Jas. Smith | Carpeting B[?]ox &c | 50 [image cut off] | CONFIDENCE: high

@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Sheriff",
+   "name": "sheriff",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Lawyers",
+   "name": "lawyers",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "coffin",
+   "name": "coffin",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every line word for word, exactly as written: each name, each voucher number and each amount. Mark any letters you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

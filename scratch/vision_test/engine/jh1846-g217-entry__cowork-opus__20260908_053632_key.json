@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "notified",
+   "name": "notified",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Executor",
+   "name": "executor",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "record",
+   "name": "record",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe these lines word for word, exactly as written, including every personal name in full and every figure. Mark any letters you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,70 @@
+I read the prompt, the three controls, and then worked through `t1.jpg` (6336 × 6076) in overlapping horizontal strips generated with PIL, plus targeted high-zoom/binarised crops for every doubtful word. Nothing outside that folder was consulted.
+
+## Control readings
+
+- **c1** — `Sheriff` (S‑h‑e‑r‑i‑ff, with the double‑f ligature; the following word "De…"/"Je…" is cut off at the right edge)
+- **c2** — `Commission` (C‑o‑m‑m‑i‑ſſ‑i‑o‑n, long‑s pair)
+- **c3** — `vouchers`
+
+## Transcription of t1 — left-hand page, numbered 291
+
+Money columns run: **$ | cts | $ | cts** (receipts pair, then disbursements pair).
+
+```
+291                                                    [page no., upper left]
+                                                        $   | cts | $  | cts
+ 1  Amts. Brot over ....................................  2592 | 65½ | 96 | 27½
+ 2  The following vouchers presented by H.M. Chrisman towit
+ 3  D. B Price Clk Jessamine Circt. Ct. fee Bill      15 ..........  1 | 62
+ 4  [a?] Sheriff Jessamine County tax Rect.           16 .......... 18 | 27
+ 5  Thomas F. Marshall Lawyers fee                    17 .......... 10 | 00
+ 6  Jno. Portwood p.d Clk for two Certificat[?]s ................      | 25
+ 7  2 Commissioners fees for setling ............................    3 | 00
+ 8  [STRUCK THROUGH] 5 pr cent Commission on $[?],,[4?]1cts Amt d[?]
+                                                 $2592 | 65½ | 129 | 41
+ 9  5 pr cent Commission on $129,,41cts amt disbursed ...........    6 | 47
+10  [rule]                                     135 | 88 ||  $135 | 88
+11  amount in hand of admrx.        $2456,,77
+12  Jessamine County towit.
+13  We certify that the foregoing is correctly made from the
+14  vouchers exhibitted to us, and said Settlement was made on the
+15  23d. of March 1840, and held up for the parties to files other vouchers
+16  Given under our hands this 17th day of August 1840
+17                    Wm J Scott
+18                    J. B Sparks   } Comrs
+19  Jessamine County Sct. Septr. Court 1840.
+20  I certify that the foregoing Settlement by the County Comrs.
+21  with Ann Hunter Admrx. of Jno Hunter dec.d was this day
+22  examined and approved by the Court, and the same having been
+23  returned to the Court and ordered to lie over one Court for excep=
+24  tions and none taken was ordered to be recorded which is done
+25                    Att. [Dan?] D B Price Clk
+26  The following Settlement was this day made with Thos. Ash=
+27  ford and America Singleton Administrator and Adminis=
+28  tratrix of the Estate of James Singleton dec.d      Dr        Cr
+29                                                  $ | cts. | $ | cts.
+30  To amount of Notes as pr. appraisement & accompts }   [42½]
+31  and cash on hand                                    $110. | 42½
+32  To amount of Sale Bill pr. Certf. Clk. J.C. ......  2725 | 00
+33  [one further line begins here but is cut off by the bottom edge of the
+     image — only the tops of two or three ascenders survive; not legible]
+```
+
+## Notes on uncertain letters and figures
+
+- **Line 1, third column figure ("96")** — the first digit is partly merged with the ruled column line and the second is thinly drawn. Internal arithmetic supports 96: 96.27½ + 1.62 + 18.27 + 10.00 + .25 + 3.00 = 129.41½, which is the subtotal actually written on line 8; and 2592.65½ − 135.88 = 2456.77½, matching line 11. Read as `9[?]6[?]` on stroke evidence alone.
+- **Line 8** — struck through with three ruled pen strokes; only `…cts Amt d` at the end and a `4?1` fragment resolve. The dollar figure inside it will not resolve. Marked `[?]`.
+- **Line 3 / line 25, clerk's first initial** — a large looped capital with an oval bowl and descender. Most consistent with **D**, but **J** cannot be excluded; the same letter form appears in both places.
+- **Line 25, word after "Att."** — three letters: a broad looped capital + `a`/`n` + `n`/`u`, then a period. Best fit `Dan.`, but the capital does not match either the `A` of "Ann Hunter" or the `J` of "Jno." elsewhere on the page. Left flagged rather than forced.
+- **Line 6, `p.d`** — a descender letter with a raised `d`; reads as `p.d` (paid) but `D.C.` cannot be ruled out.
+- **Line 6, `Certificat[?]s`** — the penultimate letter is ambiguous between `t` and `e`; the word as written is not clearly "Certificates".
+- **Line 15, `files`** — the terminal letter matches the final `s` of "parties" earlier in the same line, so `files` is written, not `file`. Left as written.
+- **Line 17, `Wm J Scott`** — "Wm" and "Scott" (with crossed double-t) are clear; the middle initial is a bare tall loop with descender, read `J` but could be `I`/`S`.
+- **Line 18, `J. B Sparks`** — `J.` clear; middle initial reads `B`; surname reads `Sparks` (S + p‑descender + a‑r‑k‑s) with moderate confidence. The bracketed word right of the two names reads `Comrs` (possibly `Commrs`).
+- **Line 32, `J.C.`** — two letters, the first with a long descender loop. Reads `J.C.` (Jessamine County?); `C.C.` possible if the first C carries a descender flourish.
+- **Line 30/31 figures** — a small `42½` sits in the cts column at the level of line 30, and `$110. | 42½` at the level of line 31, both inside one brace joining the two text lines. The `4` of `42½` is written as two parallel strokes and is the least certain digit.
+- **Spellings preserved as written**: `Amts. Brot`, `exhibitted`, `setling`, `towit`, `Circt.`, `Rect.`, `dec.d`, `Admrx.`, `admrx.`, `accompts`, `Certf.`
+- **Line 4** carries a small unexplained mark (`a` or `2`) immediately before "Sheriff"; no equivalent mark on the neighbouring lines.
+- **Right edge of t1** carries a vertical sliver of the facing page (292), every line truncated mid-word — openings only, e.g. "John Bradford a…", "Peter G Smith's P…", "By Jane Hamilt…", "Sheriff Jessamin…", "Jesse Stone's accou…", "Richd. Woods…", "John Lancast…", "George Cleveland…". Not transcribable as text and excluded from the reading above.
+
+FINAL CONTROLS: c1=Sheriff c2=Commission c3=vouchers | TARGET: 291 / [$ | cts | $ | cts] / Amts. Brot over — 2592 | 65½ | 9[?]6[?] | 27½ / The following vouchers presented by H.M. Chrisman towit / D. B Price Clk Jessamine Circt. Ct. fee Bill 15 — 1 | 62 / [a?] Sheriff Jessamine County tax Rect. 16 — 18 | 27 / Thomas F. Marshall Lawyers fee 17 — 10 | 00 / Jno. Portwood p.d Clk for two Certificat[?]s — 25 / 2 Commissioners fees for setling — 3 | 00 / [struck through] 5 pr cent Commission on $[?],,[4?]1cts Amt d[?] — $2592 | 65½ | 129 | 41 / 5 pr cent Commission on $129,,41cts amt disbursed — 6 | 47 / 135 | 88 || $135 | 88 / amount in hand of admrx. $2456,,77 / Jessamine County towit. / We certify that the foregoing is correctly made from the / vouchers exhibitted to us, and said Settlement was made on the / 23d. of March 1840, and held up for the parties to files other vouchers / Given under our hands this 17th day of August 1840 / Wm J Scott / J. B Sparks } Comrs / Jessamine County Sct. Septr. Court 1840. / I certify that the foregoing Settlement by the County Comrs. / with Ann Hunter Admrx. of Jno Hunter dec.d was this day / examined and approved by the Court, and the same having been / returned to the Court and ordered to lie over one Court for excep= / tions and none taken was ordered to be recorded which is done / Att. [Dan?] D B Price Clk / The following Settlement was this day made with Thos. Ash= / ford and America Singleton Administrator and Adminis= / tratrix of the Estate of James Singleton dec.d — Dr — Cr / [$ | cts. | $ | cts.] / To amount of Notes as pr. appraisement & accompts } [42½] / and cash on hand — $110. | 42½ / To amount of Sale Bill pr. Certf. Clk. J.C. — 2725 | 00 / [final line cut off by image edge, illegible] | CONFIDENCE: medium

@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Sheriff",
+   "name": "sheriff",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Lawyers",
+   "name": "lawyers",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "coffin",
+   "name": "coffin",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe these lines word for word, exactly as written, including every personal name in full and any words written between the lines. Mark any letters you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}
