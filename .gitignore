@@ -9,3 +9,6 @@ ocrcheck_result.txt
 
 # live browser profile: session cookies must never enter git (file also locked while Chrome runs)
 tools/browser-profile/
+
+# hook harness: isolated pre-commit venv (rebuild with: python -m venv .claude/venv && .claude/venv/Scripts/python.exe -m pip install pre-commit)
+.claude/venv/

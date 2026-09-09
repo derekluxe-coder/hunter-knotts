@@ -1,0 +1,43 @@
+# Pre-commit configuration for hunter-knotts.
+#
+# Scope is deliberately narrow: this repository is mostly committed DATA
+# (tools/ vendored toolkit, scratch/ capture sets, snap/, deploy/ site build,
+# record/ + dna/ + rules/ research records, tessdata/ OCR models), and the
+# hand-written code is the ~22 root-level .py files plus rules/*.py. Hooks
+# only run on the code; data directories are excluded so a Stop-hook run can
+# never modify or block on a research record. .gitattributes sets `* -text`
+# (no EOL normalization), so no line-ending hooks are used.
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace   # auto-fixes changed code files
+      - id: end-of-file-fixer     # auto-fixes changed code files
+      - id: check-merge-conflict
+      - id: check-ast             # syntax check with the venv's Python 3.10
+        types: [python]
+      - id: check-yaml
+      - id: check-json
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: [--maxkb=10240]
+
+default_language_version:
+  python: python3.10
+
+exclude: |
+  (?x)^(
+      tools/|
+      scratch/|
+      deploy/|
+      snap/|
+      record/|
+      tessdata/|
+      dna/|
+      Claude outputs/|
+      out/|
+      view_out/|
+      shim/|
+      tools/browser-profile/
+  )|\.bak$|\.jsonl$|\.traineddata$|\.ged$|\.nwk$
