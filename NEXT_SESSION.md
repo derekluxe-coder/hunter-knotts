@@ -1169,3 +1169,32 @@ ADDENDUM 06:48-07:10 ET - RT0019 (Moses Hunter's will) written and captured, NOT
   (check P) for whichever session wants Moses Hunter's family in the record.
   RT0018 (the deed): FamilySearch's session in Derek's Chrome had expired (sign-in page, 07:05 ET); the catalog search for the
   Jessamine general index to deeds needs him logged in first. Nothing else was tried.
+
+## 17. THE PROGRESS GATE - 9 SEP 2026 (setup session; no research done)
+
+why-i-will-not.md section 7 said the missing piece was a gate on PROGRESS, not quality. It exists now.
+
+WHAT IT IS: a second Stop hook (.claude/hooks/progress-gate.py, committed) plus a SessionStart hook
+(.claude/hooks/session-baseline.py) that snapshots the record at session start into
+.claude/session-state/<session_id>.json (gitignored, pruned after 7 days). Both registered in
+.claude/settings.json alongside the pre-commit stop gate and the pre-tool guard.
+
+WHAT IT CHECKS, in the machine's own counting (tools/night_report.py): a session that CHANGED files
+under record/ (working tree or committed since its baseline) may not end with ZERO slots resolved
+(no new chart ahn in persons.json = nothing FILLED, negatives.json unchanged = nothing CLOSED,
+identities.json unchanged = nothing BLOCKED) AND no night report. Blocking is exit 2 with a reason
+that says exactly what satisfies the gate: resolve a slot, or file the report with
+  python tools/night_report.py --since <baseline ts> > .claude/session-reports/<session_id>.txt
+(the session-reports dir is created at session start and gitignored).
+
+HOW IT FAILS OPEN: it allows when stop_hook_active is true (loop guard), when the session touched
+nothing under record/, when tools/night_owner.py reports ACTIVE (another session owns the record),
+when the baseline is missing or unreadable, on malformed input, and on ANY internal error. It cannot
+brick a session. Tested both paths sandbox-style (20/20) plus a live pass; the pre-commit stop gate
+was re-run after and still passes.
+
+WHAT IT DOES NOT DO: it does not judge whether the night report shows good work (that is
+night_report.py's NOT ATTEMPTED line and Derek); it does not run during this setup session's own
+commits; uncommitted record dirt that predates a session's baseline does not count as that session's
+change. The three gates now armed: pre-tool guard (deletion/outside-write deny), stop gate
+(pre-commit on changed files), progress gate (no zero-slot record sessions).

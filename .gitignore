@@ -12,3 +12,7 @@ tools/browser-profile/
 
 # hook harness: isolated pre-commit venv (rebuild with: python -m venv .claude/venv && .claude/venv/Scripts/python.exe -m pip install pre-commit)
 .claude/venv/
+
+# progress-gate session state (baselines + night-report artifacts, per-session, disposable)
+.claude/session-state/
+.claude/session-reports/
