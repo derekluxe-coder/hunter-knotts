@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Debits",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Credits",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Kentucky",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "List every personal name that appears in this column, in the order written, one name per output line, exactly as written. If a line begins with words that are not part of a name, transcribe those words too. Put any letter you cannot resolve in square brackets."
+  }
+ },
+ "NOT_FOR_READER": true
+}

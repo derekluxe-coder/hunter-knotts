@@ -1379,5 +1379,32 @@
   "note": "Two records say England (one of them his family's statement at his death), one published sketch says Ireland with the right day and year. An English family could have been living in Ireland in 1829, or the compiler erred; nothing on the record decides it. Not weighed.",
   "resolves_if": "His baptism (England or Ireland, 1829), a naturalization record or passenger list naming his birthplace, his marriage record (c. 1855-60), or a New Albany obituary of October 1910 (the Fairview register's editors note none for him).",
   "opened": "2026-09-06"
+ },
+ {
+  "conflict_id": "C062",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 64,
+  "subject_name": "Thomas Hunter (research context: the Nathan Hunter estate, Jessamine County)",
+  "question": "Was the first settlement of Nathan Hunter's estate made on 13 January 1853 or 13 January 1854? The entry's own heading and the clerk's certificate two pages later do not agree.",
+  "positions": [
+   {
+    "claim": "13 January 1853",
+    "support": "Will Book H 575, the heading of the entry (image 372, reading NH1853-H575-heading): 'January 13 1853'. Four blind readers in two rounds, all controls passed, none uncertain; two of them said explicitly that the final digit is a 3 and is neither a 2 nor a 5, comparing it with the 5 beside it.",
+    "type": "the entry's own date line"
+   },
+   {
+    "claim": "13 January 1854",
+    "support": "Will Book H 576, the clerk's certificate closing the same settlement (image 373, reading NH1854-H576-certificate): 'Jessamine County Court Sct MARCH COURT 1854 ... the foregoing settlement with the adm[r] of Nathan Hunter dec[d] having been returned & laid over ONE COURT for exceptions'. Both round-2 readers give 1854, one at high confidence. A settlement laid over one court and confirmed in March 1854 was returned in January 1854, not January 1853. The debit line of the 1855 settlement on Will Book I 237 refers back to 'balance on settlement January 13th 1854' - but that line is the orchestrator's screen read and has NOT been read blind, so it is named here as a lead and carries no weight until it is.",
+    "type": "the clerk's certificate on the same settlement"
+   }
+  ],
+  "evidence": [
+   "media/372_1853_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_H_p575_Mastin_Hunter_admr_debits.jpg",
+   "media/373_1854_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_H_p576_balance_and_certificate.jpg",
+   "media/374_1855_final_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_I_p237_distributees.jpg"
+  ],
+  "resolves_if": "The debit line at the head of the Will Book I 237 credits - 'To balance on settlement January 13th 18__' - is read blind by two strong readers. It restates the first settlement's date from the clerk's own record and will decide it. That region was not among the seven read this session and is the cheapest next read on this route.",
+  "note": "Nothing on the chart turns on this. It is recorded because the two readings are both from blind readers who were certain, on the same document, and a date carried in prose without the disagreement being visible would be the record smoothing itself."
  }
 ]

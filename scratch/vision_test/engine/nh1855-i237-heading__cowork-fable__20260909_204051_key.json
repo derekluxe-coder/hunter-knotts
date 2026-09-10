@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Debits",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Credits",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Kentucky",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every word of this entry heading exactly as written, line by line, including the date. Put any word you cannot resolve in square brackets."
+  }
+ },
+ "NOT_FOR_READER": true
+}

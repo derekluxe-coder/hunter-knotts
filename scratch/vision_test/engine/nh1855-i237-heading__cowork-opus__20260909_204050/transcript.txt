@@ -1,0 +1,26 @@
+Reading complete. Both control passes and two independent passes over the target crop. Note on resolution: the target crop is natively 4500x520 but the Read tool showed it to me downsampled to 2000x231, so the two letter-level ambiguities below are at the limit of what I was actually shown — I did not resolve them by guessing, and did not consult anything outside the five files.
+
+CONTROLS
+
+- c1: **Kentucky** — capital K, clear `entucky`, macron-style sweep over the `u`. Unambiguous.
+- c2: **Debits** — capital D, `e`, looped `b`, dotted `i`, crossed `t` with a long rightward crossbar flourish, terminal `s`. Unambiguous.
+- c3: **Credits** — capital C, `r`, `e`, `d`, dotted `i`, `t`, terminal `s`. Unambiguous.
+
+The three controls are mutually consistent: a Kentucky settlement account page with Debits/Credits column headings.
+
+TARGET (t1) — transcribed line by line as written
+
+Line 1: `✓ September 27th 1855`
+ — a small marginal tick sits left of the ruled vertical margin line. `th` is superscript with a double tick beneath it. Date figures `27` and `1855` are clean and unambiguous.
+
+Line 2: `A Settlement this day made with Ma[s/r]tin Hunter Adm͛ of`
+ — `Adm` with superscript `r` (Administrator). The third letter of the given name does not resolve: the shoulder reads slightly more like `s` than `r` to me on both passes, so this is either Mastin or Martin. I am not collapsing it to the more familiar of the two.
+
+Line 3: `[N]athan Hunters Dec[d] Estate, agreeably to a notice herewith filed`
+ — the letters after the capital are plainly `a-t-h-a-n`; the name is six letters and does **not** end in `-iel`. The initial capital is shaped like this scribe's `H` in `Hunter`/`Hunters` on the same lines, so N-vs-H does not resolve at this resolution, though only `Nathan` is a plausible reading of the whole. The vowel before the final `n` could be `a` or `e` (Nathan/Nathen). `Hunters` is possessive with no apostrophe. `Dec[d]` (Deceased, superscript `d`) appears written over an erasure with a horizontal stroke through its base letters.
+
+A fourth line is clipped at the bottom edge — only ascender loops are visible, not transcribable.
+
+result: Blind read r09 delivered — controls Kentucky/Debits/Credits all clean; target is a 27 September 1855 settlement with Ma[s/r]tin Hunter, Admr of [N]athan Hunters Decd Estate, with two unresolved letters flagged, not guessed.
+
+FINAL CONTROLS: c1=Kentucky c2=Debits c3=Credits | TARGET: September 27th 1855 / A Settlement this day made with Ma[s/r]tin Hunter Admr of / [N]athan Hunters Decd Estate, agreeably to a notice herewith filed | CONFIDENCE: medium

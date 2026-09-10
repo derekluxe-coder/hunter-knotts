@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Debits",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Credits",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Kentucky",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe each line of this list exactly as written, one line per output line, including every surname, every ditto mark and the figures in the ruled money columns at the right. Put any word you cannot resolve in square brackets."
+  }
+ },
+ "NOT_FOR_READER": true
+}

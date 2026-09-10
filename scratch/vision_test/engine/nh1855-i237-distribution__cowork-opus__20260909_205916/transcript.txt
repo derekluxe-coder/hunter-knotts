@@ -1,0 +1,43 @@
+Controls read cleanly and are mutually consistent (a settlement account page). Target block transcribed below; one given name would not resolve at this resolution and is bracketed rather than guessed.
+
+---
+
+**CONTROLS**
+
+- c1 = **Kentucky** — capital K, then `e-n-t-u-c-k-y`, with the usual overbar above the `u`. Unambiguous.
+- c2 = **Credits** — looped capital C, `r-e-d-i-t-s`; the `i` dot has drifted right and sits over the `t`. Terminal `s` present (not "Credit").
+- c3 = **Debits** — capital D, `e-b-i-t-s`, with a long terminal flourish sweeping up and right off the `s`.
+
+**TARGET — t1.jpg, line by line**
+
+Layout: description at left, voucher number in a narrow column, then two ruled money columns (dollars | cents).
+
+```
+Clk[s]    Do                              14 |   1 | 90
+Distributed to R. C. Fain                 15 |   8 | 50
+W[m] [G]ibney                             16 |   7 | 50
+John Burdine                              17 |  40 | 00
+A[l]tha Hunter                            18 | 113 | 00
+Martin Fain                               19 |  30 | 00
+R. C. Fain                                20 |   3 | 00
+W[m] Hunter                               21 |   3 | 00
+John Burdine                              22 |   3 | 00
+Martin Fain                               23 |   3 | 00
+John Cobb                                 24 |  13 | 25
+W[m] [G]ibney                             25 |   3 | 00
+Amount of Credits carried over            $ 196 | 33 1/2
+Amount [Credits] brought forward          [figures clipped by crop edge]
+```
+
+**Notes on the uncertain strokes**
+
+- **Voucher 18, given name.** Glyph sequence is capital `A`, then a plain ascender, then `h`, then terminal `a`. If the ascender is a looped `l` the word is *Altha*; if it is a `t` the word is *Atha*. The surname is securely **Hunter** — the same `H`+`unter` form recurs at voucher 21, which cross-confirms it. I will not force a more familiar name (Martha/Agatha/Aletha) onto four letters; the capital is clearly `A`, not `M`, and there is no room for the extra letters.
+- **Gibney.** The capital is a large looped form ambiguous between Spencerian `G` and `S`. Written twice (vouchers 16, 25) in identical form; `-ibney` is secure. Bracketed accordingly.
+- **The digit `3`.** Calibrated internally: the voucher column runs 20, 21, 22, 23, 24, 25 monotonically, and the voucher-23 glyph is the same flat-topped form that appears in the amount column. So the repeated `3 | 00` entries are threes, not sixes, and "33 1/2" in the total is likewise.
+- **Voucher 18, amount.** Reads as three digits, `113`, set further left than the two-digit amounts on adjacent lines, consistent with a hundreds value. Flagging an arithmetic tension rather than silently correcting it: vouchers 14-25 as read sum to **$229.15**, which already exceeds the stated carry-over of **$196.33 1/2**. Either the leading `1` is a stray mark (making it 13.00) or the total's first digit is `2` (296.33 1/2, which would reconcile with $67.18 1/2 from vouchers 1-13 above the crop). I read the strokes as written — `113` and `196` — but neither digit is independently secure; the `$` sign and the column rule crowd the total's first digit.
+- **Condition.** Heavy ink offset/bleed-through from a facing page smears across the right half of lines 1-4; it obscures no text in the description or money columns. A grey rectangle occludes the middle of the image across the `Hunter`/`Fain`/`Burdine` lines, but every description ends well to the left of it and the adjacent lines are blank in that band, so I believe nothing is lost there — though I cannot positively confirm that.
+- `Do` on line 1 is the ditto mark; `Clk[s]` is the abbreviation for Clerk's, with a raised terminal.
+
+result: Blind reading of s11 delivered — controls Kentucky/Credits/Debits; target is a 12-entry credit schedule (vouchers 14-25) naming R. C. Fain, Wm Gibney, John Burdine, A[l]tha Hunter, Martin Fain, Wm Hunter, John Cobb, totalling $196.33 1/2 carried over, with the voucher-18 given name and its $113 figure flagged unresolved.
+
+FINAL CONTROLS: c1=Kentucky c2=Credits c3=Debits | TARGET: Clk[s] Do 14 1 90 / Distributed to R. C. Fain 15 8 50 / W[m] [G]ibney 16 7 50 / John Burdine 17 40 00 / A[l]tha Hunter 18 113 00 / Martin Fain 19 30 00 / R. C. Fain 20 3 00 / W[m] Hunter 21 3 00 / John Burdine 22 3 00 / Martin Fain 23 3 00 / John Cobb 24 13 25 / W[m] [G]ibney 25 3 00 / Amount of Credits carried over $196 33 1/2 / Amount [Credits] brought forward [clipped] | CONFIDENCE: medium

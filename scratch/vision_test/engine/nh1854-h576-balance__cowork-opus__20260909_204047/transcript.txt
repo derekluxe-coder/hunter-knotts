@@ -1,0 +1,24 @@
+Controls calibrated cleanly, and both control words recur inside the target block (`Debits`, `Credits`), which pins this scribe's looped `t` (it renders like an `l`) and his terminal `s`. Reading below.
+
+**c1** — `Kentucky` (capital K with detached upper loop; final `y` with long descender). High confidence.
+
+**c2** — `Credits` (C‑r‑e‑d‑i‑t‑s; the `t` is a full tall loop with no visible crossbar, so it superficially reads `Credils`). High confidence.
+
+**c3** — `Debits` (D‑e‑b‑i‑t‑s; here the `t` *does* carry a long crossbar sweeping right over the final `s`). High confidence.
+
+**t1 — line by line, as written**
+
+- *Top edge, far left:* two or three cut-off descenders from the line above the crop — not readable, no letters recoverable.
+- *Line 1 (upper right):* `Total Credits` — then a struck `$` sign at the ruled column line. In the money column: a figure `75,` sitting at the very top edge, cut off by the crop (it is the tail of the entry on the line **above**), and beneath it `274.` — the cents digits run past the right edge of the crop and are not present in the image.
+- *Line 2:* `Taken` [long blank connecting stroke, no word written in it] `Debits $ 615.68, leaves in the hands`
+  - `in` is written with the `n` as an open minim pair (reads `iu`); `the` uses this scribe's `th` ligature that reads as `Che`.
+- *Line 3:* `of the administrators the sum of` — then, in the money column at the right, a struck `$` and `340`, the remaining digit(s)/cents cut off at the right and bottom edges of the crop.
+  - `administrators` is written `administrat[o]rs` with the same loop‑`t` as `Credits`; the terminal flourish matches this hand's final `s` (cf. `hands`, `leaves`, `Debits`), so plural — but singular `administrator` cannot be fully excluded from the flourish alone.
+  - `sum` carries one extra minim (reads `sunu`).
+- *Bottom edge, right of centre:* the top third of the next line, cut by the crop — strokes resembling `A`/`W`/`K` capitals and a `$` figure. Unresolvable; I will not guess it.
+
+**Figures, and an internal check:** `615.68` is firm (6‑1‑5‑.‑6‑8). Subtracting the credits from the debits must yield the balance line, and `615.68 − 274.__ = 340.__` for any cents value under .68+, which is consistent with the `274.` and `340` I read in the column. That is arithmetic corroboration of the three figures' leading digits, not of the cents — the cents on both `274.` and `340` are physically outside the crop and I am not supplying them.
+
+result: Blind reading r05 complete — controls Kentucky/Credits/Debits; target is the balance sentence "Total Credits $274.__ / Taken Debits $615.68, leaves in the hands of the administrators the sum of $340.__", with cents on the 274 and 340 figures cut off by the crop.
+
+FINAL CONTROLS: c1=Kentucky c2=Credits c3=Debits | TARGET: Total Credits $ 274.[cut] / Taken Debits $ 615.68, leaves in the hands of the administrators the sum of $ 340[cut] | CONFIDENCE: high

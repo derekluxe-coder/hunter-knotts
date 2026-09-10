@@ -1,0 +1,37 @@
+Controls read, then the target block. Here is my reading.
+
+**CONTROL WORDS**
+
+- c1: `Kentucky` — capital K, then `e-n-t-u-c-k-y`; the long crossbar over the t is the sweeping stroke across the middle. Clear.
+- c2: `Debits` — capital D, then `e-b-i-t-s`, with the t-crossbar sweeping right and the terminal s open. Clear.
+- c3: `Credits` — capital C, then `r-e-d-i-t-s`; dotted i, long t-crossbar, terminal s. Clear.
+
+**TARGET (t1.jpg), line by line**
+
+```
+State of Kentucky
+Jessamine County Court Sct November Court 1855~
+      I Certify that the foregoing Settlement with Nathan Hunter Admr
+having been returned noted & laid over one Court for Exceptions & none being
+taken was at this Term approved and Confirmed by the Court and ordered
+to record and is with this Certificate duly recorded in my Office
+                                        M. T. Lowry C.J.C.C.
+```
+
+**Letter-level notes on the contested strokes**
+
+- The hand writes the *th* ligature so the h reads like a c: "that" appears as `chat`, "with" as `wirh`, "this" as `chis`. The same ligature appears inside the personal name, giving `Na-th-an`.
+- The name's capital: the letters after it are unambiguous — a, th, a, n. The capital itself matches the N of "November" on line 2 (small entry loop, then the descending stroke) rather than the looped-crossbar H of the immediately following "Hunter". Read as **N**athan on that internal comparison, not on name familiarity.
+- Middle initial of the signature: this writer's capital T is J-shaped — compare "Term" on line 5, which is formed identically. So the initial is **T**, not J. Surname L-o-w-r-y.
+- The trailing clerk abbreviation is four letters with commas, `C, J, C, C` (Clerk, Jessamine County Court).
+- The writer's w is formed like a pr digraph, hence "was" and "with" in lines 5-6.
+- "Sct" (scilicet) on line 2 — three letters, S-c-t; could be read Set but the legal formula and the t-crossbar favor Sct.
+- Year: four digits, 1-8-5-5, both terminal digits the flat-topped 5 of this hand, followed by a tilde dash. No digit is in doubt.
+- County name uses a long-s for the first s, printing as `Jeſsamine` = Jessamine.
+- Ampersands are the plus-shaped form; rendered as & above.
+
+Nothing in the block was unresolvable — no square brackets needed.
+
+result: Blind reading s13 complete — controls Kentucky/Debits/Credits; target is an 1855 Jessamine County, Kentucky clerk's certificate confirming the settlement with Nathan Hunter, Admr, signed M. T. Lowry, C.J.C.C.
+
+FINAL CONTROLS: c1=Kentucky c2=Debits c3=Credits | TARGET: State of Kentucky / Jessamine County Court Sct November Court 1855~ / I Certify that the foregoing Settlement with Nathan Hunter Admr having been returned noted & laid over one Court for Exceptions & none being taken was at this Term approved and Confirmed by the Court and ordered to record and is with this Certificate duly recorded in my Office — M. T. Lowry C.J.C.C. | CONFIDENCE: high

@@ -400,10 +400,15 @@ def cmd_answer(a):
     out = open(tpath, encoding="utf-8").read()
     if tpath != os.path.join(run_dir, "transcript.txt"):
         open(os.path.join(run_dir, "transcript.txt"), "w", encoding="utf-8").write(out)
-    os.remove(pend_path)
+    # 9 Sep 2026: the pending marker used to be removed BEFORE the ledger append. Any
+    # exception inside _finish_run (a stdout encoding error when the output is piped is
+    # enough) then left the run with no pending.json and no runs.json entry - the reading
+    # was silently destroyed and `answer` refused to retry it. Twelve RT0020 reads were
+    # lost that way. The marker now goes only after the run is safely on the ledger.
     _finish_run(pend["run_id"], pend["target_id"], pend["reader"], pend["ts"],
                 pend.get("new_evidence"), key["entries"], out,
                 target_spec=pend.get("target_spec"), control_specs=pend.get("control_specs"))
+    os.remove(pend_path)
 
 
 def _spec(d):
