@@ -13033,5 +13033,1211 @@
   },
   "answer": "Kilg[ore] Joseph / Step-son / W / M / June / 1878 / 21 / S",
   "confidence": "medium"
+ },
+ {
+  "run_id": "h1907-dob__cowork-fable__20260910_160658",
+  "target_id": "h1907-dob",
+  "reader": "cowork-fable",
+  "ts": "20260910_160658",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1005,
+    1050,
+    95
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1055,
+     1315,
+     560,
+     95
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Married",
+   "c3": "Male"
+  },
+  "answer": "Mar 14 1852",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "h1907-dob__cowork-opus__20260910_160657",
+  "target_id": "h1907-dob",
+  "reader": "cowork-opus",
+  "ts": "20260910_160657",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1005,
+    1050,
+    95
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1055,
+     1315,
+     560,
+     95
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Married",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Mar 14 185[1]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "h1907-f-bp__cowork-fable__20260910_160702",
+  "target_id": "h1907-f-bp",
+  "reader": "cowork-fable",
+  "ts": "20260910_160702",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1790,
+    950,
+    95
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1055,
+     1315,
+     560,
+     95
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Male",
+   "c2": "Married",
+   "c3": "White"
+  },
+  "answer": "Ireland",
+  "confidence": "high"
+ },
+ {
+  "run_id": "h1907-f-bp__cowork-opus__20260910_160701",
+  "target_id": "h1907-f-bp",
+  "reader": "cowork-opus",
+  "ts": "20260910_160701",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1790,
+    950,
+    95
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1055,
+     1315,
+     560,
+     95
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Male",
+   "c3": "Married"
+  },
+  "answer": "Ireland",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "h1907-f-name__cowork-fable__20260910_160659",
+  "target_id": "h1907-f-name",
+  "reader": "cowork-fable",
+  "ts": "20260910_160659",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1670,
+    950,
+    85
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Laborer",
+   "c3": "Male"
+  },
+  "answer": "James Moore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "h1907-m-bp__cowork-fable__20260910_160708",
+  "target_id": "h1907-m-bp",
+  "reader": "cowork-fable",
+  "ts": "20260910_160708",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    2030,
+    950,
+    110
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Laborer",
+   "c2": "Male",
+   "c3": "White"
+  },
+  "answer": "New York",
+  "confidence": "high"
+ },
+ {
+  "run_id": "h1907-m-maid__cowork-fable__20260910_160705",
+  "target_id": "h1907-m-maid",
+  "reader": "cowork-fable",
+  "ts": "20260910_160705",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    875,
+    1920,
+    1100,
+    100
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1055,
+     1315,
+     560,
+     95
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Married",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Harriett Barrass[i]al[y]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "h1907-name__cowork-fable__20260910_160656",
+  "target_id": "h1907-name",
+  "reader": "cowork-fable",
+  "ts": "20260910_160656",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    1350,
+    650,
+    950,
+    100
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Male",
+   "c2": "White",
+   "c3": "Laborer"
+  },
+  "answer": "Henry A. Moore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "h1907-name__cowork-opus__20260910_160655",
+  "target_id": "h1907-name",
+  "reader": "cowork-opus",
+  "ts": "20260910_160655",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    1350,
+    650,
+    950,
+    100
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Laborer",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Henry [C]. Moore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m351-c3-name__cowork-fable__20260910_160028",
+  "target_id": "m351-c3-name",
+  "reader": "cowork-fable",
+  "ts": "20260910_160028",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    420,
+    1975,
+    490,
+    73
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1872,
+     142,
+     63
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1926,
+     194,
+     64
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     2600,
+     1865,
+     450,
+     75
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': True, 'c3': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Wife",
+   "c2": "Head",
+   "c3": "Tennessee"
+  },
+  "answer": "[surname by ditto rule] Pearl W",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m351-c3-name__cowork-opus__20260910_160027",
+  "target_id": "m351-c3-name",
+  "reader": "cowork-opus",
+  "ts": "20260910_160027",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    420,
+    1975,
+    490,
+    73
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1872,
+     142,
+     63
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1926,
+     194,
+     64
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     2600,
+     1865,
+     450,
+     75
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c3': False, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "unresolvable",
+   "c3": "unresolvable"
+  },
+  "answer": "[ditto rule for surname, not written out] + given name \"P\" + 4-6 unresolved letters (no ascenders/descenders) + middle initial M (W/N not excluded)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "m351-c3-rel__cowork-fable__20260910_160043",
+  "target_id": "m351-c3-rel",
+  "reader": "cowork-fable",
+  "ts": "20260910_160043",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    900,
+    1978,
+    260,
+    68
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1872,
+     142,
+     63
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1926,
+     194,
+     64
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     2600,
+     1865,
+     450,
+     75
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Head",
+   "c2": "Wife",
+   "c3": "Farmer"
+  },
+  "answer": "Daughter",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m351-c3-rel__cowork-opus__20260910_160043",
+  "target_id": "m351-c3-rel",
+  "reader": "cowork-opus",
+  "ts": "20260910_160043",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    900,
+    1978,
+    260,
+    68
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1872,
+     142,
+     63
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     898,
+     1926,
+     194,
+     64
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "snap/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     2600,
+     1865,
+     450,
+     75
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False, 'c3': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "f???t",
+   "c3": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "h1907-m-maid__cowork-opus__20260910_160704",
+  "target_id": "h1907-m-maid",
+  "reader": "cowork-opus",
+  "ts": "20260910_160704",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    875,
+    1920,
+    1100,
+    100
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1055,
+     1315,
+     560,
+     95
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Married",
+   "c3": "Male"
+  },
+  "answer": "Harriett Burra[?][?][?]l[y]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "h1907-m-bp__cowork-opus__20260910_160707",
+  "target_id": "h1907-m-bp",
+  "reader": "cowork-opus",
+  "ts": "20260910_160707",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    2030,
+    950,
+    110
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Male",
+   "c3": "Laborer"
+  },
+  "answer": "New York",
+  "confidence": "high"
+ },
+ {
+  "run_id": "h1907-f-name__cowork-fable__20260910_164937",
+  "target_id": "h1907-f-name",
+  "reader": "cowork-fable",
+  "ts": "20260910_164937",
+  "new_evidence": "cowork-opus reported that the diagnostic top of the initial capital lay OUTSIDE the crop and bracketed the given name for that reason; the crop is re-cut 50 px higher and 90 px wider so the capital ascender and the line end are both inside it. Same document, same controls, a crop that no longer clips the letter the reading turns on.",
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    860,
+    1620,
+    1040,
+    145
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Laborer",
+   "c2": "Male",
+   "c3": "White"
+  },
+  "answer": "James Moore",
+  "confidence": "high"
+ },
+ {
+  "run_id": "h1907-f-name__cowork-opus__20260910_160658",
+  "target_id": "h1907-f-name",
+  "reader": "cowork-opus",
+  "ts": "20260910_160658",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1670,
+    950,
+    85
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Male",
+   "c3": "Laborer"
+  },
+  "answer": "[?]a[n]ces Moore",
+  "confidence": "low"
+ },
+ {
+  "run_id": "h1907-f-name__cowork-opus__20260910_164936",
+  "target_id": "h1907-f-name",
+  "reader": "cowork-opus",
+  "ts": "20260910_164936",
+  "new_evidence": "cowork-opus reported that the diagnostic top of the initial capital lay OUTSIDE the crop and bracketed the given name for that reason; the crop is re-cut 50 px higher and 90 px wider so the capital ascender and the line end are both inside it. Same document, same controls, a crop that no longer clips the letter the reading turns on.",
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    860,
+    1620,
+    1040,
+    145
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     575,
+     885,
+     360,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     1225,
+     885,
+     405,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+    "base": null,
+    "region": [
+     955,
+     2140,
+     510,
+     100
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Laborer",
+   "c2": "Male",
+   "c3": "White"
+  },
+  "answer": "James Moore",
+  "confidence": "high"
  }
 ]

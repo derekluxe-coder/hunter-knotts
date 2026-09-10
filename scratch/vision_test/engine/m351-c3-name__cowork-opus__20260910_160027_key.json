@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Head",
+   "name": "head",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Wife",
+   "name": "wife",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "farmer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is one cell of the NAME column. Transcribe everything written in it, and say whether the surname is written out or carried by a ditto rule."
+  }
+ },
+ "NOT_FOR_READER": true
+}

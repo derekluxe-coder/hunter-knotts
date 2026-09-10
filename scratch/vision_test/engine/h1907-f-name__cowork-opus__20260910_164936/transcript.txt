@@ -1,0 +1,112 @@
+BLIND PALAEOGRAPHIC READ — h1907-f-name__cowork-opus__20260910_164936
+
+DISCLOSURE (asked for up front)
+My start-up context does name material adjacent to this record and I want that on the table
+before any reading is offered. The environment block I was given includes the repository name
+"hunter-knotts" and recent commit messages describing genealogical work: "Nathan Hunter",
+"Jessamine Will Book H 575-576", "Elmer La Fayette Kilgore, d. 26 May 1937 Alexandria", and
+record ids RT0020/RT0021/N046. The folder name itself, "h1907-f-name", implies a 1907 record and
+a father's-name field. None of that context names any of the words I read below (no "James", no
+"Moore", no "Laborer", "Male" or "White"), and the surname that IS in my context — Hunter — is
+not what these strokes say; I did not let it near the reading. Nothing outside this folder was
+opened. pending.json is present in this folder and I did not read it. No web access was used.
+
+METHOD
+I read c1/c2/c3 and t1 as supplied, then made magnified, contrast-stretched sub-crops of t1
+ONLY (nothing else) with PIL, written to a subfolder "_zoom" inside this same folder, plus an
+ink-density profile of t1 to count vertical strokes objectively rather than by eye. Reference
+rows measured on t1: printed rule above at rows 3-15, printed baseline rule at rows 243-257;
+x-height tops of the small letters fall at rows 191-205; the tallest ascender in the line reaches
+row 31. All x-coordinates below are in t1's own 2080x290 pixel space.
+
+CONTROLS
+
+c1 — "Laborer"
+  Capital L: the big Spencerian double-curve loop, open at the base, no crossbar.
+  a - b (tall looped ascender, loop clearly open) - o - r - e - r, the final r closing with a
+  long upward finishing flourish that curls right and up and is what makes the word look
+  top-heavy at first glance. Seven letters, all resolved. Occupation-field vocabulary.
+  Faint mirror show-through from the reverse of the sheet is visible behind the word; it is
+  ghosting, not ink on this side.
+  c1 = Laborer
+
+c2 — "Male"
+  Capital M with a leading approach stroke rising from the left, then the tall first leg whose
+  foot drops just below the baseline, then the second peak, then out.
+  a - l (tall narrow loop) - e (final, open loop).
+  Four letters, all resolved. Sex-field vocabulary.
+  c2 = Male
+
+c3 — "White"
+  Capital W: three connected upstrokes, the last one carried up into a small terminal hook.
+  h (tall loop) - i (its dot is the isolated mark high and right of the h) - t - e. The long
+  horizontal sweep across the top right of the crop is the t-bar, not a separate stroke.
+  Five letters, all resolved. Colour/race-field vocabulary.
+  c3 = White
+
+TARGET — t1, word by word, letter by letter
+
+Word 1 — "James"
+
+  J   x 250-460. A tall, narrow, retraced loop: the pen goes up steeply to an apex at row 31
+      (nearly touching the printed rule above), returns down almost along its own path, crosses
+      the baseline rule and continues BELOW it, finishing as a fine tail that runs down and to
+      the left. That below-baseline tail is the whole of the identification: it is the standard
+      Spencerian capital J. There is no crossbar (rules out T/F) and no bottom oval (rules out
+      L, and the L in control c1 looks nothing like it). Honest caveat: none of the three
+      controls contains a J, so this letter is identified from the letterform system rather
+      than from this clerk's own calibrated hand. Capital I in the same system does not carry
+      the descender, which is why I read J and not I.
+  a   x 370-470. Pointed oval bowl, closed at the top left, with its own downstroke landing on
+      the baseline at x 430-455. Unambiguous a; not o (o would not have the separate downstroke)
+      and not u.
+  m   x 500-720. THREE arches, not two: separate downstrokes measured at x 516-570, x 603-647
+      and x 685-716, evenly spaced roughly 80px apart and of matching height (tops rows 191-200).
+      Three downstrokes is m; n would give two. The arches read as detached in the image only
+      because the hairlines joining them at the baseline are too faint to survive thresholding.
+  e   x 718-822. A rising loop rather than a minim — the ink here is broader and lighter than
+      the m's strokes (peak density 22-26 versus 36-41), which is what a fast-written e leaves.
+  s   x 868-910. Final letter. A narrow, dense, slightly pointed upright reaching row 175 —
+      about 16px above the x-height of the neighbouring letters but nowhere near ascender height
+      — with a small foot on the baseline. A terminal Spencerian s.
+
+  Five letters. The word is James. I want to be explicit that I did not start from the name and
+  work backwards: the three-arch count came out of the ink profile before I named the word, and
+  the only ordinary name that fits J + a + three arches + a rising loop + terminal s is James.
+
+Word 2 — "Moore"
+
+  M   x 970-1210. A long low approach hairline from x 970, then the first tall leg peaking at
+      row 75 whose foot passes below the baseline as a short tail, then the second peak at
+      row 86, then a third, shorter descending stroke (top row 88, stopping at row 159) that
+      carries the pen into the following letter. This is the same capital M as control c2's
+      "Male" — same leading approach stroke, same below-baseline foot on the first leg — which
+      is exactly the calibration the controls exist to provide.
+  o   x 1211-1310. Closed round bowl.
+  o   x 1317-1432. Second closed round bowl, same form.
+  r   x 1450-1530. Rises to row 164, above the x-height of the o's, with the pointed shoulder
+      of a Spencerian r.
+  e   x 1530-1604, running on from the r in one stroke. Final open loop.
+
+  Five letters. The word is Moore.
+
+  Nothing follows it but a short exit stroke at x 1622-1625 and then, at x 1922-2079, the printed
+  column ruling (a doubled vertical rule) with a printed dot to its right. No middle initial
+  between the two words: the only ink in the gap, x 970-987, is the M's own approach stroke.
+
+STROKES THAT WILL NOT RESOLVE
+  None inside the entry. Every letter above is carried by ink I can trace, so I am bracketing
+  nothing. The single letter I would flag as identified-by-system rather than by this clerk's
+  own calibrated hand is the capital J, for the reason given above.
+
+CLIPPING BY THE EDGE OF THE CROP
+  Yes, but not of this entry. The TOP edge of t1 is cut through the printed rule above the
+  entry line, and the descenders of the line of writing above are sliced off along rows 0-2 —
+  those fragments belong to the preceding line, not to this one. The entry itself is complete:
+  the left of the line is blank ruled paper before the J begins at x 250, and to the right the
+  writing ends at x 1604 well clear of the printed column rule. Nothing of "James Moore" touches
+  any edge. Faint mirror show-through from the reverse of the sheet is present across the whole
+  crop, heaviest around x 500-1000 and x 1750-1900; it is ghosting and I have not read any of it
+  as ink.
+
+FINAL CONTROLS: c1=Laborer c2=Male c3=White | TARGET: James Moore | CONFIDENCE: high

@@ -1,0 +1,128 @@
+BLIND PALAEOGRAPHIC READ
+1907 Indiana State Board of Health certificate of death — magnified crops
+c1.jpg, c2.jpg, c3.jpg (controls) and t1.jpg (target)
+
+------------------------------------------------------------------
+DISCLOSURE
+------------------------------------------------------------------
+My start-up context for this session (the repository's recent git log) names
+Elmer La Fayette Kilgore, Alexandria, Nathan Hunter, Jessamine County, and
+several internal record-task identifiers. None of those names appears in
+anything I read here, and none of them influenced this reading.
+
+The one piece of information from outside the four supplied images that I did
+see is the name of the containing folder, "h1907-f-bp", whose "bp" I take to
+mean the target line is a birthplace field. I state that because I saw it; I
+have not used it to choose between candidate readings, and the reading below
+is built from stroke evidence only.
+
+pending.json is present in this folder. I did not open it, nor any *_key.json,
+nor any file outside this folder, and I used no web sources.
+
+Method: the Read tool on the four JPEGs, plus magnification of those same
+JPEGs in place (Lanczos upscaling to 6x-11x, contrast stretch, binarisation,
+and ink-column profiling to locate the baseline, the x-height band and the
+stroke boundaries objectively rather than by eye). The temporary enlargements
+were deleted afterwards; the folder is as I found it apart from this file.
+
+------------------------------------------------------------------
+CONTROLS
+------------------------------------------------------------------
+c1 = White
+   A large, thin oval lead-in loop at the left, running into a bold "Wh"
+   ligature; then a dotted "i" (the dot is clearly present, above and right of
+   the letter); then "t", crossed by a long bar that sweeps far to the right
+   and finishes with a blunt terminal; then a final "e". Nothing in this word
+   fails to resolve. Reading: White.
+
+c2 = Male
+   The same lead-in mannerism: a large thin oval sweeping in from the left into
+   a bold capital M of two humps. Then "a" as a bold closed bowl; "l" as a tall
+   narrow loop; and a final "e" written large, with its eyelet open and its
+   peak well above x-height. The small mark at the upper right is show-through
+   from the reverse, not ink of this word. Reading: Male.
+
+c3 = Married
+   Capital M with the same oval lead-in; "a"; then two shoulder-r's — each an
+   upstroke to a small flat hooked top with no eyelet, then a bold downstroke
+   to the baseline; then "i"; then "e" with its eyelet; then a final "d" formed
+   as a small bowl plus a tall, nearly straight, right-leaning ascender.
+   Reading: Married.
+
+Calibration carried forward from the controls. This hand writes:
+   r  — flat hooked top, no eyelet, bold downstroke, rising above x-height
+   e  — visible eyelet, peak above x-height (this scribe's e is large)
+   l  — tall narrow loop
+   a  — bold closed bowl
+   d  — small bowl plus a tall straight right-leaning ascender
+   and it begins capitals with a large oval lead-in flourish.
+
+------------------------------------------------------------------
+TARGET t1 — measurements taken before reading
+------------------------------------------------------------------
+Crop is 1900 x 190. The printed rule occupies rows 152-177; the writing sits on
+a baseline at y ~ 155.
+
+Ink runs above the rule (light strokes included):
+   x 95-133    faint, high (lead-in flourish)
+   x 156-292   bold oval loop
+   x 300-408   tall narrow retraced loop, top at y = 3
+   x 424-445   faint connector at mid x-height
+   x 461-925   one continuous run of four letters
+   x 930-1099  final letter
+Nothing further on the line: the marks near x 1450-1740 and the low smudge at
+x 1760-1899 are faint show-through / the printed rule, not this word.
+
+No descenders anywhere. What at first looked like ink below the rule is the
+ragged lower edge of the printed rule itself (rows 176-179, running the full
+width of the crop). That rules out g, j, y and a looped z in this word.
+
+Reference heights: x-height tops fall at y ~ 110-115; full ascender tops at
+y = 24 (x ~ 715) and y = 53 (x ~ 1085); intermediate tops at y = 74 (x ~ 470)
+and y = 66 (x ~ 600); the capital's tall stroke reaches y = 3.
+
+------------------------------------------------------------------
+TARGET t1 — letter by letter
+------------------------------------------------------------------
+Initial capital, x 95-408. Three components: a faint diagonal lead-in above
+   left; a large bold oval loop whose foot crosses the baseline at x 265-290,
+   with a bold downstroke cutting across it from upper left and ending blunt in
+   mid-air at about (292, 92); and then a tall narrow retraced loop that rises
+   from the baseline to the very top of the crop and returns to the baseline at
+   x ~ 340, leaving to the right by the faint connector at x 424-445. No
+   descender. A large left-hand loop plus a tall looped stem standing on the
+   baseline is the ordinary period form of a capital I, and that is how I read
+   it — but I flag it honestly: none of the three controls contains this
+   capital, so unlike the six letters that follow it is not confirmed against
+   this scribe's own hand. It is read from structure, not matched.
+
+r  x 461-505. Upstroke to a small flat hooked top, no eyelet, then a bold
+   downstroke to the baseline and a foot turning right. Top at y 74, i.e. well
+   above x-height. This is the same form as both r's in c3 "Married".
+
+e  x 510-600. Peak at y 66 with a small white eyelet plainly visible inside the
+   upper stroke. The large, high e of c2 "Male" and c3 "Married".
+
+l  x 610-725. Tall narrow loop, top y 24, descending to the baseline at x ~ 730.
+   Matches the l of c2 "Male".
+
+a  x 730-782. Bold closed bowl at x-height.
+
+n  x 782-925. Two rounded humps, tops y 122 and y 112, with the pen returning
+   to the baseline between them at x 840-870. Two humps, not one and not three.
+
+d  x 930-1099. Small bowl (x 930-1010) followed by a tall straight right-leaning
+   ascender rising to y 53. The same construction as the d of c3 "Married".
+
+Body of the word: r-e-l-a-n-d. Each of those six letters is confirmed against
+the same scribe's forms in the controls. With the capital, the entry reads
+Ireland.
+
+What I did not resolve: the exact stroke order inside the initial capital, and
+therefore the capital's identity by shape alone. I read it as I; a reader who
+wanted to be maximally cautious could write [I]reland.
+
+Confidence is medium rather than high for exactly that reason — six of seven
+letters are matched to control forms, the seventh is inferred.
+
+FINAL CONTROLS: c1=White c2=Male c3=Married | TARGET: Ireland | CONFIDENCE: medium

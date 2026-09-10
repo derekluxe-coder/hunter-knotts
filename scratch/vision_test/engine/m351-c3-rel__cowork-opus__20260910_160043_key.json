@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Head",
+   "name": "head",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Wife",
+   "name": "wife",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "farmer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This is one cell of the RELATION column of the schedule - the column stating how each person in a family stands to the person entered first in it. Transcribe exactly what is written in this cell. If the cell is blank, say blank. If strokes are present but will not resolve, say so and give the alternatives you can and cannot exclude."
+  }
+ },
+ "NOT_FOR_READER": true
+}

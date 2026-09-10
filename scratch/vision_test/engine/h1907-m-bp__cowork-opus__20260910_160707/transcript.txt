@@ -1,0 +1,93 @@
+BLIND PALAEOGRAPHIC READ — 1907 Indiana State Board of Health certificate of death
+
+DISCLOSURE (required of me): my start-up context named the folder I am reading,
+"h1907-m-bp__cowork-opus__20260910_160707". Its tokens encode the year (h1907), a sex
+(m), and a field abbreviation (bp = birthplace). "m" agrees with control c2 below, and
+"bp" told me the target line is a birthplace field before I looked at it. I flag it
+because it could bias a birthplace reading. It names no place, no state and no surname.
+I read only prompt.txt, c1.jpg, c2.jpg, c3.jpg and t1.jpg in this folder. pending.json is
+present in the folder; I did not open it, nor any key file, nor any outside reference.
+
+METHOD: the four supplied images only. I magnified regions of them (5x-8x, contrast
+clipped at grey 150-155 to suppress the reverse-side show-through), and measured ink
+runs per scanline to count strokes rather than trusting a first impression. Coordinates
+below are pixel positions in the supplied crops. The ruled line in t1 sits at rows
+~178-195; x-height tops are rows ~96-125; the top edge of the t1 crop is row 0.
+
+------------------------------------------------------------------------------
+CONTROL c1  =  White
+W/h: a tall two-stroke initial cluster, both ascenders running off the top edge of the
+crop. i: a short minim with a separate dot above it. t: a tall stroke crossed by a long
+horizontal bar that sweeps right and ends in a blunt blob. e: a small loop with an open
+eyelet. W-h-i-t-e. The dot and the crossbar are both present and distinct, which fixes
+"i" and "t" rather than two plain minims.
+
+CONTROL c2  =  Male
+M: a capital built as a tall loop (rise, curl left at the apex, descend) followed by TWO
+arches; three feet on the baseline at x≈216, 281, 341. a: bowl plus stem (feet x≈382,
+422). l: tall looped ascender, apex at the top edge. e: small loop with an eyelet.
+M-a-l-e.
+
+CONTROL c3  =  Laborer
+L: large top loop with a base flourish crossing back at the foot. Then a; b (looped
+ascender); o; r (flat-topped shoulder); e (visible eyelet); r closing with a long
+terminal flourish that rises to the right. L-a-b-o-r-e-r.
+
+CALIBRATION TAKEN FROM THE CONTROLS (this is what decided the target):
+ 1. The hand is strongly right-slanted: every downstroke lands to the LEFT of its own
+    apex, so feet and apices must be paired by slant, not by left-to-right order.
+ 2. Letters are joined by long, nearly flat strokes riding just above the ruled line;
+    a flat run at the baseline is a join, not the vertex of a letter.
+ 3. This writer builds capitals as [tall loop] + N arches. c2 proves loop + 2 arches = M.
+ 4. e is small and often a narrow pointed loop; r is flat-topped; ascenders are looped.
+
+------------------------------------------------------------------------------
+TARGET t1 — two words on the ruled line, letter by letter.
+
+WORD 1
+ N  The pen starts on the baseline at x≈112 with a small spur, rises steeply and leaves
+    the top edge of the crop (ink touches row 0 at x=227-238): the apex of this capital
+    is CUT OFF by the frame and does not resolve. It curls left at the top (the short
+    blunt stub at x≈163-194, rows 5-35), descends and lands at x≈190. Then exactly ONE
+    arch: apex x≈255 (row 125), foot x≈230. Loop + one arch, set against the control's
+    loop + two arches for M, gives N and excludes M.
+ e  One narrow pointed arch, apex x≈355 (row 112), foot x≈325, with a narrow triangular
+    eye. No dot anywhere above it (excludes i); a single apex (excludes u).
+ w  Two bowls, apices x≈445 and x≈500, closing with a long flat finishing stroke at
+    x-height that runs from x≈505 to a blunt tip at x≈555, where the pen lifts.
+ = New
+
+WORD 2
+ [ ] An unattached short stroke rises from the baseline at x≈595 to x-height at x≈620 and
+    stops, not touching what follows. I take it as the capital's approach stroke or a
+    false start; I do not read it as a letter, and it will not resolve on its own.
+ Y  A tall stroke descends from above the crop's top edge (ink at row 0, x=736-748 — this
+    apex is likewise CUT OFF and does not resolve), carrying the same left-curling stub
+    at its top (x≈681-695). It runs down to a narrow V at x≈665-695 and continues through
+    the ruled line as a tail that leaves the BOTTOM edge of the image at x≈632-659, also
+    cut off. A second, shorter arm descends into the same V from x-height at x≈740.
+    Looped top + below-line tail sweeping left + short right arm = Y.
+ o  A closed oval, x≈760-830.
+ r  Flat-topped shoulder, x≈890-925, matching both r's of the c3 control.
+ k  Ascender rising to x≈1090 (row 11, not clipped), returning down to a small wedge at
+    mid-height, with the leg landing at x≈1050. Nothing follows it.
+ = York
+
+NOTHING ELSE IS WRITTEN ON THE LINE. From x≈1100 to x≈1770 the rule is blank apart from
+faint mottled show-through from the reverse of the sheet (no stroke structure, grey, and
+it mirrors nothing legible). At the extreme right edge, x≈1779-1830, a bold narrow ink
+loop enters from the neighbouring column and is severed by the frame:
+[illegible fragment at right edge — not part of this entry].
+
+STROKES THAT WILL NOT RESOLVE: the apex of both capitals (clipped at the top edge of the
+crop); the end of the Y's tail (clipped at the bottom edge); the unattached approach
+stroke at x≈595-620; the fragment at the right edge. None of them alters the letters read
+above, all of which lie wholly inside the frame.
+
+CONFIDENCE NOTE: "ork" and "ew" are unambiguous. The two capitals are each identified from
+their lower two-thirds because their tops are cropped — N by arch count against the c2
+control, Y by its below-line tail and short right arm. I record that the folder name told
+me in advance that this is a birthplace field; the reading rests on the arch count and the
+control calibration, not on the expectation of a familiar place name.
+
+FINAL CONTROLS: c1=White c2=Male c3=Laborer | TARGET: New York | CONFIDENCE: high

@@ -1,0 +1,311 @@
+BLIND PALAEOGRAPHIC READ
+folder: C:\Users\derek\hunter-knotts\scratch\vision_test\engine\m351-c3-name__cowork-opus__20260910_160027
+images read: c1.jpg, c2.jpg, c3.jpg, t1.jpg (only these; see "scope" at the end)
+
+=====================================================================
+0. A MEASURED CONSTRAINT THAT GOVERNS EVERYTHING BELOW
+=====================================================================
+Before reading I measured the real information content of the four files,
+because "the file is 1960 px wide" is not "the writing is 1960 px wide".
+
+Method: downsample by factor f, upsample back, take RMS residual against the
+original. If the residual stays near zero up to some f, the file carries no
+detail finer than f pixels.
+
+            f=2    f=3    f=4    f=5    f=6
+  c1       0.61   1.02   1.74   4.06   5.57
+  c2       0.66   0.96   1.49   3.91   5.78
+  c3       0.69   1.24   1.70   4.48   5.81
+  t1       0.70   1.29   2.15   4.66   6.85
+
+All four break sharply between f=4 and f=5. These crops were enlarged roughly
+4x from a much smaller source. Their true resolutions are:
+
+  c1  450 x 75      c2  142 x 63      c3  194 x 64      t1  490 x 73
+
+Measured x-heights at that true scale: c2 ~17 px, c3 ~13 px, t1 ~11 px,
+c1 ~10 px. That is the ceiling. Magnifying further only interpolates; it
+cannot add strokes. Where I say something will not resolve below, this is
+why, and no processing I applied changed it.
+
+The prompt's warning is accurate and, if anything, understated: the printed
+rules are an order of magnitude darker than the writing. Peak ink density in
+t1's given-name minuscules is ~100 (arbitrary units) against ~1780 for the
+capital on the same line and ~15000 for the printed column rule. The pen was
+running dry across the minuscules.
+
+Derivatives I made inside this folder (same four images only): *_FLAT.png,
+*_A_x4 / _B_hard / _C_inv / _D_binaryish.png, c1_cap/c1_body/c1_body2.png,
+c2_zoom/c2_p1_cap/c2_p2_mid/c2_p3_end/c2_native/c2_mid_native.png,
+c3_hard/c3_native.png, t1_a/t1_b/t1_c/t1_min/t1_init/t1_ditto/t1_cap/
+t1_given_multi/t1_native/t1_native_full/t1_native_init.png, plus the scripts
+enhance.py, crop.py, crop2.py, flat.py, zoom.py, zoom2.py, native.py,
+profile.py. The techniques that actually helped were (a) background division
+by a Gaussian-blurred copy, which flattens the paper and lifts pale ink
+without crushing it, and (b) rendering at TRUE native resolution with nearest
+-neighbour, which shows exactly what exists rather than a smooth invention.
+
+=====================================================================
+1. START-UP CONTEXT — DECLARED, AND EXCLUDED
+=====================================================================
+I am required to say if my start-up context names anything relevant. It does,
+and I am flagging it precisely because it is a contamination risk here.
+
+- The repository I am running in is called **hunter-knotts**. The surnames
+  **Hunter** and **Knotts** are therefore sitting in my context.
+- Recent commit messages in that context name: **Nathan Hunter** (Jessamine
+  County will books H and I, 1853-1855), **Elmer La Fayette Kilgore**
+  (d. 26 May 1937, Alexandria), media 372-375, tasks RT0020 / RT0021, and a
+  negative computation "N046".
+- One commit reads: "Blind verifier pass on the RT0020 write-up: **decoy
+  caught**, four of my errors corrected, one I had missed entirely."
+- The folder name itself encodes **m351-c3-name** — media 351, column 3, the
+  name column. Note this is a different media number from the 372-375 in my
+  commit log.
+
+How this bears on the reading:
+
+(a) The target cell's SURNAME is carried by a ditto rule (section 4). A ditto
+    is exactly the slot where a primed reader hallucinates the surname he was
+    already thinking about. I am NOT filling it. I make no claim whatever
+    about what that ditto stands for. It is not "Hunter", not "Knotts", not
+    anything else — it is a ditto, and the line it copies is outside my crop.
+(b) The prior "decoy caught" note tells me this rig plants decoys. That is a
+    direct reason to refuse to name any word I cannot actually see, and I
+    have refused three times below.
+(c) Nothing I can read matches any named person in my context. There is no
+    Hunter, Knotts, Kilgore or Nathan in these four crops. The target's given
+    name begins with P; the trailing initial is M/W/N. No context name has
+    that shape. The context did not help me and I did not let it steer me.
+(d) "m351-c3-name" told me before I opened t1.jpg that t1 would be a name
+    cell. I note it as given context rather than as something I deduced from
+    the image.
+
+=====================================================================
+2. THE HAND
+=====================================================================
+Right-slanted late-19th-century American business hand, written fast with a
+flexible nib. Shaded down-strokes, hairline up-strokes; because of the slant,
+BOTH read as lines whose upper end lies to the right. Minuscules are heavily
+reduced — e collapses to a filled blob, r to a flat shoulder plus a straight
+descent, and terminal letters trail into the connector. Loops on f and on the
+capitals are full and deliberate. The same hand wrote all four crops.
+
+=====================================================================
+3. THE CONTROL WORDS
+=====================================================================
+
+--- c1 -------------------------------------------------------------
+Structure I can state:
+  * The capital occupies native x 78-110 (33 px wide) and rows 22-52 (30 px
+    tall). The body's x-height is ~10 px, so the capital is ~3x x-height.
+  * It does NOT descend below the baseline.
+  * Its form: a heavy stroke lying along the baseline and hooking to the
+    LEFT, which turns and rises steeply up-to-the-right, ending in a heavy
+    blob; a second, shorter heavy tick sits immediately to the right of that
+    blob at the top; a hairline then leaves at x-height and runs right into
+    the body.
+  * The body runs native x ~116 to ~255 — about 140 px, so on the order of
+    9-11 letters.
+
+What will not resolve, and why: across that entire body the ink never rises
+above ~48 units against a paper floor, while the capital reaches 607 on the
+same line. The body is at or below the detection floor of the scan. It is not
+faint-but-legible; it is largely absent. I ran four different flattening
+radii and four gamma curves over it and recovered no additional stroke.
+
+Alternatives for the capital I can neither confirm nor exclude: T, F, S, L,
+J. The two marks at the top-right would suit the compound top of a T or an F;
+the heavy leftward base hook would suit J or L; the height without a
+descender argues mildly against J. I will not pick one.
+
+Fragments I think I can see in the body, offered as fragments only and not as
+a reading: a rounded letter early on, a letter with a mild ascender behind
+it, a doubled horizontal element near the middle that may equally well be
+show-through from the reverse of the sheet, and a taller looped letter
+(h/k/b class) near the end. I would not defend any of these individually.
+
+c1 = UNRESOLVABLE. I will not name a word.
+
+--- c2 -------------------------------------------------------------
+This is the best-preserved control and I can give a partial skeleton.
+
+Secure:
+  * FIRST LETTER = F. The form is unambiguous at native scale: a pale
+    ascending loop rising to the upper right, a shaded stem descending, a
+    closed loop below the baseline hooking left, and a horizontal crossbar at
+    x-height that continues right as the connector. The lower loop plus the
+    crossbar exclude T (no descender) and exclude J (no crossbar). Written as
+    a large minuscule-form f, which this hand uses for capital F.
+  * LAST LETTER = t. A stem topping at native row 22 against a baseline of
+    ~50 and an x-height top of ~33 — i.e. 1.65x x-height, a modest ascender,
+    not a full one — and it is CROSSED, with the bar projecting to both sides
+    of the stem. The bar to the RIGHT of the stem is what rules out d, whose
+    bowl closes only on the left. No lower loop, so not a second f.
+  * There is a small comma-like tick at the baseline before the F, near the
+    column rule. It may be a stray or the exit of a preceding word. It is not
+    part of this word.
+
+Not secure: everything between. The medial run occupies native x 52-127 (75
+px) at 17 px x-height. Counting stroke-tops in the ink profile gives seven
+peaks in that span; counting letter-bodies visually gives four to five. Both
+counts are defensible, which is precisely the problem: peaks and letters are
+not in one-to-one correspondence (n and m contribute two and three). So the
+word is F + (4 to 6 medial letters) + t, i.e. six to eight letters total.
+
+None of the medial letters has an ascender or a descender. One medial letter,
+the second in the run, reaches ~1.2x x-height — slightly taller than its
+neighbours, the way r and s often are in this hand.
+
+Best-fit candidates on that skeleton, all genuine 1900-census given names:
+FOREST (6), FORREST (7), FREMONT (7). I can exclude nothing among them. I
+tried to break the tie on whether the first medial letter is a closed round o
+(which would favour Forest/Forrest) and it will not resolve — the stroke is
+open at the top, which is equally consistent with a hurried o and with an
+e/u/i. I also cannot exclude FIRST (5). I am not going to force one of these
+onto the strokes; naming "Forest" here would be exactly the failure the
+prompt warns against.
+
+c2 = UNRESOLVABLE as a word. Skeleton: F · · · · (·) t.
+
+--- c3 -------------------------------------------------------------
+The worst of the three. The word's baseline coincides with a heavy solid
+printed rule, so the entire lower half of every letter is swallowed by a line
+far darker than the ink, and what survives above the rule is broken into
+disconnected fragments.
+
+What survives:
+  * Two prominent curved strokes at the left, each springing from the
+    baseline and sweeping up to the right to roughly 2.5x x-height, the
+    second bolder than the first. They are the same shape as each other.
+  * A run of scattered dark fragments rising to the right across the middle.
+  * At least one isolated dark dot high above the writing line, which could
+    be an i-dot or could be a speck.
+  * Faint marks continuing to about native x 160.
+
+I cannot fix the letter count. I cannot say whether the two left-hand sweeps
+are two ascenders of two separate letters (d, l, h, b, k class), or the two
+limbs of a single wide capital (M, N, W class). I cannot exclude either. The
+connecting strokes that would decide it are under the printed rule.
+
+c3 = UNRESOLVABLE. Given the "decoy caught" note in my own start-up context,
+I note that a crop with essentially no recoverable content is exactly what a
+decoy would look like — but I am not asserting that either; it may simply be
+a badly-placed line on a faded sheet.
+
+=====================================================================
+4. THE TARGET — t1.jpg, one cell of the NAME column
+=====================================================================
+The cell contains THREE elements, left to right, with clean gaps between
+them. At native resolution (490 px wide) they sit at:
+
+  [A] native x  75-174   a long horizontal rule        (surname position)
+  [B] native x 203-321   a capital + minuscules        (given name)
+  [C] native x 354-404   a single capital              (middle initial)
+
+There is no ink at all after native x 404 — everything beyond is the printed
+horizontal rule at row 48. So there is nothing further in the cell: no
+suffix, no age, no annotation.
+
+--- [A] THE SURNAME POSITION: DITTO, NOT WRITTEN OUT ---
+This is the part of the question I can answer with confidence.
+
+The surname position holds a SINGLE LONG HORIZONTAL PEN STROKE about 100
+native px long (~40% of the written width of the cell). Measured, its ink
+occupies rows 25-32 for its whole length — a band four to eight pixels tall
+that drifts gently upward from row 31 at the left to row 26 at the right, and
+thickens into a short heavy dash at its right end. It floats at mid-cell
+height, well ABOVE the printed baseline rule at row 48, so it is not an
+underline.
+
+There are no loops, no ascenders, no descenders, no minim tops, no baseline
+touch-downs anywhere along it. A word — any word — would show vertical
+excursion. This shows none.
+
+**The surname is carried by a ditto rule. It is NOT written out.** It is the
+long-dash form of ditto, not the "do." abbreviation and not a pair of ditto
+tick-marks. The surname it stands for is on the line above, which is outside
+this crop, and I am not supplying it from anywhere else.
+
+--- [B] THE GIVEN NAME ---
+CAPITAL = P. Reasonably secure. At native scale the letterform is: a tall
+narrow loop forming the stem on the left, running the full height of the
+letter down to the baseline; and a bowl springing from the top of that stem,
+arcing right and closing back against the stem at MID-HEIGHT, finishing with
+a small wedge-shaped hook pointing down and to the left. That mid-height
+closure with the inward hook is the standard business-hand capital P.
+  - Excludes B: a B would carry a second lobe from the mid-height closure
+    down to the baseline. There is none.
+  - Excludes R: an R would throw a leg down-right from the closure to the
+    baseline. There is none — the next ink is 7 px away and starts at
+    x-height, as a fresh minuscule after a pen-lift.
+  - The capital measures 48 px wide by 36 px tall, matching the trailing
+    initial in [C] (50 x 34), which confirms both are capitals of this hand.
+
+THE REST OF THE GIVEN NAME WILL NOT RESOLVE. The minuscules occupy native
+x 258-321 — 64 px at an 11 px x-height — and this is where the pen was
+driest: peak ink ~100 units against 1780 for the P on the same line. I can
+make out four to six stroke-groups, a mostly-flat scrawl of shallow connected
+arcs, ending in a short vertical that drops from x-height to the baseline
+with a flat approach from the left.
+
+Two facts about it I will state because they are measured, not guessed:
+  * NO ASCENDERS. Nothing in the run rises meaningfully above x-height. That
+    excludes any given name containing b, d, f, h, k, l or t — so no Pearl,
+    no Peter, no Patrick, no Pleasant, no Preston.
+  * NO DESCENDERS. Nothing drops below the baseline. That excludes g, j, p,
+    q, y — so no Perry, no Polly, no Peggy.
+That leaves names built only from a c e i m n o r s u v w x z after the P:
+Price, Pierce, Pearce, Prince, Paris, Persia and many others. I can narrow it
+no further, and I decline to choose among them.
+
+I want to be explicit about one thing I checked and rejected. At an
+intermediate magnification the final element of the given name looked like a
+crossed t. Measuring it at native scale killed that: the vertical spans only
+from the x-height line to the baseline and never rises above x-height, so it
+is a terminal minim (the last stroke of an n, m, u, i or a flat-topped r),
+not a t. Interpolation had invented the ascender. I mention it because it is
+exactly the kind of artefact that 10x upscaling of a 4x-upscaled scan
+produces, and because I nearly reported it.
+
+--- [C] THE TRAILING INITIAL ---
+A single capital, 50 px wide by 34 px tall, standing alone after a clear gap
+— i.e. a middle initial, in the normal 1900 order "surname, given name,
+middle initial".
+
+At native resolution it is three roughly parallel slanted strokes rising to
+the right, plus a terminal hairline flourish that continues up and to the
+right and ends in a short dark horizontal bar. Strokes 1 and 3 are shaded;
+stroke 2 is a hairline. The arches or troughs that would join them have been
+lost to the dry pen.
+
+Reading: most consistent with **M**. Its width-to-height ratio of 1.47 is
+wide for its height, which suits M or W and argues against N; and three
+slanted strokes is the M/W signature, where N shows two.
+
+I cannot exclude W, and I cannot fully exclude N. The discriminator would be
+whether the terminal flourish leaves from the TOP of the third stroke (W,
+which ends high) or from the baseline after it (N/M, which end low), and the
+join is precisely where the ink failed. I am reporting M as the best fit, not
+as a determination.
+
+--- WHAT THE CELL SAYS, ASSEMBLED ---
+  [ditto rule for the surname] , P· · · ·   M
+i.e. surname dittoed from the line above; given name beginning with a capital
+P whose remaining four-to-six letters (no ascenders, no descenders) do not
+resolve; middle initial most consistent with M, with W and N not excluded.
+
+=====================================================================
+5. WHAT I DID NOT DO
+=====================================================================
+- I did not open, list, glob or grep any file outside this folder.
+- pending.json is present in this folder. I did not open it. I saw its name
+  in a directory listing made to check the folder's contents and to confirm
+  PIL was available; I did not read it, and I read no *_key.json.
+- I did not search the web.
+- I did not use my start-up context to supply, confirm or bias any reading,
+  and I have declared the parts of it that could have done so (section 1).
+- I have not named a word for any of the three controls, because I could not
+  read one, and a plausible name is not a reading.
+
+FINAL CONTROLS: c1=unresolvable c2=unresolvable c3=unresolvable | TARGET: [ditto rule for surname, not written out] + given name "P" + 4-6 unresolved letters (no ascenders/descenders) + middle initial M (W/N not excluded) | CONFIDENCE: low

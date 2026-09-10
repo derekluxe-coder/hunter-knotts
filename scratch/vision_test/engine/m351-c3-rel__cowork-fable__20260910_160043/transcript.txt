@@ -1,0 +1,96 @@
+BLIND PALAEOGRAPHIC READING
+Folder: scratch/vision_test/engine/m351-c3-rel__cowork-fable__20260910_160043
+Method: the ink is far paler than the printed rules, so all readings were made from
+magnified derivatives built inside this folder: 4x-8x lanczos upscales, local-background
+subtraction (Gaussian-blur background minus image, fixed-divisor normalization, printed
+rules rendered flat gray by a darkness mask), rule-masked ASCII ink-density grids, and a
+coordinate-gridded overlay (t1_grid.png). No other files were opened.
+
+CONTEXT DISCLOSURE (required): my start-up context included this repository's recent
+commit messages. They name genealogical subjects (Nathan Hunter estate materials,
+Jessamine Co. will books, RT0021 Elmer La Fayette Kilgore d. 1937, negative N046) and the
+reading_engine/vision_test scaffolding. None of them names this document, its family, or
+any relation-column word, so I do not believe they contaminate the reading; the folder
+name itself ("m351-c3-rel") told me only what the prompt also says, that t1 is a RELATION
+cell. I was aware while reading that this is a Hunter/Knotts genealogy repo; I have not
+used any surname or expected household structure to steer the transcription.
+
+CALIBRATION FROM CONTROLS (all in the same pale, strongly right-slanted dip-pen hand;
+heavy slanted downstrokes survive, hairlines and dry-pen strokes vanish; baseline sits on
+the printed dashed line; ascender tops rise ~100-125px above it at this scan scale):
+
+c1: lead-in flourish rising from lower left; looped capital with a dark baseline loop;
+two low arches; tall final ascender with a hooked top. H-e-a-d.
+READING: Head (high confidence).
+
+c2: two bold chevron upstrokes (W); a low minim with its dot displaced up-right (i); a
+tall pale ascender whose tail runs below the line (f); a faint low terminal (e). The dot
+and the below-line f-tail are both explicit in the enhanced images.
+READING: Wife (medium-high confidence; "Mother" and "Niece" excluded - no M-humps, no
+tall t; I cannot fully exclude a decorative "Wf" abbreviation but see four letter sites).
+
+c3: bold capital with a slanted main stroke, bottom-left foot flourish, and a separate
+top bar (F); then very pale low letters: a bowl (a), a shoulder (r), a faded multi-minim
+letter (m, mostly dry), a low e, and a final r with a rising shoulder tick.
+READING: Farmer (medium-high confidence; "Foreman"/"Fireman" considered - no clear i-dot
+after F and the second letter is an open low bowl, so they are unlikely but the m/e zone
+is faded enough that I cannot absolutely exclude "Foreman").
+
+TARGET t1 (RELATION cell, inner width x=65-845 in t1.jpg pixel coordinates; baseline
+y=188, x-height top y=136, ascender tops y=62-94):
+
+The cell is NOT blank. One long pale word spans x=90-760. Stroke inventory:
+- x 90-130: low lead-in flourish (pale stem + tick).
+- x 145-275: a large two-lobed capital: an ascender-zone hook (145-175, y55-90), a main
+  slanted downstroke with top at (225, 85) and foot near (155-185, 165-188), and a second
+  slanted stroke with top at (270, 88) and foot at (255-275, 150-170). Read as a
+  flamboyant capital D (top flag, main stem, big bowl closing high) - the same width
+  class as c1's capital H.
+- x 250-320: the darkest low letters of the word: bold baseline blobs and a bowl trace.
+  Read as a (pen freshly inked after the capital).
+- x 300-390: a stroke rising from (300,100) that EXITS the cell's top edge at x~390. It
+  exits the writing zone, so I attribute it to the descender tail of the ROW ABOVE, not
+  to this word. This attribution matters (see alternatives).
+- x 320-390: fading traces (u), then x 390-460 almost no body ink but pale BELOW-LINE
+  tail marks at x 420-470 (a descender): g with the bowl lost to a drying pen.
+- x 460-530: a low arch with a bold core; no surviving ascender above it: h with the
+  ascender lost to the dry pen.
+- x 530-600: very faint low traces (t body); the stem itself did not print.
+- x 560-680, y 83-115: the darkest mark in the cell, a heavy horizontal dash with a
+  slight rightward down-tilt, at exactly this hand's crossbar altitude, starting where
+  the t-stem should stand and flying right: the t-crossbar, struck after re-inking.
+- x 600-760: pale low marks ending in a bold shoulder and terminal blob at (730-760,
+  177-188): e-r with a heavy r finish.
+Letter pitch is a consistent ~70px per lowercase letter across all surviving letter
+sites, matching a(250-320), g-descender(420-470), and er(690-760) on one grid.
+
+Letter-by-letter certainty: D (interpretive but well-supported two-lobe capital), a
+(solid, darkest), u (traces only), g (descender solid, bowl gone), h (arch solid,
+ascender gone), t (crossbar solid and emphatic, stem gone), e (traces), r (solid finish).
+
+READING: Daughter.
+
+Alternatives EXCLUDED and why:
+- blank: excluded, substantial ink present.
+- Head: the left cluster alone once suggested it, but Head leaves every stroke from
+  x=450-760 (g-bowl, h-arch, crossbar, er finish) unexplained. Excluded.
+- Wife / Son / Niece / Nephew / Boarder / Lodger: no letter of these produces the heavy
+  crossbar-height dash at x 560-680; Boarder/Lodger also need a late d/g ascender that is
+  absent. Excluded.
+- Servant: its only t is word-final; here low letters continue to x=760 AFTER the
+  crossbar, and a crossbar trails right of its stem, not left. Excluded.
+- Mother / Brother / Sister(-in-law): all put the t-stem far left of where the dash
+  begins (a 200px+ leftward flight is not credible), and Sister-in-law would need the
+  dash to be a mid-height hyphen, 40-70px lower than observed. Excluded.
+Alternatives NOT fully excluded:
+- Granddaughter (or "Grand Daughter"): viable ONLY if the rising stroke at x 300-390 is
+  this word's d-ascender rather than the row above's descender tail. Its trajectory
+  exits the cell top, which enumerator letters do not do, so I weight it low - but the
+  break-up of that stroke means I cannot make the exclusion absolute.
+- Stepdaughter: would read the two tall slanted strokes as S..t..p stems, but the p's
+  descender is absent below x 250-300 and the letters cram to ~45px pitch. Weighted
+  lower than Granddaughter; not absolutely excludable.
+The "-ghter" tail (g-descender, h-arch, flying t-crossbar, er finish) is the most secure
+part of the reading; the capital is the most interpretive part.
+
+FINAL CONTROLS: c1=Head c2=Wife c3=Farmer | TARGET: Daughter | CONFIDENCE: medium

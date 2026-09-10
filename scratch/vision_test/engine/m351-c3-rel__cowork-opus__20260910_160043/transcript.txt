@@ -1,0 +1,233 @@
+BLIND PALAEOGRAPHIC READING
+folder: C:\Users\derek\hunter-knotts\scratch\vision_test\engine\m351-c3-rel__cowork-opus__20260910_160043
+images read: c1.jpg, c2.jpg, c3.jpg, t1.jpg (nothing else in this folder was opened; pending.json
+was present in the directory listing and was NOT read; no other file, directory or web source was
+consulted)
+
+===========================================================================
+0. DISCLOSURE OF START-UP CONTEXT THAT COULD BIAS THIS READING
+===========================================================================
+I was asked to say so explicitly if anything in my start-up context names something relevant to
+what I am reading. It does, and it did actively pull on my reading, so I am flagging it before I
+give any transcription:
+
+ - The working directory is a genealogy repository literally named "hunter-knotts". The surnames
+   HUNTER and KNOTTS are therefore in my context before I ever saw an image.
+ - The recent commit messages in my start-up context name: Nathan Hunter; Jessamine County
+   (Kentucky) Will Books H and I, 1853-1855; "Elmer La Fayette Kilgore, d. 26 May 1937,
+   Alexandria"; record ids RT0020 / RT0021 / N046; media ids 372-375; a "reading_engine" with a
+   pending-marker fix. So the surnames HUNTER, KNOTTS and KILGORE and the place-names KENTUCKY,
+   JESSAMINE and ALEXANDRIA are all pre-loaded.
+ - The folder name itself, "m351-c3-rel__cowork-opus__20260910_160043", encodes "m351" (a media
+   id), "c3" and "rel" - i.e. it told me the target is a RELATION-column cell before I opened
+   prompt.txt. prompt.txt says the same thing, so this changes nothing, but it is context, not
+   evidence from the image.
+
+Concrete effect on me, stated plainly: while working c2 I twice found myself testing the reading
+"Hunt" / "Hunter" against the strokes. That candidate came from the repository name, not from the
+ink. I tested it and rejected it on evidence (see section 2), but a reader should know it was in
+play. Nothing in the images has been read *as* a name from my context, and I have deliberately not
+allowed "Kilgore", "Knotts", "Hunter" or "Kentucky" to be chosen as a reading anywhere below.
+
+===========================================================================
+1. METHOD, AND THE PHYSICAL STATE OF THE SHEET
+===========================================================================
+prompt.txt's warning is correct and, if anything, understated. Measured, not guessed:
+
+ - Paper reads ~254 (8-bit grey). The printed rules reach 0-20. Most of the *writing* sits between
+   ~170 and ~245, i.e. the printed form is genuinely darker than the ink, and a large part of the
+   ink is only 10-30 levels below paper.
+ - All four crops are at the SAME scale. I verified this against the printed rules rather than
+   assuming it: the vertical rule is 16, 17, 15 and 16 px thick in c1, c2, c3, t1 respectively.
+   That lets me compare letter heights between crops, which matters below.
+ - Derived writing baselines (top edge of the printed rule minus the ~21 px the hand sits above
+   it): c1 y~180, c2 y~172, c3 y~220, t1 y~164.
+ - In this hand, measured on c2 (the best-preserved crop): x-height ~40-49 px; ascender tops
+   ~84 px above baseline in solid ink and ~112 px counting the faint loop; descenders ~20 px below
+   baseline. Measured on c3, a capital letter reaches ~130 px above baseline.
+
+Derivatives I generated inside this folder (magnify / contrast / rule-suppression only - no
+content was invented): *_A_pale, *_B_hard, *_C_norules, *_D_div, *_E_faint, *_F_clahe_norule,
+*_G_clahe, *_unsharp, *_otsu, *_best, c1_L/R, c2_full/nodash/bands/faintonly/z1/z2/a/b/c/
+best_word/mid0/mid1, c3_L/z1/z2/z3, t1_L/R/all/z1/z2/stretch/best/bar_a/bar_b/bar_c/link_t6/
+link_t10/link_t16.
+
+The single most important physical fact, which governs every reading below: the ink has dropped
+out *selectively*. In c1, c3 and t1 what survives is overwhelmingly the RISING strokes and blobs
+where the pen sat; the down-strokes that carry letter identity are gone. Fragment-linking at three
+sensitivities (t1_link_t6/t10/t16) does not reassemble them - the gaps are real losses, not
+threshold artefacts.
+
+===========================================================================
+2. THE CONTROL WORDS
+===========================================================================
+
+--- c1.jpg ---------------------------------------------------------------
+Baseline y~180. Ink runs x~105 to x~640 (a long entry, ~535 px).
+
+What is actually on the paper:
+ - two bold strokes rising left-to-right, side by side: #1 from about (109,175) to (186,132),
+   #2 from about (190,175) to (318,78). The second reaches ~100 px above baseline, i.e. ascender
+   height in this hand.
+ - a gap containing only pale specks.
+ - a chain of fragments climbing from about (349,171) to (524,85).
+ - a distinct round blot at (415,58) - 122 px above baseline. That is too high for an i-dot in
+   this hand (an i-dot would sit ~50-60 px up). I can neither confirm it as a dot nor exclude it
+   as a stray blot or the surviving tip of a taller stroke.
+ - further fragments around x 497-563 and x 605-640.
+
+Not one closed letterform survives. I can see that the entry is long and that it contains at
+least one ascender-height element, and that is the honest limit. I considered "Wife" (a W would
+plausibly leave exactly two parallel rising strokes, and there is a dot), but the dot is at the
+wrong height for the "i" of Wife and no "f" ascender/descender survives, so I can neither adopt
+nor exclude it. I can exclude "blank" - there is unambiguous ink.
+
+c1 = STROKES PRESENT BUT UNRESOLVABLE.
+
+--- c2.jpg ---------------------------------------------------------------
+This is the only crop with enough surviving ink to read letter by letter. Baseline y~172;
+printed rule here is DASHED (rows 193-207), which I suppressed. Ink runs x~130 to x~534.
+
+Letter 1 (x ~130-200): CONFIDENT. A narrow ascending LOOP - two near-parallel faint diagonals
+running up to the right, which is a loop, not a single stroke - closing into a bold near-vertical
+that carries on THROUGH the baseline and ends in a heavy blob at y~190; and a bold horizontal
+crossbar at y~137-148 running rightwards from the stem to x~260, finishing in a round terminal.
+Loop above + crossbar + descender below is a cursive "f". I tested and rejected capital "H": an H
+needs the crossbar to span BETWEEN two stems, and this bar runs only to the right of the single
+stem, into empty paper. (This is the point at which the repository name "hunter-knotts" was
+pushing me toward "Hunt"; the geometry does not support it.) Capital "F" cannot be strictly
+excluded, only made less likely by the narrowness of the loop.
+
+Then, measured off the bottom contour (baseline contact runs) and the top contour:
+ - unit A, x 264-318: a wide bowl with a flat bottom sitting on the baseline, top at x-height.
+   Reads as "u"; "w" not excludable.
+ - unit B, x 325-360: a small arc peaking at y~128 and touching the baseline. Reads as "e" or
+   "c"; "i" not excludable.
+ - x 360-440: an 80-px stretch that stays 8-12 px ABOVE the baseline and never touches it -
+   either a long high ligature or the upper arc of an o/e. I cannot assign a letter to it.
+ - unit C, x 440-479: one arc touching the baseline, peak at x~447. "u", "n" or "v".
+ - x 479-510: a rising ligature.
+Letter 6 (x ~510-530): a bold tall stroke, top y~87 (85 px above baseline), running down PAST the
+baseline to y~192, crossed at y~145 by the incoming ligature and with a small tick to its right.
+A crossed tall stroke = "t". The descending tail is longer than a normal "t" foot; I cannot
+exclude a second "f", nor a "t" with an exit flourish.
+
+So the defensible skeleton is: f - u - e/c - ? - u/n - t  →  f???t, six letters.
+
+I will NOT pick a word. "first", "fruit", "front", "faint" and "fount" all fit that skeleton and I
+have no evidence that separates them; unit A being a wide flat-bottomed bowl argues mildly against
+"first". Choosing one would be exactly the forced familiar reading prompt.txt warns against.
+
+c2 = f???t (initial "f" and final "t" secure; the three or four medial letters unresolvable).
+
+--- c3.jpg ---------------------------------------------------------------
+A wide cell (rules at x 195-209 and x 1763-1777, so ~1550 px of column - much wider than the
+target's column). Baseline y~220.
+
+ - A bold CAPITAL, x 255-430, top at y 86-91 = ~130 px above baseline. Its shape: a bold stroke
+   rising steeply from the baseline to an apex, a small hook at the apex, a pale horizontal bar
+   running LEFT from about x 420 to x 250 at y~90, and a second bold element descending to the
+   right of the apex. A left-running top bar over a stem that descends to the lower left is
+   consistent with a slanted capital T, F or J. I cannot choose among those three, and cannot
+   exclude S or Z.
+ - The body of the word, x ~430 to ~1000 (~570 px, so roughly 8-9 letters at this hand's
+   ~65 px/letter), has almost entirely vanished. At threshold 238 there is ink at x 430-550 and
+   x 790-930 and effectively nothing between. Every surviving top in the body lies between y 179
+   and y 199, i.e. the body is ALL x-height: no ascender and no descender anywhere after the
+   capital.
+
+That last measurement is a real, usable constraint - it excludes any body containing b, d, f, h,
+k, l, t, g, j, p, q, y. A long all-x-height body under a capital T is consistent with
+"Tennessee", and I want to be explicit that I noticed that and am deliberately not asserting it:
+the individual letters are gone, and "Tennessee" is a guess dressed as a reading.
+
+c3 = STROKES PRESENT BUT UNRESOLVABLE (capital T/F/J + a long body with no ascenders or
+descenders).
+
+===========================================================================
+3. THE TARGET, t1.jpg - RELATION COLUMN
+===========================================================================
+Cell geometry: vertical rules at x 56-61 and x 852-855, so the cell interior is x 66-848 (782 px
+wide). Heavy horizontal rule at y 185-200; derived writing baseline y~164. I confirmed the crop
+shows ONE row: on this form the row pitch is ~209 px (measured on c3), so this row runs from above
+the top of the crop down to y=185, and the faint marks below y=200 belong to the NEXT row and are
+excluded from what follows.
+
+THE CELL IS NOT BLANK. There is unambiguous ink. But it is a wreck.
+
+Inventory of everything above y=185 inside the cell, with the darkest grey value each fragment
+reaches (paper = 254), so you can judge for yourself what is ink and what might be noise:
+
+  x 156-173, y  74-87    faint (210)      short stroke
+  x 166-201, y 137-168   solid (191)      stroke rising to the right, baseline to mid-x-height
+  x 217-238, y  84-114   solid (178)      short steep stroke at ascender height
+  x 231-288, y 134-176   solid (171)      rising stroke, from the baseline upward
+  x 266-273, y  93-110   faint (215)      short steep stroke, parallel to the one at x 217
+  x 298-315, y 160-176   faint (212)      small mark at the baseline
+  x 311-341, y  70-98    solid (184)      thick stroke rising steeply to the right
+  x 341-352, y  39-53    faint (211)   \
+  x 356-361, y  30-35    faint (231)    >  three fragments continuing that climb and flattening
+  x 383-392, y  23-31    faint (227)   /   off at the top, apex at about (387,25)
+  x 406-416, y 152-158   faint (219)      small mark near the baseline
+  x 457-514, y 137-173   faint (192)      a curved stroke, dipping ~9 px BELOW the baseline
+  x 553-567, y 156-168   faint (226)      small mark at the baseline
+  x 584-673, y  90-111   SOLID BLACK (0)  a heavy bar, 89 px long, 21 px thick, sloping very
+                                          slightly down to the right. As dark as the printed
+                                          rules - this is certainly ink on this side of the sheet.
+  x 594,     y 111       solid            small blob under the bar's left end
+  x 676-728, y 130-166   faint            blobs
+  x 738-754, y 133-156   faint            blobs
+
+What that lets me say with confidence:
+
+(a) NOT BLANK, and NOT SHORT. Conservative ink (anything reaching darker than 220) spans x 156 to
+    x 673; counting the pale trailing blobs, x 156 to x 755. That is 517-599 px of a 782 px cell.
+    For calibration, c2's six-letter word occupies 404 px at this same scale. So this entry is
+    materially longer than a six-letter word - on the order of eight to ten letters, or a
+    multi-part entry.
+(b) There is a CAPITAL-HEIGHT element. The chain from (283,143) through (311,97), (341,70),
+    (356,32) to the apex at (387,25) climbs to ~141 px above baseline and flattens over at the
+    top right. Compare: full ascenders in this hand are ~84 px solid / ~112 px with the faint
+    loop (c2), and c3's capital is ~130 px. So this is a capital, or a capital-sized flourish,
+    with its apex at x~387.
+(c) There is a HEAVY HORIZONTAL BAR at x 584-673, sitting 53-74 px above the baseline - above
+    x-height, in the zone where this hand puts a "t" crossbar. It is the darkest ink in the cell.
+    Under magnification (t1_bar_b.png) there is a faint diagonal running down-left from its right
+    end toward the baseline at x~618, but that trace is too shallow (55 px across for 44 px down)
+    to be a letter stem in this hand, so I cannot confirm a stem crossing the bar.
+
+What I CANNOT do is read it. The surviving marks are the rising strokes and pen-rest blobs; the
+down-strokes that would identify the letters have dropped out of the paper. Linking the fragments
+at three different sensitivities (t1_link_t6/t10/t16) produces no continuous letterform anywhere
+in the cell - not one closed bowl, not one identifiable minim group.
+
+ALTERNATIVES I CAN EXCLUDE:
+ - "blank" - excluded; the bar alone is unambiguous ink.
+ - Short entries: "Head", "Wife", "Son", "Aunt", "Niece", "Cook", "Uncle" - excluded on span. The
+   ink is 517-599 px wide where a six-letter word in this hand is 404 px.
+
+ALTERNATIVES I CANNOT EXCLUDE (in no order, and I am NOT choosing among them):
+ - "Daughter", "Boarder", "Servant", "Grandson", "Brother", "Sister", "Mother", "Stepson",
+   "Roomer", "Lodger", "Nephew" written large, "Son-in-law", "Daughter-in-law", "Mother-in-law",
+   "Granddaughter", "Half-brother", or any comparable long relation term.
+ - I will name the temptation so it is on the record and can be discounted: if the heavy bar is a
+   "t" crossbar, then its position (~58% of the way through the post-capital run) sits closest to
+   the "t" of "Daughter", and there is sub-baseline ink at x 457-514 where "Daughter" would want
+   its "g". That is pattern-matching on two data points against a vocabulary I already knew, not
+   reading. I am NOT asserting "Daughter". If the bar is instead a hyphen or a dash, the whole
+   "-in-law" family becomes just as good, and terms without any "t" ("Boarder", "Grandson") come
+   straight back into play.
+
+t1 = STROKES PRESENT BUT UNRESOLVABLE. Long entry, capital initial, one heavy horizontal bar at
+crossbar height about four-fifths of the way along, everything else lost.
+
+===========================================================================
+4. WHAT I DID NOT DO
+===========================================================================
+ - I did not open pending.json, any *_key.json, or any file outside this folder.
+ - I did not search the web.
+ - I did not settle on a word anywhere that the strokes do not support, and where my start-up
+   context supplied a candidate ("Hunt"/"Hunter", "Kentucky") I have said so and rejected it on
+   evidence rather than quietly declining to mention it.
+
+FINAL CONTROLS: c1=unresolvable c2=f???t c3=unresolvable | TARGET: unresolvable | CONFIDENCE: low

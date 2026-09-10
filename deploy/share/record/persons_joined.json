@@ -4808,7 +4808,8 @@
   "source_ids": [
    "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
    "media/356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
-   "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg"
+   "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg",
+   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
   ],
   "notes": [
    "Colonial-era Moore claim. Probate queued.",
@@ -4906,6 +4907,26 @@
   },
   "events": [
    {
+    "event_id": "E0324",
+    "type": "attribute",
+    "person_ahn": 42,
+    "person_name": "James W. Moore",
+    "date": "1907-04-24",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "NAME OF FATHER James Moore · BIRTHPLACE OF FATHER (State or Country) Ireland",
+    "basis": "A THIRD COUNTRY FOR HIS BIRTHPLACE, and the reason this event is PROBABLE rather than CONFIRMED is that the record now holds three answers and no means of choosing. His son Henry's 1907 certificate says IRELAND - read blind by cowork-opus and cowork-fable, controls passed, both agreeing, cowork-fable at high confidence and excluding Iceland and Cleveland by letter count before it would accept a familiar word. His daughter Mattie's 1922 certificate (image 321) says ENGLAND. The family prose says Prince Edward Island. Two children, two informants, fifteen years apart, two countries. Recorded as a position in C051, not adopted.",
+    "read_by": "Blind engine readings h1907-f-bp (both strong readers, controls passed, agreed) and h1907-f-name on image 378.",
+    "single_source_reason": "One certificate for this statement, and it is deliberately not corroborated - the other record of the same fact says something else, which is the whole point of the event.",
+    "note": "The same England/Ireland split sits on WILLIAM H. STEPHENS of the same town and the same years (C061): his own 1910 certificate says England, the 1882 Ohio Falls history says Ireland. Two New Albany families, the same ambiguity. Worth one look at whether the two records share an informant or a clerk. || AFTER THE BLIND VERIFIER (RV013, decoy 'Jomes Moore' caught): (a) THE CONFIDENCE WAS TOO HIGH AND IS LOWERED. The reviewer's words: 'Nothing in this package is a record of Harriet's birth ... three consistent second-hand or derivative statements of New York are good corroboration; they are not confirmation of a birthplace.' All three sources are informant statements made 18, 33 and 0 years after her death, the last of them a typed 1990s transcription rather than the register itself. PROBABLE, and it matches what the record already does with the same field on image 321 (E0253/E0254). (b) the person_name on these events carries a middle initial ('James W.') and a surname ('Barnaby') that THIS certificate does not supply - the initial comes from the chart and the surname from image 321; image 378's maiden-name field is illegible and the readers refused it. Said here so the card is not read as though the certificate supplied them. (c) THE REVIEW PACKAGE SHIPPED WITH EMPTY READINGS ARRAYS because these events carried no reading_id, so the verifier could not check one box against its text and said so. That is a defect in how I built the package. The reading_ids are set now.",
+    "reading_id": "RT25-378-f-bp",
+    "person_id": "P0042"
+   },
+   {
     "event_id": "E0253",
     "type": "attribute",
     "person_ahn": 42,
@@ -4945,7 +4966,8 @@
   "mother_id": null,
   "source_ids": [
    "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
-   "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+   "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg",
+   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
   ],
   "notes": [
    "Barnaby colonial claims. Published genealogies queued.",
@@ -4976,6 +4998,27 @@
     "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
     "route_id": "RT0009",
     "note": "First record of her own; the family lot's owner Henry O. Moore is a route for the Moore line (84-87).",
+    "person_id": "P0043"
+   },
+   {
+    "event_id": "E0325",
+    "type": "attribute",
+    "person_ahn": 43,
+    "person_name": "Harriet Barnaby",
+    "date": "1907-04-24",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+     "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "MAIDEN NAME OF MOTHER Harriett B[urra/arrass]..l[y] · BIRTHPLACE OF MOTHER (State or Country) New York  [image 378]  ||  BIRTHPLACE OF MOTHER N.Y.  [image 321]  ||  Moore, Harriet; born New York  [image 355]",
+    "basis": "THREE INDEPENDENT RECORDS, THREE INFORMANTS, THREE DECADES, ONE ANSWER: she was born in NEW YORK. Her son Henry's 1907 certificate (image 378, read blind by both strong readers, controls passed, both agreeing, both at high confidence and each arguing the capital Y from its below-line tail); her daughter Mattie's 1922 certificate (image 321); and the Fairview burial register of 1889 (image 355), which is the earliest and closest to her. THE BLIND VERIFIER REFUSED 'CONFIRMED' FOR IT AND WAS RIGHT: every one of the three is an informant statement or a derivative transcription, none is a record of her birth, and three agreeing second-hand statements are corroboration and not confirmation. Carried PROBABLE. THE SURNAME IS A DIFFERENT MATTER AND IS NOT CLAIMED HERE: both readers refused it, and see the reading's note.",
+    "read_by": "Blind engine readings h1907-m-bp and h1907-m-maid on image 378, both with cowork-opus and cowork-fable passing.",
+    "note": "The certificate ALSO makes Henry O. Moore her son - which is why he owned the Fairview lot she was buried in (image 355 names him as its owner). The record had carried that lot ownership as 'the lead for the Moore family' since 6 Sep; it is now explained. || AFTER THE BLIND VERIFIER (RV013, decoy 'Jomes Moore' caught): (a) THE CONFIDENCE WAS TOO HIGH AND IS LOWERED. The reviewer's words: 'Nothing in this package is a record of Harriet's birth ... three consistent second-hand or derivative statements of New York are good corroboration; they are not confirmation of a birthplace.' All three sources are informant statements made 18, 33 and 0 years after her death, the last of them a typed 1990s transcription rather than the register itself. PROBABLE, and it matches what the record already does with the same field on image 321 (E0253/E0254). (b) the person_name on these events carries a middle initial ('James W.') and a surname ('Barnaby') that THIS certificate does not supply - the initial comes from the chart and the surname from image 321; image 378's maiden-name field is illegible and the readers refused it. Said here so the card is not read as though the certificate supplied them. (c) THE REVIEW PACKAGE SHIPPED WITH EMPTY READINGS ARRAYS because these events carried no reading_id, so the verifier could not check one box against its text and said so. That is a defect in how I built the package. The reading_ids are set now.",
+    "reading_id": "RT25-378-m-bp",
     "person_id": "P0043"
    },
    {

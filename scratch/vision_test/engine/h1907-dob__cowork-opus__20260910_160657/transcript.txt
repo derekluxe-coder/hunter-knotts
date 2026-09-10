@@ -1,0 +1,103 @@
+BLIND PALAEOGRAPHIC READ — 1907 Indiana State Board of Health certificate of death
+Folder: h1907-dob__cowork-opus__20260910_160657
+Images read: prompt.txt, c1.jpg, c2.jpg, c3.jpg, t1.jpg. Nothing outside this folder was read; no
+pending.json or *_key.json; no web.
+
+DISCLOSURE — what my start-up context names
+My session start-up context does name material adjacent to this image, and I am flagging it before
+giving readings:
+ - The working repository is "hunter-knotts" and the recent commit log in my context is genealogical:
+   it names "Nathan Hunter", "Jessamine Will Book H/I", record ids RT0020 / RT0021 / N046, and
+   "Elmer La Fayette Kilgore, d. 26 May 1937 Alexandria".
+ - The folder name itself encodes "h1907-dob" (i.e. Hunter / 1907 / date of birth).
+ - Specifically relevant: the token "May" occurs in my start-up context (in "d. 26 May 1937"). "May"
+   was one of the two live candidates for the month here, and I want it on the record that the word
+   was available to me from context. I rejected it on stroke evidence, not on context (see below).
+ - Nothing in my context names a 1907 Indiana death certificate, a birth month, a day, or a birth
+   year. No value below was taken from context.
+Method note: I magnified crops of the supplied images with PIL (up to 14x, plus contrast
+normalisation, binary thresholding at several levels, and pixel-level ink maps). Those temporary
+derivatives were written inside this folder and then deleted. No other source was consulted.
+
+CONTROLS
+
+c1.jpg — "Married"
+  Letters: M — a — r — r — i — e — d.
+  Capital M is the three-part form with a leading approach curve rising from the left. Then a closed
+  "a". Then a doubled flat-topped shoulder pair = "rr". Then "i", "e", and a terminal "d" whose
+  ascender loops and leans right. Written above a ruled line (a conjugal-condition field).
+  Reading: Married
+
+c2.jpg — "White"
+  Letters: W — h — i — t — e.
+  Tall two-loop capital; looped "h" ascender; "i"; "t" whose cross-stroke is drawn as one long
+  horizontal that carries right across the top of the final "e".
+  Reading: White
+
+c3.jpg — "Male"
+  Letters: M — a — l — e.
+  Capital M identical in construction to c1's. Then "a", a looped "l", and "e".
+  Reading: Male
+
+The three controls calibrate this hand: right-leaning, heavy downstrokes and hairline upstrokes,
+flat-topped "r", capitals built from a leading approach curve.
+
+TARGET — t1.jpg
+
+The row is the "Date of Birth" line. Three printed sub-headings sit below the writing; I located them
+by ink position rather than by assumption. Left to right, and confirmed against the handwriting
+above each: "(Month)" (centred under the first value), "(Day)" (centred under the second), "(Year)"
+(centred under the third). A vertical printed rule closes the cell at the right edge. The reverse of
+the sheet shows through faintly across the whole strip; I have treated those grey traces as
+non-ink.
+
+VALUE 1 — above "(Month)": Mar
+  Letters: M — a — r.
+  M is the same capital as c1 and c3. "a" is a closed bowl with a right stem. The third letter rises
+  from the "a", makes a flat-topped shoulder, drops in a heavy stroke, and terminates ON the
+  baseline, exiting upward to the right as a hairline.
+  It is "r", not "y": there is no descender. The stroke stops at the ruled line and the exit rises.
+  This is the single point on which I would have been most tempted by my start-up context ("May"),
+  and the strokes do not support it. An abbreviating period cannot be separated from the printed
+  dotted rule, so I do not claim one.
+  Reading: Mar (i.e. March)
+
+VALUE 2 — above "(Day)": 14
+  Three tall pen-strokes plus one light connecting bar.
+  - Stroke 1 (leftmost): a bare slanted downstroke, full height, no flag and no foot = "1".
+  - Strokes 2 and 3 with the bar between them = "4": a heavy left diagonal (stroke 2); a light
+    rising bar that leaves the diagonal low and sweeps up to the right; and a tall stem (stroke 3)
+    which the bar crosses, the bar projecting to the LEFT of the stem. That crossing is visible at
+    every threshold and is the diagnostic of an open-top 4 in this hand.
+  Reading: 14
+
+VALUE 3 — above "(Year)": 185[1]
+  Digit 1: "1" — small, with a flag at the top left and a foot; about 46 px tall in the crop.
+  Digit 2: "8" — open-topped, upper loop not closed at the right.
+  Digit 3: "5" — detached top tick, stem, and lower bowl.
+  Digit 4: BRACKETED. I read it as "1" but it will not resolve to certainty at this scan resolution.
+    What is actually on the paper: ONE tall slanted stroke descending from upper right to lower left
+    (about 88 px tall, i.e. half again the height of the "8" and "5" beside it), starting light at the
+    top and thickening as it falls; and ONE roughly horizontal stroke about 105 px long, of ordinary
+    pen width, that meets the foot of that stroke and extends about equally far to the LEFT and to
+    the RIGHT of it, dipping just below the ruled line at both ends.
+    Why "1": a horizontal that extends symmetrically on both sides of a single stem is a base serif.
+    Why not "2": a 2's base sweeps only to the right of the diagonal's foot; this one runs ~50 px to
+      the left of it as well.
+    Why not "4": this same writer's 4 is in the Day field on this very line, and it has three
+      elements — diagonal, bar, and a tall stem running the full height. Here there is only one tall
+      element, and the right-hand element rises only to about a quarter of the glyph's height, far
+      too short to be that stem.
+    Residual doubt, stated plainly: this terminal digit is nearly twice the height of the leading "1"
+    of the same year and carries a base flourish the leading "1" does not have. That inconsistency
+    is why I bracket it. If it is not "1" the next most likely value is "4".
+  Reading: 185[1]
+
+WHAT WILL NOT RESOLVE
+ - The fourth digit of the year (bracketed above): 1 preferred, 4 the alternative.
+ - Whether "Mar" carries an abbreviating period — indistinguishable from the printed dotted rule.
+ - Faint marks above and right of the final digit (around the top of that glyph) are, in my
+   judgement, show-through from the reverse of the sheet, but I cannot separate them from ink with
+   certainty and I have not read anything into them.
+
+FINAL CONTROLS: c1=Married c2=White c3=Male | TARGET: Mar 14 185[1] | CONFIDENCE: medium

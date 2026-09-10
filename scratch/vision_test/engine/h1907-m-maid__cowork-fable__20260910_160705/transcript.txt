@@ -1,0 +1,43 @@
+BLIND PALAEOGRAPHIC READ
+Folder: h1907-m-maid__cowork-fable__20260910_160705
+Document context (from prompt.txt): 1907 Indiana State Board of Health certificate of death, handwritten American cursive over a printed form, reverse showing through.
+
+DISCLOSURE (required by the hard rules): my start-up context (the repository's recent git log, shown to me automatically at session start) names surnames from this genealogy project — Hunter, Knotts, Kilgore — and the folder name itself contains "h1907-m-maid", which suggests the target line is a mother's-maiden-name field. None of those names matches the strokes in t1, and I have not let any of them steer the reading. I read nothing outside the folder; I derived magnified crops (saved in crops/) only from the provided t1.jpg.
+
+CONTROLS
+
+c1 = "Married"
+Capital M in the rounded three-arch form; then a-r-r-i-e-d. Key calibration point: this writer's "rr" is a pair of long slanted strokes with over-curls that, uncalibrated, would read as "ss". The i is dotted; d has a plain tall stem. High confidence.
+
+c2 = "White"
+Heavy crossed W (two bold slanted staves), then h-i-t-e; the t is crossed with a long terminal bar that sweeps right. High confidence.
+
+c3 = "Male"
+Same rounded capital M as c1, then a-l-e; the l is a tall narrow loop (useful as the ascender reference for t1). High confidence.
+
+TARGET t1 — word by word
+
+Word 1: "Harriett"
+- Capital H written as two crossed staves (X-like form with a linking bar) — H, not N: the second stave carries the following "a" directly.
+- a: clear.
+- rr: the identical double-slant form calibrated by c1 "Married"; naively "ss", read "rr".
+- i: minim, dot present above the cluster.
+- e: small loop.
+- tt: two tall stems crossed by one long shared bar (same terminal-bar habit as c2 "White").
+Reading: Harriett. High confidence.
+
+Word 2 (letter by letter; brackets where strokes will not fully resolve):
+- B: clear cursive capital B (top loop, lower bowl, lead-in flourish).
+- a: clear.
+- r r: the same calibrated double-slant pair as in c1/word 1. (Uncalibrated appearance "ss"; the c1 control is decisive for the form, but I note "ss" as the alternate.)
+- a: clear.
+- next comes a compound form: a stroke descending below the baseline into a closed under-loop that returns at the baseline, followed immediately by a tall pointed rise to ascender height that curls and descends into the following minims. Structurally this matches an old-fashioned long-s + short-s ("ss") ligature, still used by some writers c.1900; a single long-tailed "s" or an "f" are the alternates. I read [ss], alternates [s] / [f].
+- [i]: a minim; a faint displaced dot sits above this cluster, favoring i over u.
+- a: rounder, closed bowl.
+- l: tall narrow loop, same height and form as the l in c3 "Male"; an uncrossed t is the alternate.
+- [y]: final letter with an open tail sweeping below the baseline and across the underline flourish; y favored, g possible.
+Reading: Barrass[i]al[y] — i.e. most probably "Barrassialy", with "Barrasualy", "Barrasialy" and a -g ending as stroke-level alternates. This resolves to no surname I recognize, and per the instructions I decline to bend the strokes toward a familiar one. The B, a, rr, a and the s-cluster are solid; the back half of the word is where the genuine uncertainty lives, and the brackets mark exactly those positions.
+
+A long straight underline runs beneath both words (the writer underlined the whole entry); at the right edge of the crop the printed "(Sig..." of the form is visible and is not part of the handwriting.
+
+FINAL CONTROLS: c1=Married c2=White c3=Male | TARGET: Harriett Barrass[i]al[y] | CONFIDENCE: low

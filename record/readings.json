@@ -2682,5 +2682,123 @@
   "engine_targets": [
    "rt23-line71-joseph"
   ]
+ },
+ {
+  "reading_id": "RT25-378-name",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image_sha256": "157600473825412c",
+  "box_fractional": [
+   0.35828025477707004,
+   0.22640195053988157,
+   0.6104033970276008,
+   0.2612330198537095
+  ],
+  "scale": 2,
+  "text_read": "Henry [A/C/O]. Moore",
+  "note": "Both strong readers, controls passed. 'Henry' and 'Moore' agreed by both; THE MIDDLE INITIAL DOES NOT RESOLVE and is carried with every alternative the readers named - cowork-fable read A, cowork-opus refused to choose between C, A and O and said so outright ('the controls give me no C, A or O in this hand to measure it against, which is precisely why I will not pick one on gestalt'). Ancestry's index of this certificate gives O. NOTE, and it is the protocol working: cowork-opus reported that its own injected start-up context named the surname HUNTER, treated it as a live decoy, tested it against the strokes and EXCLUDED it on two independent grounds - no medial t-ascender with a crossbar, and a terminal sub-baseline descender where Hunter would end on an r.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "h1907-name"
+  ],
+  "exhausted": {
+   "same_hand_search": "SEARCHED, AND THE HAND OFFERS NO EXEMPLAR OF THE CONTESTED LETTER. The clerk who filled the personal-particulars half of this certificate wrote: Floyd, New Albany (twice), 1923 Rear Market St., the decedent's own name, Male, White, Married, Almelia Moore, Indiana, James Moore, Ireland, Harriett B..., New York, Laborer, Amelia Moore, New Albany, Fairview N.A., April 26 1907, Lottich Bros. The disputed glyph is a lone middle initial and NONE of those words begins with A, C or O in a capital - 'Almelia' and 'Amelia' are on the sheet but in the INFORMANT and SPOUSE lines, and cowork-opus said outright that the controls gave it no A, C or O of this hand to measure against, which is exactly why it refused to choose. The Almelia/Amelia capitals are the one same-hand A available and are the first thing the next session should put to a reader beside this initial.",
+   "second_instance": "NO. The middle initial appears once. The surname Moore appears three times on the sheet (the decedent, his wife, the informant) and is not in doubt; the given name Henry appears once.",
+   "independent_route": "It does not matter to anything the record claims, and it is settled elsewhere in any case: Ancestry's index of this certificate reads O, and the Fairview burial register (image 355) names the lot owner HENRY O. MOORE. Nothing on the chart turns on the letter - the man is not a chart person; he is the son whose certificate names ahn 42 and ahn 43."
+  }
+ },
+ {
+  "reading_id": "RT25-378-dob",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image_sha256": "157600473825412c",
+  "box_fractional": [
+   0.23354564755838642,
+   0.3500522466039707,
+   0.5122080679405521,
+   0.3831417624521073
+  ],
+  "scale": 2,
+  "text_read": "Mar 14 1852",
+  "note": "Both strong readers, controls passed, agreed on the row, each naming the printed sub-heading each value sits above. cowork-fable named Mar-against-May as its one residual doubt and argued the third letter's convex shoulder against the cup an 'ay' would need. The AGE row on the same certificate reads 55 years 1 month 10 days against a death on 24 April 1907, which computes to a birth of 14 March 1852 and agrees with this row exactly - the document's own arithmetic, not a third reader.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "h1907-dob"
+  ]
+ },
+ {
+  "reading_id": "RT25-378-f-bp",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image_sha256": "157600473825412c",
+  "box_fractional": [
+   0.23354564755838642,
+   0.62347614071752,
+   0.4856687898089172,
+   0.6565656565656566
+  ],
+  "scale": 2,
+  "text_read": "Ireland",
+  "note": "Both strong readers, controls passed. cowork-fable at HIGH confidence, resolving every stroke and excluding Iceland (position 3 is a shouldered r, not an open-bowl c) and Cleveland (only six minim-groups after the capital) by letter count before accepting a familiar word. THIS IS THE THIRD COUNTRY THE RECORD NOW HAS FOR JAMES W. MOORE - Ireland here, ENGLAND on Mattie's 1922 certificate, Prince Edward Island in the family prose - and it is C051's third position. Nothing is adopted.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "h1907-f-bp"
+  ]
+ },
+ {
+  "reading_id": "RT25-378-m-maid",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image_sha256": "157600473825412c",
+  "box_fractional": [
+   0.23221868365180467,
+   0.6687565308254964,
+   0.5241507430997877,
+   0.7035876001393243
+  ],
+  "scale": 2,
+  "text_read": "Harriett Barrass[i]al[y]",
+  "note": "Both strong readers, controls passed. 'Harriett' agreed and firm. THE SURNAME DOES NOT RESOLVE and is carried exactly as the readers left it: cowork-fable graded its own reading LOW, bracketed the letters that would not settle, and said in terms that it resolves to no surname it recognises and that it declined to bend the strokes toward a familiar one. That refusal is the point - the record's own candidate is BARNABY, and this hand does not give it. Ancestry's index of this certificate reads Barrasialy. What the two documents share is the given name and the initial B.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "h1907-m-maid"
+  ],
+  "exhausted": {
+   "same_hand_search": "SEARCHED. The surname's letters were measured against this clerk's own control forms by both readers: cowork-opus matched the 'rr' pair stroke-for-stroke against the 'rr' of the control word Married and the 'tt' of the given name against the crossbar habit of the control word White, and then reported that the controls give NO exemplar of this hand's s, f, g, y or capital B - which is precisely the set the surname needs. cowork-fable independently reached the same wall. Both refused the word rather than complete it. The one same-hand capital B on the sheet is in 'Burial'/'Bros' in the printed form, not the hand, so there is genuinely nothing to compare the capital with on this document.",
+   "second_instance": "NO. The mother's surname is written once. The given name HARRIETT is firm and both readers gave it; it is the surname alone that will not resolve, and the record's own candidate for it - BARNABY - is NOT what this hand gives. Both readers said so without being asked, and cowork-fable said in terms that it declined to bend the strokes toward a familiar surname.",
+   "independent_route": "Her own records, and they exist: the Fairview burial register of 1889 (image 355, already in the record) is the earliest and was written while she was being buried; her daughter Mattie's 1922 certificate (image 321) carries the same field in another hand, where two blind readers gave 'Barn[e/a]by' and 'Barney'; and the Moore x Barnaby marriage in Floyd or Clark County c. 1845-50 has never been searched. THE RECORD DOES NOT NEED THIS DOCUMENT'S SPELLING: nothing here is claimed from it, and the event that cites this certificate claims only her BIRTHPLACE, which all three records agree on."
+  }
+ },
+ {
+  "reading_id": "RT25-378-m-bp",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image_sha256": "157600473825412c",
+  "box_fractional": [
+   0.23354564755838642,
+   0.7070707070707071,
+   0.4856687898089172,
+   0.7453848833159178
+  ],
+  "scale": 2,
+  "text_read": "New York",
+  "note": "Both strong readers, controls passed. cowork-fable at HIGH confidence, arguing the capital Y against a C by its tall ascender and below-line loop. THE THIRD INDEPENDENT STATEMENT that ahn 43 was born in New York: the 1889 Fairview burial register (image 355) and Mattie's own 1922 certificate (image 321) are the others.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "h1907-m-bp"
+  ]
+ },
+ {
+  "reading_id": "RT25-378-f-name",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image_sha256": "157600473825412c",
+  "box_fractional": [
+   0.22823779193205945,
+   0.5642633228840125,
+   0.5042462845010616,
+   0.6147683733890631
+  ],
+  "scale": 2,
+  "text_read": "James Moore",
+  "note": "JAMES MOORE, both strong readers, controls passed, both at HIGH confidence - ON THE SECOND ASK, AND THE FIRST ASK WAS MY FAULT. Round 1's crop was cut at y=1670 and clipped the diagnostic top of the initial capital; cowork-opus read '[?]a[n]ces Moore', bracketed the given name, said in terms that 'the diagnostic top of this letter is OUTSIDE the crop', and explicitly REJECTED the tempting 'James' and 'Frances' on measured stroke evidence rather than accept a familiar name from a mutilated crop. That is the reader doing exactly what it is for. The crop was re-cut 50 px higher and 90 px wider under --new-evidence and both readers then gave James Moore at high confidence, cowork-opus counting three arches in an ink-density profile before naming the word and recording that it 'did not start from the name and work backwards'. The clipped round-1 run stays on the ledger as history and counts for nothing. THE FATHER OF THE DECEASED IS JAMES MOORE - the same man Mattie's own 1922 certificate (image 321) names as her father, on a record made fifteen years earlier by a different informant.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "h1907-f-name"
+  ]
  }
 ]

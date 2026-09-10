@@ -85,13 +85,13 @@ house book. Every other volume in the parish says *Ja*.
 ## Where the work stands
 
 <!--SCORECARD-START-->
-162 people · 323 sourced events · 252 imaged documents · 65 conflicts · 45 logged negative searches. Chart carries ahn 1321. 22 image-pending debts.
+162 people · 325 sourced events · 253 imaged documents · 66 conflicts · 45 logged negative searches. Chart carries ahn 1321. 22 image-pending debts.
 
 Computed 2026-09-10 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
 
 <!--TARGETS-START-->
-**Next three targets, in order** — computed from record/conflicts.json at every publish (32 open conflicts, 16 legacy untriaged); never typed by hand:
+**Next three targets, in order** — computed from record/conflicts.json at every publish (33 open conflicts, 16 legacy untriaged); never typed by hand:
 
 1. **C025 (critical) — BROUSE or BOUSE — and is the Derek to William to Eldo link actually backed by an image?** William Lawson Hunter (1936-2017), ahn 4. Resolves if: The 1936 birth certificate and the 2017 death certificate are captured from Ancestry or the Indiana State Department of Health and attached. Status: OPEN — LINK NOW IMAGED; SPELLING QUESTION REMAINS.
 2. **C036 (critical) — The chart places Valentin Werb the MILLER at ahn 164 as Michael's father. The 1801 marriage shows the miller is Michael's GRANDFATHER. How should the chart be renumbered?** The Werb line — ahn numbering is one generation out, ahn 164. Status: PARTLY ACTIONED.

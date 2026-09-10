@@ -399,5 +399,59 @@
   "established": "2026-09-10",
   "by": "E0323",
   "note": "This block is what moves her off a mis-transcribed index entry and onto her own census line. Her maiden name is Miser; Kilgore was her first husband's surname and Leer her second's."
+ },
+ {
+  "identity_id": "ID010",
+  "person_ahn": 43,
+  "source_ids": [
+   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+   "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+   "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+  ],
+  "facts": [
+   {
+    "type": "name",
+    "claim": "named as the mother of the deceased, given name HARRIETT, on her son Henry O. Moore's own 1907 certificate",
+    "from": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
+    ]
+   },
+   {
+    "type": "relationship",
+    "claim": "her son Henry O. Moore owned the Fairview cemetery lot she was buried in, which the 1889 burial register records under his name",
+    "from": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+     "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "born NEW YORK on all three records - her son's 1907 certificate, her daughter Mattie's 1922 certificate, and the 1889 Fairview register taken at her own burial",
+    "from": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+     "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ]
+   },
+   {
+    "type": "relationship",
+    "claim": "the same certificate names the deceased's father as JAMES MOORE, so the couple named is the couple at ahn 42 x 43",
+    "from": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "New Albany, Floyd County, Indiana - the town of all three records",
+    "from": [
+     "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+     "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ]
+   }
+  ],
+  "established": "2026-09-10",
+  "by": "E0325",
+  "note": "Five facts, four of them not a name, spread over three documents and three decades. What this block does NOT establish is her maiden name: both blind readers refused the surname on this certificate and neither would make it Barnaby."
  }
 ]

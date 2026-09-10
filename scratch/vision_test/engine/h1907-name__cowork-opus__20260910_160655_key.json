@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Male",
+   "name": "male",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "White",
+   "name": "white",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Laborer",
+   "name": "laborer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every word written on this ruled line, exactly as it appears."
+  }
+ },
+ "NOT_FOR_READER": true
+}

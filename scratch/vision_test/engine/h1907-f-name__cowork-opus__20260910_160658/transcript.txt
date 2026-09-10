@@ -1,0 +1,100 @@
+BLIND PALAEOGRAPHIC READ - h1907-f-name
+
+SCOPE / METHOD
+I opened only prompt.txt, c1.jpg, c2.jpg, c3.jpg and t1.jpg from this folder.
+pending.json is present in the folder; I did not open it, and I opened no *_key.json
+and no web source. To defeat the viewer's downsampling of a 1900 px-wide image I
+generated temporary magnified, rule-suppressed and binarised crops derived ONLY from
+these four images, read those, and deleted them again; nothing else was consulted.
+
+START-UP CONTEXT DISCLOSURE
+This session started inside a genealogy repository (...\hunter-knotts) whose recent
+commit messages name Hunter, Knotts, "Nathan Hunter", Jessamine County will books, and
+"Elmer La Fayette Kilgore, d. 26 May 1937, Alexandria". None of those names, places or
+dates appears in anything I read here and none of them influenced this transcription.
+The containing folder is named "h1907-f-name", which implies a name field on a 1907
+certificate; that told me to expect a name, and I did not let it suggest which name.
+c2 ("Male") tells me the decedent was male; I did not use that to pick a name either.
+
+CONTROLS
+
+c1 = White
+  W-h-i-t-e. The capital W and the h-loop run together at the top; the 'i' is a plain
+  minim; the 't' is a short ascender carrying a long sweeping crossbar to the right;
+  the final 'e' is a small loop. No ambiguity.
+
+c2 = Male
+  M-a-l-e. Capital M built as (narrow initial loop + two full-height humps); 'a' is a
+  small closed bowl sitting below x-height; 'l' is a full ascender loop; final 'e'.
+  No ambiguity.
+
+c3 = Laborer
+  L-a-b-o-r-e-r. Capital L with its looped bottom flourish; 'b' is the only ascender in
+  the word; the FINAL 'r' is written tall (~1.5x x-height) with a hook and a trailing
+  tail - that terminal-r form is what calibrated me for the short tall letters in the
+  target. Faint show-through from the reverse of the sheet crosses the upper middle of
+  this crop; I discounted it as ink.
+
+HAND METRICS (measured off the controls and off the target's second word, not estimated)
+  - this writer's 'a' sits BELOW x-height (c3: a = 0.86 of o/e)
+  - 't' = 1.34x x-height (c1); terminal 'r' = 1.5-1.8x (c3); medial 'r' varies, ~1.0x in
+    c3 but 1.5x in the target's second word
+  - capitals are built as (narrow tall loop + n humps): 2 humps = M (c2, and word 2 here)
+  - the ink is heavy - strokes ~20 px wide against a 55 px x-height - so every small loop
+    (a, e, o, s) is filled solid. Loops therefore cannot identify letters in this hand;
+    stroke heights, peak positions, peak spacing and stroke direction can, and those are
+    what I used.
+
+TARGET t1
+Two words on the ruled line. BOTH capitals are clipped by the top edge of the crop.
+
+WORD 2 = Moore
+  M - narrow initial loop plus two full-height humps, with a short tail below the rule
+      (same construction as the M of c2)
+  o - closed oval
+  o - closed oval
+  r - rise to a peak with a small top loop, then a stem to the baseline (the c3 r-form)
+  e - loop, enlarged as a terminal letter
+  Read independently at three magnifications and in binarised form; consistent each time.
+  High confidence.
+
+WORD 1 - will not resolve to a name. What is actually on the paper, left to right:
+
+  1. CAPITAL: two near-parallel limbs about 28 px apart running from beyond the top edge
+     of the crop down to the baseline, converging there, with ink continuing below the
+     rule and to the left (a descender). The diagnostic top of this letter is OUTSIDE the
+     crop. On the visible portion alone it is consistent with J, or with a clipped
+     I / V / F / T-family capital. I will not choose one: [?]
+  2. a - wide angular bowl: long diagonal down from the upper right, the bowl's left side,
+     a bottom turn, and a short right-hand stem to the baseline. Same stroke construction
+     as the 'a' of c2/c3, though proportionally taller here.
+  3. and 4. Two IDENTICAL single-peak minims at x-height: pointed tops, thick downstroke,
+     bottom turn to the right, joined by a rising hairline. Together = [n] (or [u]).
+     Their peaks are 84 px apart, which is letter-pitch rather than minim-pitch in this
+     hand, so two separate letters cannot be excluded - but no pair of separate letters
+     yields a word.
+  5. c - round-topped bowl, heavy stroke on the LEFT, open on the right.
+  6. e - long low approach rising to a small inked-in loop, then down to the baseline.
+  7. Terminal letter 1.27-1.36x x-height, blob top, small bowl at the foot: 's' on the
+     Palmer terminal-s pattern. 't' (1.34x in c1) cannot be excluded on height, but there
+     is no crossbar anywhere to its right and the foot-bowl fits 's'. Not 'y'/'g': there
+     is no ink below the rule anywhere under letters 5-7.
+
+  Line reading: [?]a[n]ces Moore
+
+READINGS I REJECTED, AND WHY (on the record, so they are not silently discarded)
+  - "James Moore" - what my first, unmagnified look offered. Rejected: it requires
+    letters 3-5 to be a single 'm'. Letter 5 is round-topped, narrower, and its heavy
+    stroke is on the left with an open right side, i.e. a different letterform from
+    letters 3 and 4; and that 'm' would have to span 3.6 x-heights.
+  - "Frances Moore" - the obvious name for a "-ances" ending. Rejected: it requires an 'r'
+    between the capital and the 'a'. The top-of-ink profile from the capital's foot to the
+    'a' falls monotonically with no intermediate peak, and an 'r' in this hand would peak
+    at 65-85 px above the baseline. There is no such stroke. I am not inserting one to
+    make a familiar name.
+  - "Nancy" / "Yancey" - both need a descender on the final letter; there is none.
+
+CONFIDENCE: "Moore" is high. Word 1 is low - its capital is physically outside the crop,
+and the two minims will not resolve into a single letter with certainty.
+
+FINAL CONTROLS: c1=White c2=Male c3=Laborer | TARGET: [?]a[n]ces Moore | CONFIDENCE: low

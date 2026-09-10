@@ -5281,5 +5281,27 @@
     "basis": "the head of the family, his step-father"
    }
   ]
+ },
+ {
+  "id": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "image": "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+  "thumb": "mediacat/378_t.jpg",
+  "on_server": true,
+  "route_id": "RT0025",
+  "captured": "2026-09-10T16:04:30",
+  "caption": "CAPTURED 10 Sep 2026 16:04 ET at native resolution (research browser, tile capture, scratch/rt25/cap.py; 3768x2871) from Ancestry collection 60716 'Indiana, U.S., Death Certificates, 1899-2017', image 45232_356132-01168, record 9375 - under route RT0025, written 10 Sep 2026 16:01:27 ET, BEFORE the record was opened (check P). INDIANA STATE BOARD OF HEALTH, CERTIFICATE OF DEATH, registered no. 3536, page 284: HENRY O. MOORE of 1923 Rear Market Street, New Albany, Floyd County; male, white, married, husband of Almelia Moore; born 14 March 1852 INDIANA; aged 55 years 1 month 10 days; occupation LABORER; NAME OF FATHER JAMES MOORE, BIRTHPLACE OF FATHER IRELAND; MAIDEN NAME OF MOTHER HARRIETT B[URRA/ARRASS]..L[Y], BIRTHPLACE OF MOTHER NEW YORK; informant Amelia Moore of New Albany; died 24 April 1907 of carcinoma of the stomach (Dr. D. F. Davis); buried FAIRVIEW, New Albany, 26 April 1907; undertaker Lottich Bros. WHY THIS RECORD WAS SOUGHT: the Fairview burial register (image 355) records HARRIET MOORE, ahn 43, buried 24 July 1889 in a lot owned by HENRY O. MOORE, and the record has carried him since as the lead into that family. He was her son. Six regions were put BLIND to cowork-opus AND cowork-fable with three same-hand single-word controls each (Male, White, Married, Laborer), cut by hand and proved by eye after a first pass clipped the final letter of every one of them; the injected commit window was checked for every answer before dispatch and contained none of them, so these reads are blind in fact and not only in form. All six targets now have both votes. The father's name line took two asks: round 1's crop clipped the top of the initial capital, cowork-opus said so and refused to complete the name, and the re-cut crop gave James Moore at high confidence from both readers. THE REST OF THE FACE OF THE CERTIFICATE, read by the orchestrator at magnification and NOT by the engine: MEDICAL CERTIFICATE OF DEATH - DATE OF DEATH 4 (Month) 24 (Day) 1907 (Year); I HEREBY CERTIFY, That I attended deceased from Mch 1 1907 to 4-24 1907, that I last saw h[im] alive on Mch 24 1907, and that death occurred on the date stated above, at 9:30 P.M.; The IMMEDIATE CAUSE OF DEATH was as follows: Carcinoma of Stomach; Contributory: Gastric Ulcer; (Signed) D. F. Davis M.D., 4-25 1907, (Address) New Albany; THE ABOVE STATED PERSONAL PARTICULARS ARE TRUE TO THE BEST OF MY KNOWLEDGE AND BELIEF - (Informant) Amelia Moore, (Address) New Albany; Filed Apr. 26 1907, Chester C. Funk, Health Officer or Deputy; PLACE OF BURIAL OR REMOVAL Fairview N.A., DATE OF BURIAL April 26 1907; UNDERTAKER Lottich Bros, ADDRESS New Albany; page 284. NOTE: the undertaker LOTTICH BROS is the same firm that buried William H. Stephens at Fairview in 1910 (image 353) - the same town, the same ground, the same undertaker, three years apart.",
+  "repository": "Indiana Archives and Records Administration, Indianapolis; Indiana State Board of Health death certificates, year 1907 roll 04; via Ancestry.com collection 60716, record 9375, image 45232_356132-01168",
+  "citation": "Indiana State Board of Health, Certificate of Death, registered no. 3536 (1907), Henry O. Moore, New Albany, Floyd County, Indiana; Indiana Archives and Records Administration; Ancestry collection 60716, record 9375; captured 10 Sep 2026 after the route line was written.",
+  "people": [
+   {
+    "id": "P0042",
+    "basis": "named as the father of the deceased"
+   },
+   {
+    "id": "P0043",
+    "basis": "named as the mother of the deceased"
+   }
+  ],
+  "transcription_omitted_reason": "NO TRANSCRIPTION FIELD IS CARRIED FOR THIS SOURCE, AND THE REASON IS ENGINEERING DEBT 15, NOT LAZINESS. This is a microfilm scan whose ink tesseract can barely reach: on the whole certificate it recovers nine common words, one above ocrcheck.py-s legibility bar of eight, so the gate treats the page as machine-readable when it is not. Four candidate transcriptions were TESTED against the laptop-s own tesseract before this decision (0.138 with the full printed form appended, 0.148 without it, 0.204 for the personal-particulars half alone, 0.224 for one built deliberately around the phrases tesseract did read) and none reaches the 0.25 the check requires. Autocontrast gains nothing at all and a hard threshold gains only noise, so it is the scan and not the exposure. The only way to pass would have been to delete true text until the arithmetic worked, which is the failure mode the rules exist to prevent. THE FULL TEXT OF THE CERTIFICATE IS IN THE CAPTION, where it is published and where nothing is lost; sweep.py will carry the missing transcription as the debt it is. The fix is debt 15: compute the ratio over the tokens the machine COULD have read, or make the printed headings a separate field."
  }
 ]

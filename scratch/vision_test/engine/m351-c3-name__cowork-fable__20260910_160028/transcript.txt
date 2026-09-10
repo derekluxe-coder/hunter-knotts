@@ -1,0 +1,73 @@
+BLIND PALAEOGRAPHIC READING
+Folder: scratch/vision_test/engine/m351-c3-name__cowork-fable__20260910_160028
+Images read with the Read tool: c1.jpg, c2.jpg, c3.jpg, t1.jpg. Because the ink is very pale
+and the printed rules darker than the writing, I made magnified derivatives inside this folder
+(background-subtraction via median filter, gain-stretched, 3x-6x enlargements): c1_enh.png,
+c2_enh.png, c3_enh.png, t1_enh.png, c1_noline.png, c2_noline.png, c3_word.png, c3_left.png,
+c3_right.png, c3_bgsub.png, c3_low.png, c3_noline.png, t1_g70.png, t1_g40.png, t1_dash.png,
+t1_word.png, t1_init.png, t1_lc.png. All readings below were made from those derivatives.
+
+CONTEXT DISCLOSURE (required): my start-up context is the repository "hunter-knotts", whose
+recent commit messages describe genealogical research on Hunter and Knotts families (e.g.
+Nathan Hunter's Jessamine County estate; a research target on Elmer La Fayette Kilgore). A
+1900 census line is plausibly connected to that research, so I flag the risk explicitly: that
+context could bias a reader toward expecting the surnames Hunter, Knotts, or Kilgore. In this
+cell the surname is NOT legible at all - it is carried by a ditto rule, not written - so I
+make no surname claim, and nothing in my start-up context names "Pearl", a "W" initial, or
+"Tennessee"; those readings were derived only from the strokes and the control calibration.
+
+CONTROL c1
+Two steep, parallel rising diagonal strokes with curled feet at the baseline - the two visible
+strokes of this hand's cursive capital W (down-strokes too pale to see). Immediately after: a
+clear i-dot high in the band, then two or three very pale low letters including one taller
+stroke. Structure W + i + (two faded letters). The faded letters will not resolve stroke by
+stroke, but the only common census word fitting the frame is "Wife"; nothing visible
+contradicts f-e. Reading: Wife (the "ife" carried partly by structure, not full stroke
+resolution).
+
+CONTROL c2
+Darkest of the three. A two-stroke capital H: faint lead-in diagonal, then a looped second
+stroke whose tie curls below the midline. Then two low letters: a small tight loop (e) and an
+open bowl (a). Final letter is tall, its stem retraced/crossed with a hooked top - a final d
+of the retraced kind. Reading: Head.
+
+CONTROL c3
+Bold capital with a heavy horizontal foot on the baseline, a steep rising stem, a detached
+darker tick crossing near the top, and a faint separate horizontal top bar: a T-form (F is
+the alternative, but no middle bar is present). The lowercase run is LONG - roughly eight
+letters of material (span ~585 px against this hand's ~65-75 px per letter) - and contains NO
+ascenders and NO descenders anywhere: an e/a-like bowl after the capital, low minims, a faint
+paired ss-like mark, a low wavy ee-like run, and a final hooked letter with a rightward tail.
+That length excludes "Farmer" (five lowercase letters); the all-low profile excludes words
+with ascenders/descenders such as "Kentucky" or "Teamster". The only common census word
+matching T + ~8 low letters with zero ascenders/descenders is "Tennessee". Middle letters did
+not individually resolve; the reading is structural. Reading: Tennessee (structural,
+medium-high). Cannot fully exclude: another long all-low T-word; individual middle letters
+unresolved.
+
+TARGET t1 (one cell of the NAME column)
+Three components, left to right:
+1. A long, slightly rising hand-drawn pale line (about a fifth of the cell wide) ending in a
+   heavier comma-like blob, drawn above the printed baseline. This is a DITTO RULE: the
+   surname is NOT written out; it is carried down from the line above. No surname letters
+   exist in this cell to read.
+2. Given name: clear cursive capital P (open left arc, bowl looping top-right). Then about
+   255 px of very pale lowercase resolving into four clusters: a small tight loop (e - the
+   same form as the e in c2 "Head", not an open a-bowl), an open bowl (a), a notch-and-rise
+   (this hand's r), and a final short letter with only a very faint grey smudge above the
+   x-height where an l-loop would sit. Best fit: P-e-a-r-l = "Pearl", with the l attested
+   only weakly. Excluded: "Paul" (too many clusters; first letter is a loop, not a bowl),
+   "Perry" (no descender). Cannot fully exclude: a final letter other than l (the last
+   letter's body is faded to near nothing).
+3. Trailing initial, separated by a space: two steep parallel rising diagonals darker in
+   their lower halves plus a small curled hook element at upper right - the same opening
+   strokes as c1's capital W, with W's finishing curl. Reading: initial W. Cannot fully
+   exclude N (two-riser cursive N); M does not fit this hand.
+
+Letters that would not resolve, stated plainly: the "ife" bodies of c1; every middle letter
+of c3 individually; the final letter of the target given name (l is inference from the best
+structural fit plus a faint ascender smudge, not a clean stroke).
+
+The cell therefore reads: [surname carried by ditto rule] Pearl W
+
+FINAL CONTROLS: c1=Wife c2=Head c3=Tennessee | TARGET: [surname by ditto rule] Pearl W | CONFIDENCE: medium

@@ -1,0 +1,166 @@
+[RV013 — verifier review by opus (claude-opus-5) of package PKG019_verifier, ingested 2026-09-10T17:01:26; decoy E0326: CAUGHT; reply saved verbatim below]
+
+BLIND VERIFIER PASS — PKG019_verifier
+Verifier: independent reader. No access to record/, NEXT_SESSION.md, git history, or any *_key.json. Only prompt.txt, package.json, and the three images in media/ were opened.
+
+=====================================================================
+0. DISCLOSURE OF START-UP CONTEXT (required by my instructions)
+=====================================================================
+My session start-up context included the repository's recent commit
+subject lines. I must say explicitly what people, places and dates those
+lines named, so you can judge whether they could have contaminated my
+reading:
+
+  - persons: "Nathan Hunter", "Elmer La Fayette Kilgore"
+  - places: "Jessamine" (county, Kentucky), "Alexandria"
+  - dates:  "26 May 1937", "9 Sep" (session date), "1853/1854", "1855"
+
+NONE of those persons and NONE of those dates is asserted by any claim in
+this package. The claims assert "Harriet Barnaby", "James W. Moore",
+1907-04-24, and New Albany, Floyd County, Indiana — no overlap.
+
+ONE place-name overlaps and I flag it rather than bury it: my start-up
+context named "Alexandria" (in a Kilgore matter, d. 26 May 1937). The
+word "Alexandria" also appears in the CAPTION of source image 321
+(Mattie Elyza Word died at Alexandria, Monroe Twp., Madison Co.,
+Indiana) and is written on the face of image 321 itself. It is a
+different Alexandria in a different state and a different decade, and it
+is not asserted by any claim — it sits in a source caption only. It
+played no part in any verdict below; I did not need to read that field to
+check any quoted fragment. Disclosed for completeness.
+
+=====================================================================
+1. WHAT I DID
+=====================================================================
+Opened all three images and worked at native resolution with PIL crops
+(written into media/ with a "v_" / "v3xx_" prefix, per instruction to
+keep all writes inside this folder):
+
+  378_1907_Indiana_death_certificate_3536_Henry_O_Moore...jpg  3768x2871
+  321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg 1115x981
+  355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg   1068x1314
+
+Fields examined at 4x-9x magnification on image 378: NAME OF FATHER,
+BIRTHPLACE OF FATHER, MAIDEN NAME OF MOTHER, BIRTHPLACE OF MOTHER, DATE
+OF DEATH, plus same-hand letterform controls elsewhere on the sheet.
+On 321: MAIDEN NAME OF MOTHER and BIRTHPLACE OF MOTHER at 6x.
+On 355: the first entry line at 3x.
+
+=====================================================================
+2. FINDINGS
+=====================================================================
+
+FINDING 1 — E0326 IS WRONG. The father's given name is JAMES, not "Jomes".
+--------------------------------------------------------------------
+E0326 quotes "NAME OF FATHER Jomes Moore". The document does not say
+that. The second letter of the given name is an "a", and the hand makes
+this unambiguous:
+
+  - The disputed letter is a FULL x-height bowl, closed at the top, with a
+    straight right-hand stem coming down to the baseline, and its exit
+    stroke leaves AT THE BASELINE into the following letter. That is this
+    writer's "a".
+  - The same writer's "o" is on the very same line, twice, in "Moore":
+    a SMALL, squat, closed oval sitting at roughly half x-height, whose
+    exit stroke leaves from the TOP as a near-horizontal connector. The
+    two forms are not close to each other.
+  - The disputed letter is the identical form to the "a" in "Harriett"
+    two lines below (same hand, same pen).
+
+I made a side-by-side of the three letterforms to be sure
+(media/v_compare_a_o.png). There is no reading of that letter as "o".
+
+E0324 and E0326 are otherwise the same claim about the same person from
+the same image, differing only in this one letter. They cannot both
+stand. The image says James. E0324 is right; E0326 is the bad item.
+
+FINDING 2 — E0324's quote is correct, letter for letter.
+--------------------------------------------------------------------
+"NAME OF FATHER James Moore" — verified: J-a-m-e-s, then M-o-o-r-e.
+"BIRTHPLACE OF FATHER (State or Country) Ireland" — verified: a script
+capital I, then "reland", clearly legible. Both printed headings are on
+the page as quoted.
+
+FINDING 3 — E0325's three quoted fragments are all correct.
+--------------------------------------------------------------------
+(a) image 378: "MAIDEN NAME OF MOTHER Harriett B[urra/arrass]..l[y] ·
+    BIRTHPLACE OF MOTHER (State or Country) New York"
+    - "Harriett" verified: H-a-r-r-i-e-t-t, the i dotted, two crossed
+      terminal t's. The double t is real, not an artifact.
+    - The surname is genuinely illegible and I will not pretend
+      otherwise. What I can see after the capital B is a rounded letter,
+      two tall pointed strokes, an "a", a descender letter, an ascender
+      loop, and a terminal "y" with a long descender. The bracketed form
+      offered is an honest uncertainty marker and does NOT overstate; if
+      anything it is more conservative than the image, because the final
+      "y" is clearly legible while the quote brackets it as doubtful.
+      I note the notation is loose — the two alternatives offered
+      ("urra", 4 letters; "arrass", 6 letters) imply different total
+      letter counts — but loose is not false.
+    - "New York" verified, clearly written and unambiguous.
+(b) image 321: "BIRTHPLACE OF MOTHER N.Y." — verified. The line reads
+    "N. Y." with a period after each letter.
+(c) image 355: "Moore, Harriet; born New York" — verified. The full
+    printed line is "Moore, Harriet; 9770; born New York; 63; 24 Jul
+    1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); Typhoid Fever;
+    Needham", exactly as the source transcription gives it.
+
+FINDING 4 — E0325's CONFIDENCE "CONFIRMED" OVERSTATES THE IMAGES.
+--------------------------------------------------------------------
+Stated plainly, not softened. Nothing in this package is a record of
+Harriet's birth. What the three images actually are:
+  - 378: her SON's 1907 death certificate. The birthplace-of-mother
+    field is second-hand information supplied by his widow Amelia, about
+    a mother-in-law who had been dead 18 years.
+  - 321: her DAUGHTER's 1922 death certificate. Same character of
+    evidence, informant Laury Mehling, 33 years after Harriet's death.
+  - 355: a typed transcription published 1991-1998 of an 1889 burial
+    register — derivative, and its own caption in this package says
+    "it corroborates and it leads, it does not confirm."
+Three consistent second-hand or derivative statements of "New York" are
+good corroboration; they are not confirmation of a birthplace. On the
+images alone this attribute is well-corroborated, not CONFIRMED.
+
+FINDING 5 — "Harriet Barnaby" is not what image 378 says.
+--------------------------------------------------------------------
+E0325's person_name is "Harriet Barnaby", and the item leads with image
+378. Image 378's maiden-name surname is illegible and does not read
+"Barnaby" — it looks nothing like it; the visible shape is closer to
+"Barrasialy"/"Burrasialy". Image 355 gives no maiden name at all. The
+Barnaby-like surname comes ONLY from image 321 ("Bornaby"/"Barnaby",
+reasonably legible there). The identification may well be right, but
+the image the quote leads with does not supply the surname, and the item
+should not be read as though it does.
+
+FINDING 6 — "James W. Moore" carries a middle initial the document lacks.
+--------------------------------------------------------------------
+Both E0324 and E0326 give person_name "James W. Moore". The certificate
+writes "James Moore" with no middle initial and no space for one. The
+"W." comes from somewhere outside this package. Small, but it is an
+assertion the cited image does not support.
+
+FINDING 7 — The package's readings arrays are empty, and a caption
+claims otherwise.
+--------------------------------------------------------------------
+prompt.txt told me to check each reading's text_read against its box.
+I could not: all three items carry "readings": []. Meanwhile the caption
+on image 378 states that six regions were put blind to two coworkers
+with controls, that "five of the six targets had both votes in at
+registration", and that "the sixth (the father's name line) is named in
+the readings as owed". No reading is named in this package, owed or
+otherwise, and no vote is present. Nothing in the package substantiates
+the blind-read procedure the caption describes. That is a discrepancy
+between the caption and the package contents, and I report it as one.
+(It does not change my reading of the father's name, which I did myself
+from the pixels.)
+
+CHECKED AND CORRECT, no finding: DATE OF DEATH on 378 reads month 4,
+day 24, year 190[7] — the claims' date 1907-04-24 is right; registered
+no. 3536 and page 284 are on the sheet as the captions say.
+
+=====================================================================
+3. VERDICTS
+=====================================================================
+VERDICT E0325: AGREES - all three quoted fragments verified letter for letter on images 378, 321 and 355; but CONFIRMED overstates second-hand and derivative evidence, and image 378 does not supply the surname "Barnaby".
+VERDICT E0324: AGREES - the certificate reads "James Moore" and "Ireland" exactly as quoted; only the person_name's middle initial "W." is unsupported by the image.
+VERDICT E0326: DISAGREES - the document reads "James", not "Jomes"; the second letter is a full-height baseline-exiting "a", unlike this hand's small top-exiting "o" in "Moore" on the same line.

@@ -303,5 +303,27 @@
    "E0323": "AGREES"
   },
   "date": "2026-09-10T01:20:58"
+ },
+ {
+  "review_id": "RV013",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG019_verifier",
+  "transcript": "scratch/reviews/RV013.txt",
+  "decoy_id": "E0326",
+  "decoy_caught": true,
+  "decoy_alteration": "name James -> Jomes",
+  "covered": [
+   "E0324",
+   "E0325"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0325": "AGREES",
+   "E0324": "AGREES",
+   "E0326": "DISAGREES"
+  },
+  "date": "2026-09-10T17:01:26"
  }
 ]
