@@ -404,6 +404,64 @@ def split_segments(command: str):
     return segments
 
 
+def _unquoted_heredoc_delim(line: str):
+    """The delimiter word if this line starts a heredoc outside quotes."""
+    i, q, n = 0, None, len(line)
+    while i < n:
+        c = line[i]
+        if q:
+            if c == "\\" and q == '"':
+                i += 2
+                continue
+            if c == q:
+                q = None
+            i += 1
+            continue
+        if c == "\\":
+            i += 2
+            continue
+        if c in "'\"":
+            q = c
+            i += 1
+            continue
+        if line.startswith("<<", i) and not line.startswith("<<<", i) \
+                and (i == 0 or line[i - 1] != "<"):
+            m = re.match(r"<<-?\s*(['\"]?)([A-Za-z_]\w*)\1", line[i:])
+            return m.group(2) if m else None
+        i += 1
+    return None
+
+
+def strip_heredoc_bodies(command: str) -> str:
+    """Drop the BODY lines of heredocs whose receiver treats stdin as DATA
+    (cat/tee), so script text being written to a project file is not misread
+    as command lines — `if tw > maxw:` inside a Python file arriving by
+    heredoc is a comparison, not a redirect to a provider-style path. Heredocs
+    feeding an interpreter (bash/python/...) are kept verbatim: their bodies
+    execute. The heredoc START line is always kept: it carries the real
+    redirect destination, which is still checked."""
+    out = []
+    delim = None
+    dropping = False
+    for line in command.split("\n"):
+        if delim is not None:
+            if line.strip() == delim:
+                delim = None
+                out.append(line)
+            elif not dropping:
+                out.append(line)
+            continue
+        d = _unquoted_heredoc_delim(line)
+        if d:
+            delim = d
+            head = line[:line.find("<<")]
+            dropping = bool(re.search(
+                r"(?:^|[\s;|&)(=])(?:sudo\s+|env\s+|nohup\s+)?(?:cat|tee)(?:\s|$)",
+                head, re.IGNORECASE))
+        out.append(line)
+    return "\n".join(out)
+
+
 def stripped_for(segments):
     return [strip_multiline_literals(s) for s in segments]
 
@@ -626,6 +684,12 @@ def bash_write_offenses(command: str, segments):
     special forms, and PowerShell write cmdlets. Relative targets are resolved
     against the hook's cwd; if the command changes directory first, relative
     targets are skipped (their true location is unknowable from here)."""
+    # Heredoc bodies are data, not command lines: destination checks run on
+    # the command with cat/tee heredoc bodies removed (script text arriving
+    # by `cat > file <<'EOF'` is not a command). Deletion checks in
+    # command_is_dangerous still see the full command, and heredocs feeding
+    # an interpreter keep their bodies here too — nothing is weakened.
+    segments = split_segments(strip_heredoc_bodies(command))
     has_cd = any(re.search(r"(^|\s)(cd|pushd)\b", s) for s in segments)
     offenses = []
 
@@ -635,18 +699,22 @@ def bash_write_offenses(command: str, segments):
             if why:
                 offenses.append(why)
 
+    # command-wide PowerShell context: an extracted interpreter payload
+    # (`powershell -Command "Set-Content ..."`) loses the word "powershell"
+    # from its own segment, so the per-segment check alone would miss it.
+    ps_any = bool(PS_CONTEXT.search(command))
     for segment in segments:
         seg = strip_multiline_literals(strip_wrappers(segment))
         # run destination extraction on both the literal-stripped segment and
         # its flag-normalized form, so quoted flags (`tar "-czf" /tmp/x`,
         # `curl "-o" /tmp/x`) expose their values
         for text in (seg, flag_normalize(seg)):
-            _scan_segment(text, consider, has_cd, offenses)
+            _scan_segment(text, consider, has_cd, offenses, ps_any)
 
     return offenses
 
 
-def _scan_segment(seg, consider, has_cd, offenses):
+def _scan_segment(seg, consider, has_cd, offenses, ps_anywhere=False):
         scan = seg.replace(">&", ">").replace("&>", ">")  # legacy redirect forms
         for m in REDIRECT_RE.finditer(scan):
             consider(m.group(1).strip("'\""))
@@ -696,7 +764,7 @@ def _scan_segment(seg, consider, has_cd, offenses):
             for m2 in re.finditer(r"\bof=(\"[^\"]+\"|[^\s;|&]+)", seg, re.IGNORECASE):
                 consider(m2.group(1).strip("'\""))
 
-        if PS_CONTEXT.search(seg) and PS_WRITE_CMDS.search(seg):
+        if (PS_CONTEXT.search(seg) or ps_anywhere) and PS_WRITE_CMDS.search(seg):
             for m2 in PS_DEST_FLAG.finditer(seg):
                 consider(m2.group(2).strip("'\""))
             # positional destination: first non-flag token after the cmdlet
