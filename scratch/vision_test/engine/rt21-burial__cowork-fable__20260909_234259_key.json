@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Male",
+   "name": "male",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "White",
+   "name": "white",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "farmer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every handwritten word and figure on this line, left to right, exactly as written."
+  }
+ },
+ "NOT_FOR_READER": true
+}

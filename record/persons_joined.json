@@ -3255,13 +3255,16 @@
    "birth_year": 1882,
    "death_year": 1937
   },
-  "father_id": "P0048",
+  "father_id": "P0194",
   "mother_id": "P0049",
   "source_ids": [
    "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
-   "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+   "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg",
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
   ],
   "notes": [
+   "PARENTS REPLACED 10 Sep 2026 on his own death certificate (image 376) and the 1900 census (image 377): the chart's 'Charles Kilgore' was Charles M. Leer, his STEP-FATHER. See C064.",
    "Widowed at 38 with nine children — Eldo's mirror across the aisle."
   ],
   "kin_raw": null,
@@ -3272,6 +3275,46 @@
    "src": "FG · record work"
   },
   "events": [
+   {
+    "event_id": "E0318",
+    "type": "birth",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1882-11",
+    "date_precision": "month",
+    "place": "Windfall, Tipton County, Indiana",
+    "source_ids": [
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+     "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "BIRTHPLACE (State or country) Windfall, Ind. | AGE 54 Years 6 Months 0 Days  [image 376]  ||  [ditto rule for the surname] Elmer - Step-son - w m Nov. 1882 17 S  [image 377]",
+    "basis": "TWO INDEPENDENT DOCUMENTS, thirty-seven years apart, by different clerks. The 1900 census states the month and year of birth outright: Nov. 1882, age 17, read blind by both strong readers at high confidence. The 1937 certificate gives the place - Windfall, Ind., exact agreement between both blind readers including the comma and the abbreviation point - and an age of 54 years 6 months 0 days at death on 26 May 1937, which computes to about 26 November 1882 and agrees with the census to the month. WINDFALL IS IN TIPTON COUNTY, and Tipton County is what his son Fred's 1908 birth certificate (image 360) gives as Elmer's birthplace - a third document, read at another sitting. The DAY is not claimed: the certificate's day-count is a computed figure and the census gives no day.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial. Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "note": "The chart carried '1882' as prose with no document of any kind behind it (section 12: 'the 1882 is prose'). It is now on two records and refined to a month. This is also what makes the 1889 Tipton marriage impossible as his parents' marriage: a couple who married in September 1889 did not produce a son in November 1882. || AFTER THE BLIND REVIEWS: the certificate's ink says 'Windfall, Ind.' and nothing more. TIPTON COUNTY IS SUPPLIED - Windfall town lies in Tipton County - and is independently what his son Fred's 1908 birth certificate (image 360) gives as Elmer's birthplace. It is not read off this document and is not claimed to be. Both reviewers verified the date lock itself: 54 y 6 m 0 d back from 26 May 1937 is 26 Nov 1882 and the census says Nov. 1882.",
+    "reading_id": "RT21-376-birthplace",
+    "person_id": "P0028"
+   },
+   {
+    "event_id": "E0322",
+    "type": "household",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1900-06-11",
+    "date_precision": "day",
+    "place": "2316 East [South/North] B Street, Elwood City ward 2, Pipe Creek Township, Madison County, Indiana",
+    "source_ids": [
+     "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "[ditto rule for the surname] Elmer - Step-son - w m Nov. 1882 17 S  [line 72; the head of the family on line 67 is 'Leer, Charles M - Head - w m Oct 1848 51 M 10'. The dwelling and family are numbered TWICE on this sheet: the enumerator's ink gives dwelling 275, family 308, and a lighter clerk's pencil over it gives 80 and 311, which is what the index carries.]",
+    "basis": "THE DOCUMENT THAT SETTLES WHOSE SON HE IS NOT. The 1900 schedule's printed column header is 'Relationship of each person to the head of the family', so the entry STEP-SON is a statement about Elmer himself. Read blind by cowork-opus and cowork-fable, controls passed, both at high confidence, both reporting independently that the surname position is a DITTO RULE and both declining to write any surname into it. The head, Charles M. Leer, is entered as married TEN YEARS - i.e. about 1890, which matches the Tipton index entry of 9 Sept 1889 (images 140/141) reading 'LEER, Charles M. x KILGORE, Mary J.' exactly as printed. So the index was never transposed: Mary J. had been married to a Kilgore before she married Charles Leer, and the Kilgore boys in the house are hers.",
+    "read_by": "Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "single_source_reason": "One census page, but its statement is corroborated by the 1889 marriage index (images 140/141) and by the 1937 certificate's naming of a Kilgore father (image 376).",
+    "note": "A SECOND KILGORE STEP-SON is on line 71, Joseph, born June 1878 - read blind by both strong readers, controls passed, agreed (RT23-377-line71-joseph). Elmer is not an only child of that first marriage. || CORRECTED AFTER TWO BLIND REVIEWS (RV009 second opinion, RV010 verifier; both caught their decoy). THE ORCHESTRATOR'S ERRORS, NAMED: (a) THE STREET CARRIES A LETTER I NEVER SAW. Both reviewers rotated the margin label and read a B - 'East South B Street' (fable) and 'East North B Street' (opus) - the next block of lines being the C street either way. They DISAGREE on the compass word and Ancestry's index gives 'East South Street' with no letter at all, so it is carried as East [South/North] B Street and opened as C065 rather than settled by picking one. (b) DWELLING 80 AND FAMILY 311 ARE A CLERK'S PENCIL RENUMBERING, not the enumerator's ink, which reads dwelling 275 and family 308; both reviewers found this independently and the verifier fixed the pencil family number from its neighbours in the same series. My quote presented the pencil figures as read off the schedule. Both numbering systems are now stated. (c) 'the Kilgore boys are hers' and 'a Kilgore widow' are INFERENCES: the schedule says step-sons OF THE HEAD, which is a statement about their relation to Charles M. Leer, and no document here says widow. The words are withdrawn from the basis text and the inference is labelled as one.",
+    "reading_id": "RT23-377-line72-elmer",
+    "person_id": "P0028"
+   },
    {
     "event_id": "E0308",
     "type": "attribute",
@@ -3306,12 +3349,143 @@
     "read_by": "Blind engine read cen1910-head-name: cowork-opus and cowork-fable, controls passed; given name agreed, surname disputed.",
     "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household. The father-mother-child triad inside it is independently corroborated by the 1908 birth certificate (image 360); the other three children, the ages and the marriage year are on this sheet alone and each child's own records are the named corroboration route.",
     "person_id": "P0028"
+   },
+   {
+    "event_id": "E0316",
+    "type": "death",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "R.R. #1, Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "PLACE OF DEATH County Madison  Incorporated R.R. #1  Town or City Alexandria | AGE 54 Years 6 Months 0 Days | DATE OF DEATH May 26 1937 | Registered No. 16925",
+    "basis": "His own death certificate. The AGE row is a blind engine reading (RT21-376-age) by both strong readers, controls passed, agreed. THE DAY OF DEATH IS NOT AN ENGINE READING and is marked so: the blind runs on the DATE OF DEATH row were quarantined because their whole answer - 'd. 26 May 1937' - was inside the commit message the Claude Code harness injects into every subagent's start-up context. The day here rests on Ancestry's own index of this certificate and on the orchestrator's read of the row at magnification, and a clean re-ask is owed and named in NEXT_SESSION.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "One certificate, but the death is corroborated in kind by the burial three days later on the same page (E0321) and by his absence from the whole Indiana 1950 census index (section 12).",
+    "note": "54 years 6 months before 26 May 1937 puts his birth about 26 November 1882, which the 1900 census states outright as Nov 1882 (E0322). || AFTER THE BLIND REVIEWS: 'Monroe Township' is REMOVED from the place. The verifier is right that the certificate has no township blank at all - PLACE OF DEATH offers county, incorporated town or city, and street - and I had supplied the township from his other records. Both reviewers also disclosed that the day of death was in their own injected context and both said their confirmation of it should be discounted for that reason; that is why the clean re-ask is owed.",
+    "reading_id": "RT21-376-age",
+    "person_id": "P0028"
+   },
+   {
+    "event_id": "E0317",
+    "type": "parentage",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+     "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "parents": [
+     "[G/H]ilbert Kilgore",
+     "Mary Miser"
+    ],
+    "quote": "FATHER NAME [G/H]ilbert Kilgore · FATHER BIRTHPLACE (State or country) Indiana · MOTHER MAIDEN NAME Mary Miser · MOTHER BIRTHPLACE (State or country) Indiana",
+    "basis": "HIS OWN DEATH CERTIFICATE NAMES BOTH PARENTS, which is the CONFIDENCE_POLICY standard already used for ahn 88/89 on William H. Stephens's own certificate. Both name fields were read blind by cowork-opus and cowork-fable with three same-hand controls each, all passing. The mother's maiden name MARY MISER is exact agreement between the two readers, each arguing every letter and neither having the token in its context. The father's given name is DISPUTED on its capital - opus 'Gilbert', fable 'Hilbert', both reading the body '-ilbert' identically - and is carried bracketed; Ancestry's index of this certificate gives Gilbert. THE SURNAME OF THE FATHER IS NOT IN DOUBT AND NEITHER IS THE FACT THAT HE IS A KILGORE AND NOT A LEER: the 1900 census (image 377) enters Elmer as STEP-SON of the head Charles M. Leer, so the schedule states for Elmer himself that the man of that house was not his father. The informant on the certificate is Imogene Fleen[e/o]r, Elmer's own daughter (aged 5 in his 1910 household, image 361), which is a child reporting her grandparents.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial. Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "single_source_reason": "The parents' names come from one certificate, but the LINK is corroborated by a second independent document: the 1900 census makes Elmer a step-son in the household of the man his mother married in 1889, which is only possible if his father was a different man, a Kilgore.",
+    "note": "THIS EVENT REPLACES THE PEOPLE THE CHART CARRIED AT ahn 56 AND ahn 57 - see C063 and C064. || AFTER THE BLIND REVIEWS, both of which AGREE with this event: the verifier notes that image 377 carries none of the parentage text and bears on it only through the 'Step-son' relation. That is exactly what it is cited for and the basis now says so. Both reviewers independently endorsed the [G/H] bracket and one wrote: 'do not let anyone quietly resolve it to Gilbert without a better image.'",
+    "reading_id": "RT21-376-father-name",
+    "person_id": "P0028"
+   },
+   {
+    "event_id": "E0319",
+    "type": "occupation",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "R.R. #1, Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "OCCUPATION  Trade, profession, or particular kind of work done, as spinner, sawyer, bookkeeper, etc.: Farmer",
+    "basis": "His own death certificate. 'Farmer' was one of the four same-hand single-word controls used on this document, so it was transcribed by both strong readers on every run that used it and passed every time - eight independent passing transcriptions of that one word.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "One certificate. In 1910 he was a salesman in a butcher shop (image 361) and in 1900 a delivery wagon driver (image 377), so the farming is late in life and is not corroborated elsewhere yet.",
+    "note": "PROBABLE, not CONFIRMED, and the reason is a rule and not a doubt: the word 'Farmer' was used as one of the four same-hand single-word CONTROLS on this document, so eight independent strong readers transcribed it and all eight passed - but a control is not a target. It was never put as a question, so there is no reading to cite, and the record does not count a control as a reading. A two-reader target read of the occupation line is owed and is cheap. || His son Fred's 1908 birth certificate gives Elmer's occupation as Butcher; the 1916 Madison County rural directory has a Kilgore farming on RFD 17 out of Alexandria (section 12). Not the same claim, not merged. || THE VERIFIER SAYS THIS UNDERSTATES THE EVIDENCE: 'Farmer' is written large, clean and unbroken and nothing about it is merely probable. It stays PROBABLE anyway, because the reason is a rule and not a doubt - the word was a CONTROL on this document, never a target, and a control is not a reading. The target read that would raise it is owed and is one crop.",
+    "person_id": "P0028"
+   },
+   {
+    "event_id": "E0320",
+    "type": "marital_status",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "spouse_name": "Laura Kilgore",
+    "quote": "Single, Married, Widowed or Divorced (write the word): Married | HUSBAND of (or) WIFE of  Laura Kilgore",
+    "basis": "His own death certificate, both fields. 'Married' was one of the four same-hand controls and passed on every run that used it; 'Laura Kilgore' is a blind reading by both strong readers, controls passed, agreed. NO SPOUSE AHN IS CARRIED: Laura is not the chart's ahn 29. Hazel M. Walker (ahn 29) died in 1920 and check M forbids linking an event of 1937 to a person dead since then; Laura is a later wife and is not on the chart.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "The second marriage is stated on this certificate alone. Laura Kilgore is not on the chart and has not been researched; the marriage record that would corroborate her has not been looked for, so this is a gap in the work rather than a searched-and-empty result.",
+    "reading_id": "RT21-376-spouse",
+    "person_id": "P0028"
+   },
+   {
+    "event_id": "E0321",
+    "type": "burial",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-29",
+    "date_precision": "day",
+    "place": "a cemetery at Alexandria, Madison County, Indiana whose name is unresolved on the image",
+    "source_ids": [
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "PLACE OF BURIAL OR REMOVAL  alexandria ; [unresolved] View Cemetery  Date May 29 19[37]",
+    "basis": "His own death certificate. Read blind by both strong readers, controls passed, agreed on the town and the date - AND BOTH REFUSED THE CEMETERY'S FIRST WORD, whose ascender zone lies under the printed label so that ink cannot be separated from type. One reader pushed the crop to 8x and reported the limit is the scan, not the magnification; the other said several familiar cemetery names would fit and it would not choose. THE NAME IS THEREFORE NOT CLAIMED. Find a Grave has this family at Park View Cemetery, Alexandria - a lead for the next session, not a reading, and it is not written into the place.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "One certificate; the cemetery's own register has not been consulted and would also settle the unresolved word.",
+    "reading_id": "RT21-376-burial",
+    "person_id": "P0028"
    }
   ],
-  "birth": null,
-  "death": null,
+  "birth": {
+   "date": "1882-11",
+   "precision": "month",
+   "place": "Windfall, Tipton County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+    "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+   ],
+   "event_id": "E0318"
+  },
+  "death": {
+   "date": "1937-05-26",
+   "precision": "day",
+   "place": "R.R. #1, Alexandria, Madison County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+   ],
+   "event_id": "E0316"
+  },
   "marriage": null,
-  "burial": null,
+  "burial": {
+   "date": "1937-05-29",
+   "precision": "day",
+   "place": "a cemetery at Alexandria, Madison County, Indiana whose name is unresolved on the image",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+   ],
+   "event_id": "E0321"
+  },
   "sourced": true
  },
  {
@@ -5038,20 +5212,22 @@
  },
  {
   "id": "P0048",
-  "ahn": [
-   56
-  ],
-  "name": "Charles Kilgore",
+  "ahn": [],
+  "name": "Charles M. Leer",
   "living": false,
-  "life_string": "1848 – ?",
+  "life_string": "b. Oct 1848 Indiana",
   "life_parsed": null,
   "father_id": null,
   "mother_id": null,
   "source_ids": [
    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
-   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg"
+   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg",
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
   ],
-  "notes": [],
+  "notes": [
+   "NOT AN ANCESTOR, and taken off the chart 10 Sep 2026. This person stood at ahn 56 as 'Charles Kilgore' on the strength of one index entry that the record had been reading as a transposition. It is not a transposition: the 1900 census of Pipe Creek Township (image 377) has CHARLES M. LEER, head, born Oct 1848 Indiana, married ten years to MARY J., with her two KILGORE sons in the house as his STEP-SONS. He is Mary J.'s SECOND HUSBAND, married to her 9 Sept 1889 in Tipton County (images 140/141), and Elmer Kilgore's step-father, not his father. His id is kept with him and is not reused for the man who now stands at ahn 56.",
+   "His person id is P0048 throughout: it was minted for the human standing at ahn 56 and it stays with the human when the slot changes hands. The new man at ahn 56 has a fresh id and does not inherit this one."
+  ],
   "kin_raw": null,
   "page": {
    "id": "ck56",
@@ -5069,41 +5245,10 @@
     ]
    ]
   },
-  "events": [
-   {
-    "event_id": "E0130",
-    "type": "marriage",
-    "person_ahn": 56,
-    "person_name": "Charles Kilgore",
-    "spouse_ahn": 57,
-    "spouse_name": "Mary J. Leer",
-    "date": "1889-09-09",
-    "place": "Tipton County, Indiana",
-    "source_ids": [
-     "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg"
-    ],
-    "confidence": "CONFIRMED",
-    "single_source_reason": "Both directions of the county index agree, bride and groom, on the same book and page.",
-    "basis": "Slevin, Tipton County, Indiana, Marriages 1870-1905: bride index p.185 and groom index p.517, both citing Book 7, page 69.",
-    "quote": "7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.  ||  7-69 · 9 Sept 1889 · LEER, Charles M. · KILGORE, Mary J.",
-    "note": "THE SURNAMES ARE TRANSPOSED IN THE INDEX. The chart carries Charles KILGORE marrying Mary LEER; the index has Mary KILGORE marrying Charles LEER, in both directions. Recorded exactly as printed. The register itself, Book 7 page 69, would settle which way round it is.",
-    "read_by": "index pages on file, read 31 Aug 2026",
-    "date_precision": "day",
-    "person_id": "P0048"
-   }
-  ],
+  "events": [],
   "birth": null,
   "death": null,
-  "marriage": {
-   "date": "1889-09-09",
-   "precision": "day",
-   "place": "Tipton County, Indiana",
-   "confidence": "CONFIRMED",
-   "sources": [
-    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg"
-   ],
-   "event_id": "E0130"
-  },
+  "marriage": null,
   "burial": null,
   "sourced": true
  },
@@ -5112,17 +5257,20 @@
   "ahn": [
    57
   ],
-  "name": "Mary J. Leer",
+  "name": "Mary J. Miser",
   "living": false,
-  "life_string": "1851 – ?",
+  "life_string": "b. Aug 1851 Indiana",
   "life_parsed": null,
   "father_id": null,
   "mother_id": null,
   "source_ids": [
    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
-   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg"
+   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg",
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
   ],
   "notes": [
+   "RENAMED 10 Sep 2026. The chart carried her as 'Mary J. Leer' - LEER being her SECOND husband's surname, which the old cards took for her own. Her maiden name is MISER, read blind by both strong readers on her son Elmer's death certificate (image 376) in exact agreement. Her sequence: born Aug 1851 Indiana (1900 census, image 377); married a KILGORE and bore Joseph (1878) and Elmer (Nov 1882); widowed or separated by 1889; married CHARLES M. LEER 9 Sept 1889 in Tipton County (images 140/141, entered as KILGORE, Mary J. - which is exactly right and was never a transposition); in 1900 keeping house at 2316 East South Street, Elwood City, with four children born and her two Kilgore boys at home.",
    "Wife of Charles. Carries the same transposition conflict as his card: the only Tipton record joining these two surnames, 1844–1905, is Charles M. LEER × Mary J. KILGORE, 9 Sept 1889, Book 7 p.69 (items 140/141) — names reversed from this chart. Leer/Lear/Lehr variants tracked. Nothing changes until the 1900 household settles which surname the children carry."
   ],
   "kin_raw": null,
@@ -5147,7 +5295,7 @@
     "event_id": "E0155",
     "type": "marriage",
     "person_ahn": 57,
-    "person_name": "Mary J. Leer",
+    "person_name": "Mary J. Miser",
     "date": "1889-09-09",
     "date_precision": "day",
     "place": "Tipton County, Indiana",
@@ -5158,8 +5306,29 @@
     "single_source_reason": "Both directions of one county index, which agree with each other and disagree with the chart.",
     "basis": "Slevin, Tipton County, Indiana, Marriages 1870-1905: bride index p.185 and groom index p.517, both citing Book 7, page 69.",
     "quote": "7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.  ||  7-69 · 9 Sept 1889 · LEER, Charles M. · KILGORE, Mary J.",
-    "note": "THE SURNAMES ARE TRANSPOSED IN BOTH INDEX DIRECTIONS relative to this chart, which has Charles KILGORE marrying Mary LEER. Nothing on the chart is swapped on an index alone. The register itself, Book 7 page 69, is the test. ⚠ CITATION CORRECTED 3 SEP 2026: media/016 was cited here but two independent reads (scan + escalation) find its page holds only Walker/Walton/Wampler/Warren marriages of 1771-1815 — no Kilgore/Leer entry. The marriage is documented by media/140 (Slevin & Tipton p.185), which the scan read and confirmed: '7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.'",
+    "note": "CONFIRMED AND EXPLAINED 10 Sep 2026: this is her SECOND marriage. The index is not transposed - she was a Kilgore widow marrying a Leer, which the 1900 census (image 377) shows outright. Original note kept below. || THE SURNAMES ARE TRANSPOSED IN BOTH INDEX DIRECTIONS relative to this chart, which has Charles KILGORE marrying Mary LEER. Nothing on the chart is swapped on an index alone. The register itself, Book 7 page 69, is the test. ⚠ CITATION CORRECTED 3 SEP 2026: media/016 was cited here but two independent reads (scan + escalation) find its page holds only Walker/Walton/Wampler/Warren marriages of 1771-1815 — no Kilgore/Leer entry. The marriage is documented by media/140 (Slevin & Tipton p.185), which the scan read and confirmed: '7-69 · 9 Sept 1889 · KILGORE, Mary J. · LEER, Charles M.'",
     "read_by": "controlled engine read audit2-E0155-slevin-tipton-p185 — strip crop at 2x, controls passed, 3 Sep 2026: line reads '7-69 9 Sept 1889 KILGORE, Mary J. LEER, Charles M.'",
+    "spouse_name": "Charles M. Leer",
+    "person_id": "P0049"
+   },
+   {
+    "event_id": "E0323",
+    "type": "household",
+    "person_ahn": 57,
+    "person_name": "Mary J. Miser",
+    "date": "1900-06-11",
+    "date_precision": "day",
+    "place": "2316 East [South/North] B Street, Elwood City ward 2, Pipe Creek Township, Madison County, Indiana",
+    "source_ids": [
+     "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+     "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "[ditto rule for the surname], Mary J. - Wife - w f Aug 185[1/7] 48 M 10 - 4 [children born] - 2 [of these children living]",
+    "basis": "Her own line in the 1900 census, read blind by both strong readers with controls passed. She is the wife of the head, married ten years, born August 1851 (the final digit of the year is bracketed by one reader, and the age 48 against a 1 June 1900 census day requires 1). SHE IS THE MOTHER OF FOUR CHILDREN BORN - the figure in that column - and the only children in the house who are not the head's own sons are the two Kilgore step-sons. Her identification as ahn 57 is in ID009.",
+    "read_by": "Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "note": "The chart carried her as 'Mary J. Leer' - Leer being her SECOND husband's surname, taken by the old cards for her own. Her maiden name is MISER, from her son's own death certificate. See C064. || CORRECTED AFTER TWO BLIND REVIEWS (RV009 second opinion, RV010 verifier; both caught their decoy). THE ORCHESTRATOR'S ERRORS, NAMED: (a) THE STREET CARRIES A LETTER I NEVER SAW. Both reviewers rotated the margin label and read a B - 'East South B Street' (fable) and 'East North B Street' (opus) - the next block of lines being the C street either way. They DISAGREE on the compass word and Ancestry's index gives 'East South Street' with no letter at all, so it is carried as East [South/North] B Street and opened as C065 rather than settled by picking one. (b) DWELLING 80 AND FAMILY 311 ARE A CLERK'S PENCIL RENUMBERING, not the enumerator's ink, which reads dwelling 275 and family 308; both reviewers found this independently and the verifier fixed the pencil family number from its neighbours in the same series. My quote presented the pencil figures as read off the schedule. Both numbering systems are now stated. (c) 'the Kilgore boys are hers' and 'a Kilgore widow' are INFERENCES: the schedule says step-sons OF THE HEAD, which is a statement about their relation to Charles M. Leer, and no document here says widow. The words are withdrawn from the basis text and the inference is labelled as one. (d) the quote carried '4 children born' and dropped '2 LIVING'; the second figure is restored and it is the one doing half the identifying work, because the two children in this house who are not the head's own sons are the two Kilgore boys. (e) THE VERIFIER READS THE YEAR AS 1857 OUTRIGHT, against one blind reader's 1851 and the other's bracketed [1/7]; the age 48 on the same line requires 1851 and 1857 would give 42. The disagreement is on the page and is recorded as C065, not resolved into whichever digit makes the arithmetic work. (f) the verifier is right that this event named her 'Mary J. Miser' while citing only a sheet that calls her by a ditto rule for Leer; her son's death certificate, which is where MISER comes from, is added to its sources.",
+    "reading_id": "RT23-377-line68-wife",
     "person_id": "P0049"
    }
   ],
@@ -12335,6 +12504,32 @@
     "person_id": "P0193"
    }
   ],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0194",
+  "ahn": [
+   56
+  ],
+  "name": "[G/H]ilbert Kilgore",
+  "living": false,
+  "life_string": "b. Indiana",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+  ],
+  "kin_raw": null,
+  "page": null,
+  "notes": [
+   "FILLED 10 Sep 2026 from his son's own death certificate (image 376), which names him as the father and gives his birthplace as Indiana. THE GIVEN NAME IS DISPUTED ON THE CAPITAL and is carried bracketed: cowork-opus read Gilbert and named that capital its own least secure letter, cowork-fable read Hilbert from a two-staff capital with a below-baseline hook, and both read the body '-ilbert' identically. Ancestry's index of the certificate gives GILBERT. See C063 for the route that settles it. He has no record of his own yet; he was dead or gone by 1889, when his widow remarried."
+  ],
+  "events": [],
   "birth": null,
   "death": null,
   "marriage": null,

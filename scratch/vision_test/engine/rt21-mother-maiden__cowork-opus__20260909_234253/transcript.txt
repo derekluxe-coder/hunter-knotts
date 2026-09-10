@@ -1,0 +1,103 @@
+BLIND PALAEOGRAPHIC READING
+Source: magnified crops of a 1937 Indiana State Board of Health death certificate,
+filled in by hand in American cursive over a printed form, with faint show-through
+("ghost") from the reverse of the sheet.
+
+Method: read each crop at native scale first, then re-read every questionable letter
+at 3x-9x LANCZOS magnification with mild autocontrast, working only from the four
+supplied crops. No external lookup of any kind.
+
+
+CONTROL c1
+----------
+Capital F in the looped, double-bowed cursive form, with the long horizontal bar
+carried out to the right over the following letters. Then:
+  a - round bowl, closed at the right
+  r - rises to a small flat-topped shoulder, then dips
+  m - three minims
+  e - small loop with an open eye
+  r - rises to a shoulder, drops sharply to the baseline, exits rightward along the line
+Reading: Farmer  (the occupation field). No unresolved letters.
+
+Calibration taken from c1: this writer's terminal r, medial r, a, m and e.
+
+
+CONTROL c2
+----------
+  W - rounded, cup-shaped cursive capital, ending in an upstroke
+  h - tall looped ascender
+  i - short minim, clearly dotted
+  t - short ascender with a crossbar
+  e - closing loop
+Reading: White  (the colour/race field). No unresolved letters.
+
+Calibration taken from c2: the writer DOES dot the i, and the dot sits high and a
+little to the right of the minim.
+
+
+CONTROL c3
+----------
+  M - lead-in stroke from the left, then two pointed arches, the second slightly
+      taller, dropping to the baseline
+  a - bowl
+  l - tall narrow loop
+  e - closing loop with eye
+Reading: Male  (the sex field). No unresolved letters.
+
+Calibration taken from c3: this is the writer's capital M, and it is the same form
+that opens BOTH words of the target.
+
+Between them the three controls give me exemplars in this same hand for M, a, r, m,
+e and dotted i. Only two letters in the target have no control exemplar: s and y.
+I have flagged those below.
+
+
+TARGET t1
+---------
+Layout first. At the far left of the line sits a bold "MB" in printed type - it is
+typeset, not cursive, and belongs to the printed form, so it is not part of the
+handwritten entry and I exclude it. The handwritten entry is two words, occupying
+roughly x=150-780 and x=800-1450 of the 1560-pixel crop; the rest of the cell is
+blank to the printed column rule. There is therefore no middle initial and nothing
+written after the second word.
+
+WORD 1, letter by letter:
+  1. M - capital M, matching the c3 exemplar exactly: lead-in, two pointed arches.
+  2. a - round bowl closing to the right; same as the a of Farmer and Male.
+  3. r - the small flat-topped shoulder this writer uses; compare the medial r of
+        Farmer.
+  4. y - a short top joined to a straight diagonal descender that crosses well below
+        the baseline and hooks slightly at its foot. It is not looped, and it is not
+        the round-bowl-plus-descender that would make a g.
+  Reading: Mary. No letter unresolved.
+
+WORD 2, letter by letter:
+  1. M - capital M again, the c3 form.
+  2. i - a single short minim with a distinct, cleanly separated ink dot above and
+        slightly right of it. The writer's dotting habit is confirmed by White.
+  3. s - at 9x this is unambiguously the American cursive s: ascending entry, a
+        POINTED apex, the stroke returning down and closing on itself at the
+        baseline, leaving a narrow triangular white counter, with a small filled
+        basal loop before the exit. One peak, not the two rounded humps of an n;
+        no valley, so not u; no ascender, so not b or l.
+  4. e - small loop with an open eye, matching the e of Farmer, White and Male.
+  5. r - rises to a shoulder, then drops sharply to the baseline and runs off to the
+        right along the line. This is stroke-for-stroke the terminal r of Farmer in
+        c1, which is what settles it as r and not a terminal n.
+  Reading: Miser. No letter unresolved.
+
+Minim count check: five letters in word 2, with no room for an additional minim
+between any adjacent pair; the M-to-i join and the e-to-r join are each a single
+unbroken stroke.
+
+What I am deliberately NOT doing: I have not tried to match this surname against any
+index, and I have not adjusted any letter toward a commoner surname. The strokes give
+M-i-s-e-r, five letters. If a longer form such as Misener, Misner or Meiser were
+expected, those extra letters are simply not on the paper.
+
+Residual uncertainty: s and y are the only two letters with no exemplar among the
+controls, so they rest on internal letterform evidence alone. Both are nevertheless
+clearly legible at high magnification. Every other letter in the target is
+corroborated letter-for-letter by the same hand in c1-c3.
+
+FINAL CONTROLS: c1=Farmer c2=White c3=Male | TARGET: Mary Miser | CONFIDENCE: high

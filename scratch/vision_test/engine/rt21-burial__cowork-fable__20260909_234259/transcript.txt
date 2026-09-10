@@ -1,0 +1,125 @@
+BLIND PALAEOGRAPHIC READING
+folder: rt21-burial__cowork-fable__20260909_234259
+source: c1.jpg, c2.jpg, c3.jpg, t1.jpg (no other file on this machine was opened; no web search)
+
+METHOD NOTE (disclosed for auditability)
+I read the four supplied images directly. For t1 I additionally generated magnified
+and stroke-thinned views OF THAT SAME FILE ONLY (PIL crops, LANCZOS upscale,
+autocontrast, MaxFilter erosion), written to ./zoom/ inside this folder. No external
+image, index, gazetteer or reference of any kind was consulted. The enhancement adds
+no information; it only redistributes the pixels already in t1.jpg.
+
+
+=== CONTROLS ===
+
+c1 -- "Farmer"
+Capital F in the American business hand: a tall looped ascender crossed by a
+horizontal bar that runs left-to-right through the stem and continues as the ligature
+into the next letter. Then a closed round "a"; a shouldered "r" (the flat-topped
+Palmer r, not an "n" -- the top is a flat shelf with a small notch, not an arch);
+"m" with two clean arches; "e" with an open eyelet; terminal "r" repeating the same
+flat-shelf form, exiting in a long flourish to the right.
+Reading: Farmer. High confidence. (Occupation field.)
+
+c2 -- "Male"
+Capital M with the initial upstroke, two full arches, and a rounded exit. Then a
+compressed "a", a tall looped "l" whose ascender loop is clearly open, and a final
+"e" with a small eyelet, exiting flat.
+Letter by letter: M-a-l-e. The middle is slightly blotted where the "a" and "l"
+join, but the ascender loop of "l" is unambiguous and there is no fourth minim.
+Reading: Male. High confidence. (Sex field.)
+
+c3 -- "White"
+Capital W as a wide double-V with a rounded finish, written separately from what
+follows. Then "h" with a tall looped ascender; "i" (short minim, dot not visible --
+lost in the ink or never made); "t" with a distinct crossbar riding above the
+x-height; final "e" with an eyelet, long flat exit stroke.
+Letter by letter: W-h-i-t-e.
+Reading: White. High confidence. (Color/race field.)
+
+Calibration taken from the controls: this hand writes flat-shelf "r", open-eyelet
+"e", tall clean ascender loops on l/h, and finishes words with a long horizontal
+drag stroke. Capitals stand roughly twice x-height.
+
+
+=== TARGET (t1.jpg) ===
+
+The crop spans two ruled rows of the certificate and carries three interfering layers:
+(1) the printed form -- "PLACE OF BURIAL OR REMOVAL" across the upper row, "Date" and
+"19" on the lower row; (2) the ruled lines themselves; (3) ghost text bleeding through
+from the reverse. The handwriting is a heavier, blacker ink than the printed type,
+which is what let me separate it in most places.
+
+UPPER ROW, right of the printed label:
+  "alexandria"
+  a - l - e - x - a - n - d - r - i - a
+  The initial letter is formed as a LOWERCASE a (round bowl, no capital construction);
+  I transcribe it as written. Then a tall looped l; an eyelet e; the writer's x made
+  as two crossing strokes with the second dipping below the line; a; n; a looped d;
+  the flat-shelf r calibrated from c1; a short i; terminal a with the long horizontal
+  drag stroke this hand always uses. Every letter resolves. High confidence.
+
+LOWER ROW, left to right:
+  WORD 1 -- DOES NOT RESOLVE.
+  What I can establish: it is a capitalised word about 210 px wide (original scale),
+  against 290 px for the four letters of "View", so roughly three to four letters.
+  Immediately right of the form's left border rule (a uniform full-height printed bar
+  at x~55-85, which I checked is a rule and not a letter) there is a bold, ink-heavy
+  stroke descending from y~11 to y~120 -- about 90 px, the same height as the V of
+  "View" and the C of "Cemetery". So the word opens with a CAPITAL, and that capital's
+  stem is present. Below and right of the stem, at x~130-180, is a rounded bowl sitting
+  low, on the x-height band. A stem-plus-bowl capital is consistent with P, and not
+  inconsistent with R or F, but the upper half of the letter lies exactly under the
+  printed serif capitals of "PLACE OF" and I cannot separate handwritten loop from
+  printed type there. I will not choose between P/R/F.
+  The two intervening letters (x~180-300) are a merged blob: a dense cluster at
+  x~210-250 with what may be a small eyelet, then a rising ligature. Progressive
+  erosion (3px, 5px, 9px, 13px at 6x) thinned the ink to a skeleton without ever
+  separating them into identifiable minims.
+  The final letter (x~250-335) is a thick diagonal falling to the baseline with a
+  short drag exit. Whether it carries an ascender loop -- the single stroke that would
+  decide k from r from n -- cannot be determined, because the ascender zone at that x
+  is fully occupied by printed type.
+  Two common cemetery-name words fit the width and the surviving skeleton equally well.
+  That symmetry is itself the reason not to pick one. I record the word as unresolved
+  rather than force a familiar name onto it.
+
+  WORD 2 -- "View"
+  Capital V built as a large loop into a descending right limb, clearly ~90 px tall.
+  Then a short i, an eyelet e, and a final w with two arches closing into the long
+  horizontal drag exit characteristic of this hand. A small detached mark above the
+  junction of e and w is, on the calibration from c3 (where the i-dot was also
+  displaced/absent), most likely a drifted i-dot. Reading: View. High confidence.
+
+  WORD 3 -- "Cemetery"
+  Large capital C, then e-m-e-t (crossbar present, riding above x-height as in c3)
+  -e-r-y. The terminal y has a full descender that crosses the ruled line and is
+  visible below it. The final syllable runs right up against, and slightly under, the
+  printed word "Date". Reading: Cemetery. High confidence.
+
+  Then the PRINTED word "Date" (not handwritten -- upright serif type).
+
+  DATE -- "May 29" ... "37"
+  Capital M with the same two-arch construction as c2, then a, then y with a full
+  descender: "May". Then the figures "2" and "9", both cleanly formed and separated.
+  Then the PRINTED "19" in small type, followed by the handwritten figures "3" and "7"
+  in the same heavy ink as the rest. The 3 has a flat-topped upper bowl; the 7 has no
+  European crossbar and ends in a long straight diagonal.
+  Handwritten content: May 29 ... 37, i.e. the date 29 May 1937 with the century
+  supplied by the printed "19". High confidence.
+
+WHAT IS OUTSTANDING
+Exactly one item: the first word of the lower row, the specific name preceding
+"View Cemetery". It is not recoverable from this crop. It would resolve from either
+(a) a crop extending 60-80 px further up, so the capital's upper loop clears the
+printed "PLACE OF" band, or (b) a scan at higher optical resolution -- the limiting
+factor here is that the ink has merged into blobs in a near-bi-level scan, not
+magnification, which I have already pushed to 8x with no further gain.
+
+CONFIDENCE STATEMENT
+"alexandria", "View", "Cemetery", "May 29", "37" -- high, individually.
+Word 1 -- unresolved.
+The line as a whole is therefore reported at medium confidence, since one substantive
+word of it is missing.
+
+FINAL CONTROLS: c1=Farmer c2=Male c3=White | TARGET: alexandria ; [1 word unresolved - capitalised, ~3-4 letters, capital stem visible, P/R/F not separable] View Cemetery ; Date May 29 19 37 | CONFIDENCE: medium

@@ -2474,5 +2474,213 @@
    "nh1855-i238-certificate__cowork-opus__20260909_205917",
    "nh1855-i238-certificate__cowork-fable__20260909_205918"
   ]
+ },
+ {
+  "reading_id": "RT21-376-father-name",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.2187853640135798,
+   0.6171712982165076,
+   0.5356469256884194,
+   0.6569888013272501
+  ],
+  "scale": 2,
+  "text_read": "[G/H]ilbert Kilgore",
+  "note": "DISPUTED ON THE CAPITAL, and the dispute is recorded rather than decided. cowork-opus read 'Gilbert Kilgore' and named the initial capital as its own least secure letter ('the ink is heavy where the top arc closes'); cowork-fable read 'Hilbert Kilgore' from a two-staff capital with a below-baseline hook. Both read the body '-ilbert' identically and both read the surname body '-ilgore' identically; both controls sets passed. Ancestry's own index of this certificate gives GILBERT. Carried bracketed; neither form adopted from the ink. CONTEXT LEAK DECLARED: the Claude Code harness injects the repository's last five commit messages into every subagent's start-up context, and commit bcb9e9e names the surname. Readers disclosed this unprompted. The given name, which is the disputed element, was not in that sentence.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-father-name"
+  ],
+  "exhausted": {
+   "same_hand_search": "SEARCHED, AND THE ANSWER IS THAT NO EXEMPLAR EXISTS ON THIS SHEET. The section of the certificate written by this hand - the personal and statistical particulars, the burial line and the undertaker's line - was gone over word by word for another capital G or capital H. Its written words are: Madison, R.R. #1, Alexandria, the decedent's own name, Male, White, Married, Laura Kilgore, Farmer, Windfall Ind., the disputed name, Indiana (twice), Mary Miser, Imogene Fleen[e/o]r, alexandria, the unresolved cemetery name, May, Davis & Strie[d]er, Yes. Not one of them begins with G or H, and the only capital H on the page is the printed word HUSBAND. The two other hands on the sheet (the physician's signature and the health officer's) are different hands and cannot calibrate this one. There is nothing on this document to compare the letter with, which is exactly why neither reader could settle it and why the dispute is real rather than a failure to look.",
+   "second_instance": "NO. The father's name is written once. The surname Kilgore occurs three more times on the sheet (the decedent's own name, the wife's name, and nowhere else) but the given name does not recur, and no other word in this hand starts with the contested letter.",
+   "independent_route": "C063, and it does not need the word at all. The man's own records name him in another clerk's hand: the 1880 census of Tipton County for a Kilgore household with a wife Mary and a son Joseph aged about 2 (Joseph is born June 1878 per image 377), and the Kilgore x Miser marriage in Tipton or Howard County about 1875-78. Ancestry's own index of THIS certificate already reads the name Gilbert - a fourth independent look at the same ink. Nothing on the chart waits on the letter: the man, his county, his wife and his son are the same under either spelling."
+  }
+ },
+ {
+  "reading_id": "RT21-376-mother-maiden",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.24141833270463975,
+   0.6744089589382,
+   0.5356469256884194,
+   0.711737868104521
+  ],
+  "scale": 2,
+  "text_read": "Mary Miser",
+  "note": "Both strong readers, controls passed, exact agreement, each arguing every letter independently; cowork-opus re-read the s and the y at 9x and gave high confidence, and said outright that it had not matched the surname against any index and that a longer form such as Misener or Meiser is simply not on the paper. Neither token was in the readers' injected context. Ancestry's index agrees: Mary Miser.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-mother-maiden"
+  ]
+ },
+ {
+  "reading_id": "RT21-376-birthplace",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.24896265560165975,
+   0.5889672335130651,
+   0.5431912485854394,
+   0.6238075487349647
+  ],
+  "scale": 2,
+  "text_read": "Windfall, Ind.",
+  "note": "Both strong readers, controls passed, exact agreement including the comma and the abbreviation point, each resolving the f by its loops both above AND below the baseline and each saying so before considering any place name. WINDFALL IS IN TIPTON COUNTY, INDIANA - the county his son Fred's 1908 birth certificate (image 360) gives as Elmer's birthplace, read at another sitting from another document by another clerk. Neither token was in the readers' injected context.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-birthplace"
+  ]
+ },
+ {
+  "reading_id": "RT21-376-spouse",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.22632968691059976,
+   0.39402737453338865,
+   0.5299886835156544,
+   0.44048112816258816
+  ],
+  "scale": 2,
+  "text_read": "Laura Kilgore",
+  "note": "Both strong readers, controls passed, agreed; both named the surname's capital (K against H) as the one soft glyph and both resolved it on the below-baseline leg. THIS IS NOT HAZEL M. WALKER (ahn 29), who died in 1920: Laura is a second wife, which is what the certificate's 'Married' means in 1937. CONTEXT LEAK DECLARED: the Claude Code harness injects the repository's last five commit messages into every subagent's start-up context, and commit bcb9e9e names the surname. Readers disclosed this unprompted. 'Laura' was not.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-spouse"
+  ]
+ },
+ {
+  "reading_id": "RT21-376-informant",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.22444360618634476,
+   0.7366238075487349,
+   0.5658242172764995,
+   0.7764413106594774
+  ],
+  "scale": 2,
+  "text_read": "Imogene Fleen[e/o]r",
+  "note": "Both strong readers, controls passed. cowork-opus 'Imogene Fleen[e]r', cowork-fable 'Imogene Fleenor'; the sixth letter of the surname is an ink-filled bowl neither could separate between e and o, and both said so rather than choose. THE ORCHESTRATOR HAD READ THIS LINE 'Imogene Freeman' at overview scale and was wrong; the blind readers corrected it. Neither token was in the readers' injected context. Imogene is the daughter aged 5 in Elmer's own 1910 household (image 361), so the informant on this certificate is his own child - which is what ties the certificate to this Elmer and not to another.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-informant"
+  ]
+ },
+ {
+  "reading_id": "RT21-376-age",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.14183327046397587,
+   0.4500207382828702,
+   0.5356469256884194,
+   0.4935711323102447
+  ],
+  "scale": 2,
+  "text_read": "AGE 54 Years | 6 Months | 0 Days",
+  "note": "Both strong readers, controls passed, agreed on the row; both offered 6 as the alternative for the Days figure and cowork-opus offered 8 as the alternative for the first digit of the Years figure. 54 years and 6 months before 26 May 1937 puts his birth at about 26 November 1882 - which the 1900 census (image 377) states outright as Nov 1882, a different clerk on an independent record thirty-seven years earlier.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-age"
+  ]
+ },
+ {
+  "reading_id": "RT21-376-burial",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image_sha256": "4ec763438f6adb45",
+  "box_fractional": [
+   0.12636740852508488,
+   0.7872252177519702,
+   0.5658242172764995,
+   0.8262131895479055
+  ],
+  "scale": 2,
+  "text_read": "alexandria ; [unresolved] View Cemetery ; Date May 29 19[37]",
+  "note": "Both strong readers, controls passed, agreed - AND BOTH REFUSED THE CEMETERY'S FIRST WORD. Its ascender zone lies under the printed label 'PLACE OF BURIAL OR REMOVAL' and neither would separate ink from type: cowork-fable pushed the crop to 8x and reported that the limit is the near-bi-level scan and not magnification, and cowork-opus said outright that several familiar cemetery names would fit and it would not choose. The word is left unresolved on this image. Find a Grave has this family at Park View Cemetery, Alexandria (memorials 96796430, 184319066) - a LEAD, not a reading. CONTEXT LEAK DECLARED: the Claude Code harness injects the repository's last five commit messages into every subagent's start-up context, and commit bcb9e9e names the town. Readers disclosed this unprompted. The date and the cemetery name were not.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt21-burial"
+  ],
+  "exhausted": {
+   "same_hand_search": "SEARCHED. The obstruction is not the hand, it is the printed form: the cemetery name is written on the line BELOW the printed label 'PLACE OF BURIAL OR REMOVAL', so the word's ascender zone sits inside the printed capitals and ink cannot be separated from type. cowork-fable enlarged its own crop to 8x and reported that the limit is the near-bi-level scan and not the magnification; cowork-opus reported that the capital's stem is present and its upper half is not, and that P, R and F cannot be separated. The word 'View' and the word 'Cemetery' beside it are in the same hand and were read cleanly, which is what shows the failure is local to that one word.",
+   "second_instance": "NO. The cemetery is named once. The town 'alexandria' is written twice on the sheet and both instances were read, which is how the town is known and the cemetery is not.",
+   "independent_route": "The cemetery's own burial register, and Find a Grave, which has this family at Park View Cemetery, Alexandria (memorials 96796430 for his son Fred and 184319066 for his granddaughter Carolyn) - a lead this session did not work and did not write into the record. Either names the ground without needing the word. The burial DATE, 29 May 1937, was read cleanly by both readers and is what the event actually claims."
+  }
+ },
+ {
+  "reading_id": "RT23-377-line67-head",
+  "image": "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+  "image_sha256": "7b6b5247b32e9936",
+  "box_fractional": [
+   0.11885467314964884,
+   0.47907608695652176,
+   0.42679632631010267,
+   0.4945652173913043
+  ],
+  "scale": 2,
+  "text_read": "Leer, Charles M | Head | W | M | Oct | 1848 | 51 | M | 10",
+  "note": "Line 67, the head of family 311. Read blind by both strong readers, controls passed. The surname is WRITTEN OUT on this line (it is the ditto that the two lines below carry). 'M 10' is the marital column and the number of years of the present marriage: married about 1890, which the Tipton index of 9 Sept 1889 (images 140/141) matches.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt23-line67-head"
+  ]
+ },
+ {
+  "reading_id": "RT23-377-line68-wife",
+  "image": "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+  "image_sha256": "7b6b5247b32e9936",
+  "box_fractional": [
+   0.11885467314964884,
+   0.4934782608695652,
+   0.42679632631010267,
+   0.508695652173913
+  ],
+  "scale": 2,
+  "text_read": "[ditto rule for the surname], Mary J. | Wife | W | F | Aug | 185[1/7] | 48 | M | 10 | 4",
+  "note": "Line 68. Both strong readers, controls passed, agreed; both reported that the surname position is a DITTO RULE and neither would supply a surname from anywhere. cowork-fable bracketed the final digit of the birth year (the stroke leans 7, the age 48 against a 1 June 1900 census day requires 1) and cowork-opus read 1851 outright; 1851 is carried with the alternative shown. The last figure is the 'mother of how many children' column: FOUR children born. Its neighbour (how many living) is past the right edge of the crop and is not claimed here; Ancestry's index of this sheet gives 2.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt23-line68-wife"
+  ]
+ },
+ {
+  "reading_id": "RT23-377-line72-elmer",
+  "image": "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+  "image_sha256": "7b6b5247b32e9936",
+  "box_fractional": [
+   0.11885467314964884,
+   0.5483695652173913,
+   0.42679632631010267,
+   0.5633152173913043
+  ],
+  "scale": 2,
+  "text_read": "[ditto rule for the surname] Elmer | Step-son | W | M | Nov. | 1882 | 17 | S",
+  "note": "Line 72, and the line the whole finding turns on. Both strong readers, controls passed, both at high confidence, both reporting that the surname position is a ditto rule and both declining to write a surname into it. STEP-SON of the head: the printed column is 'Relationship of this person to the head of the family', so the schedule states FOR ELMER HIMSELF that the head of this house is not his father. CONTEXT LEAK DECLARED: the Claude Code harness injects the repository's last five commit messages into every subagent's start-up context, and commit bcb9e9e names this person's given name. Readers disclosed this unprompted. 'Step-son', 'Nov. 1882' and the whole of the rest of the line were not in that sentence, and both readers argued the given name stroke by stroke against the controls and flagged the exposure themselves.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt23-line72-elmer"
+  ]
+ },
+ {
+  "reading_id": "RT23-377-line71-joseph",
+  "image": "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+  "image_sha256": "7b6b5247b32e9936",
+  "box_fractional": [
+   0.11885467314964884,
+   0.5342391304347827,
+   0.42679632631010267,
+   0.5494565217391304
+  ],
+  "scale": 2,
+  "text_read": "Kil[g]ore Joseph | Step-son | W | M | June | 1878 | 21 | S",
+  "note": "Line 71. Both strong readers, controls passed, agreed on every value. THE SURNAME IS WRITTEN OUT ON THIS LINE - it is the line that establishes the ditto rule line 72 carries - and both readers bracketed part of it rather than complete it: cowork-fable bracketed the fourth letter (g against c) and cowork-opus decided that letter by MEASURING sub-baseline descender ink (grey 94-100 in the rows below the rule against 225-247 for blank paper) but then bracketed the last three letters, because the pen ran dry across them and because the name was in its injected start-up context and it would not silently complete a primed name. cowork-opus also overturned its own first reading of the birth year from 1898 to 1878 on per-digit ink-width profiles plus the census arithmetic (age 21 at a June birthday on a 1 June 1900 census day), and reported the correction rather than the conclusion. A SECOND KILGORE STEP-SON: Elmer is not an only child of his mother's first marriage. CONTEXT LEAK DECLARED: the surname was in the readers' injected start-up context (commit bcb9e9e); 'Step-son', the month, the year and the age were not.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "rt23-line71-joseph"
+  ]
  }
 ]

@@ -1,0 +1,171 @@
+BLIND PALAEOGRAPHIC READING — rt23-line71
+=========================================
+
+0. REQUIRED DISCLOSURE: MY START-UP CONTEXT NAMES PEOPLE ON THIS RECORD
+----------------------------------------------------------------------
+I must state this plainly, because it is a direct contamination of a blind read:
+
+(a) The task path I was given contains the token "joseph"
+    (...\rt23-line71-joseph__cowork-opus__20260909_235852). The given name on
+    this line was therefore named to me before I looked at the image.
+
+(b) My environment prompt contains a git status block with recent commit
+    messages. One of them reads, in part: "RT0021 (Elmer La Fayette Kilgore,
+    d. 26 May 1937 Alexandria)". The surname KILGORE was therefore in my
+    context before I looked at the image. The same block also contains
+    "Nathan Hunter", "Jessamine", and the repository name "hunter-knotts".
+
+I did not seek any of this out; it was in the prompt I was started with. I have
+tried to neutralise it by deciding the contested letters from measurement rather
+than from impression, and I say below exactly which letters I could NOT resolve
+and have therefore bracketed rather than completed into the primed name.
+
+I did not open any other file, did not read pending.json or any *_key.json, and
+did not search the web. I did make magnified/contrast-stretched derivative crops
+of c1-c3 and t1 inside this folder to read them, and I deleted those derivatives
+afterwards; the folder is as I found it plus this transcript.
+
+
+1. CONTROL WORDS
+----------------
+c1 = "Baker"
+     B (capital, doubled-stroke bowl) - a - k (tall looped ascender with the
+     small knot on the mid-height right side, then the leg) - e - r (with the
+     rising terminal). Six-stroke reading is unambiguous.
+
+c2 = "Father"
+     F - a - t - h - e - r. The long horizontal crossbar carried over the "th"
+     pair is the diagnostic feature. Not "Mother" — the capital has no M/W
+     multi-stroke structure and is followed directly by a clean "a".
+
+c3 = "Daughter"
+     D (large oval capital) - a - u - g - h - t - e - r.
+     THIS CONTROL IS THE CALIBRATION THAT MATTERS. It contains this hand's "g",
+     and that "g" plunges a long, obvious descender well below the ruled line.
+     I used that fact as the discriminator in the target surname (see §3).
+
+
+2. THE HAND, AND TWO THINGS THAT ARE NOT PART OF THIS LINE
+----------------------------------------------------------
+Strongly forward-slanted: every downstroke runs from upper-right to lower-left.
+The t1 crop is 2280 x 112 px; the ruled line occupies rows ~96-106, so only
+about five pixel rows survive below the baseline — descenders are clipped but
+still register as ink.
+
+Two heavy strokes intrude from the line ABOVE and are NOT part of this line:
+  - a thick diagonal rising off the top edge over the surname (x ~257-305);
+  - a large closed loop over the month cell.
+Both exit the top of the crop and are discontinuous with the writing on this
+line. I have excluded them.
+
+Column rules measured at x = 59, 934, 1329, 1434, 1539, 1724, 1874, 1980, 2085,
+2189 — giving exactly the eight written fields named in the instruction, plus
+two further cells at the right which are blank.
+
+
+3. THE TARGET LINE, LEFT TO RIGHT, BY COLUMN
+--------------------------------------------
+
+COLUMN 1 — NAME (surname): "Kilg[ore]"
+    The surname is a WRITTEN WORD, not a ditto rule. The horizontal line beneath
+    it is the printed rule of the form, not a ditto mark.
+
+    Letter by letter:
+    K  (x ~95-175) — a long left-leaning stem; a separate arm descending from
+       upper right (to ~x175, y13) to a junction with the stem at mid-height;
+       then the leg descending to the baseline. No closed upper bowl, so not R;
+       the second element is not a full-height vertical, so not H. Read as K.
+       Caveat: no capital-K control word was supplied, so this rests on stroke
+       structure alone.
+    i  (x ~158-190) — short minim with its dot set up and to the right at
+       (x186, y56), as this fast hand does throughout.
+    l  (x ~210-248) — full-height narrow looped ascender down to the baseline.
+    g  (x ~243-276) — x-height bowl sitting on the line, WITH INK BELOW THE
+       RULED LINE at x 249-269. Measured: minimum grey 94-100 in rows 107-111,
+       against 225-247 for blank paper in the same band. That is a real
+       descender, not paper. In this hand (control c3 "Daughter") the letter
+       that descends from that position is g. c, o and e do not descend.
+       This is the one contested letter and I decided it by measurement
+       precisely because "Kilgore" was primed into my context.
+    [ore] (x ~277-364) — UNRESOLVED AS INDIVIDUAL LETTERS. The pen was nearly
+       dry across this stretch; the ink here reads 150-215 grey (broken/faint)
+       against 0-90 for the rest of the line. What survives is: a long low
+       rising sweep from (277,88) to (329,70) with a flat-topped shoulder and a
+       downstroke at x ~325; then one heavy downstroke at x ~342-364, after
+       which the name ends. The envelope, spacing (~29 px per letter, matching
+       the resolved letters) and the terminal are consistent with "ore", but I
+       cannot resolve o, r and e individually and I will not complete them into
+       the primed name as if I had. They are bracketed.
+
+    So: K-i-l-g + three faint letters whose envelope fits "ore" = Kilg[ore].
+
+COLUMN 1 — NAME (given): "Joseph"
+    J (x ~412-450) with its descender confirmed below the rule at x 420-429
+    (grey 63); then o, s, e; then p (x ~545-575) with its own descender
+    confirmed at x 550-569 (grey 120-124); then the final tall h, after which
+    the name cell is blank to the rule at x 934. Six letters, two descenders in
+    the right places. NOTE: this word was named to me in the folder path, so
+    treat my agreement with it as weaker evidence than it looks — but the two
+    independently measured descender positions do fit J...p...h.
+
+COLUMN 2 — RELATION: "Step-son"
+    S; t with its long crossbar; e; p — the p confirmed by descender ink below
+    the rule at x 1030-1049 (grey 9-24); then a clearly detached horizontal
+    dash; then s-o-n. The hyphen is a separate stroke, so "Step-son" rather
+    than "Stepson".
+
+COLUMN 3 — COLOUR: "W"
+    A capital of the M/W family: four diagonal strokes. Distinguished from the
+    sex-column letter by its terminal — here the final stroke rises and curls
+    to the right at the top (a W terminal), whereas the sex column's final
+    stroke comes straight down to the baseline (an M terminal). Read as W.
+
+COLUMN 4 — SEX: "M"
+    Opening flourish, two arches, and a final downstroke landing on the
+    baseline. Not F (no crossbar, and too many strokes).
+
+COLUMN 5 — MONTH OF BIRTH: "June"
+    Capital J whose large upper loop reaches into the space above the line
+    (x ~1552-1590), then three following forms u-n-e ending in the closed
+    terminal e at x ~1641-1693. Not "Jan": three letters follow the capital,
+    not two, and the terminal is a looped e.
+
+COLUMN 6 — YEAR OF BIRTH: "1878"
+    My first impression was "1898". That was wrong, and I overturned it by
+    measuring rather than by looking harder. Per-digit ink-width profiles from
+    top to bottom of each digit's bounding box:
+      digit 1  4-9 px throughout, centroid drifting 92%->13%  = a single
+               slanted stroke = "1"
+      digit 2  5,20,20,18,15,8,9,11,11,13  — waist at band 5, then WIDENS again
+      digit 3  23,24,23,23,20,19,17,10,11,10 — broad top, MONOTONIC taper to a
+               point, never widens
+      digit 4  22,23,20,16,10,11,13,15,17,15 — waist at band 4, then WIDENS
+    Digits 2 and 4 both show the hourglass of an "8" (this hand leaves the lower
+    lobe open, which is why a loop-count test gives 1 for all three). Digit 3
+    has no waist at all — it is a broad top bar tapering to a single point at
+    the lower left, i.e. "7". Shape overlap after size-normalising agrees:
+    d2~d4 IoU 0.431, versus d2~d3 0.307 and d3~d4 0.281.
+    Cross-check: age 21 at last birthday on the 1 June 1900 census day with a
+    June birth month gives birth year 1878 (he turns 22 later that June).
+    "1898" would require an age of 2. The reading and the arithmetic agree.
+
+COLUMN 7 — AGE AT LAST BIRTHDAY: "21"
+
+COLUMN 8 — MARITAL CONDITION: "S"
+    A single cursive capital S — top curve, descending stem, bottom hook
+    returning left. (S = single.)
+
+REMAINING CELLS: the two cells to the right (x 2085-2189 and 2189+) are blank.
+
+
+4. WHAT I AM NOT CLAIMING
+-------------------------
+- Letters 5-7 of the surname are genuinely unresolvable at this scan resolution
+  and ink density. I have bracketed them rather than supplying "ore" as fact,
+  because "Kilgore" was in my start-up context and completing them silently is
+  exactly the error this exercise is built to catch.
+- The capital K rests on stroke structure; no capital-K control was given.
+- The colour column letter is read as W on the terminal-flourish argument plus
+  the column's semantics; the bare strokes alone are M/W-family.
+
+FINAL CONTROLS: c1=Baker c2=Father c3=Daughter | TARGET: Kilg[ore] Joseph / Step-son / W / M / June / 1878 / 21 / S | CONFIDENCE: medium

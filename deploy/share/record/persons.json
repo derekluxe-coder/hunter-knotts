@@ -1260,11 +1260,12 @@
    "birth_year": 1882,
    "death_year": 1937
   },
-  "father_id": "IC4FC5B71FC",
+  "father_id": "I5B1C0A7E44",
   "mother_id": "IB588365249",
   "confidence": null,
   "source_ids": [],
   "notes": [
+   "PARENTS REPLACED 10 Sep 2026 on his own death certificate (image 376) and the 1900 census (image 377): the chart's 'Charles Kilgore' was Charles M. Leer, his STEP-FATHER. See C064.",
    "Widowed at 38 with nine children — Eldo's mirror across the aisle."
   ],
   "kin_raw": null,
@@ -2194,22 +2195,24 @@
   }
  },
  {
-  "id": "IC4FC5B71FC",
-  "ahn": [
-   56
-  ],
-  "name": "Charles Kilgore",
+  "id": "P0048",
+  "ahn": [],
+  "name": "Charles M. Leer",
   "living": false,
-  "life_string": "1848 – ?",
+  "life_string": "b. Oct 1848 Indiana",
   "life_parsed": null,
   "father_id": null,
   "mother_id": null,
-  "confidence": null,
+  "confidence": "CONFIRMED",
   "source_ids": [
    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
-   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg"
+   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg",
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
   ],
-  "notes": [],
+  "notes": [
+   "NOT AN ANCESTOR, and taken off the chart 10 Sep 2026. This person stood at ahn 56 as 'Charles Kilgore' on the strength of one index entry that the record had been reading as a transposition. It is not a transposition: the 1900 census of Pipe Creek Township (image 377) has CHARLES M. LEER, head, born Oct 1848 Indiana, married ten years to MARY J., with her two KILGORE sons in the house as his STEP-SONS. He is Mary J.'s SECOND HUSBAND, married to her 9 Sept 1889 in Tipton County (images 140/141), and Elmer Kilgore's step-father, not his father. His id is kept with him and is not reused for the man who now stands at ahn 56.",
+   "His person id is P0048 throughout: it was minted for the human standing at ahn 56 and it stays with the human when the slot changes hands. The new man at ahn 56 has a fresh id and does not inherit this one."
+  ],
   "kin_raw": null,
   "page": {
    "id": "ck56",
@@ -2233,18 +2236,21 @@
   "ahn": [
    57
   ],
-  "name": "Mary J. Leer",
+  "name": "Mary J. Miser",
   "living": false,
-  "life_string": "1851 – ?",
+  "life_string": "b. Aug 1851 Indiana",
   "life_parsed": null,
   "father_id": null,
   "mother_id": null,
-  "confidence": null,
+  "confidence": "CONFIRMED",
   "source_ids": [
    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
-   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg"
+   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg",
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
   ],
   "notes": [
+   "RENAMED 10 Sep 2026. The chart carried her as 'Mary J. Leer' - LEER being her SECOND husband's surname, which the old cards took for her own. Her maiden name is MISER, read blind by both strong readers on her son Elmer's death certificate (image 376) in exact agreement. Her sequence: born Aug 1851 Indiana (1900 census, image 377); married a KILGORE and bore Joseph (1878) and Elmer (Nov 1882); widowed or separated by 1889; married CHARLES M. LEER 9 Sept 1889 in Tipton County (images 140/141, entered as KILGORE, Mary J. - which is exactly right and was never a transposition); in 1900 keeping house at 2316 East South Street, Elwood City, with four children born and her two Kilgore boys at home.",
    "Wife of Charles. Carries the same transposition conflict as his card: the only Tipton record joining these two surnames, 1844–1905, is Charles M. LEER × Mary J. KILGORE, 9 Sept 1889, Book 7 p.69 (items 140/141) — names reversed from this chart. Leer/Lear/Lehr variants tracked. Nothing changes until the 1900 household settles which surname the children carry."
   ],
   "kin_raw": null,
@@ -5080,5 +5086,26 @@
    "5 SEP 2026, VERIFIER PASS: the surname on the certificate is written at x-height with no legible letter but a terminal s - no J, no A. 'James' is Ancestry's index reading of an illegible word; the card carries it in brackets until a second record gives her name."
   ],
   "kin_raw": null
+ },
+ {
+  "id": "I5B1C0A7E44",
+  "ahn": [
+   56
+  ],
+  "name": "[G/H]ilbert Kilgore",
+  "living": false,
+  "life_string": "b. Indiana",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "confidence": "CONFIRMED",
+  "source_ids": [
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+  ],
+  "kin_raw": null,
+  "page": null,
+  "notes": [
+   "FILLED 10 Sep 2026 from his son's own death certificate (image 376), which names him as the father and gives his birthplace as Indiana. THE GIVEN NAME IS DISPUTED ON THE CAPITAL and is carried bracketed: cowork-opus read Gilbert and named that capital its own least secure letter, cowork-fable read Hilbert from a two-staff capital with a below-baseline hook, and both read the body '-ilbert' identically. Ancestry's index of the certificate gives GILBERT. See C063 for the route that settles it. He has no record of his own yet; he was dead or gone by 1889, when his widow remarried."
+  ]
  }
 ]

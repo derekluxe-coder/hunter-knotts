@@ -193,5 +193,115 @@
    "E0312": "AGREES"
   },
   "date": "2026-09-07T20:52:52"
+ },
+ {
+  "review_id": "RV009",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG016_second_opinion",
+  "transcript": "scratch/reviews/RV009.txt",
+  "decoy_id": "E0326",
+  "decoy_caught": true,
+  "decoy_alteration": "number 1 -> 2",
+  "covered": [
+   "E0316",
+   "E0317",
+   "E0320",
+   "E0321"
+  ],
+  "flagged": [
+   "E0322",
+   "E0323"
+  ],
+  "verdicts": {
+   "E0322": "DISAGREES",
+   "E0323": "DISAGREES",
+   "E0317": "AGREES",
+   "E0316": "AGREES",
+   "E0321": "AGREES",
+   "E0320": "AGREES",
+   "E0326": "DISAGREES"
+  },
+  "date": "2026-09-10T00:53:38"
+ },
+ {
+  "review_id": "RV010",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG015_verifier",
+  "transcript": "scratch/reviews/RV010.txt",
+  "decoy_id": "E0327",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1882 -> 1892",
+  "covered": [
+   "E0316",
+   "E0317",
+   "E0318",
+   "E0319",
+   "E0320",
+   "E0321"
+  ],
+  "flagged": [
+   "E0322",
+   "E0323"
+  ],
+  "verdicts": {
+   "E0321": "AGREES",
+   "E0319": "AGREES",
+   "E0322": "DISAGREES",
+   "E0316": "AGREES",
+   "E0327": "DISAGREES",
+   "E0318": "AGREES",
+   "E0323": "DISAGREES",
+   "E0320": "AGREES",
+   "E0317": "AGREES"
+  },
+  "date": "2026-09-10T01:03:33"
+ },
+ {
+  "review_id": "RV011",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG018_second_opinion",
+  "transcript": "scratch/reviews/RV011.txt",
+  "decoy_id": "E0324",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1882 -> 1872",
+  "covered": [
+   "E0322",
+   "E0323"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0324": "DISAGREES",
+   "E0323": "AGREES",
+   "E0322": "AGREES"
+  },
+  "date": "2026-09-10T01:20:58"
+ },
+ {
+  "review_id": "RV012",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG017_verifier",
+  "transcript": "scratch/reviews/RV012.txt",
+  "decoy_id": "E0329",
+  "decoy_caught": true,
+  "decoy_alteration": "number 1 -> 2",
+  "covered": [
+   "E0322",
+   "E0323"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0329": "DISAGREES",
+   "E0322": "AGREES",
+   "E0323": "AGREES"
+  },
+  "date": "2026-09-10T01:20:58"
  }
 ]

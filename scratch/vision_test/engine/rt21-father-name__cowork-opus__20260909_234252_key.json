@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Male",
+   "name": "male",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "White",
+   "name": "white",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Farmer",
+   "name": "farmer",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe the handwritten entry on this line, word by word, exactly as written. Bracket any letter you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

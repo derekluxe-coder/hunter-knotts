@@ -1,0 +1,179 @@
+BLIND PALAEOGRAPHIC READING
+Folder: rt21-age__cowork-fable__20260909_234258
+Source described as: 1937 Indiana State Board of Health death certificate, hand-filled in
+American cursive over a printed form, with show-through ("ghost") text from the reverse.
+
+I have looked only at prompt.txt, c1.jpg, c2.jpg, c3.jpg and t1.jpg. No other file, no key,
+no external lookup, no web. I did not crop or process the images; everything below is read
+off the four supplied magnifications as given.
+
+================================================================================
+CONTROL 1 (c1.jpg)
+================================================================================
+A single word on a ruled line, written in a heavy, fast, right-slanted cursive hand. The
+ruled line of the form runs through the lower third of the word, and a second word's
+ascenders intrude at the bottom edge of the crop (the top of a "K"- or "R"-like capital);
+that lower fragment is NOT part of this control and I ignore it.
+
+Letter by letter:
+- Opening capital: three descending humps preceded by a tall entry loop -> cursive capital
+  M. It is not a W: the pen enters from a high left loop and each hump lands on the
+  baseline with rounded, not pointed, feet, and the final hump exits into the body of the
+  word rather than rising. Capital M.
+- Next: a small closed bowl on the baseline -> a.
+- Next: two short, tightly spaced shoulder strokes, each with the small pointed peak and
+  short right shoulder typical of this hand's r. Doubled -> r r. The pair is compressed but
+  two distinct peaks are visible, so this is "rr" and not a single "r" plus "n" (an n in
+  this hand has an arched, fully rounded shoulder and sits wider).
+- Next: a short undotted minim -> i. (No dot survives; in this hand the i-dot is often
+  omitted or lost to the ruled line. The minim's height matches the a and r bodies, so i
+  rather than e.)
+- Next: a small closed loop with the loop opening to the right -> e.
+- Final: a tall ascender rising well above the x-height, looping back down and closing on
+  the baseline, then exiting right into a long horizontal finishing stroke that runs to the
+  edge of the crop -> d.
+
+Reading: M-a-r-r-i-e-d = "Married". No unresolved strokes. Confidence: high.
+(This is a marital-status field value, consistent with the stated record type.)
+
+================================================================================
+CONTROL 2 (c2.jpg)
+================================================================================
+A single word, again crossed low by the ruled line. Fainter show-through blotches sit under
+the right half.
+
+Letter by letter:
+- Opening capital: a broad, rounded, double-cupped letter made in one sweep, the second cup
+  finishing with a short upward tick that does not close -> cursive capital W. It is not an
+  M: the strokes are cups (concave up) meeting at the baseline in two U-shaped valleys, and
+  there is no third hump; the letter's feet are rounded and its peaks are pointed, which is
+  the inverse of the M in c1.
+- Next: a tall ascender with a narrow loop, coming down to the baseline and turning into a
+  shoulder -> h.
+- Next: a short minim -> i (undotted, as in c1).
+- Next: a tall straight stroke, taller than the neighbouring minims, with a horizontal bar
+  crossing it and carrying on to the right -> t. The crossbar is the long stroke that runs
+  over the last two letters.
+- Final: a small closed bowl on the baseline finishing with a short exit stroke -> e.
+
+The "hite" cluster is compressed and the t-bar rides over it, which makes the middle look
+at first glance like an undifferentiated set of minims; separating them by height gives
+tall(h) - short(i) - tall+barred(t) - bowl(e).
+
+Reading: W-h-i-t-e = "White". No unresolved strokes. Confidence: high.
+(A race/colour field value, consistent with the record type.)
+
+================================================================================
+CONTROL 3 (c3.jpg)
+================================================================================
+A short word, heavily inked, with a hard ruled line immediately below and further
+handwriting bleeding in from the row beneath at the bottom edge (ignored).
+
+Letter by letter:
+- Opening capital: same three-hump construction as c1's capital, with the tall left entry
+  loop and rounded feet -> capital M. The heavy ink has partly filled the valleys between
+  the humps, but three descents to the baseline are countable.
+- Next: a small bowl -> a. It is nearly closed by ink flooding, but the entry and exit are
+  at the baseline and there is no ascender, so a (not o, which in this hand closes with a
+  small top-right tick, and not u, which would show two distinct minims).
+- Next: a tall ascender, looped, coming down to the baseline -> l.
+- Final: a small loop closing to the right with a short exit -> e.
+
+Reading: M-a-l-e = "Male". No unresolved strokes. Confidence: high.
+(A sex field value, consistent with the record type. Note the deliberate contrast with c1:
+the same capital M appears in both, which is what calibrates M against the W of c2.)
+
+================================================================================
+TARGET (t1.jpg) - the AGE row
+================================================================================
+Layout first, because the question is which printed heading each figure sits under.
+
+The crop is a single horizontal band of the printed form, ruled into cells by vertical
+lines. Reading left to right, the printed headings along the top of the band are:
+
+  1. "AGE"  (leftmost, in the same cell as the years figure - it is the label for the whole
+     age box, printed hard against the left rule)
+  2. "Years"   (centred in that same first, widest cell)
+  3. "Months"  (centred in the second cell, after the first vertical rule)
+  4. "Days"    (centred in the third cell, after the second vertical rule)
+  5. "If LESS than 1 day, ___ hrs. or ___ min."  (rightmost cell, three printed lines)
+
+Faint mottled marks are scattered across the whole band between and above the printed
+words - the reverse-side show-through the prompt warns of. They form no coherent glyph and
+I read none of them as writing.
+
+HANDWRITTEN FIGURES, LEFT TO RIGHT:
+
+Figure 1 - in the FIRST cell, i.e. under the "AGE / Years" heading, sitting to the left of
+centre, directly below the gap between "AGE" and "Years".
+  A large figure made with a top stroke that leaves to the right, then a stem coming down
+  the left, then a wide bowl swung anticlockwise across the baseline and finishing with a
+  long tail that runs left under the figure. That is the shape of a hand-written 5: flat
+  head-stroke, then belly.
+  Ruled out: 3 (would show two stacked bowls opening left, and no straight head-stroke);
+  8 (would show a closed upper loop and a crossing of the stroke at mid-height - the upper
+  part here is open on the right and never closes); 6 (a 6 in this hand - see figure 3 -
+  descends from upper right in one continuous curve and has no separate top bar).
+  READ: 5.  Alternative, if forced: 3 (low probability).
+
+Figure 2 - immediately to its right, still in the FIRST cell, under "Years".
+  A tall vertical stem with a diagonal running from upper left down to meet it low, the
+  diagonal and stem crossing so a short spur projects below/right - an open-topped 4. The
+  apex is open (the diagonal and the stem do not meet at the top), which is the ordinary
+  open-4 form.
+  Ruled out: 9 (would close a bowl at the top and carry a descender); 7 (no diagonal from
+  a top bar, and no vertical stem of this kind).
+  READ: 4. Confidence high.
+  Note: a short dash-like mark floats between figures 1 and 2 at mid-height. I take it to
+  be the lead-in stroke of the 4 (or show-through), NOT a hyphen and NOT a separate digit.
+  It is too short and too high to be a figure in its own right.
+
+  So the first cell reads 54, i.e. 54 years.
+
+Figure 3 - in the SECOND cell, under "Months", slightly left of the word "Months".
+  One continuous stroke starting high on the right, sweeping down and to the left in a
+  long concave curve, then turning at the bottom into a small closed loop that closes to
+  the right of the descending stroke. That is a 6.
+  Ruled out: 4 (no straight stem, no crossing); 0 (a 0 is a single oval with no tall
+  entry stroke - the tall leading stroke here is unmistakable and rises to the height of
+  the printed heading); b (not a numeric context, and the loop is at the baseline).
+  READ: 6. Confidence high.
+
+Figure 4 - in the THIRD cell, under "Days", centred below the "D" and "a" of "Days".
+  A rounded, roughly oval figure, closed or nearly closed, with a slight break/opening at
+  the top and a flattening on the left side. It is markedly SHORTER than figure 3 and has
+  no tall leading stroke and no separate bottom loop.
+  READ: 0.
+  This is the one figure in the row I will not call flatly. Alternatives, in order:
+    (a) 0  - best fit: single oval, no entry stroke, height ~ the loop of figure 3 alone.
+    (b) 6  - possible only if the tall entry stroke has been lost to the fold/ink; but the
+        white space above the glyph is clean, so I do not think a stroke has dropped out.
+    (c) 8  - rejected: no mid-height crossing, no upper loop.
+    (d) 9  - rejected: no descender below the baseline.
+  I record it as 0 with 6 as the live alternative.
+
+Nothing is written in the rightmost cell ("If LESS than 1 day, ___ hrs. or ___ min.") -
+the hrs. and min. blanks are empty, which is consistent with an age given in years.
+
+STRAY MARKS NOT PART OF THIS ROW:
+- Along the very bottom edge of the crop, below the ruled line that closes the AGE band,
+  the tops of handwriting from the NEXT row intrude: a small mark at far left under the
+  years figure, and a stronger rising stroke below the "Months"/"Days" rule near centre
+  right. These belong to the line beneath and I do not read them as part of the age.
+- Pale speckling and half-formed shapes above and between the printed headings are
+  reverse-side show-through, not writing.
+
+TARGET READING: AGE = 54 Years / 6 Months / 0 Days
+  - 54 under "AGE ... Years"
+  -  6 under "Months"
+  -  0 under "Days"  (alternative: 6)
+  - nothing under "If LESS than 1 day ... hrs ... min"
+
+CONFIDENCE: medium.
+Reasoning for the grade: the controls all resolved cleanly and the years figure "54" and
+the months figure "6" are firm (I would call those individually high). The Days figure is
+a plain oval that I read as 0 but which could be a 6 that has lost its entry stroke; since
+the target is the whole row, one live alternative inside it caps the row at medium rather
+than high.
+
+FINAL CONTROLS: c1=Married c2=White c3=Male | TARGET: AGE 54 Years / 6 Months / 0 Days (54 under "Years", 6 under "Months", 0 under "Days"; Days figure alternative = 6; "If LESS than 1 day" hrs/min blanks empty) | CONFIDENCE: medium

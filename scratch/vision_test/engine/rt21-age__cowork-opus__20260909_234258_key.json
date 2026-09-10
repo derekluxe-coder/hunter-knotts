@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Male",
+   "name": "male",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "White",
+   "name": "white",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Married",
+   "name": "married",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Read out every handwritten figure in this row, left to right, and say which printed column heading each figure sits under. If a figure is ambiguous give the alternatives."
+  }
+ },
+ "NOT_FOR_READER": true
+}

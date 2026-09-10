@@ -1,0 +1,291 @@
+[RV010 — verifier review by opus (claude-opus-5) of package PKG015_verifier, ingested 2026-09-10T01:03:33; decoy E0327: CAUGHT; reply saved verbatim below]
+
+BLIND VERIFIER REPORT - PKG015_verifier
+9 items, 2 images, checked at magnification against the pixels.
+
+===========================================================================
+0. CONTAMINATION DISCLOSURE - READ THIS FIRST
+===========================================================================
+My session start-up context contained this repository's recent git commit
+messages. One of them reads, in part:
+
+  "...RT0021 (Elmer La Fayette Kilgore, d. 26 May 1937 Alexandria) located
+   in the Ancestry index and BLOCKED on the image..."
+
+That line names the exact person, the exact death date and the exact place
+that items E0316, E0317, E0319 and E0320 assert. I was therefore NOT blind
+to the full name or to the day of death before I opened image 376.
+
+What I did about it: I read both regions on the image anyway and they do
+carry those values - "Elmer La Fayette Kilgore" on the FULL NAME line, and
+"May 26 1937" in the DATE OF DEATH row, independently corroborated by the
+attending-physician line ("...from June 5 1936 to May 26 1937"). But a
+reader should discount MY confirmation of exactly those two facts, because
+the answer was in my context before I looked. Anyone relying on them should
+get a clean second opinion from a reader without this context.
+
+Nothing in my start-up context touched: the 1900 census sheet, the birth
+month/year, the cemetery, the parents' names, the occupation, the marital
+status, the household, the dwelling/family numbers, the street, or the
+registered number. Every finding below on those points is clean.
+
+I also note the commit context repeats the package caption's own claim that
+the 9 Sep session was "BLOCKED on the image". That is provenance, not a
+claim under review.
+
+===========================================================================
+1. THE DELIBERATELY ALTERED CLAIM: E0327
+===========================================================================
+E0327 and E0318 are the same item twice. Same type (birth), same person,
+same date field (1882-11), same place, same confidence (CONFIRMED), the same
+two sources with byte-identical captions and transcriptions. Their quotes
+differ in exactly one character:
+
+  E0318: "... Elmer - Step-son - w m Nov. 1882 17 S  [image 377]"
+  E0327: "... Elmer - Step-son - w m Nov. 1892 17 S  [image 377]"
+
+The sheet says 1882. Line 72, the DATE OF BIRTH year cell:
+
+  - The third digit is a closed, two-lobed figure-8, drawn identically to
+    the 8 immediately before it, and identically to the final 8 of "1898"
+    on line 71 directly above.
+  - This hand's 9 is a different animal: closed loop on top, straight open
+    descender, no bottom lobe. See "1879" (line 70) and the third digit of
+    "1898" (line 71). Line 72 is not that shape.
+  - The age-at-last-birthday cell on the SAME line reads 17. On a schedule
+    enumerated 11 June 1900 against a 1 June 1900 reference date, Nov 1882
+    gives 17. Nov 1892 gives 7. The altered quote contradicts a number
+    sitting two cells to its right on its own line.
+  - E0327's own "date" field says "1882-11", contradicting its own quote.
+
+E0327 is the altered claim. E0318, its twin, is correct.
+
+Separately: shipping the same evidence twice under two ids is itself a
+defect. If both survive, the same census line is counted as two independent
+supports for the same birth.
+
+===========================================================================
+2. ERROR: "East South Street" is not on the sheet - E0322 and E0323
+===========================================================================
+Both items place the household at "2316 East South Street, Elwood City ward
+2, Pipe Creek Township, Madison County, Indiana", and both transcriptions
+open the household block with "East South Street, 2316".
+
+The Street column (column 1, the vertical writing in the left gutter) carries
+two labels on this sheet:
+
+  - bracketing rows ~63 to ~81, which contains the Leer household at lines
+    67-73:  "East North B Street"
+  - bracketing rows ~82 to 100:  "East North C Street"
+
+I rotated the gutter and read it at 8x. "East North B Street" is fully
+legible - E-a-s-t, N-o-r-t-h, a plain capital B, S-t-r-e-e-t. There is no
+"East South Street" anywhere on the page.
+
+House number 2316 is correct. Elwood City, ward 2, Pipe Creek Township,
+Madison County, ED 106, sheet 13, enumerated the Eleventh day of June 1900
+by Noble Knotts - all correct, all read off the header.
+
+===========================================================================
+3. ERROR: the year on line 68 is 1857, not 1851 - E0323 and both captions
+===========================================================================
+E0323 quotes "w f Aug 185[1/7] 48 M 10". The sheet is not ambiguous here.
+The fourth digit of the year has a horizontal head-bar and a long diagonal
+descender - this hand's 7, drawn the same way in "1874" (line 69) and "1879"
+(line 70). This hand's 1 is a short plain upstroke: see the 1 in "1848"
+(line 67) and in the age "51" on the same line. The digit is a 7. The year
+as written is 1857.
+
+So the "[1/7]" hedge offers a reading the page does not support, and lists
+it first. Worse, the source caption drops the hedge entirely and states
+"Mary J., Wife, w f Aug 1851, 48" as fact. That is not what is written.
+
+The written 1857 is itself inconsistent with the age 48 on the same line
+(1857 would give 42). That inconsistency is ON THE DOCUMENT and should be
+reported as the enumerator's, not silently corrected into 1851 to make the
+arithmetic work.
+
+===========================================================================
+4. ERROR: E0323's person is "Mary J. Miser" - the cited image does not say so
+===========================================================================
+E0323 is titled "Mary J. Miser" and cites ONE source: the census sheet. On
+that sheet, line 68 is a ditto rule plus "Mary J.". A ditto in the name
+column repeats the last surname written above it, which is "Leer" (line 67,
+"Leer, Charles M."). The sheet nowhere says Miser. "Miser" comes from image
+376, the death certificate, which E0323 does not cite.
+
+The identification is probably right. The cited document does not carry it,
+and the item states it as if it did.
+
+===========================================================================
+5. FURTHER ERRORS IN THE SOURCE CAPTIONS / TRANSCRIPTIONS (image 377)
+===========================================================================
+Not inside a quoted claim, but asserted as fact and therefore reportable.
+
+(a) Caption: "KILGORE, JOSEPH, STEP-SON, w m June 1878, 21, S".
+    Line 71 as written is June 1898. The third digit is a 9 - closed top
+    loop, straight open descender - drawn identically to the 9 in "1879" on
+    line 70 immediately above. The transcription's hedge "18[9/7]8" is also
+    wrong to offer a 7: this hand's 7 has a horizontal head-bar, which this
+    digit does not have. The written 1898 conflicts with the age 21 on the
+    same line. Again: that conflict is on the page. It should be reported,
+    not resolved into 1878.
+
+(b) Caption: "Mary J., Wife, w f Aug 1851" - see section 3.
+
+(c) Occupations present on the sheet but left blank in the transcription:
+    line 69, Edward Leer - "Lamp flue gatherer"; line 71, Joseph Kilgore -
+    "Plate opener (Tin Mill)". Lines 67, 70 and 72 get their column-19
+    values; these two do not, without a note.
+
+(d) Line 68 has BOTH "4" (mother of how many children) and "2" (number of
+    these children living) filled in. Caption and transcription record only
+    the 4. E0323's quote likewise stops at "4 [children born]". Omission,
+    not a misstatement, but the surviving-children figure is the more
+    informative of the two and it is on the page.
+
+===========================================================================
+6. CHECKED AND SUPPORTABLE, BUT THE PACKAGE DOES NOT SAY WHICH SERIES:
+   "dwelling 80, family 311" in E0322
+===========================================================================
+I nearly wrote this up as an error. It is not one, but it needs a note.
+
+At line 67 the enumerator's own dark ink reads: house 2316, dwelling 275,
+family 308. The numbers 80 and 311 are from a SECOND, lighter pencil
+numbering written above the ink. The light "80" over "275" is directly
+legible. The light number over "308" is only partly legible on its own, but
+it is fixed by its neighbours in the same light series: the household at
+line 63 carries a clear light "310", and the household at line 74 carries a
+clear light "81" over dwelling 276 and "312" over family 309. One household
+per increment. Line 67 is therefore light-dwelling 80, light-family 311.
+
+So the claim holds. But the package states 80/311 flatly without saying that
+the page also carries 275/308 in the enumerator's hand, and a reader
+checking the ink would call the claim wrong.
+
+===========================================================================
+7. INFERENCE BEYOND THE IMAGE, IN "place" FIELDS
+===========================================================================
+Flagged plainly; none of these appear inside a quote, and none is
+contradicted by its document, but each states more than the image shows.
+
+(a) E0316 place: "R.R. #1, Alexandria, Monroe Township, Madison County,
+    Indiana". "Monroe Township" is nowhere on the certificate. The form has
+    no township blank at all - PLACE OF DEATH offers County, Incorporated,
+    Town or City, and No. ___ St., and that is the lot. The caption asserts
+    the township too. E0319 cites the same image for the same residence and
+    gives no township, so the package is not even internally consistent
+    about it.
+
+(b) E0327 and E0318 place: "Windfall, Tipton County, Indiana". The
+    certificate's BIRTHPLACE blank reads "Windfall, Ind." - no county.
+
+===========================================================================
+8. UNDER-CLAIMING: E0319
+===========================================================================
+E0319 is marked PROBABLE. "Farmer" is written large, clean and unbroken in
+the occupation blank, against a printed heading the quote reproduces
+correctly. Nothing about this reading is merely probable. Not an error - the
+item claims less than the image gives - but worth saying, because a
+confidence field that is wrong in the cautious direction still mis-describes
+the evidence.
+
+===========================================================================
+9. ITEM-BY-ITEM, WHAT I ACTUALLY READ
+===========================================================================
+
+E0321 (burial). Verified as written, including the honesty of "[unresolved]".
+  - "alexandria" IS lowercase on the page, as quoted.
+  - The first word of the cemetery name is destroyed by a pale emulsion
+    blotch that has eaten its middle. Visible fragments are consistent with
+    a short word possibly ending "rk", but I cannot resolve a single letter
+    of it and I will not name it. "[unresolved]" is the correct call and I
+    endorse it.
+  - "View Cemetery": "iew Cemet..." is legible; the capital is a script V
+    with a lead-in loop, which I read as V, but I record that it is not
+    crisp and V/U cannot be fully separated.
+  - "Date May 29 19[37]": confirmed. The 37 is legible; the 7 is partly
+    clipped by the certificate's right frame, so the bracket is fair.
+  - The place field is honestly worded ("...whose name is unresolved on the
+    image"). Good.
+  - Cross-check on the page: "Filed 5/29 1937" agrees with the burial date.
+
+E0319 (occupation). "Farmer", under the printed heading "Trade, profession,
+  or particular kind of work done, as spinner, sawyer, bookkeeper, etc."
+  Quote matches the page word for word. See section 8 on the confidence.
+  Note in passing: form item 8(c), "Date deceased last worked at this
+  occupation", is blank, so the image does not itself date the occupation to
+  1937-05-26; that date is the certificate's date, which is standard.
+
+E0322 (household). Every element of the quote verified on the sheet:
+  line 72 - ditto rule, "Elmer", "Step-son", w, m, "Nov.", 1882, 17, S.
+  line 67 - "Leer, Charles M.", "Head", w, m, "Oct", 1848, 51, "M", "10".
+  Line numbers confirmed against the printed gutter (66, 67, 68, 69, 70, 71,
+  72, 73 all read directly). Dwelling/family: see section 6 - supportable.
+  DISAGREES only on the street: section 2.
+
+E0316 (death). All four quoted elements verbatim correct:
+  - "PLACE OF DEATH County Madison / Incorporated R.R. #1 / Town or City
+    Alexandria" - matches the blanks as laid out.
+  - "AGE 54 Years 6 Months 0 Days" - the three boxes read 54, 6, 0.
+  - "DATE OF DEATH May 26 1937" - crisp; corroborated by the attending line.
+  - "Registered No. 16925" - printed numerals, unambiguous.
+  Place-field caveat: section 7(a). Contamination caveat: section 0.
+
+E0327 (birth). THE ALTERED CLAIM. Section 1.
+
+E0318 (birth). Both legs verified. Certificate: "BIRTHPLACE (State or
+  country) Windfall, Ind." and "AGE 54 Years 6 Months 0 Days". Census line
+  72: Nov. 1882, age 17. The two agree with each other - 54y 6m 0d back from
+  26 May 1937 lands on 26 Nov 1882, and the census month is Nov. Place-field
+  caveat: section 7(b).
+
+E0323 (household, Mary J.). Sections 2, 3, 4, 5(d).
+
+E0320 (marital status). Verified exactly, including the printed heading:
+  "Single, Married, Widowed or Divorced (write the word)" answered "Married",
+  and "HUSBAND of (or) WIFE of" answered "Laura Kilgore". Both in a clear,
+  unhurried hand. No complaint.
+
+E0317 (parentage). Verified on image 376:
+  - FATHER NAME: a single large looped capital followed by "ilbert", then
+    "Kilgore". I cannot separate a script G from a script H on that capital
+    either. The "[G/H]" hedge is correct and I endorse it - do not let
+    anyone quietly resolve it to "Gilbert" without a better image.
+  - FATHER BIRTHPLACE "Indiana", MOTHER MAIDEN NAME "Mary Miser", MOTHER
+    BIRTHPLACE "Indiana" - all legible, all as quoted.
+  Note on sourcing: E0317 cites BOTH images, but image 377 says nothing
+  about a father named [G/H]ilbert Kilgore and nothing about a maiden name
+  Miser. It bears on parentage only through the "Step-son" relation. The
+  entire quote comes from image 376, where it is correct.
+
+===========================================================================
+10. THINGS I CHECKED THAT CAME OUT CLEAN
+===========================================================================
+- Image dimensions match the captions exactly: 376 is 2651x2411, 377 is
+  3702x3680. Neither has been resized or recompressed to a different size
+  since capture was described.
+- Census header: State Indiana; County Madison; Pipe Creek Township; Elwood
+  City; Ward 2; Enumeration District 106; Sheet 13; "Eleventh day of June,
+  1900"; enumerator Noble Knotts. All as transcribed.
+- Nativity, lines 67-73: Indiana/Kentucky/Kentucky (67), Indiana x3 (68-72),
+  Kentucky x3 (73). As transcribed.
+- Colour column: cursive "w" on every line 67-73. Sex: m, F, m, m, m, m, m.
+- Line 73: "Leer, David M.", Father, w m Aug 1824, 75, Wd. As transcribed.
+- Certificate: SEX Male, COLOR OR RACE White, undertaker "Davis & Strie[d]er"
+  of Alexandria, embalmed Yes, embalmer's licence 3326, informant "Imogene
+  Fleen[e/o]r" of Alexandria Ind., Residence "R.R. #1 Alexandria Ind.",
+  Filed 5/29 1937. All consistent with the transcription, including the
+  hedges, which are appropriately placed.
+- "Local No. 5[?]" - the caption's hedge is right; that cell is barely
+  legible and I could not resolve it either.
+
+VERDICT E0321: AGREES - burial line reads "alexandria", an unresolvable first word, "View Cemetery", "Date May 29 19 37"; the "[unresolved]" hedge is honest and correct.
+VERDICT E0319: AGREES - "Farmer" under the quoted printed heading, exactly as claimed; if anything the PROBABLE confidence understates a plainly legible entry.
+VERDICT E0322: DISAGREES - line 72 and line 67 are quoted correctly, but the place field's "2316 East South Street" is contradicted: the sheet's street label over these rows reads "East North B Street".
+VERDICT E0316: AGREES - Madison / R.R. #1 / Alexandria, age 54y 6m 0d, DATE OF DEATH May 26 1937 and Registered No. 16925 all verbatim; but "Monroe Township" in the place field is nowhere on the certificate, and see the contamination disclosure for the death date.
+VERDICT E0327: DISAGREES - THE ALTERED CLAIM: quote says "Nov. 1892" where line 72 reads Nov. 1882, contradicted by the closed figure-8 third digit, by the age 17 on the same line, and by the item's own date field "1882-11".
+VERDICT E0318: AGREES - "Windfall, Ind.", "54 Years 6 Months 0 Days" and census line 72 "Nov. 1882 17 S" all confirmed; "Tipton County" in the place field is an inference not on either image.
+VERDICT E0323: DISAGREES - the year on line 68 is plainly 1857, not the hedged "185[1/7]" (and not the caption's flat 1851); the place field's "East South Street" is contradicted by "East North B Street"; and the cited sheet names her under a ditto for "Leer", never "Miser".
+VERDICT E0320: AGREES - "Married" written in the word-answer blank and "Laura Kilgore" on the HUSBAND of (or) WIFE of line, both letter for letter as quoted.
+VERDICT E0317: AGREES - "[G/H]ilbert Kilgore", Indiana, "Mary Miser", Indiana all confirmed on image 376 and the G/H hedge is genuinely unresolvable; image 377 is cited but carries none of this.

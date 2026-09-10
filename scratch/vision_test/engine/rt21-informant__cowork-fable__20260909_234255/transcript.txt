@@ -1,0 +1,131 @@
+BLIND PALAEOGRAPHIC READING
+Source: magnified crops c1.jpg, c2.jpg, c3.jpg, t1.jpg (1937 Indiana State Board of
+Health death certificate, hand-filled American cursive over a printed form, with
+ghost text showing through from the reverse).
+
+Method note: I read only the four supplied images. To resolve strokes I generated
+enlarged, contrast-stretched views *of those same four files* (Lanczos upscale,
+unsharp mask, and clipping of the row of writing that bleeds up from below the
+target line). Those working views were deleted afterwards; no other file was opened.
+
+---------------------------------------------------------------------------
+CONTROLS
+---------------------------------------------------------------------------
+
+c1 -- "Farmer"
+
+  Initial capital: a flat oval lead-in loop sitting at the baseline to the left,
+  a stroke rising to a peak at the top with a leftward flag/hook, a steep stem
+  descending to the baseline, and a shallow crossbar cutting the stem at mid
+  height. That is this hand's capital F.
+  Then: a (round bowl, closed), r (short shoulder), m (three minims), e (small
+  loop with an open white eye), r (a long rising diagonal to a pointed apex just
+  above x-height, then a sharp near-vertical drop to the baseline with a short
+  flat exit).
+  Reading: Farmer. No letter in doubt. This is the occupation field.
+
+c2 -- "White"
+
+  W: a broad double-V capital, both valleys reaching the baseline, with the final
+  upstroke carried straight into the next letter.
+  h: full-height looped ascender with a shoulder returning to the baseline.
+  i, t: two short minims, the second carried up into a crossed stem (the t-bar
+  runs on into the following letter).
+  e: small loop with a visible eye.
+  Reading: White. No letter in doubt. This is the colour/race field.
+
+c3 -- "Male"
+
+  M: capital with a tall first arch, two following arches of descending height,
+  the last carried down to the baseline.
+  a: closed bowl with its right stem.
+  l: full-height looped ascender.
+  e: small terminal loop, eye visible, with a short exit stroke.
+  Reading: Male. No letter in doubt. This is the sex field.
+
+Calibration taken from the controls and used below:
+  - this hand's capital F = base loop + rise + top flag + stem + mid crossbar;
+  - this hand's r = long rise, pointed apex, sharp drop to the baseline;
+  - this hand's e = a small slanted leaf-loop with a white eye;
+  - the hand squashes minims almost flat while keeping o/e/a at full x-height.
+
+---------------------------------------------------------------------------
+TARGET (t1.jpg)
+---------------------------------------------------------------------------
+
+Layout: one printed rule across the top, the ruled writing line at about 2/3
+height, a printed vertical column rule at the right end, and a second row of
+handwriting bleeding up from below. Several strokes crossing below the writing
+line belong to that lower row, not to this entry; I treated sub-baseline ink as
+evidence only where I could trace it as continuous with a letter above.
+
+Two words.
+
+WORD 1
+  Capital: a wide, flat, closed loop lying almost on its side to the left,
+    tilted from upper-left down to lower-right, joined at its right end to a
+    tall narrow loop whose apex passes above the printed top rule (and is
+    clipped by the edge of the crop). The stem ends at the writing line and
+    exits rightward. On strokes alone this shape is compatible with I, J or L.
+    It is NOT this hand's F: the F in control c1 has a separate crossbar cutting
+    its stem at mid-height, which is absent here. No tail below the line survives
+    that I can attribute to this letter rather than to the row below, which
+    argues against J.
+  m -- a low run of flattened arches spanning ~127 px with two clearly visible
+    apices and a third merged into the capital's exit. Width is the evidence:
+    the unambiguous n in word 2 spans ~95 px at the same scale, so this group is
+    one minim too wide for n. Read m.
+  [o] -- an ink-filled blob, ~90 px wide and shorter than x-height, with no
+    surviving internal counter. Position and width fit o; a filled a cannot be
+    excluded. BRACKETED.
+  g -- a clean round closed bowl at full x-height with a long tail leaving the
+    bowl's right side and sweeping down and to the left well below the writing
+    line; traced as continuous with the bowl, so this is the entry's own
+    descender, not bleed-through. y is excluded by the closed bowl, q by the
+    leftward sweep.
+  e -- slanted leaf-loop, eye visible; identical in form to the control e.
+  n -- two low arches, connected across their tops with white beneath.
+  e -- second slanted leaf-loop, the same shape as the first.
+  Terminal: a long flat exit stroke running out to the right.
+
+  So: [I]-m-[o]-g-e-n-e. The six letters after the capital resolve independently
+  of any name. Of the three capitals the strokes allow, only I yields a word:
+  Imogene. I am recording the capital as read-by-sequence, not stroke-resolved.
+  Reading: Im[o]gene   (i.e. Imogene)
+
+WORD 2
+  Capital F -- the same five elements as the control F, in the same order and
+    proportions: flat base loop at the baseline to the left, a rise to the top,
+    a pointed leftward flag, a steep stem, and a shallow crossbar loop cutting
+    the stem at mid-height. This is the strongest single identification on the
+    line, because it is matched against a known control in the same hand.
+    (A stroke descends below the line here; I cannot separate it from the lower
+    row's ascender, and it does not affect the identification.)
+  l -- a full-height looped ascender reaching the top rule, clearly separate
+    from the F's stem.
+  e -- leaf-loop, eye visible.
+  e -- second leaf-loop, eye visible. Two e's, not one.
+  n -- two arches, rounded tops joined, white beneath, spanning ~95 px.
+  [o] -- a closed shape at the baseline with a small surviving light patch
+    inside, running into a long flat top connector. Ink-saturated; o is the best
+    fit, a is possible. BRACKETED.
+  r -- a long rising stroke to a pointed apex just above x-height followed by a
+    sharp near-vertical drop to the baseline, ending against the printed column
+    rule. This is stroke-for-stroke the terminal r of the control word Farmer.
+
+  Reading: Fleen[o]r   (i.e. Fleenor)
+
+Nothing on the line is unresolvable at word level. The two bracketed letters are
+both ink-filled bowls; neither changes the word.
+
+Whole-line transcription: Imogene Fleenor
+Given as written, with uncertainty marked: Im[o]gene Fleen[o]r
+
+Confidence: medium. The surname is anchored on two letters calibrated directly
+against control c1 (initial F, terminal r) with l, e, e, n clean between them.
+The given name's body reads m-o-g-e-n-e on stroke evidence, but its capital is
+resolved by the letter sequence rather than by its own strokes, and one bowl in
+each word is blotted. High would overstate the capital; low would understate the
+six letters that are plainly legible.
+
+FINAL CONTROLS: c1=Farmer c2=White c3=Male | TARGET: Imogene Fleenor | CONFIDENCE: medium

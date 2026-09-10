@@ -1,0 +1,125 @@
+[RV012 — verifier review by opus (claude-opus-5) of package PKG017_verifier, ingested 2026-09-10T01:20:58; decoy E0329: CAUGHT; reply saved verbatim below]
+
+BLIND VERIFIER REPORT - PKG017_verifier
+=======================================
+
+CONTEXT DISCLOSURE (required up front)
+--------------------------------------
+My start-up context for this session included this repository's recent git
+commit log. Commit bcb9e9e's message contains the string "RT0021 (Elmer La
+Fayette Kilgore, d. 26 May 1937 Alexandria)". That names, before I opened any
+image, BOTH the decedent's full name and his death date - the two values the
+death-certificate source in E0329 and E0323 asserts, and the two values those
+captions themselves flag as quarantined for a context leak. So the leak the
+captions describe reproduced itself again in me, a third time.
+
+What the injected text did NOT contain: Mary J. Miser, Charles M. Leer, the
+1900 census, Pipe Creek/Elwood, sheet 13, any birth year, any street, any
+dwelling or family number. Every finding below about the QUOTED CENSUS CELLS -
+which is what all three items actually quote - is from the image alone and is
+uncontaminated. On the death certificate I re-read May / 26 / 1937 and the full
+name off the page at magnification and they do match, but I record that as a
+leaked-answer confirmation, not as an independent read.
+
+METHOD
+------
+Both media files opened at native resolution (census 3702x3680, certificate
+2651x2411) and crops enlarged 4x-16x with PIL, written only inside this folder
+(./crops/). Row identity was established by cropping the printed line-number
+column: lines 67-73 confirmed against the Leer household block, so line 67 =
+Leer Charles M., line 68 = Mary J., line 72 = Elmer.
+
+WHAT THE PAGE SAYS - CELL BY CELL
+---------------------------------
+Header (verified at magnification): State Indiana / County Madison / Township
+Pipe Creek Township / Elwood City / Ward of city 2 / Enumeration District No.
+106 / Sheet No. 13 / "Enumerated by me on the Eleventh day of June, 1900" /
+Noble Knotts, Enumerator. The date 1900-06-11 and every place element in all
+three items' "place" fields are supported.
+
+Location columns, line 67: house number 2316 in ink. Dwelling column: ink 275
+with a distinctly lighter pencil "80" written above and across it (isolated by
+grey-band thresholding - the pencil 8 and 0 are unmistakable). Family column:
+ink 308.
+
+Line 67: Leer, Charles M | Head | w | m | Oct | 1848 | 51 | M | 10.
+Line 68: [ditto rule] , Mary J. | Wife | w | F | Aug | 185? | 48 | M | 10 | 4 | 2.
+Line 72: [ditto rule] Elmer | Step-son | w | m | Nov. | 1882 | 17 | S.
+
+THE DISPUTED DIGIT (the last digit of line 68's birth year)
+-----------------------------------------------------------
+I built a same-scale comparison strip of this enumerator's own digits:
+
+  - line 68's final year digit: a flat HORIZONTAL top bar running to the right,
+    then a straight diagonal descender.
+  - the "1" of line 68's own "10" (years married, same row, same pen): a plain
+    diagonal upstroke with a small left flag and NO horizontal bar.
+  - the "7" of line 69's "1874" and line 70's "1879": horizontal bar plus
+    diagonal descender - identical in form to line 68's final digit.
+  - the "2" of line 72's "1882" and of the house number "2316": a curled/looped
+    top with a flat foot stroke running right along the baseline - not remotely
+    the same shape.
+
+So, as written, the year reads 1857. The competing evidence for 1851 is not
+graphic but arithmetic: the same row's age column reads 48, and Aug 1851 gives
+48 at 11 June 1900 (Aug 1857 would give 42). A "185[1/7]" hedge is therefore
+honest and well founded - the glyph says 7, the age column says 1. A "2" is
+supported by NOTHING on the page: it is not the shape written, and 1852 does
+not even satisfy the age column that would be its only motive (1852 gives 47).
+
+FINDINGS
+--------
+1. E0329's quote reads "w f Aug 185[2/7]". This is the altered claim. The
+   character "2" is not a candidate reading of that cell on any ground - not
+   from the ink, not from the age arithmetic - and it contradicts the very
+   source transcription bundled inside E0329's own sources array, which reads
+   "Aug 185[1/7]" three lines further down. E0323 is otherwise a byte-identical
+   item carrying the correct "185[1/7]". DISAGREES.
+
+2. Still overstating, in all three items: the CAPTION states flatly "Mary J.,
+   Wife, w f Aug 1851, 48, M 10 years, FOUR children born". The unhedged 1851
+   is not what the pen wrote - the written digit is this hand's 7. The caption
+   should carry the same "185[1/7]" hedge the transcription does. This is a
+   shared defect of all three captions, not the planted alteration, and it does
+   not touch E0322's or E0323's quote text, which is why I have not failed those
+   items on it. But it should be fixed.
+
+3. E0322's parenthetical says the clerk's pencil "gives 80 and 311". The pencil
+   80 over ink 275 is plainly there. In the family column I can separate two
+   upright pencil strokes over the ink "08" - readable as "11" - but the leading
+   pencil "3" cannot be distinguished from the ink "3" it sits on. "311" is a
+   reasonable reading; it is slightly more precise than the image alone will
+   bear. The further assertion "which is what the index carries" is an external
+   fact and is not checkable from this image at all.
+
+4. The street. The rotated left-margin label at lines 67-73 reads
+   "East [compass word] B Street"; "East", the capital "B" and "Street" are all
+   clear, and the house number 2316 is clear. I also found the second label
+   further down the same sheet in the same hand ("East [compass word] C Street")
+   and enlarged both to 9x-10x. Both instances are a five-letter word beginning
+   with a tall narrow loop and ending "-th", with a compressed middle. I cannot
+   resolve North versus South in either. The items' "[South/North]" hedge is
+   exactly right and I endorse it; nobody should harden it from this image.
+
+5. E0322's person_name is "Elmer L. Kilgore", but this item's only source is the
+   census, where line 72 gives a ditto rule and "Elmer" with no middle initial.
+   The quote itself does not claim the initial, so this is not a quote failure -
+   but the "L." is not sourced inside E0322.
+
+6. Corroboration I checked because the certificate is cited as a source of
+   E0329/E0323: MOTHER MAIDEN NAME reads "Mary Miser" - M-a-r-y M-i-s-e-r,
+   clean, no middle initial on that document. FATHER NAME is a looped ascender
+   + "ilbert Kilgore"; G versus H is genuinely unresolvable and the "[G/H]"
+   hedge is correct. AGE reads 54 Years / 6 Months / 0 Days, and Registered No.
+   16925 is machine-clear. Note the useful cross-check: 26 May 1937 minus
+   54y 6m 0d = 26 November 1882, which independently corroborates the census's
+   "Nov. 1882" for Elmer on line 72.
+
+Everything else in the three quotes I checked letter by letter and digit by
+digit against the cells and it holds: "Wife", "w f", "Aug", "48", "M", "10",
+"4", "2"; "Elmer", "Step-son", "w m", "Nov.", "1882", "17", "S"; and
+"Leer, Charles M - Head - w m Oct 1848 51 M 10".
+
+VERDICT E0329: DISAGREES - year alternative "185[2/7]" is unsupported; the written glyph is this hand's 7 (matching 1874/1879) and nothing like its 2 (1882, 2316), and the only rival candidate, from the age-48 column, is 1 - as this item's own bundled transcription says.
+VERDICT E0322: AGREES - line 72 "[ditto] Elmer - Step-son - w m Nov. 1882 17 S" and line 67 "Leer, Charles M - Head - w m Oct 1848 51 M 10" verified letter by letter, ink 275/308 and pencil 80 verified; only the pencil family number's leading "3" is inseparable from the ink 3 beneath it.
+VERDICT E0323: AGREES - every quoted cell on line 68 matches, and the "185[1/7]" hedge correctly reports a glyph shaped like this hand's 7 against an age column that requires 1851.

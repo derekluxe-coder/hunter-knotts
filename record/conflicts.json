@@ -102,13 +102,13 @@
   "person_id": "IB588365249",
   "ahn": 57,
   "name": "Mary J. Leer",
-  "status": "RESOLVED 7 Sep 2026 - KILGORE",
+  "status": "REOPENED AND RE-RESOLVED 10 Sep 2026 - see C064",
   "block": 0,
   "text": "Wife of Charles. Carries the same transposition conflict as his card: the only Tipton record joining these two surnames, 1844–1905, is Charles M. LEER × Mary J. KILGORE, 9 Sept 1889, Book 7 p.69 (items 140/141) — names reversed from this chart. Leer/Lear/Lehr variants tracked. Nothing changes until the 1900 household settles which surname the children carry.",
   "conflict_id": "L010",
   "resolves_if": "Triage: this was auto-extracted from the old prose cards in the Stage-1 rebuild and has never been read by a person. Read the text, decide whether it is a genuine conflict, a note, or already resolved, then either restate it as a proper conflict with evidence and a route out, or close it and move the text to log.md.",
   "origin": "Stage-1 extraction from the pre-30-Aug prose cards, 30 Aug 2026",
-  "resolution": "KILGORE. Derek (living family informant, 7 Sep 2026) confirms the direct line is Kilgore: his grandmother Carolyn Sue Kilgore (ahn 7) <- Fred Kilgore (ahn 14) <- Elmer Kilgore (ahn 28) <- Charles Kilgore (ahn 56). The descendants carry Kilgore - exactly what this conflict awaited (\"which surname the children carry\"). So the chart (Charles Kilgore x Mary Leer) stands, and the 1889 Tipton marriage index transposed the two surnames. Open separately and NOT a surname question: Elmer shows b.1882 but the marriage is 1889 - a date/linkage question for the verification pass.",
+  "resolution": "KILGORE. Derek (living family informant, 7 Sep 2026) confirms the direct line is Kilgore: his grandmother Carolyn Sue Kilgore (ahn 7) <- Fred Kilgore (ahn 14) <- Elmer Kilgore (ahn 28) <- Charles Kilgore (ahn 56). The descendants carry Kilgore - exactly what this conflict awaited (\"which surname the children carry\"). So the chart (Charles Kilgore x Mary Leer) stands, and the 1889 Tipton marriage index transposed the two surnames. Open separately and NOT a surname question: Elmer shows b.1882 but the marriage is 1889 - a date/linkage question for the verification pass. || CORRECTED 10 Sep 2026 (C064): the surname finding stands - the direct line IS Kilgore - but the inference that the index therefore transposed the two surnames is WITHDRAWN. The 1900 census shows Mary J. was a Kilgore widow who married Charles M. LEER, whose step-sons her Kilgore boys are. ahn 56 is not Charles Kilgore; he is [G/H]ilbert Kilgore, named on Elmer's own death certificate.",
   "evidence": [
    "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
    "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg",
@@ -1407,5 +1407,93 @@
   "resolves_if": "The debit line at the head of the Will Book I 237 credits - 'To balance on settlement January 13th 18__' - is read blind by two strong readers. It restates the first settlement's date from the clerk's own record and will decide it. That region was not among the seven read this session and is the cheapest next read on this route.",
   "note": "Nothing on the chart turns on this. It is recorded because the two readings are both from blind readers who were certain, on the same document, and a date carried in prose without the disagreement being visible would be the record smoothing itself.",
   "resolution": "A CLERICAL YEAR-SLIP BY THE CLERK. The heading is written 'January 13 1853' and four blind readers read it so; the settlement it heads was nonetheless made in January 1854. Three facts on the pages themselves settle it, all found by the blind verifier: (1) the clerk's certificate on page 576 confirms this settlement at MARCH COURT 1854 after it lay over ONE court, which places its return in January 1854, not January 1853; (2) the next entry recorded in the book is dated 27 JANUARY 1854, so the volume is running chronologically through this opening; (3) the final settlement of 1855 on Will Book I 237 opens 'To balance on settlement JANUARY 13TH 1854 - $340.85', quoting the same day and month and the identical carried balance. The entry is cited by its recorded date with the slip named. STILL OWED: (1) and (3) were read by the verifier at magnification, not by two blind readers under controls, so they are corroboration on the record and not registered readings; the I 237 balance line is the cheapest blind read on this route."
+ },
+ {
+  "conflict_id": "C063",
+  "status": "OPEN",
+  "severity": "medium",
+  "subject_ahn": 56,
+  "subject_name": "[G/H]ilbert Kilgore",
+  "question": "Is the given name of Elmer Kilgore's father GILBERT or HILBERT? Two blind readers of his son's death certificate split on the capital.",
+  "positions": [
+   {
+    "claim": "Gilbert",
+    "type": "blind reading + the collection's index",
+    "support": "cowork-opus, controls passed: 'Gilbert Kilgore', reading the capital as a Palmer G whose top arc closes and turns down, and naming that letter its own least secure. Ancestry's index of this certificate also gives Gilbert."
+   },
+   {
+    "claim": "Hilbert",
+    "type": "blind reading",
+    "support": "cowork-fable, controls passed: 'Hilbert Kilgore', reading a two-staff capital - a staff with a below-baseline leftward hook plus a loop-topped second staff - and distinguishing it from the same hand's F (no bars) and W (rounded, unlooped)."
+   }
+  ],
+  "evidence": [
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+  ],
+  "resolves_if": "An exemplar of this clerk's capital G and capital H, or the man's own record: the 1880 census of Tipton County for a Kilgore household with a wife Mary and a son Joseph aged about 2, and the Kilgore x Miser marriage in Tipton or Howard County about 1875-78. Either names him in another clerk's hand.",
+  "note": "Both readers read the BODY of the name identically ('-ilbert') and the surname identically. Nothing on the chart turns on which capital it is - the man, his county and his son are the same either way - but the card carries the bracket rather than adopt a form from ink neither reader would commit to.",
+  "opened": "2026-09-10"
+ },
+ {
+  "conflict_id": "C064",
+  "status": "SETTLED",
+  "severity": "critical",
+  "subject_ahn": 57,
+  "subject_name": "Mary J. Miser",
+  "question": "Was the Slevin Tipton index of 9 Sept 1889 transposed, so that the chart's 'Charles Kilgore x Mary J. Leer' is right - or was the index right, and the chart wrong about who these two people are?",
+  "positions": [
+   {
+    "claim": "the index was transposed; ahn 56 is Charles Kilgore",
+    "type": "the chart as it stood, and L010's resolution of 7 Sep 2026",
+    "support": "Derek, as the living family informant, confirmed on 7 Sep 2026 that the direct line is KILGORE - Carolyn Sue Kilgore, Fred Kilgore, Elmer Kilgore. L010 took that to mean the chart's pairing stood and the index had swapped the surnames."
+   },
+   {
+    "claim": "the index is correct; the chart had the wrong man at ahn 56",
+    "type": "a federal census that states the relationship",
+    "support": "1900 census, Pipe Creek Township, Madison County, dwelling 80, family 311 (image 377): LEER, CHARLES M., head, married TEN YEARS; Mary J., wife, four children born; and KILGORE, JOSEPH and ELMER entered as STEP-SONS of the head. Read blind by cowork-opus and cowork-fable, controls passed, agreed. Ten years before June 1900 is the 9 Sept 1889 marriage exactly."
+   }
+  ],
+  "evidence": [
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+   "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+   "media/140_Slevin_Tipton_p185_Kilgore_Leer_1889.jpg",
+   "media/141_Slevin_Tipton_p517_Leer_Kilgore_1889.jpg"
+  ],
+  "resolves_if": "Settled - see the resolution.",
+  "resolution": "THE INDEX WAS ALWAYS RIGHT; THE CHART HAD THE WRONG MAN. Mary J. was a KILGORE WIDOW who married CHARLES M. LEER on 9 Sept 1889 in Tipton County. Her Kilgore sons Joseph (b. June 1878) and Elmer (b. Nov 1882) appear in Leer's 1900 household as his STEP-SONS, which the schedule states for each of them personally. So Charles Leer is her second husband and nobody's ancestor; ahn 56 is instead the Kilgore named on Elmer's own death certificate, [G/H]ilbert Kilgore of Indiana (image 376); and ahn 57 keeps her person but takes her real maiden name, MISER, from the same certificate. DEREK'S WORD OF 7 SEP IS CONFIRMED, NOT OVERTURNED: the line is Kilgore. What fails is the inference L010 drew from it. This also removes the impossibility sections 12 and 14 kept handing forward - a couple married in 1889 being the parents of a boy born in 1882 - because they were never his parents. E0130 is withdrawn and detached; E0155 stays on ahn 57 as her second marriage.",
+  "note": "This is the decision NEXT_SESSION sections 12, 14 and 18 were holding for Derek. It was made by evidence instead, which is what section 18 said the certificate would do.",
+  "opened": "2026-09-10",
+  "closed": "2026-09-10"
+ },
+ {
+  "conflict_id": "C065",
+  "status": "OPEN",
+  "severity": "low",
+  "subject_ahn": 57,
+  "subject_name": "Mary J. Miser",
+  "question": "On the 1900 Pipe Creek sheet (image 377), two year digits and the street name do not settle. Is Mary J. born Aug 1851 or Aug 1857, is Joseph born June 1878 or June 1898, and does the margin label read East SOUTH B Street or East NORTH B Street?",
+  "positions": [
+   {
+    "claim": "1851 / 1878, and the ages are right",
+    "type": "the page's own arithmetic, and one blind reader on each line",
+    "support": "The age column on Mary J.'s line reads 48 and on Joseph's reads 21, against a census day of 1 June 1900; an August birth gives 1851 and a June birth gives 1878. cowork-opus read 1851 outright on line 68, and on line 71 overturned its own first impression of 1898 by measuring per-digit ink-width profiles - digits 2 and 4 show the hourglass waist of an 8, digit 3 tapers monotonically to a point with no waist, i.e. a 7."
+   },
+   {
+    "claim": "1857 / 1898, as the ink stands",
+    "type": "the blind verifier, and one blind reader hedging each line",
+    "support": "RV010 (opus verifier, at magnification) reads the fourth digit of line 68 as this hand's 7 - a horizontal head-bar and a long diagonal descender, drawn the same way in 1874 and 1879 on the lines below - and the third digit of line 71 as this hand's 9, closed top loop and straight open descender, drawn the same way in the 1879 directly above. cowork-fable bracketed both digits rather than choose."
+   },
+   {
+    "claim": "the street",
+    "type": "two blind reviewers and an index",
+    "support": "RV009 reads 'East South B Street', RV010 reads 'East North B Street', Ancestry's index gives 'East South Street'. All three sources for the compass word cannot be right; two of the three agree on a letter B that the orchestrator never saw at all."
+   }
+  ],
+  "evidence": [
+   "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+  ],
+  "resolves_if": "A single crop of each disputed digit and of the margin label, put to two strong readers as its own target with a same-hand figure control - the sheet has a 7, an 8, a 9 and a 1 within four lines of each other, so the exemplars are on the page. The street also settles from the Elwood City ward 2 enumeration district's other sheets.",
+  "note": "Nothing on the chart turns on any of it: Mary J.'s birth year is carried from her own line either way and is not used to identify her, Joseph is not on the chart, and the street is an address. It is recorded because a blind verifier and a blind reader read the same digit differently, on the same page, and a record that quietly took whichever digit made the arithmetic work would be smoothing itself.",
+  "opened": "2026-09-10"
  }
 ]

@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Father",
+   "name": "father",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Daughter",
+   "name": "daughter",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Baker",
+   "name": "baker",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every handwritten value on this line, left to right, and say which column each one sits in. Bracket anything you cannot resolve; say if the surname is a ditto rule rather than a written word."
+  }
+ },
+ "NOT_FOR_READER": true
+}

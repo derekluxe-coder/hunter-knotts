@@ -11559,5 +11559,1479 @@
   },
   "answer": "State of Kentucky / Jessamine County Court Sct November Court 1855~ / I certify that the foregoing Settlement with Nathan Hunter Admr / having been returned noted & laid over one Court for Exceptions & none being / taken was at this Term approved and confirmed by the Court and ordered / to record and is with this certificate duly recorded in my Office / M. [T/F]. Lowry C.J.C.C.",
   "confidence": "high"
+ },
+ {
+  "run_id": "rt21-age__cowork-fable__20260909_234258",
+  "target_id": "rt21-age",
+  "reader": "cowork-fable",
+  "ts": "20260909_234258",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    376,
+    1085,
+    1044,
+    105
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     994,
+     872,
+     390,
+     76
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Married",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "AGE 54 Years / 6 Months / 0 Days (54 under \"Years\", 6 under \"Months\", 0 under \"Days\"; Days figure alternative = 6; \"If LESS than 1 day\" hrs/min blanks empty)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-age__cowork-opus__20260909_234258",
+  "target_id": "rt21-age",
+  "reader": "cowork-opus",
+  "ts": "20260909_234258",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    376,
+    1085,
+    1044,
+    105
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     994,
+     872,
+     390,
+     76
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Male",
+   "c2": "White",
+   "c3": "Married"
+  },
+  "answer": "AGE row - Years: 54 (first digit 5, alt 8); Months: 6; Days: 0 (alt 6); \"If LESS than 1 day ... hrs ... min\" box blank",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-birthplace__cowork-fable__20260909_234254",
+  "target_id": "rt21-birthplace",
+  "reader": "cowork-fable",
+  "ts": "20260909_234254",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    660,
+    1420,
+    780,
+    84
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     994,
+     872,
+     390,
+     76
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Married",
+   "c2": "Male",
+   "c3": "Farmer"
+  },
+  "answer": "Windfall, Ind.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt21-birthplace__cowork-opus__20260909_234254",
+  "target_id": "rt21-birthplace",
+  "reader": "cowork-opus",
+  "ts": "20260909_234254",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    660,
+    1420,
+    780,
+    84
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     994,
+     872,
+     390,
+     76
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Male",
+   "c2": "Farmer",
+   "c3": "Married"
+  },
+  "answer": "Windfall, Ind.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt21-burial__cowork-opus__20260909_234258",
+  "target_id": "rt21-burial",
+  "reader": "cowork-opus",
+  "ts": "20260909_234258",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    335,
+    1898,
+    1165,
+    94
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Male",
+   "c3": "White"
+  },
+  "answer": "alexandria [unresolved] View Cemetery, Date May 29 1937 (\"19\" printed, \"37\" written)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-father-name__cowork-opus__20260909_234252",
+  "target_id": "rt21-father-name",
+  "reader": "cowork-opus",
+  "ts": "20260909_234252",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    580,
+    1488,
+    840,
+    96
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Gilbert Kilgore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-informant__cowork-opus__20260909_234255",
+  "target_id": "rt21-informant",
+  "reader": "cowork-opus",
+  "ts": "20260909_234255",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    595,
+    1776,
+    905,
+    96
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Male",
+   "c2": "White",
+   "c3": "Farmer"
+  },
+  "answer": "Imogene Fleen[e]r",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-mother-maiden__cowork-fable__20260909_234253",
+  "target_id": "rt21-mother-maiden",
+  "reader": "cowork-fable",
+  "ts": "20260909_234253",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    640,
+    1626,
+    780,
+    90
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "White",
+   "c2": "Farmer",
+   "c3": "Male"
+  },
+  "answer": "Mary Miser",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-mother-maiden__cowork-opus__20260909_234253",
+  "target_id": "rt21-mother-maiden",
+  "reader": "cowork-opus",
+  "ts": "20260909_234253",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    640,
+    1626,
+    780,
+    90
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Mary Miser",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt21-spouse__cowork-fable__20260909_234256",
+  "target_id": "rt21-spouse",
+  "reader": "cowork-fable",
+  "ts": "20260909_234256",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    600,
+    950,
+    805,
+    112
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Male",
+   "c3": "White"
+  },
+  "answer": "Laura Kilgore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-spouse__cowork-opus__20260909_234256",
+  "target_id": "rt21-spouse",
+  "reader": "cowork-opus",
+  "ts": "20260909_234256",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    600,
+    950,
+    805,
+    112
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Male",
+   "c2": "Farmer",
+   "c3": "White"
+  },
+  "answer": "Laura Kilgore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-burial__cowork-fable__20260909_234259",
+  "target_id": "rt21-burial",
+  "reader": "cowork-fable",
+  "ts": "20260909_234259",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    335,
+    1898,
+    1165,
+    94
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "Male",
+   "c3": "White"
+  },
+  "answer": "alexandria ; [1 word unresolved - capitalised, ~3-4 letters, capital stem visible, P/R/F not separable] View Cemetery ; Date May 29 19 37",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-father-name__cowork-fable__20260909_234252",
+  "target_id": "rt21-father-name",
+  "reader": "cowork-fable",
+  "ts": "20260909_234252",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    580,
+    1488,
+    840,
+    96
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Hilbert Kilgore",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt21-informant__cowork-fable__20260909_234255",
+  "target_id": "rt21-informant",
+  "reader": "cowork-fable",
+  "ts": "20260909_234255",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    595,
+    1776,
+    905,
+    96
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     398,
+     856,
+     250,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     700,
+     856,
+     260,
+     78
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt21/elmer_dc1937.jpg",
+    "base": null,
+    "region": [
+     915,
+     1174,
+     430,
+     98
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Farmer",
+   "c2": "White",
+   "c3": "Male"
+  },
+  "answer": "Imogene Fleenor",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt23-line67-head__cowork-fable__20260909_235851",
+  "target_id": "rt23-line67-head",
+  "reader": "cowork-fable",
+  "ts": "20260909_235851",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1763,
+    1140,
+    57
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Father",
+   "c2": "Baker",
+   "c3": "Daughter"
+  },
+  "answer": "Leer, Charles M | Head | W | M | Oct | 1848 | 51 | M | 10",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt23-line68-wife__cowork-opus__20260909_235851",
+  "target_id": "rt23-line68-wife",
+  "reader": "cowork-opus",
+  "ts": "20260909_235851",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1816,
+    1140,
+    56
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Father",
+   "c2": "Daughter",
+   "c3": "Baker"
+  },
+  "answer": "[ditto rule - surname repeats], Mary J.; Wife; W; F; Aug; 1851; 48; M; 10; 4",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt23-line71-joseph__cowork-fable__20260909_235853",
+  "target_id": "rt23-line71-joseph",
+  "reader": "cowork-fable",
+  "ts": "20260909_235853",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1966,
+    1140,
+    56
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Baker",
+   "c2": "Father",
+   "c3": "Daughter"
+  },
+  "answer": "Kil[g/c]ore Joseph; Step-son; W; M; June; 18[9/7]8; 21; S",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt23-line72-elmer__cowork-fable__20260909_235854",
+  "target_id": "rt23-line72-elmer",
+  "reader": "cowork-fable",
+  "ts": "20260909_235854",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    2018,
+    1140,
+    55
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Baker",
+   "c2": "Daughter",
+   "c3": "Father"
+  },
+  "answer": "surname=ditto rule; given name Elmer; Step-son; W; M; Nov.; 1882; 17; S",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt23-line72-elmer__cowork-opus__20260909_235854",
+  "target_id": "rt23-line72-elmer",
+  "reader": "cowork-opus",
+  "ts": "20260909_235854",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    2018,
+    1140,
+    55
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Baker",
+   "c2": "Daughter",
+   "c3": "Father"
+  },
+  "answer": "[surname = ditto rule, not written] Elmer; Step-son; W; M; Nov.; 1882; 17; S",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt23-line67-head__cowork-opus__20260909_235850",
+  "target_id": "rt23-line67-head",
+  "reader": "cowork-opus",
+  "ts": "20260909_235850",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1763,
+    1140,
+    57
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Father",
+   "c2": "Baker",
+   "c3": "Daughter"
+  },
+  "answer": "Leer, Charles M — Head — W — M — Oct. — 1848 — 51 — M — [10 in the following column]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "rt23-line68-wife__cowork-fable__20260909_235852",
+  "target_id": "rt23-line68-wife",
+  "reader": "cowork-fable",
+  "ts": "20260909_235852",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1816,
+    1140,
+    56
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Father",
+   "c2": "Daughter",
+   "c3": "Baker"
+  },
+  "answer": "surname=ditto rule, Mary J., Wife, W, F, Aug, 185[1/7] (1851 arithmetically consistent with age), 48, M, 10, 4",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "rt23-line71-joseph__cowork-opus__20260909_235852",
+  "target_id": "rt23-line71-joseph",
+  "reader": "cowork-opus",
+  "ts": "20260909_235852",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1966,
+    1140,
+    56
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     2074,
+     183,
+     48
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     915,
+     928,
+     190,
+     56
+    ],
+    "scale": 2,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+    "base": null,
+    "region": [
+     2620,
+     1288,
+     280,
+     58
+    ],
+    "scale": 2,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Baker",
+   "c2": "Father",
+   "c3": "Daughter"
+  },
+  "answer": "Kilg[ore] Joseph / Step-son / W / M / June / 1878 / 21 / S",
+  "confidence": "medium"
  }
 ]

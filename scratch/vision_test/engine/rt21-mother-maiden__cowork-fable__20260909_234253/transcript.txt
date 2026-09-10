@@ -1,0 +1,146 @@
+BLIND PALAEOGRAPHIC READING
+Folder: rt21-mother-maiden__cowork-fable__20260909_234253
+Source described: 1937 Indiana State Board of Health death certificate, hand-filled
+American cursive over a printed form, with show-through ghost text from the reverse.
+
+=====================================================================
+CONTROLS
+=====================================================================
+
+--- c1.jpg ---
+A single word, heavy dark ink, five letters, one capital.
+
+Letter 1: a large two-trough capital formed of a single continuous stroke that
+descends, rises, descends, and rises again, finishing with a small rightward
+tail at mid-height. Two full V-troughs, not three humps, and the entry stroke
+begins high on the left rather than looping — this is a capital W, not an M
+(an M in this hand, cf. c3, is built of arched humps with rounded tops, not
+pointed troughs).
+Letter 2: a tall ascender rising well above x-height with a narrow loop,
+descending to the baseline and turning into a shoulder — h.
+Letter 3: a single short minim, no bowl — i. (The dot is lost in the ink
+thickening above, but the minim is unambiguous in width: one stroke, not two.)
+Letter 4: a second short ascender, shorter than the h, crossed by a horizontal
+bar that runs on into the following letter — t.
+Letter 5: a small looped bowl closing on itself and exiting on a long flat
+terminal sweep to the right — e.
+
+The "hit" cluster is written tightly and the crossbar of the t runs across the
+top of the i and t together, which is what makes the middle of the word look
+like an undifferentiated wave at first pass; resolving it minim by minim gives
+h-i-t.
+
+c1 = White
+
+--- c2.jpg ---
+A single word, six letters, one capital, written with a strong forward slant.
+
+Letter 1: a capital built from a broad horizontal head-stroke that sweeps left
+to right across the top, a descending vertical spine with a leftward lower loop
+that crosses itself, and a short bar at mid-height. Head-stroke plus mid-bar
+plus crossed lower loop = capital F. (A capital T would lack the mid-bar and the
+crossed foot; a capital H would have a second full spine.)
+Letter 2: a small round closed bowl with an exit stroke at the baseline — a.
+Letter 3: a short stroke rising to a small flat-topped shoulder, then dropping
+without a second hump — r.
+Letter 4: three connected arched humps — m.
+Letter 5: a small closed loop opening to the right — e.
+Letter 6: a terminal r, again a flat-topped shoulder, here finished with a long
+low sweep that runs right along the baseline into the ruled line.
+
+Note the two r-forms in this word are the same shape at different sizes; this
+hand's r is a shoulder with a flattened top, distinct from its n (which has a
+fully rounded arch and returns to the baseline).
+
+c2 = Farmer
+
+--- c3.jpg ---
+A single word, four letters, one capital, noticeably blotted at the top left
+where the ink pooled.
+
+Letter 1: a capital of two rounded arches with an initial upstroke on the left,
+tops rounded rather than pointed, sitting on the baseline and connecting
+forward at mid-height — capital M. (Contrast with c1's capital, which has
+pointed troughs and no rounded arch tops: that is the W/M discriminator in
+this hand.)
+Letter 2: a small closed round bowl — a.
+Letter 3: a tall ascender with a clear narrow loop, taller than the a by roughly
+double the x-height, returning to the baseline — l. It is not a b (no bowl at
+the base) and not an e (an e in this hand sits at x-height; this one is a full
+ascender).
+Letter 4: a closed loop with a rightward exit — e.
+
+c3 = Male
+
+Calibration taken from the controls:
+  - capital M = rounded twin arches; capital W = pointed twin troughs.
+  - r = flat-topped shoulder, one hump; n = fully rounded arch.
+  - e = small closed loop at x-height; l = full looped ascender.
+  - terminal strokes are long and flat and run into the printed rule, so a
+    trailing sweep is decoration, not a letter.
+
+=====================================================================
+TARGET — t1.jpg
+=====================================================================
+
+Context visible: a ruled entry line with the printed form's field, and at the
+far left the small printed characters "MB" (bleed/label of the printed form,
+not part of the handwriting). Faint ghost text from the reverse of the sheet
+shows through as grey mottling between the ruled lines and must be ignored.
+The handwritten entry is TWO words.
+
+WORD 1 — four letters.
+
+Letter 1: a capital of two rounded arches, initial upstroke at the left, exactly
+matching the capital M calibrated on c3. Rounded tops, not pointed troughs, so
+it is M and not W. — M
+Letter 2: a small closed round bowl on the baseline, connecting forward from
+the top right. — a
+Letter 3: a short rise to a flat-topped shoulder that drops without forming a
+second arch — the r form calibrated on c2 ("Farmer", both instances). — r
+Letter 4: a stroke descending well below the baseline, curving left at the foot
+into an open return loop that comes back up and to the right. The descender is
+an open loop and the letter is entered from a mid-height shoulder — y.
+Considered and rejected: g, which in this hand would enter from a closed round
+bowl at x-height (like the a in letter 2) rather than from the pointed
+shoulder present here; there is no bowl above this descender.
+
+WORD 1 = Mary
+
+WORD 2 — five letters.
+
+Letter 1: again the twin-arched capital M, written slightly smaller than the M
+of word 1 but the same construction — the arches are rounded, there is an
+initial upstroke, and the exit is at mid-height. — M
+Letter 2: a single short minim of the same width as the i in c1 "White", with no
+closed bowl and no second minim. Not o (no bowl), not u (a u here would show two
+minims joined by a rounded base), not n (no rounded arch top). — i
+Letter 3: a compressed s: an upstroke to a small point, a tight leftward return,
+and a narrow closed foot, exiting forward at mid-height. — s
+Letter 4: a small closed loop at x-height with a rightward exit, matching the e
+of c2 and c3. — e
+Letter 5: a terminal shoulder with a flattened top, finished with a long
+upward-and-rightward flourish. The shoulder itself is the r of c2; the flourish
+is the same terminal decoration seen running off the end of "Farmer", here
+swept up rather than along the rule. — r
+Considered and rejected: n as the final letter, which would require a fully
+rounded arch returning to the baseline before any flourish; the top of this
+stroke is flat and the letter does not return to the baseline before the
+flourish begins.
+
+WORD 2 = Miser
+
+Nothing in the target line is unresolvable; every letter resolves against the
+control calibration. The two strokes carrying the most residual doubt, stated
+plainly rather than hidden: the terminal r of word 2 (flourished, could be
+argued as n by someone not calibrated on this hand's r/n distinction), and the
+descender of word 1's fourth letter (y, argued against g above). I have not
+matched either word against any name list; the reading is stroke-derived only.
+
+TARGET = Mary Miser
+Confidence: medium — the letters resolve individually and consistently against
+the controls, but the ink is heavy, the second word is written smaller and more
+compressed than the controls, and the terminal flourish is decorative enough to
+leave the final letter short of certain.
+
+FINAL CONTROLS: c1=White c2=Farmer c3=Male | TARGET: Mary Miser | CONFIDENCE: medium

@@ -258,6 +258,19 @@
 0 @P0028@ INDI
 1 NAME Elmer L. /Kilgore/
 1 SEX M
+1 BIRT
+2 DATE NOV 1882
+2 PLAC Windfall, Tipton County, Indiana
+2 SOUR @S282@
+2 SOUR @S283@
+1 DEAT
+2 DATE 26 MAY 1937
+2 PLAC R.R. #1, Alexandria, Madison County, Indiana
+2 SOUR @S282@
+1 BURI
+2 DATE 29 MAY 1937
+2 PLAC a cemetery at Alexandria, Madison County, Indiana whose name is unresolved on the image
+2 SOUR @S282@
 1 FAMC @F0028@
 1 FAMS @F0014@
 0 @P0029@ INDI
@@ -389,11 +402,9 @@
 1 FAMC @F0039@
 1 FAMS @F0027@
 0 @P0048@ INDI
-1 NAME Charles /Kilgore/
-1 SEX M
-1 FAMS @F0028@
+1 NAME Charles M. /Leer/
 0 @P0049@ INDI
-1 NAME Mary J. /Leer/
+1 NAME Mary J. /Miser/
 1 SEX F
 1 FAMS @F0028@
 0 @P0050@ INDI
@@ -919,6 +930,10 @@
 1 NAME Elizabeth /[James]/
 1 SEX F
 1 FAMS @F0062@
+0 @P0194@ INDI
+1 NAME [G/H]ilbert /Kilgore/
+1 SEX M
+1 FAMS @F0028@
 0 @P0126@ INDI
 1 NAME Ada Zoner /Hunter/
 1 BIRT
@@ -1102,7 +1117,7 @@
 1 WIFE @P0047@
 1 CHIL @P0027@
 0 @F0028@ FAM
-1 HUSB @P0048@
+1 HUSB @P0194@
 1 WIFE @P0049@
 1 CHIL @P0028@
 0 @F0029@ FAM
@@ -2362,4 +2377,12 @@
 1 TITL CAPTURED 8 Sep 2026 15:26 ET at native resolution (research browser, tile capture, scratch/night2/rb_batch.py) from Ancestry collection 9066 browse, Jessamine County will books H-I (media 004818852),…
 1 OBJE
 2 FILE media/375_1855_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_I_p238_close_certificate.jpg
+0 @S282@ SOUR
+1 TITL CAPTURED 9 Sep 2026 23:37 ET at native resolution (research browser, tile capture, scratch/rt21/cap.py; 2651x2411) from Ancestry collection 60716 'Indiana, U.S., Death Certificates, 1899-2017', image…
+1 OBJE
+2 FILE media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg
+0 @S283@ SOUR
+1 TITL CAPTURED 9 Sep 2026 23:57 ET at native resolution (research browser, tile capture, scratch/rt23/cap.py; 3702x3680) from Ancestry collection 7602, 1900 U.S. federal census, image 4118637_00843 - under…
+1 OBJE
+2 FILE media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg
 0 TRLR

@@ -1,0 +1,35 @@
+BLIND READING - rt23-line68-wife - 1900 U.S. federal census population schedule, one line
+
+METHOD NOTE: I worked only inside this folder. Besides reading c1/c2/c3/t1 with the vision tool, I made magnified crops of t1.jpg (_zoom_name.png, _zoom_year.png, _zoom_right.png, _zoom_yeardigit.png), all written to and read from this same folder. No other file, directory, or web source was consulted.
+
+CONTAMINATION DISCLOSURE (required by prompt):
+1. The folder path I was assigned contains the string "rt23-line68-wife". "Wife" anticipates the RELATION value on this line, so my relation reading cannot count as fully blind. I read the strokes anyway and report what they show.
+2. My start-up context (the repository git log shown to me at session start) names two people from other research tasks: "Nathan Hunter" and "Elmer La Fayette Kilgore", and the repo is named "hunter-knotts". Neither "Mary J." nor any surname is named for THIS record in my context, and the surname on the target line is a ditto rule, so I cannot tell from this crop whether it matches any name in my context. No "Baker" (my c3 reading) appears in my start-up context.
+
+CONTROLS
+
+c1: A single cursive word. Initial capital is the enumerator's F - a tall stem with a crossbar that at first glance mimics "H"; then a-t-h (t and h share a tall looped cluster), e, and a trailing terminal r that flattens into a shallow wave. Reading: Father.
+
+c2: Capital D with a wide opening loop, then a-u-g (g with a closed descender loop), h with tall loop, t, e, terminal r as a shallow wave with a final flick. Reading: Daughter. This calibrates the terminal-r form: a low wave, easily mistaken for s.
+
+c3: Sits in a name column (printed vertical rule at left, dotted base line). Capital B with two clear bowls, then a, then a tall ascender with a loop and a kicked leg = k, then e, then a terminal letter that is the same shallow-wave form as the terminal r of c2 "Daughter" - so r, not s. Reading: Baker. (Letter-by-letter: B-a-k-e-r. The only live alternative for the last letter was s; the c2 calibration resolves it to r.)
+
+TARGET t1 - left to right by column
+
+1. NAME, surname position: a long horizontal dash - a ditto rule, NOT a written word. The surname repeats from the line above and is not recoverable from this crop. The rule ends in a comma-like flick.
+2. NAME, given name: "Mary J." - enumerator's looped capital M (resembles "Ma" run together), a-r-y, then a capital J with a period. Reading: Mary J.
+   Ambient mark: a raised double-quote-like mark sits above and to the right of the given name, partly clipped by the top edge of the crop. It hangs above this line's writing band; I take it to belong to the row above (or to be a stray) and do not assign it to any column on this line.
+3. RELATION: four letters; the initial capital is the looping W this hand uses (it can mimic "Ov"), then i, f with a tall/low double loop, e. Reading: Wife. (See contamination disclosure item 1 - the folder name anticipated this value; the strokes themselves do support it.)
+4. COLOR (race): a single lowercase cursive w. Reading: W.
+5. SEX: a single capital, tall stem with crossbar, same letterform as the initial of c1 "Father". Reading: F.
+6. MONTH OF BIRTH: large open-loop A, u, and a g whose descender is clipped by the cell bottom. Reading: Aug.
+7. YEAR OF BIRTH: first three digits clear: 1, 8, 5 (the 5's bowl is closed and its top flag faint, but 6 is excluded - see check below). The FOURTH digit will not fully resolve: it is written as a short detached horizontal bar at the top with a long slanted downstroke below - a 7-like form, unlike this enumerator's plain flagless 1s elsewhere on the line (the 1 of 18--, the 1 of 10). On stroke shape alone it leans 7. However, the internal check runs the other way: age at last birthday is clearly 48 (column 8), and with an August birthday against the census day of 1 June 1900, only 1851 is arithmetically consistent (1857 would give 42; 186x readings are excluded by the same check, which is also why digit three is 5 and not 6). Strokes favor 7; the record's own arithmetic favors 1. I will not force it: reading 185[1/7], with 1851 the internally consistent value.
+8. AGE AT LAST BIRTHDAY: 4 with an open top, 8 with two closed loops. Reading: 48. Unambiguous.
+9. MARITAL CONDITION: cursive capital M with a small lead-in hook above it (the hook is the entry stroke, not a separate character). Reading: M (married).
+Beyond the columns listed in the prompt, two further handwritten cells are visible in the crop; on the standard 1900 schedule these are the next two columns:
+10. NUMBER OF YEARS MARRIED: 1 and a closed oval 0. Reading: 10.
+11. MOTHER OF HOW MANY CHILDREN: a clear open-top 4. Reading: 4. (The following column, children now living, lies beyond the right edge of the crop and cannot be read.)
+
+Not guessed: the surname (ditto rule, not recoverable here); the raised quote-like mark (unassigned); the fourth year digit (bracketed 1/7 as above).
+
+FINAL CONTROLS: c1=Father c2=Daughter c3=Baker | TARGET: surname=ditto rule, Mary J., Wife, W, F, Aug, 185[1/7] (1851 arithmetically consistent with age), 48, M, 10, 4 | CONFIDENCE: medium

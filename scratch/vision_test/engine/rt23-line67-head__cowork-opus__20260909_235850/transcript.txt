@@ -1,0 +1,200 @@
+BLIND PALAEOGRAPHIC READING
+Folder: rt23-line67-head__cowork-opus__20260909_235850
+Images read: c1.jpg, c2.jpg, c3.jpg, t1.jpg (t1 = 2280 x 114 px)
+
+------------------------------------------------------------------
+0. PRIOR-KNOWLEDGE DISCLOSURE (required by my instructions)
+------------------------------------------------------------------
+My start-up context did contain genealogical material, so I state it
+plainly rather than leave it implicit. The working directory is named
+"hunter-knotts" and the git log shown to me at start-up names these
+people/places: Nathan Hunter (Jessamine Co. estate settlements),
+Elmer La Fayette Kilgore (d. 1937, Alexandria), and the surnames
+Hunter and Knotts.
+
+NONE of those names the person on this record. The surname I read here
+is Leer and the given name Charles; neither appears anywhere in my
+start-up context, and I had no prior expectation of what this line
+would say. So there is no contamination to declare for THIS record,
+but the reader should know the context was not empty.
+
+I did not open pending.json, any *_key.json, any other file, or the web.
+Method note, for transparency: I created a subfolder `_crops/` inside
+this same folder containing magnified/contrast-stretched derivatives of
+t1.jpg only (PIL crop + LANCZOS upscale, 5x-14x). Those are the only
+files I added besides this transcript. No new information enters from
+them - they are just t1.jpg enlarged.
+
+------------------------------------------------------------------
+1. CONTROL WORDS
+------------------------------------------------------------------
+c1 = "Father"
+     Capital F in the looped Spencerian form (top tick, crossbar), then
+     a-t-h-e-r. The h has a full ascender loop; the terminal is the
+     shouldered r with a horizontal exit stroke. Unambiguous.
+
+c2 = "Baker"
+     Capital B, then a (closed round bowl), k (ascender loop plus the
+     small shoulder-and-kick), e, and a terminal shouldered r with a
+     long horizontal exit. Unambiguous. Note this r is the calibration
+     letter I use later on the surname.
+
+c3 = "Daughter"
+     Capital D, then a-u-g-h-t-e-r. The g carries a descender loop, the
+     h a full ascender, the t is crossed, and the word ends in the same
+     shouldered r as c1 and c2. Unambiguous.
+
+All three controls end in -er, which is useful: it fixes this hand's r
+(sharp peak, small shoulder, drop to baseline, flat exit) before I have
+to decide the last letter of the surname.
+
+------------------------------------------------------------------
+2. STRUCTURE OF t1 - WHERE THE PRINTED RULES ACTUALLY FALL
+------------------------------------------------------------------
+Rather than eyeball the cell boundaries I measured them: columns whose
+pixels are dark over >75% of the strip height. Rules found at x =
+58, 935, 1329, 1434, 1538, 1874, 1980, 2084, 2189, plus one faint/broken
+rule at approximately x = 1724 that the threshold missed but that is
+plainly visible in the enlargement. That gives these cells:
+
+  x < 58        left-margin figure (partly cut off by the crop edge)
+  58 - 935      NAME
+  935 - 1329    RELATION
+  1329 - 1434   COLOUR
+  1434 - 1538   SEX
+  1538 - 1724   MONTH OF BIRTH
+  1724 - 1874   YEAR OF BIRTH
+  1874 - 1980   AGE AT LAST BIRTHDAY
+  1980 - 2084   MARITAL CONDITION
+  2084 - 2189   (one further column, written)
+  2189 - 2280   (one further column, blank)
+
+------------------------------------------------------------------
+3. TRANSCRIPTION, LEFT TO RIGHT
+------------------------------------------------------------------
+
+[left margin, before the NAME column]  "[8]"
+     A single figure sitting left of the first rule. Ink runs off the
+     LEFT EDGE of the crop (dark pixels present at x = 0, 1, 2), so this
+     figure is truncated by the image boundary and there may be a digit
+     ahead of it that is simply not in the picture. What survives is the
+     figure-eight form - upper curve, waisted crossing, lower loop -
+     so "8" is the best reading of the visible strokes, but I bracket it
+     because I cannot see its left side. This is outside the columns the
+     prompt lists (it is the dwelling/family number area of the sheet).
+
+COLUMN: NAME (surname)        "Leer"
+     This is a WRITTEN WORD, not a ditto rule. There is no ditto mark,
+     no pair of commas, no horizontal repeat stroke - the surname is
+     spelled out in full in ink, and it is followed by a written comma
+     that dips below the ruled writing line.
+     Letter by letter:
+       L - capital L in the standard Spencerian form: entry flourish
+           from the left along the baseline, up to a narrow loop at the
+           top, steeply down, then the large baseline loop that crosses
+           the downstroke and exits rightward. Not S (an S would have no
+           baseline loop crossing) and not a D or H.
+       e - first minim: a clear open loop, taller than the following
+           letter. Loop, not a closed bowl - so e, not a.
+       e - second minim: the same loop, slightly smaller.
+       r - terminal. Sharp peak, small shoulder, drop to the baseline
+           with a flat foot. This matches the r of Father / Baker /
+           Daughter exactly. It is NOT the closing loop that this hand
+           uses for a final s (compare the s ending "Charles" in the
+           very next word, which is a small closed loop), and it is not
+           n (an n would give two even arches, not a peak-and-drop).
+     Reading: L-e-e-r = Leer, followed by a comma.
+
+COLUMN: NAME (given)          "Charles"
+     Capital C with the top eyelet, then h (full ascender), a (closed
+     bowl), r, l (full ascender), e, s (small closed terminal loop).
+     Crisp and unambiguous.
+
+COLUMN: NAME (middle initial) "M" (probably written "M." - see below)
+     One capital letter after Charles. In this hand the capital M is
+     made as a tall stroke that hooks over to the left at the top,
+     then two arches - it superficially resembles the digraph "In".
+     I did not have to judge this in isolation: the IDENTICAL glyph
+     appears in the SEX column and again in the MARITAL CONDITION
+     column, where the only sensible values are M (male) and M
+     (married). All three glyphs are stroke-for-stroke the same.
+     So the middle initial is M. I cannot separate a following period
+     from the surrounding pencil smudging, so I do not assert one.
+
+COLUMN: RELATION              "Head"
+     Capital H in the two-stroke looped form, then e, a, d with a full
+     ascender. Unambiguous. Consistent with this being the head of the
+     family and with the marital/age data that follows.
+
+  [pencil, above and right of "Head"]  UNRESOLVABLE
+     A separate, later, PENCIL annotation - not enumerator ink, a
+     different and much fainter medium, riding above the writing line
+     and partly overlapping the printed rule. It is a coding mark of
+     the kind added to these schedules after the fact. Fragmentary
+     forms I can see: something like a "4" or "H", then a "C" or "c",
+     then a dash, then a "7"-like figure, a small "i"-like tick, and a
+     final "K" or "R". I will not commit to any of it. UNRESOLVABLE.
+
+  [pencil, right end of the NAME cell]  UNRESOLVABLE
+     A second pencil cluster, fainter still, roughly two short groups
+     stacked one above the other, each perhaps a figure and a dash.
+     Too broken to letter. UNRESOLVABLE. Again: pencil coding, not an
+     enumerator entry.
+
+COLUMN: COLOUR                "W"
+     Written small, in the lowercase-w cursive form with the closing
+     curl to the right, as this hand habitually writes the race code.
+     Value: W (White).
+
+COLUMN: SEX                   "M"
+     The capital-M glyph described above. Value: M (male).
+
+COLUMN: MONTH OF BIRTH        "Oct."
+     Capital O as a narrow slanted oval, then c, then t with its
+     crossbar, and a small period at the baseline after the t.
+     Reading: Oct.
+
+COLUMN: YEAR OF BIRTH         "1848"
+     Four figures:
+       1 - small flag at the top left, straight diagonal to baseline.
+       8 - open figure-eight: upper arc, waist, lower arc.
+       4 - open-topped 4, diagonal plus the short vertical below.
+       8 - the same open figure-eight as digit two, stroke for stroke.
+     The 2nd and 4th digits are identical, which is what settles the
+     last one as 8 rather than 9 (a 9 in this hand would close its bowl
+     and carry a straight tail). Reading: 1848.
+
+COLUMN: AGE AT LAST BIRTHDAY  "51"
+     5 then 1. The second figure carries the same top flag and straight
+     diagonal as the leading 1 of 1848 and the 1 of the value in the
+     next-but-one column; a 7 in this hand would show a longer, flatter
+     top bar. Reading: 51.
+     Internal check: born Oct 1848, enumerated as of 1 June 1900, gives
+     age 51 at last birthday. The two independent cells agree.
+
+COLUMN: MARITAL CONDITION     "M"
+     Again the capital-M glyph. Value: M (married).
+
+COLUMN: [next cell, 2084-2189]  "10"
+     A 1 (top flag, diagonal) and a 0 (single closed oval). Reading: 10.
+     This column is beyond the list the prompt gave me. On the 1900
+     schedule the cell immediately following marital condition is
+     "Number of years married", and 10 is a well-formed value for it,
+     but I am reading the figures, not asserting the column heading.
+
+COLUMN: [last cell, 2189-2280]  BLANK
+     No ink. (Consistent with a male: mother-of-how-many-children is
+     left empty.)
+
+------------------------------------------------------------------
+4. SUMMARY OF THE LINE
+------------------------------------------------------------------
+  [8] | Leer, Charles M | Head | W | M | Oct. | 1848 | 51 | M | 10 | -
+
+Surname written out in full (NOT a ditto rule).
+Everything in enumerator ink resolves. The only unresolvable material on
+the line is the two clusters of later pencil coding, which I have marked
+unresolvable rather than guessed at.
+
+------------------------------------------------------------------
+FINAL CONTROLS: c1=Father c2=Baker c3=Daughter | TARGET: Leer, Charles M — Head — W — M — Oct. — 1848 — 51 — M — [10 in the following column] | CONFIDENCE: high

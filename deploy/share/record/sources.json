@@ -483,11 +483,11 @@
   "people": [
    {
     "id": "P0048",
-    "basis": "event"
+    "basis": "groom"
    },
    {
     "id": "P0049",
-    "basis": "event"
+    "basis": "bride"
    }
   ]
  },
@@ -503,11 +503,11 @@
   "people": [
    {
     "id": "P0048",
-    "basis": "named"
+    "basis": "groom"
    },
    {
     "id": "P0049",
-    "basis": "named"
+    "basis": "bride"
    }
   ]
  },
@@ -5225,6 +5225,60 @@
    {
     "id": "P0056",
     "basis": "context"
+   }
+  ]
+ },
+ {
+  "id": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "image": "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+  "thumb": "mediacat/376_t.jpg",
+  "on_server": true,
+  "route_id": "RT0021",
+  "captured": "2026-09-09T23:37:00",
+  "caption": "CAPTURED 9 Sep 2026 23:37 ET at native resolution (research browser, tile capture, scratch/rt21/cap.py; 2651x2411) from Ancestry collection 60716 'Indiana, U.S., Death Certificates, 1899-2017', image 45232_356197-01932, record 1044691 - under route RT0021, written 9 Sep 2026 20:42:47 ET, BEFORE the capture (check P). The 9 Sep session had this record located in the index and BLOCKED on the image, believing the results table had no reachable row link; it has one - the previous selector was simply wrong, and a recursive anchor walk found the record and viewer hrefs at once. INDIANA STATE BOARD OF HEALTH, STANDARD CERTIFICATE OF DEATH, registered no. 16925, local no. 5[?]: ELMER LA FAYETTE KILGORE, of R.R. #1, Alexandria, Monroe Township, Madison County; male, white, MARRIED, husband of LAURA KILGORE; AGE 54 years 6 months 0 days; occupation FARMER; BIRTHPLACE WINDFALL, IND.; FATHER [G/H]ILBERT KILGORE, born Indiana; MOTHER'S FULL MAIDEN NAME MARY MISER, born Indiana; INFORMANT IMOGENE FLEEN[E/O]R of Alexandria; died 26 May 1937; buried 29 May 1937 in a cemetery whose first word neither blind reader would resolve ('[?] View Cemetery'); embalmer's licence 3326; filed 29 May 1937. Seven regions were read BLIND by cowork-opus AND cowork-fable with three same-hand single-word controls each (Male, White, Married, Farmer), cut by hand, proved by eye to hold one complete word with white margin, and run with --pad 0; 14 runs, 42 controls, 42 passed, none void. The day of death and the full name are NOT engine readings: their whole answer was in the readers' injected start-up context (see the readings' notes), those four runs are quarantined unpublished, and a clean re-ask is owed. The day of death here is Ancestry's index of this certificate plus the orchestrator's own read of the DATE OF DEATH row, marked as such.",
+  "repository": "Indiana Archives and Records Administration, Indianapolis; Indiana State Board of Health death certificates 1900-2017, microfilm, year 1937 roll 06; via Ancestry.com collection 60716, record 1044691, image 45232_356197-01932, viewer https://www.ancestry.com/imageviewer/collections/60716/images/45232_356197-01932",
+  "citation": "Indiana State Board of Health, Standard Certificate of Death, registered no. 16925 (1937), Elmer La Fayette Kilgore, Alexandria, Madison County, Indiana; Indiana Archives and Records Administration; Ancestry collection 60716, record 1044691; captured 9 Sep 2026 after the route line was written.",
+  "transcription": "PLACE OF DEATH  County Madison  Incorporated R.R. #1  Town or City Alexandria | FULL NAME Elmer La Fayette Kilgore [orchestrator's read; see the caption - the blind runs on this line are quarantined for a context leak] | Residence: No. R.R. #1 Alexandria Ind. | PERSONAL AND STATISTICAL PARTICULARS - SEX Male | COLOR OR RACE White | Single, Married, Widowed or Divorced: Married | HUSBAND of (or) WIFE of Laura Kilgore | AGE 54 Years 6 Months 0 Days | OCCUPATION Trade, profession, or particular kind of work done: Farmer | BIRTHPLACE (State or country) Windfall, Ind. | FATHER NAME [G/H]ilbert Kilgore | FATHER BIRTHPLACE (State or country) Indiana | MOTHER MAIDEN NAME Mary Miser | MOTHER BIRTHPLACE (State or country) Indiana | INFORMANT Imogene Fleen[e/o]r (Address) Alexandria Ind. | PLACE OF BURIAL OR REMOVAL alexandria; [unresolved] View Cemetery  Date May 29 1937 | UNDERTAKER Davis & Strie[d]er  ADDRESS Alexandria | WAS THE BODY EMBALMED? Yes  EMBALMER'S LICENSE No. 3326 | Filed 5/29 1937 | MEDICAL CERTIFICATE OF DEATH - DATE OF DEATH May 26 1937 [orchestrator's read; quarantined runs, re-ask owed] | Registered No. 16925.  [The printed headings above are transcribed with the handwriting because they are on the page: they are what tells a reader which blank each written value answers.] || THE PRINTED FORM, transcribed because it is on the page and because it is what makes each written value answerable: 'STANDARD CERTIFICATE OF DEATH - INDIANA STATE BOARD OF HEALTH - BUREAU OF VITAL STATISTICS. 1 PLACE OF DEATH. County. Incorporated Town or City. No. St. (If death occurred in a hospital or institution, give its name instead of street and number). Length of residence in city or town where death occurred. yrs. mos. ds. How long in U.S. if of foreign birth? yrs. mos. ds. 2 FULL NAME. Residence: No. St. (Usual place of abode). (If non-resident give city or town and State). Local No. Registered No. PERSONAL AND STATISTICAL PARTICULARS. 3 SEX. 4 COLOR OR RACE. 5 Single, Married, Widowed or Divorced (write the word). 5a If married, widowed, or divorced HUSBAND of (or) WIFE of. 6 DATE OF BIRTH (month, day and year). 7 AGE. Years. Months. Days. If LESS than 1 day, hrs. or min. 8 OCCUPATION. (a) Trade, profession, or particular kind of work done, as spinner, sawyer, bookkeeper, etc. (b) Industry or business in which work was done, as silk mill, saw mill, bank, etc. (c) Date deceased last worked at this occupation. (d) Total time (years) spent in this occupation. 9 BIRTHPLACE (State or country). 10 NAME. 11 BIRTHPLACE (State or country). 12 MAIDEN NAME. 13 BIRTHPLACE (State or country). FATHER. MOTHER. 14 INFORMANT. (Address). 15 PLACE OF BURIAL OR REMOVAL. Date. 16 UNDERTAKER. ADDRESS. 17 WAS THE BODY EMBALMED? EMBALMER'S LICENSE No. 18 Filed. Health Officer or Deputy. MEDICAL CERTIFICATE OF DEATH. 19 DATE OF DEATH. (Month). (Day). (Year). 20 I HEREBY CERTIFY, That I attended deceased from to and that death occurred, on the date stated above, at M. The principal cause of death and related causes of importance were as follows: Date of onset. Other contributory causes of importance: Name of operation. Date of. What test confirmed diagnosis? Was there an autopsy? 21 If death was due to external causes (violence) fill in also the following: Accident, suicide, or homicide? Date of injury. 19. Where did injury occur? (Specify city or town, county and State). Specify whether injury occurred in industry, in home, or in public place. Manner of injury. Nature of injury. 22 Was disease or injury in any way related to occupation of deceased? (Signed) M.D. (Address). N. B. - Every item of information should be carefully supplied. AGE in plain terms, that it may be properly classified. The Special information should be given for persons who died NOT WHERE PERSON LIVED. PLACE OF DEATH MEANS WHERE PERSON ACTUALLY DIED, NOT WHERE PERSON LIVED.'",
+  "transcription_note": "The printed form is transcribed in full alongside the handwritten entries, per the 5 Sep 2026 practice: on a certificate almost all the machine-readable text IS the printed form, and the headings are what tell a reader which blank each written value answers. Nothing here is padding - every printed phrase above is on the sheet.",
+  "people": [
+   {
+    "id": "P0028",
+    "basis": "subject"
+   },
+   {
+    "id": "P0194",
+    "basis": "named as the decedent's father"
+   },
+   {
+    "id": "P0049",
+    "basis": "named as the decedent's mother"
+   }
+  ]
+ },
+ {
+  "id": "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+  "image": "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+  "thumb": "mediacat/377_t.jpg",
+  "on_server": true,
+  "route_id": "RT0023",
+  "captured": "2026-09-09T23:57:30",
+  "caption": "CAPTURED 9 Sep 2026 23:57 ET at native resolution (research browser, tile capture, scratch/rt23/cap.py; 3702x3680) from Ancestry collection 7602, 1900 U.S. federal census, image 4118637_00843 - under route RT0023, written 9 Sep 2026 23:51:56 ET, BEFORE the capture (check P). TWELFTH CENSUS OF THE UNITED STATES, SCHEDULE No. 1 - POPULATION. State Indiana, county Madison, Pipe Creek Township, Elwood City, ward 2, Enumeration District 106, sheet 13, enumerated 11 June 1900 by Noble Knotts. Dwelling and family numbered TWICE - the enumerator's INK gives dwelling 275, family 308, and a lighter clerk's PENCIL over it gives 80 and 311, which is what the index carries - East [South/North] B Street no. 2316 - both blind reviewers read a letter B on the rotated margin label that the orchestrator had missed, and they disagree on the compass word (fable South, opus North) while Ancestry's index gives East South Street with no letter; see C065, lines 67-73: LEER, CHARLES M., Head, w m Oct 1848, 51, M 10 years, born Indiana, parents Kentucky, poultry buyer; Mary J., Wife, w f Aug 185[1/7], 48, M 10 years, FOUR children born and TWO living; Edward, Son, w m July 1874, 25, S; Sumner, Son, w m Jan 1879, 21, S; KILGORE, JOSEPH, STEP-SON, w m June 18[7/9]8, 21, S; Elmer, STEP-SON, w m Nov. 1882, 17, S, delivery wagon driver; LEER, DAVID M., Father, w m Aug 1824, 75, Wd, born Kentucky. Four lines were put BLIND to cowork-opus AND cowork-fable with three same-hand single-word controls each (Father, Daughter, Baker) at --pad 0, the regions placed off the schedule's own row rules. All four lines have BOTH votes recorded and passing: 8 runs, 24 controls, 24 passed, none void. Line 71 (Joseph Kilgore) was registered last, after its second reader landed; its caption said so while the vote was owed. 'Son' was deliberately not used as a control because two of the four targets answer 'Step-son' (rule 26a). Lines 69, 70 and 73 and the nativity, occupation and education columns are the orchestrator's read at magnification and are marked as such, not as engine readings. AFTER TWO BLIND REVIEWS (RV009 fable, RV010 opus, both decoys caught): the street letter, the two numbering systems and two occupations (Edward Leer 'Lamp flue gatherer', Joseph Kilgore 'Plate opener (Tin Mill)') are the reviewers' readings, not the orchestrator's. Both reviewers also disclosed that this repository's recent commit messages were injected into their own start-up context and named the decedent and his death date - the same defect the blind readers found, independently confirmed twice more. A THIRD AND FOURTH THING THE BLIND VERIFIER (RV012) CAUGHT AND THE ORCHESTRATOR HAD NOT FIXED: this caption still stated the two disputed year digits FLATLY as 1851 and 1878 while the transcription and the events carried the brackets - the verifier measured the glyph against this hand own 7 in 1874 and 1879 on the very next lines and said the caption should carry the same hedge. It now does. And the pencil family number: only the two upright strokes of \"11\" separate from the ink beneath, the leading pencil 3 cannot be told from the ink 3 it sits on, so 311 is a reconstruction from the pencil series down the sheet and from the index, not a plain read. Both re-reviews (RV011 fable, RV012 opus) then AGREED on the two events and both caught their decoy.",
+  "repository": "United States, Bureau of the Census, Twelfth Census of the United States, 1900, NARA microfilm T623 roll 386; via Ancestry.com collection 7602, image 4118637_00843, viewer https://www.ancestry.com/imageviewer/collections/7602/images/4118637_00843",
+  "citation": "1900 U.S. federal census, Pipe Creek Township, Madison County, Indiana, Enumeration District 106, sheet 13 (Elwood City, ward 2), dwelling 80, family 311, lines 67-73; NARA T623 roll 386; Ancestry collection 7602; captured 9 Sep 2026 after the route line was written.",
+  "transcription": "TWELFTH CENSUS OF THE UNITED STATES. SCHEDULE No. 1 - POPULATION. State Indiana. County Madison. Township or other division of county Pipe Creek Township. Name of incorporated city, town, or village Elwood City. Ward of city 2. Enumeration District No. 106. Sheet No. 13. Enumerated by me on the Eleventh day of June, 1900, Noble Knotts, Enumerator. | Printed column headings: LOCATION - Street, House Number, Number of dwelling in order of visitation, Number of family in order of visitation | NAME of each person whose place of abode on June 1, 1900, was in this family. Enter surname first, then the given name and middle initial, if any | RELATION - Relationship of each person to the head of the family | PERSONAL DESCRIPTION - Color or race; Sex; DATE OF BIRTH Month, Year; Age at last birthday; Whether single, married, widowed, or divorced; Number of years of present marriage; Mother of how many children; Number of these children living | NATIVITY - Place of birth of this person; of father of this person; of mother of this person | CITIZENSHIP | OCCUPATION, TRADE, OR PROFESSION | EDUCATION | OWNERSHIP OF HOME. | East [South/North] B Street, 2316; dwelling 275 in ink (80 in pencil over it), family 308 in ink (311 in pencil over it): | line 67  Leer, Charles M. - Head - w m Oct 1848 51 M 10 - Indiana / Kentucky / Kentucky - Poultry buyer | line 68  [ditto], Mary J. - Wife - w f Aug 185[1/7] 48 M 10, 4 [children born] 2 [living] - Indiana / Indiana / Indiana | line 69  [ditto], Edward - Son - w m July 1874 25 S - Indiana - Lamp flue gatherer [reviewer-read] | line 70  [ditto], Sumner - Son - w m Jan 1879 21 S - Indiana - Day laborer | line 71  Kil[g/c]ore, Joseph - Step-son - w m June 18[7/9]8 21 S - Indiana - Plate opener (Tin Mill) [reviewer-read] | line 72  [ditto], Elmer - Step-son - w m Nov. 1882 17 S - Indiana - Delivery wagon driver | line 73  Leer, David M. - Father - w m Aug 1824 75 Wd - Kentucky.  [Lines 69, 70 and 73 and the nativity, occupation and education columns are the orchestrator's read at magnification, not engine readings.]",
+  "transcription_note": "The schedule's printed headings are transcribed with the handwriting because they are on the page and they are what makes each written value answerable; the OCR-readable text of a census sheet is almost entirely the printed form.",
+  "people": [
+   {
+    "id": "P0028",
+    "basis": "subject"
+   },
+   {
+    "id": "P0049",
+    "basis": "his mother, the wife of the head"
+   },
+   {
+    "id": "P0048",
+    "basis": "the head of the family, his step-father"
    }
   ]
  }
