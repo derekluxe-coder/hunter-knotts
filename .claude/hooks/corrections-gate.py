@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Stop hook: corrections Derek gives mid-session must be absorbed into
+NEXT_SESSION.md before the session may end.
+
+THE RULE (from Derek, 11 Sep 2026, after catching the thread-following gap):
+"Adding another sentence is just prose. My catches must never need catching
+twice." This gate hardcodes the accounting for that rule: if the human sent
+any message beyond the opening prompt during this session, then NEXT_SESSION.md
+must have been modified AFTER the last such message. The judgment of WHAT to
+write remains the session's; the gate only refuses to let the session close
+with an unabsorbed correction.
+
+Fail-open by design: if the transcript cannot be found, parsed, or carries no
+timestamps, the gate allows the stop. It can never brick a session.
+
+Contract (Claude Code Stop hook):
+- stdin  JSON {session_id, transcript_path?, stop_hook_active, ...}
+- stdout {"decision": "block", "reason": "..."} + exit 2 to block
+"""
+
+import glob
+import json
+import os
+import sys
+from datetime import datetime, timezone
+
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+NEXT_SESSION = os.path.join(PROJECT_ROOT, "NEXT_SESSION.md")
+PROJECTS_DIR = os.path.join(os.path.expanduser("~"), ".claude", "projects")
+GRACE_SEC = 120  # transcript timestamps and file mtimes come from different clocks
+
+
+def warn(msg):
+    print("[corrections-gate] %s" % msg, file=sys.stderr)
+
+
+def find_transcript(session_id, hinted):
+    """Locate the session transcript jsonl: the hinted path first, then a
+    project-store search keyed by session id."""
+    if hinted and os.path.exists(hinted):
+        return hinted
+    if not session_id:
+        return None
+    for path in glob.glob(os.path.join(PROJECTS_DIR, "**", "%s.jsonl" % session_id),
+                          recursive=True):
+        return path
+    return None
+
+
+def human_messages(path):
+    """(count, last_epoch_or_None) of real human messages in the transcript:
+    user-role entries whose content is plain text, not tool results."""
+    count, last = 0, None
+    try:
+        with open(path, encoding="utf-8", errors="replace") as f:
+            for line in f:
+                try:
+                    d = json.loads(line)
+                except ValueError:
+                    continue
+                if d.get("type") != "user":
+                    continue
+                msg = d.get("message") or {}
+                if msg.get("role") != "user":
+                    continue
+                c = msg.get("content")
+                if isinstance(c, list) and any(
+                        isinstance(b, dict) and b.get("type") == "tool_result"
+                        for b in c):
+                    continue
+                if isinstance(c, str) and c.strip():
+                    count += 1
+                elif isinstance(c, list):
+                    txt = [b.get("text", "") for b in c
+                           if isinstance(b, dict) and b.get("type") == "text"]
+                    if any(t.strip() for t in txt):
+                        count += 1
+                    else:
+                        continue
+                else:
+                    continue
+                ts = d.get("timestamp")
+                if ts:
+                    try:
+                        dt = datetime.fromisoformat(
+                            str(ts).replace("Z", "+00:00"))
+                        epoch = dt.timestamp() if dt.tzinfo else dt.replace(
+                            tzinfo=timezone.utc).timestamp()
+                        last = epoch if last is None else max(last, epoch)
+                    except ValueError:
+                        pass
+    except OSError as e:
+        warn("could not read transcript (%s); gate skipped" % e)
+        return 0, None
+    return count, last
+
+
+def main():
+    raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
+    try:
+        payload = json.loads(raw) if raw.strip() else {}
+    except ValueError:
+        warn("unparseable payload, letting turn complete")
+        return 0
+    if not isinstance(payload, dict):
+        return 0
+    if payload.get("stop_hook_active"):
+        return 0  # loop guard: never block twice in one turn
+
+    transcript = find_transcript(payload.get("session_id"),
+                                 payload.get("transcript_path"))
+    if not transcript:
+        warn("no transcript found; gate skipped")
+        return 0
+
+    count, last = human_messages(transcript)
+    if count <= 1 or last is None:
+        # opener only, or no usable timestamps: nothing to enforce
+        return 0
+
+    try:
+        absorbed_at = os.path.getmtime(NEXT_SESSION)
+    except OSError:
+        absorbed_at = 0.0
+
+    if absorbed_at + GRACE_SEC >= last:
+        return 0  # the standing file was written after the last correction
+
+    reason = (
+        "Corrections were given during this session ({} human messages; the "
+        "latest after the standing file was last written). DEREK'S CATCHES ARE "
+        "LOAD-BEARING: write every correction and clarification from this "
+        "session into NEXT_SESSION.md as a permanent rule, then stop. His "
+        "catches must never need catching twice.".format(count)
+    )
+    print(json.dumps({"decision": "block", "reason": reason}))
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
