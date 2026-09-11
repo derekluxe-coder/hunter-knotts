@@ -629,6 +629,113 @@ def check_write_target(path_str: str, dir_ok: bool = False) -> str:
     return ""
 
 
+# ---------------------------------------------------------------------------
+# v5 (reliability build): explicit-path staging + routing-aware record lock.
+# ---------------------------------------------------------------------------
+
+GLOBAL_SETTINGS = Path.home() / ".claude" / "settings.json"
+RECORD_DIR = PROJECT_ROOT / "record"
+
+# `git add -A` / `--all` / bare `.` — the whole-tree sweep that mixed untracked
+# prep files into record commits (the documented prep-loss mechanism).
+GIT_ADD_ALL_RE = re.compile(
+    r"\bgit\b[^|;&\n]*?\sadd\b[^|;&\n]*?"
+    r"(\s-A\b|\s--all\b|(?<!\S)\.(?!\S))")
+
+# Literal record/ write destinations in Bash: redirections, tee, cp/mv/rsync.
+BASH_RECORD_WRITE_RE = re.compile(
+    r"(?:\d)?>>?\s*[\"']?record[/\\]"
+    r"|\btee\b[^|;&\n]*\s[\"']?record[/\\]"
+    r"|\b(?:cp|mv|rsync|install)\b[^|;&\n]*\s(?:-\S+\s+)*[\"']?record[/\\]")
+
+
+def git_add_all_offense(segments) -> str:
+    for seg in segments:
+        if GIT_ADD_ALL_RE.search(seg):
+            return ("whole-tree staging (git add -A / --all / .) sweeps untracked "
+                    "prep files into commits; stage explicit paths instead")
+    return ""
+
+
+def routing_is_zai() -> bool:
+    """True when the CURRENT routing config sends requests to Z.ai — every
+    subagent alias then maps to GLM, so the two reader families are the same
+    model and any record/ registration would carry fake independence. Read at
+    hook-execution time (env of the running session + global settings file)
+    so a mid-session swap is caught by the next tool call."""
+    base = os.environ.get("ANTHROPIC_BASE_URL", "")
+    if "z.ai" in base:
+        return True
+    try:
+        env = json.loads(GLOBAL_SETTINGS.read_text(encoding="utf-8")).get("env", {})
+        return "z.ai" in str(env.get("ANTHROPIC_BASE_URL", ""))
+    except (OSError, ValueError):
+        return False
+
+
+def in_record(path_str: str) -> bool:
+    try:
+        resolved = resolve_candidate(path_str.strip())
+    except (OSError, ValueError, RuntimeError):
+        return False
+    r = str(resolved).casefold()
+    return r.startswith(str(RECORD_DIR).casefold() + os.sep)
+
+
+def _selftest_v5() -> int:
+    results = []
+
+    def segs(cmd):
+        return [cmd]
+
+    hits = ["git add -A", "git add --all", "git add .",
+            "git add -A record", "git  add  .  ", "cd x && git add -A"]
+    for h in hits:
+        results.append((f"deny: {h!r}", bool(git_add_all_offense(segs(h)))))
+    misses = ["git add record/persons.json", "git add tools/x.py",
+              "git add ./tools", "git commit -m add", "git add -p"]
+    for m in misses:
+        results.append((f"allow: {m!r}", not git_add_all_offense(segs(m))))
+
+    results.append(("redirect record write caught",
+                    bool(BASH_RECORD_WRITE_RE.search("echo x > record/persons.json"))))
+    results.append(("tee record caught",
+                    bool(BASH_RECORD_WRITE_RE.search("python x | tee record/log.jsonl"))))
+    results.append(("read-only record grep allowed",
+                    not BASH_RECORD_WRITE_RE.search("grep Kaspar record/sources.json")))
+    results.append(("scratch redirect allowed",
+                    not BASH_RECORD_WRITE_RE.search("echo x > scratch/out.txt")))
+
+    import tempfile
+    global GLOBAL_SETTINGS
+    saved_settings, saved_env = GLOBAL_SETTINGS, os.environ.get("ANTHROPIC_BASE_URL")
+    try:
+        tmpdir = Path(tempfile.mkdtemp(prefix="guard_v5_"))
+        GLOBAL_SETTINGS = tmpdir / "settings.json"
+        GLOBAL_SETTINGS.write_text(json.dumps(
+            {"env": {"ANTHROPIC_BASE_URL": "https://api.z.ai/api/anthropic"}}),
+            encoding="utf-8")
+        os.environ.pop("ANTHROPIC_BASE_URL", None)
+        results.append(("z.ai settings file detected", routing_is_zai()))
+        results.append(("z.ai blocks record write",
+                        routing_is_zai() and in_record("record/persons.json")))
+        GLOBAL_SETTINGS.write_text(json.dumps({"env": {}}), encoding="utf-8")
+        results.append(("anthropic-direct settings pass",
+                        not routing_is_zai() and not in_record("tools/x.py")))
+        results.append(("record path recognized",
+                        in_record(str(PROJECT_ROOT / "record" / "readings.json"))))
+    finally:
+        GLOBAL_SETTINGS = saved_settings
+        if saved_env is not None:
+            os.environ["ANTHROPIC_BASE_URL"] = saved_env
+
+    fails = sum(1 for _, ok in results if not ok)
+    for name, ok in results:
+        print(("PASS" if ok else "FAIL"), "|", name)
+    print("V5 SELFTEST PASS" if not fails else f"V5 SELFTEST: {fails} FAILURES")
+    return 1 if fails else 0
+
+
 def _clean_operands(segment: str):
     """Operands of a command after flags, wrappers, redirections and trailing
     comments are removed."""
@@ -781,6 +888,8 @@ def _scan_segment(seg, consider, has_cd, offenses, ps_anywhere=False):
 
 
 def main() -> int:
+    if "--selftest" in sys.argv:
+        return _selftest_v5()
     raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
     try:
         payload = json.loads(raw) if raw.strip() else {}
@@ -821,6 +930,24 @@ def main() -> int:
                 f"command. Recursive/whole-directory deletion is not permitted; "
                 f"delete specific files explicitly instead. Command was: {command[:300]}"
             )
+        # v5: explicit-path staging only (whole-tree sweeps lose prep files).
+        why = git_add_all_offense(segments)
+        if why:
+            return deny(
+                f"DENIED by hunter-knotts pre-tool guard (v5): {why}. "
+                f"Command was: {command[:300]}"
+            )
+        # v5: under Z.ai routing every reader is GLM — record/ registration
+        # would carry fake two-family independence. Infrastructure lanes
+        # (tools/, .claude/, scratch/) are unaffected.
+        if routing_is_zai() and BASH_RECORD_WRITE_RE.search(command):
+            return deny(
+                "DENIED by hunter-knotts pre-tool guard (v5): model routing is "
+                "Z.ai (GLM serves every subagent), so registering record/ data "
+                "now would create fake two-family independence — an evidentiary "
+                "integrity violation. Record work waits for Anthropic routing. "
+                f"Command was: {command[:300]}"
+            )
         for why in bash_write_offenses(command, segments):
             return deny(
                 f"DENIED by hunter-knotts pre-tool guard: {why}. File "
@@ -841,6 +968,15 @@ def main() -> int:
             return deny(
                 f"DENIED by hunter-knotts pre-tool guard: {why}. "
                 f"File modifications are restricted to the project directory."
+            )
+        # v5: record/ is registration territory — closed under Z.ai routing.
+        if routing_is_zai() and in_record(path_str):
+            return deny(
+                "DENIED by hunter-knotts pre-tool guard (v5): model routing is "
+                "Z.ai (GLM serves every subagent), so the record's two-family "
+                "independence would be fake. Write record/ data only from an "
+                "Anthropic-routed session. Infrastructure paths (tools/, "
+                ".claude/, scratch/) remain open."
             )
 
     # No objection: exit 0 with no stdout so the normal permission flow applies.

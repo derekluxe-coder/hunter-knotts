@@ -1,0 +1,41 @@
+#!/bin/sh
+# commit-msg policy hook (reliability build, v5)
+# REVERT: delete this file (.git/hooks/commit-msg)
+#
+# Claude Code injects the last five commit subjects into every subagent's
+# startup context. A subject carrying a person's name or a date therefore
+# hands blind readers the answer (the documented leak that quarantined a
+# whole route). This hook refuses such subjects at the source.
+exec "C:/Users/derek/AppData/Local/Programs/Python/Python310/python.exe" - "$1" <<'PYEOF'
+import os
+import re
+import sys
+
+os.environ["PYTHONUTF8"] = "1"
+msg_path = sys.argv[1]
+msg = open(msg_path, encoding="utf-8", errors="replace").read()
+subject = msg.splitlines()[0] if msg.splitlines() else ""
+
+# allowlisted phrases that look like names/dates but are project vocabulary
+SAFE = ("hunter-knotts", "family record", "night run", "read log",
+        "reading engine", "work ledger", "queue ledger")
+low = subject.lower()
+if any(s in low for s in SAFE):
+    sys.exit(0)
+
+why = None
+if re.search(r"\b(1[5-9]\d\d|20\d\d)\b", subject):
+    why = "a year (names/dates leak into subagent context)"
+elif re.search(r"([A-Z][a-z]+ ){2,}[A-Z]?[a-z]*", subject):
+    why = "a run of capitalized words (person-name shape)"
+elif any(ord(c) > 127 for c in subject):
+    why = "non-ASCII characters (subjects are ASCII by standing order)"
+
+if why:
+    sys.stderr.write(
+        f"commit-msg blocked: subject contains {why}:\n  {subject!r}\n"
+        "Write subjects as route ids / file paths / infra terms "
+        "(e.g. 'RT0021 estate frames located', 'checkpoint: record/readings.json').\n")
+    sys.exit(1)
+sys.exit(0)
+PYEOF

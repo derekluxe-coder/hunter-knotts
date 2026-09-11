@@ -30,6 +30,18 @@
         ]
       }
     ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\checkpoint.py\"",
+            "timeout": 180
+          }
+        ]
+      }
+    ],
     "Stop": [
       {
         "hooks": [
