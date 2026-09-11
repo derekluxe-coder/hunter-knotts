@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_10:06</Creator>
+        <Created>2026-09-11T10:05:57.276+02:00</Created>
+        <LastChange>2026-09-11T10:06:11.602+02:00</LastChange>
+        <TranskribusMetadata docId="18791700" pageId="127224160" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=XGOKIGZCDUVMHTLRCWZQIQRS" imageId="108455510"/>
+    </Metadata>
+    <Page imageFilename="03168_07_0001R.jpg" imageWidth="1717" imageHeight="2931">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="283,427 283,862 809,862 809,427"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="631,501 642,497 669,508 687,495 712,504 736,496 751,508 808,495 799,376 718,377 683,396 656,396 639,381 622,382"/>
+                <Baseline points="633,463 658,465 683,468 708,469 733,470 758,472 783,475 809,477"/>
+                <TextEquiv>
+                    <Unicode>Nr. 79</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="286,609 408,634 436,622 482,642 532,621 641,635 639,530 585,540 530,521 448,537 410,523 284,536"/>
+                <Baseline points="291,613 316,613 341,614 366,615 391,616 416,617 441,617 467,619 492,619 517,619 542,619 567,619 592,619 617,619 643,617"/>
+                <TextEquiv>
+                    <Unicode>Nicolaus Husslein</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="278,706 452,675 560,714 606,677 642,699 669,683 669,644 620,627 531,621 488,644 424,650 365,621 324,628 278,605"/>
+                <Baseline points="283,667 308,669 334,670 360,672 386,673 412,674 438,675 464,675 489,675 515,674 541,673 567,673 593,672 619,671 645,671 671,669"/>
+                <TextEquiv>
+                    <Unicode>Maria Bonfelder</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="294,796 332,810 364,791 437,810 489,801 526,832 563,800 663,795 662,754 629,756 593,736 565,756 526,739 489,754 436,744 397,766 361,740 293,751"/>
+                <Baseline points="299,785 325,785 351,785 377,786 403,788 429,789 455,789 482,791 508,791 534,793 560,792 586,791 612,791 638,790 665,789"/>
+                <TextEquiv>
+                    <Unicode>Nicolaus Hasslein.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="286,850 355,850 446,890 505,864 559,882 590,857 612,873 633,857 708,865 720,809 678,800 612,825 574,798 526,833 467,800 395,815 369,795 329,814 304,794 285,803"/>
+                <Baseline points="291,839 316,839 341,840 367,843 392,846 418,847 443,847 468,847 494,847 519,848 545,849 570,849 595,849 621,849 646,847 672,847 697,847 723,845"/>
+                <TextEquiv>
+                    <Unicode>A. Maria Herrmann</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="871,585 871,686 1333,686 1333,585"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="866,647 900,618 950,638 1017,622 1087,652 1174,621 1316,629 1331,584 1299,591 1174,530 1150,545 1078,527 1021,546 942,523 865,529"/>
+                <Baseline points="871,611 896,613 922,614 948,615 973,616 999,616 1025,615 1050,617 1076,617 1102,617 1127,618 1153,619 1179,619 1204,619 1230,617 1256,617 1281,617 1307,617 1333,619"/>
+                <TextEquiv>
+                    <Unicode>Heinrich Herrmann</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="872,672 966,686 1017,672 1054,690 1120,679 1152,697 1251,676 1250,628 1223,623 1194,633 1175,622 1087,652 1014,622 933,637 899,618 872,641"/>
+                <Baseline points="877,665 902,667 927,668 952,670 977,671 1002,671 1027,673 1052,671 1077,671 1102,671 1127,671 1152,671 1177,673 1202,673 1227,673 1253,673"/>
+                <TextEquiv>
+                    <Unicode>&amp; A. Maria Werb</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1339,109 1339,269 1459,269 1459,109"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1333,230 1344,233 1379,225 1394,240 1414,243 1423,236 1436,245 1455,238 1460,169 1442,164 1428,173 1408,162 1385,170 1371,158 1338,164"/>
+                <Baseline points="1339,219 1369,219 1399,217 1429,215 1459,209"/>
+                <TextEquiv>
+                    <Unicode>374</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
