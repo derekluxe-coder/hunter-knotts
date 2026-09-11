@@ -44,8 +44,8 @@ def check_tasks(tasks_path, now=None):
     except (OSError, ValueError, KeyError):
         return
     for t in tasks:
-        created = t.get("createdAt", 0) / 1000.0
-        last = t.get("lastFiredAt", 0) / 1000.0
+        created = t.get("createdAt", 0)      # ms
+        last = t.get("lastFiredAt", 0)       # ms
         expires_in = created + EXPIRY_H * 1000 - now
         if 0 < expires_in < WARN_H * 1000:
             warn("nightly job '%s' expires in %.1f h - re-arm it this session "
