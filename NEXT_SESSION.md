@@ -273,6 +273,10 @@ fol.10 hunt) until the backlog is worked.
 
 ## 6. Debts and ledgers
 
+- The reliability build's full report (14 artifacts, every break test,
+  credits, next-Opus-first-actions):
+  NEXT_SESSION_ARCHIVE/2026-09-11_reliability-build.md
+
 - Engineering debts 1-19: NEXT_SESSION_ARCHIVE/2026-09-05_to_09-11_session-log.md
   section 5. Open debts 20-24: scratch/n11/debts.txt. Infrastructure debts:
   scratch/INFRASTRUCTURE_DEBTS.md (the reliability build's escape valve).

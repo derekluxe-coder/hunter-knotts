@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-11T18:36:07",
+ "generated": "2026-09-11T18:56:18",
  "summary_note": "statuses prepped/registered are DERIVED from disk vs record references; certified/deployed are set by record sessions via `set` and survive rebuilds.",
  "items": [
   {
@@ -3225,6 +3225,25 @@
    "id": "WL-417aa5f5"
   },
   {
+   "type": "crop",
+   "key": "225_folio43_1779",
+   "description": "4 evidence crop(s) for 225_folio43_1779 — CONTROL CANDIDATE 225_folio43_1779 word=nata (freq 11x in frame, prescaled 3x, deskewed 0.0deg, +50% headroom) line='inc",
+   "artifacts": [
+    "scratch/mcp_crops/ctrl_20260911_185419_00.jpg",
+    "scratch/mcp_crops/ctrl_20260911_185419_01.jpg",
+    "scratch/mcp_crops/ctrl_20260911_185419_02.jpg",
+    "scratch/mcp_crops/ctrl_20260911_185419_03.jpg"
+   ],
+   "created": "2026-09-11T18:54:19",
+   "created_ts": 1789167259.8824363,
+   "cost_credits": 0,
+   "status": "prepped",
+   "certified_by": null,
+   "registered_as": null,
+   "deployed_commit": null,
+   "id": "WL-42979fda"
+  },
+  {
    "type": "document_capture",
    "key": "087_Jones_gravestone_small_surviving_copy.jpg",
    "description": "captured document 087_Jones_gravestone_small_surviving_copy.jpg",
@@ -5572,6 +5591,25 @@
    "id": "WL-7175d772"
   },
   {
+   "type": "crop",
+   "key": "216_folio97_1777",
+   "description": "4 evidence crop(s) for 216_folio97_1777 — CONTROL CANDIDATE 216_folio97_1777 word=parocho (freq 4x in frame, prescaled 3x, deskewed 0.0deg, +50% headroom) line='B",
+   "artifacts": [
+    "scratch/mcp_crops/ctrl_20260911_185418_00.jpg",
+    "scratch/mcp_crops/ctrl_20260911_185418_01.jpg",
+    "scratch/mcp_crops/ctrl_20260911_185418_02.jpg",
+    "scratch/mcp_crops/ctrl_20260911_185418_03.jpg"
+   ],
+   "created": "2026-09-11T18:54:18",
+   "created_ts": 1789167258.5138333,
+   "cost_credits": 0,
+   "status": "prepped",
+   "certified_by": null,
+   "registered_as": null,
+   "deployed_commit": null,
+   "id": "WL-71a81272"
+  },
+  {
    "type": "transkribus_read",
    "key": "03160_08_0023",
    "description": "machine transcript 03160_08_0023 (2 file(s): 03160_08_0023..txt, 03160_08_0023.txt)",
@@ -6080,8 +6118,8 @@
     "scratch/prep_de/pull_0017.py",
     "scratch/prep_de/wait_pull.py"
    ],
-   "created": "2026-09-11T04:18:39",
-   "created_ts": 1789114719.462397,
+   "created": "2026-09-11T18:55:00",
+   "created_ts": 1789167300.5062141,
    "cost_credits": null,
    "status": "prepped",
    "certified_by": null,
