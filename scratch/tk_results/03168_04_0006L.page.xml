@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_09:49</Creator>
+        <Created>2026-09-11T09:49:33.261+02:00</Created>
+        <LastChange>2026-09-11T09:49:48.880+02:00</LastChange>
+        <TranskribusMetadata docId="18791556" pageId="127223294" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=DSRJHLXRFYZQXGOHAFSCONRN" imageId="108454635"/>
+    </Metadata>
+    <Page imageFilename="03168_04_0006L.jpg" imageWidth="1767" imageHeight="2962">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="186,153 186,551 278,551 278,153"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="220,235 226,237 228,235 237,241 246,242 251,241 265,228 269,233 275,232 277,173 272,173 268,169 259,174 255,171 245,173 242,170 230,172 222,169"/>
+                <Baseline points="226,226 252,224 278,224"/>
+                <TextEquiv>
+                    <Unicode>15</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="183,395 188,395 191,390 197,391 208,383 219,389 231,382 249,379 244,310 229,309 209,321 198,320 187,332 178,331"/>
+                <Baseline points="186,368 218,372 250,372"/>
+                <TextEquiv>
+                    <Unicode>Tanz</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="183,515 195,524 208,523 217,529 232,525 238,533 245,534 259,448 241,444 224,448 219,440 211,443 204,438 195,438"/>
+                <Baseline points="188,516 219,514 250,506"/>
+                <TextEquiv>
+                    <Unicode>Nur</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="264,249 264,584 464,584 464,249"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="351,318 373,328 444,321 461,330 464,264 440,258 404,268 381,262 369,273 353,270"/>
+                <Baseline points="356,310 383,309 410,308 437,308 464,304"/>
+                <TextEquiv>
+                    <Unicode>der</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="281,496 334,500 351,489 373,487 386,475 408,474 408,423 388,426 372,415 362,420 340,405 325,413 302,403 281,406"/>
+                <Baseline points="286,466 317,466 348,466 379,466 410,466"/>
+                <TextEquiv>
+                    <Unicode>Alter</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="262,597 291,586 297,592 325,588 349,601 395,581 409,588 445,579 442,529 424,519 403,520 389,536 367,519 328,524 290,505 257,513"/>
+                <Baseline points="264,554 290,556 316,555 342,556 368,560 394,562 420,562 446,560"/>
+                <TextEquiv>
+                    <Unicode>her sondng</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="458,261 458,911 874,911 874,261"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="487,326 559,310 595,322 726,317 726,229 645,230 628,219 573,237 544,217 487,223"/>
+                <Baseline points="492,308 518,310 544,310 570,310 596,310 623,310 649,310 675,312 701,310 728,308"/>
+                <TextEquiv>
+                    <Unicode>Glauwaters</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="528,496 563,483 589,490 621,481 638,491 670,479 714,495 739,488 744,401 693,393 611,414 533,400"/>
+                <Baseline points="534,478 560,478 586,478 612,478 638,477 664,475 690,473 716,471 742,468"/>
+                <TextEquiv>
+                    <Unicode>same</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="471,722 518,730 547,716 583,723 612,707 677,703 762,711 763,639 728,651 678,628 570,651 534,637 472,644"/>
+                <Baseline points="476,696 502,697 528,698 554,696 580,696 606,696 633,696 659,696 685,696 711,696 737,696 764,692"/>
+                <TextEquiv>
+                    <Unicode>Caspar Endres</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="513,767 562,781 650,766 678,782 701,767 753,797 818,789 817,705 803,702 775,698 749,713 733,700 660,712 627,705 513,731"/>
+                <Baseline points="518,746 543,748 568,748 593,748 618,749 643,750 669,750 694,752 719,751 744,750 769,750 794,749 820,748"/>
+                <TextEquiv>
+                    <Unicode>v. Bergrheinfeld</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="597,812 624,814 633,822 637,817 663,817 689,833 713,825 729,834 734,828 743,830 742,785 714,775 692,775 678,782 647,766 597,791"/>
+                <Baseline points="602,806 630,808 658,808 687,808 715,808 744,808"/>
+                <TextEquiv>
+                    <Unicode>Eltern</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_6" custom="readingOrder {index:6;}">
+                <Coords points="454,900 771,892 874,911 871,837 700,838 558,796 450,802"/>
+                <Baseline points="458,874 484,877 510,879 536,879 562,878 588,879 614,882 640,882 666,884 692,886 718,887 744,888 770,889 796,891 822,892 848,892 874,892"/>
+                <TextEquiv>
+                    <Unicode>Jacob et Elisabetha</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="892,278 892,1168 1088,1168 1088,278"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="886,386 900,390 941,370 989,370 1010,357 1028,372 1044,367 1055,375 1078,367 1080,319 1049,316 1041,308 1007,319 980,309 967,316 937,298 911,309 889,304"/>
+                <Baseline points="892,364 918,364 945,363 972,361 999,360 1026,360 1053,358 1080,358"/>
+                <TextEquiv>
+                    <Unicode>Copulations</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_4_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="893,581 899,582 924,558 934,563 949,558 945,480 927,477 919,471 916,475 907,474 897,485 888,483"/>
+                <Baseline points="896,548 923,550 950,550"/>
+                <TextEquiv>
+                    <Unicode>am</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_4_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="969,720 985,720 1003,734 1027,721 1038,732 1053,733 1076,719 1086,723 1084,611 1062,617 1051,607 1037,618 1026,613 1022,619 1006,612 985,623 967,616"/>
+                <Baseline points="974,698 1002,700 1031,702 1059,700 1088,700"/>
+                <TextEquiv>
+                    <Unicode>1</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_4_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="888,711 901,722 908,722 937,753 943,753 954,651 946,651 935,642 926,641 918,632 896,640"/>
+                <Baseline points="894,704 922,700 950,698"/>
+                <TextEquiv>
+                    <Unicode>1761</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_4_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="894,1158 919,1163 931,1153 955,1162 970,1154 993,1153 1013,1166 1023,1165 1026,1072 1014,1073 1002,1064 989,1069 968,1058 955,1067 933,1062 913,1066 897,1058"/>
+                <Baseline points="900,1126 925,1128 950,1128 975,1124 1000,1126 1026,1124"/>
+                <TextEquiv>
+                    <Unicode>1772 June</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_5">
+            <Coords points="1088,267 1088,1183 1748,1183 1748,267"/>
+            <TextLine id="tr_5_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1173,323 1342,326 1364,310 1460,326 1614,321 1614,272 1582,260 1520,284 1394,255 1282,254 1173,285"/>
+                <Baseline points="1178,312 1203,312 1229,312 1255,314 1281,312 1306,309 1332,309 1358,311 1384,312 1409,312 1435,312 1461,312 1487,312 1512,312 1538,312 1564,312 1590,312 1616,310"/>
+                <TextEquiv>
+                    <Unicode>Der Hausmutter</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="1512,464 1534,463 1545,470 1568,462 1587,471 1636,465 1638,405 1624,413 1615,409 1606,414 1581,394 1561,412 1531,403 1514,407"/>
+                <Baseline points="1518,454 1548,454 1578,454 1608,452 1638,452"/>
+                <TextEquiv>
+                    <Unicode>Alter</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="1178,501 1234,485 1266,491 1302,477 1334,485 1365,480 1372,377 1350,375 1292,408 1244,403 1203,428 1183,421"/>
+                <Baseline points="1184,484 1210,481 1236,479 1262,478 1289,477 1315,476 1341,473 1368,468"/>
+                <TextEquiv>
+                    <Unicode>name</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="1683,494 1693,494 1702,487 1747,505 1747,437 1742,437 1726,424 1723,426 1717,423 1701,433 1683,432"/>
+                <Baseline points="1688,486 1718,484 1748,486"/>
+                <TextEquiv>
+                    <Unicode>the</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="1465,572 1486,577 1519,558 1559,566 1569,556 1598,565 1613,557 1669,587 1696,585 1695,494 1660,489 1639,502 1581,502 1537,486 1526,496 1505,493 1480,512 1464,504"/>
+                <Baseline points="1470,550 1495,549 1520,548 1546,548 1571,546 1596,548 1622,547 1647,550 1672,550 1698,548"/>
+                <TextEquiv>
+                    <Unicode>Test Mr. Dez</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_6" custom="readingOrder {index:6;}">
+                <Coords points="1103,734 1144,713 1200,712 1243,730 1303,711 1338,717 1353,703 1454,714 1455,653 1381,665 1321,646 1264,669 1242,652 1190,661 1164,641 1127,657 1104,647"/>
+                <Baseline points="1108,702 1134,702 1161,702 1188,702 1215,704 1241,704 1268,703 1295,702 1322,701 1348,700 1375,700 1402,700 1429,698 1456,696"/>
+                <TextEquiv>
+                    <Unicode>Barbara Müller</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_7" custom="readingOrder {index:7;}">
+                <Coords points="1232,786 1257,786 1278,772 1291,771 1305,782 1316,779 1327,792 1363,812 1367,737 1328,746 1305,724 1274,716 1235,736"/>
+                <Baseline points="1238,768 1264,768 1290,768 1316,767 1342,765 1368,762"/>
+                <TextEquiv>
+                    <Unicode>eltern</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_8" custom="readingOrder {index:8;}">
+                <Coords points="1487,836 1496,835 1499,838 1503,834 1509,836 1519,828 1528,831 1539,826 1544,828 1551,742 1527,744 1524,740 1515,746 1507,736 1494,734"/>
+                <Baseline points="1494,808 1521,806 1548,804"/>
+                <TextEquiv>
+                    <Unicode>1772</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_9" custom="readingOrder {index:9;}">
+                <Coords points="1569,835 1584,832 1588,836 1597,830 1614,840 1619,835 1627,836 1622,780 1615,782 1596,769 1579,778 1576,776 1564,778"/>
+                <Baseline points="1572,804 1599,808 1626,808"/>
+                <TextEquiv>
+                    <Unicode>Mary</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_10" custom="readingOrder {index:10;}">
+                <Coords points="1083,889 1132,884 1151,901 1206,883 1274,900 1364,892 1397,907 1490,882 1491,835 1461,841 1417,817 1403,831 1355,810 1325,823 1264,807 1217,826 1118,800 1084,812"/>
+                <Baseline points="1088,880 1113,881 1138,882 1163,884 1189,882 1214,881 1239,880 1264,879 1290,878 1315,878 1340,878 1365,876 1391,876 1416,876 1441,875 1466,872 1492,872"/>
+                <TextEquiv>
+                    <Unicode>Sabaldus et Barbara</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_11" custom="readingOrder {index:11;}">
+                <Coords points="1092,1147 1160,1167 1224,1125 1278,1134 1317,1118 1407,1143 1434,1123 1497,1150 1498,1084 1452,1068 1417,1081 1351,1063 1308,1089 1174,1090 1141,1072 1094,1085"/>
+                <Baseline points="1098,1126 1123,1124 1148,1123 1173,1122 1198,1122 1223,1120 1248,1120 1273,1119 1299,1118 1324,1118 1349,1118 1374,1118 1399,1118 1424,1117 1449,1115 1474,1113 1500,1110"/>
+                <TextEquiv>
+                    <Unicode>Margaretha Schneider</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_5_tl_12" custom="readingOrder {index:12;}">
+                <Coords points="1165,1199 1237,1212 1263,1191 1286,1203 1338,1193 1406,1217 1464,1189 1464,1148 1407,1143 1394,1131 1261,1144 1236,1135 1165,1161"/>
+                <Baseline points="1170,1170 1196,1168 1223,1170 1250,1168 1277,1169 1304,1170 1331,1171 1358,1172 1385,1172 1412,1172 1439,1172 1466,1168"/>
+                <TextEquiv>
+                    <Unicode>v. Beckertshausen</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

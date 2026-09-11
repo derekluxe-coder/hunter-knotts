@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_09:02</Creator>
+        <Created>2026-09-11T09:01:48.459+02:00</Created>
+        <LastChange>2026-09-11T09:02:09.119+02:00</LastChange>
+        <TranskribusMetadata docId="18790895" pageId="127220845" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=DQOHPWTEMDMLDGVWXLZMSHAQ" imageId="108452118"/>
+    </Metadata>
+    <Page imageFilename="03168_04_0009R.jpg" imageWidth="1727" imageHeight="2942">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="266,473 266,866 836,866 836,473"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="640,552 664,554 681,537 705,550 726,533 753,536 769,548 817,522 834,530 835,422 819,422 759,466 694,427 667,438 641,430"/>
+                <Baseline points="646,510 673,508 700,508 727,508 754,507 781,506 808,506 836,510"/>
+                <TextEquiv>
+                    <Unicode>Nov. 22th</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="265,642 312,634 362,670 401,641 453,671 537,634 667,650 668,573 633,585 599,567 577,582 474,554 416,575 371,531 298,580 266,573"/>
+                <Baseline points="270,630 295,628 320,629 345,630 370,630 395,632 420,631 445,630 470,630 495,630 520,630 545,628 570,627 595,626 620,625 645,624 670,622"/>
+                <TextEquiv>
+                    <Unicode>Franz Engelbrösel</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="261,730 294,711 325,731 360,730 447,689 465,703 552,706 570,694 571,644 520,637 452,676 396,651 353,669 323,645 262,668"/>
+                <Baseline points="266,690 291,690 317,690 342,690 368,690 393,690 419,690 444,689 470,688 495,688 521,688 546,688 572,688"/>
+                <TextEquiv>
+                    <Unicode>Margar. Werb</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="290,820 359,798 405,816 436,799 550,791 650,809 669,793 718,794 719,747 682,739 651,758 539,732 480,754 388,730 319,774 291,766"/>
+                <Baseline points="296,794 322,793 349,792 375,792 402,792 428,792 455,792 481,792 508,792 534,790 561,790 587,789 614,788 640,787 667,786 693,786 720,784"/>
+                <TextEquiv>
+                    <Unicode>Michael Engelbrecht</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="265,845 323,874 433,857 511,874 529,856 572,898 613,898 662,855 729,850 721,827 551,791 518,810 479,796 445,827 333,803 308,819 265,808"/>
+                <Baseline points="270,844 295,848 321,851 346,852 372,850 397,852 423,852 448,852 474,853 500,853 525,852 551,852 576,852 602,851 627,850 653,849 678,847 704,845 730,842"/>
+                <TextEquiv>
+                    <Unicode>Katharina Hofmann</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="898,259 898,704 1382,704 1382,259"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1269,320 1295,325 1306,314 1314,322 1325,319 1351,327 1367,321 1381,326 1376,207 1334,219 1329,215 1315,219 1301,209 1287,220 1264,215"/>
+                <Baseline points="1272,284 1299,290 1327,290 1354,290 1382,292"/>
+                <TextEquiv>
+                    <Unicode>156</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="923,656 1000,634 1028,658 1056,639 1094,663 1128,640 1167,669 1193,643 1338,642 1339,562 1291,579 1229,570 1185,537 1072,583 968,539 924,562"/>
+                <Baseline points="928,634 953,632 979,634 1005,634 1031,634 1056,634 1082,634 1108,633 1134,632 1159,632 1185,632 1211,632 1237,633 1262,633 1288,631 1314,630 1340,628"/>
+                <TextEquiv>
+                    <Unicode>Joh. Georg Hofmann</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="893,691 929,722 960,713 996,737 1122,737 1182,708 1212,734 1275,696 1332,691 1320,641 1283,653 1193,642 1161,670 1132,644 1047,665 1000,635 964,659 927,636 893,641"/>
+                <Baseline points="898,678 923,685 949,690 974,692 1000,692 1026,692 1051,692 1077,692 1103,692 1128,692 1154,691 1180,690 1205,690 1231,690 1257,690 1282,690 1308,687 1334,684"/>
+                <TextEquiv>
+                    <Unicode>Margaretha Fuglein</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

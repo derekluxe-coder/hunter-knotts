@@ -41,15 +41,19 @@ from atomic_json import write_atomic  # noqa: E402
 
 
 def record_reference_blob():
-    """All record text, lowercased, for substring reference checks."""
+    """All record text, lowercased, for substring reference checks.
+    work_ledger.json is EXCLUDED — it names every stem it tracks and would
+    mark its own items 'registered' (self-reference bug, caught on first
+    rebuild)."""
+    files = [p for p in sorted(REC.glob("*.json")) + sorted(REC.glob("*.jsonl"))
+             if p.name != "work_ledger.json"]
     parts = []
-    for p in sorted(REC.glob("*.json")) + sorted(REC.glob("*.jsonl")):
+    for p in files:
         try:
             parts.append(p.read_text(encoding="utf-8", errors="replace"))
         except OSError:
             pass
-    return "\n".join(parts).lower(), [p.name for p in
-                                      sorted(REC.glob("*.json")) + sorted(REC.glob("*.jsonl"))]
+    return "\n".join(parts).lower(), [p.name for p in files]
 
 
 def which_files(stem, blob, names):

@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-11T18:35:14",
+ "generated": "2026-09-11T18:36:07",
  "summary_note": "statuses prepped/registered are DERIVED from disk vs record references; certified/deployed are set by record sessions via `set` and survive rebuilds.",
  "items": [
   {
@@ -12,11 +12,9 @@
    "created": "2026-09-11T03:49:18",
    "created_ts": 1789112958.3661962,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-00af2c8f"
   },
@@ -39,8 +37,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-00e0b01f"
@@ -62,8 +59,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0129e03e"
@@ -78,11 +74,9 @@
    "created": "2026-09-11T18:32:47",
    "created_ts": 1789165967.921702,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-014bf3df"
   },
@@ -112,11 +106,9 @@
    "created": "2026-09-11T02:59:58",
    "created_ts": 1789109998.2986517,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-01de4429"
   },
@@ -130,11 +122,9 @@
    "created": "2026-09-11T03:59:42",
    "created_ts": 1789113582.7123466,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-02734474"
   },
@@ -148,11 +138,9 @@
    "created": "2026-09-11T03:15:36",
    "created_ts": 1789110936.059541,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-02887e50"
   },
@@ -172,8 +160,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0487a239"
@@ -188,11 +175,9 @@
    "created": "2026-09-11T18:33:58",
    "created_ts": 1789166038.2419271,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-04b62380"
   },
@@ -211,8 +196,7 @@
    "registered_as": [
     "conflicts.json",
     "deploy_manifest.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-05594fc8"
@@ -233,8 +217,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-05a33e97"
@@ -282,11 +265,9 @@
    "created": "2026-09-02T01:31:36",
    "created_ts": 1788327096.9056897,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-065f4c60"
   },
@@ -301,11 +282,9 @@
    "created": "2026-09-02T01:17:21",
    "created_ts": 1788326241.38548,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-06778b66"
   },
@@ -319,11 +298,9 @@
    "created": "2026-09-11T02:32:53",
    "created_ts": 1789108373.121581,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-068678ed"
   },
@@ -345,8 +322,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-070774cb"
@@ -365,11 +341,9 @@
    "created": "2026-09-11T01:58:09",
    "created_ts": 1789106289.643708,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0759f502"
   },
@@ -389,8 +363,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-07d30fa0"
@@ -410,8 +383,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-07f26a25"
@@ -426,11 +398,9 @@
    "created": "2026-09-11T18:33:26",
    "created_ts": 1789166006.2918074,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-08e6ba34"
   },
@@ -445,11 +415,9 @@
    "created": "2026-09-02T02:13:50",
    "created_ts": 1788329630.7882411,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0947b50e"
   },
@@ -463,11 +431,9 @@
    "created": "2026-09-11T04:13:15",
    "created_ts": 1789114395.6940105,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-09e524fd"
   },
@@ -487,8 +453,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0a888a81"
@@ -503,11 +468,9 @@
    "created": "2026-09-11T18:34:05",
    "created_ts": 1789166045.4812138,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0a8dd80d"
   },
@@ -529,8 +492,7 @@
     "negatives.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0c3945e2"
@@ -553,8 +515,7 @@
     "events.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0cef509e"
@@ -577,8 +538,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0de67123"
@@ -594,11 +554,9 @@
    "created": "2026-09-02T03:26:51",
    "created_ts": 1788334011.4758127,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0df2a0ae"
   },
@@ -613,11 +571,9 @@
    "created": "2026-09-02T02:20:01",
    "created_ts": 1788330001.7130146,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0e015f2f"
   },
@@ -637,8 +593,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-0e5338e4"
@@ -654,11 +609,9 @@
    "created": "2026-09-02T01:51:03",
    "created_ts": 1788328263.869939,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0e962073"
   },
@@ -673,11 +626,9 @@
    "created": "2026-09-02T01:39:41",
    "created_ts": 1788327581.9233017,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0f3333f1"
   },
@@ -693,11 +644,9 @@
    "created": "2026-09-11T02:12:19",
    "created_ts": 1789107139.3442376,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0f8cf232"
   },
@@ -711,11 +660,9 @@
    "created": "2026-09-11T04:12:31",
    "created_ts": 1789114351.4832337,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-0f980150"
   },
@@ -735,8 +682,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-10963abf"
@@ -755,8 +701,7 @@
    "certified_by": null,
    "registered_as": [
     "deploy_manifest.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-10fbc004"
@@ -771,11 +716,9 @@
    "created": "2026-09-11T18:34:06",
    "created_ts": 1789166046.412825,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-116433d6"
   },
@@ -789,11 +732,9 @@
    "created": "2026-09-11T03:30:00",
    "created_ts": 1789111800.028744,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-11c03a11"
   },
@@ -813,8 +754,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-11e36ec8"
@@ -832,11 +772,9 @@
    "created": "2026-09-10T20:17:39",
    "created_ts": 1789085859.464669,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-12233081"
   },
@@ -859,8 +797,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-122fbeef"
@@ -897,8 +834,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-12b18d92"
@@ -930,11 +866,9 @@
    "created": "2026-09-02T02:04:23",
    "created_ts": 1788329063.7967613,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-13951bf6"
   },
@@ -949,11 +883,9 @@
    "created": "2026-09-02T02:20:32",
    "created_ts": 1788330032.1124141,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-14d71fe0"
   },
@@ -968,11 +900,9 @@
    "created": "2026-09-10T21:34:19",
    "created_ts": 1789090459.3823824,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1539edde"
   },
@@ -986,11 +916,9 @@
    "created": "2026-09-11T18:33:50",
    "created_ts": 1789166030.7899737,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-16503c77"
   },
@@ -1004,11 +932,9 @@
    "created": "2026-09-11T18:33:47",
    "created_ts": 1789166027.3895648,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-16d6252b"
   },
@@ -1028,11 +954,9 @@
    "created": "2026-09-11T01:56:51",
    "created_ts": 1789106211.9189563,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-16fcaf07"
   },
@@ -1046,11 +970,9 @@
    "created": "2026-09-11T03:15:05",
    "created_ts": 1789110905.1957421,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1790c7b2"
   },
@@ -1064,11 +986,9 @@
    "created": "2026-09-11T03:27:07",
    "created_ts": 1789111627.6694891,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-17a09d03"
   },
@@ -1082,11 +1002,9 @@
    "created": "2026-09-11T02:28:35",
    "created_ts": 1789108115.7148137,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-17a213b0"
   },
@@ -1106,8 +1024,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-18c0b2eb"
@@ -1125,11 +1042,9 @@
    "created": "2026-09-11T03:04:49",
    "created_ts": 1789110289.9314997,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-18c76bfc"
   },
@@ -1150,8 +1065,7 @@
     "events.json",
     "negatives.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-1970b758"
@@ -1171,8 +1085,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-19ab5804"
@@ -1193,8 +1106,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-19d9cb76"
@@ -1210,11 +1122,9 @@
    "created": "2026-09-02T02:22:27",
    "created_ts": 1788330147.1840675,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1a4297e8"
   },
@@ -1228,11 +1138,9 @@
    "created": "2026-09-11T02:42:13",
    "created_ts": 1789108933.5752058,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1a81943a"
   },
@@ -1262,11 +1170,9 @@
    "created": "2026-09-11T02:24:01",
    "created_ts": 1789107841.9012756,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1abd3e28"
   },
@@ -1281,11 +1187,9 @@
    "created": "2026-09-11T02:14:48",
    "created_ts": 1789107288.2324708,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1b814580"
   },
@@ -1300,11 +1204,9 @@
    "created": "2026-09-02T02:02:50",
    "created_ts": 1788328970.5734808,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1ba5d2f1"
   },
@@ -1327,8 +1229,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-1bdf5218"
@@ -1359,11 +1260,9 @@
    "created": "2026-09-11T18:33:57",
    "created_ts": 1789166037.1184366,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1c33d3e3"
   },
@@ -1377,11 +1276,9 @@
    "created": "2026-09-11T18:33:42",
    "created_ts": 1789166022.0271058,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1ccb8359"
   },
@@ -1395,11 +1292,9 @@
    "created": "2026-09-11T18:33:27",
    "created_ts": 1789166007.2638967,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1d054547"
   },
@@ -1421,8 +1316,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-1d31c032"
@@ -1446,8 +1340,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-1dfd1c47"
@@ -1462,11 +1355,9 @@
    "created": "2026-09-11T02:27:03",
    "created_ts": 1789108023.7477872,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-1e3480a0"
   },
@@ -1518,8 +1409,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-21225566"
@@ -1556,8 +1446,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-21899404"
@@ -1572,11 +1461,9 @@
    "created": "2026-09-11T02:27:43",
    "created_ts": 1789108063.58777,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-21dab671"
   },
@@ -1591,11 +1478,9 @@
    "created": "2026-09-02T02:21:43",
    "created_ts": 1788330103.6467938,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-220bd133"
   },
@@ -1609,11 +1494,9 @@
    "created": "2026-09-11T18:34:03",
    "created_ts": 1789166043.294841,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-22356e21"
   },
@@ -1628,11 +1511,9 @@
    "created": "2026-09-02T02:07:36",
    "created_ts": 1788329256.5950103,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-24638de8"
   },
@@ -1649,8 +1530,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-24726ba6"
@@ -1665,11 +1545,9 @@
    "created": "2026-09-11T18:32:55",
    "created_ts": 1789165975.9936457,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2475b391"
   },
@@ -1690,8 +1568,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-248d9541"
@@ -1707,11 +1584,9 @@
    "created": "2026-09-02T02:20:43",
    "created_ts": 1788330043.2364972,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2493b335"
   },
@@ -1733,7 +1608,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -1749,11 +1623,9 @@
    "created": "2026-09-02T01:25:03",
    "created_ts": 1788326703.911365,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-25920806"
   },
@@ -1808,7 +1680,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -1824,11 +1695,9 @@
    "created": "2026-09-11T18:33:46",
    "created_ts": 1789166026.0324464,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-264495f3"
   },
@@ -1842,11 +1711,9 @@
    "created": "2026-09-11T18:32:51",
    "created_ts": 1789165971.0025966,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-26549ee8"
   },
@@ -1860,11 +1727,9 @@
    "created": "2026-09-11T18:31:10",
    "created_ts": 1789165870.3240736,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2724422a"
   },
@@ -1884,8 +1749,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-273dea71"
@@ -1916,11 +1780,9 @@
    "created": "2026-09-11T03:03:01",
    "created_ts": 1789110181.8766372,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-28657ad9"
   },
@@ -1942,8 +1804,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2911b227"
@@ -1958,11 +1819,9 @@
    "created": "2026-09-11T01:35:31",
    "created_ts": 1789104931.509116,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-29265e64"
   },
@@ -1979,11 +1838,9 @@
    "created": "2026-09-10T20:17:39",
    "created_ts": 1789085859.263308,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2a0c62b0"
   },
@@ -1998,11 +1855,9 @@
    "created": "2026-09-02T02:23:32",
    "created_ts": 1788330212.4977276,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2a395ca8"
   },
@@ -2023,8 +1878,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2a969e2a"
@@ -2039,11 +1893,9 @@
    "created": "2026-09-11T00:31:59",
    "created_ts": 1789101119.9552443,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2ae27761"
   },
@@ -2065,8 +1917,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2b12eedc"
@@ -2081,11 +1932,9 @@
    "created": "2026-09-11T03:48:56",
    "created_ts": 1789112936.4921234,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2b231c52"
   },
@@ -2107,8 +1956,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2b5839a5"
@@ -2129,8 +1977,7 @@
     "deploy_manifest.json",
     "events.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2b9ab1a4"
@@ -2145,11 +1992,9 @@
    "created": "2026-09-11T18:32:59",
    "created_ts": 1789165979.227775,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2c4b2b32"
   },
@@ -2168,8 +2013,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2c56cf43"
@@ -2189,8 +2033,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2c6add56"
@@ -2206,11 +2049,9 @@
    "created": "2026-09-02T02:04:49",
    "created_ts": 1788329089.1793356,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2c70dabc"
   },
@@ -2231,8 +2072,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2ce6e263"
@@ -2257,8 +2097,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2d380e61"
@@ -2309,8 +2148,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2da88481"
@@ -2332,8 +2170,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2e72ebcf"
@@ -2353,8 +2190,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2ec37313"
@@ -2369,11 +2205,9 @@
    "created": "2026-09-11T02:31:20",
    "created_ts": 1789108280.358558,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-2ef3e982"
   },
@@ -2396,8 +2230,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2f231d10"
@@ -2421,8 +2254,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-2f878f44"
@@ -2453,11 +2285,9 @@
    "created": "2026-09-11T18:33:12",
    "created_ts": 1789165992.9153106,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3065d72e"
   },
@@ -2487,11 +2317,9 @@
    "created": "2026-09-11T18:34:14",
    "created_ts": 1789166054.9402342,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3076fd0c"
   },
@@ -2505,11 +2333,9 @@
    "created": "2026-09-02T01:25:06",
    "created_ts": 1788326706.297317,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-30834a11"
   },
@@ -2523,11 +2349,9 @@
    "created": "2026-09-11T02:25:03",
    "created_ts": 1789107903.1585927,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-311a8d0b"
   },
@@ -2547,8 +2371,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-31847f63"
@@ -2579,11 +2402,9 @@
    "created": "2026-09-11T02:42:47",
    "created_ts": 1789108967.2266285,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-32240327"
   },
@@ -2601,8 +2422,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3244eacc"
@@ -2624,8 +2444,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-33168de3"
@@ -2656,11 +2475,9 @@
    "created": "2026-09-11T02:15:21",
    "created_ts": 1789107321.6451826,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-337daf05"
   },
@@ -2674,11 +2491,9 @@
    "created": "2026-09-02T01:25:04",
    "created_ts": 1788326704.8111725,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-33d1a8a9"
   },
@@ -2692,11 +2507,9 @@
    "created": "2026-09-02T01:25:04",
    "created_ts": 1788326704.5130143,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-341bf885"
   },
@@ -2715,8 +2528,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-34259e66"
@@ -2732,11 +2544,9 @@
    "created": "2026-09-02T00:50:56",
    "created_ts": 1788324656.78901,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3442c1cd"
   },
@@ -2772,8 +2582,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-350e7a21"
@@ -2794,8 +2603,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-350fbfab"
@@ -2817,8 +2625,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3545e6e1"
@@ -2833,11 +2640,9 @@
    "created": "2026-09-11T02:34:47",
    "created_ts": 1789108487.868141,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-358b90ac"
   },
@@ -2859,7 +2664,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -2881,8 +2685,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-35f5b1bf"
@@ -2901,8 +2704,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-3637129a"
@@ -2921,8 +2723,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-365afa25"
@@ -2937,11 +2738,9 @@
    "created": "2026-09-11T18:33:22",
    "created_ts": 1789166002.5610776,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-36f0bf6e"
   },
@@ -2956,11 +2755,9 @@
    "created": "2026-09-02T03:06:12",
    "created_ts": 1788332772.2908874,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-376e9aac"
   },
@@ -2981,7 +2778,6 @@
     "events.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -3014,11 +2810,9 @@
    "created": "2026-09-02T01:35:57",
    "created_ts": 1788327357.7990644,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-39f3fffb"
   },
@@ -3032,11 +2826,9 @@
    "created": "2026-09-11T18:33:49",
    "created_ts": 1789166029.55406,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3a31a654"
   },
@@ -3056,8 +2848,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3a510801"
@@ -3073,11 +2864,9 @@
    "created": "2026-09-02T01:53:56",
    "created_ts": 1788328436.1473527,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3a633e68"
   },
@@ -3092,11 +2881,9 @@
    "created": "2026-09-02T01:00:42",
    "created_ts": 1788325242.310294,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3a749725"
   },
@@ -3110,11 +2897,9 @@
    "created": "2026-09-11T02:46:06",
    "created_ts": 1789109166.6484616,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3a982c9b"
   },
@@ -3134,8 +2919,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3ab1a1e9"
@@ -3151,11 +2935,9 @@
    "created": "2026-09-10T21:34:56",
    "created_ts": 1789090496.3828473,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3ade2988"
   },
@@ -3170,11 +2952,9 @@
    "created": "2026-09-11T00:34:02",
    "created_ts": 1789101242.477517,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3b1688a2"
   },
@@ -3189,11 +2969,9 @@
    "created": "2026-09-02T02:02:09",
    "created_ts": 1788328929.9721842,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3bbae7d2"
   },
@@ -3207,11 +2985,9 @@
    "created": "2026-09-11T18:33:00",
    "created_ts": 1789165980.234251,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3d19197e"
   },
@@ -3232,8 +3008,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3d1ecf14"
@@ -3272,8 +3047,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3e4f12d6"
@@ -3293,8 +3067,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3e638393"
@@ -3334,8 +3107,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3eb7b6e6"
@@ -3355,8 +3127,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3f620421"
@@ -3380,8 +3151,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-3f75c726"
@@ -3396,11 +3166,9 @@
    "created": "2026-09-11T02:32:04",
    "created_ts": 1789108324.219175,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-3f7ee4a8"
   },
@@ -3419,8 +3187,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-40c75dd2"
@@ -3476,7 +3243,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -3498,8 +3264,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-42c81ad8"
@@ -3522,8 +3287,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4311dc04"
@@ -3558,8 +3322,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-43339f75"
@@ -3575,11 +3338,9 @@
    "created": "2026-09-02T01:00:42",
    "created_ts": 1788325242.4630313,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-433b415f"
   },
@@ -3593,11 +3354,9 @@
    "created": "2026-09-11T02:39:48",
    "created_ts": 1789108788.0908966,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-438f1772"
   },
@@ -3627,11 +3386,9 @@
    "created": "2026-09-11T18:33:24",
    "created_ts": 1789166004.6669476,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-43e4229b"
   },
@@ -3649,8 +3406,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-44b0966a"
@@ -3673,8 +3429,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-44cf1830"
@@ -3696,8 +3451,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-453cff22"
@@ -3720,7 +3474,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -3745,7 +3498,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -3761,11 +3513,9 @@
    "created": "2026-09-11T18:33:16",
    "created_ts": 1789165996.087031,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-4584604c"
   },
@@ -3785,8 +3535,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4584fb02"
@@ -3818,11 +3567,9 @@
    "created": "2026-09-02T00:50:56",
    "created_ts": 1788324656.6403944,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-46155c3f"
   },
@@ -3836,11 +3583,9 @@
    "created": "2026-09-11T00:31:20",
    "created_ts": 1789101080.1107826,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-46250cee"
   },
@@ -3854,11 +3599,9 @@
    "created": "2026-09-02T03:03:57",
    "created_ts": 1788332637.1670616,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-462e84d4"
   },
@@ -3874,11 +3617,9 @@
    "created": "2026-09-11T03:01:18",
    "created_ts": 1789110078.0934672,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-463077c8"
   },
@@ -3892,11 +3633,9 @@
    "created": "2026-09-11T18:33:38",
    "created_ts": 1789166018.320338,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-46ea22c9"
   },
@@ -3927,11 +3666,9 @@
    "created": "2026-09-02T00:50:56",
    "created_ts": 1788324656.342167,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-47cf5b37"
   },
@@ -3945,11 +3682,9 @@
    "created": "2026-09-11T18:33:56",
    "created_ts": 1789166036.0202968,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-47f7c260"
   },
@@ -4000,8 +3735,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-49128242"
@@ -4019,8 +3753,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-4a8a86f0"
@@ -4041,8 +3774,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4aff140a"
@@ -4057,11 +3789,9 @@
    "created": "2026-09-11T18:33:39",
    "created_ts": 1789166019.6957195,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-4bcd84bc"
   },
@@ -4080,8 +3810,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4c619278"
@@ -4100,8 +3829,7 @@
    "certified_by": null,
    "registered_as": [
     "deploy_manifest.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4cb3fb5c"
@@ -4124,8 +3852,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4cd73fc7"
@@ -4156,11 +3883,9 @@
    "created": "2026-09-11T18:33:30",
    "created_ts": 1789166010.4043846,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-4dd9dde5"
   },
@@ -4183,8 +3908,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4e97173d"
@@ -4206,8 +3930,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4edf6743"
@@ -4229,8 +3952,7 @@
     "events.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-4ef7cc2d"
@@ -4245,11 +3967,9 @@
    "created": "2026-09-02T01:25:03",
    "created_ts": 1788326703.3132057,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-4f30844c"
   },
@@ -4263,11 +3983,9 @@
    "created": "2026-09-11T18:33:55",
    "created_ts": 1789166035.0829363,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-4f340fcd"
   },
@@ -4282,11 +4000,9 @@
    "created": "2026-09-02T01:17:20",
    "created_ts": 1788326240.4052148,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-4fe7804b"
   },
@@ -4304,8 +4020,7 @@
    "certified_by": null,
    "registered_as": [
     "deploy_manifest.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-50354159"
@@ -4320,11 +4035,9 @@
    "created": "2026-09-11T18:33:35",
    "created_ts": 1789166015.0595584,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-50f7476f"
   },
@@ -4338,11 +4051,9 @@
    "created": "2026-09-11T02:22:58",
    "created_ts": 1789107778.7516904,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-51630d8c"
   },
@@ -4382,8 +4093,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-51fa0b91"
@@ -4398,11 +4108,9 @@
    "created": "2026-09-11T03:52:43",
    "created_ts": 1789113163.4184332,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-52018990"
   },
@@ -4417,11 +4125,9 @@
    "created": "2026-09-02T02:18:21",
    "created_ts": 1788329901.925699,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-524808e6"
   },
@@ -4436,11 +4142,9 @@
    "created": "2026-09-02T02:12:48",
    "created_ts": 1788329568.7451706,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5317beee"
   },
@@ -4461,8 +4165,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-534b8fa4"
@@ -4478,11 +4181,9 @@
    "created": "2026-09-02T02:22:51",
    "created_ts": 1788330171.3825042,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-53899a32"
   },
@@ -4496,11 +4197,9 @@
    "created": "2026-09-11T03:51:29",
    "created_ts": 1789113089.6350808,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-541b6a63"
   },
@@ -4514,11 +4213,9 @@
    "created": "2026-09-11T04:02:30",
    "created_ts": 1789113750.5897143,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-541c3171"
   },
@@ -4548,11 +4245,9 @@
    "created": "2026-09-11T02:40:41",
    "created_ts": 1789108841.5617824,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-54557770"
   },
@@ -4572,8 +4267,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-547c3f5d"
@@ -4588,11 +4282,9 @@
    "created": "2026-09-10T17:08:49",
    "created_ts": 1789074529.9994268,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-54958f4e"
   },
@@ -4606,11 +4298,9 @@
    "created": "2026-09-02T01:25:07",
    "created_ts": 1788326707.0798361,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-55b7c0fe"
   },
@@ -4625,11 +4315,9 @@
    "created": "2026-09-02T01:17:21",
    "created_ts": 1788326241.067343,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-55df7d07"
   },
@@ -4668,8 +4356,7 @@
     "identities.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-567ed5ce"
@@ -4685,11 +4372,9 @@
    "created": "2026-09-02T01:52:27",
    "created_ts": 1788328347.1176183,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-56e27988"
   },
@@ -4703,11 +4388,9 @@
    "created": "2026-09-11T02:23:31",
    "created_ts": 1789107811.2834382,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-57968d40"
   },
@@ -4727,8 +4410,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-580912fc"
@@ -4744,11 +4426,9 @@
    "created": "2026-09-02T02:08:39",
    "created_ts": 1788329319.233471,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-58c73aea"
   },
@@ -4763,11 +4443,9 @@
    "created": "2026-09-10T21:35:28",
    "created_ts": 1789090528.3448272,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-58ce5389"
   },
@@ -4787,8 +4465,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5a0bd38c"
@@ -4812,8 +4489,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5a1a8bc5"
@@ -4837,8 +4513,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5a3d3976"
@@ -4856,8 +4531,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-5afac650"
@@ -4881,8 +4555,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5b104db6"
@@ -4906,8 +4579,7 @@
     "negatives.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5b3cd94f"
@@ -4928,8 +4600,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5b6c6e0a"
@@ -4952,8 +4623,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5c35d602"
@@ -4968,11 +4638,9 @@
    "created": "2026-09-11T02:39:15",
    "created_ts": 1789108755.846841,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5cc9bb16"
   },
@@ -4988,11 +4656,9 @@
    "created": "2026-09-11T02:31:54",
    "created_ts": 1789108314.799362,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5d34758a"
   },
@@ -5012,8 +4678,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-5e051621"
@@ -5028,11 +4693,9 @@
    "created": "2026-09-11T18:33:17",
    "created_ts": 1789165997.2046335,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5f084ceb"
   },
@@ -5051,11 +4714,9 @@
    "created": "2026-09-11T02:56:14",
    "created_ts": 1789109774.982,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5f2d8461"
   },
@@ -5069,11 +4730,9 @@
    "created": "2026-09-11T18:34:12",
    "created_ts": 1789166052.865656,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5f82c4ca"
   },
@@ -5087,11 +4746,9 @@
    "created": "2026-09-11T18:33:09",
    "created_ts": 1789165989.5432458,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-5feae8df"
   },
@@ -5105,11 +4762,9 @@
    "created": "2026-09-11T04:02:53",
    "created_ts": 1789113773.0320933,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-60c111f9"
   },
@@ -5129,8 +4784,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-60c11d3b"
@@ -5154,8 +4808,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6180299f"
@@ -5176,8 +4829,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6193bcf3"
@@ -5193,11 +4845,9 @@
    "created": "2026-09-11T03:01:17",
    "created_ts": 1789110077.7874973,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-62ca8306"
   },
@@ -5217,8 +4867,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-62ce54fa"
@@ -5239,8 +4888,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-637e8e0f"
@@ -5262,8 +4910,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-63a11009"
@@ -5294,11 +4941,9 @@
    "created": "2026-09-11T18:31:12",
    "created_ts": 1789165872.6044707,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-642ab1f2"
   },
@@ -5318,8 +4963,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-664d7230"
@@ -5341,8 +4985,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-67162fcb"
@@ -5366,8 +5009,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-67713fbf"
@@ -5405,11 +5047,9 @@
    "created": "2026-09-11T00:30:47",
    "created_ts": 1789101047.08067,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6838d3b4"
   },
@@ -5430,7 +5070,6 @@
     "events.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -5452,8 +5091,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-68e6c8e2"
@@ -5469,11 +5107,9 @@
    "created": "2026-09-11T03:01:17",
    "created_ts": 1789110077.901368,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-690a123f"
   },
@@ -5495,8 +5131,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-69f932fa"
@@ -5516,8 +5151,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6a284b1c"
@@ -5532,11 +5166,9 @@
    "created": "2026-09-11T02:19:38",
    "created_ts": 1789107578.553257,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6ac1251f"
   },
@@ -5559,8 +5191,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6b2e556e"
@@ -5578,11 +5209,9 @@
    "created": "2026-09-11T01:56:52",
    "created_ts": 1789106212.4199202,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6b59aceb"
   },
@@ -5602,8 +5231,7 @@
     "conflicts.json",
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6c52e6cf"
@@ -5638,8 +5266,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6c9bb82a"
@@ -5677,8 +5304,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-6d68e0d7"
@@ -5693,11 +5319,9 @@
    "created": "2026-09-11T18:31:05",
    "created_ts": 1789165865.770589,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6d9d75ee"
   },
@@ -5711,11 +5335,9 @@
    "created": "2026-09-11T00:31:43",
    "created_ts": 1789101103.833599,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6e16b5cc"
   },
@@ -5730,11 +5352,9 @@
    "created": "2026-09-02T01:17:19",
    "created_ts": 1788326239.7618706,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6e6c0a6d"
   },
@@ -5749,11 +5369,9 @@
    "created": "2026-09-02T02:17:50",
    "created_ts": 1788329870.6362927,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6e7a975b"
   },
@@ -5774,11 +5392,9 @@
    "created": "2026-09-11T02:41:12",
    "created_ts": 1789108872.7286022,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6e8f5520"
   },
@@ -5792,11 +5408,9 @@
    "created": "2026-09-11T18:33:32",
    "created_ts": 1789166012.434374,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6e98b2dd"
   },
@@ -5810,11 +5424,9 @@
    "created": "2026-09-11T04:11:59",
    "created_ts": 1789114319.38886,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-6ea3ee3b"
   },
@@ -5829,11 +5441,9 @@
    "created": "2026-09-02T01:14:53",
    "created_ts": 1788326093.0280886,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-700286af"
   },
@@ -5851,8 +5461,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-70a1b915"
@@ -5875,8 +5484,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-70ac8aaf"
@@ -5897,8 +5505,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-710e9dcf"
@@ -5922,8 +5529,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-713b8dad"
@@ -5944,8 +5550,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-7175929c"
@@ -5960,11 +5565,9 @@
    "created": "2026-09-11T04:05:07",
    "created_ts": 1789113907.8870254,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7175d772"
   },
@@ -5979,11 +5582,9 @@
    "created": "2026-09-02T01:56:34",
    "created_ts": 1788328594.73533,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-72526d64"
   },
@@ -5997,11 +5598,9 @@
    "created": "2026-09-11T00:32:12",
    "created_ts": 1789101132.3318973,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-72889cca"
   },
@@ -6023,8 +5622,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-72eaadde"
@@ -6046,8 +5644,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-72edfc26"
@@ -6071,8 +5668,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-741401cc"
@@ -6095,8 +5691,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-74cd7486"
@@ -6111,11 +5706,9 @@
    "created": "2026-09-11T18:33:52",
    "created_ts": 1789166032.8643355,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-74f15d57"
   },
@@ -6137,7 +5730,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -6160,8 +5752,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-77991b4a"
@@ -6176,11 +5767,9 @@
    "created": "2026-09-11T03:25:27",
    "created_ts": 1789111527.6039915,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-780afc5d"
   },
@@ -6194,11 +5783,9 @@
    "created": "2026-09-11T18:33:20",
    "created_ts": 1789166000.3981304,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-785fffb5"
   },
@@ -6214,11 +5801,9 @@
    "created": "2026-09-11T02:37:36",
    "created_ts": 1789108656.2277272,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7893a264"
   },
@@ -6237,8 +5822,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-78f04953"
@@ -6259,8 +5843,7 @@
     "deploy_manifest.json",
     "events.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-795b46cd"
@@ -6278,11 +5861,9 @@
    "created": "2026-09-11T04:16:51",
    "created_ts": 1789114611.2770512,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-798cf451"
   },
@@ -6329,11 +5910,9 @@
    "created": "2026-09-02T02:07:04",
    "created_ts": 1788329224.0472744,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7c659ea8"
   },
@@ -6347,11 +5926,9 @@
    "created": "2026-09-11T18:32:39",
    "created_ts": 1789165959.5756786,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7c77e246"
   },
@@ -6365,11 +5942,9 @@
    "created": "2026-09-11T02:18:38",
    "created_ts": 1789107518.300208,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7cee5384"
   },
@@ -6383,11 +5958,9 @@
    "created": "2026-09-11T03:28:37",
    "created_ts": 1789111717.9923317,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7dd969db"
   },
@@ -6410,7 +5983,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -6436,7 +6008,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -6452,11 +6023,9 @@
    "created": "2026-09-11T02:56:24",
    "created_ts": 1789109784.981243,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7f2be209"
   },
@@ -6470,11 +6039,9 @@
    "created": "2026-09-11T18:32:57",
    "created_ts": 1789165977.008543,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-7f2f5f10"
   },
@@ -6495,8 +6062,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-7f7b5633"
@@ -6542,7 +6108,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -6568,8 +6133,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-80d4b4a0"
@@ -6590,8 +6154,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-812a842a"
@@ -6611,8 +6174,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-81497824"
@@ -6627,11 +6189,9 @@
    "created": "2026-09-11T02:59:26",
    "created_ts": 1789109966.8230505,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-81a9cb60"
   },
@@ -6655,8 +6215,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-81f2f48a"
@@ -6671,11 +6230,9 @@
    "created": "2026-09-02T01:25:05",
    "created_ts": 1788326705.9904492,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-82367c02"
   },
@@ -6689,11 +6246,9 @@
    "created": "2026-09-11T02:58:00",
    "created_ts": 1789109880.4930263,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8270811c"
   },
@@ -6709,11 +6264,9 @@
    "created": "2026-09-11T02:37:36",
    "created_ts": 1789108656.5804653,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-82eb35ef"
   },
@@ -6727,11 +6280,9 @@
    "created": "2026-09-11T18:34:16",
    "created_ts": 1789166056.0076957,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8300bb05"
   },
@@ -6750,8 +6301,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-83405c4e"
@@ -6771,8 +6321,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-8388e26e"
@@ -6793,8 +6342,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-83dd6148"
@@ -6815,8 +6363,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-84032f7f"
@@ -6831,11 +6378,9 @@
    "created": "2026-09-11T04:05:49",
    "created_ts": 1789113949.4246883,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-840a6873"
   },
@@ -6850,11 +6395,9 @@
    "created": "2026-09-02T18:49:20",
    "created_ts": 1788389360.516592,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-84157e4e"
   },
@@ -6876,8 +6419,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-8568f652"
@@ -6892,11 +6434,9 @@
    "created": "2026-09-11T02:44:32",
    "created_ts": 1789109072.9973242,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8595705c"
   },
@@ -6918,8 +6458,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-85a9e619"
@@ -6934,11 +6473,9 @@
    "created": "2026-09-11T02:45:26",
    "created_ts": 1789109126.5010421,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-863fce77"
   },
@@ -6960,8 +6497,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-8832f8b3"
@@ -6976,11 +6512,9 @@
    "created": "2026-09-11T02:35:31",
    "created_ts": 1789108531.0146897,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-884523be"
   },
@@ -6994,11 +6528,9 @@
    "created": "2026-09-11T18:33:43",
    "created_ts": 1789166023.121719,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-886a6f92"
   },
@@ -7020,7 +6552,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -7042,8 +6573,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-89510fd1"
@@ -7080,8 +6610,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-8a3d8867"
@@ -7097,11 +6626,9 @@
    "created": "2026-09-11T04:16:52",
    "created_ts": 1789114612.4005275,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8ab12c5f"
   },
@@ -7115,11 +6642,9 @@
    "created": "2026-09-11T18:32:48",
    "created_ts": 1789165968.9204614,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8acd0c4c"
   },
@@ -7133,11 +6658,9 @@
    "created": "2026-09-11T03:52:09",
    "created_ts": 1789113129.8482955,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8b09e560"
   },
@@ -7152,11 +6675,9 @@
    "created": "2026-09-02T01:14:52",
    "created_ts": 1788326092.7228165,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8b32817d"
   },
@@ -7175,8 +6696,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-8bbebe67"
@@ -7191,11 +6711,9 @@
    "created": "2026-09-11T02:38:37",
    "created_ts": 1789108717.8033261,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8bee106d"
   },
@@ -7216,8 +6734,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-8cd63880"
@@ -7233,11 +6750,9 @@
    "created": "2026-09-02T01:51:34",
    "created_ts": 1788328294.9724896,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8cf3cf3e"
   },
@@ -7254,11 +6769,9 @@
    "created": "2026-09-11T00:31:13",
    "created_ts": 1789101073.8447938,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8e404dea"
   },
@@ -7289,11 +6802,9 @@
    "created": "2026-09-02T00:44:31",
    "created_ts": 1788324271.281216,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8e9aa23c"
   },
@@ -7307,11 +6818,9 @@
    "created": "2026-09-11T02:43:52",
    "created_ts": 1789109032.6605916,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8efa325a"
   },
@@ -7326,11 +6835,9 @@
    "created": "2026-09-02T02:01:12",
    "created_ts": 1788328872.2933755,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-8f5a4d85"
   },
@@ -7351,7 +6858,6 @@
     "events.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -7367,11 +6873,9 @@
    "created": "2026-09-11T18:33:08",
    "created_ts": 1789165988.412227,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-908e5c3e"
   },
@@ -7385,11 +6889,9 @@
    "created": "2026-09-11T04:01:01",
    "created_ts": 1789113661.7982824,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-91027726"
   },
@@ -7403,11 +6905,9 @@
    "created": "2026-09-11T18:33:05",
    "created_ts": 1789165985.0724401,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-916d676a"
   },
@@ -7422,11 +6922,9 @@
    "created": "2026-09-02T02:22:13",
    "created_ts": 1788330133.150142,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9204ab04"
   },
@@ -7440,11 +6938,9 @@
    "created": "2026-09-11T18:34:00",
    "created_ts": 1789166040.1926434,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-92ba070f"
   },
@@ -7465,8 +6961,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-930128c4"
@@ -7487,8 +6982,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-936d043b"
@@ -7510,8 +7004,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-93a2e97b"
@@ -7526,11 +7019,9 @@
    "created": "2026-09-11T18:32:42",
    "created_ts": 1789165962.994471,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-940539e6"
   },
@@ -7544,11 +7035,9 @@
    "created": "2026-09-11T00:32:20",
    "created_ts": 1789101140.515191,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-94a4ba23"
   },
@@ -7568,8 +7057,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-959d0f3d"
@@ -7585,11 +7073,9 @@
    "created": "2026-09-10T20:17:39",
    "created_ts": 1789085859.5755765,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-95bbe7c2"
   },
@@ -7609,8 +7095,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-95dc44d5"
@@ -7633,8 +7118,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-961f1a04"
@@ -7649,11 +7133,9 @@
    "created": "2026-09-02T01:25:03",
    "created_ts": 1788326703.6123903,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-963dd659"
   },
@@ -7672,8 +7154,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-96718362"
@@ -7704,11 +7185,9 @@
    "created": "2026-09-11T18:33:53",
    "created_ts": 1789166033.957852,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-983c028c"
   },
@@ -7723,11 +7202,9 @@
    "created": "2026-09-02T01:53:16",
    "created_ts": 1788328396.2246947,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-98452577"
   },
@@ -7745,8 +7222,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-98a07fa2"
@@ -7771,7 +7247,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -7787,11 +7262,9 @@
    "created": "2026-09-11T18:32:38",
    "created_ts": 1789165958.4416955,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-98f17fed"
   },
@@ -7810,8 +7283,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-9913c6d0"
@@ -7828,11 +7300,9 @@
    "created": "2026-09-11T02:37:36",
    "created_ts": 1789108656.7667954,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-99ae9992"
   },
@@ -7846,11 +7316,9 @@
    "created": "2026-09-11T02:57:20",
    "created_ts": 1789109840.7533436,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9a13f524"
   },
@@ -7876,11 +7344,9 @@
    "created": "2026-09-11T02:10:59",
    "created_ts": 1789107059.8940208,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9a311827"
   },
@@ -7901,8 +7367,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-9ae22528"
@@ -7917,11 +7382,9 @@
    "created": "2026-09-11T18:32:54",
    "created_ts": 1789165974.980463,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9b69160d"
   },
@@ -7935,11 +7398,9 @@
    "created": "2026-09-11T18:32:40",
    "created_ts": 1789165960.698344,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9bb9fb18"
   },
@@ -7954,11 +7415,9 @@
    "created": "2026-09-11T02:26:07",
    "created_ts": 1789107967.8726718,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9bbd04f3"
   },
@@ -7978,8 +7437,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-9c273846"
@@ -7994,11 +7452,9 @@
    "created": "2026-09-11T18:32:41",
    "created_ts": 1789165961.6807218,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9c6c293a"
   },
@@ -8017,8 +7473,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-9ccf5a87"
@@ -8041,8 +7496,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-9e05c2fd"
@@ -8057,11 +7511,9 @@
    "created": "2026-09-11T02:45:03",
    "created_ts": 1789109103.7794368,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9e82f064"
   },
@@ -8091,11 +7543,9 @@
    "created": "2026-09-11T02:34:17",
    "created_ts": 1789108457.8687165,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9f08979f"
   },
@@ -8111,11 +7561,9 @@
    "created": "2026-09-11T02:37:36",
    "created_ts": 1789108656.4155722,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-9f97d08a"
   },
@@ -8134,8 +7582,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-9fefff75"
@@ -8151,11 +7598,9 @@
    "created": "2026-09-02T01:35:58",
    "created_ts": 1788327358.1083133,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a059dde4"
   },
@@ -8175,8 +7620,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a0dee30e"
@@ -8213,8 +7657,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a17a25e9"
@@ -8251,8 +7694,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a1a1cdd0"
@@ -8272,8 +7714,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a20140b2"
@@ -8292,8 +7733,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-a26bb6aa"
@@ -8317,8 +7757,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a3190f09"
@@ -8333,11 +7772,9 @@
    "created": "2026-09-11T18:34:08",
    "created_ts": 1789166048.552294,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a3e48875"
   },
@@ -8352,11 +7789,9 @@
    "created": "2026-09-02T02:16:35",
    "created_ts": 1788329795.001757,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a440c764"
   },
@@ -8371,11 +7806,9 @@
    "created": "2026-09-02T02:21:12",
    "created_ts": 1788330072.626752,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a48698b3"
   },
@@ -8397,8 +7830,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a4b894a4"
@@ -8413,11 +7845,9 @@
    "created": "2026-09-11T18:33:44",
    "created_ts": 1789166024.6656744,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a4c0cf34"
   },
@@ -8438,8 +7868,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a4d22343"
@@ -8454,11 +7883,9 @@
    "created": "2026-09-11T02:43:20",
    "created_ts": 1789109000.9743047,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a58ea1f5"
   },
@@ -8478,8 +7905,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a6a33cc7"
@@ -8517,8 +7943,7 @@
     "events.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a7640a77"
@@ -8534,11 +7959,9 @@
    "created": "2026-09-02T18:50:22",
    "created_ts": 1788389422.0379777,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a76e5fcc"
   },
@@ -8553,11 +7976,9 @@
    "created": "2026-09-02T02:14:22",
    "created_ts": 1788329662.363444,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a7743367"
   },
@@ -8571,11 +7992,9 @@
    "created": "2026-09-02T01:25:05",
    "created_ts": 1788326705.1122966,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a8bb73e5"
   },
@@ -8590,11 +8009,9 @@
    "created": "2026-09-02T01:57:23",
    "created_ts": 1788328643.8449366,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a8d3d610"
   },
@@ -8614,8 +8031,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a8d829bd"
@@ -8639,8 +8055,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-a907222e"
@@ -8656,11 +8071,9 @@
    "created": "2026-09-02T01:10:57",
    "created_ts": 1788325857.3983529,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a90d017a"
   },
@@ -8674,11 +8087,9 @@
    "created": "2026-09-11T18:32:51",
    "created_ts": 1789165971.952585,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a93f3942"
   },
@@ -8693,11 +8104,9 @@
    "created": "2026-09-02T02:17:28",
    "created_ts": 1788329848.2461278,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a94f43fd"
   },
@@ -8727,11 +8136,9 @@
    "created": "2026-09-11T02:33:46",
    "created_ts": 1789108426.9413354,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a9a3a52c"
   },
@@ -8745,11 +8152,9 @@
    "created": "2026-09-11T00:31:34",
    "created_ts": 1789101094.3183093,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-a9aa5c5f"
   },
@@ -8772,7 +8177,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -8788,11 +8192,9 @@
    "created": "2026-09-02T01:25:02",
    "created_ts": 1788326702.7164488,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-aa0319b0"
   },
@@ -8806,11 +8208,9 @@
    "created": "2026-09-11T18:32:57",
    "created_ts": 1789165977.9873292,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-aa525e42"
   },
@@ -8827,11 +8227,9 @@
    "created": "2026-09-11T01:59:33",
    "created_ts": 1789106373.300532,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ab16e2c5"
   },
@@ -8845,11 +8243,9 @@
    "created": "2026-09-11T18:33:15",
    "created_ts": 1789165995.0112758,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ab8a924b"
   },
@@ -8868,8 +8264,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-abee297c"
@@ -8885,11 +8280,9 @@
    "created": "2026-09-02T01:51:56",
    "created_ts": 1788328316.5053854,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-abf5e20f"
   },
@@ -8909,8 +8302,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ad89707b"
@@ -8926,11 +8318,9 @@
    "created": "2026-09-02T03:24:33",
    "created_ts": 1788333873.63012,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-adcd8983"
   },
@@ -8952,8 +8342,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ae05be86"
@@ -8968,11 +8357,9 @@
    "created": "2026-09-11T18:33:03",
    "created_ts": 1789165983.9267259,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ae22bddc"
   },
@@ -9010,8 +8397,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ae8a333e"
@@ -9033,8 +8419,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-aeaf907b"
@@ -9053,8 +8438,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-aecc68b2"
@@ -9078,7 +8462,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -9094,11 +8477,9 @@
    "created": "2026-09-11T18:33:59",
    "created_ts": 1789166039.1832998,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-af9b8a84"
   },
@@ -9137,7 +8518,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -9154,11 +8534,9 @@
    "created": "2026-09-02T01:26:49",
    "created_ts": 1788326809.897967,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b0a682d8"
   },
@@ -9172,11 +8550,9 @@
    "created": "2026-09-11T03:29:20",
    "created_ts": 1789111760.011686,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b0c1588e"
   },
@@ -9192,11 +8568,9 @@
    "created": "2026-09-11T04:16:52",
    "created_ts": 1789114612.183206,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b10ddc64"
   },
@@ -9215,8 +8589,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-b13557e1"
@@ -9232,11 +8605,9 @@
    "created": "2026-09-02T02:15:01",
    "created_ts": 1788329701.5850236,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b162da48"
   },
@@ -9258,8 +8629,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-b1673d2d"
@@ -9290,11 +8660,9 @@
    "created": "2026-09-11T04:16:10",
    "created_ts": 1789114570.579956,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b21b555d"
   },
@@ -9324,11 +8692,9 @@
    "created": "2026-09-11T18:33:10",
    "created_ts": 1789165990.6608486,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b4aa2493"
   },
@@ -9367,7 +8733,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -9391,8 +8756,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-b50f22d3"
@@ -9409,11 +8773,9 @@
    "created": "2026-09-11T04:16:51",
    "created_ts": 1789114611.836604,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b59995e5"
   },
@@ -9427,11 +8789,9 @@
    "created": "2026-09-11T02:58:49",
    "created_ts": 1789109929.475041,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b6815334"
   },
@@ -9461,11 +8821,9 @@
    "created": "2026-09-11T04:06:12",
    "created_ts": 1789113972.3954256,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b6a7a5ae"
   },
@@ -9479,11 +8837,9 @@
    "created": "2026-09-11T18:32:50",
    "created_ts": 1789165970.0536947,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b6d62e1e"
   },
@@ -9497,11 +8853,9 @@
    "created": "2026-09-11T03:14:34",
    "created_ts": 1789110874.006404,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b6e1ab24"
   },
@@ -9515,11 +8869,9 @@
    "created": "2026-09-02T01:25:05",
    "created_ts": 1788326705.699173,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b6f5a353"
   },
@@ -9533,11 +8885,9 @@
    "created": "2026-09-11T18:32:44",
    "created_ts": 1789165964.2268865,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b752da42"
   },
@@ -9551,11 +8901,9 @@
    "created": "2026-09-11T03:26:17",
    "created_ts": 1789111577.549263,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b7c0f952"
   },
@@ -9578,8 +8926,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-b834d869"
@@ -9594,11 +8941,9 @@
    "created": "2026-09-11T02:36:18",
    "created_ts": 1789108578.196431,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b874a967"
   },
@@ -9612,11 +8957,9 @@
    "created": "2026-09-11T04:14:13",
    "created_ts": 1789114453.268961,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b8b2d01a"
   },
@@ -9636,8 +8979,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-b930d549"
@@ -9652,11 +8994,9 @@
    "created": "2026-09-11T04:01:41",
    "created_ts": 1789113701.9499128,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-b9f5f2c6"
   },
@@ -9676,8 +9016,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ba030ec6"
@@ -9698,8 +9037,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ba0a4894"
@@ -9718,8 +9056,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-bac84753"
@@ -9751,11 +9088,9 @@
    "created": "2026-09-02T01:55:46",
    "created_ts": 1788328546.1859925,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-bc715c2f"
   },
@@ -9769,11 +9104,9 @@
    "created": "2026-09-11T18:33:02",
    "created_ts": 1789165982.802777,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-bcd99bf0"
   },
@@ -9788,11 +9121,9 @@
    "created": "2026-09-02T03:25:51",
    "created_ts": 1788333951.8163655,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-bce5aa9f"
   },
@@ -9814,8 +9145,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-bce9a97b"
@@ -9838,8 +9168,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-bd307c00"
@@ -9858,8 +9187,7 @@
    "certified_by": null,
    "registered_as": [
     "deploy_manifest.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-bd4b2144"
@@ -9875,11 +9203,9 @@
    "created": "2026-09-10T21:35:21",
    "created_ts": 1789090521.642651,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-bd5d3239"
   },
@@ -9893,11 +9219,9 @@
    "created": "2026-09-10T17:08:47",
    "created_ts": 1789074527.251254,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-be5d9e06"
   },
@@ -9911,11 +9235,9 @@
    "created": "2026-09-11T02:35:55",
    "created_ts": 1789108555.8872707,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-be62b671"
   },
@@ -9929,11 +9251,9 @@
    "created": "2026-09-11T18:33:28",
    "created_ts": 1789166008.3559246,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-bea6abe5"
   },
@@ -9947,11 +9267,9 @@
    "created": "2026-09-11T18:34:07",
    "created_ts": 1789166047.391003,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-bec26137"
   },
@@ -9965,11 +9283,9 @@
    "created": "2026-09-11T18:33:31",
    "created_ts": 1789166011.37315,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-becc48f2"
   },
@@ -9983,11 +9299,9 @@
    "created": "2026-09-11T02:13:08",
    "created_ts": 1789107188.1069293,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c0adb9ed"
   },
@@ -10025,8 +9339,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c10106c2"
@@ -10045,8 +9358,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c1314dd3"
@@ -10061,11 +9373,9 @@
    "created": "2026-09-11T04:00:13",
    "created_ts": 1789113613.248237,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c1a4e555"
   },
@@ -10079,11 +9389,9 @@
    "created": "2026-09-11T18:33:07",
    "created_ts": 1789165987.2985692,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c1c6a89a"
   },
@@ -10106,7 +9414,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -10130,8 +9437,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c1e5e29a"
@@ -10154,8 +9460,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c2162dd0"
@@ -10170,11 +9475,9 @@
    "created": "2026-09-11T02:35:09",
    "created_ts": 1789108509.979694,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c2322a50"
   },
@@ -10197,8 +9500,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c2706d61"
@@ -10230,11 +9532,9 @@
    "created": "2026-09-02T03:05:50",
    "created_ts": 1788332750.7721305,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c319e170"
   },
@@ -10257,7 +9557,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -10279,8 +9578,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c4c3e9be"
@@ -10304,8 +9602,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c4da49af"
@@ -10320,11 +9617,9 @@
    "created": "2026-09-11T18:34:13",
    "created_ts": 1789166053.9665704,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c500c1aa"
   },
@@ -10338,11 +9633,9 @@
    "created": "2026-09-11T18:34:11",
    "created_ts": 1789166051.8047419,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c528efcb"
   },
@@ -10379,8 +9672,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c67e07dd"
@@ -10404,8 +9696,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c6abb046"
@@ -10420,11 +9711,9 @@
    "created": "2026-09-11T18:34:10",
    "created_ts": 1789166050.7251506,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c6d5a719"
   },
@@ -10460,8 +9749,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c78ffe60"
@@ -10485,8 +9773,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c7f39bd0"
@@ -10509,8 +9796,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c7fb70b8"
@@ -10526,11 +9812,9 @@
    "created": "2026-09-10T21:34:17",
    "created_ts": 1789090457.3021183,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c83b0500"
   },
@@ -10551,8 +9835,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c881d37e"
@@ -10568,11 +9851,9 @@
    "created": "2026-09-02T01:10:57",
    "created_ts": 1788325857.715711,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-c8bd9d45"
   },
@@ -10591,8 +9872,7 @@
    "registered_as": [
     "conflicts.json",
     "deploy_manifest.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-c8f22da1"
@@ -10643,8 +9923,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ca0ced10"
@@ -10698,8 +9977,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "events.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-cab7d9ec"
@@ -10723,8 +10001,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-cbc15bbf"
@@ -10747,8 +10024,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-cc0d8ea7"
@@ -10764,11 +10040,9 @@
    "created": "2026-09-10T21:35:26",
    "created_ts": 1789090526.3690133,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-cc5198ce"
   },
@@ -10785,11 +10059,9 @@
    "created": "2026-09-11T02:41:12",
    "created_ts": 1789108872.0684712,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-cc93dd86"
   },
@@ -10804,11 +10076,9 @@
    "created": "2026-09-10T21:34:20",
    "created_ts": 1789090460.6118934,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-cd19fcb6"
   },
@@ -10823,11 +10093,9 @@
    "created": "2026-09-02T02:15:32",
    "created_ts": 1788329732.7156525,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-cd3baf0d"
   },
@@ -10848,8 +10116,7 @@
     "events.json",
     "negatives.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ce45dc4d"
@@ -10864,11 +10131,9 @@
    "created": "2026-09-11T02:29:00",
    "created_ts": 1789108140.9240022,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ce4ca9dc"
   },
@@ -10888,8 +10153,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ceccfb3b"
@@ -10909,8 +10173,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-cf6724ec"
@@ -10934,8 +10197,7 @@
     "identities.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-cfce13db"
@@ -10958,8 +10220,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d02e269e"
@@ -10974,11 +10235,9 @@
    "created": "2026-09-11T18:33:33",
    "created_ts": 1789166013.3843758,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d03ec013"
   },
@@ -11001,7 +10260,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -11017,11 +10275,9 @@
    "created": "2026-09-11T03:24:47",
    "created_ts": 1789111487.464748,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d23f6796"
   },
@@ -11059,8 +10315,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d2da4af4"
@@ -11076,11 +10331,9 @@
    "created": "2026-09-02T02:16:03",
    "created_ts": 1788329763.4066513,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d39abc54"
   },
@@ -11096,11 +10349,9 @@
    "created": "2026-09-11T04:16:51",
    "created_ts": 1789114611.574443,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d3b98504"
   },
@@ -11114,11 +10365,9 @@
    "created": "2026-09-11T02:28:05",
    "created_ts": 1789108085.256626,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d3f03270"
   },
@@ -11132,11 +10381,9 @@
    "created": "2026-09-11T18:32:52",
    "created_ts": 1789165972.8821628,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d4962c43"
   },
@@ -11155,8 +10402,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d4c409e8"
@@ -11179,7 +10425,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -11200,8 +10445,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d5766b1f"
@@ -11222,8 +10466,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d58570d6"
@@ -11238,11 +10481,9 @@
    "created": "2026-09-11T03:03:24",
    "created_ts": 1789110204.5326355,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d6844674"
   },
@@ -11256,11 +10497,9 @@
    "created": "2026-09-11T18:31:09",
    "created_ts": 1789165869.0954459,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d72a81bf"
   },
@@ -11297,8 +10536,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d75a724b"
@@ -11329,11 +10567,9 @@
    "created": "2026-09-11T02:24:32",
    "created_ts": 1789107872.7028537,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d7a9ed5d"
   },
@@ -11347,11 +10583,9 @@
    "created": "2026-09-11T02:56:58",
    "created_ts": 1789109818.155588,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d8b70e3e"
   },
@@ -11366,11 +10600,9 @@
    "created": "2026-09-02T01:26:49",
    "created_ts": 1788326809.4556444,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-d926a5d1"
   },
@@ -11391,8 +10623,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d938576f"
@@ -11411,8 +10642,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-d94f96d3"
@@ -11427,11 +10657,9 @@
    "created": "2026-09-11T18:33:13",
    "created_ts": 1789165993.9032762,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-da028ea4"
   },
@@ -11451,8 +10679,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-da3d4c83"
@@ -11467,11 +10694,9 @@
    "created": "2026-09-11T18:33:18",
    "created_ts": 1789165998.3064318,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-dab80d8b"
   },
@@ -11494,8 +10719,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-db2dcb54"
@@ -11542,11 +10766,9 @@
    "created": "2026-09-11T02:40:10",
    "created_ts": 1789108810.5999658,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-dc734af7"
   },
@@ -11560,11 +10782,9 @@
    "created": "2026-09-11T18:33:01",
    "created_ts": 1789165981.2195547,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-dc75d25a"
   },
@@ -11578,11 +10798,9 @@
    "created": "2026-09-10T17:08:48",
    "created_ts": 1789074528.7494185,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-dc80c84f"
   },
@@ -11621,8 +10839,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-dcc95036"
@@ -11638,11 +10855,9 @@
    "created": "2026-09-02T02:21:23",
    "created_ts": 1788330083.1166341,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-dcd7d3c6"
   },
@@ -11656,11 +10871,9 @@
    "created": "2026-09-11T02:17:58",
    "created_ts": 1789107478.3702054,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ddad9d21"
   },
@@ -11701,7 +10914,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -11717,11 +10929,9 @@
    "created": "2026-09-11T03:04:13",
    "created_ts": 1789110253.470682,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-deb695b2"
   },
@@ -11743,8 +10953,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-df3c52f3"
@@ -11780,8 +10989,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e085b85c"
@@ -11820,8 +11028,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e13feb18"
@@ -11844,8 +11051,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e17a32f9"
@@ -11860,11 +11066,9 @@
    "created": "2026-09-11T18:34:16",
    "created_ts": 1789166056.9828808,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e2492f8e"
   },
@@ -11879,11 +11083,9 @@
    "created": "2026-09-02T02:08:07",
    "created_ts": 1788329287.8114169,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e249d2f9"
   },
@@ -11906,8 +11108,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e2c98e02"
@@ -11922,11 +11123,9 @@
    "created": "2026-09-11T02:11:54",
    "created_ts": 1789107114.0652077,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e2f52b8c"
   },
@@ -11941,11 +11140,9 @@
    "created": "2026-09-02T00:50:56",
    "created_ts": 1788324656.0471678,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e36f36d2"
   },
@@ -11959,11 +11156,9 @@
    "created": "2026-09-11T00:32:05",
    "created_ts": 1789101125.3094506,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e3df6237"
   },
@@ -11978,11 +11173,9 @@
    "created": "2026-09-02T02:19:02",
    "created_ts": 1788329942.1660526,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e4189af8"
   },
@@ -12002,8 +11195,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e4e6290a"
@@ -12019,11 +11211,9 @@
    "created": "2026-09-02T01:17:20",
    "created_ts": 1788326240.0725026,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e500df1a"
   },
@@ -12045,8 +11235,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e51b0e01"
@@ -12067,8 +11256,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e5284971"
@@ -12083,11 +11271,9 @@
    "created": "2026-09-11T04:14:48",
    "created_ts": 1789114488.1730485,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e5285333"
   },
@@ -12107,8 +11293,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e57b1a61"
@@ -12123,11 +11308,9 @@
    "created": "2026-09-11T18:34:02",
    "created_ts": 1789166042.233188,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e58d4e8c"
   },
@@ -12142,11 +11325,9 @@
    "created": "2026-09-02T02:22:33",
    "created_ts": 1788330153.8861382,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e618b3ec"
   },
@@ -12161,11 +11342,9 @@
    "created": "2026-09-02T02:03:50",
    "created_ts": 1788329030.2022672,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e685a6cc"
   },
@@ -12179,11 +11358,9 @@
    "created": "2026-09-11T18:33:11",
    "created_ts": 1789165991.8197508,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e6b9e3cc"
   },
@@ -12197,11 +11374,9 @@
    "created": "2026-09-11T18:32:46",
    "created_ts": 1789165966.7004955,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e7e5d1eb"
   },
@@ -12224,8 +11399,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e7f5e504"
@@ -12249,8 +11423,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e7f930dc"
@@ -12274,8 +11447,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e83e031e"
@@ -12291,11 +11463,9 @@
    "created": "2026-09-10T21:35:29",
    "created_ts": 1789090529.6663635,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e848191c"
   },
@@ -12317,8 +11487,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-e8c976b6"
@@ -12333,11 +11502,9 @@
    "created": "2026-09-11T18:33:06",
    "created_ts": 1789165986.2341013,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e8d4a03f"
   },
@@ -12352,11 +11519,9 @@
    "created": "2026-09-02T02:13:29",
    "created_ts": 1788329609.3311963,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-e8e21371"
   },
@@ -12371,11 +11536,9 @@
    "created": "2026-09-02T01:10:57",
    "created_ts": 1788325857.0727382,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ea241055"
   },
@@ -12395,8 +11558,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-eb427357"
@@ -12411,11 +11573,9 @@
    "created": "2026-09-11T18:33:23",
    "created_ts": 1789166003.728362,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-eb49f75b"
   },
@@ -12438,7 +11598,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -12454,11 +11613,9 @@
    "created": "2026-09-02T01:25:06",
    "created_ts": 1788326706.786971,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ec2a4f11"
   },
@@ -12479,8 +11636,7 @@
     "negatives.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ec5f4997"
@@ -12501,8 +11657,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ec811e10"
@@ -12517,11 +11672,9 @@
    "created": "2026-09-11T04:06:57",
    "created_ts": 1789114017.0136256,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ece273e4"
   },
@@ -12557,8 +11710,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ecf0e4c4"
@@ -12581,8 +11733,7 @@
     "identities.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-edce9ade"
@@ -12597,11 +11748,9 @@
    "created": "2026-09-11T03:49:57",
    "created_ts": 1789112997.5745327,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ee0ecd45"
   },
@@ -12621,8 +11770,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ee2ef1df"
@@ -12641,8 +11789,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-ee63e3f6"
@@ -12663,8 +11810,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-eff4059c"
@@ -12684,8 +11830,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f0b3b4f4"
@@ -12705,8 +11850,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f14700fa"
@@ -12721,11 +11865,9 @@
    "created": "2026-09-02T01:25:04",
    "created_ts": 1788326704.2172465,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f152b921"
   },
@@ -12739,11 +11881,9 @@
    "created": "2026-09-11T04:12:53",
    "created_ts": 1789114373.863103,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f17c2119"
   },
@@ -12766,8 +11906,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f1b36865"
@@ -12782,11 +11921,9 @@
    "created": "2026-09-11T18:34:09",
    "created_ts": 1789166049.640627,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f1b75712"
   },
@@ -12801,11 +11938,9 @@
    "created": "2026-09-02T01:54:36",
    "created_ts": 1788328476.6945667,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f1c791f6"
   },
@@ -12835,11 +11970,9 @@
    "created": "2026-09-11T02:31:42",
    "created_ts": 1789108302.312917,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f4505a84"
   },
@@ -12854,11 +11987,9 @@
    "created": "2026-09-02T01:50:23",
    "created_ts": 1788328223.583386,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f4678cb1"
   },
@@ -12872,11 +12003,9 @@
    "created": "2026-09-02T01:25:05",
    "created_ts": 1788326705.4053085,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f49528a4"
   },
@@ -12894,11 +12023,9 @@
    "created": "2026-09-11T02:41:13",
    "created_ts": 1789108873.155387,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f51a7698"
   },
@@ -12928,11 +12055,9 @@
    "created": "2026-09-11T03:02:30",
    "created_ts": 1789110150.8486633,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f652d1a9"
   },
@@ -12946,11 +12071,9 @@
    "created": "2026-09-11T18:33:37",
    "created_ts": 1789166017.3229537,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f6a4060a"
   },
@@ -12973,8 +12096,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f6fc3b09"
@@ -12989,11 +12111,9 @@
    "created": "2026-09-11T18:34:04",
    "created_ts": 1789166044.4224038,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f7087248"
   },
@@ -13016,8 +12136,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f7cfd19b"
@@ -13032,11 +12151,9 @@
    "created": "2026-09-11T18:33:21",
    "created_ts": 1789166001.4560707,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-f81bfd6c"
   },
@@ -13056,8 +12173,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f8676ce9"
@@ -13078,8 +12194,7 @@
     "deploy_manifest.json",
     "negatives.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f8b59ebd"
@@ -13103,7 +12218,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -13124,8 +12238,7 @@
    "registered_as": [
     "deploy_manifest.json",
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-f9d1af70"
@@ -13140,11 +12253,9 @@
    "created": "2026-09-11T00:32:28",
    "created_ts": 1789101148.353513,
    "cost_credits": 0,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fa360286"
   },
@@ -13158,11 +12269,9 @@
    "created": "2026-09-11T18:34:01",
    "created_ts": 1789166041.2741263,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fa468c55"
   },
@@ -13176,11 +12285,9 @@
    "created": "2026-09-11T02:55:21",
    "created_ts": 1789109721.9207664,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fa8f5bb4"
   },
@@ -13201,8 +12308,7 @@
     "negatives.json",
     "readings.json",
     "reviews.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-faa47a06"
@@ -13223,8 +12329,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fb88883a"
@@ -13247,8 +12352,7 @@
     "persons.json",
     "persons_joined.json",
     "readings.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fb8afd22"
@@ -13263,11 +12367,9 @@
    "created": "2026-09-11T02:36:51",
    "created_ts": 1789108611.8121154,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fb906c48"
   },
@@ -13282,11 +12384,9 @@
    "created": "2026-09-02T01:31:37",
    "created_ts": 1788327097.2180004,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fbc34124"
   },
@@ -13305,8 +12405,7 @@
    "certified_by": null,
    "registered_as": [
     "negatives.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fbd3186d"
@@ -13321,11 +12420,9 @@
    "created": "2026-09-11T03:00:29",
    "created_ts": 1789110029.0429747,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fbf547d8"
   },
@@ -13339,11 +12436,9 @@
    "created": "2026-09-11T04:15:38",
    "created_ts": 1789114538.5637126,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fbfb6bac"
   },
@@ -13357,11 +12452,9 @@
    "created": "2026-09-11T03:27:39",
    "created_ts": 1789111659.256617,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fc073450"
   },
@@ -13381,8 +12474,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fc31319e"
@@ -13398,11 +12490,9 @@
    "created": "2026-09-02T02:03:43",
    "created_ts": 1788329023.3744445,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fc372c24"
   },
@@ -13424,8 +12514,7 @@
     "events.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fc7e99ef"
@@ -13440,11 +12529,9 @@
    "created": "2026-09-02T01:25:03",
    "created_ts": 1788326703.0184865,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fd815074"
   },
@@ -13462,8 +12549,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-fd8e0a1d"
@@ -13487,7 +12573,6 @@
     "persons_joined.json",
     "readings.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -13509,8 +12594,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fdd0ed7b"
@@ -13526,11 +12610,9 @@
    "created": "2026-09-02T03:05:20",
    "created_ts": 1788332720.3752692,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-fe6cb62f"
   },
@@ -13551,8 +12633,7 @@
     "deploy_manifest.json",
     "events.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-fefc115c"
@@ -13573,8 +12654,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ff1503f9"
@@ -13593,8 +12673,7 @@
    "status": "registered",
    "certified_by": null,
    "registered_as": [
-    "negatives.json",
-    "work_ledger.json"
+    "negatives.json"
    ],
    "deployed_commit": null,
    "id": "WL-ff30d9cd"
@@ -13609,11 +12688,9 @@
    "created": "2026-09-11T18:32:37",
    "created_ts": 1789165957.4653847,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ff6c0a5f"
   },
@@ -13635,7 +12712,6 @@
     "persons.json",
     "persons_joined.json",
     "sources.json",
-    "work_ledger.json",
     "read_log.jsonl"
    ],
    "deployed_commit": null,
@@ -13657,8 +12733,7 @@
     "deploy_manifest.json",
     "persons.json",
     "persons_joined.json",
-    "sources.json",
-    "work_ledger.json"
+    "sources.json"
    ],
    "deployed_commit": null,
    "id": "WL-ff90fa71"
@@ -13673,11 +12748,9 @@
    "created": "2026-09-11T18:31:11",
    "created_ts": 1789165871.4890282,
    "cost_credits": null,
-   "status": "registered",
+   "status": "prepped",
    "certified_by": null,
-   "registered_as": [
-    "work_ledger.json"
-   ],
+   "registered_as": null,
    "deployed_commit": null,
    "id": "WL-ffb8fd0b"
   }

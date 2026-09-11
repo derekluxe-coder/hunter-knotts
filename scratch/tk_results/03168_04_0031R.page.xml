@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_10:02</Creator>
+        <Created>2026-09-11T10:02:02.233+02:00</Created>
+        <LastChange>2026-09-11T10:02:19.257+02:00</LastChange>
+        <TranskribusMetadata docId="18791681" pageId="127224273" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=UKBZQFADZOVPADHHFRWVAJJX" imageId="108455593"/>
+    </Metadata>
+    <Page imageFilename="03168_04_0031R.jpg" imageWidth="1717" imageHeight="2931">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="277,433 277,1013 881,1013 881,433"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="685,518 756,510 810,521 853,500 876,499 884,412 851,409 827,385 804,399 755,389 715,407 695,399"/>
+                <Baseline points="693,485 719,483 746,483 773,483 800,482 827,477 854,471 881,469"/>
+                <TextEquiv>
+                    <Unicode>1</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="286,722 389,734 450,721 560,726 582,747 627,723 661,725 661,691 577,690 511,649 437,626 286,699"/>
+                <Baseline points="291,713 317,718 344,719 370,719 397,719 423,718 450,717 477,717 503,719 530,719 556,717 583,717 609,716 636,715 663,713"/>
+                <TextEquiv>
+                    <Unicode>Valtin Heusinger</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="272,786 361,816 415,794 559,797 600,826 667,794 719,794 719,743 702,736 663,752 631,730 595,754 514,747 488,724 425,731 392,754 296,729 272,742"/>
+                <Baseline points="277,779 303,782 329,786 355,788 381,789 407,789 433,789 459,789 485,789 512,791 538,791 564,790 590,789 616,789 642,789 668,789 694,787 721,789"/>
+                <TextEquiv>
+                    <Unicode>Ana Maria Stephan</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="288,923 424,938 443,922 636,922 701,946 732,921 769,922 751,881 698,895 604,841 543,872 512,850 493,860 436,841 402,874 379,854 339,890 288,890"/>
+                <Baseline points="293,917 318,915 343,916 368,917 393,916 418,915 443,915 469,917 494,917 519,917 544,918 569,919 594,919 620,919 645,917 670,916 695,915 720,914 745,913 771,913"/>
+                <TextEquiv>
+                    <Unicode>Ach. Valtin Heasinger</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="314,992 437,1010 657,998 690,1018 718,999 779,1000 779,948 759,961 733,948 703,970 671,946 645,971 603,932 523,972 459,952 411,965 383,937 314,980"/>
+                <Baseline points="319,991 344,991 370,992 396,993 421,993 447,993 473,993 498,993 524,993 550,994 575,995 601,993 627,993 652,992 678,991 704,991 729,990 755,989 781,989"/>
+                <TextEquiv>
+                    <Unicode>Barbara Burkardt</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="925,198 925,805 1467,805 1467,198"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1354,260 1412,256 1442,272 1444,182 1433,184 1416,176 1389,182 1371,175 1355,177"/>
+                <Baseline points="1359,233 1387,233 1416,231 1445,233"/>
+                <TextEquiv>
+                    <Unicode>189</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="953,762 1022,728 1058,757 1082,736 1099,749 1171,722 1260,746 1388,724 1418,741 1429,683 1328,650 1288,667 1236,639 1209,663 1159,631 1089,663 1037,663 1015,642 999,658 952,655"/>
+                <Baseline points="957,715 983,717 1009,717 1036,718 1062,720 1088,721 1115,720 1141,719 1167,719 1194,719 1220,721 1246,721 1273,721 1299,721 1325,721 1352,721 1378,721 1404,719 1431,721"/>
+                <TextEquiv>
+                    <Unicode>Georg Ad. Burkards</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="921,807 955,784 1172,814 1213,794 1248,825 1288,814 1332,842 1466,830 1465,771 1369,740 1157,767 1086,738 1060,758 1013,738 966,768 920,737"/>
+                <Baseline points="925,779 952,783 979,785 1006,785 1033,786 1060,787 1087,788 1114,789 1141,789 1168,789 1196,789 1223,789 1250,789 1277,789 1304,789 1331,789 1358,789 1385,789 1412,789 1439,789 1467,789"/>
+                <TextEquiv>
+                    <Unicode>Katharina Grohganz</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

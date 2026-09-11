@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.50.2:model_id=579509:date=02_09_2026_08:20</Creator>
+        <Created>2026-09-02T08:20:09.553+02:00</Created>
+        <LastChange>2026-09-02T08:20:23.734+02:00</LastChange>
+        <TranskribusMetadata docId="18597558" pageId="126654913" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=OXDIVPJWBIDZDAFEWQCPQXMB" imageId="107930775"/>
+    </Metadata>
+    <Page imageFilename="03168_02_0025.jpg" imageWidth="3453" imageHeight="2972">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="1903,558 1903,666 2327,666 2327,558"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1892,614 1930,586 1954,604 2322,596 2322,514 2276,496 2224,540 2090,540 2068,518 2040,544 1982,524 1892,542"/>
+                <Baseline points="1903,584 1929,584 1956,584 1982,584 2009,585 2035,587 2062,589 2088,590 2115,588 2141,587 2168,587 2194,587 2221,587 2247,587 2274,587 2300,587 2327,587"/>
+                <TextEquiv>
+                    <Unicode>Joh. Gg. Bäunlein</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="1896,684 1960,650 2062,650 2096,684 2144,670 2164,682 2220,652 2264,668 2286,652 2320,660 2320,602 2248,610 2210,592 2186,610 2172,596 2090,594 2060,616 2036,594 1974,606 1930,584 1896,590"/>
+                <Baseline points="1906,647 1932,645 1958,644 1984,642 2010,642 2036,644 2062,644 2088,644 2115,646 2141,647 2167,647 2193,647 2219,647 2245,647 2271,647 2297,649 2324,653"/>
+                <TextEquiv>
+                    <Unicode>2. Cath. Franz Schmitt</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="2375,284 2375,440 2527,440 2527,284"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="2364,400 2392,396 2410,412 2450,410 2458,418 2488,412 2496,420 2522,422 2520,324 2510,324 2476,298 2438,300 2414,288 2378,324 2362,318"/>
+                <Baseline points="2375,384 2400,384 2425,384 2451,384 2476,385 2501,386 2527,390"/>
+                <TextEquiv>
+                    <Unicode>Nr. 11</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="3082,186 3082,345 3177,345 3177,186"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="3076,336 3086,336 3106,350 3112,350 3122,336 3138,338 3144,328 3152,336 3176,340 3164,210 3142,220 3122,204 3104,198 3076,224 3066,226"/>
+                <Baseline points="3082,286 3113,290 3145,293 3177,295"/>
+                <TextEquiv>
+                    <Unicode>82</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

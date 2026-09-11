@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_08:33</Creator>
+        <Created>2026-09-11T08:33:00.729+02:00</Created>
+        <LastChange>2026-09-11T08:33:18.634+02:00</LastChange>
+        <TranskribusMetadata docId="18790337" pageId="127219846" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=TGHNKBOUFLUBZRHHJSQZBJBM" imageId="108451125"/>
+    </Metadata>
+    <Page imageFilename="03168_03_0007R.jpg" imageWidth="1752" imageHeight="2962">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="300,510 300,920 864,920 864,510"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="664,567 683,566 696,578 714,569 728,578 736,570 772,571 795,552 826,570 863,571 862,465 845,465 817,447 772,464 735,464 714,481 686,473 663,483"/>
+                <Baseline points="668,536 696,536 724,536 752,538 780,538 808,538 836,537 864,536"/>
+                <TextEquiv>
+                    <Unicode>Nro 16</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="295,728 309,730 361,685 424,690 458,714 498,690 527,715 588,684 636,685 636,647 558,603 514,604 468,648 372,617 345,619 295,654"/>
+                <Baseline points="300,672 326,677 352,678 378,679 404,680 430,680 456,680 482,680 508,682 534,680 560,680 586,679 612,676 638,674"/>
+                <TextEquiv>
+                    <Unicode>Johanna Bogner</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="311,752 455,770 487,746 561,755 610,734 610,690 528,715 498,690 459,715 413,687 361,685 311,725"/>
+                <Baseline points="316,732 342,734 369,736 396,736 423,735 450,735 477,736 504,736 531,735 558,734 585,734 612,730"/>
+                <TextEquiv>
+                    <Unicode>Anna Familie</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="323,852 485,850 534,866 583,851 638,890 673,858 730,859 730,816 679,828 633,789 608,811 586,796 556,802 519,771 451,777 408,802 369,796 346,774 322,782"/>
+                <Baseline points="328,846 353,846 378,847 403,849 429,850 454,850 479,850 504,852 530,851 555,851 580,852 605,852 631,850 656,852 681,852 706,851 732,848"/>
+                <TextEquiv>
+                    <Unicode>Johann Valtin Bögner</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="312,904 348,905 393,946 409,946 447,914 479,942 501,946 535,930 532,863 517,859 506,868 494,857 483,865 446,858 420,869 397,857 309,854"/>
+                <Baseline points="316,894 343,899 371,902 398,902 426,903 453,904 481,905 508,906 536,908"/>
+                <TextEquiv>
+                    <Unicode>Era Geiling</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="874,660 874,760 1280,760 1280,660"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="869,697 949,697 978,723 1027,702 1049,723 1087,711 1113,723 1153,700 1204,728 1232,723 1256,710 1255,604 1202,605 1160,632 1125,618 1063,647 1044,628 946,633 930,618 868,639"/>
+                <Baseline points="874,684 899,684 925,685 950,686 976,685 1002,685 1027,688 1053,688 1078,688 1104,687 1130,687 1155,689 1181,690 1206,690 1232,688 1258,688"/>
+                <TextEquiv>
+                    <Unicode>Joh. Georg Gerling</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="874,745 975,770 1005,761 1026,778 1063,757 1116,795 1161,761 1219,778 1279,769 1277,701 1204,728 1155,700 1053,727 1028,706 977,723 948,698 872,698"/>
+                <Baseline points="878,734 903,736 928,739 953,741 978,743 1003,744 1028,744 1053,746 1079,746 1104,747 1129,748 1154,748 1179,748 1204,748 1229,748 1254,748 1280,746"/>
+                <TextEquiv>
+                    <Unicode>Katharina Gerneth</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1352,162 1352,314 1474,314 1474,162"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1347,283 1359,278 1383,295 1407,294 1433,309 1458,312 1471,305 1473,210 1436,201 1416,203 1402,216 1392,210 1384,218 1348,218"/>
+                <Baseline points="1352,264 1382,264 1413,264 1443,262 1474,262"/>
+                <TextEquiv>
+                    <Unicode>100</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
