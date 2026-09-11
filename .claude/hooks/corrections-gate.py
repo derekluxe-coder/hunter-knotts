@@ -130,8 +130,11 @@ def main():
         "Corrections were given during this session ({} human messages; the "
         "latest after the standing file was last written). DEREK'S CATCHES ARE "
         "LOAD-BEARING: write every correction and clarification from this "
-        "session into NEXT_SESSION.md as a permanent rule, then stop. His "
-        "catches must never need catching twice.".format(count)
+        "session into NEXT_SESSION.md - recorded AND weighed against the "
+        "standing order and the gates. If a correction conflicts with the "
+        "gates or the record's rules, record the conflict and the reasoning; "
+        "the gates win. His input is evidence, not law, and his catches must "
+        "never need catching twice.".format(count)
     )
     print(json.dumps({"decision": "block", "reason": reason}))
     return 2
