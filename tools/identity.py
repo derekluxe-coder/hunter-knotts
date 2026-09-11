@@ -26,6 +26,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(ROOT, "record")
 sys.path.insert(0, os.path.join(ROOT, "rules", "checks"))
 import check_identity  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atomic_json import write_atomic  # noqa: E402  (record writes are atomic)
 
 
 def main():
@@ -72,7 +74,7 @@ def main():
             print("  " + x)
         return 1
     ids.append(block)
-    json.dump(ids, open(ids_p, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    write_atomic(ids_p, ids, indent=1)
     print(block["identity_id"], "written for ahn", a.person, "x", ", ".join(a.source),
           "(THIN - check O will require a second-opinion review)" if thin else "(not thin)")
     return 0

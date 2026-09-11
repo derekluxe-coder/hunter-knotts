@@ -16,6 +16,9 @@ Rules:
 """
 import argparse, datetime as dt, json, os, re, shutil, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atomic_json import write_atomic  # noqa: E402  (record writes are atomic)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(ROOT, "record")
 
@@ -60,7 +63,7 @@ def main():
     if a.reviewer not in allowed:
         entry["note"] = f"reviewer {a.reviewer} is not in policy {sorted(allowed)}: recorded, covers nothing"
     reviews.append(entry)
-    json.dump(reviews, open(reviews_p, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    write_atomic(reviews_p, reviews, indent=1)
     if not decoy_caught:
         print(f"{rid} VOID: the decoy {decoy} was not flagged DISAGREES (verdict {verdicts.get(decoy)!r}). "
               f"The review covers NOTHING. Re-run with a fresh reviewer; the void stays in the record.")

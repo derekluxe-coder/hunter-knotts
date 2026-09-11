@@ -43,6 +43,9 @@ import subprocess
 import sys
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atomic_json import write_atomic  # noqa: E402  (ledger writes are atomic)
+
 WORKSPACE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENG = os.path.join(WORKSPACE, "scratch", "vision_test", "engine")
 UA = {"User-Agent": "Mozilla/5.0 (hunter-knotts reading-engine)"}
@@ -125,7 +128,7 @@ def _locked(path, timeout=120.0):
 
 def _save(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    json.dump(obj, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    write_atomic(path, obj, indent=1)
 
 
 # 7 Sep 2026 - CROPS ARE PADDED HERE, NOT BY WHOEVER REMEMBERS TO.

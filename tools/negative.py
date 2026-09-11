@@ -21,6 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(ROOT, "record")
 sys.path.insert(0, os.path.join(ROOT, "rules", "checks"))
 import check_negatives as CN  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atomic_json import write_atomic  # noqa: E402  (record writes are atomic)
 
 TEMPLATE = {
     "negative_id": "N0xx",
@@ -103,8 +105,7 @@ def main():
                 n["result"] = new; changed += 1
                 print("   stamped")
     if changed:
-        json.dump(negs, open(os.path.join(REC, "negatives.json"), "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False)
-        open(os.path.join(REC, "negatives.json"), "a", encoding="utf-8", newline="\n").write("\n")
+        write_atomic(os.path.join(REC, "negatives.json"), negs, indent=1)
         print(f"record/negatives.json written ({changed} result header(s))")
     return 0
 

@@ -24,6 +24,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atomic_json import write_atomic  # noqa: E402  (record writes are atomic)
+
 WORKSPACE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(WORKSPACE, "record")
 LEDGER = os.path.join(REC, "verification_ledger.json")
@@ -132,7 +135,7 @@ def main():
                 "(plan v2 workstream C) upgrades them via audit_overrides with engine "
                 "run references. Grandfathered ids existed before the 3 Sep 2026 gate.",
     }
-    json.dump(ledger, open(LEDGER, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    write_atomic(LEDGER, ledger, indent=1)
     s = ledger["summary"]
     print(f"ledger written: {s['events_total']} events | single-witness {s['single_witness']} | "
           f"multi-source {s['two_docs_plus']} | readings {s['readings_recorded']} | "
