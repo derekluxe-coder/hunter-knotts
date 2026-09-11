@@ -508,6 +508,81 @@ x Anna Doroth Baumarm V. UNTERHOHENRIED (outside-parish lead noted).
   04 (0002/0004/0006/0008/0010/0012L), and the W-block tables (Werb/
   Wohlfart households ~pp.190+, later 04/05 frames).
 
+### 6p. NIGHT LEDGER — FINAL, 11 Sep 2026 ~04:10 ET (supersedes the interim version above)
+
+90 FRESH TITAN TRANSCRIPTS on disk (tk_results/*_titan.*), 121 CROPS cut and
+manifest-logged tonight (11 Sep; manifest total 137 incl. earlier rounds).
+~75 paid reads (~150 credits est., incl. 2 wasted on blank 0012R before the
+ink-profile protocol) + 1 free stray pull + several free server pulls.
+Lane discipline held: nothing under record/, no commits, no night_owner touch.
+
+WHAT THE RECORD SESSION NOW HAS (all lead-grade until blind readers confirm):
+- The C035 couple at table grade (Kaspar Brunner x Anna Baurlein, p.103).
+- The Lorenz Brunner household complete with BOTH couples' parents +
+  Fol.156 pointer; Anna/Kunigunde question precisely framed.
+- One generation up (Brnkon Cas, children 1741-79) + the Nr.20-23 cluster
+  incl. "frater Laurits Brüner fol.10" and "haspar grünner x Anna Baunlein".
+- The second Kaspar (Brückner x Hümpfner) + the Hemmerich family (3 cells).
+- Heinlein census: 10 cells incl. Haunlein household head + Haeuringer;
+  Heinisch emerging as the real local surname.
+- Complete index A-Z at machine grade (E/F/H fresh; N/R/S/U/W/Z fresh;
+  03161_03 death index complete incl. K-Z tail).
+- Ref-number model: household Nrs (not pages) + in-table folio cross-refs.
+
+STILL OWED (next session, in priority order; ~170 credits left):
+1. fol.10 target (the frater Laurits pointer) - not in vol-02 early tables;
+   identify what folio numbering the tables use (maybe = printed pp. of the
+   ORIGINAL bound volume, i.e. our p-numbers shifted by front matter).
+2. W-households at table grade: Wohlfart Georg x [Brunner/Sack daughter],
+   the Werb families (vol 07 p.374 has Heinrich Herrmann x A. Maria Werb;
+   the W households sit late in the vol-08-12 run - use Nr. arithmetic:
+   if Nr.79 = vol07 start, W ~ Nr.150-170 => vols 09-11).
+3. 03168_01_0009L: machine-unreadable twice (terminal empty) - HUMAN EYES.
+   0013L: fresh read failed same way; Sep-2 full-frame read covers it.
+4. Vol 03_0028-0035R + 04_0013-0029R + all unread LEFT pages (breadth).
+5. 03168_01 index gaps 0001/0002/0003/0015/0016/0018-0022; vol 02_0031.
+6. Volumes 09-12 entirely (Nr. 130+, pp. 490+) - breadth for new threads.
+
+OUTSIDE-PARISH LEADS (noted, not chased): Sachsenheim, Abersfeld x2,
+Auhausen, Unterhohenried x2, Bergrheinfeld, Beckertshausen, Kleinmünster,
+Marktsteinach, Ebertshausen, Tilstern.
+
+### 6q. THE Nr.20-23 BRÜNNER CLUSTER + THE REF-NUMBER MODEL (11 Sep ~04:00)
+
+03_0020R-0027R read (8 pages). The block after Nro.20 (the Bruenner block
+of 6m) is DENSE with the thread families (all cropped, crop_20260911_*):
+- 0020R p.120 Nr.21 region: PETRUS BRUENNER x Cunigunde GLUECKERS; Joh. Peter
+  Brunner x Marg. Raeblin (+ Anna Maria Kaiser); Joh. Georg GLUECKERT x
+  Maria Marg. Guetlein; Andreas Weiper x Barbara Mueller. (The 0004-index
+  rows for Brunner Joh. Peter + the Glueckert cluster, now at table grade.)
+- 0021R p.122: Nr.21's children - Kaspar b.1752, Petrus 1756, ismund 1765,
+  Balthasar 1789, Matthaeus 1796, Kaspar Baunach 1802 - AND the row "Joh.
+  Pitz... FRATER LAURITS BRUENER, FOL. 10": the table NAMES Laurentius as a
+  brother and cites fol.10. Not in the already-read vol-02 early tables
+  (grep clean) - fol.10's location is an OPEN QUESTION, crop cut.
+- 0022R p.123: HASPAR GRUENNER x ANNA BAUNLEIN (Brunner/Gruenner ambiguity =
+  directly feeds two-Kaspars); Joh. Jacob Brunner x Margaretha Schmidt;
+  Sigismund Baeuslein x Abatha Scheuring.
+- 0023R p.125: child "Anna Dorothea m. VALENTIN WERB 1777 Febr" (the
+  Brackner-Dorothea x Werb anchor; spelled Brueckner-ish here - spelling
+  tension for blind readers); Michael Werb 1831; Marg. Mueller in Tilstern
+  (outside parish).
+- 0024R p.126 Nro.23: the Bulheller cluster (Jacob x Eva Hochrein, Bernhard
+  x Maria Barb. Striffski, parents incl. Adam Hochrein x Katharina Kloeffel,
+  Georg Raeth x Eva Niklaus, Franz Engert x Margaretha Zink).
+- 0026R p.129: Kaspar Bulheller x Katharina Kloeffel + Kaspar Batheller x
+  Eva Marg. Stephan (the 0005-index Bulheller Kaspar rows).
+
+REF-NUMBER MODEL (now measured, supersedes the page-ref model of 6h):
+the index cells' trailing numbers are HOUSEHOLD Nrs (continuous across
+volumes: Nr.3-9 vol02, Nr.13-27 vol03, Nr.28-44 vol04 starting p.144,
+Nr.79=p.374 vol07, ...) MIXED with folio cross-refs written IN the tables
+("Fol. 156", "fol. 10"). Kaspar's cell "22.17.156.152.4.22." => Nr.22 is in
+THIS cluster region (Nr.21 @p.120, Nr.23 @p.126); Nr.17 = the Braun block;
+Nr.4 = Barth @02_0009R; 152/156 = high Nrs in later volumes (or folios).
+The vol-start map: 05=p.197, 06=p.320, 07=p.374 (H-households, Nr.79, incl.
+Heinrich Herrmann x A. Maria WERB), 08=p.428.
+
 ## SCOUT DOCTRINE (permanent - written 11 Sep 2026 after Derek's catch)
 
 1. ENTRY POINTS, NOT A CAGE. The named surnames are where to start, not where to
