@@ -2869,5 +2869,83 @@
    "second_instance": "The ORDINAL SUFFIX is what does not resolve, not the figure. Both readers gave the day figure as 27 without reservation and both reported the superscript letters after it as not verifiable stroke by stroke, reading 'th' by inference from the figure. The same clerk's ordinal appears on the licence line of this entry ('25th') and on all three neighbouring entries, so the form is corroborated even where these particular strokes are not. Nothing in the record turns on the suffix.",
    "independent_route": "The volume is Rush County marriages 1869-1876 and the entry sits between two others dated September 1871, so the year is fixed by the book irrespective of the figures. The 1900 census (image 351) independently gives the couple as married 28 years at 15 June 1900, which computes to a marriage in 1871-72."
   }
+ },
+ {
+  "reading_id": "RT28-380-sisters",
+  "image": "media/380_1857_Jessamine_County_Kentucky_Will_Book_p468-469.jpg",
+  "image_sha256": "9203a92591041dd2",
+  "box_fractional": [
+   0.5747681607418856,
+   0.40911513859275056,
+   0.9698608964451314,
+   0.457089552238806
+  ],
+  "scale": 3,
+  "text_read": "interest in the land on which I now reside, with my two sis- / ters Nancy Giboney and Hannah Hunter which is undived, the",
+  "note": "THE LINE THE ROUTE WAS WRITTEN FOR. Two consecutive lines of the will's body, read BLIND at 3x by cowork-opus AND cowork-fable, three same-hand single-word controls each, all six controls passed. BOTH READERS AGREE word for word, including the hyphenated break sis- / ters, and both identified SISTERS as the relationship word without being told a relationship was at issue. cowork-opus recorded that the clerk uses a doubled continuation hyphen - one at the end of the first line and one repeated before 'ters' on the second. THE ONE WORD NEITHER WOULD COMPLETE is 'undived': both counted the minims and both said the strokes will not carry the extra -id- that the legal word 'undivided' needs. cowork-opus: 'I am not going to supply letters that are not on the paper.' cowork-fable: 'the visible strokes minimally support only undived'. It is recorded as the paper has it. CONTAMINATION, DECLARED BY BOTH READERS UNPROMPTED: the working directory is named 'hunter-knotts', so the surname HUNTER was in their context before they saw an image. Each re-argued it from strokes - cowork-opus on the ground that the capital is stroke-for-stroke the H the clerk had written in 'Hannah' two letters earlier, and that the bar over the word is the backward-drawn t-crossbar and not an unexplained mark. Treat HUNTER here as primed and corroborated, not as a clean blind read; GIBONEY, HANNAH, NANCY and SISTERS are clean - none of them appears anywhere in the five-commit injection window or in the path.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "p469-tA"
+  ]
+ },
+ {
+  "reading_id": "RT28-380-surname-6x",
+  "image": "media/380_1857_Jessamine_County_Kentucky_Will_Book_p468-469.jpg",
+  "image_sha256": "9203a92591041dd2",
+  "box_fractional": [
+   0.6551391035548686,
+   0.4195095948827292,
+   0.6928129829984544,
+   0.4541577825159915
+  ],
+  "scale": 6,
+  "text_read": "Gib[o]ney [DISPUTED: cowork-fable Giboney; cowork-opus UNRESOLVABLE]",
+  "note": "THE SURNAME ALONE, cut as a single word and magnified to 6x specifically to settle the letters image 364 could not give. IT DID NOT SETTLE THEM, and that is the finding. Both readers passed all three controls. cowork-fable read G-i-b-o-n-e-y and argued each letter: the i by a displaced dot of the kind this hand puts on 'Melvin', the b by a bowl that closes and exits at MID height where an l would rejoin the baseline, and it named its own live alternative (a single broad m in place of o+n). cowork-opus REFUSED THE WORD: it gave the skeleton [G][b/l/h][?][?]ey, said the two middle letters carry the whole identification and do not resolve at this resolution, and listed Gibney, Gilbey, Godbey, Gosney, Gurney and Gulley as names that all fit the skeleton and all fail on a letter it cannot see - 'exactly the conditions under which a reader's memory supplies a plausible surname'. That is the correct behaviour and it is why this reading is carried as DISPUTED rather than as a second vote for Giboney. THIRD POSITION ON THE VOWEL, from RV016: the blind verifier, working from the WHOLE PAGE at native resolution rather than from a 6x single-word crop, reports the 'o' as fully legible in all four instances of the name in this entry and objected to the bracket. The bracket STAYS - a strong blind reader dissented on the crop and the record does not erase a dissent by adding a voice - but the verifier's finding is recorded here beside it and it moves the weight further toward Giboney.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "p469-tB"
+  ],
+  "exhausted": {
+   "same_hand_search": "The document contains SIX instances of this surname in the same hand - Daniel Gib[o]ney twice in the body, Nancy Giboney in the sisters line, the word standing alone at the head of the attestation line, and Marion W. and Nancy E. Giboney in the remainder clause. Three of them were cut as separate crops and put to both strong readers (targets p469-tA, p469-tB, p469-tF): six readings in all, of which FIVE give -oney (cowork-opus and cowork-fable on tA, cowork-fable on tB, cowork-fable on tF) and ONE gives -ney (cowork-opus on tF, which counted two minims where the others counted three and flagged that letter as the least secure in its answer), and one (cowork-opus on tB) resolves nothing.",
+   "independent_route": "The surname does not have to be settled on this page's ink at all. Wm GIBNEY appears twice in the Nathan Hunter estate settlements already in the record - charged with a note in the 1853 debits (image 372) and taking $7.50 and $3.00 as a distributee in 1855 (image 374) - in a different clerk's hand, in the same county, in the same years. A Jessamine County marriage or deed naming Daniel and Nancy Gib[o]ney, or the 1850 or 1860 census of Jessamine County, gives the name in a third hand and settles the spelling independently of this crop. Route RT0030 names the county's court orders for the same period. NOT WORKED THIS SESSION, and owed.",
+   "not_claimed": "The spelling GIBONEY is used in this record's prose because five of six readings give it, but it is NOT registered as a settled reading and the bracketed form Gib[o]ney is used in every quote. Nothing in the record is made to depend on the vowel.",
+   "second_instance": "YES - SIX instances of this surname stand in this document in the same hand: Daniel Gib[o]ney twice in the body, Nancy Giboney in the sisters line, the word standing alone at the head of the attestation line, and Marion W. and Nancy E. Giboney in the remainder clause. THREE of them were cut as separate crops and put to both strong readers (targets p469-tA, p469-tB, p469-tF), giving six independent readings: FIVE give -oney and ONE gives -ney, and one resolves nothing. The word therefore does not rest on the single 6x crop that failed to resolve. RV016 (blind verifier, full page, native resolution) independently read the name in all four of its instances in this entry and gives Giboney in every one."
+  }
+ },
+ {
+  "reading_id": "RT28-380-acreage",
+  "image": "media/380_1857_Jessamine_County_Kentucky_Will_Book_p468-469.jpg",
+  "image_sha256": "9203a92591041dd2",
+  "box_fractional": [
+   0.5747681607418856,
+   0.43710021321961623,
+   0.9698608964451314,
+   0.47174840085287845
+  ],
+  "scale": 3,
+  "text_read": "amount is about forty seven acres. my interest is one third of",
+  "note": "THE QUANTITY AND THE SHARE - the line that dates the land. Read BLIND at 3x by cowork-opus AND cowork-fable, three same-hand single-word controls each, all passed; BOTH READERS AGREE WORD FOR WORD AND BOTH REPORT HIGH CONFIDENCE, the only target of the four on which they do. Both were asked separately to state every quantity in the words the paper uses and both returned exactly two - 'forty seven' and 'one third' - and both noted that neither is written as a figure and that 'about' qualifies the acreage on the paper. cowork-opus excluded 'fourty' on the absence of a u-trough between the f and the r. WHAT THIS FIXES: in April 1857 the tract was still held undivided in thirds, so any sale and division of it is later than this will. Both readers also volunteered that the lines above and below the target were clipped by the crop and declined to read them, which is the behaviour asked for.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "p469-tD"
+  ]
+ },
+ {
+  "reading_id": "RT28-380-attestation",
+  "image": "media/380_1857_Jessamine_County_Kentucky_Will_Book_p468-469.jpg",
+  "image_sha256": "9203a92591041dd2",
+  "box_fractional": [
+   0.5747681607418856,
+   0.5210554371002132,
+   0.9698608964451314,
+   0.5690298507462687
+  ],
+  "scale": 3,
+  "text_read": "Gib[o]ney. Given under my hand and seal, this 4th day of / April 1857",
+  "note": "THE TESTIMONIUM AND DATE. (RV016 corrected my label: this sentence is the TESTIMONIUM, written in the testatrix's own voice - 'Given under my hand and seal' - and the ATTESTATION is the separate Witness / John Portwood / Dudley Portwood block beneath it. The crop and the reading are unchanged; the name for it was wrong.) Read BLIND at 3x by cowork-opus AND cowork-fable, three same-hand single-word controls each, all passed. BOTH AGREE on every word and every figure of the attestation: 'Given under my hand and seal, this 4th day of April 1857'. Both spelled the year figure by figure (1, crossed double-loop 8, flat-topped 5, angled 7) and both resolved the day as a 4 with a superscript underlined 'th'. Both also reported, unprompted, the drawn {Seal} cartouche at the right margin and the partially cropped line below carrying the word 'her' and a cross-stroke consistent with an attestation mark - which is the testatrix's signature by MARK, and neither would transcribe the name attached to it because the crop cut it. THE DISSENT, RECORDED NOT DROPPED: on the surname that opens the line, cowork-fable read Giboney and cowork-opus read Gibney, counting two minims where the other counted three, and named that letter as the single least secure in its whole answer. The bracketed form is used. THE DATE IS NOT AFFECTED by the dissent and neither reader's date reading depended on the name.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "p469-tF"
+  ]
  }
 ]

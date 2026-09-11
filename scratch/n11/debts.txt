@@ -1,0 +1,29 @@
+
+20. review_pack.py SHIPS AN EMPTY `readings` ARRAY even when `reading_id` is set on every event
+    (found 10 Sep by RV014/RV015, recorded in section 21 and still open).
+
+21. THE BLIND REVIEW PACKAGE LEAKS THROUGH ITS MEDIA FILENAMES (RV014, 10 Sep; still open).
+    Partly mitigated 11 Sep: media/380 was named for its county and page rather than for its
+    people, and the RV016 package was staged under neutral names (item_a.jpg, item_full.jpg).
+
+22. READING_ENGINE'S OWN --script LINE CAN PRE-ANNOUNCE A CONTROL WORD (11 Sep, section 22).
+    The prompt opens "You are reading magnified crops of <script>". My script read "...recorded
+    by a court clerk" and my three controls were Clerk, Melvin and Court; cowork-opus found it,
+    named it and said so before answering: "that sentence handed me the words COURT and CLERK
+    before I opened a single image." Rule 26a already refuses a QUESTION containing a control
+    word - it does not check the SCRIPT. THE FIX IS FOUR LINES: run the same substring check
+    over --script that 26a runs over --question. Until then, choose controls that do not appear
+    in the document-type description, and read the assembled prompt.txt before dispatching.
+
+23. THE RUN FOLDER NAME IS INJECTED CONTEXT, AND A DESCRIPTIVE TARGET ID LEAKS THROUGH IT
+    (11 Sep, section 22). Section 21 learned this for ANSWERS ("m1871-return-date" handed both
+    readers the year). It is wider than that: target id `e0060-mother-surname` contains the word
+    MOTHER, and cowork-opus read the Latin control "nata" as PATER and its partner as MATER, then
+    disclosed the cause itself - "the working folder ... contains the English word 'mother'.
+    Latin 'mater' means mother ... the folder name plausibly tipped a coin that the pixels left
+    standing." A SEMANTIC neighbour of the answer is enough; the id does not have to contain the
+    answer. Use opaque target ids (the page number, a serial) for anything that goes to a reader.
+
+24. rule 26a's substring check is naive: it refused a question because the word "question"
+    contains the control word "est" (11 Sep). Harmless - it fires false-positive, not
+    false-negative - but it costs a round trip. Match on word boundaries.

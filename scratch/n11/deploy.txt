@@ -1,0 +1,231 @@
+
+[0] TOOL CHANGES SINCE LAST RUN
+  none
+
+[1] BUILD DATABASE
+  ok    162 people, 328 events, 255 imaged documents
+
+[2] RENDER BOTH FRONT PAGES FROM THEIR OWN SHELLS
+  ok    main and share front pages GENERATED from the database (nothing patched)
+
+[3] SYNC EVERY ARTEFACT TO BOTH DEPLOY TREES
+  ok    record, scripts, database.html, documents and thumbnails synced to both trees
+
+[3b] INTEGRITY — judgement checks
+        ok    no-guess: coverage ledger enumerates all 1245 mapped frames (84 machine reads logged)
+        ok    no-guess: every skip proven, logs intact
+RULES GATE — 70 rules loaded from C:\Users\derek\hunter-knotts\record\rules.json
+  fixture proofs (each check must fire on its planted violation and pass clean):
+    ok    check_route.py: fires on J-002; clean passes
+    ok    check_claims.py: fires on C-002; clean passes
+    ok    check_reading_form.py: fires on RD-007, RD-102; clean passes
+    ok    check_identity.py: fires on E0303, E0304; clean passes
+    ok    check_review.py: fires on RV903, E0302, E0304; clean passes
+    ok    check_route_log.py: fires on media/403_test_no_route.jpg, media/404_test_late_route.jpg; clean passes
+    ok    check_reader_policy.py: fires on E0302-father, E0304-burial, E0305-occ, BANNED reader claude-sonnet, run AFTER the ban; clean passes
+    ok    check_cutoff_lock.py: fires on ID901, RV903, RT9001; clean passes
+    ok    check_negatives.py: fires on N901, N902, claude-sonnet, 50%, reopen_when, closes_slot 331, E0306; clean passes
+    ok    check_exhaustion.py: fires on E9001-name, E9002-word; clean passes
+    ok    check_attribution.py: fires on P9002; clean passes
+
+  INVENTORY
+    PRE-1            UNENFORCED         Never trust a session's recollection over the files on disk; the record is the only stat
+    PRE-2            UNENFORCED         No research starts until the pipeline reports READY.
+    PRE-3            ENFORCED-EXISTING  Deploy trees are built by the pipeline's sync step only; a hand-copied file is a reverte
+    PRE-4            ENFORCED-EXISTING  Every deploy is followed by verification against the live network in the same command.
+    PRE-5            ENFORCED-EXISTING  The anti-amnesia scorecard in RESUME.md is computed, never narrated.
+    PRE-6            UNENFORCED         Inability must be declared, not papered over.
+    NN-1             ENFORCED-EXISTING  A published narrative never proves a fact; only the imaged record does.
+    NN-2             ENFORCED-EXISTING  An identity claim is only as good as a document that names THIS person in THAT relations
+    NN-3             ENFORCED-EXISTING  Every citation must point at a captured image, or carry the recorded debt of why not.
+    NN-4             ENFORCED           A reading is either crop-backed text or 'illegible' with a reason. No third thing.
+    NN-5             ENFORCED-EXISTING  Negative results are recorded in negatives.json with what was examined.
+    NN-6             ENFORCED-EXISTING  A probable birth year may show on a card; a probable parent may not open a new branch.
+    R1               UNENFORCED         The first act of every session is the machine rebuild, and its verdict is the first sent
+    R2               ENFORCED-EXISTING  A round is not done until the live sites have been verified.
+    R3               UNENFORCED         Derek never has to ask for the numbers.
+    R4               UNENFORCED         Self-report errors first, unprompted.
+    R5               ENFORCED           Unresolvable evidence is recorded as a gap, never filled with a plausible value.
+    R6               ENFORCED           A promise is not enforcement; every promise becomes a gate.
+    R7               UNENFORCED         Check the existing record before claiming discovery.
+    R8               ENFORCED-EXISTING  Every tool edit is surfaced to Derek in the turn it is made — no silent maintenance.
+    R9               UNENFORCED         Wording may be brief; the enumerated content may not be dropped.
+    R10a             ENFORCED           Facts come from resolved evidence only; the machine-reading version also forbids unprove
+    R10b             ENFORCED           State the record and why it can answer the question before opening anything; hypotheses 
+    R-YAHOO          ENFORCED           Claims about the world outside the record carry receipts or an explicit NOT SURE.
+    R11              ENFORCED-EXISTING  Two independent routes to a fact are both worked; a single-source fact is debt, and disa
+    R12              ENFORCED           Every rule in the corpus is either machine-stamped or explicitly reasoned as unenforced.
+    R13              ENFORCED-EXISTING  The image that cannot be copied becomes recorded, visible debt — never a silent gap and 
+    R14              UNENFORCED         Sessions research; they do not rebuild the pipeline.
+    R15a             ENFORCED-EXISTING  The machine matrix fetches; a human (or vision) must actually LOOK.
+    R15a-look        TYPE-H             Final visual inspection of the rendered page is a human act; every gate in this file beg
+    R15b             ENFORCED-EXISTING  Coverage claims are enumerated from artifacts, never rounded off in prose.
+    R15c             ENFORCED-EXISTING  An invented reason in the code is as dangerous as an invented fact in the record.
+    R16              ENFORCED-EXISTING  Files written after the hash (deploy_manifest.json, .last_scorecard.json, VALIDATION.txt
+    R17              UNENFORCED         'You will have to do this' and 'I have not tried' are different sentences, and the machi
+    R18              UNENFORCED         Route choice follows where the answer lives (the record-creating body's own archive), no
+    R19              ENFORCED-EXISTING  Coverage claims are ledger objects, computed into sentences, never typed.
+    R20              ENFORCED-EXISTING  A crashed gate must be distinguishable from a green one.
+    R21              ENFORCED-EXISTING  Downloading is not reading; only the append-only log's own line makes a unit READ.
+    R22              ENFORCED-EXISTING  Every load-bearing or disputed reading stores the image, crop box, scale and claimed tex
+    R23              ENFORCED-EXISTING  Single-number facts cannot be arithmetically cross-checked; the count of such facts is r
+    R24              ENFORCED-EXISTING  A reading tool proves itself on a control FIRST, or returns nothing.
+    R25              ENFORCED-EXISTING  Never guess — now a check: proven skips, append-only logs, enumerated coverage, canonica
+    R26a             ENFORCED-EXISTING  A second reader's folder must not contain anything that could hint the expected reading.
+    R26b             ENFORCED-EXISTING  Second readers face controls first, same as any tool.
+    R26c             ENFORCED-EXISTING  One vote per reader per target; re-asks need new evidence, not dissatisfaction.
+    R26d             UNENFORCED         A second read informs; it never overrides the human readings.
+    CP-GRADES        ENFORCED-EXISTING  Confidence has exactly three grades, and the bottom one is display-only.
+    CP-ATTR          ENFORCED-EXISTING  A probable attribute may appear on a card, visibly graded PROBABLE.
+    CP-LINK          ENFORCED-EXISTING  A probable parent-link never opens a chart branch; it is flagged and named in conflicts.
+    CP-CONFIRM       ENFORCED-EXISTING  Same law as NN-2, stated from the confidence side.
+    CP-OBL-BASIS     ENFORCED-EXISTING  Inference is published with its reasoning attached.
+    CP-OBL-CONFLICT  ENFORCED-EXISTING  No dead-end conflicts; every open question names its exit.
+    CP-OBL-RAISE     ENFORCED-EXISTING  Evidence moves grades; vibes do not — in either direction.
+    CP-OBL-REPORT    UNENFORCED         Deviations are declared as they occur.
+    CP-LIMIT-INVARIANT UNENFORCED         Checks defend structural truths, never genealogical theses.
+    CP-LIMIT-EDITING ENFORCED-EXISTING  A green run obtained by editing quotes from memory is the failure mode exactly.
+    CP-LIMIT-GREEN   UNENFORCED         Report conformance, never 'verified'.
+    N-IDENTITY       ENFORCED           Before a document's facts become CONFIRMED for a chart person, the reasons it is about T
+    O-REVIEW         ENFORCED           The second opinion is a recorded review with a planted decoy, required by computable con
+    P-ROUTE-LOG      ENFORCED           The route is a timestamped line in record/routes_log.jsonl; every new document carries r
+    Q-READER-POLICY  ENFORCED           A new handwritten reading names its engine targets; the ledger must show passing runs by
+    L-CUTOFF-LOCK    ENFORCED           The line that says which events and documents the judgement gates apply to is drawn once
+    R-NEGATIVES      ENFORCED           The software, not the prose, decides how strong a 'not there' is. The result text must b
+    SONNET-REMOVED   ENFORCED           The small model reads nothing for this record any more: it cannot be asked, its past vot
+    V-VEINS          ENFORCED-EXISTING  A rich source is opened as a vein with enumerated units; each unit carries a status and,
+    RR-ROUND-ROBIN   UNENFORCED         Every priority line gets its top open slot attempted before any line gets its second; a 
+    SD-STANDING-DIG  UNENFORCED         record/priorities.json 'standing' entries print first in every session start with their 
+    OWNER-ONE-SESSION UNENFORCED         One session on the record at a time. Before touching record/, before scheduling a night 
+    MODEL-ROLES      UNENFORCED         record/policy.json roles: readers opus+fable (enforced by Q), verifier opus and second o
+    T-EXHAUSTION     ENFORCED           A reading may not be parked as UNRESOLVED or DISPUTED until the search that would resolv
+
+  COUNTS BY STAMP
+    ENFORCED           15
+    ENFORCED-EXISTING  35
+    TYPE-H             1
+    UNENFORCED         19
+    TOTAL              70 (70 stamped, 0 unstamped)
+
+RULES GATE PASSED — every rule stamped; every fixture-proven check fires and passes clean.
+  ok    attribution: every rendered document is attributed to the person it names or contextualises
+  ok    exhaustion: every disputed reading records the search that would have resolved it
+  ok    verification: no unbacked new CONFIRMED single-source events
+  ok    no contradictions, no impossible dates, no unnamed identity claims, no dead-end conflicts
+       warnings: 25  [C]x2, [D]x23
+       UNCORROBORATED CONFIRMED FACTS: 167 of 245 — each rests on one document with nothing agreeing with it.
+       ^ RULE 11: two independent routes should be worked for every fact,
+         not the faster one instead of the slower. This number should fall.
+       (full detail: python3 integrity.py)
+
+[3c] THOROUGHNESS
+     checklist items FOUND with a source   : 133
+     logged as an explicit NEGATIVE search : 107
+     NEVER LOOKED AT                       : 1009
+     people complete                       : 0
+     people with nothing at all            : 86
+
+[4] COMPLETENESS MATRIX — did every fact ARRIVE in every output?
+  ok    all 162 people present on both charts, database.html and GEDCOM
+  ok    all 233 imaged documents present in the gallery and in both trees
+  ok    22 source(s) READ BUT NOT COPIED — cited in full, image still owed:
+          media/census_1950_ed3442_sh24.jpg
+          familysearch:ark:/61903/1:1:XFWW-2T1
+          familysearch:1918-Mehling-Stephens-marriage
+          familysearch:1904-Knotts-Black-marriage
+          familysearch:findagrave-Lydia-Lenora-Black-Knotts
+          familysearch:1929-Knotts-Brunton-marriage
+          familysearch:findagrave-Evaline-Louise-Brunton-Knotts
+          familysearch:1951-Grover-Knotts-Smith-marriage
+          prose:card-narrative
+          prose:Jessamine-KYGenWeb-marriage-transcription
+          derek:23andMe-raw-mitochondrial-calls
+          matricula:03159-marriage-f04_0031
+          matricula:03159-marriage-f04_0011
+          derek:23andMe-raw-y-calls
+          matricula:03160-deaths-08_0025-08_0026-tt2
+          derek:ftdna-familyfinder-B1292028
+          fs:1900-census-Levi-Hunter-MM16-TMP
+          fs:1910-census-Levi-Hunter-MKP9-S2S
+          ancestry:60901-harry-stephens-ss5
+          fs:obit-esther-salkeld-2021
+          familysearch:ark:/61903/1:1:XF7P-D1Y
+          familysearch:ark:/61903/1:1:VZ7V-MCJ
+  ok    all 328 events resolve and carry a quote, a basis and a source
+  ok    resume file, policy, publish script and archive maps present in both trees
+  ok    main: every card uses only tags the site can render
+  ok    share: every card uses only tags the site can render
+  ok    main: every card carries a tier code the site understands
+  ok    share: every card carries a tier code the site understands
+  ok    main: 11 generation columns for a record reaching generation 11
+  ok    main: board is wide enough for all 11 generations
+  ok    main: jump bar offers all 11 generations
+  ok    share: 11 generation columns for a record reaching generation 11
+  ok    share: board is wide enough for all 11 generations
+  ok    share: jump bar offers all 11 generations
+  ok    persons.json 278,385 bytes — small enough to load in one read
+  ok    research prose present on 98 cards (498,580 chars)
+  ok    all 29 record files byte-identical in both deploy trees
+  ok    main: no one is shown unverified while a confirmed document names them
+  ok    share: no one is shown unverified while a confirmed document names them
+  ok    main: no card claims to be empty while carrying documents
+  ok    share: no card claims to be empty while carrying documents
+  ok    main: no card had its confidence grade lowered
+  ok    share: no card had its confidence grade lowered
+  ok    GEDCOM contains only people
+  ok    GEDCOM: 162 individuals, sex stated for 145, 17 left unset because no document states it
+  ok    GEDCOM: all 62 families link only to real individuals
+  ok    no unverified claim about who set what remains in the source
+  ok    main: all 29 people with an open conflict are marked on the chart
+  ok    share: all 29 people with an open conflict are marked on the chart
+  ok    main: no card grades confirmed while claiming nothing has been read
+  ok    share: no card grades confirmed while claiming nothing has been read
+  ok    20 CONFIRMED facts rest on a narrative or data file, not a document image:
+          E0139  William Lawson Hunter               birth
+          E0140  Cecil Duane Knotts                  occupation
+          E0141  Hazel M. Walker                     death
+          E0142  Sylvanus Bouse                      death
+          E0143  Elizabeth Vandevender               death
+          E0144  Ellen Montgomery                    death
+          E0145  Enos Hutson                         marriage
+          E0146  Malvina Garner                      death
+          … and 12 more
+  ok    sweep: no impossible records (180 flags for review, none fatal)
+  ok    all 184 recorded readings regenerate from their stored coordinates
+  ok    OCR cross-check: 17 machine-readable sources agree with their transcriptions (the rest are hand-written and cannot be checked this way)
+  ok    arithmetic: 22 readings verified against a second number in their own source; 96 have no second number and cannot be checked this way
+      TWO-READ COMPARISON — 0 crops
+        NOTHING has been read twice through this tool (record/tworead.json does not exist)
+        reading engine: 300 targets with a passing controlled read, 67 with two or more independent passing readers
+  ok    main: no broken image references
+  ok    share: no broken image references
+  ok    both deploy trees byte-identical apart from their own front pages
+
+[5] SCORECARD
+     people       162  (unchanged)
+     events       328  (unchanged)
+     documents    255  (unchanged)
+     conflicts     66  (unchanged)
+     negatives     45  (unchanged)
+     verification: single-witness events 248 · multi-source 80 · readings recorded 180 · links verified 8/122 chart persons
+  ok    RESUME.md scorecard block already current
+  ok    RESUME.md targets block already current
+  ok    RESUME.md copied into both trees after regeneration
+  ok    deploy manifest rebuilt and copied into both trees before deploy
+
+[6] READY. Both trees complete and consistent.
+
+[8] DEPLOY BOTH SITES — reached only with zero failures above
+
+[9] VERIFY LIVE — the same matrix, against what the network returns
+  ok    main: live chart carries all 122 expected cards
+  ok    main: live database.html complete, 255 documents in gallery
+  ok    main: live record files match the deployed bytes
+  ok    main: newest documents fetch clean
+  ok    share: live chart carries all 122 expected cards
+  ok    share: live database.html complete, 255 documents in gallery
+  ok    share: live record files match the deployed bytes
+  ok    share: newest documents fetch clean
+
+DEPLOYED AND LIVE VERIFIED — both sites carry every person, document and record file.
+EXIT=0

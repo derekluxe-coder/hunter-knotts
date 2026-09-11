@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "nata",
+   "name": "k1",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Ibidem",
+   "name": "k2",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop shows ONE hand-written word on its middle line: a woman's family name in its Latin genitive form, carrying the -in suffix this scribe puts on women's surnames. Ink from the lines above and below is inside the frame; ignore it. Spell the word out letter by letter, describing the stroke evidence for each letter, and say plainly which letters you cannot resolve. Do not force a familiar name onto ambiguous strokes; 'unresolvable' is an acceptable and valuable answer."
+  }
+ },
+ "NOT_FOR_READER": true
+}

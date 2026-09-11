@@ -1,0 +1,132 @@
+RT0029: C038 settled on the record it named as its own resolution, and FamilySearch full-text becomes a research tool.
+C038 had stood OPEN since 31 August and its resolves_if named exactly one record: the
+couple's own marriage record, which would state the bride's maiden name at the time it
+mattered most. That record is now media/379 - a Rush County, Indiana marriage record of
+September 1871, captured at native resolution (4908x4119, 340 of 340 tiles), registered
+under a route written before the image was opened. The chart person at ahn 49 had no
+event of her own, no dates, no confidence value and no maiden name; she now has three
+sourced events and identity blocks ID011 and ID012 behind her. C038 SETTLED.
+
+SLOTS FILLED: 0, and that is the fourth session in a row. An 1871 Indiana county
+marriage record names no parents - that begins in 1882 - so this fills neither 96/97
+nor 98/99, and no claim is made that it does. Undocumented chart persons 31 -> 30.
+
+TWO CAPABILITIES THE PROJECT DID NOT HAVE THIS MORNING:
+ * FamilySearch full-text search returns the WHOLE PAGE OCR TEXT on every hit
+   (content.textDocument), so a page can be triaged and named without being opened.
+   Section 20 recorded the opposite and left it as an open tooling job. Four tools kept:
+   scratch/rt26/ft.py, sweep.py, probe.py, ftfacets.py. sweep.py states its own coverage.
+ * ENGINEERING DEBT 10 IS CLOSED: scratch/rt26/fs_tiles.py captures any FamilySearch ark
+   at native resolution by DeepZoom tiling. FamilySearch pages have been 434-px
+   screenshots since 5 September.
+
+THE LEAK, AND IT WAS MINE: an engine target id is injected context, exactly as a commit
+message is. My date target carried the year in its own id, both readers found it, both
+disclosed it unprompted, and both reported that the day and month were clean while the
+year was primed. Rule extended in NEXT_SESSION section 21: never put an answer into a
+target id or folder name.
+
+READS: 8 runs, 24 controls, 23 passed, 1 VOID. The VOID run caught a crop of mine that
+clipped the tops of the capitals - the fourth session running in which a blind reader
+has found a clipped crop of mine - so that target has one passing reader, is NOT
+registered under check Q, and is owed a re-ask on a re-cut crop.
+
+REVIEWS: RV014 (verifier) and RV015 (second opinion), both valid, both decoys caught,
+five corrections folded in - the place is an inference from the licensing jurisdiction
+and not a reading; a quote of mine asserted an initial nothing had read; the Rush County
+bridge contains an unresolved contradiction one reviewer found; the index-only source
+behind half the identification is now labelled as such; and the identification itself is
+recorded as ARGUED rather than settled, in the reviewer's own words.
+
+Check S refused the publish twice and was right both times; both were fixed by making
+the record say what the document says, not by dropping a citation.
+
+Gate READY, deployed, live-verified on both sites. Two new engineering debts recorded
+against the review machinery itself (empty readings arrays; media filenames that leak
+the answer into a blind package).
+
+RT0025: Harriet's son found, and a third country for her husband.
+Henry O. Moore's 1907 New Albany death certificate (media 378), captured at native
+resolution under a route line written before the record was opened. The Fairview
+register has ahn 43 buried in 1889 in a lot owned by Henry O. Moore, and the record
+has carried him as a lead since 6 Sep; he was her son. His certificate names his
+father James Moore and gives his mother's birthplace as New York - a third
+independent statement of it, after her daughter's 1922 certificate and the 1889
+burial register - and his father's birthplace as IRELAND, against England on the
+1922 certificate and Prince Edward Island in the family prose. C051 gets a third
+position and nothing is adopted. It does not name James's parents, so slots 84/85
+are not filled.
+
+The 6 Sep Knotts question is answered and the answer is about the image, not the
+method. Four sessions have now put readers at the disputed relation cell on media
+351. This run, with padded hand-proved same-sheet controls, one strong reader passed
+its controls and read DAUGHTER; the other could not read even the controls and
+measured why - an x-height of 11-17 native pixels and ink 10-30 grey levels below
+the paper, so the down-strokes are simply not in the scan. One vote is not two, so
+nothing is registered, but the weight is on daughter and C066 names the route out: a
+different copy of the page. Also learned: Joseph Knotts was in Rush County before
+Madison, so his parents are to be sought there.
+
+FamilySearch is signed in, which unblocks the standing dig and opens full-text
+search over whole deed and court volumes. Jessamine DEED books are not in that
+corpus but its COURT ORDERS 1851-1878 are, and a sale made contingent on three
+deaths belongs in a court order. That is the next hour.
+
+16 blind runs. The father's name line took two asks and the first was my fault: my
+crop clipped the top of the capital, the reader said so and refused to complete the
+name rather than accept a familiar one, and the re-cut crop settled it. One review,
+decoy caught, and it forced a real correction - three second-hand statements are
+corroboration, not confirmation, so that event is PROBABLE.
+
+media 378 carries no transcription field. Four candidates were tested against the
+laptop's tesseract and none reaches the gate's threshold on a microfilm scan the
+machine can barely read; passing would have meant deleting true text. The full text
+is in the caption and the reason is recorded on the source. That is debt 15.
+
+Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+
+RT0021 and RT0023: the chart had the wrong man at ahn 56, and two primary documents say so.
+Elmer La Fayette Kilgore's 1937 Madison County death certificate (media 376) and the
+1900 census of Pipe Creek Township (media 377), both captured at native resolution under
+route lines written before either was opened.
+
+The certificate names his father and mother. The census enters him as STEP-SON of the
+head of the house his mother married in 1889. So the Slevin Tipton index of 9 Sept 1889
+was never transposed, as the record had been calling it: Mary J. was a Kilgore wife
+before she married Charles M. LEER, and Leer is her second husband and nobody's
+ancestor. ahn 56 becomes the Kilgore the certificate names; ahn 57 keeps her person and
+takes her real maiden name; the man the chart mistook for an ancestor comes off it,
+keeping his own person id. E0130 withdrawn and detached; E0155 explained. C064 settled,
+C063 and C065 opened, L010 re-resolved. This is the decision sections 12, 14 and 18 were
+holding for Derek, made by evidence instead.
+
+Also, and it matters to every future session: blind reads run from Claude Code are not
+blind by default. The harness injects the last five commit messages into every
+subagent's context, and one of them named the person and the death date on the document
+being read. Six readers disclosed it unprompted. Two targets had their whole answer
+leaked and their four runs are quarantined unregistered; five more carry a declared
+partial leak. The rule that comes out of it is in section 2.
+
+26 blind runs, 78 controls, 78 passed, 0 void. Four review packages, four decoys caught,
+none void; the reviewers corrected six things in my write-up, including a street letter
+I never saw, a pencil renumbering I quoted as the enumerator's, and an informant's
+surname I had read wrong from an overview.
+
+Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+
+NEXT_SESSION section 18: the 9 Sep evening session written up. RT0020 closed as N046 (STRONG, 7/7); the verifier's five corrections; the reading_engine pending-marker fix; RT0021 (Elmer La Fayette Kilgore, d. 26 May 1937 Alexandria) located in the Ancestry index and BLOCKED on the image, with three concrete ways past the block named; what was NOT attempted, slot by slot; and the difference between the local Claude Code nightly job now scheduled and the cloud task, which this session could not touch.
+Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+
+Blind verifier pass on the RT0020 write-up: decoy caught, four of my errors corrected, one I had missed entirely.
+A fresh opus subagent was given only the four page images and a list of claims with one planted error (the H 576 certificate said March Court 1864). It caught the decoy and then found:
+
+1. WITHDRAWN - 'Rich[d] Hunter' was written up as one of the persons interest was charged against. It is a RECEIPT line of 1 dollar inside the 'Recd of' ditto chain; the interest run begins on the next line with 'Interest on money used by him'. The Hunters actually charged with interest are Nathan, Mildred and Atha, Emily and Atha.
+2. WITHDRAWN - the H 576 block was called arithmetically self-consistent. The equation the record relies on holds (615.68 - 274.83 = 340.85) but the page does not close: credits subtotal 261.84 plus 5 per cent commission 13.09 is 274.93, not the 274.83 written. A ten-cent slip by the clerk, recorded not corrected.
+3. WITHDRAWN - 'no heir and no distribution is NAMED on this page' overstated H 576. No distributive share is paid and nobody is called an heir, but six persons are credited as paid, among them Mastin Fain and Maria Fain, who reappear among the 1855 distributees.
+4. THE NAME IS SETTLED. The administrator was carried as undecidable Ma[r/s]tin, and the exhaustion block I wrote claimed the hand does not distinguish medial r from medial s. That claim is WITHDRAWN: the verifier found two exemplars on the page itself - 'Gabriel Masters' at credit 9 gives the identical Ma-s-t cluster, 'Larken Fain' at credit 26 gives this clerk's r as a short x-height shouldered letter, and the disputed letter is a full-height looped ascender. MASTIN HUNTER is adopted in the record's prose; text_read and engine_answers keep the readers' bracket, which is what they gave, and the even 4-4 split stands on the reading. This is the 7 Sep 'son' lesson again: readers with no exemplar excluded their own model of a letter, not the letter.
+5. NOT SPOTTED BY ME AT ALL - the heading's 1853 is a clerical year-slip for 1854. Three facts on these pages say so: the March Court 1854 confirmation, the next entry in the book dated 27 January 1854, and the 1855 account opening 'To balance on settlement January 13th 1854 - 340.85 dollars', the identical carried balance. C062 moves OPEN to EXPLAINED, with the blind read of that balance line still owed.
+
+N046 strengthened: the verifier read vouchers 1-30 of I 237 and every line of H 575 and reports no Thomas Hunter on either page at all, not merely outside the seven blind-read regions. Recorded as corroboration, not as a controlled reading.
+
+Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+

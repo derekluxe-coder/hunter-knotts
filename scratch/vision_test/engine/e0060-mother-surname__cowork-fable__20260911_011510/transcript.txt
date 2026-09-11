@@ -1,0 +1,50 @@
+BLIND PALAEOGRAPHIC READING
+Folder: e0060-mother-surname__cowork-fable__20260911_011510
+Files consulted: prompt.txt, c1.jpg, c2.jpg, t1.jpg — nothing else was opened, listed, or searched.
+
+=== CONTROL c1 ===
+Stroke inventory, left to right:
+- A small comma-like fleck at far left; I take this as noise or the tail of a preceding word, not a letter.
+- A tall, steep stroke with a small hook at its top and a long descender that crosses well below the baseline. Consistent with a Latin-cursive "h" (compressed ascender loop + left-curving descender); "J" or "T" cannot be fully excluded.
+- A small shallow bowl on the baseline: "o" or "u". It is open at the top, but in this hand "o" often gapes; ambiguous o/u.
+- A tight backwards-3 double-curve with a small loop, sitting on the baseline with no descender: this is the classic Kurrent/hybrid cursive "d". Not "j" (no descender), not "g".
+- A short minim with a faint mark above that I read as an i-dot: "i".
+- A final rising curl: terminal "e" (or a flourished "n"; the curl-back favours "e").
+- A detached apex stroke at top right which does not connect to this word; almost certainly from the adjacent line.
+Best reading: h-o-d-i-e = "hodie" (Latin, "today" — a common register word). Alternatives if the initial is J/F: "Judith", "fidem"; both fit the strokes less well (Judith needs a t-h ascender that is not attached; fidem needs a final m I do not see). Confidence: medium-low. The o/u bowl is the weakest letter.
+
+=== CONTROL c2 ===
+Stroke inventory, left to right:
+- Two to three joined minims with an entry stroke: "n" (or "m" if the entry stroke counts as a minim; I read the entry stroke as a lead-in, so "n").
+- A shallow open-topped bowl: "u" (if closed, "a").
+- A tall element made of TWO parallel ascender strokes rising and returning close together, leaning right: this is a doubled loop, i.e. "ll". A single "t" (as in "nata") would not produce two parallel ascenders; a "b" or "h" would show a bowl or descender, which I do not see.
+- A final rounded letter with a small exit tail: "a" (or "e"; the closed bowl favours "a").
+Best reading: n-u-l-l-a = "nulla". Alternative: "nata" if the doubled ascender is a retraced single "t" — possible on a microfilm scan where a retrace can print as two strokes, but the stroke evidence as scanned favours "ll". Confidence: medium-low, split mainly between nulla/nata on the tall element.
+
+=== TARGET t1 ===
+The prompt states this is one word: a woman's family name in Latin genitive form with the scribe's feminine "-in" suffix. Letter-by-letter, with stroke evidence:
+
+1. Initial capital: two long crossing diagonal staves forming an X-like figure, entangled with a tall loop that descends below the baseline. This crossed-stave construction is how this era's Kurrent writes capital "H"; a Latin-cursive "W" (two crossed v-staves) is the main alternative. I read "H" (medium confidence), "W" possible. NOT resolvable to certainty.
+2. Immediately after (partly inside the capital's tangle) there may be a small "e" hidden in the join — I cannot resolve whether a letter exists here. Marked as (e?).
+3. A short minim with a clear dot above: "i". The dot could alternatively be half of an umlaut over a preceding vowel (making ä or ü), which I cannot exclude. So this position is i / ä / ü — the stem vowel will not resolve.
+4. Two joined minims: "n" (or "u"; no clear u-bow directly above this cluster, so "n" preferred).
+5. A small ascender loop, shorter than the capital but taller than the minims: "l".
+6. A small rounded letter joined to the loop: "e" (could be "u"; the tight eye favours "e").
+7. A short dotted minim: "i".
+8. A minim pair beneath a long horizontal stroke that runs off to the upper right. The overstroke is either (a) a macron doubling the n (n̄ = nn), or (b) a stray stroke from the line above — its length and its continuation past the word favour (b). I read "n", possibly "nn".
+9. A short dotted minim: "i".
+10. Final minim pair with a closing stroke: "n". A low dot (period) follows the word.
+
+Assembled skeleton: H (e?) [i/ä/ü] n l e i n i n
+That is: stem "H_nlein" + the feminine suffix "-in", where the vowel zone after H is genuinely unresolvable on these strokes. The stem is a "-lein" diminutive surname. Candidate real-world fits include Heinlein, Hänlein, Hünlein (Hühnlein), Hinlein — I decline to choose among them because the deciding vowel strokes will not resolve on this scan. The "-lein-" core and the terminal "-in" suffix are the solid parts; the initial H (vs W) is probable but not certain.
+
+Unresolved elements, stated plainly:
+- Whether a letter (e?) exists inside the capital's tangle: unresolvable.
+- The stem vowel (i vs ä vs ü): unresolvable — the single dot could be an i-dot or half an umlaut.
+- Whether the overstroke doubles the n: unresolvable; I default to single n.
+- Initial H vs W: H preferred on stroke construction, not certain.
+
+=== CONTAMINATION DISCLOSURE ===
+The working folder's name contains "mother-surname", which told me the task concerns a mother's surname — but the prompt itself states this, and the folder name contributed no letter, name, date, or place to my reading. My startup context (repository memory notes, commit references, file names, the "hunter-knotts" project name) contains no surname, word, date, or place that appears anywhere in my answer. The candidate names (Heinlein/Hänlein/Hünlein/Hinlein) come solely from stroke analysis plus general knowledge of Franconian surname patterns, not from any file or memory. NO CONTAMINATION.
+
+FINAL CONTROLS: c1=hodie c2=nulla | TARGET: H?nleinin (stem "-lein" diminutive + -in suffix certain; vowel after H and H-vs-W unresolvable) | CONFIDENCE: low

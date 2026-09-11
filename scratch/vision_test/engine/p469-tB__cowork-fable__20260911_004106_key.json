@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Clerk",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Melvin",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Court",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop shows one hand-written word. Spell it out letter by letter, describing the stroke evidence for each letter, and say which letters you cannot resolve. Do not guess a familiar word from its overall shape."
+  }
+ },
+ "NOT_FOR_READER": true
+}

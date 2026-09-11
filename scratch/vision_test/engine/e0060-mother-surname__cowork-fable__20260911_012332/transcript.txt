@@ -1,0 +1,41 @@
+BLIND PALAEOGRAPHIC READING
+Folder: e0060-mother-surname__cowork-fable__20260911_012332
+Files read: prompt.txt, c1.jpg, c2.jpg, t1.jpg (nothing else opened, listed, or searched; no commands run)
+
+== CONTROL c1 ==
+Middle line only; the heavy diagonal loop entering from the top belongs to the line above, and the "i"-dots and sweeping descender at the bottom edge belong to the line below. The middle-line word, left to right:
+- n: two clean rounded arches.
+- a: small closed bowl with a flat exit stroke.
+- t: tall ascender with a short crossing at mid-height; its top runs into the descender from the line above, which fakes a loop that is not part of this letter.
+- a: final closed bowl with a long flat connecting tail.
+No descender belongs to this word (rules out p, so not "nupta").
+c1 = nata (the Latin née-formula that precedes a maiden name). Confidence: medium-high.
+
+== CONTROL c2 ==
+Middle line; a p-descender from the line above intrudes at top right and is ignored. Left to right:
+- A tall stroke hooked at top and bottom, running below the baseline: an ornate capital I (or the stem of E).
+- Immediately after, a tall back-curling looped ascender descending into a tight "3"-like bowl at x-height: this is the scribe's d (ascender loop + curled bowl). This calibrates his d for the target.
+- A small filled counter: e.
+- Final arches running into a long rightward terminal flourish: m.
+c2 = Idem ("the same", a standard register formula). Alternative if the first two talls conceal a small o between them: Eodem. The capital is the least secure stroke; I mark it uncertain but Idem is the best fit for adjacent talls followed by only two small letters. Confidence: medium.
+
+== TARGET t1 ==
+Top line (ignored): a word ending in a heavy p-descender, Caspar-like; its descender crashes down through the target's first letter. A long thin horizontal stroke at upper right is also line-above material. Bottom line (ignored): large looped letters of the following line.
+Middle line, one word, letter by letter:
+1. Capital: two tall strokes, but the leftmost is overwritten by the descender falling from the line above, so the capital's own skeleton is contaminated. What remains is consistent with H (two uprights with a linking stroke) or W (double-v); K is less likely. UNRESOLVED between H and W; H is the better fit for the visible right-hand upright and link.
+2-3. Vowel cluster: a small bowl plus a minim with a single dot above: ei. (If the dot is one of a faint pair, ü is possible instead.)
+4. n: two arches.
+5. l: a looped ascender with no crossbar (not t) and none of the back-curled "3"-bowl this scribe's d shows in c2, so l, not d.
+6. e: small bowl.
+7. i: minim with a dot.
+8. n: two arches.
+9. i: minim with a dot.
+10. n: final arches with a low rightward curl. A detached dot/short dash after the word reads as an end-of-entry point, not a letter; the s-like flick at the very end is the terminal curl of this final n.
+Stroke-secure skeleton: ?-e-i-n-l-e-i-n-i-n, i.e. "?einleinin": a Franconian -lein diminutive surname plus the scribe's feminine -in suffix, exactly the form the prompt describes. With the capital read as H this gives Heinleinin (= Heinlein + -in). If the capital is W: Weinleinin; if the vowel is ü: Hünleinin. The minim run is long enough that one minim more or fewer cannot be excluded on a thresholded scan.
+What will not resolve: the capital (H vs W) and the ei-vs-ü vowel. I do not claim them.
+
+== CONTAMINATION DISCLOSURE ==
+- Start-up context (repository name, folder names, file names, commit messages, memory entries): gave me NO word, name, date or place that appears in this answer. The repo name contains the surname "Knotts", which does NOT appear in my reading; the folder name "mother-surname" only repeats what prompt.txt itself states. NO CONTAMINATION from context.
+- Prior knowledge: the specific candidate surnames Heinlein / Weinlein / Hünlein come from general knowledge of Franconian family names, used to match the stroke-secure skeleton "?einleinin"; the strokes alone do not name the capital. Likewise "nata" and "Idem" are standard register Latin known from palaeographic practice. This is general knowledge, not anything from this machine's context.
+
+FINAL CONTROLS: c1=nata c2=Idem | TARGET: Heinleinin (capital unresolved H/W; skeleton ?einleinin) | CONFIDENCE: low

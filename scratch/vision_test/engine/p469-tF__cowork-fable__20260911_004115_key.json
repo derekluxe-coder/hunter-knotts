@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Clerk",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Melvin",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "Court",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop holds two consecutive hand-written lines. Transcribe every word and every figure exactly as written. Do not supply anything that is not on the paper, and say which figures you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

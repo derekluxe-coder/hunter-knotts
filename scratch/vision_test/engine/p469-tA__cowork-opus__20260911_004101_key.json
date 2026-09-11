@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Clerk",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Melvin",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Court",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop holds two consecutive hand-written lines from the body of a recorded document. Transcribe every word of both lines exactly as written, including any word broken by a hyphen at the end of the first line. Then, separately: spell out letter by letter each of the two personal names that appear, and state which letters you are certain of and which you are not. Do not supply any word that is not on the paper."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,16 +1,16 @@
 {
- "generated": "2026-09-10T21:49:26",
+ "generated": "2026-09-11T01:50:20",
  "summary": {
   "chart_persons": 122,
   "events_total": 328,
   "single_witness": 248,
   "two_docs_plus": 80,
-  "readings_recorded": 180,
+  "readings_recorded": 184,
   "imageless_citations": 26,
   "identity_blocks": 12,
-  "reviews": 15,
+  "reviews": 16,
   "reviews_void": 0,
-  "routes_logged": 29,
+  "routes_logged": 30,
   "grandfathered_confirmed_before_gates": 227,
   "gates_cutoff_event": "E0301",
   "negatives_by_strength": {
@@ -2011,7 +2011,7 @@
    "has_reading": false
   },
   "E0326": {
-   "sources": 2,
+   "sources": 3,
    "confidence": "CONFIRMED",
    "status": "two_docs_plus",
    "has_reading": false

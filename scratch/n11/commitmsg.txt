@@ -1,0 +1,69 @@
+RT0028: the three women of the 1848 will are sisters, said on one of their own wills.
+
+THE COMMIT MESSAGE IS DELIBERATELY VAGUE IN ONE PLACE. A blind read of the testatrix's
+own identification line is still OWED - it was not asked tonight because two of its words
+were already inside the five-commit injection window - so her given name and her county
+are kept out of this message rather than spent. Section 22 says so explicitly.
+
+Samuel Hunter Senior's 1848 will (image 364) gave his place for life to three women and
+then directed it sold and divided among "all my Children or their heirs" without naming
+one of them. Six blind reads of that page could take the first surname only to "Gib" plus
+a vowel plus a nasal, and the standing dig has carried the question since 8 September.
+
+Section 21 located the answering page by full-text search, wrote RT0028 for it, and did
+not open it. This session opened it - which is the order check P enforces.
+
+  media/380, captured at native resolution 5176x3752 from 315 of 315 DeepZoom tiles:
+  a county court record book opening of 1857 carrying, as the second entry on page 469,
+  the will of one of those three women, dated 4 April 1857 and proved that June.
+
+WHAT IT ESTABLISHES, on four blind-read regions - 8 runs, 24 controls, 24 passed, 0 VOID:
+ * THE THREE WOMEN ARE SISTERS. "with my two sis-/ters Nancy Giboney and Hannah Hunter".
+   Both strong readers read it word for word and both named the relationship unprompted.
+ * THE SURNAME IS GIB[O]NEY. Five of six independent readings across three crops give
+   -oney, one gives -ney, one resolves nothing. The bracket stays because a strong reader
+   dissented; the dissent is on the reading, not smoothed away.
+ * THE LAND WAS STILL UNDIVIDED IN APRIL 1857 - about forty seven acres, held in thirds.
+   Both readers HIGH, identical. So the sale that must name all the children is LATER
+   than April 1857, and the court-order shelf narrows from 1851-1878 to 1857-1878.
+   Route RT0030 written for it.
+
+SLOTS FILLED: 0, and that is the fifth session in a row. Nobody on the chart is named on
+this page, so NO EVENT was registered and no slot moved. It is not shown, and is not
+claimed, that the forty-seven acres is the home place of the 1848 will - that page names
+no Samuel and states no source of title. It is RT0030's hypothesis with its own kill
+condition, and it was planted in the review package as a trap.
+
+RV016 (verifier, opus, hand-built package because review_pack.py is event-driven and this
+document has no events): DECOY CAUGHT - the planted year moved by ten, proved against
+three other instances of the same digit on the same opening rather than against
+plausibility. IT REFUSED THE TRAP, reading every personal name on the whole opening to
+show the 1848 testator appears nowhere on it. FOUR ERRORS OF MINE CORRECTED: the entry is
+the second on the page and I wrote third; "Will Book" and "folio" are catalogue and loose
+usage, not read from the page; "attestation" mislabels the testimonium; the witness names
+are the clerk's record copy, not autographs. THREE THINGS IT ADDED: a death window for the
+testatrix between 4 April and 15 June 1857, the three-way undivided tenancy as independent
+arithmetic for the sibling claim, and the clerk's "Examined" proofreading mark.
+
+THREE LEAK CHANNELS FOUND, ALL BY THE READERS THEMSELVES, ALL NEW:
+ 1. reading_engine's own --script line pre-announced two of my three control words. Rule
+    26a checks the question and does NOT check the script. Debt 22, four-line fix.
+ 2. The repository path put the surname Hunter in every reader's context. Disclosed by
+    three readers; recorded as primed-and-corroborated, not as a clean blind read.
+ 3. A SEMANTIC NEIGHBOUR in a target id: "mother-surname" made a reader read a Latin
+    control as "mater". The id contained no answer - it contained a translation of one.
+    Debt 23: opaque ids for anything a reader sees.
+
+GERMAN PREP: worked to a result and the result is a VOID. Two rounds, four runs, all four
+voided on controls. Round 1's crops clipped the ascenders (debt 19, mine, repeating).
+Round 2 re-cut with a full row pitch of headroom and STILL voided, and the reason is the
+finding: the prep lane delivers HARD-THRESHOLDED crops, so the letter counters that carry
+identity in this hand are gone before a reader sees them. Nothing registered. The H-block
+sweep was NOT attempted because no same-hand known-answer control exists for those index
+pages yet, and running them without one is exactly what N020 exists to prevent.
+
+Also: night_owner.py reported ACTIVE against this session's own engine folders. Its
+--ignore flag is the cure and needs the FULL target id. Recorded in section 22 so nobody
+"fixes" it into a collision.
+
+NEXT_SESSION section 22; engineering debts 20-24.

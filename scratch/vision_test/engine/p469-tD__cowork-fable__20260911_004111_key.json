@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "Clerk",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Melvin",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Court",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop holds one hand-written line. Transcribe it exactly. Then state separately every quantity written in it, in the words the paper uses."
+  }
+ },
+ "NOT_FOR_READER": true
+}

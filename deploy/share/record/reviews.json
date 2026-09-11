@@ -373,5 +373,45 @@
    "E0327": "AGREES"
   },
   "date": "2026-09-10T21:48:23"
+ },
+ {
+  "review_id": "RV016",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG022_verifier_media380 (hand-built: review_pack.py is event-driven and this document registered NO events, because no chart person is named on it; the package was staged blind at out/_tmp/rv016 with the image, a list of ten claims and one planted alteration)",
+  "transcript": "scratch/reviews/RV016.txt",
+  "decoy_id": "C5",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1857 -> 1847 in the testimonium quote",
+  "covered": [
+   "RT28-380-sisters",
+   "RT28-380-acreage",
+   "RT28-380-attestation",
+   "RT28-380-surname-6x",
+   "media/380_1857_Jessamine_County_Kentucky_Will_Book_p468-469.jpg"
+  ],
+  "flagged": [
+   "ordinal position of the entry on the page (third -> SECOND)",
+   "'Will Book' and 'folio' presented as read when both are inference",
+   "'attestation' mislabels the testimonium",
+   "witness names are the clerk's record copy, not signatures",
+   "the bracketed vowel in Gib[o]ney, which it reads as legible",
+   "OMITTED FROM MY CLAIM LIST: the life estate to Daniel Gib[o]ney with remainder to his two daughters Marion W. and Nancy E. Gib[o]ney - it is in the registered transcription and caption, but I left it out of the package, so the verifier had to find it"
+  ],
+  "verdicts": {
+   "C5": "DISAGREES (decoy)",
+   "C2": "DISAGREES",
+   "C1": "PARTLY",
+   "C5_label": "DISAGREES",
+   "C7": "PARTLY",
+   "C3": "AGREES",
+   "C4": "AGREES",
+   "C6": "AGREES",
+   "C8": "AGREES",
+   "C9": "AGREES WITH QUALIFICATION",
+   "C10": "AGREES (no support - trap held)"
+  },
+  "date": "2026-09-11T01:35:00"
  }
 ]

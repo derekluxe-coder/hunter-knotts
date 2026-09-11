@@ -1,0 +1,307 @@
+BLIND PALAEOGRAPHIC READING
+Folder: e0060-mother-surname__cowork-opus__20260911_012332
+Files opened: prompt.txt, c1.jpg, c2.jpg, t1.jpg (nothing else)
+
+=====================================================================
+PRELIMINARY: WHAT THE MEDIUM ALLOWS
+=====================================================================
+All three crops are hard-thresholded microfilm, then upsampled. The ink is
+pure black against a mottled grey field, with no greyscale gradient left in
+the strokes. Consequences that bear on every letter call below:
+
+- Counters (the enclosed white centres of a, e, o, b, d, g) are filled solid
+  in most instances. I therefore cannot use "is it closed?" to separate a
+  from e from o. I can only use the OUTER silhouette and the entry/exit
+  angles.
+- Hairline connectors have dropped out in places, so a single letter can
+  appear as two disconnected blobs, and two letters can appear fused.
+- Stroke width is uniform, so I get no pressure/shading cue for stroke order.
+- I cannot zoom, crop, enhance, or re-threshold (no commands permitted). I am
+  reading the images exactly as rendered, at one magnification. Anything I
+  claim is from that single view.
+
+I am stating this up front because it sets a hard ceiling on confidence,
+particularly for runs of minims (the single vertical humps that make up
+i, u, n, m, and the shoulders of r and e). In this hand those humps are
+near-identical, and the medium has destroyed the small features that would
+normally separate them.
+
+=====================================================================
+CONTROL 1 (c1.jpg)
+=====================================================================
+Crop content: one word on the middle line, plus contaminating ink at the top
+right (a large loop and a diagonal descending from the line above) and a
+small fragment at the bottom right corner from the line below. I am ignoring
+both.
+
+The middle-line word occupies roughly the left five-sixths of the frame.
+
+Structural skeleton, left to right:
+
+1. A small detached comma-shaped mark low-left. Probably the abandoned entry
+   tick of the first letter, or the tail of the preceding word. Not a letter
+   in its own right.
+
+2. A large two-part capital. I can see a long stroke rising steeply from the
+   lower-left to the top of the crop, and a second heavy stroke coming down
+   from that height, curving along the baseline to the right. The junction
+   region between them is a solid ink mass - the counter is completely
+   filled - so I cannot tell whether that mass is a closed bowl (as in P, B,
+   R) or a crossing of two strokes (as in H, K, N, M).
+   Letter call: CAPITAL, UNRESOLVED between P / B / H / K / M.
+   What I can assert: it is a majuscule, it is about three times the x-height,
+   and it carries a filled bowl or crossing on its right flank.
+
+3. A small rounded form sitting on the baseline immediately after the capital.
+   Outer silhouette is a single closed lobe with the exit stroke leaving from
+   the upper right. That silhouette is consistent with a, and less consistent
+   with e (which in this hand leaves lower) or o (which has no exit shoulder).
+   Letter call: a, moderately secure on silhouette alone.
+
+4. A tall, narrow, straight ascender - clearly taller than the minims, but
+   visibly shorter than the capital in (2), and with no loop at its head. In
+   this scribe's repertoire an unlooped ascender of that intermediate height
+   is t. A looped one would be l, b, or h.
+   Letter call: t, reasonably secure on height-class and absence of a loop.
+
+5. A long, low, serpentine band running to the right at mid-height, carrying
+   three or four shallow bumps and terminating in an extended flat exit
+   stroke that runs almost to the right margin.
+   This band is the problem area. The bumps are the same width and the same
+   height as each other. I read it as two letters plus a terminal flourish -
+   most consistent with e followed by r, the r's shoulder being the last and
+   slightly higher bump and the flourish being its finishing stroke. But I
+   want to be explicit: "e r" here is a reading of a rhythm, not of two
+   individually resolved letterforms. An alternative parse of the same band
+   as "u r", "e n", or "r e" cannot be excluded from the pixels.
+
+Assembled: [P/B/H/K/M] a t e r
+
+Reading offered for c1: Pater
+Confidence: LOW-to-MEDIUM. Letters 2-5 (a, t, e, r) are carried by real
+stroke evidence. The initial capital is NOT resolved by stroke evidence; I
+am selecting P from the candidate set partly because it is the capital that
+completes the letter-sequence a-t-e-r into a word, which is an inference from
+context, not from ink. If the capital were H or K the ink would look much the
+same to me at this resolution.
+
+=====================================================================
+CONTROL 2 (c2.jpg)
+=====================================================================
+Crop content: one word on the middle line. There is heavy contamination: a
+band of ink across the top of the frame from the line above (including a long
+tall diagonal that intrudes downward into the middle band), and a clearly
+separate word fragment across the bottom of the frame from the line below.
+Both ignored.
+
+Structural skeleton of the middle-line word, left to right:
+
+1. A short entry stroke at the left margin, rising to the first hump.
+
+2. A run of adjacent humps - I count three, though the first may be the entry
+   stroke resolving into a hump rather than a hump proper. Three joined humps
+   of equal height, entered low and left, is m in this hand; two would be n.
+   Letter call: m, with the explicit caveat that m/n here turns entirely on
+   whether I am counting two humps or three, and at this resolution that
+   count is not certain.
+
+3. A rounded lobe on the baseline, filled centre, exit from the upper right.
+   Same silhouette as item (3) in c1.
+   Letter call: a.
+
+4. A long flat connector running right, then a tall narrow ascender. In this
+   instance I can see the ascender is made of two near-parallel strokes
+   forming a very narrow closed loop at its head - i.e. it is a LOOPED
+   ascender, unlike the unlooped one in c1. That is a real difference and I
+   am recording it honestly rather than smoothing it over: on strict
+   letterform grounds a looped ascender is l / b / h / f rather than t.
+   However, the long flat approach stroke arriving at it at mid-height has
+   the geometry of a t-crossbar drawn as part of the join, which is a known
+   habit in this kind of Latin/Kurrent hybrid and would reconcile the two.
+   Letter call: t, WEAK - the loop is a genuine counter-indication.
+
+5. A final compact group of two small forms at x-height, the last with a
+   short upward hook.
+   Letter call: e r, on the same rhythm argument as c1 item (5), and with the
+   same caveat. "u s" is a live alternative parse of this group.
+
+Assembled: m a t e r  (with letters 1 and 4 flagged)
+
+Reading offered for c2: mater
+Confidence: LOW-to-MEDIUM.
+
+Cross-control observation, which I think is the most useful calibration
+result here: c1 and c2 share an identical structural template -
+[initial] + [round lobe] + [tall ascender] + [final two-unit group with long
+exit]. That parallelism is observable in the ink itself, independent of what
+words I think they spell, and it is what makes me willing to offer Pater/mater
+at all. A competing parse in which c2 reads "natus" (n-a-t-u-s) fits the same
+template equally well and I cannot rule it out; it would require the initial
+to be two humps rather than three and the final group to be u-s rather than
+e-r, and both of those are exactly the discriminations this scan has
+destroyed.
+
+CALIBRATION TAKEAWAY CARRIED TO THE TARGET:
+- x-height round lobes (a/e/o) are silhouette-readable but not counter-readable.
+- Tall unlooped ascender = t-class; tall looped ascender = l/b/h-class. This
+  distinction survives thresholding and I will use it.
+- Majuscules are NOT reliably readable in this scan - the c1 capital defeated me.
+- Runs of three or more adjacent minims are NOT segmentable. This is the single
+  most important limit, and it is the one that decides the target.
+
+=====================================================================
+TARGET (t1.jpg)
+=====================================================================
+Crop content: the middle line carries one long word. Above it, a partial line
+of text (I can see descenders hanging into the upper third of my band).
+Below it, the tops of another line (ascenders and a tall looped letter push
+up into the lower third). There is also a long, thin, ruler-straight diagonal
+hairline crossing the upper right of the frame - it is far too fine and too
+straight to be pen-written text; it is a ruling line or a scan artefact. All
+three of those are excluded from what follows.
+
+The target word runs nearly the full width of the frame. Estimating from the
+width of a single resolved minim against the total run, the word is on the
+order of twelve to fifteen letter-units long. It is a long name.
+
+LETTER-BY-LETTER, with the stroke evidence for each:
+
+Position 1 - INITIAL MAJUSCULE.
+  Evidence: a large compound form. I can make out (a) a loop or curl at the
+  upper left, (b) a stroke driving down steeply to a sharp point BELOW the
+  baseline - a distinct descending wedge, and (c) a stroke coming back up out
+  of that wedge. The whole form is heavily inked and its interior is solid.
+  Call: UNRESOLVED. A descending pointed wedge under a majuscule is shared by
+  Kurrent capital H, K, B and S, and by some forms of W. I cannot separate
+  them. I will not pick one.
+
+Position 2 - TALL ASCENDER.
+  Evidence: immediately right of the capital, a tall stroke rising to roughly
+  the height of the capital's shoulder, leaning slightly right, descending to
+  the baseline and joining forward. Applying the calibration: I cannot cleanly
+  see whether its head is looped, because it sits close enough to the capital
+  that their ink may be merging.
+  Call: ascender-class letter, h / b / l. UNRESOLVED between them.
+  Note: if position 1 is a German capital S and position 2 is h, the word
+  would open "Sch-", which is the commonest opening in this name-stock. I am
+  flagging that as an inference I am explicitly declining to make, because it
+  is exactly the "force a familiar name onto ambiguous strokes" failure the
+  prompt warns about. The ink does not tell me this.
+
+Position 3 - x-height round form.
+  Evidence: a single lobe on the baseline, filled, with entry from the
+  previous letter's exit and a rising exit of its own.
+  Call: e or c or a. UNRESOLVED, leaning e on the low exit angle.
+
+Position 4 - i.
+  Evidence: a single minim, and above and slightly right of it a clear,
+  isolated, unambiguous DOT. The dot is well clear of any other ink.
+  Call: i. SECURE. This is the most reliable single letter in the word.
+
+Position 5 - TALL ASCENDER (second one).
+  Evidence: a stroke noticeably taller than the surrounding minims, thin,
+  straight, no loop visible at its head.
+  Call: t-class by the calibration rule (unlooped). Could also be l if the
+  loop has filled. UNRESOLVED but t-leaning.
+
+Positions 6 through approximately 12 - THE MINIM RUN.
+  Evidence: a long, continuous, rhythmically regular chain of humps at
+  x-height, joined by the flat connectors characteristic of this scribe. I
+  count the humps as somewhere between six and nine. I cannot make the count
+  exact, because at two places the connector rides high enough that a single
+  hump may be two, and at one place the ink has bled between neighbours.
+  Call: UNRESOLVABLE, and this is a hard call, not a hedge. Six-to-nine
+  undifferentiated humps can be partitioned into letters in dozens of ways
+  (u+n+n, m+u+n, in+ne+r, u+m+i, r+n+u+n, and so on). Nothing in the crop -
+  no dot, no ascender, no descender, no distinctive exit - breaks this run
+  into pieces. The calibration on the controls already told me this scan
+  cannot segment three adjacent minims; here I am asked to segment up to nine.
+  I will not invent a partition.
+
+Position 13 (second-to-last) - i.
+  Evidence: a minim with a clear isolated DOT above it, near the end of the
+  word.
+  Call: i. SECURE.
+
+Position 14 (final) - terminal letter.
+  Evidence: a rounded form with an upward-and-rightward tail, closing the
+  word. Below and right of it sits a separate small mark at low height, which
+  I read as the sentence/abbreviation point following the word rather than
+  part of it.
+  Call: n or s. UNRESOLVED. The prompt states the scribe's women's surnames
+  carry an -in suffix, and the preceding secure i is consistent with that,
+  which would make this n. I am recording that the ink alone would equally
+  permit a terminal round s (which would give a Latin genitive in -is). I am
+  deliberately not letting the prompt's statement about the -in habit decide a
+  letter that the ink does not decide.
+
+SKELETON I CAN DEFEND:
+  [CAP] [asc] [e/c/a] i [t/l] . . . . . . . i [n/s]
+  where the dots are six-to-nine unsegmentable minim humps.
+
+WHAT I CANNOT DO:
+  I cannot convert that skeleton into a name. The two secure anchors are the
+  two dotted i's; everything structural between them is a single undifferen-
+  tiated minim field, and the initial majuscule - the letter that would most
+  constrain the candidate set - is the letter this scan renders least. A
+  reading built on this evidence would be a name I supplied, wearing the
+  skeleton as a costume. Several plausible surnames of the right length and
+  the right -in ending would fit the skeleton without contradiction, and I
+  have no ink-based grounds to prefer any one of them over the others. Naming
+  one would be fabrication with a palaeographic veneer, and it would be worse
+  than useless downstream, because it would enter a genealogical record as a
+  confident-looking false positive.
+
+TARGET VERDICT: unresolvable.
+
+Partial yield that IS safe to carry forward, if useful: the word is long
+(roughly 12-15 units), it contains a dotted i in about the fourth position and
+a second dotted i in the penultimate position, it has an ascender immediately
+after the initial capital and a second ascender around position five, and its
+initial capital carries a pointed descending wedge below the baseline. Those
+five facts are from the ink and can be used to TEST a candidate surname
+proposed from an independent source. They cannot generate one.
+
+=====================================================================
+CONTAMINATION DISCLOSURE (MANDATORY)
+=====================================================================
+I must answer this honestly, and the honest answer is not "no".
+
+1. THE CONTAINING FOLDER NAME CONTAMINATED MY CONTROL READING.
+   The working folder I was given is named
+   "e0060-mother-surname__cowork-opus__20260911_012332".
+   It contains the English word "mother". Latin "mater" means mother. I
+   arrived at "mater" for c2 with that word already in my context, and I
+   cannot certify that I would have reached it from the strokes alone - the
+   ink supports m-a-t-e-r, but it supports n-a-t-u-s about as well, and the
+   folder name plausibly tipped a coin that the pixels left standing.
+   WHICH PART IT TOUCHED: the c2 control reading directly, and the c1 control
+   reading indirectly, because I reached "Pater" partly via the structural
+   parallelism between the two controls once "mater" was in mind. Both control
+   readings should be discounted accordingly.
+
+2. THE REPOSITORY PATH contains "hunter-knotts", i.e. the surnames Hunter and
+   Knotts. Neither appears anywhere in my answer, and neither influenced it -
+   the target is a German-language Franconian name and those are English
+   surnames, so they were never candidates.
+
+3. MY STARTUP CONTEXT contained a memory note referring to a "hunter-knotts
+   hook harness" (a git/tooling note about commit hooks). It supplied no
+   person, place, date, or surname bearing on this reading.
+
+4. NO commit messages, no other file names, no pending.json, no repository
+   contents, and no other directory listings were read. I opened exactly the
+   four permitted files and ran no commands.
+
+5. THE TARGET READING IS UNCONTAMINATED, for the trivial reason that I am not
+   offering one. No name from any source - context, memory, or prior knowledge
+   - has been placed onto the target strokes. Where the prompt itself told me
+   the scribe uses an -in suffix on women's surnames, I noted that it is
+   consistent with my terminal evidence but I explicitly refused to let it
+   decide the final letter.
+
+Summary: contamination is PRESENT and affects the CONTROL readings (c1, c2)
+via the folder name "mother-surname". It does not affect the TARGET, which is
+returned as unresolvable.
+
+FINAL CONTROLS: c1=Pater c2=mater | TARGET: unresolvable | CONFIDENCE: low
