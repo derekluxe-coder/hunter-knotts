@@ -56,7 +56,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\progress-gate.py\"",
+            "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\progress_gate_v2.py\"",
             "timeout": 300
           }
         ]
