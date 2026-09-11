@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_08:24</Creator>
+        <Created>2026-09-11T08:24:38.993+02:00</Created>
+        <LastChange>2026-09-11T08:24:56.261+02:00</LastChange>
+        <TranskribusMetadata docId="18790236" pageId="127219693" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=IHRZLWJIKVHFAMZIRSDVMJWY" imageId="108450823"/>
+    </Metadata>
+    <Page imageFilename="03168_02_0019R.jpg" imageWidth="1717" imageHeight="2931">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="179,326 179,658 717,658 717,326"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="528,435 563,442 597,420 611,426 620,419 655,451 715,419 721,357 700,357 673,329 602,373 583,376 573,367 535,373"/>
+                <Baseline points="533,433 559,429 585,425 611,421 638,418 664,415 690,415 717,413"/>
+                <TextEquiv>
+                    <Unicode>N° 9.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="173,656 205,665 228,642 251,658 293,617 318,613 370,626 445,618 475,642 555,618 557,510 422,512 350,579 320,560 284,578 222,516 176,518"/>
+                <Baseline points="179,615 204,613 229,613 254,611 279,611 305,612 330,612 355,611 380,611 405,609 431,609 456,609 481,608 506,607 531,607 557,607"/>
+                <TextEquiv>
+                    <Unicode>Joseph Jochim.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="839,503 839,677 1337,677 1337,503"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="834,630 977,614 1043,642 1111,603 1200,614 1230,643 1275,610 1334,618 1336,569 1219,560 1181,518 1130,565 1061,567 1040,545 947,594 903,554 870,583 836,584"/>
+                <Baseline points="839,627 865,626 891,624 917,621 943,621 970,618 996,617 1022,616 1048,614 1074,613 1101,613 1127,611 1153,609 1179,609 1205,609 1232,609 1258,608 1284,607 1310,607 1337,603"/>
+                <TextEquiv>
+                    <Unicode>Maria Anna Dauelin.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

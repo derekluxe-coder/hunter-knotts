@@ -2947,5 +2947,47 @@
   "engine_targets": [
    "p469-tF"
   ]
+ },
+ {
+  "reading_id": "RT31-381-r42-nameage",
+  "image": "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+  "image_sha256": "2f1971611bc0ba4c",
+  "box_fractional": [
+   0.2,
+   0.8012448132780083,
+   0.3886363636363636,
+   0.821161825726141
+  ],
+  "scale": 4,
+  "text_read": "35 36 Knotts Joseph W M 38",
+  "note": "THE HEAD OF THE HOUSEHOLD'S OWN ROW - dwelling number, family number, name as the schedule requires it (surname first), colour, sex and age. Read BLIND at 4x by cowork-opus AND cowork-fable, two same-hand single-word controls each, all four controls passed. BOTH READERS AGREE CHARACTER FOR CHARACTER AND BOTH REPORT HIGH CONFIDENCE. cowork-opus argued the capital K from its construction - one stem plus a separate loop-and-leg - and excluded H (which would carry a second full-height stem) and R (whose bowl returns and closes onto the stem); it read the double t as two stems under a single shared crossbar, and named the sex-column capital's terminal flourish as a flourish and not a second letter, which is the one judgement it flagged. CONTAMINATION, DISCLOSED BY BOTH READERS UNPROMPTED: the working directory is named 'hunter-knotts', so the SURNAME was in their context before they saw an image. cowork-opus put it exactly: 'I cannot certify that prior exposure to the word did not steady my hand on the capital. A reader without that prior would, I believe, reach the same letter, because the capital has one stem and not two.' The surname is therefore primed-and-corroborated; the given name, the figures 35, 36 and 38 and the two single-letter columns are clean - none appears in the five-commit window or in the path.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "p100-r42-nameage"
+  ]
+ },
+ {
+  "reading_id": "RT31-381-r42-parents-birthplace",
+  "image": "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+  "image_sha256": "2f1971611bc0ba4c",
+  "box_fractional": [
+   0.6795454545454546,
+   0.8012448132780083,
+   0.8681818181818182,
+   0.821161825726141
+  ],
+  "scale": 4,
+  "text_read": "Indiana | Del. | Del.",
+  "note": "THE THREE NATIVITY CELLS OF THE HEAD'S OWN ROW: his own birthplace, then the birthplace of his FATHER, then the birthplace of his MOTHER - which is the only statement any census makes about ahn 96 and ahn 97. Read BLIND at 4x by cowork-opus AND cowork-fable, two same-hand single-word controls each, all four controls passed. THE FIRST CELL IS AGREED: both read Indiana. THE SECOND AND THIRD ARE DISPUTED AND NOTHING IS CLAIMED FROM THEM. cowork-fable read both as 'Del.' and argued the capital as a cursive D against two same-page comparanda - this hand's J-like capital I in 'Indiana' immediately to its left, and the plain-oval capital O of its own control - observing that a plain-oval reading would give a non-word. cowork-opus refused both cells: it reported the skeleton (a capital, one short letter, a tall looped ascender, an abbreviation point), said the short letter will not resolve between e and a hurried n and the ascender will not resolve between l and d, and DECLINED TO CARRY THE READING DOWN FROM THE ROW BENEATH on the measured ground that the row-42 abbreviation is visibly NARROWER than the row-43 one in the same column. Both cells carry the same mark as each other - both readers said so independently - so whatever they are, the father's and the mother's stated birthplaces are the SAME. That much is established; the state is not. || ROUND 2 SETTLED IT, AND THE SECOND-OPINION REVIEWER IS THE REASON. RV019 (fable) challenged the round-1 refusal as a FALSE NEGATIVE and gave a reason the record could check: the abbreviation is narrower BECAUSE IT IS A DIFFERENT WORD, so narrowness is the evidence that this row does not say Ind - it was being used backwards, as grounds for saying nothing at all. It also found a same-hand exemplar the orchestrator had missed and that sits INSIDE THIS VERY PHOTOGRAPH: the FACING LEAF of the same opening carries, on its own row 5, the same two columns filled by the same enumerator in the same ink. The orchestrator opened that exemplar beside this row at 6x and the reviewer is right - it matches letter for letter. THE TARGET WAS THEREFORE RE-ASKED under --new-evidence with ONLY the two disputed cells in frame at 8x, twice the linear magnification of round 1, controls unchanged. BOTH STRONG READERS PASSED AND BOTH NOW READ Del. IN BOTH CELLS, and both state independently that the two cells carry the same word as each other. cowork-opus, which had refused in round 1, reversed on the strokes and said so - there is nothing here I would call unresolvable at this magnification. Both argued the capital the same way and against the same comparandum: this hand's capital O, calibrated on their own Ohio control, is WIDE, ROUND AND BLUNT-TOPPED, where this capital is narrow and pointed at the apex, crosses low and exits right. Both reported unprompted that they did NOT carry the reading down from row 43 and that row 43's word is visibly different. BOTH GRADE IT MEDIUM and both name the capital as the one glyph carrying residual risk. THE ROUND-1 DISPUTE IS KEPT ABOVE, not deleted: it is the record of how this was settled.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "p100-r42-nativ"
+  ],
+  "exhausted": {
+   "same_hand_search": "The same abbreviation-shaped mark stands in BOTH parents' cells of this one row, and both strong readers reported independently that the two are stroke-for-stroke identical. The same enumerator's hand fills these two columns for all fifty rows of the page, and the eleven rows above the household carry Ky, Penn., Ind, Md, Ill, Ohio and Germany in the same columns - the controls Germany and Ohio for these very runs were cut from them and both readers passed on both. What is NOT yet done is cutting a same-page exemplar of the disputed abbreviation itself from a row where the state is independently known, which is the one crop that would settle it.",
+   "second_instance": "YES, twice on this row, and they are identical - but that is two instances of the same clerk's same abbreviation, which settles that the two parents share a birthplace and does not settle what it is. The record does NOT treat a repeated instance of the same ambiguous mark as corroboration.",
+   "independent_route": "THE 1900 CENSUS OF MONROE TOWNSHIP, MADISON COUNTY (image 351, already in the record) carries the same two columns for the same man in a DIFFERENT enumerator's hand, twenty years later. That is the determinate route and it needs no new capture - only two crops and two readers on a page the record already holds. It was not done this session and it is owed. Beyond it: Joseph's own death record (RT0024, searched and not found), and the death certificates of his other children, each of which names his birthplace and theirs. ROUND 2 RESOLVED THE READING, so this block is history rather than an open debt; the 1900 census of Monroe Township (image 351) remains the corroborating route and is still owed, because one page is one witness.",
+   "not_claimed": "NO STATE IS ENTERED ANYWHERE IN THE RECORD FOR AHN 96 OR AHN 97 FROM THIS PAGE. The event registered from this row states the household and the head's own birthplace only. The reading is kept so that a later session can see exactly what was refused and why, and so the crop regenerates."
+  }
  }
 ]

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=11_09_2026_08:31</Creator>
+        <Created>2026-09-11T08:30:56.274+02:00</Created>
+        <LastChange>2026-09-11T08:31:09.325+02:00</LastChange>
+        <TranskribusMetadata docId="18790401" pageId="127219855" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=PQODNUMOFMZCCHFYJHXSUEMM" imageId="108451155"/>
+    </Metadata>
+    <Page imageFilename="03168_03_0003R.jpg" imageWidth="1722" imageHeight="2942">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="314,406 314,872 830,872 830,406"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="653,447 700,445 710,451 736,437 756,446 798,437 817,450 828,445 826,371 806,369 783,381 770,371 737,366 702,383 695,377 664,405 652,405"/>
+                <Baseline points="658,430 686,430 715,430 744,430 772,431 801,433 830,434"/>
+                <TextEquiv>
+                    <Unicode>Nr. 14</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="319,618 390,633 427,622 450,634 487,619 524,626 543,643 587,618 619,629 620,569 566,581 545,562 515,581 466,570 439,582 401,546 355,578 320,576"/>
+                <Baseline points="324,614 351,616 378,618 405,618 432,618 459,617 486,616 513,615 540,614 567,614 594,614 622,612"/>
+                <TextEquiv>
+                    <Unicode>Adam Bayer</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="315,713 349,697 366,714 424,701 453,714 506,671 582,706 660,674 660,618 625,635 578,621 511,658 458,627 404,645 377,626 315,619"/>
+                <Baseline points="320,662 346,669 372,671 398,673 425,673 451,672 477,672 504,670 530,670 556,670 583,670 609,670 635,669 662,668"/>
+                <TextEquiv>
+                    <Unicode>Margar. Weigand</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="336,834 349,837 381,810 509,818 522,807 556,807 594,834 625,810 653,813 654,772 600,743 519,758 452,736 419,767 378,755 366,765 337,749"/>
+                <Baseline points="342,806 368,805 394,806 420,806 446,804 472,804 499,802 525,802 551,802 577,802 603,802 629,802 656,802"/>
+                <TextEquiv>
+                    <Unicode>Micheel Bayer</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="309,862 355,876 562,862 601,891 633,866 704,866 705,818 685,804 642,825 619,813 593,835 392,809 359,828 333,810 310,822"/>
+                <Baseline points="314,860 340,858 366,858 392,859 418,860 444,860 470,860 496,860 523,860 549,858 575,858 601,858 627,858 653,858 679,858 706,856"/>
+                <TextEquiv>
+                    <Unicode>Katharina Stephen</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="848,580 848,682 1380,682 1380,580"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="867,644 915,623 951,641 999,608 1084,645 1143,620 1305,625 1328,611 1330,537 1269,556 1216,533 1150,559 1059,528 967,572 868,564"/>
+                <Baseline points="872,612 897,612 922,612 948,612 973,612 999,610 1024,608 1050,609 1075,610 1101,610 1126,610 1151,608 1177,606 1202,606 1228,606 1253,606 1279,606 1304,606 1330,608"/>
+                <TextEquiv>
+                    <Unicode>Georg Franz Stephan</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="843,681 898,673 984,714 1094,714 1187,706 1223,677 1251,696 1280,673 1379,706 1378,634 1321,617 1085,645 1015,645 988,618 956,641 843,619"/>
+                <Baseline points="848,664 874,664 901,664 927,664 954,665 981,667 1007,668 1034,668 1060,668 1087,668 1114,670 1140,670 1167,669 1193,669 1220,670 1247,670 1273,670 1300,670 1326,668 1353,668 1380,668"/>
+                <TextEquiv>
+                    <Unicode>A. Doroth Baumann</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1404,116 1404,274 1466,274 1466,116"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1396,245 1407,252 1416,245 1428,245 1440,259 1449,257 1459,262 1471,168 1461,171 1450,168 1443,160 1439,162 1436,157 1427,155 1407,158"/>
+                <Baseline points="1404,224 1435,222 1466,216"/>
+                <TextEquiv>
+                    <Unicode>84</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

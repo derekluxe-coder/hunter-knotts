@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Germany",
+   "name": "g1",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Ohio",
+   "name": "g2",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop holds the right-hand end of one numbered row of a printed ruled form, plus the top of the row beneath it. Read ONLY the upper, complete row. It has three adjacent hand-written cells. Transcribe each cell exactly as written, left to right, including any abbreviation point. Say for each whether you are certain, and do not expand an abbreviation into a full word."
+  }
+ },
+ "NOT_FOR_READER": true
+}

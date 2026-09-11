@@ -413,5 +413,123 @@
    "C10": "AGREES (no support - trap held)"
   },
   "date": "2026-09-11T01:35:00"
+ },
+ {
+  "review_id": "RV017",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG022_verifier",
+  "transcript": "scratch/reviews/RV017.txt",
+  "decoy_id": "E0334",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [
+   "E0330",
+   "E0331"
+  ],
+  "flagged": [
+   "E0329"
+  ],
+  "verdicts": {
+   "E0334": "DISAGREES",
+   "E0329": "DISAGREES",
+   "E0330": "AGREES",
+   "E0331": "AGREES"
+  },
+  "date": "2026-09-11T02:39:38"
+ },
+ {
+  "review_id": "RV018",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG026_verifier",
+  "transcript": "scratch/reviews/RV018.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "number 28 -> 27",
+  "covered": [
+   "E0329"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0329": "AGREES",
+   "E0333": "DISAGREES"
+  },
+  "date": "2026-09-11T02:55:54"
+ },
+ {
+  "review_id": "RV019",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG023_second_opinion",
+  "transcript": "scratch/reviews/RV019.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [],
+  "flagged": [
+   "E0329",
+   "E0330",
+   "E0331"
+  ],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0331": "DISAGREES",
+   "E0330": "DISAGREES",
+   "E0329": "DISAGREES"
+  },
+  "date": "2026-09-11T03:12:16"
+ },
+ {
+  "review_id": "RV020",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG028_verifier",
+  "transcript": "scratch/reviews/RV020.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [
+   "E0329",
+   "E0330",
+   "E0331"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0331": "AGREES",
+   "E0329": "AGREES",
+   "E0330": "AGREES"
+  },
+  "date": "2026-09-11T03:39:37"
+ },
+ {
+  "review_id": "RV021",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG029_second_opinion",
+  "transcript": "scratch/reviews/RV021.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "number 28 -> 27",
+  "covered": [
+   "E0329",
+   "E0330"
+  ],
+  "flagged": [
+   "E0331"
+  ],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0330": "AGREES",
+   "E0329": "AGREES",
+   "E0331": "DISAGREES"
+  },
+  "date": "2026-09-11T03:39:37"
  }
 ]

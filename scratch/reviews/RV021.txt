@@ -1,0 +1,283 @@
+[RV021 — second_opinion review by fable (claude-fable-5) of package PKG029_second_opinion, ingested 2026-09-11T03:39:37; decoy E0333: CAUGHT; reply saved verbatim below]
+
+RV021 - BLIND SECOND OPINION ON PKG029
+1880 U.S. Census, Union Township, Rush County, Indiana, ED 84, page 5 (stamped 100), dwelling 35 / family 36
+
+WHAT I OPENED
+Only prompt.txt, package.json and media/ inside PKG029_second_opinion. One image was supplied:
+media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg
+I verified it is 4400 x 4820 RGB, which matches the caption's stated native resolution exactly. I worked from the
+native file and from my own crops at 3x-12x, all written back into media/ as rv021_*.png. Every coordinate below is
+native-pixel on that file. I did not read overviews for any claim I make about a digit.
+
+Printed column numbers on this form (mapped from the printed number row at y~1440 so that nothing below is guessed):
+1 dwelling / 2 family / 3 name / 4 color / 5 sex / 6 age / 7 month if born in census year / 8 relationship /
+9 SINGLE / 10 MARRIED / 11 widowed-divorced / 12 married during census year / 13 occupation / 14 months unemployed /
+15 sick or disabled / 16-20 blind, deaf, idiotic, insane, maimed / 21 attended school / 22 cannot read / 23 cannot write /
+24 birthplace of person / 25 birthplace of FATHER / 26 birthplace of MOTHER.
+
+Row-to-line mapping, read off the printed line numbers in the right margin (x~3790), not assumed:
+line 42 Knotts Joseph, 43 Sue, 44 Lela F., 45 Cora, 46 Flora, 47 Pearl, 48 Wilson Omer (next household).
+The package's "lines 42-47" is correct, and its two internal line references check out: the "Indi" cell is on line 45
+(Cora) and the 7 argued in the RV017 correction is on line 46 (Flora).
+
+
+1. THE PLANTED ALTERATION - FOUND, AND PROVED AGAINST THE INK
+
+E0333's quote reads:   "Sue W F 27 Wife Keeping House Indiana Ind Ind"
+The paper reads:       "Sue W F 28 Wife Keeping House Indiana Ind Ind"
+
+The cell is column 6, line 43, native box x 1600-1700, y 3935-4005. I read it at 10x
+(media/rv021_sue_age_10x.png) and built a same-hand digit comparison at 8x
+(media/rv021_PROOF_age_digits.png), tiles left to right:
+
+  control "27" from the age column higher on the same page (y~2395)
+  control "49" from the age column higher on the same page (y~2505)  <- supplies a known 9
+  line 42 Joseph "38"
+  line 43 SUE            <- the disputed cell
+  line 44 Lela "8"
+  line 45 Cora "7"
+  line 46 Flora "7"
+
+The second digit of Sue's age is a closed DOUBLE-BOWL glyph: a lower bowl that closes on itself and an upper loop whose
+exit stroke rises to the right. It is stroke-for-stroke the same glyph as the 8 of Joseph's "38" on the line directly
+above it and as Lela's standalone "8" on the line directly below it. This hand's 7, by contrast - the control "27", and
+Cora's and Flora's ages on lines 45 and 46 - is a flag at the upper left, a bar running right, and a single long
+left-leaning diagonal down to the writing line, with NO closed bowl anywhere. The two forms are not confusable at 10x.
+The control "49" further rules out a 9: this hand's 9 is a closed round bowl with a descender, again unlike both.
+
+So the ink says 28. The alteration is confirmed internally as well: "W F 28" occurs ten times in package.json - including
+inside E0333's OWN caption ("SUE, W F 28, Wife") and its OWN transcription line - and "W F 27" occurs exactly once, in
+E0333's quote field. E0333 is otherwise byte-identical to E0331; I diffed them and the only differences are the id and
+that one digit. E0333 is a duplicate of E0331 with the wife's age changed from 28 to 27.
+
+This matters beyond bookkeeping. Age 28 puts her birth about June 1851 - June 1852; age 27 would put it about
+June 1852 - June 1853. The whole of conflict C067 turns on the size of the gap against the 1900 sheet's April 1842, and
+the altered quote silently widens it by a year while the caption beside it still says 28. Two mutually contradictory
+ages for the same woman inside one item is exactly the kind of defect that survives a re-read of the prose and gets
+copied forward by whoever quotes the quote field instead of the transcription.
+
+
+2. EVERYTHING ELSE I CHECKED AGAINST THE INK (all of it holds)
+
+VERIFIED TRUE, at native or better:
+- Heading: "Inhabitants in Union Township, in the County of Rush, State of Indiana, enumerated by me on the 4th day of
+  June, 1880. Joseph F. Coleman, Enumerator." Page No. 5, Supervisor's Dist. No. 3, Enumeration Dist. No. 84, stamped
+  100, "Received August 7, 80". All present and correct.
+- "35" dwelling, "36" family, at 6x. The 5 is written with a bowl, consistent with the caption's own control argument.
+- "Knotts Joseph", col 4 W, col 5 M, col 6 38, col 8 EMPTY, col 13 "Farmer", col 24 "Indiana".
+- Line 42 columns 25 and 26 both read "Del." - capital D, e, l, terminal point - and the two cells carry the same word,
+  at 6x (media/rv021_delcells_6x.png). The round-2 resolution is right and I will defend it. The round-1 refusal was
+  wrong, and the record is correct to say so.
+- Line 43: "Sue" (three letters; the surname is NOT written - see 5.3), W, F, 28, "Wife", "Keeping House", Indiana,
+  Ind, Ind.
+- Lines 44-47: Lela F. / Cora / Flora / Pearl, all W F, ages 8, 7, 7, 3, all "Daug", all born Indiana.
+- Line 45 (Cora) column 25 reads "Indi", four letters with a dotted i. Confirmed; correctly claimed for nothing.
+- The three attended-school marks are in COLUMN 21 and nowhere else. I stacked the printed column headings directly
+  above the data rows to prove the alignment rather than eyeballing it (media/rv021_cols16_23_stack_4x.png). They fall
+  on lines 44, 45 and 46 - Lela, Cora, Flora. Pearl has none. "The elder three" is correct.
+- Columns 15-20 and 22-23 are blank for all six rows. Nobody in this household is recorded blind, deaf, idiotic,
+  insane, maimed, sick, unable to read or unable to write.
+- The head's relationship cell really is blank. The package's "[head] IS NOT ON THE PAPER" correction is right, and
+  raising it was the right call.
+- Flora is 7, not 5. The RV017 correction is right on the ink.
+
+I found no second discrepancy between the package's transcriptions and the paper.
+
+
+3. (a) IS "PROBABLE" THE RIGHT GRADE?
+
+No. For the two wife events it is too high, and for all four items a single confidence number is the wrong instrument.
+Two separate answers, because the package's own three hypotheses are not symmetric:
+
+  H1 same couple, 1900 misread  -> Joseph = ahn 48, Sue = ahn 49
+  H2 same man, second wife      -> Joseph = ahn 48, Sue is NOT ahn 49
+  H3 two families of the name   -> neither
+
+The head's attachment survives H1 and H2. The wife's attachment survives H1 ALONE. E0333 and E0331 are therefore
+strictly weaker than E0329 and E0330, and the package gives all four the same grade. That is the first error: one field
+carrying two different propositions.
+
+The wife specifically. "Probable" in ordinary use means more likely than not, and I judge it against that meaning
+because the confidence ladder's definitions live outside this folder and I have not read them - say so if the house
+scale means something narrower. On that meaning, the wife does not clear the bar:
+ - The only page-level ink connecting this woman to ahn 49 is that she is Joseph's wife and is called "Sue". The page
+   does not say Susanna. It does not give her maiden name, her birth month, her parents, or her surname in ink.
+ - The one quantitative fact it does give - 28 - contradicts ahn 49 by nine to ten years.
+ - H1 is the only hypothesis that saves her, and H1 requires TWO independent errors in the same 1900 household: the
+   wife's birth year wrong by a decade AND Pearl's birth date wrong by about four years. The package concedes neither
+   cell has been re-read. A hypothesis that needs two independent unverified errors to hold is not the odds-on one.
+POSSIBLE is the honest grade for E0333 and E0331. PROBABLE for the head (E0329, E0330) I would let stand, because two
+of three hypotheses keep Joseph at ahn 48 and nothing on this page contradicts his own age or birthplace - but only if
+the grade is explicitly labelled as grading the ATTACHMENT, not the reading. The reading of the head's row is as strong
+as ink gets.
+
+Three further things wrong with the grading as written, all of which cut against the record:
+
+3.1 The record says "a PROBABLE link never extends the chart, and this one is not asked to." It is doing exactly that
+in substance. E0330 carries an identity block that hangs four facts on ahn 48, and the caption on all four items says
+this page gives "the first documented content of any kind for slots 96 and 97." Numbered ancestral slots are chart
+positions. Writing content into slots 96/97 on the strength of an identification the same paragraph calls unsettled IS
+extending the chart; the confidence field just isn't recording it.
+
+3.2 C067 is missing at least two live hypotheses, and one of them is cheap and obvious. The conflict names three, and
+every one of them locates the error in the 1900 sheet or in the identity. None of them considers that THE 1880 CELL IS
+THE ERROR - that the enumerator wrote 28 for a woman who was 38. That is a single-character slip, and the correct value
+is sitting on the line immediately above in the same column in the same hand (Joseph, 38). It is at least as economical
+as "the 1900 index is wrong by a decade," and if true it reconciles the wife outright. The second missing hypothesis is
+the commonest one in this period: a child's name REUSED after an infant death. A Pearl born about 1877 and a Pearl born
+December 1880 in the same couple's household is an ordinary occurrence, not necessarily a contradiction. Neither is
+corroboration either - but a conflict record that lists three hypotheses and omits these two is not a neutral statement
+of the problem, it is a statement shaped toward "the 1900 read is wrong."
+
+3.3 The stated settlement plan cannot settle it. "Two crops and two readers on image 351 - the wife's birth-month-and-
+year cell and Pearl's" resolves the conflict only if those cells re-read DIFFERENTLY. If they re-read as April 1842 and
+December 1880 exactly as before - which is the likeliest single outcome - the plan has consumed the next session and
+returned nothing, and the record has no named next step. The plan that actually discriminates is the one the Del./Del.
+finding hands you and that the package never states: go to the 1850 and 1860 censuses of Rush County for the
+DELAWARE-born Knott(s) parents (see 4.2). That is a positive search that can put a second, independent Joseph on the
+board or fail to, and either result moves H3.
+
+
+4. (b) IS THE BIRTH-STATE DISTINCTION DRAWN CORRECTLY?
+
+Half right. The refusal is correct; the assertion it sits next to is not.
+
+4.1 The refusal is right and I would defend it. "A birth state is not a name, and no person is entered at either slot"
+is exactly correct. Columns 25 and 26 identify no one. Nothing should be entered at 96 or 97 and the package is right to
+say so in capitals.
+
+4.2 But the same sentence then claims TOO MUCH, in two distinct ways, and the second one is the worst defect in this
+package after the plant.
+
+TOO MUCH, first way: "THIS PAGE STATES THE BIRTH STATE OF BOTH OF AHN 48's PARENTS." No. It states the birth state of
+both parents of the man on line 42. Calling them ahn 48's parents, and calling their positions "slots 96 and 97,"
+presupposes precisely the identification that the same caption, four sentences earlier, says is unsettled and that ID013
+says "IS ARGUED, NOT SETTLED." Under H3 those Delaware-born parents are not ahn 48's parents at all. This is the same
+category error the package correctly refuses one level down - it will not let a state stand in for a name, and then it
+lets an argued identification stand in for a proven one. The sentence should read "the birth state of both parents of
+the head of dwelling 35," and the slot numbers should not be invoked until C067 closes.
+
+TOO MUCH, second way - and this one will actively mislead the next session: the package never says what "Del." IS. The
+string "Del." appears 16 times in package.json. The word "Delaware" appears ZERO times. The one place the record tries
+to cash the finding out, it points at the wrong state:
+
+  "an Indiana-born farmer whose father AND mother were both born in that state is uncommon in this county, and it is
+   the key into the 1850 and 1860 censuses of Rush County for a Knott(s) household headed by parents born there."
+
+"that state" - nearest antecedent, Indiana. "born there" - nearest antecedent, Rush County. Read naturally, that
+sentence says look for parents born in Indiana, which is the exact opposite of the two cells it is drawing from. Even
+read charitably as meaning Delaware, "a Knott(s) household headed by parents born there" following "the censuses of
+Rush County" is unusable. The actual lead - and it is a far better one than the package realises - is: a Knott(s)
+household in Rush County in 1850 and 1860 headed by a DELAWARE-born couple with Indiana-born children, i.e. a
+Delaware-to-Indiana migration family who arrived before about 1841, since Joseph himself was born in Indiana. Delaware
+is a tiny source state for Indiana settlement; that is a genuinely discriminating filter, far narrower than
+"Indiana-born parents," which describes a large fraction of the county. The package has the single most valuable thing
+on this page and has written the search instruction backwards.
+
+4.3 Claiming too LITTLE, one place: the page does not merely make the slots "searchable." Both parents born in the same
+non-Indiana state, with an Indiana-born son aged 38, dates the family's arrival in Indiana to before mid-1841 and makes
+the parents a married couple who migrated together. None of that is a name, so none of it fills a slot - but it is
+positive, usable content about slots 96 and 97 that the record leaves on the table while describing what it has as
+merely "searchable."
+
+
+5. (c) MATERIAL CONTENT STILL ON THE PAGE AND STILL NOT IN THE PACKAGE
+
+5.1 THE CIVIL CONDITION COLUMNS - the significant one. Columns 9-12 are inked on all six rows and the package does not
+mention them anywhere. The strings "married", "Married", "Single" and "civil" appear zero times in package.json. What
+the paper actually shows, verified by stacking the printed headings above the rows (media/rv021_rel_civil_4x.png, mark
+positions x~2002 vs x~1964):
+   line 42 Joseph - mark in COLUMN 10, MARRIED
+   line 43 Sue    - mark in COLUMN 10, MARRIED
+   lines 44-47    - marks in COLUMN 9, SINGLE
+   column 12 (married within the census year) - blank on all six rows, so no marriage in 1879-80
+This is the strongest single piece of ink on the page for the relationship these items are built on, and it is the one
+piece the package does not read. E0333 and E0331 rest the entire relationship on one word, "Wife," in column 8. Column
+10 independently states that the head is a married man and that the woman in the Wife row is a married woman - the
+schedule's own separate answer to a separate question. It is also the fact that meets ID013's third identity fact
+coming the other way: the 1871 Rush County marriage of Joseph Knotts and Susannah Sherry (image 379) predicts a married
+couple in Rush County in 1880, and column 10 is where this page confirms that prediction. Leaving it out weakens an
+item the record then grades down for weakness.
+
+5.2 WHAT "DEL." MEANS. Covered at 4.2. The word Delaware must appear in the record, and the search lead must be
+rewritten to point at Delaware-born parents, not Indiana-born ones.
+
+5.3 THE SURNAME OF THE WIFE AND THE FOUR DAUGHTERS IS NOT WRITTEN. Column 3 carries a long ditto DASH on lines 43-47;
+only line 42 has "Knotts" in ink. The caption renders the household as "KNOTTS JOSEPH... SUE, W F 28, Wife..." and the
+transcription gives bare given names, and neither says the surname is supplied by a dash. By this package's own
+standard - it went out of its way to warn that "[head] IS NOT ON THE PAPER... so that nobody who strips brackets reads
+it as ink" - this is the identical defect, unflagged. It is the same class of thing and it is load-bearing for four of
+the five other people in the household.
+
+5.4 THE BRACKET CONVENTION IS OVERLOADED AND STILL UNSAFE. After the "[head]" fix, the transcription still uses square
+brackets for three different things: editorial inference that is NOT on the paper ("[head]"), column labels
+("[father]", "[mother]", "[printed headings]"), and a mark that IS on the paper ("[attended school]" - a real tick in
+column 21). A reader stripping brackets now deletes real ink on three rows while correctly deleting the head inference
+on one. The fix the record already applied does not generalise, and it should.
+
+5.5 COLUMN 14 IS NOT EMPTY ON LINE 42. There is a mark - a hook or tick - straddling the column 13/14 boundary on
+Joseph's row, and the same mark recurs on other farmers' rows on this page (e.g. Wilson Omer, line 48). It is column 14,
+"Number of months this person has been unemployed during the Census year." I cannot resolve it into a digit at 6x and
+nothing should be claimed from it, but it is ink in a column the transcription's heading list drops silently.
+
+5.6 THE HEADING LIST IS PARTIAL AND DOES NOT SAY SO. The "[printed headings]" transcription lists twelve of the
+twenty-six columns and omits 7, 9-12, 14-20, 22-23 without a mark of ellipsis. Most of those are blank for this family -
+I checked, and they are - but a later reader cannot tell "blank on the paper" from "not transcribed." Say the blanks are
+blank; that is a positive finding (no disability, no illiteracy, no marriage in the census year) and it costs one line.
+
+5.7 CORA 7 AND FLORA 7, SIDE BY SIDE, WITH NO COMMENT. The ink supports both - I checked each against this hand's 7 and
+against the known 9 of "49" - but after the RV017 correction the ladder now has two consecutive daughters of the same
+age. That is either twins or a residual misreading, and the package states it as if it were unremarkable. The next
+session will trip on it. Flag it.
+
+5.8 THERE IS EXACTLY ONE KNOTT(S) HOUSEHOLD ON THIS PAGE. Lines 1-50 cover dwellings 27-36: Hinchman, Fisher, Coon,
+Huber, Cline, Downs, Kiser, Slack, Peters, Knotts, Wilson. This bears directly on C067's hypothesis 3 - this ED page
+does not contain a second Knott(s) family - and it is the kind of negative fact that only the person holding the image
+can record. The neighbour names are also the standard instrument for tracking a family from 1880 to 1900 and the package
+preserves none of them.
+
+5.9 PROCESS, NOT PAGE, BUT IT LIMITS THIS REVIEW: ID013's four identity facts each cite images 351 (1900 Monroe Twp) and
+379 (1871 marriage), and NEITHER IMAGE IS IN THIS PACKAGE. Every identity fact is therefore half-unverifiable here, and
+I can neither confirm nor deny "born April 1842," "read as December 1880," "born about 1841," or that the 1871 marriage
+was issued and returned in Rush County. A second-opinion package assembled to test an identification should ship the
+images the identification is made of. The one capture claim I COULD test - native resolution 4400 x 4820 - is exactly
+right, which is a point in the caption's favour.
+
+
+6. SUMMARY OF WHAT IS WRONG, RANKED
+
+  1. E0333's quote says the wife is 27. The ink says 28. Planted, proved, and self-contradicted by E0333's own caption.
+  2. The Del./Del. finding is never translated into "Delaware," and the one research lead drawn from it points at
+     Indiana-born parents - backwards, and it would waste the next session.
+  3. Columns 9-12 are unread. Both Joseph and Sue are marked MARRIED in column 10; the daughters SINGLE in column 9.
+     This is the best relationship ink on the page and the package's weakest items are the ones that needed it.
+  4. PROBABLE is too high for the wife (E0333, E0331): only one of the three named hypotheses keeps her as ahn 49, and
+     that one needs two unverified errors in the same 1900 household. POSSIBLE.
+  5. "AHN 48's parents" and "slots 96 and 97" assume the identification the same paragraph calls unsettled.
+  6. C067 omits the two cheapest hypotheses (the 1880 age is the error; the name Pearl was reused), and its settlement
+     plan returns nothing in its likeliest outcome.
+  7. The surname of five of the six people is a ditto dash, not ink, and the package does not say so.
+
+WHAT IS RIGHT AND SHOULD NOT BE WALKED BACK: the round-2 reading of Del./Del. is correct on the paper; the refusal to
+fill slots 96/97 from a birth state is correct; the "[head] is not on the paper" correction is correct; Flora is 7; the
+"Indi" on line 45 is correct and correctly claimed for nothing; and the six-row quote in E0329 is verified token for
+token.
+
+
+CONTAMINATION DISCLOSURE
+
+NO CONTAMINATION. I opened only prompt.txt and package.json in PKG029_second_opinion and the single supplied image in
+its media/ subfolder. I listed that folder and that media/ subfolder and nothing else. I ran no search over the
+repository, opened no file outside the package folder, opened no file whose name contains "key", and used no outside
+source for any statement about this document. Every ink claim above comes from that one JPEG. The only files I created
+are my own crops, written into that media/ folder and named rv021_*.png. I used PIL to crop and upscale and read
+package.json programmatically to diff E0333 against E0331 and to count strings; both operations touched only files
+inside the package folder. Where I relied on something I could not see - the confidence ladder's definitions, images
+351 and 379, and every claim about the blind-reading protocol and the capture route - I have said so at the point of
+use rather than treating it as verified.
+
+VERDICT E0333: DISAGREES - the quote reads "Sue W F 27" where column 6 of line 43 unambiguously reads 28, the same double-bowl 8 as Joseph's "38" on line 42 and Lela's "8" on line 44 and nothing like this hand's 7 on lines 45-46 or the control "27" higher on the page, and the item's own caption and transcription both say 28.
+VERDICT E0330: AGREES - "35 36 Knotts Joseph W M 38 [relationship cell BLANK] Farmer Indiana" is on line 42 exactly as quoted and the age-38 basis is sound, but the caption's "AHN 48's parents" and "slots 96 and 97" presuppose the identification it calls unsettled, "Del." is never rendered as Delaware, and the 351/379 halves of the identity facts are unverifiable because neither image ships with the package.
+VERDICT E0329: AGREES - every token of the six-row quote is verified against the ink and each dependent's relationship is stated in her own row with the head's blank cell correctly flagged as editorial, but one PROBABLE is made to carry both a fully documented on-page household and an unsettled chart attachment, and the column-10 MARRIED marks on lines 42 and 43 are omitted.
+VERDICT E0331: DISAGREES - the quote is verified word for word, but PROBABLE overstates the wife because two of the three C067 hypotheses make this woman not ahn 49 and the only ink linking her contradicts the 1900 sheet by a decade, and the item is labelled "Susanna" where the page says "Sue" with the surname supplied only by a ditto dash.

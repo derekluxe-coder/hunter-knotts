@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Germany",
+   "name": "g1",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Ohio",
+   "name": "g2",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop holds the left-hand end of one numbered row of a printed ruled form, plus fragments of the rows above and below. Read ONLY the middle, complete row. Transcribe every hand-written figure and word in it, left to right, in the order they stand on the paper. Say which characters you cannot resolve."
+  }
+ },
+ "NOT_FOR_READER": true
+}

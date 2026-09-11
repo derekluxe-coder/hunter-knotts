@@ -15527,5 +15527,329 @@
   },
   "answer": "Heinleinin (capital unresolved H/W; skeleton ?einleinin)",
   "confidence": "low"
+ },
+ {
+  "run_id": "p100-r42-nativ__cowork-opus__20260911_020653",
+  "target_id": "p100-r42-nativ",
+  "reader": "cowork-opus",
+  "ts": "20260911_020653",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    2990,
+    3862,
+    830,
+    96
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3355,
+     2066,
+     225,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3558,
+     2066,
+     170,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ohio",
+   "c2": "Germany"
+  },
+  "answer": "Indiana, unresolvable, unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "p100-r42-nativ__cowork-fable__20260911_020654",
+  "target_id": "p100-r42-nativ",
+  "reader": "cowork-fable",
+  "ts": "20260911_020654",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    2990,
+    3862,
+    830,
+    96
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3355,
+     2066,
+     225,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3558,
+     2066,
+     170,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ohio",
+   "c2": "Germany"
+  },
+  "answer": "Indiana, Del., Del.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "p100-r42-nameage__cowork-opus__20260911_020654",
+  "target_id": "p100-r42-nameage",
+  "reader": "cowork-opus",
+  "ts": "20260911_020654",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    880,
+    3862,
+    830,
+    96
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3355,
+     2066,
+     225,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3558,
+     2066,
+     170,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ohio",
+   "c2": "Germany"
+  },
+  "answer": "35 36 Knotts Joseph W M 38",
+  "confidence": "high"
+ },
+ {
+  "run_id": "p100-r42-nameage__cowork-fable__20260911_020655",
+  "target_id": "p100-r42-nameage",
+  "reader": "cowork-fable",
+  "ts": "20260911_020655",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    880,
+    3862,
+    830,
+    96
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3355,
+     2066,
+     225,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   },
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3558,
+     2066,
+     170,
+     112
+    ],
+    "scale": 4,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Germany",
+   "c2": "Ohio"
+  },
+  "answer": "35 36 Knotts Joseph W M 38",
+  "confidence": "high"
+ },
+ {
+  "run_id": "p100-r42-nativ__cowork-opus__20260911_031258",
+  "target_id": "p100-r42-nativ",
+  "reader": "cowork-opus",
+  "ts": "20260911_031258",
+  "new_evidence": "ROUND 2 ON A SHARPER INSTRUMENT, after a blind second-opinion reviewer challenged round 1. Round 1 put all THREE nativity cells of this row in one crop at 4x, so each abbreviation was small; one reader resolved them and the other refused, giving only a skeleton, and the record recorded the target as DISPUTED and claimed nothing. The reviewer (RV018) argued that the refusal was a false negative and - this is the new evidence - located a same-hand exemplar the orchestrator had missed: the FACING LEAF of the same opening is inside the same captured photograph, and its own row 5 carries the same two columns filled by the same enumerator in the same ink. This re-ask cuts ONLY the two disputed cells, at 8x rather than 4x, which is twice the linear magnification on the letters that carry the answer. The controls are unchanged and both readers passed them in round 1.",
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    3330,
+    3852,
+    470,
+    108
+   ],
+   "scale": 8,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3355,
+     2066,
+     225,
+     112
+    ],
+    "scale": 8,
+    "padded": false
+   },
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3558,
+     2066,
+     170,
+     112
+    ],
+    "scale": 8,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ohio",
+   "c2": "Germany"
+  },
+  "answer": "Del. | Del. (both cells the same word)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "p100-r42-nativ__cowork-fable__20260911_031259",
+  "target_id": "p100-r42-nativ",
+  "reader": "cowork-fable",
+  "ts": "20260911_031259",
+  "new_evidence": "ROUND 2 ON A SHARPER INSTRUMENT, after a blind second-opinion reviewer challenged round 1. Round 1 put all THREE nativity cells of this row in one crop at 4x, so each abbreviation was small; one reader resolved them and the other refused, giving only a skeleton, and the record recorded the target as DISPUTED and claimed nothing. The reviewer (RV018) argued that the refusal was a false negative and - this is the new evidence - located a same-hand exemplar the orchestrator had missed: the FACING LEAF of the same opening is inside the same captured photograph, and its own row 5 carries the same two columns filled by the same enumerator in the same ink. This re-ask cuts ONLY the two disputed cells, at 8x rather than 4x, which is twice the linear magnification on the letters that carry the answer. The controls are unchanged and both readers passed them in round 1.",
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    3330,
+    3852,
+    470,
+    108
+   ],
+   "scale": 8,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3355,
+     2066,
+     225,
+     112
+    ],
+    "scale": 8,
+    "padded": false
+   },
+   {
+    "image": "scratch/n11/knotts_1880_rush.jpg",
+    "base": null,
+    "region": [
+     3558,
+     2066,
+     170,
+     112
+    ],
+    "scale": 8,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Germany",
+   "c2": "Ohio"
+  },
+  "answer": "Del. Del. (both cells the same word)",
+  "confidence": "medium"
  }
 ]

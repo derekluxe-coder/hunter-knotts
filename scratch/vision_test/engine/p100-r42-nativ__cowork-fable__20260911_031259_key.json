@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Germany",
+   "name": "g1",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Ohio",
+   "name": "g2",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop holds the last two hand-written cells of one numbered row of a printed ruled form, at high magnification, with the tops of the row beneath showing at the bottom edge. Read ONLY the upper, complete row. Transcribe each of its two cells exactly as written, left to right, letter by letter, including any terminal point. State whether the two cells carry the same word as each other. Do not expand an abbreviation into the full word you think it stands for, and do not assume the upper row carries the same word as the row beneath it."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -108,13 +108,34 @@ Manifest note: these entries' base_id is a source reference (tk:03161_03_0018 et
 NOT a reading-server IIIF key — the reading engine must re-aim from the frame + region
 fields if it wants server-side re-cuts.
 
-## 4c. THE 03168 FAMILY-BOOK H SECTION — LOCATED (was 5.4)
+## 4c. THE 03168 FAMILY-BOOK H SECTION — CORRECTED 11 Sep ~02:20 (supersedes the 0012-right-half claim)
+
+THE OLD CLAIM (G ends left, H heading bottom-left, H list fills 0012's right
+half) IS WRONG - measured, not argued:
+- Ink columns on 0012's right page middle (x1660-3150, y700-2045): 0-1 dark
+  pixels per column. The right page is BLANK; its only darkness is the scan
+  border (x>3150 solid strip) and top/bottom shadow bands.
+- Row-cluster test on 0012's left bottom (y1850-2727, x300-1500): ZERO
+  text-like clusters (the G region above gives 18). The "H heading at bottom
+  left" was shadow.
+- Titan AGREES: two dedicated right-half reads (docIds 18789718, 18789895)
+  both returned terminal empty transcripts (688-byte no-line XML - not wedged,
+  FINISHED with nothing); the full-frame reads never emit right-half lines.
+  Do not re-pay for 0012's right half. The H names Heinrich/Haeberle/Hiller/
+  Haecker/Hagenbuch listed in old 4c were misplaced - the real H rows sit on
+  0013's LEFT page (Hassfurter/Hofmann/Hemmerich/Hepp/Heinrich/Hochrein...).
+THE H SWEEP TARGET IS 03168_01_0013 (left page confirmed, right page = I/J
+per letter geography 0004-B 0007-D 0010/11-G 0012-G-only 0013-H+I/J).
+Its Sep-2 read (102 lines) already holds the Hein-shapes below; a fresh read
+is queued anyway.
 
 - The surname-index H section of 03168_01 lives ENTIRELY on frame 0012 (on disk at
   scratch/matricula/03168_01_0012.jpg): G ends mid-left-page, the big H heading sits at
   the BOTTOM of the left half, and the full H list fills the right half (Heinrich,
   Häberle, Hiller, Häcker, Hagenbuch, Hergert, Hessdoerfer...). Frame 0013 starts I/J,
   so 0012 is the complete H sweep for this source.
+  [SUPERSEDED 11 Sep ~02:20 - see the corrected 4c above: 0012 is G-only, both its
+  right page and bottom-left are blank/shadow. The H list is on 0013's left page.]
 - The Sep-2 machine read of 0012 (tk_results/03168_01_0012.txt, 698 bytes) captured
   almost none of this — treat the H block as UNREAD at certifiable grade.
 - Crops cut and logged: crop_20260910_201739_08.jpg (right half, native scale, the H
@@ -312,6 +333,180 @@ CONSEQUENCES (all lead-grade, but the arithmetic is tight):
 
 NOTE: a concurrent lane is re-reading 03159_04 frames (the record lane's
 native-res debt) - same collection, shared queue. Not prep scope; untouched.
+
+### 6j. STRUCTURE RE-LEARNED (11 Sep ~02:25 - two wrong models fixed, measured)
+
+MODEL NOW (margin page numbers + letter sampling, all measured tonight):
+- 03168_01 = THE SURNAME INDEX A-Z, frames 0003-0035 (A@0003, B@0004-05,
+  C@0006, D@0007, E/F@0008-09, G@0010-12, H@0012-13, I/J@0013-14, K@0016-17,
+  ...N@0023R(p.30 index), R@0026R(p.33 index), W@0024R/0035, ~Z by 0035).
+  Index rows = husband / wife / WIFE'S PARENTS / page refs. 0012 = G-only
+  (see corrected 4c). Tail frames 0024-0035 are ONE-LIVE-PAGE spreads
+  (left blank) - profile before reading, read only the live page.
+- 03168_02 = the household TABLES (Arlet@0003 onward, B-households with
+  1820-1852 child-dates @0013-0030, Baeumlein households pp.64-82), also
+  one-live-page-per-frame (rights live, lefts blank). 02_0000 is a strip.
+- Cross-links found tonight in the INDEX tail reads (all lead-grade):
+  * 0023R (N-index p.30): "Niller Kath. Margaretha x NICLAUS BRUNNER" - a
+    Brunner husband under an N-wife; also Niclaus/Niklaus households.
+  * 0026R (R-index p.33): Rahm Kaspar x Elisabetha Werner; "Kaspar GLUECKORF"
+    listed (Glueckert thread); wives' families include Baaeslein/Balheller/
+    Balzeller/Bulheller (the Baeumlein cluster spellings).
+  * 0035 (W-index, transcript existed): WOHLFART GEORG x [daughter of PETRUS
+    BRUNNER & BARBARA SACK] refs 35.16.29.40 (this is the KWS household of
+    section 3); "Marg. Baeuslein"; "Joh. Kaspar Goiling"; A. Marg.
+    Henneberger; a 1677 date; refs 146/152/154/156/158/159 cluster.
+- 03168_01_0017 crop cut: "Kaspar Haeuntein" = HEINLEIN-SHAPE #8 (first name
+  Kaspar!) - crop 021447 series in manifest.
+- FRAME-READING PROTOCOL (learned on paid reads): full-spread reads FRAGMENT
+  on this register (0024 gave 23 lines top-right only). Halve the frame,
+  ink-profile both halves (interior x100..W/2-100 / xW/2+100..W-100,
+  y450-2300, threshold <170, >3% = live), read ONLY live pages. 0012R/0025L
+  taught the inverse lesson: empty XML = blank page, do not re-pay.
+- IN FLIGHT: 02_0001R/0002R (tables pp.~1-4 = KASPAR'S p.4 target),
+  02_0007R/0009R/0019R.
+
+### 6k. TABLES LOCATED + BR-BLOCK PINNED (11 Sep ~02:30)
+
+RESOLVED STRUCTURE (measured tonight, supersedes 6h's guess about 01-tail):
+- 03168_01_0003 -> 03168_02_0002 = THE INDEX, A-Z, ONLY (N@0023R p.30,
+  R@0026R p.33, S@0029 L+R, U@0033R, W@0035 + 02_0001R, Z@02_0002R).
+  The 01-tail sparse frames are index pages, not tables. 6h's "household
+  tables start at 01_0024" was WRONG.
+- 03168_02_0003 onward = THE HOUSEHOLD TABLES (Arlet A-block start; Nro. 3/4
+  households @0007R/0009R = Barth; Nr. 9 @0019R = Jochim x Maria Anna
+  "Dauelin" [Baeumlein/D-ambiguity, cropped]; Baunlein households w/ marriage
+  1783 Mai, births 1761-1795, house "9. Beidmannshus[en]", village
+  Unterhohenried @0021/0022/0023/0024 = pp.76-79).
+- 03168_03 = tables CONTINUING: A-block @0001R (Hager/Beyer/Gernet),
+  B-block w/ "Joh. Georg BAERLEIN" 1828-1857 @0002R => THE BR-BLOCK
+  (Bruenner households!) begins ~03_0003-0010 - 12 right pages IN FLIGHT.
+- Sort order observed: Baer < Baeunlein < Bay(or) < Br => Br lands in vol 03.
+
+NEW INDEX LEADS from tonight's tail reads (all cropped or queued):
+- 0033R (U-index): "Ullrich Elisabetha x ANDREAS HEINISCH" + "Unterlach
+  Katharina x Nicolaus GLUECKERT". HEINISCH now looks like a REAL local
+  surname (3 cells: Heinisch Elisabetha @0013, Andreas Heinisch @0033R,
+  + the 0017 'Kaspar Haeuntein' garble) - the Heinlein question may resolve
+  to Heinisch/Heinlein coexistence. Blind readers must adjudicate.
+- 0029L (S-index): "Schnaus Joh. Georg x Anna BRUEHNER" (Bruenner wife);
+  "Schmitt Joh. Adam x Elisabetha 56.142." 0029R: "Spengler Joh Adam x Marg
+  GLUECKERT refs 140.109.68.85.42."; "Stinus KASPAR x A.M. Gobler";
+  "Saal Leonhard x Ursula 70.11.140.87.154."
+- 02_0002R (Z-index): "Zehel Annal Maria x Anton KASPAR"; "Czeislien A Maria
+  x Petrus Saal".
+
+### 6l. THE C035 COUPLE FOUND IN THE TABLES (11 Sep ~02:40) — headline of the night
+
+03168_03_0009R (table p.103, between households Nro.16/17) machine-reads:
+"Heinrich Boehm x Katharina Kloeffel / Konrad Bohre x Margaretha BRUNNER /
+Nicolaus Hofmann x Elisabeth v. Korb / Nicolaus Hofmann x Katharina Klueffel /
+Nicolaus Kloeffel x Barbara Scheuring / KASPAR BRUNNER x ANNA BAURLEIN"
+
+That is the registered C035-route couple (Caspar Brünner x Anna Bäumlein,
+Humprechtshausen) IN THE FAMILY-BOOK HOUSEHOLD TABLES. Crops cut:
+crop_20260911_024347_00/01/02 (Kaspar row, Baurlein row, Margaretha Brunner
+row). BLIND READERS OWED on all of it: the surname spellings, whether the
+household block carries dates/children on the neighboring columns, and the
+Brnkon-Cas household below.
+
+AND ONE GENERATION UP, most likely: 03168_03_0006R (p.96-97) machine-reads a
+"Brnkon Cas" (Bruenner Kas[par]-shaped) household whose CHILDREN were born
+1741 (Nicolaus), 1748, 1749 (Johannes Georg), 1753 (gemelli Johannes Adam),
+1755 (Margaretha), 1756 (Anna Maria), 1758/59 (Sebastian x2), with a
+Joh. Georg Stephan 1779 - EXACTLY the two-Kaspars generation (our Kaspar's
+putative father's family). Crops 024347_03/04/05.
+
+Br-block reads 03_0003R-0014R complete (12 pages, ~24 credits): Bayer
+Nro.14-15, Boegner Nro.16, Boehm, Hofmann, BRAUN Nro.17 (0011R), BRUECKNER
+Nro.18 (0013R: Johann x Barbara + Andreas x Anna Schicks + Joh. Georg x
+Barbara Stephan; Stephan Sowicks x Katharina GLUECKERT; Caspar Stephan x
+Barbara Willinger), children p.111 incl. a "kaspar" + "Bronael Batheller"
+(0014R). 0015R-0019R in flight.
+1. 03161_03_0018 'hilsmandel' (STRONGEST per round two) - crop 20260910_201739_00
+2. 03168_01_0013 'Heinisch Elisabetha' + refs 21.10.78.75.36.42.45.60 - crop 021447_00
+3. 03168_01_0013 'Herrein' (bare garble) - crop 021447_02
+4. 03168_01_0004 'Ottilia Hemerich' (Braeckner Johannes' wife, refs 19.2.118.152...) - crop 015651_06
+5. 03168_01_0013 'Hemmerich Philipp' + 'Hemmerich Ottilia 15.11.19.19.' (own household!) - crops 015932_00/01
+6. 03168_01_0005 'Elisabetha Heimich' (Bulheller Johannes' wife) - crop 015651_08
+7. 03168_01_0006 'Theresia helleneich' (Baeunlein Gg. Frey's wife) - crop 020553_01
+8. 03168_01_0017 'Kaspar Haeuntein' (first name KASPAR + Heinlein-shape
+   surname) - crop 021517 series. PLUS 0033R 'Ullrich Elisabetha x Andreas
+   HEINISCH' - Heinisch may be the real local surname (see 6k); crop owed.
+Also Heinrich Andreas' own household (0013, crop 021447_01) as He- exemplar.
+The surname exists in SOME spelling in this parish - the question is only
+which cells are Heinlein vs Hemmerich/Heinisch/Henn...
+
+### 6m. BR-BLOCK DEEP RESULTS (11 Sep ~02:50) — 0015R-0019R read, 17 crops cut
+
+- 03_0015R p.112 Nr.19: Johannes Brueckner x OTTILIA HEMMERICH; KASPAR
+  BRUECKNER x Dorothea Huempfner (the index's second Kaspar, refs 19.2.118.
+  152); PHILIPPUS HEMMERICH x Ursula (Hemmerich as HEAD). Machine-grade;
+  crops 025318_00..03.
+- 03_0016R p.113-114: Nr.19's children - Johann Georg 1766, Andreas 1768,
+  Maria 1778, Kaspar 180x, Anna 1803 m. "Karp. Bartel", Marg. Halbig IN
+  AUHAUSEN (OUTSIDE-PARISH LEAD - note, do not chase).
+- 03_0018R p.117 Nro.20: THE BRUENNER BLOCK - Johannes Brunner x Margaretha;
+  LORENZ BRUNNER x KUNIGUNDE BAENDLER (= the index's Bruenner Lorenz x
+  Kuenigunde Baeinlin; Baendler/Baeundlein/Baeumlein spelling family);
+  Nicolaus Bruenner x Barbara Mohr; Nicolaus Brunner x Kath. Marg. Noellen;
+  JOHANNES HAUNLEIN x Korina (HEINLEIN-SHAPE HEAD OF HOUSEHOLD - census #9);
+  Magdalena Schnau(r) x Joh. Gg. Werk. Crops 025318_04..08(+dups).
+- 03_0019R p.119: children of the block - "1. KASPER GLUECKERT * 22 Apr
+  1779", Nicolaus 1756, Maria Margar. 1784 Sep - chronology vs the 1779
+  marriage (groom Caspar Glueckart) is the TWO-KASPARS/E0060 crucible;
+  blind readers owed. Crops 025318_09..12.
+- 03_0017R p.115-116: another household's children (Johann 1827, Maria
+  Dorothea 1853-56, m. Dorothea Haftfurter) - Br-block adjacent.
+
+### 6n. THE LORENZ BRUNNER HOUSEHOLD TABLE READ (11 Sep ~03:00) — 03_0019L
+
+The table (machine-grade, crop owed+cut below) gives the FULL household:
+- Hausvater LORENZ BRUNNER (dates nearby: 1719 / 1781 / 1852 Sept - binding
+  needs eyes), Eltern: JOHANNES BRAENNER x Margaretha; "Nicolaus Bruenner
+  Eltern obige" (same parents - Nicolaus is Lorenz's brother, matching the
+  Nro.20 block's Nicolaus Bruenner x Barbara Mohr).
+- Hausmutter: "lungunde BAUNLEIN" (= Kunigunde Baeumlein), Eltern:
+  JOHANNES BAEUSLEIN x ROSINA - HER PARENTS NAMED.
+- Copulations col: 1752 Juni, 1760 Mai, 1815 Sept, 1831.
+- "Magdalena Werb nach [Sohn]ans witten der Joh. Ge. Werb. FOL. 156" - an
+  explicit Fol.156 cross-ref (Kaspar's ref 156 = a Werb-continuation page,
+  i.e. in 03168_04; that batch is in flight).
+THE ANNA/KUNIGUNDE QUESTION, now precise: the 1779 parish entry (225_folio43)
+says Laurentius Bruenner's bride is filia of "Laurentii Bruenner et ANNAE
+natae BAEUMLEIN"; the family book says Lorenz Brunner x KUNIGUNDE nata
+Johannes Baeuslein. Possibilities for the record session: (a) the 1779
+Laurentius is a DIFFERENT (younger) Bruenner - son of Laurentius x Anna,
+another couple; (b) Anna was wife#1, Kunigunde wife#2 of the same Lorenz;
+(c) the Latin Annae is a misread. All frames now cropped for adjudication.
+Also: 03_0006L = Michael Bayer household (SACHSENHEIM lead - outside parish,
+noted not chased); 03_0004L: Adam Bayer x Marg. Weigand, Georg Franz Stephen
+x Anna Doroth Baumarm V. UNTERHOHENRIED (outside-parish lead noted).
+
+### 6o. VOLUME 04 READ (11 Sep ~03:10) — pp.144-161, incl. the Fol.152/156 targets
+
+- 04_0001R p.144 Nr.29: KASPAR BULHELLOR x Katharina Koeffel; Kaspar Mueller
+  x Eva Doroth Stephan. Crops 030142_00/01.
+- 04_0002R p.146: children incl. a "KASPER LORENTZ" (both thread names in
+  one person) - crop 030142_02.
+- 04_0004R p.149: Hepp household children 1770-1791 (incl. Kaspar Lang 1800
+  m.? "in Aberfeld" - outside-parish lead).
+- 04_0006R p.152 = KASPAR'S REF 152: children 1764-1810 of a household
+  (head on 0006L, unread - QUEUED).
+- 04_0007R p.153: GEORG WERB x MARGARETHA BAEURLEIN (Werb-Baeumlein
+  household!) + Joh. Valt Haeuringer x A. Maria Stephan (Haeuringer =
+  Heinlein-shape #10). Crops 030142_04/05/06.
+- 04_0009R p.156 = THE FOL.156 TARGET: Franz Engelbroesel x MARGAR. WERB;
+  Michael Engelbrecht x Katharina Hofmann; Joh. Georg Hofmann x Margaretha
+  Fuglein. This is the Werb continuation the Lorenz-Brunner table cites
+  (6n), and matches the 0004-index row "Brackner A. Dorothea x Valentin
+  Werb refs 156.157". Crops 030801_00..03.
+- 04_0010R p.158 (children 1855-78), 04_0011R p.159 Nro.33 (Fusser/
+  Burkard), 04_0012R p.161 (Stephanus children 1761-73, copulirt 1810
+  Joh. Gg. Stephan).
+- STILL OWED HERE: 04_0006L (p.152 household head), the live LEFT pages of
+  04 (0002/0004/0006/0008/0010/0012L), and the W-block tables (Werb/
+  Wohlfart households ~pp.190+, later 04/05 frames).
 
 ## SCOUT DOCTRINE (permanent - written 11 Sep 2026 after Derek's catch)
 

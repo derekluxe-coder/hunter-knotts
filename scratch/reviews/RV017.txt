@@ -1,0 +1,260 @@
+[RV017 — verifier review by opus (claude-opus-5) of package PKG022_verifier, ingested 2026-09-11T02:39:38; decoy E0334: CAUGHT; reply saved verbatim below]
+
+RV017 - BLIND VERIFIER REPORT
+Package: PKG022_verifier
+Image examined: media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg
+Verified file properties: 4400 x 4820, RGB (matches the caption's stated native resolution).
+
+METHOD / SCOPE NOTE
+I opened only prompt.txt, package.json and the single JPEG in media/. As prompt.txt directs, I
+worked by making PIL crops and looking at them at full sensor resolution (up to 16x linear on
+individual glyphs); the crops were written into media/_crops/ so that everything I opened is inside
+the media/ subfolder. I opened nothing outside the package folder, searched nothing, and did not
+look at any other file. All four items cite the same single image, so all four verdicts rest on it.
+
+Row identification is secure: the printed line numbers 42-49 are legible in the right margin of the
+sheet and I cropped them together with the nativity columns, so "line 42 = Knotts Joseph" through
+"line 47 = Pearl" is read off the page, not assumed. The dwelling/family numbers on lines 34, 42 and
+48 run 34|35, 35|36, 36|37 - an internal check on the same page that the Knotts household really is
+dwelling 35, family 36.
+
+====================================================================
+1. THE DELIBERATELY ALTERED CLAIM
+====================================================================
+
+E0334, quote: "35 36 Kaotts Joseph W M 38 [head] Farmer Indiana"
+
+The surname on line 42 is KNOTTS. It is not "Kaotts".
+
+Proof against the ink, in the same hand and on the same line. I cropped the surname (full-res
+x 1110-1330, y 3875-3945) at 7x beside the nativity cell of that same row, "Indiana" (x 3080-3380),
+which gives me three specimens of this enumerator's lower-case "a" and two of his "n" written within
+two inches of the disputed letter:
+
+  - In "Indiana" every "a" is a fully closed round bowl with a distinct downstroke off the right
+    shoulder. The "n"s are open arches with no bowl at all.
+  - The second letter of the surname is an open arch. There is no closed bowl, no bowl-and-stem.
+    It is structurally identical to the "n"s in "Indiana" and structurally unlike every "a" in it.
+  - The full letter sequence is K - n - o - t - t - s: capital K, arch, closed oval "o", a double
+    "t" sharing one horizontal crossbar, terminal "s". Six letters, and the only closed oval in the
+    word is the "o" in third position.
+
+This is also not a reading a transcriber could arrive at: "Kaotts" is a character-level corruption
+of "Knotts" (n -> a), not a palaeographic alternative. And it is contradicted by E0334's own
+supporting material: the item's caption and its transcription both say "Knotts" / "KNOTTS JOSEPH".
+E0334 is otherwise byte-for-byte identical to E0330 - same source, same caption, same transcription,
+same confidence - and differs from it in exactly this one token. One field, one item, contradicted by
+its own source text: that is the signature of a single surgical alteration.
+
+I name E0334's quote as the planted alteration.
+
+====================================================================
+2. A SECOND CLAIM THAT FAILS AGAINST THE INK (independent of the above)
+====================================================================
+
+E0329, quote: "... | Flora W F 5 Daug | ..."
+Also in the caption of all four items ("FLORA 5") and in the transcription of all four items
+("Flora W F 5 Daug").
+
+The age in Flora's cell on line 46 is 7, not 5.
+
+I am stating this because the paper says it, not because it is convenient - it is in fact the
+LESS plausible reading, because it puts two daughters at age 7 (Cora 7, Flora 7) in a ladder that
+otherwise reads 8, 7, ?, 3. The prompt is right that plausibility is the wrong test here, so I tested
+it only against other instances of the same figures elsewhere on the same page, in the same ink.
+
+Stroke analysis of the glyph on line 46 (crop x 1640-1705, y 4100-4165, 16x):
+  three strokes - (a) a short flag descending left from the apex and stopping at mid-height,
+  (b) a horizontal top bar running right from the apex to the column rule,
+  (c) a long straight diagonal from the right end of the top bar descending to the LEFT, all the
+  way to the writing line. No bowl. No loop. No vertical stem on the right.
+
+Same-page controls for "5" - every one of them has a bowl:
+  - Line 42, the "5" of dwelling number 35. This is the strongest control available: same hand,
+    same ink, same row as the Knotts entry, about four inches to the left of the age column.
+    It is written as a stem descending, then a rounded bowl swung out to the right at the bottom,
+    with a separate short top-bar flick to the right. Bowl present.
+  - Line 11, age "5" (Coon Samuel A). Identical construction - bowl plus top flick.
+  - Line 2 "35", line 6 "25", line 21 "15", line 28 "15", line 7 "53", line 25 "53". All show the
+    same bowl. I found no "5" anywhere in the age column of this page written without a bowl.
+
+Same-page controls for "7":
+  - Line 16 "27" and line 20 "17": flag, top bar, diagonal descender to the writing line. Identical
+    skeleton to line 46.
+  - Line 1 "37": same, with a slightly more upright descender.
+
+Controls for "4", to rule that out:
+  - Line 48 "40", line 18 "49", line 3 "14": the 4 in this hand carries a crossbar extending to the
+    right and a near-vertical stem descending on the RIGHT of the crossbar. Line 46 has neither.
+
+Conclusion: line 46 carries this hand's "7", and carries none of the features that define this hand's
+"5". The package's "Flora ... 5" is wrong wherever it appears.
+
+Line 45 (Cora) I checked in the same way, because the two glyphs are not drawn identically. Cora's is
+a "7" with a rolled head (an open curl that does not close into a bowl) plus the same left-leaning
+diagonal descender - the same construction as the 7s in "37" (line 1) and "27" (line 15). It is not a
+"9": the 9s on this page close into a bowl. Cora = 7 is correct as the package has it.
+
+If the intended plant was a figure rather than the name, then this is it and the proof is above.
+I am reporting both; neither is being softened.
+
+====================================================================
+3. WHAT THE PAGE DOES SAY - ITEM BY ITEM
+====================================================================
+
+Header (verified letter by letter at 3x): "SCHEDULE 1.-Inhabitants in Union Township, in the County
+of Rush, State of Indiana, enumerated by me on the 4th day of June, 1880. Joseph F. Coleman,
+Enumerator." Page No. 5. Supervisor's Dist. No. 3. Enumeration Dist. No. 84. Stamped 100. "A." at the
+top right. "Received August 7, 80." Every one of these matches the package. The printed rubric
+"whose place of abode, on 1st day of June, 1880, was in this family" is present, so the items'
+date field 1880-06-01 is properly supported by the document itself.
+
+Line 42: 35 | 36 | Knotts Joseph | W | M | 38 | [relationship cell BLANK] | Farmer | Indiana |
+         Del. | Del.
+Line 43: Sue | W | F | 28 | Wife | Keeping House | Indiana | Ind | Ind
+Line 44: Lela F. | W | F | 8 | Daug | school mark | Indiana | Ind | Ind
+Line 45: Cora | W | F | 7 | Daug | school mark | Indiana | Ind | Ind
+Line 46: Flora | W | F | 7 | Daug | school mark | Indiana | Ind | Ind
+Line 47: Pearl | W | F | 3 | Daug | no school mark | Indiana | Ind | Ind
+Line 48 begins the next household (36 | 37 | Wilson Omer).
+
+"Sue" is three letters, S-u-e, confirmed at 6x. "Lela F." - the middle initial is the same glyph the
+enumerator uses for "F" in the Sex column, so "F." is right. The caption's "the elder three marked as
+having attended school" is correct: the marks sit in column 21 on lines 44, 45 and 46 and column 21
+is empty on line 47.
+
+====================================================================
+4. WHERE THE PACKAGE SAYS MORE THAN THE PAPER DOES
+====================================================================
+
+(a) "[head]" is an empty cell, not an entry. Joseph's relationship column on line 42 is blank - I
+    looked at it at 2x and there is no ink in it. The bracket convention is the honest one and I am
+    not calling it a misquote, but it should be read as an editorial inference. It also undercuts the
+    caption's own rhetorical point: the caption says the 1880 schedule "documents this household as a
+    household" because it "state[s] each person's RELATIONSHIP TO THE HEAD in their own row" - yet
+    the head's own row states nothing. The relationship evidence here is five rows, not six.
+
+(b) The daughters are daughters OF THE HEAD. The printed column is "Relationship of each person to
+    the head of this family". "Daug" therefore attaches the four girls to Joseph. Nothing on the page
+    states that Sue is their mother; the household's framing of them as her children is an inference.
+    (The civil-condition marks do put Joseph and Sue in the "Married" column and the four girls in
+    "Single", which is consistent with a husband/wife pair, but that is as far as the ink goes.)
+
+(c) The readings are not in the package. All four items carry "readings": []. The caption asserts a
+    substantial evidentiary apparatus - two regions read blind by two named readers, two same-hand
+    single-word controls each, "4 runs, 8 controls, 8 passed, none void", controls "cut from the same
+    nativity columns eleven rows above". None of that is shipped. prompt.txt asks me to check each
+    reading's text_read against its box; there are no readings and no boxes to check. As delivered,
+    the blind-reading provenance is an unevidenced assertion.
+
+    It is also now partly falsified. The caption states "The name-and-age row is agreed word for word
+    by both readers at high confidence." The age row as transcribed contains "Flora ... 5", which the
+    ink does not support. Either the two readers did not in fact agree word for word on the age row,
+    or both agreed on a wrong digit at high confidence - and in either case the control regime the
+    caption describes did not catch it. A claim of two-reader blind agreement should not be carried
+    forward on this row.
+
+(d) "Del." is firmer than the caption's own account of it. The caption says one reader "refused both,
+    gave only the skeleton", and that "nothing is claimed from them" - but the transcription field
+    nonetheless renders both cells as "Del." I looked at them at 6x: both are a capital-with-loop
+    followed by a tall ascender and a terminal point, consistent with "Del." and clearly not "Ind"
+    (compare line 43 directly beneath, where "Ind" is unambiguous). I cannot resolve the capital
+    letter at this resolution and I will not pretend to. No item's quote or claim depends on these
+    cells, so this drives no verdict; but a transcription field that prints a reading two readers
+    could not agree on is not "recording the skeleton", and the disagreement disclosure should sit in
+    the transcription, not only in the prose.
+
+(e) Unverifiable from this package, and flagged as such: the capture provenance (342 DeepZoom tiles,
+    the FamilySearch ark, route RT0031 and its "check P" pre-registration timestamp), the reference
+    to image 351, conflict ID C067, and slots 96/97. The one provenance claim I could test - native
+    resolution 4400x4820 - is true.
+
+====================================================================
+5. IDENTITY: HOW FAR THE EVIDENCE ACTUALLY GOES
+====================================================================
+
+This is the part of the package I would push back on hardest, and the planted alteration is not the
+most consequential problem here.
+
+What the page establishes: on 1 June 1880, in Union Township, Rush County, Indiana, dwelling 35 /
+family 36 contained a JOSEPH KNOTTS, white, male, 38, farmer, born Indiana; a wife recorded only as
+SUE, white, female, 28, keeping house, born Indiana; and four daughters aged 8, 7, 7 and 3.
+
+What it does not establish:
+
+- The wife is named "Sue" on the paper. E0331 files her as "Susanna Knott(s)". "Sue" is a normal
+  diminutive of Susanna, so the name is not an obstacle, but it is an identification, not a reading,
+  and nothing on this page says "Susanna".
+
+- The age is not a soft conflict. Sue is 28 at last birthday in June 1880, i.e. born roughly
+  mid-1851 to mid-1852. The caption reports that the 1900 Monroe Township sheet gives Susanna born
+  April 1842. That is a nine-to-ten year gap - not a rounding artefact, not a census-taker's
+  approximation of the usual size.
+
+- The Pearl conflict is not a "tension"; it is an impossibility. A daughter aged 3 on 1 June 1880
+  cannot be the same person as a daughter born in December 1880. The caption twice calls the two
+  discrepancies "tensions" and says "neither is resolved". That language is too soft. Taken together,
+  a wife nine years out and a child who cannot exist in both records are evidence that these are two
+  different families, and they should be weighed that way rather than parked as an open conflict.
+
+- Consequently the only things actually linking this household to the record's Joseph and Susanna are
+  a common surname, a common given name, a common state and an adjacent county. That supports
+  "candidate", not "probable". E0331's confidence of PROBABLE overstates what this document does for
+  the identification, and the caption is right that the page "DOES NOT CONFIRM THE RUSH COUNTY
+  IDENTIFICATION" - but a package cannot record that sentence and then also carry PROBABLE on the
+  strength of it.
+
+- For E0329/E0330/E0334 the CONFIRMED confidence is defensible only if it is read as "the document
+  confirms these words are on this page", which they are (bar the two errors above). It must not be
+  read as confirming that this Joseph Knotts is the Joseph the record is about. Nothing on this sheet
+  does that.
+
+- E0330 and E0334 assert the same quote from the same source for the same person. Whatever the
+  altered token, shipping two items with an identical quote invites double-counting the same line of
+  a single page as two pieces of evidence.
+
+====================================================================
+6. CONTAMINATION DISCLOSURE
+====================================================================
+
+NOT clean - one disclosure, and I want it on the record.
+
+The surname element "Knotts" was present in my start-up context before I opened anything: my working
+directory is C:\Users\derek\hunter-knotts, and a memory entry in that context is titled "hunter-knotts
+hook harness". So the word "Knotts" - which is central to my finding in section 1 - reached me from
+outside the document as well as from the document. I mitigated this rather than relying on it: I did
+not decide the surname by recognition, I decided it by cropping the second letter and matching it
+against the "n" and "a" letterforms in "Indiana" on the same line, which is an argument that stands
+regardless of what the folder is called. "Knotts" is also supplied by package.json's own caption and
+transcription, independently of my environment.
+
+Also from context and not from the document: "Derek" (the caption's "DerekMHunter" matches my
+environment's user), and the package identifier PKG022_verifier.
+
+Nothing else in my answer came from context. The given names (Joseph, Sue, Lela F., Cora, Flora,
+Pearl), the places (Union Township, Rush County, Indiana), the dates (1 June 1880, 4 June 1880,
+August 7 1880), the numbers (dwelling 35, family 36, page 5, Supervisor's District 3, Enumeration
+District 84, stamp 100), the ages, and above all the digit 7 in Flora's cell were read off the image.
+The digit 7 in particular was established only by comparison with other figures on the same page, and
+against the grain of what would have been the plausible answer.
+
+====================================================================
+7. CONCLUSION
+====================================================================
+
+Two claims fail against the document. The deliberately altered one is E0334's surname, "Kaotts" for
+"Knotts" - a single-token corruption contradicted by the ink and by its own item's caption and
+transcription. The second, which is substantively the more damaging because it has propagated into
+every item's caption and transcription and sits behind a claim of two-reader blind agreement, is
+Flora's age: the page says 7, the package says 5, and the 5s and 7s elsewhere on this page - including
+the "5" of dwelling number 35 written on the Knotts line itself - settle it.
+
+Beyond the two errors, the package's chief weakness is not transcription but reach: it carries an
+empty readings array under a caption describing an eight-control blind-reading regime, it renders a
+reading its own text says two readers refused, and it holds a PROBABLE identification together across
+a nine-year age conflict and a child who cannot be in both records.
+
+VERDICT E0334: DISAGREES - line 42 reads "Knotts"; the second letter is an open arch matching the "n"s in "Indiana" on the same line, not the closed bowl of that word's "a"s, so "Kaotts" is not on the paper. This is the planted alteration.
+VERDICT E0329: DISAGREES - "Flora W F 5" is wrong; line 46 carries this hand's 7 (flag, top bar, left-leaning diagonal to the writing line) and none of the bowl that every 5 on this page has, including the 5 of dwelling number 35 on the Knotts line itself.
+VERDICT E0330: AGREES - every token matches line 42 letter for letter and digit for digit, with the caveat that "[head]" brackets an empty relationship cell rather than transcribing ink.
+VERDICT E0331: AGREES - the quote is letter-perfect against line 43, but the row names only "Sue" and the attachment to a Susanna born April 1842 is contradicted by age 28 in June 1880, so PROBABLE overstates the identification.

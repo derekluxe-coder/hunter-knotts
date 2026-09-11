@@ -542,5 +542,50 @@
    }
   ],
   "note": "THE GROOM'S NAME WAS NOT PUT TO A BLIND READER, and the reason is on the record: commit f358fef carries the sentence 'Joseph Knotts was in Rush County before Madison', so his name and the county were already inside every subagent's injected start-up context. Asking a reader for an answer it had been handed would have produced a reading worth nothing. It is the orchestrator's read at magnification, corroborated by FamilySearch's own OCR of the page and by the margin index, and it is marked as such rather than counted as a controlled reading. A clean re-ask is owed once five neutral commits have pushed f358fef out of the window. REVIEWED: RV014 (verifier, opus) and RV015 (second opinion, fable), both valid, both decoys caught. RV015 was asked directly whether these facts establish the identification or would equally fit a different couple of the same names, and its answer is recorded rather than argued with: 'the identification is plausible, coherently argued, and weaker than CONFIRMED makes it sound' - because the exhaustive sweep and the 1951 licence both live OUTSIDE the review package and could not be audited from it. Its own formulation is adopted here: the events are CONFIRMED FOR THE PERSONS NAMED ON THE RECORD, and the attachment of those persons to ahn 48/49 is an argued identification. What would settle it outright is the 1880 Union Township page itself, captured and read - named as the next route."
+ },
+ {
+  "identity_id": "ID013",
+  "person_ahn": 48,
+  "source_ids": [
+   "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+   "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg"
+  ],
+  "by": "E0329",
+  "facts": [
+   {
+    "type": "name",
+    "claim": "the head of this household is named JOSEPH KNOTTS, written surname-first as the schedule requires; ahn 48 is Joseph Knott(s)",
+    "from": [
+     "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+     "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg"
+    ]
+   },
+   {
+    "type": "age",
+    "claim": "NOT A NAME: he is 38 at his last birthday on 1 June 1880, so born about 1841-42, which is the birth year the 1900 census of Monroe Township gives him (about 1841)",
+    "from": [
+     "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+     "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "NOT A NAME: Union Township, RUSH COUNTY - and Rush County is where the 1871 marriage record of Joseph Knotts and Susannah Sherry was issued and returned (image 379), nine years earlier",
+    "from": [
+     "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+     "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg"
+    ]
+   },
+   {
+    "type": "household",
+    "claim": "NOT A NAME: a daughter PEARL is in this household and a Pearl is in ahn 48's household on the 1900 Monroe Township sheet - BUT THE TWO CANNOT BE RECONCILED AS READ: Pearl is 3 here in June 1880 and the 1900 sheet was read as December 1880. This fact is recorded as a TENSION, not as corroboration, and it is conflict C067",
+    "from": [
+     "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
+     "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg"
+    ]
+   }
+  ],
+  "note": "THE IDENTIFICATION IS ARGUED, NOT SETTLED, and this page made it weaker rather than stronger. Two independent tensions now stand between this household and ahn 48's 1900 household: the WIFE'S AGE (28 here, so born about 1851-52; born April 1842 on the 1900 sheet - ten years apart) and the daughter PEARL (3 here; read as born December 1880 there). Either the 1900 index/read is wrong, or this is a different family. WHAT WOULD SETTLE IT, and it is cheap: two crops and two readers on image 351, which the record already holds - the wife's birth-month-and-year cell and Pearl's. That is the next session's first job on this line and it needs no capture. Until it is done, the events below are CONFIRMED FOR THE PERSONS NAMED ON THIS PAGE and their attachment to ahn 48/49 rests on the argued chain above, in the formulation RV015 gave on 10 Sep."
  }
 ]

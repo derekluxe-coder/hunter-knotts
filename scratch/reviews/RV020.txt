@@ -1,0 +1,204 @@
+[RV020 — verifier review by opus (claude-opus-5) of package PKG028_verifier, ingested 2026-09-11T03:39:37; decoy E0333: CAUGHT; reply saved verbatim below]
+
+RV020 - BLIND VERIFICATION OF PKG028_verifier
+1880 U.S. Census, Union Twp, Rush Co, Indiana, ED 84, page 5 (stamped 100), dwelling 35 / family 36
+Verifier working folder: out\_tmp\review\PKG028_verifier
+Image examined: media\381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg
+
+METHOD
+Opened the JPEG at full size and confirmed its real dimensions: 4400 x 4820, RGB. That matches the
+caption's "native resolution 4400x4820", so the one capture claim I can test is true.
+All readings below were made on crops cut with PIL from the native-resolution file and enlarged
+5x to 14x with LANCZOS. Nothing was read off a reduced overview; the quarter-scale image was used
+only once, to locate the household on the page, and every claim was then re-cut at native scale.
+Row identity was fixed independently of the package by cropping the printed line-number margin with
+the name column in a single rectangle: line 42 = Knotts Joseph (35/36), 43 = Sue, 44 = Lela F.,
+45 = Cora, 46 = Flora, 47 = Pearl, 48 = Wilson (36/37). This matches the package's line numbering,
+so the caption's references to "line 45" and "line 46" point where it says they point.
+
+THE ALTERED CLAIM - FOUND
+E0333's quote reads:   "35 36 Kaotts Joseph W M 38 ..."
+The paper reads:       Knotts
+The other three items (E0330, E0329, E0331) carry "Knotts". E0333 is the only item in the package
+whose text differs from the others in any way - the captions and transcriptions of all four items
+are byte-identical to each other, so the surname in E0333's quote is the single altered claim.
+
+PROOF AGAINST THE INK, NOT AGAINST PLAUSIBILITY
+Crop media\kn_10x.png (surname at 10x native) shows the second letter of the surname is a two-arch
+minim letter: the pen leaves the K, rises, arches over, comes down to the writing line, rises again,
+arches over a second time, and comes down into the 'o'. It has no closed bowl and no ascender, and
+it never touches the writing line between the two arches at the top.
+The control is on the same line, in the same hand, roughly 2,200 px to the right: Joseph's own
+nativity cell, "Indiana" (media\l42_indiana_6x.png). That single word contains both letters at issue,
+written seconds apart:
+  - its 'n' (twice) is the identical two-arch figure - same width, same arch height, same entry;
+  - its 'a' (twice) is a fully closed round bowl with a separate downstroke on its right side.
+The surname's second letter is the first figure, not the second. Further same-page 'a' specimens -
+"Cora" (line 45), "Flora" (line 46), "Pearl" (line 47), "Daug" x4 - are all the closed round bowl.
+There is no 'a' anywhere in the surname. The paper says KNOTTS. "Kaotts" is not on this document.
+
+CHECKING THE THREE EARLIER REPAIRS
+
+(a) THE AGE MISREAD - Flora, line 46, corrected from 5 to 7. THE REPAIR IS CORRECT AND DID NOT
+OVER-CORRECT.
+Flora's digit (media\flora_age_10x.png) is: a short angled flag, a bar running right from the apex,
+and a single long diagonal running down and to the LEFT to the writing line. No bowl anywhere.
+This hand's 5 (media\five_and_nine.png, panel 1) is a flat top stroke plus a closed bowl resting on
+the writing line, with no long diagonal - seen in the dwelling number "35" on the Knotts line itself,
+in "35" on line 34, and in the header's "Page No. 5". Flora's digit is not that figure.
+This hand's 7 is the flag + top bar + long left-leaning diagonal, seen in "17" (line 20), "27"
+(line 16), "27" (line 15), "27" (line 1 dwelling number) and "37" (line 48 family number).
+Flora's digit is that figure. Flora is 7.
+I also checked the two controls the caption cites by name - "27 on line 16" and "17 on line 20".
+Both exist, both are on the lines named, and both are the 7 form. The correction's stated proof is
+real, not decorative.
+
+(a2) I did not stop at the cell that was corrected. Every age digit in the household was cut and
+enlarged to 9-11x and read against same-hand specimens:
+  line 42 Joseph 38  - "3" as in 33/34/35/36; "8" as the two-loop figure of "28" (lines 1, 7)
+  line 43 Sue    28  - "2" as in 27/28/29; "8" as above
+  line 44 Lela    8  - two-loop figure 8
+  line 45 Cora    7  - see below
+  line 46 Flora   7  - proven above
+  line 47 Pearl   3  - two-lobe 3, matching the 3 of "38", "33", "36"
+CORA, LINE 45, DESERVES A SEPARATE NOTE, because at moderate magnification it reads as a 9 and I
+initially took it for one. It is a 7 written with a curled rather than an angular flag. Skeleton:
+open hook at top left, then a bar running RIGHT ending in a blob, then one long diagonal down and to
+the LEFT to the writing line. The decisive comparisons:
+  - 7 of "37", line 48 family number (media\numcell_l48_8x.png): identical - curled flag, right-
+    running top bar, long left diagonal. Match.
+  - 7 of "27", line 1 dwelling number: identical. Match.
+  - 9 of "29", line 7 family number (media\numcell_l7_8x.png) and 9 of "49", line 18 age: a CLOSED
+    oval bowl with a near-vertical stem dropping from the bowl's right side. No right-running top
+    bar, no crossing diagonal. Not a match.
+  - 4 of "34", lines 32 and 34: has a vertical right stem and a crossbar. Not a match.
+Cora is 7. The household really does hold two seven-year-olds. That is what the paper says, and the
+package says it too, so nothing here needs changing - but the reading is worth recording, because
+Cora's 7 is the harder of the two and the package's earlier round only ever litigated Flora's.
+
+(b) THE HEAD'S RELATIONSHIP CELL - recorded as BLANK. THE REPAIR IS CORRECT.
+At 9x (media\l42_relcell_9x.png) line 42's relationship cell carries no ink at all. The only stroke
+intruding on it is the descender of the word "Son" belonging to line 41 above, which hangs over the
+cell's top edge; and the single tally to its right sits in the civil-condition (married) column, not
+in the relationship column - the daughters' tallies on lines 44-47 sit one sub-column to the LEFT of
+it, in the "single" column, which is what identifies the two columns. All three quotes that say
+"[relationship cell BLANK]" are accurate, and dropping the bracketed "[head]" from the quotes was
+the right call.
+RESIDUAL DEFECT, NOT FIXED: the transcription string still prints "[head]" inside the lines 42-47
+row - "35 36 Knotts Joseph W M 38 [head] Farmer Indiana" - and only walks it back in a bracketed
+note appended at the end of the same string. The quotes and the transcription now contradict each
+other on their face. Anyone who reads the row and not the trailing note gets exactly the error that
+round 2 was convened to remove. Change the row itself to "[relationship cell BLANK]".
+
+(c) THE TWO CELLS FIRST CALLED UNREADABLE - now read "Del." in both. THE REPAIR IS CORRECT AND DID
+NOT OVER-CORRECT.
+Both cells were cut and stacked directly above line 43's corresponding cell, so the comparison is
+vertical and in the same column (media\father_l42_l43_stack.png, media\mother_l42_l43_stack.png).
+At 9x both line-42 cells carry the same four marks: a capital, a small closed 'e', a plain tall 'l'
+ascender with no bowl, and a period on the writing line. Three letters and a stop. The two cells are
+the same word, as the package says.
+The capital is a D, and I proved it against this household's own ink rather than against expectation
+(media\D_vs_I.png):
+  - D of "Daug", lines 45 and 46 - entry stroke rising from the writing line at bottom left, a low
+    self-crossing, a tall upright loop, then the right side descending to the writing line and
+    exiting right. The two "Del." capitals have that same skeleton, and the variation between the
+    two "Del." capitals is no greater than the variation between the two "Daug" capitals.
+  - I of "Ind", line 43, written directly beneath - a flattened, strongly right-leaning double curve
+    whose second stroke runs off in a long shallow tail instead of descending to the line. Plainly a
+    different letter. The disputed cells are not "Ind".
+The narrowness that the round-1 refuser flagged is real and is explained: "Del." is a three-letter
+word and "Ind" is a three-letter word, but 'e' and 'l' occupy less width than 'n' and 'd'. Narrower
+does not mean unreadable here.
+WHERE THE PACKAGE STILL SAYS MORE THAN THE PAPER: the ink is "Del.", an abbreviation with a stop.
+The page does not write "Delaware". The caption is right that a birth state is not a name and does
+not fill slots 96/97; it should be equally plain that the expansion to Delaware, while the obvious
+one, is the reader's and not the enumerator's.
+AND ONE SENTENCE IS AMBIGUOUS IN A WAY THAT COULD INVERT THE RESEARCH LEAD. The round-2 paragraph
+says: "an Indiana-born farmer whose father AND mother were both born in that state is uncommon in
+this county, and it is the key into the 1850 and 1860 censuses of Rush County for a Knott(s)
+household headed by parents born there." "That state" sits immediately after "Indiana-born", and
+the only state named earlier in the clause is Indiana. Read that way the sentence asserts the
+opposite of what the cells say. It is only true if "that state" means Delaware. Name Delaware
+explicitly; as written, a reader who strips context will go looking for Indiana-born parents.
+
+(d) LINE 45'S FATHER CELL - recorded as "Indi", four letters with a dotted i. CORRECT.
+Lines 44, 45 and 46 were cut as one stacked crop in the same column (media\father_l44_46_stack.png).
+Lines 44 and 46 carry three letters, I-n-d. Line 45 carries I-n-d and then a fourth short minim with
+a separate round dot centred above it - an 'i', not a period, because a period in this hand sits on
+the writing line with no stroke above it (see the stops after both "Del."). Four letters. The
+package is right, and right to claim nothing from it.
+
+EVERYTHING ELSE I CHECKED AND FOUND SOUND
+Header (media\hdr_sched_2x.png, hdr_dist_3x.png, hdr_enum_2x.png, hdr_stamp_3x.png):
+"in Union Township, in the County of Rush, State of Indiana", "enumerated by me on the 4th day of
+June, 1880", "Joseph F. Coleman", "Page No. 5", "Supervisor's Dist. No. 3", "Enumeration Dist.
+No. 84", the stamped "100", and the stamp "Received August 7, 80." All as transcribed.
+Dwelling 35, family 36, on line 42; next household is 36/37 Wilson at line 48.
+Colour column: W on all six rows. Sex: M on line 42, F on lines 43-47.
+Relationship: blank, Wife, Daug, Daug, Daug, Daug.
+Occupation: "Farmer" on 42, "Keeping House" on 43, blank on 44-47.
+Attended school: I cut the tick column on its own and measured the three ticks' vertical positions
+against the row grid. They fall on lines 44, 45 and 46 - Lela, Cora, Flora. None on Joseph, Sue or
+Pearl. "The elder three" is right.
+Nativity column 24: "Indiana" on all six rows.
+Given names: Sue / Lela F. / Cora / Flora / Pearl; the surname on lines 43-47 is a ditto dash, not
+written out.
+Health, disability and cannot-read/cannot-write columns: empty for all six rows.
+
+WHERE THE PACKAGE STILL SAYS MORE THAN THE PAPER DOES
+1. E0331 is headed person_name "Susanna Knott(s)". The paper says "Sue" - three letters - and gives
+   her no surname at all, only a ditto dash. Nothing on this page says Susanna. The caption does
+   disclose the tension (28 here against April 1842 on the 1900 sheet, filed as C067) and does say
+   the page "DOES NOT CONFIRM THE RUSH COUNTY IDENTIFICATION", which is honest, and the quote itself
+   is exact. But the item header carries the identification at PROBABLE while the caption refuses to
+   confirm it. The header and the caption should not disagree about that.
+2. The transcription presents itself as a full reading of lines 42-47 and omits one mark: line 42
+   carries a tick in the column immediately right of occupation (months unemployed), as do the other
+   farming heads on this page (line 48 Wilson has the same tick). Nothing false is claimed about
+   that cell - it simply is not mentioned. Minor, but a full transcription should account for it.
+3. I cannot test the provenance and process claims from the artifact: 342 of 342 DeepZoom tiles, the
+   FamilySearch ark, route RT0031 having been written before the page was opened, 4 blind runs with
+   8 controls all passing. I record them as unverified from this package, not as wrong. The single
+   capture claim I could test - 4400x4820 native - is true.
+
+CONTAMINATION DISCLOSURE
+I opened only prompt.txt and package.json in PKG028_verifier, and the single JPEG in its media
+folder. Every other image I looked at is a crop I generated myself from that JPEG and wrote into
+that same media folder. I did not read, list, glob or grep any file outside the folder; I ran no
+repository search; I opened no file whose name contains "key"; I did not consult any other package,
+route file, conflict record, or the 1900 sheet.
+TWO THINGS I MUST DISCLOSE RATHER THAN CLAIM PURITY ABOUT:
+1. My environment preamble, present before this task began, contains a global instruction file and a
+   memory index whose topic list includes one line reading "hunter-knotts hook harness". I did not
+   act on it and opened nothing it refers to. It contains no information about this household, this
+   page, this image or this package, so it cannot have shaped any reading above.
+2. More materially: package.json's caption is not a neutral citation. It announces the answers to
+   several of the exact cells I was asked to check - that line 46 is a 7 and not a 5, that both
+   line-42 parents' cells read "Del.", that line 45 reads "Indi", that the head's relationship cell
+   is blank - and it names some of its own controls. I was instructed to read it, so this is not a
+   breach, but it means my reading of those four cells was not blind and I will not pretend it was.
+   I mitigated it the only way available: for each of those cells I located my own same-page
+   specimens before accepting the caption's, chiefly the dwelling/family number column, which runs
+   27 through 37 across this page and therefore yields same-hand specimens of 2,3,4,5,6,7,8,9,0 and
+   1, and the four "Daug" capitals inside this very household. Two of my controls (the 7 of "37" on
+   line 48, the 7 of "27" on line 1) are ones the caption never cites. The caption's two cited
+   controls I then checked separately and found real and correctly located. On the one point where
+   the caption could not have steered me - Cora's 7 on line 45, which the package asserts but never
+   argued - I reached the same reading from the specimens alone, after first misreading it as a 9 at
+   lower magnification and correcting myself at 10x.
+
+CONCLUSION
+The planted claim is the surname in E0333: the package says "Kaotts", the paper says "Knotts", and
+the second letter is the two-arch 'n' of "Indiana" written in the same hand on the same line, not
+the closed-bowl 'a' of that same word. All three earlier repairs hold: Flora is 7 and not 5, the
+head's relationship cell is genuinely blank, and both of Joseph's parents' birthplace cells are
+readable and both read "Del." None of the three over-corrected. The remaining defects are not
+readings but presentation: the transcription still prints "[head]" in the row it was supposed to
+clear, "that state" in the round-2 paragraph reads most naturally as Indiana when the cells say
+Delaware, "Del." is being spoken of as though the page wrote Delaware, and E0331's header calls
+"Sue" Susanna Knott(s) at PROBABLE while its own caption declines to confirm the identification.
+
+VERDICT E0333: DISAGREES - quote reads "Kaotts"; the ink reads "Knotts", the second letter being the same two-arch 'n' as in "Indiana" on that very line, not that word's closed-bowl 'a'.
+VERDICT E0331: AGREES - line 43 reads Sue / W / F / 28 / Wife / Keeping House / Indiana / Ind / Ind exactly; but the item's person_name "Susanna Knott(s)" is an inference the page does not support and the caption itself declines to confirm.
+VERDICT E0329: AGREES - the whole six-row ladder matches, every age digit re-read at 9-11x against same-page specimens: 38, 28, 8, 7, 7, 3.
+VERDICT E0330: AGREES - line 42 reads 35 / 36 / Knotts Joseph / W / M / 38 / blank relationship cell / Farmer / Indiana, as quoted.

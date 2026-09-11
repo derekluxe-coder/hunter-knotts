@@ -52,3 +52,17 @@ if WHICH == "sus3":
             "q.birthLikeDate.from": 1845, "q.birthLikeDate.to": 1856,
             "q.deathLikePlace": "Madison, Indiana, United States"},
            "A3) ahn 49's own death, Madison Co. Indiana, born about 1845-1856")
+
+if WHICH == "k1880":
+    search({"q.givenName": "Joseph", "q.surname": "Knott~",
+            "q.residencePlace": "Rush, Indiana, United States",
+            "q.residenceDate.from": 1880, "q.residenceDate.to": 1880,
+            "f.recordType": "1"},
+           "E) RT0031: the 1880 household, Union Township, Rush County", lines=40)
+
+if WHICH == "k1880b":
+    search({"q.surname": "Knott~", "q.surname.exact": "on",
+            "q.residencePlace": "Union Township, Rush, Indiana, United States",
+            "q.residencePlace.exact": "on",
+            "q.residenceDate.from": 1880, "q.residenceDate.to": 1880},
+           "E2) RT0031: every Knott(s) enumerated in Union Township, Rush Co., 1880", lines=60)
