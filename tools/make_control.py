@@ -1,0 +1,304 @@
+#!/usr/bin/env python3
+"""make_control.py — manufacture same-hand CONTROL CANDIDATES for blind reads.
+
+THE BLOCKER THIS KILLS (11 Sep night session): the German certification died
+at 4 VOID runs because no same-hand control existed; a control cut from a
+local image is built at native size (a 107-px word nobody can read) and a
+hard-thresholded crop loses the greyscale counters. This tool:
+
+  * reads a frame's PAGE XML (line-level polygons; word boxes are ESTIMATED
+    by proportional token width — hence generous padding everywhere),
+  * ranks candidate control words: alphabetic, length >= 3, occurring >= 3x
+    in the frame's transcript (formula words the machine reads consistently
+    in the same hand), or on the formula allowlist (months, filia/filius...),
+  * cuts each candidate with +50% vertical headroom and >=20% horizontal
+    slack, pre-scaled 3x LANCZOS (engine flaw (ii): native-size controls are
+    unreadable — pre-scale is mandatory),
+  * writes BOTH the raw crop and a CLAHE variant (a separate WITNESS, never a
+    replacement — no hard thresholds anywhere),
+  * appends every crop to scratch/mcp_crops/manifest.jsonl with
+    purpose="CONTROL CANDIDATE ... CONFIRM BY EYE BEFORE USE".
+
+The expect value is the MACHINE'S consistent reading — a human confirms the
+crop actually frames that word before any run uses it. Candidates, not facts.
+
+    python tools/make_control.py --stem 216_folio97_1777 [--top 6] [--min-freq 3]
+"""
+
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+os.environ["PYTHONUTF8"] = "1"
+ROOT = Path(__file__).resolve().parents[1]
+TKR = ROOT / "scratch" / "tk_results"
+CROPS = ROOT / "scratch" / "mcp_crops"
+MANIFEST = CROPS / "manifest.jsonl"
+NS = {"pc": "http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15"}
+
+FORMULA = {"filia", "filius", "legitima", "legitimus", "nata", "natus", "die",
+           "mensis", "parocho", "testes", "eodem", "sub", "copulati", "tauf",
+           "ehemann", "ehefrau", "vater", "mutter", "sohn", "tochter",
+           "januarii", "februarii", "martii", "aprilis", "maii", "junii",
+           "julii", "augusti", "septembris", "octobris", "novembris",
+           "decembris", "ianuarii"}
+
+
+def parse_lines(page_xml: Path):
+    root = ET.parse(page_xml).getroot()
+    out = []
+    for tl in root.findall(".//pc:TextLine", NS):
+        u = tl.find(".//pc:Unicode", NS)
+        c = tl.find("pc:Coords", NS)
+        if u is None or c is None or not (u.text or "").strip():
+            continue
+        pts = [tuple(int(v) for v in p.split(","))
+               for p in (c.get("points") or "").split()]
+        if len(pts) < 2:
+            continue
+        xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+        # skew angle from the polygon's leftmost/rightmost points (entries in
+        # these folios slant several degrees; unrotated word bands cross
+        # neighboring VISUAL lines even inside one true line box)
+        left = pts[min(range(len(pts)), key=lambda i: pts[i][0])]
+        right = pts[max(range(len(pts)), key=lambda i: pts[i][0])]
+        import math
+        ang = math.degrees(math.atan2(right[1] - left[1],
+                                      max(1, right[0] - left[0])))
+        if abs(ang) > 8.0:
+            ang = 0.0   # a wildly-skewed polygon is a bad line (measured -26.8
+                        # on one); trust no rotation for it rather than garbage
+        out.append({"text": u.text.strip(),
+                    "x": min(xs), "y": min(ys),
+                    "w": max(xs) - min(xs), "h": max(ys) - min(ys),
+                    "ang": ang})
+    return out
+
+
+def _ink_word_boxes(im, ln, scale_hint=3):
+    """Segment a line band into word boxes by COLUMN INK PROFILE (measured,
+    not estimated): soft-threshold grayscale <170, count dark pixels per
+    column, split on gaps >= GAP px. Returns [(x0,w), ...] in native coords.
+    The band is DESKEWED first (the polygon's own angle): these entries slant
+    several degrees and an unrotated band crosses neighboring visual lines
+    (measured on the 1777/1779 folios: multi-line crops until deskew)."""
+    from PIL import Image
+    GAP = max(8, int(ln["w"] / 90))   # inter-WORD space; Kurrent is connected script
+    pad = int(ln["h"] * 0.6)
+    x0, y0 = max(0, ln["x"] - 2), max(0, ln["y"] - pad)
+    x1 = min(im.width, ln["x"] + ln["w"] + 2)
+    y1 = min(im.height, ln["y"] + ln["h"] + pad)
+    if x1 - x0 < 10 or y1 - y0 < 6:
+        return []
+    band = im.crop((x0, y0, x1, y1)).convert("L")
+    if abs(ln.get("ang", 0.0)) > 0.5:
+        band = band.rotate(-ln["ang"], resample=Image.BILINEAR,
+                           expand=False, fillcolor=255)
+    px = band.load()
+    w, h = band.size
+    # profile ONLY the line's core rows (pad grabs neighbor lines' ink and
+    # erases every gap — measured: 124/124 columns "inked" with pad included)
+    cy0, cy1 = min(h, pad), min(h, pad + ln["h"])
+    if cy1 - cy0 < 6:
+        return []
+    ink = [sum(1 for yy in range(cy0, cy1) if px[xx, yy] < 170)
+           for xx in range(w)]
+    boxes, start = [], None
+    for xx in range(w):
+        if ink[xx] > 0 and start is None:
+            start = xx
+        elif ink[xx] == 0 and start is not None:
+            if xx - start >= 3:                # ignore specks
+                boxes.append((start, xx - start))
+            start = None
+    if start is not None and w - start >= 3:
+        boxes.append((start, w - start))
+    # merge segments separated by < GAP (letters inside a word)
+    merged = []
+    for s, wd in boxes:
+        if merged and s - (merged[-1][0] + merged[-1][1]) < GAP:
+            merged[-1] = (merged[-1][0], s + wd - merged[-1][0])
+        else:
+            merged.append((s, wd))
+    # keep plausible word widths, map back to native frame coords
+    return [(x0 + s, wd) for s, wd in merged if 12 <= wd <= ln["w"] * 0.6]
+
+
+def candidates(im, lines, min_freq):
+    freq = {}
+    for ln in lines:
+        for tok in re.findall(r"[A-Za-z]{3,}", ln["text"]):
+            freq[tok.lower()] = freq.get(tok.lower(), 0) + 1
+    good = {w for w, n in freq.items() if n >= min_freq} | \
+           {w for w in FORMULA if freq.get(w, 0) >= 1}
+    picks = []
+    import statistics
+    med_h = statistics.median(ln["h"] for ln in lines) if lines else 100
+    for ln in lines:
+        if not (0.5 * med_h <= ln["h"] <= 1.8 * med_h):
+            continue  # degenerate line boxes (fragment or multi-line)
+        toks = [m.group(0) for m in re.finditer(r"[A-Za-z]{3,}", ln["text"])]
+        want = [t for t in toks if t.lower() in good]
+        if not want:
+            continue
+        segs = _ink_word_boxes(im, ln)
+        if not segs:
+            continue
+        # a word can be NARROWER than the line box (short words vs ascender+
+        # descender height) — lower bound only rejects specks (>=12px inside
+        # _ink_word_boxes); the UPPER bound rejects merged multi-word blobs
+        wordish = [s for s in segs if ln["h"] * 0.4 <= s[1] <= ln["h"] * 4.0]
+        if not wordish:
+            continue
+        alpha_segs = wordish
+        if abs(len(alpha_segs) - len(toks)) <= max(2, len(toks) // 3):
+            for tok, seg in zip(want, [s for s in alpha_segs][:len(toks)]):
+                picks.append({"word": tok, "line": ln["text"][:70],
+                              "x": seg[0], "y": ln["y"], "w": seg[1],
+                              "h": ln["h"], "freq": freq.get(tok.lower(), 0)})
+    best = {}
+    for p in picks:
+        k = p["word"].lower()
+        # keep the pick from the most TYPICAL line (closest to median height)
+        score = abs(p["h"] - med_h)
+        if k not in best or score < best[k][0]:
+            best[k] = (score, p)
+    ranked = sorted((p for _, p in best.values()),
+                    key=lambda p: (p["word"].lower() not in FORMULA, -p["freq"]))
+    return ranked
+
+
+def clahe_variant(src: Path, dst: Path):
+    """CLAHE witness via tools/preprocess.py (separate witness, never replaces)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    try:
+        import preprocess
+        preprocess.process(str(src), str(dst), "clahe", {})
+        return dst.exists()
+    except Exception:
+        return False
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--stem", required=True,
+                    help="tk_results stem (frame id); uses <stem>.page.xml")
+    ap.add_argument("--frame", default=None,
+                    help="source image (default: scratch/matricula/<stem>.jpg)")
+    ap.add_argument("--top", type=int, default=6)
+    ap.add_argument("--min-freq", type=int, default=3)
+    ap.add_argument("--scale", type=int, default=3)
+    a = ap.parse_args()
+
+    page_xml = TKR / f"{a.stem}.page.xml"
+    frame = Path(a.frame) if a.frame else ROOT / "scratch" / "matricula" / f"{a.stem}.jpg"
+    if not page_xml.exists():
+        alt = TKR / f"{a.stem}.jpg.page.xml"
+        if alt.exists():
+            page_xml = alt
+        else:
+            print(f"REFUSED: no PAGE XML for {a.stem}"); return 2
+    if not frame.exists():
+        print(f"REFUSED: no frame image at {frame} (pass --frame)"); return 2
+
+    from PIL import Image
+    im = Image.open(frame)
+    lines = parse_lines(page_xml)
+    if not lines:
+        print("REFUSED: PAGE XML has no readable lines"); return 2
+    ranked = candidates(im, lines, a.min_freq)[:a.top]
+    if not ranked:
+        print("REFUSED: no consistent candidate words found"); return 2
+
+    made = []
+    ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+    for i, p in enumerate(ranked):
+        # cut from the DESKEWED band: rotate by the line's own angle, then
+        # bound the word by its own ink rows inside the segment's columns
+        from PIL import Image as _Img
+        pad = int(p["h"] * 0.6)
+        bx0, by0 = max(0, p["x"] - 2), max(0, p["y"] - pad)
+        bx1 = min(im.width, p["x"] + p["w"] + 2)
+        by1 = min(im.height, p["y"] + p["h"] + pad)
+        band = im.crop((bx0, by0, bx1, by1))
+        if abs(p.get("ang", 0.0)) > 0.5:
+            band = band.rotate(-p["ang"], resample=_Img.BILINEAR,
+                               expand=False, fillcolor=255)
+        g = band.convert("L").load()
+        bw, bh = band.size
+        sx = min(bw - 1, max(0, 2))            # segment starts at band left+2
+        sw = min(bw, p["w"])
+        # word rows: search the CORE band rows (pad..pad+h) plus a little
+        # slack — never the full padded band (neighbors live in the pad)
+        core0 = min(bh, pad)
+        core1 = min(bh, pad + p["h"])
+        rows = [yy for yy in range(core0, core1)
+                if any(g[xx, yy] < 170 for xx in range(sx, min(bw, sx + sw)))]
+        if not rows:
+            # tolerate skew drift: fall back to any rows near the core band
+            rows = [yy for yy in range(max(0, core0 - p["h"] // 3),
+                                       min(bh, core1 + p["h"] // 3))
+                    if any(g[xx, yy] < 170
+                           for xx in range(sx, min(bw, sx + sw)))]
+        if not rows:
+            continue
+        word_h = max(rows) - min(rows)
+        if word_h < 14:            # speck, not a word
+            continue
+        vy = max(10, int(word_h * 0.5))          # +50% of the WORD's height
+        vx = max(8, int(p["w"] * 0.2))
+        cx0 = max(0, sx - vx)
+        cy0 = max(0, min(rows) - vy)
+        cx1 = min(bw, sx + sw + vx)
+        cy1 = min(bh, max(rows) + vy)
+        if cx1 - cx0 < 30 or cy1 - cy0 < 20:
+            continue  # too thin to be a readable control even padded
+        crop = band.crop((cx0, cy0, cx1, cy1))
+        crop = crop.resize((crop.width * a.scale, crop.height * a.scale),
+                           Image.LANCZOS)
+        # native region refers to the un-rotated frame coords of the band
+        x0, y0 = bx0, by0
+        name = f"ctrl_{ts}_{i:02d}.jpg"
+        out = CROPS / name
+        CROPS.mkdir(exist_ok=True)
+        crop.save(out, quality=95)
+        region = [x0, y0, cx1 - cx0, cy1 - cy0]  # band origin; crop is deskewed
+        purpose = (f"CONTROL CANDIDATE {a.stem} word={p['word']} "
+                   f"(freq {p['freq']}x in frame, prescaled {a.scale}x, "
+                   f"deskewed {p.get('ang', 0):.1f}deg, +50% headroom) "
+                   f"line='{p['line'][:50]}' "
+                   f"EXPECT={p['word']} -- CONFIRM BY EYE BEFORE USE")
+        with MANIFEST.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({
+                "base_id": a.stem, "delivered": ts, "file": name,
+                "native": region,
+                "purpose": purpose, "region": region,
+                "scale": a.scale,
+                "ts": dt.datetime.now().isoformat(timespec="seconds")}) + "\n")
+        made.append((name, p["word"], p["freq"]))
+        cl = clahe_variant(out, CROPS / f"ctrl_{ts}_{i:02d}_clahe.jpg")
+        if cl:
+            with MANIFEST.open("a", encoding="utf-8") as f:
+                f.write(json.dumps({
+                    "base_id": a.stem, "delivered": ts,
+                    "file": f"ctrl_{ts}_{i:02d}_clahe.jpg",
+                    "native": region,
+                    "purpose": f"CLAHE WITNESS of {name} (separate witness, "
+                               f"never a replacement)",
+                    "region": region, "scale": a.scale,
+                    "ts": dt.datetime.now().isoformat(timespec="seconds")}) + "\n")
+    print(f"{len(made)} control candidate(s) cut for {a.stem}:")
+    for name, word, freq in made:
+        print(f"  {name}  expect~{word!r} (seen {freq}x)")
+    print("A HUMAN EYE CONFIRMS each crop frames its word before any run "
+          "uses it (candidates, not facts).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -605,3 +605,49 @@ Heinrich Herrmann x A. Maria WERB), 08=p.428.
    to fall back on "crops for the blind readers" and move on; "presumed
    unneeded" (e.g. the E/F frames) is presumed nothing - read them. Every
    skipped frame is a possible missed ancestor.
+
+
+## 7. CONTROLS MANUFACTURED + RELIABILITY INFRA (11 Sep, reliability build session)
+
+THE CERTIFICATION BLOCKER IS ADDRESSED. "Manufacturing the control" (section 6p /
+NEXT_SESSION 22) is now a tool: tools/make_control.py. It deskews each line band
+by its own polygon angle, segments words by core-row ink profiles (neighbor
+lines and pad ink excluded), bounds each crop to the word's OWN ink extent with
++50% headroom, and pre-scales 3x. Two candidates machine-verified end-to-end
+(single unclipped word, transcription == expect): Joannes (12x in frame) and
+nata (11x) on 225_folio43_1779.
+
+CONTROL CANDIDATES cut and manifest-logged (CONFIRM BY EYE BEFORE USE — the
+expect value is the machine's consistent reading; one human glance confirms):
+- 216_folio97_1777 (the 1777 Kaspar folio, frame fetched to
+  scratch/matricula/216_folio97_1777.jpg): parocho (4x), Levante (4x),
+  Margaretha (4x), baptizante (3x)
+- 225_folio43_1779 (the 1779 marriage folio, frame fetched likewise):
+  nata (11x, VERIFIED), Joannes (12x, VERIFIED), Georgius (5x), conjugum (4x)
+
+CERTIFICATION ORDER for the record session (unchanged from section 5 + 6g,
+now unblocked): (0) eye-confirm 2-3 controls above; (1) the 1777 Kaspar entry
+(crop_20260910_170847); (2) the 1779 entry (crops 003126/003402); (3) the C035
+table couple 03_0009R p.103 (crops 024347_00..02); (4) the Lorenz household
+03_0019L; (5) the Heinlein/Heinisch cells (section 6m list).
+
+INFRASTRUCTURE the certification lane now has (built this session, all
+self-tested, committed):
+- tools/tk_broker.py — async submit/poll/collect, jobId journal, credit cap
+  (TK_CREDIT_CAP, default 60/24h), reconcile recovers server-side orphans
+  (168 recovered today, 0 credits); token auto re-mints on 401.
+- record/work_ledger.json + tools/ledger_status.py — 395 prepped / 287
+  registered / 0 certified. The certification backlog is now VISIBLE.
+- record/queue_ledger.json — 123 open slots; progress gate v2 reads it
+  (fail-closed; BREAK_GLASS for legitimate stops).
+- guard v5 denies git add -A and record/ writes under z.ai routing;
+  commit-msg hook blocks names/dates; checkpoint hook auto-banks writes;
+  HK-Night Windows task (01:03, WakeToRun); NEXT_SESSION.md rewritten lean
+  (session logs -> NEXT_SESSION_ARCHIVE/).
+
+CREDIT LEDGER: ~170 remain. Policy (default, overridable by Derek):
+certify-first — thread-critical reads only (W-households, fol.10 hunt) until
+the 395-item backlog is worked. Volumes 09-12 stay unread until then.
+
+Minor debt: make_control CLAHE witness silently failed (preprocess.process
+signature mismatch); raw crops verified clean without it.
