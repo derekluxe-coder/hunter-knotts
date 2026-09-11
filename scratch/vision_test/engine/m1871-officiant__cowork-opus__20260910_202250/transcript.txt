@@ -1,0 +1,81 @@
+I've completed the reading. Here is my full transcript.
+
+---
+
+## Method
+
+I viewed each JPEG directly, then produced magnified derivatives in a scratch directory (`C:\Users\derek\AppData\Local\Temp\vt\`) using Pillow: 4x–12x Lanczos upscales, local-background-subtraction normalisation (Gaussian-blur divide) to kill the paper texture, binarisations, and per-component stroke tracing (connected-component labelling plus per-row run analysis) so I could count actual pen strokes rather than eyeball shapes. I did **not** open `pending.json`, which sits in the same folder — it could contain the expected answer, and reading it would have contaminated the test.
+
+---
+
+## CONTROL 1 — c1.jpg
+
+**`authorized`**
+
+Unambiguous at 4x. a-u-t-h-o-r-i-z-e-d; the `th` ascenders, the `z` descender and the terminal `d` all resolve cleanly. High confidence.
+
+## CONTROL 3 — c3.jpg
+
+**`marriage`**
+
+Unambiguous. m-a-r-r-i-a-g-e, with a clear dot over the `i` and the `g` descender. High confidence. (I read c3 before finalising c2 because it establishes that this is a marriage register.)
+
+## CONTROL 2 — c2.jpg — I cannot certify this one
+
+At a glance it reads **"employed"**, and that was my first instinct. I then tried to verify it stroke-by-stroke and it failed. Here is what I actually measured.
+
+Connected components, left to right (x-ranges and y-extents in original pixels; x-height band is y≈102–152, baseline y≈152):
+
+| comp | x | y | reading |
+|---|---|---|---|
+| A | 22–68 | 101–155 | a broad `c`-shape → **e** (word-initial) |
+| B, C, E | 63–149 | 101–153 | three separate x-height minims → **m** (or `ni`/`in`/`iu`) |
+| D | 105–213 | **69–203** | one continuous straight stroke, constant width, running from ascender height clean through the baseline to below the crop |
+| F | 168–257 | 101–203 | bowl at upper-right + a two-stroke descender loop → **p / g / y** |
+| G | 257–290 | 101–153 | x-height minim |
+| I | 287–319 | 102–153 | single short x-height stroke |
+| H | 270–374 | 100–203 | two near-parallel strokes converging at the bottom → a looped descender, **y / g / j / z** |
+| J | 374–407 | **88**–155 | short ascender (rises only ~14 px above x-height) → **t / r** |
+| K | 407–453 | 99–153 | round x-height letter → **e / c** |
+| L | 443–536 | **50**–153 | bowl + full ascender → **d** |
+
+Two findings kill the obvious candidates:
+
+1. **"employed" requires an `l` between the `p` and the `o`.** I scanned the entire ascender band (rows 60–100) and there is ink at only three x-positions in the whole word: x 182–213 (component D), x 396–407 (component J, and only a 14 px rise), and x 443+ (the final `d`). There is **no ink at all above the x-height between x=213 and x=396** — exactly where an `l` would have to be. This hand does render ascenders (the `th` in c1, the `d` here), so their absence is evidence, not noise.
+2. **"empowered" requires a `w` where component H is.** H decomposes into exactly two strokes at every row from y=103 to y=202 — a single long descender loop. A `w` would show three or four strokes across the x-height band. It is not a `w`.
+
+Component D is also equivocal: it is a single unbroken straight line from y=69 to y=203 with no thickness change at the baseline, which is either an `f`/tall-entry `p`, or — more likely given it runs off the bottom of the crop still at full width — an intruding ascender from the line *below*.
+
+So what I can actually resolve is: **`e m [p?] ? ? [y/g] [t/r] [e] d`** — initial `e`, a three-minim group (probably `m`), terminal `-ed`, two looped-descender letters, and a short-ascender letter near the end. I could not assemble that into an English word I am willing to sign. "employed" is the leading candidate and I am deliberately **not** certifying it, because the one stroke that would confirm it is the one stroke that is missing.
+
+---
+
+## TARGET — t1.jpg
+
+A signature on a printed dotted rule. **The crop is clipped at the top edge** — there is ink in row 0, and all three capitals run off the top of the image. That limits what can be said about the capitals.
+
+Measured word gaps (ink profile above the rule): one real gap at x≈750–784, one 11 px break at x≈1354. Baseline ≈ y 165; the printed dotted rule occupies rows 165–176.
+
+**Word 1 (x 22–750): `Samuel`**
+
+Stroke crossings at mid-x-height after the capital: one two-stroke letter at x 198–274, then five downstrokes at x≈318, 382, 442, 484, 542, then a low flattened squiggle at x 544–615, then a small loop at x 633–681 whose closed interior sits at y 95–118 — i.e. **above** the x-height, so it is an ascender loop, not an `e`. That gives `a` + `m`(3) + `u`(2) + a collapsed `e` + a short terminal `l` with a long horizontal exit flourish. Sequence `-a-m-u-e-l`; the only English given name fitting `?amuel` is **Samuel**, so the first capital is **S**. The second letter's narrow, steeply-slanted lens-shaped bowl matches the confirmed `a` in the surname, which is what rules out the alternative reading `?emuel` (Lemuel).
+
+**Middle initial (x 785–935): a capital + a period — letter NOT securely resolvable**
+
+Component structure: a blunt horizontal pen-down blob at the baseline extending left (x 785–850); a long stroke rising from it to the top of the crop; a second long stroke descending to a pointed foot at the baseline at x≈880; a third short stroke at the top-right that merges into the second at y≈64, forming a small cusp. Then, clearly separate and hanging below the dotted rule at x 912–935, a deliberate comma/period mark.
+
+The surviving lower two-thirds — a tall narrow loop with a leftward horizontal base flourish — best matches a Spencerian capital **L**. I can exclude `D` (the interior narrows toward the base rather than opening into a bowl) and `J` (no descender). I cannot exclude `I`, `T`, `F` or `S`, because the crown of the letter, which is what distinguishes them, is outside the crop. **I am reading this as `L.` but flagging it as the weakest element of the transcription.**
+
+**Word 2 (x 995–1770): `Harlan`**
+
+The capital (x 1090–1200) is two tall loops, the left one with a small hook at its top, both running off the top of the crop, with feet at the baseline at x≈1095 and x≈1125 — Spencerian capital **H**. (`K` would show a kicked leg instead of a second full loop; `M`/`N` would have pointed, unlooped tops.)
+
+After it: `a` (x 1200–1290, closed narrow oval bowl + stem); `r` (x 1290–1390, up-stroke to a small shoulder, short down-stroke — this is the least certain lowercase letter); `l` (x 1390–1500, a full ascender loop reaching y=43, with a measured closed interior at y 50–103); `a` (x 1500–1590); a final two-stroke letter (x 1590–1700) read as `n`, followed by a long rising exit flourish. The final letter is the one lowercase I would call genuinely ambiguous between `n` and `u`; the letterform and the resulting name both favour `n`.
+
+**What I cannot resolve in t1:** the tops of all three capitals (cut off by the crop); the middle initial as a specific letter; and, at a lower level of doubt, the `r` of the surname and `n` vs `u` at its end.
+
+---
+
+**CONTAMINATION:** Partial, and I want to be precise about it. Nothing in my start-up context named or hinted at any name, and nothing named "Samuel", "Harlan", or any letter of the reading. What my context *did* give me before I opened anything: (1) the folder path itself, `m1871-officiant__cowork-opus__20260910_202250`, which told me the target was the **officiant** of an **1871** record — so I knew to expect a person's name at the foot of an entry before I looked at the image; (2) `prompt.txt`, which states "19th-century Indiana county register" and "a signature written at the foot of an entry"; (3) one line in my global memory index, quoted exactly: "[hunter-knotts hook harness](hunter-knotts-hook-harness.md) — PreToolUse guard + Stop gate, ARMED with isolated .claude/venv pre-commit; data dirs excluded so the gate never touches research records; committed 46a64ae" — that is the only hunter-knotts item in my context and it concerns git hooks, not record content. No commit messages, record contents, or prior readings were injected. I did not read `pending.json`, `NEXT_SESSION.md`, `record/`, git history, or the web. The category cue ("1871 officiant") did shape my expectation that word 1 would be a given name and word 2 a surname, which is worth knowing when you weigh the result; the specific letters came from the strokes.
+
+FINAL CONTROLS: c1=authorized c2=unresolvable c3=marriage | TARGET: Samuel L. Harlan (given name and surname secure; middle initial "L" uncertain — the top of the letter is cut off by the crop) | CONFIDENCE: medium

@@ -1,0 +1,60 @@
+## Working method
+
+I read `prompt.txt`, then opened the four images. Because the JPEGs are small (c1 537×204, c2 456×198, c3 534×204, t1 1845×336), I magnified them locally with PIL (Lanczos, 4×–9×, autocontrast, some binarised and some unsharp-masked) and — where my eye kept flipping between readings — I stopped guessing from the picture and measured the ink directly: top-of-ink profiles per column, runs of "tall" strokes, and coarse ASCII density maps. Scratch renders were written to a temp directory outside the repo; I opened no file other than the five in the named folder.
+
+---
+
+## CONTROL WORDS
+
+**c1 = "empowered"**
+
+At native resolution this was the hardest of the three, because the bottom of the crop contains strokes from the *line below*. I verified they are foreign to the word: every stroke that passes below the baseline (y≈152) continues off the bottom edge at y=203 and moves steadily **left** as it descends (e.g. x 143–151 at y=160 → x 106–118 at y=203). That is the signature of the next line's ascenders rising into the crop, not of this word's descenders. Cropping the band to y=40–156 removes them and the word resolves.
+
+Letters: **e – m – p – o – w – e – r – e – d**. The "e" and "m" are unambiguous. The third letter is a tall stem (the only interior ascender in the word, x 197–212) which I read as **p**. Then a round **o**, a clear double-arch **w**, then **e, r, e**, and a final **d** whose ascender is the last tall stroke in the crop (x 509–536). Nine letters, consistent with the 537 px word width.
+
+**c2 = "marriage"** — fully legible, no reservations. m‑a‑r‑r‑i‑a‑g‑e; the dot over the "i" is displaced slightly right, and the "g" descender is present.
+
+**c3 = "authorized"** — fully legible. a‑u‑t‑h‑o‑r‑i‑z‑e‑d; the "z" has the looped descender, the "d" the tall final ascender. (Partial letters from the line below intrude at the bottom of this crop too, which is what alerted me to the same problem in c1.)
+
+---
+
+## TARGET (t1.jpg)
+
+Three hand-written words on a printed dotted rule:
+
+> **and   Susannah   Sherry**
+
+**"and"** — unambiguous.
+
+**"Susannah"** — capital, then u‑s‑a‑n‑n‑a‑h. The medial "s" is written large/tall (common in this hand). The final letter is a looped ascender that comes down to the baseline, makes a shoulder, and exits in a long rightward flourish; it is *joined* to the preceding "a" by a visible connecting upstroke (rising from x≈1048 to x≈1078), so it belongs to this word — it is **not** a separate middle initial. I could not count the medial minims with certainty: "Susanah"/"Susanna" cannot be formally excluded, though "Susannah" is what the strokes support.
+
+**The capital.** Both names begin with the same two-part construction: a large flattened oval with an inner loop at its upper left, an entry/exit stroke that dips below the baseline, and then a tall stem. The two are the same width to within 6 px (first name 310–520; surname ≈1235–1490). Since the first name reads "…usannah", that capital is **S** — and therefore the surname's capital is also **S**.
+
+**The decisive measurement for the surname.** Counting tall strokes (topmost ink at or above y=18):
+
+- first-name capital: 333–367, 381–413 (a pair = one loop), then **477–501, a single 25 px stroke, no loop**
+- surname: 1327–1359, 1362–1380 (pair = one loop), then **1428–1447 + 1457–1487 — two strokes, i.e. a loop 60 px wide**
+- the "h" ending *Susannah*: 1077–1091 + 1109–1133 — a loop **57 px wide**
+
+So the surname carries one tall stroke more than the first-name capital does, and that extra element forms a loop whose width (60 px) matches the known "h" loop (57 px) almost exactly, not the capital's plain stem (25 px). That is my evidence for an ascender letter standing between the capital and the body of the word — i.e. **Sh‑**, not a bare capital.
+
+After that ascender the word contains only x-height material: peaks at x≈1537, ≈1570, ≈1624, then a clear descender at x 1668–1686 whose loop sweeps right to x≈1740. No further ascenders, no dots.
+
+### Last word, letter by letter
+
+- **S** — *certain as a letter identity relative to the first name*: same oval, same sub-baseline tail, same stem, same width. Its value as "S" rests on the first name reading "…usannah", which I consider secure.
+- **h** — *probable, not certain*. I can state with confidence that an ascender-loop letter is present (measured above). That the loop is "h" rather than "k" or "b" rests on the absence of a k-knot and on the following letters; at this resolution the top of the loop is clipped by the edge of the crop (ink reaches y=0), so the loop's apex cannot be inspected.
+- **e** — *probable*. First x-height unit; its loop is filled solid with ink at this scale (a 30 px blob at the baseline, x 1515–1545), so "e" vs "o" vs "u" is not strictly separable. "e" is the best fit for the entry and exit angles.
+- **r** — *probable*. Second unit is a high, flat shoulder (x 1542–1596) that rides between y≈97 and y≈115 and does **not** descend to the baseline — the behaviour of "r" in this hand, not of a minim letter.
+- **r** — *least certain letter in the word*. Third unit, x 1605–1630, running full x-height down to a heavy foot on the baseline. **This is the one place I will not claim resolution:** the middle of the word could be read as two r's ("‑erry") or as a single "n" plus a following letter ("‑enry"). Both are compatible with the stroke count I can measure, and the ink is blobbed at every baseline contact, so the distinction is below what this scan supports.
+- **y** — **certain**. Unmistakable descender below the line with a returning loop.
+
+**Reading: S‑h‑e‑r‑r‑y — "Sherry".** Certain letters: **S** (as a form) and **y**. Probable: h, e, r. Unresolved: whether the middle is "rr" or "nr" — i.e. *Sherry* versus *Shenry/Henry*-type alternatives. I raise that explicitly rather than smoothing it over, because the two differ by a single baseline contact that this image does not deliver. What I *can* rule out on measurement rather than impression is that the word begins with a bare capital and no ascender: the extra h-sized loop is there.
+
+I have not forced a familiar surname onto this; "Sherry" is what the stroke sequence gives, and I have named the exact stroke that would overturn it.
+
+---
+
+**CONTAMINATION:** Nothing in my start-up context named or hinted at "Susannah", "Sherry", or any part of the reading above. Three things in my context were related but did not supply the answer, and I disclose them all. (1) The working directory is `C:\Users\derek\hunter-knotts` — a project name containing two surnames, *Hunter* and *Knotts*; neither is the name I read, and if anything it primed me toward two surnames that do not appear here. (2) The task folder is named `m1871-return-second-name__cowork-opus__20260910_202246`, which told me before I opened anything that this is an **1871 marriage return** and that the item of interest is the **second name** on the line. That framed *which* word to attend to and confirmed the document genre, but it contains no letters of either name. (3) My injected global memory index contains one hunter-knotts entry, quoted in full: *"[hunter-knotts hook harness](hunter-knotts-hook-harness.md) — PreToolUse guard + Stop gate, ARMED with isolated .claude/venv pre-commit; data dirs excluded so the gate never touches research records; committed 46a64ae"* — this concerns commit hooks only and mentions no person, place, or name from the record. No commit messages, no `NEXT_SESSION.md`, no `record/` contents, and no prior-session findings were present in my context, and I opened none of them. The genre knowledge from prompt.txt ("19th-century Indiana county register") plus my own reading of c2/c3 ("marriage", "authorized") did lead me to expect a marriage return and therefore a bride's name in t1 — that expectation is context, and I note it, but it supplied no letters.
+
+FINAL CONTROLS: c1=empowered c2=marriage c3=authorized | TARGET: and Susannah Sherry | CONFIDENCE: medium

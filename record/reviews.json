@@ -325,5 +325,53 @@
    "E0326": "DISAGREES"
   },
   "date": "2026-09-10T17:01:26"
+ },
+ {
+  "review_id": "RV014",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG020_verifier",
+  "transcript": "scratch/reviews/RV014.txt",
+  "decoy_id": "E0331",
+  "decoy_caught": true,
+  "decoy_alteration": "name Joseph -> Jaseph",
+  "covered": [
+   "E0326",
+   "E0327",
+   "E0328"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0327": "AGREES",
+   "E0328": "AGREES",
+   "E0326": "AGREES",
+   "E0331": "DISAGREES"
+  },
+  "date": "2026-09-10T21:48:23"
+ },
+ {
+  "review_id": "RV015",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG021_second_opinion",
+  "transcript": "scratch/reviews/RV015.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "name Joseph -> Jaseph",
+  "covered": [
+   "E0326",
+   "E0327",
+   "E0328"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0326": "AGREES",
+   "E0328": "AGREES",
+   "E0327": "AGREES"
+  },
+  "date": "2026-09-10T21:48:23"
  }
 ]

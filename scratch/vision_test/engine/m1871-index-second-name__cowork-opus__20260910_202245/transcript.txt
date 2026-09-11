@@ -1,0 +1,72 @@
+I have completed the reading. Here is my full transcript.
+
+---
+
+## Method
+
+I read only the four images in the specified folder. I magnified each with Lanczos upscaling plus unsharp masking (3×–16×), and where strokes were ambiguous I measured the ink directly: row/column ink profiles to locate the baseline and x-height, per-column min/max ink rows to measure ascender and descender extents, arch-top detection to count letters, and row-by-row stroke tracing to determine whether two strokes were parallel or joined. All derived/magnified images were written to a scratch folder outside the repository; I opened no other file.
+
+Reference geometry measured in **t1.jpg** (1710×312): baseline at y≈228, x-height top at y≈150, ascender tops (the `h`) at y≈0–30.
+
+## Controls
+
+**c1 = "marriage"** — m-a-r-r-i-a-g-e. Unambiguous; the `i` is dotted, and the `g` has a looped descender. Sure of every letter.
+
+**c2 = "authorized"** — a-u-t-h-o-r-i-z-e-d. Unambiguous. `th` ligature with the crossed t, dotted `i`, `z` with a looped descender, final `d`. Note the bottom-right of this crop contains stroke fragments intruding from the line below — useful calibration for c3.
+
+**c3 = "empowered"** — this one needed work. Raw impression was "emſioyred". Measurements:
+
+- Ascender-height strokes occur at only three x-positions: 189–212, 399–407 (weak), and 505–536. The long stroke at x≈168–212 spans continuously from above x-height down past the baseline, i.e. a single slanted stroke = **p**.
+- There is **no** ascender between x=212 and x=399, which rules out "employed" (the `l` would have to sit right after the `p`).
+- Arch-top detection returns 15 tops at x = 59 | 87,117,142 | 198 | 245 | 283,312,337 | 366 | 385,402 | 444 | 478,509. That maps exactly onto e(1) m(3) p(1) o(1) w(3) e(1) r(2) e(1) d(2) = 15. "employed" would predict 11.
+- The heavy strokes running off the bottom of the crop under the `m` and under the `w` are intrusions from the line below (same artefact as in c2), not descenders of this word.
+
+Reading: **empowered**. Reasonably confident; the "emp…" opening and "…ered" closing are solid, the `w` is inferred from a clean three-top group.
+
+## Target (t1.jpg)
+
+The line is a two-word name followed by a printed dotted leader. Nothing else is written in the line — I checked the far right (x 1450–1710) and found only leader dots.
+
+**One trap I checked and cleared:** at first glance there appears to be a middle initial "T." between the two words. It is not. The tall stroke at x≈740–850 is the looped ascender of the final `h` of the first word, and the apparent crossbar is a horizontal band of ink lying in rows y=0–5 across x≈820–920, i.e. the bottom of the line above intruding into the crop. The "period" at x≈870 is a leader dot on the printed rule. There is **no middle initial**.
+
+### First word: *Susannah*
+
+Capital `S` (large lower loop), then `u`, then a run of ~8 near-identical minims with no fully closed bowls, then a clearly rounded `a`, then `h` with a tall looped ascender. I could find no enclosed loop anywhere in this word's x-height band at any threshold I tried, so the interior letters cannot be individually resolved — this writer forms `a` open, like `u`. Arch-top spacing is a uniform ~50 px, giving 8–9 interior minims, which fits *S-u-s-a-n-n-a-h*. **I can resolve `S`, `u` … `a`, `h` with confidence; the interior "sann" is a minim run I am reading by shape and length, not by stroke.** "Susanah" cannot be excluded on stroke evidence alone.
+
+### Last word: *Sherry*
+
+Letter by letter, with what the strokes actually show:
+
+- **S** — sure. Capital S with the copperplate lower loop, matching the `S` of the first word.
+- **h** — sure. Tall looped ascender topping out at y≈0–30 (full ascender height), then a shoulder down to the baseline.
+- **e** — sure. Narrow closed loop with a visible eye at x 1107–1140.
+- **r** — fairly sure. x-height letter, a single baseline contact (x 1172–1190), rising to a small pointed shoulder/ear. Not a loop, so not `e`; no dot and no plain rounded minim, so not `i`.
+- **r** — fairly sure. The identical letterform repeated, single baseline contact at x 1257–1270.
+- **y** — sure. Body is a `u` (down, rounded bottom at y≈210, back up); from the top-right of that body a long stroke descends steeply below the baseline.
+
+**The decisive test was on that final descender**, because at first view it looked like two parallel strokes — a terminal "ſs" double-s, which would have made the word something like "Sherress". Tracing it row by row below the baseline:
+
+```
+y=238   left 1382-1390   right 1420-1425   gap 30
+y=270   left 1356-1363   right 1394-1401   gap 31
+y=294   left 1341-1346   right 1370-1378   gap 24
+y=302   left 1338-1343   right 1361-1367   gap 18
+y=310   single run 1339-1355            <- joined
+```
+
+The two limbs converge and **merge into one run** before leaving the crop. That is a closed descender loop, not two separate strokes. Two further checks agree: both limb tops sit at y≈150 (x-height), nowhere near the y≈0–30 of the `h` ascender in the same word, so they cannot be `ff` or long-`ſ`; and the body is an open `u`, not the closed bowl a `g` would require.
+
+So the tail is one letter — `y` — whose loop closes just below the bottom edge of the crop, followed by a short rising terminal flourish that ends at x≈1505.
+
+**Last word spelled out: S – h – e – r – r – y.**
+Sure of: S, h, e, y. Confident but marginally less so: the two `r`s (their identity rests on the shouldered top and the single baseline contact each; the letterform is clear and repeated, but an undotted minim letter can never be proven absolutely).
+
+Nothing in t1 was unresolvable except the interior minims of the given name, which I have flagged rather than guessed.
+
+## CONTAMINATION:
+
+Nothing in my start-up context named or hinted at either name I have reported. My context consisted of: a global CLAUDE.md of standing work instructions (GPU selection, verification discipline, process-check hygiene, quality gating — no genealogical content); an auto-memory index listing memory-file titles, all of which concern RunPod pods, FaceFusion, video upscaling, a yt-dlp GUI, an Ancestry MCP server, and one line reading "hunter-knotts hook harness — PreToolUse guard + Stop gate, ARMED with isolated .claude/venv pre-commit; data dirs excluded so the gate never touches research records; committed 46a64ae" — that is the only reference to this repository, and it names no person, surname, record or reading; plus tool/skill/MCP listings. **No repository commit messages or diffs were injected, and I ran no git commands.**
+
+One genuine partial hint I should disclose, because it came to me before I looked at the pixels: the folder name itself, `m1871-index-second-name__cowork-opus__20260910_202245`, told me the material is an 1871 record, that the target is a line from a *margin index*, and that the item of interest is the *second name* in it. That told me to expect a surname in second position and is consistent with what prompt.txt says anyway. It did not contain, spell, abbreviate or rhyme with either "Susannah" or "Sherry", and I did not infer the reading from it. I also did not search the web or consult any index of Indiana surnames.
+
+FINAL CONTROLS: c1=marriage c2=authorized c3=empowered | TARGET: Susannah Sherry | CONFIDENCE: medium

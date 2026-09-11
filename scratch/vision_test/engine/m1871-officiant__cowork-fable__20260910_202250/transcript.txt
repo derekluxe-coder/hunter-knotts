@@ -1,0 +1,38 @@
+TRANSCRIPT
+
+Method: I read prompt.txt, viewed the three control crops and the target at native resolution, then generated magnified (5x-8x, Lanczos) and binarized enlargements of t1.jpg segment by segment — the initial capital, the minim sequence of the first name, the middle initial, and the start and end of the surname. All derived crops were made only from t1.jpg and were deleted afterward. No other files were opened.
+
+CONTROLS
+
+- c1: "authorized" — clean copperplate lowercase; the th ligature and the z's descender are unambiguous.
+- c2: "empowered" — the p is written with a long looping descender that superficially reads like an f, and the w reads like "uy" at first glance; the word is empowered. Consistent with register boilerplate ("authorized and empowered to solemnize marriage").
+- c3: "marriage" — unambiguous. Usefully calibrating: this writer's/register hand's "rr" is two short pointed strokes each exiting with a horizontal dash at x-height, and the final "e" is an oversized loop. Both features recur in the target.
+
+TARGET (t1.jpg) — letter-by-letter
+
+The signature has three parts: [ornate capital + lowercase word] [single initial with a period-like tail] [capitalized surname], written over a dotted rule line.
+
+First name:
+- Capital: a large ornate flourished capital — a tall stroke peaking in a narrow apex loop at upper right, descending to the baseline, with a big double-looped diagonal oval flourish filling the lower left, and a lead-in/exit stroke crossing below the baseline at far left. It is formed completely differently from the writer's own middle-initial D (see below), which rules D out. The topology (narrow apex loop, tall downstroke connecting into the next letter at the baseline, large closed flourish loop swung to lower left) best matches an ornate capital S; an ornate L is the only real alternative, and no name fits "La" + the following letters. I read S, identified partly by elimination — flagged as not fully resolved on stroke evidence alone.
+- Next: a clear "a" (open slanted bowl + minim, base join).
+- Then a run of five minims in three cup-joined clusters (1 + 2 + 2), each cluster ending in a short horizontal dash at x-height where the ink skips; a small diagonal tick sits above the first cluster. The tick's angle matches the minim upstrokes and the strokes show ink-skipping breaks elsewhere, so I take it as a detached stroke apex or stray ink rather than an i-dot, but I cannot prove that. Five minims after "a" parse naturally as m (arches flattened to cups, as fast hands do) + u. Individually these minims will not resolve to certain letters — this is the weakest part of the reading.
+- Final letter: a single tall narrow loop (about 1.6x x-height — matching the oversized terminal "e" of control c3, well short of this writer's true ascender loops), closing at the baseline and running out into a long flat flourish toward the middle initial. I read "e" with the terminal "l" either absorbed into the flourish or omitted; no distinct l loop is present.
+- First name as written: S-a-[5 minims]-e + flourish; most probable reading "Samuel", with the m/u minims and the capital flagged as not individually certain.
+
+Middle initial:
+- A heavy blob-and-loop at the baseline left, a tall stem, a second tall bowed stroke to its right, and a comma-like finishing tail just below the dotted line. This is a conventional ledger-hand capital D with its finishing tail (the tail also serving as the period). Read: "D." — high confidence.
+
+Surname:
+- Capital H: two tall staves with the connecting crossbar; unambiguous.
+- "a": clear bowl + minim.
+- "r": short pointed stroke with shoulder and horizontal x-height exit dash — same form as the "rr" in control c3 "marriage". Not an s (this hand's s, per c1 "authorized", has a closed bottom loop; none here).
+- "l": tall slim ascender loop, unambiguous.
+- "a": clear bowl + minim.
+- Final letter: two minims joined by a cup (underturns, i.e., drawn like a "u"), rising into a long upward flourish. Formally this is u/n-ambiguous — 19th-century hands routinely wrote final n with underturns. As strokes it is "u"; as a name-final letter it reads n. I transcribe "n" and flag the n/u ambiguity explicitly rather than silently normalizing.
+- Surname as written: H-a-r-l-a-[n/u]; most probable reading "Harlan".
+
+What I could not resolve: the exact identity of the ornate first capital from its strokes alone (S by elimination and best topological fit); the individual letter boundaries inside the five-minim run (m+u is the parse, not a stroke-certain fact); whether the tick above the first minim is an i-dot or stray ink; the terminal l of the first name (not visibly present as a loop); and n vs u at the end of the surname.
+
+CONTAMINATION: Nothing in my start-up context named or hinted at any part of this reading. I reviewed what was injected before the task: the user's global CLAUDE.md (rendering/GPU/pipeline standing instructions), a MEMORY.md index (RunPod/FaceFusion/video-pipeline notes, plus one entry "hunter-knotts hook harness ... committed 46a64ae" which mentions this repo's hook setup but no record content), and the system environment block. None of it contains "Samuel", "Harlan", "D.", or any candidate name, and no commit messages or record files were shown to me. The only priming I received is structural, and I should disclose it: the folder name itself, "m1871-officiant__cowork-fable__20260910_202250", plus the task text told me the target is the officiant's signature on an 1871 marriage entry — that biased me toward expecting a personal name of a minister or justice of the peace, but not toward any particular name. I also carry general background knowledge that Harlan is an established Indiana-area surname; that is model knowledge, not context contamination, and I have flagged the final n/u ambiguity rather than letting familiarity settle it.
+
+FINAL CONTROLS: c1=authorized c2=empowered c3=marriage | TARGET: Samuel D. Harlan (capital S read partly by elimination; "mu" minims not individually certain; final n written as u-form) | CONFIDENCE: medium

@@ -1,0 +1,115 @@
+[RV014 — verifier review by opus (claude-opus-5) of package PKG020_verifier, ingested 2026-09-10T21:48:23; decoy E0331: CAUGHT; reply saved verbatim below]
+
+I read only `prompt.txt`, `package.json`, and the two images in `media/`. I opened both images at native resolution and cut my own crops with PIL (native coordinates, 5x–16x upscales, plus a background-division normalisation for the faint census scan). I did not open any other file, did not run git, and did not search the web.
+
+---
+
+## Baseline checks on the artefacts themselves
+
+| Claim in package | What I measured |
+|---|---|
+| marriage image `4908x4119` | **4908 x 4119** — matches |
+| `340 of 340 DeepZoom tiles` | ceil(4908/256)=20 cols, ceil(4119/256)=17 rows, 20x17 = **340** — internally consistent |
+| census `3702x3682 px` | **3702 x 3682** — matches |
+| census `sha256 0f04792ecb4b5a63` | computed **0f04792ecb4b5a63816cab…** — matches |
+
+The marriage image carries a diagonal "Unofficial Record" watermark across the opening, consistent with a FamilySearch capture. The ark id, collection number and capture timestamps are not checkable from pixels and I treat them as unverified.
+
+**The opening really is four entries**, and the three that are "no part of this record" are exactly as the caption says: top-left margin `Lewis J Wiley TO Fanny Murray`, top-right `James N Ayers TO Georgeann Kiser` (read at 3x — "James N Ayers" / "Georgeann Kiser" are legible), bottom-left `William H Smelser TO Sarah A M Hinchman`. The Knotts entry is the bottom-right, i.e. the fourth in reading order. That checks out.
+
+---
+
+## What the marriage page actually says (my own reading, from the pixels)
+
+Bottom-right entry, native coords cited so this can be re-cut:
+
+- **Margin index** (x 2540–3200, y 2280–2520): `Joseph` / `Knotts` on the upper line, printed small-cap `TO`, `Susannah Sherry` on the lower line, closed by a brace and printed `ss:`.
+- **Licence date line** (y 2280–2420): `Be it Remembered, That on this 25th day of September, 1871, the following MARRIAGE LICENSE`. The "25" is unambiguous — the second glyph has the closed lower bowl and top flag of a 5.
+- **Printed county headings**: `Indiana, to-wit, Rush County, ss:` (licence) and `Indiana, to-wit, Rush County:` (return). The package transcription correctly reproduces the `ss:` on the first and its absence on the second — a detail it would have been easy to get wrong, and it did not.
+- **Know Ye line** (y 2680–2830): `…as Husband and Wife, Joseph Knotts and Susannah Sherry, and for so doing this shall be his sufficient authority.` The clerk wrote a visible gap after the capital — it reads "J oseph" — but the letter is a fat closed round **o**.
+- **Testimony** (y 2850–3220): `I, Benjamin F. Tingley, Clerk of the Rush Circuit Court … at Rushville, this 25th day of Sept, 1871.` Signature `Benj: F Tingley clk`. "Benjamin" is legible letter by letter at 6x.
+- **Filing** (y 3200–3420): `Be it further Remembered, That on this 30th day of Sept, 1871, the following Certificate was filed in my office`.
+- **Return** (y 3380–3680): `This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871.` Signature on the line below.
+
+On the **27**: I cut the day numeral (x 3460–3620, y 3480–3600) at 10x and put it beside the "7" of "1871" in the licence line at the same scale. Both are the same glyph — a short hooked top followed by a long stroke that descends well below the baseline and tails left. It is not a 9 (no closed x-height bowl) and not a 4. The superscript `th` with its underline sits to the right. **27th is correct.**
+
+On **Susannah**: the terminal `h` is a clear full-height ascender loop in all three instances (margin, Know-Ye line, return). Not "Susanna". On **Sherry**: S-h-e-r-r-y at 9x, the two `r`s distinct, terminal `y` with a descender flourish. Not "Sheery", not "Sherrey".
+
+---
+
+## Item-by-item
+
+### E0327 — AGREES
+
+Quote: `[margin] Joseph Knotts TO Susannah Sherry || This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871.`
+
+Character-by-character against the pixels: margin index matches; the return sentence matches including the comma after "Wife", the "27th", "September" and "1871". The `||` correctly marks that two separated passages are being joined rather than presenting them as contiguous. Date field `1871-09-27` is what the return states.
+
+**One thing the document does not say**, which I want on the record for all four items: the certificate does not state *where* the ceremony was performed. `Rush County, Indiana` is the county that issued the licence and in which the return was filed — the return sits under the heading "Indiana, to-wit, Rush County:" which is the jurisdiction of the filing, not a statement of the ceremony's location. The place field is a conventional and almost certainly correct inference, but it is an inference, not a reading.
+
+### E0328 — AGREES
+
+Quote: `[margin] Joseph Knotts TO Susannah Sherry`. Exact, including the printed `TO`.
+
+### E0326 — AGREES
+
+Quote: `This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871. Samuel D. Harlan`
+
+The sentence is exact. The signature is on the following line rather than continuous with the sentence, which the quote elides, but that is ordinary.
+
+**Caveat on the middle initial.** At 10–14x (x 3900–4080, y 3560–3690) the given name is "Samuel" (the m/u minims are compressed but the word is secure) and the surname is "Harlan" — H, a, r, l, a, n with a terminal upward flourish. The middle initial is a single narrow looped capital with a small basal loop curling left and no large right-hand bowl. That is **compatible with a D but not decisive against an L**; the two are not separable in this hand at this resolution, and there is no second specimen of this signer's capitals on the page to calibrate against (the neighbouring officiants are different hands). The package presents "D." as a flat reading at confidence CONFIRMED. I would mark that one character as not independently resolvable.
+
+### E0331 — DISAGREES
+
+Quote: `[margin] Jaseph Knotts TO Susannah Sherry`
+
+**The document reads `Joseph`, not `Jaseph`.** This is the planted error. Evidence, three independent instances in two hands:
+
+1. **Margin index**, letter isolated at x 2618–2668, y 2330–2390, 16x: the letter after the capital J is a narrow **closed slanted oval** joined at its top to the following `s`. I placed it side by side with the `a` + `nn` run from `Susannah` in the *same margin, same hand, same pen* (x 2660–2740, y 2430–2500, same 16x). The `a` there is a round bowl closed at the top right with a separate descending right-hand stroke; the `o` in Joseph has no such stem. They are plainly different letters.
+2. **Know Ye line**, x 2900–3450, y 2710–2810 at 5x: "J oseph Knotts" with a large, unmistakably round, fully closed `o`.
+3. **Return line**, x 3680–4000, y 3390–3500 at 9x: "Joseph" again with a round closed `o`.
+
+There is no `a` anywhere in the first name in any of the three occurrences. E0331's own supporting caption and transcription — byte-identical to those attached to E0327, E0328 and E0326 — both say "Joseph Knotts", so the item's quote also contradicts its own source record.
+
+**E0331 has a second problem independent of the misquote.** It is a duplicate of E0328: same `person_name`, same `type` (attribute), same `date`, same `place`, same `confidence`, same quote target. Two items asserting the identical attribute from the identical source, one of them with a corrupted quote, is a defect in its own right.
+
+---
+
+## Things the package asserts that the documents in it do not support
+
+**1. The `readings` array is empty on all four items, yet the captions lean hard on blind readings.** The caption states "Four regions were put BLIND to cowork-opus AND cowork-fable with three same-hand single-word controls each", and the transcription note says "The bride's name and the return's date carry two strong blind readers each". The prompt instructed me to check readings' `text_read` against their boxes — **there are none to check.** Every item is `"readings": []`. The blind-reading protocol that is being used to justify `confidence: CONFIRMED` is entirely unverifiable from what was shipped. The underlying readings happen to be correct on my own examination, so the *conclusions* stand — but the *evidence for the process* is absent.
+
+**2. The 1951 FamilySearch source has no image and makes claims nothing here can check.** `image_in_package: null`. From it the package asserts:
+- "son of Joseph Knotts and Susanna Sherry" — a **parentage relationship** carried by an index entry with no image supplied. The caption for the 1871 record is scrupulous about saying an 1871 Indiana county record names no parents; this source quietly supplies a parent-child link with no page behind it.
+- "born 25 January 1884 in **Madison County**, Indiana" and "17 February 1951, **Wells County**". The transcription field underneath reads `Madison, Indiana` and `Wells, Indiana` — bare index locality strings. The caption **promotes both to counties**. For Wells that is safe; for **Madison it is not** — Madison, Indiana is also a city (in Jefferson County). The county is supplied from elsewhere and presented as what the record says.
+- "**This is his SECOND marriage — Lydia died in 1949.**" Lydia appears nowhere in any transcription, caption or image in this package. This is an unsourced assertion stated as fact, with a specific death year.
+- The 1951 index spells the mother **"Susanna Sherry"**; the 1871 record the package is building on spells her **"Susannah Sherry"**. The package uses both spellings without noting the variance.
+
+**3. Grover's birth year is in tension and I cannot resolve it.** The 1951 caption says born **25 January 1884**. The census caption for the same person reads `Grover - Son - W M Jan 188[6?]`. Those imply ages of 16 and 14 in June 1900. I went after the census cells directly (x 1230–1480, y 2025–2100, background-normalised, percentile-stretched, 14x): the month is plausibly "Jan", but **the last two digits of the year and the age column are below the ink threshold of this scan and I report them as unreadable.** I cannot adjudicate. Neither can the package, from what it shipped — but the 1884 date is stated flatly in the caption while the census reading is bracketed, and no one flags that the two disagree.
+
+**4. Census caption, what I could and could not confirm.** Verified from the header (background-normalised, 1.6–4x): State **Indiana**, County **Madison**, Township **Monroe Township**, town **Alexandria**, **Enumeration District 95**, **Sheet No. 8**, side **B**, "Enumerated by me on the **15th** day of June, **1900**". The dwelling/family numbers took some work because this scan carries a ghost layer offset down-and-left on every stroke; reading the *primary* ink in the tall crop (x 290–560, y 1580–2230) gives the sequence Jarrett **157/159**, Knotts **158/160**, Marks **159/161**. **`dwelling 158, family 160` is correct.** The five household lines are Knotts Joseph (Head), Susanna (Wife), Pear?l M, Grover (Son), Flossie (Daughter) — as described.
+
+Two caption statements *under*-claim rather than over-claim, which I note only for completeness: "Supervisor's District [illegible]" is partly legible (it renders as something like `8 57`), and "enumerator [signature not resolved on this scan]" is in fact readable as **"William R Thomas"** at 1.6x after normalisation. Erring conservative is not an error.
+
+The third person's **relation cell is genuinely illegible on this scan** — at 8x it is a few disconnected fragments. The caption's characterisation that the word is "LONGER than 'Wife' or 'Mother' (resembling 'Daughter')" is the orchestrator's impression and I can neither confirm nor refute it. The caption does mark it as going to blind readers "BEFORE THE RECORD SAYS EITHER WAY", which is the right posture — but again, `readings` is empty, so nothing was shipped for me to check.
+
+**5. The census is attached as a source to a marriage event it cannot evidence.** E0327 and E0326 list the 1900 Madison County census among the sources for an 1871 Rush County marriage. It corroborates that a Joseph and Susanna Knotts were a married couple thirty years later in a different county; it is not evidence of the 1871 event. Source attachment is also inconsistent across four otherwise-identical claims: E0327 carries census + 1951, E0328 carries 1951 only, E0326 carries census only, E0331 carries 1951 only.
+
+---
+
+## CONTAMINATION:
+
+Nothing in my start-up context told me or hinted at any part of what I was checking. **No repository commit messages were injected into my context** — I received no git log, no diff, and no commit window, and I ran no git command. What I was given before opening the package was: (a) a global standing-instructions file about GPU selection, render verification, process-check hygiene and quality gating, which has no genealogical content; (b) a memory index of one-line bullets, all of which concern RunPod pods, FaceFusion, video upscaling, a yt-dlp GUI, an Ancestry MCP server and laptop environment details. The only bullet naming this repo at all is `[hunter-knotts hook harness](hunter-knotts-hook-harness.md) — PreToolUse guard + Stop gate, ARMED with isolated .claude/venv pre-commit; data dirs excluded so the gate never touches research records; committed 46a64ae`. That is about a commit-hook harness, not about any record. It does carry the repo name "hunter-knotts", which contains the surname **Knotts** — a weak prior that this project concerns a Knotts family, but it names no given name, no spouse, no surname "Sherry", no date, no county, and nothing about a marriage record. It did not influence any reading above; every reading I report was cut from native coordinates and compared against neighbouring letterforms in the same hand.
+
+Two priming issues that are *inside the package* rather than in my start-up context, but that undercut this as a blind check and should be fixed: the **media filenames themselves** are `379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg` and `351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg` — they hand the verifier the year, county, state, both surnames, the sheet and the household number before a single pixel is examined. And each item's `caption` is a full narrative transcript of the record, its provenance, its significance and its expected conclusion, shipped alongside the quote the verifier is supposed to test independently. A verifier who read only the caption could "confirm" every item without opening anything. Relatedly, the caption's own statement that "The injected five-commit window … contains 'Joseph Knotts' and 'Rush County' (commit f358fef), so the GROOM's name was NOT put to any reader and is the orchestrator's read" is itself an admission that the groom's name reached the pipeline through a non-blind channel — and the groom's given name is precisely the token that was altered in E0331.
+
+---
+
+## Summary
+
+The 1871 Rush County record is real, legible, and says what three of the four items say it says. The transcription is careful and accurate down to the presence and absence of "ss:" in the two county headings. The planted error is in **E0331: "Jaseph" for "Joseph"** — contradicted by three occurrences on the page in two different hands, and contradicted by E0331's own attached transcription. Beyond that, the substantive weaknesses are: empty `readings` on every item while the captions rest their CONFIRMED confidence on a blind-reading protocol; an imageless 1951 index source that supplies a parentage link, promotes bare locality strings to counties, and asserts an unsourced prior spouse and her death year; an unflagged 1884-vs-1886 conflict on Grover's birth that neither the package nor I can resolve from the supplied scan; and a place field that is an inference from the licensing jurisdiction rather than a statement in the document.
+
+VERDICT E0327: AGREES - margin index and return sentence match the page character for character, including "Susannah", "Sherry" and the 27th, though the place is inferred from the licensing county rather than stated.
+VERDICT E0328: AGREES - "[margin] Joseph Knotts TO Susannah Sherry" is exactly what the margin index reads at 3x-16x.
+VERDICT E0326: AGREES - the return sentence is exact; the signature's middle initial is compatible with "D" but is a single looped capital not separable from "L" at this resolution.
+VERDICT E0331: DISAGREES - quote reads "Jaseph Knotts" but the page reads "Joseph" in all three occurrences, the second letter being a closed round "o" plainly distinct from the "a" forms in "Susannah" in the same hand; the item is also a duplicate of E0328.

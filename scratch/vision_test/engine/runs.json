@@ -14239,5 +14239,541 @@
   },
   "answer": "James Moore",
   "confidence": "high"
+ },
+ {
+  "run_id": "m1871-index-second-name__cowork-opus__20260910_202245",
+  "target_id": "m1871-index-second-name",
+  "reader": "cowork-opus",
+  "ts": "20260910_202245",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    2540,
+    2404,
+    570,
+    104
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "marriage",
+   "c2": "authorized",
+   "c3": "empowered"
+  },
+  "answer": "Susannah Sherry",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m1871-index-second-name__cowork-fable__20260910_202246",
+  "target_id": "m1871-index-second-name",
+  "reader": "cowork-fable",
+  "ts": "20260910_202246",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    2540,
+    2404,
+    570,
+    104
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "marriage",
+   "c2": "authorized",
+   "c3": "empowered"
+  },
+  "answer": "Susannah Sherry (final word possibly \"Sherrey\"; last letter complex is a flourished y)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m1871-return-second-name__cowork-opus__20260910_202246",
+  "target_id": "m1871-return-second-name",
+  "reader": "cowork-opus",
+  "ts": "20260910_202246",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    2565,
+    3492,
+    615,
+    112
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "empowered",
+   "c2": "marriage",
+   "c3": "authorized"
+  },
+  "answer": "and Susannah Sherry",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m1871-return-second-name__cowork-fable__20260910_202247",
+  "target_id": "m1871-return-second-name",
+  "reader": "cowork-fable",
+  "ts": "20260910_202247",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    2565,
+    3492,
+    615,
+    112
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "marriage",
+   "c2": "empowered",
+   "c3": "authorized"
+  },
+  "answer": "and Susannah Sherry",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m1871-return-date__cowork-opus__20260910_202248",
+  "target_id": "m1871-return-date",
+  "reader": "cowork-opus",
+  "ts": "20260910_202248",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    3270,
+    3496,
+    1150,
+    88
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "marriage",
+   "c2": "empowered",
+   "c3": "authorized"
+  },
+  "answer": "27th September 1871",
+  "confidence": "high"
+ },
+ {
+  "run_id": "m1871-return-date__cowork-fable__20260910_202249",
+  "target_id": "m1871-return-date",
+  "reader": "cowork-fable",
+  "ts": "20260910_202249",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    3270,
+    3496,
+    1150,
+    88
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "marriage",
+   "c2": "empowered",
+   "c3": "authorized"
+  },
+  "answer": "27th day of September 1871",
+  "confidence": "high"
+ },
+ {
+  "run_id": "m1871-officiant__cowork-fable__20260910_202250",
+  "target_id": "m1871-officiant",
+  "reader": "cowork-fable",
+  "ts": "20260910_202250",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    3680,
+    3594,
+    590,
+    100
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "authorized",
+   "c2": "empowered",
+   "c3": "marriage"
+  },
+  "answer": "Samuel D. Harlan (capital S read partly by elimination; \"mu\" minims not individually certain; final n written as u-form)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "m1871-officiant__cowork-opus__20260910_202250",
+  "target_id": "m1871-officiant",
+  "reader": "cowork-opus",
+  "ts": "20260910_202250",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    3680,
+    3594,
+    590,
+    100
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3066,
+     2652,
+     179,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3919,
+     2652,
+     178,
+     68
+    ],
+    "scale": 3,
+    "padded": false
+   },
+   {
+    "image": "scratch/rt26/rush_marriage_1871.jpg",
+    "base": null,
+    "region": [
+     3165,
+     3424,
+     152,
+     66
+    ],
+    "scale": 3,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': True, 'c3': True}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "authorized",
+   "c2": "unresolvable",
+   "c3": "marriage"
+  },
+  "answer": "Samuel L. Harlan (given name and surname secure; middle initial \"L\" uncertain — the top of the letter is cut off by the crop)",
+  "confidence": "medium"
  }
 ]

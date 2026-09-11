@@ -5057,8 +5057,10 @@
   "father_id": null,
   "mother_id": null,
   "source_ids": [
+   "familysearch:1951-Grover-Knotts-Smith-marriage",
    "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
    "media/352_Vannatter_Lelia_Knotts_1900_Indiana_death_certificate_Delaware_Co.jpg",
+   "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
    "prose:card-narrative"
   ],
   "notes": [
@@ -5072,6 +5074,29 @@
    "src": "1900 census, Ancestry 7602/13597443"
   },
   "events": [
+   {
+    "event_id": "E0326",
+    "type": "marriage",
+    "person_ahn": 48,
+    "person_name": "Joseph Knott(s)",
+    "date": "1871-09-27",
+    "date_precision": "day",
+    "place": "Rush County, Indiana",
+    "source_ids": [
+     "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+     "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+     "familysearch:1951-Grover-Knotts-Smith-marriage"
+    ],
+    "spouse_ahn": 49,
+    "confidence": "CONFIRMED",
+    "reading_id": "RT29-379-return-date",
+    "identity_id": "ID012",
+    "quote": "This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871. Samue[l] [D/L]. Harlan",
+    "basis": "HIS OWN MARRIAGE, on the county's own record of it. The minister's return states the marriage FOR HIM BY NAME, which is the CONFIDENCE_POLICY standard, and the identity of this Joseph Knotts as ahn 48 is argued in ID012 on his son's 1951 statement of his parents and on the 1900 census's marriage duration, which is not a name and which computes to this record's own year. The licence was issued 25 September 1871 and the return filed 30 September; the marriage itself is the 27th.",
+    "read_by": "Blind engine reading m1871-return-date (cowork-opus and cowork-fable, controls passed, both agreeing on 27 September). THE GROOM'S NAME IS NOT AN ENGINE READING - see ID012: it was already in the readers' injected context and was deliberately not asked.",
+    "note": "Section 20 named this record as the route for slots 96/97. It does NOT fill them: an 1871 Indiana marriage record names no parents. What it fills is a different gap - the couple's own marriage had never been on a document. CORRECTION, RV014 (verifier): THE PLACE IS AN INFERENCE, NOT A READING. The return does not say where the ceremony happened. 'Rush County, Indiana' is the county that ISSUED the licence and in which the return was FILED - the return sits under the printed heading 'Indiana, to-wit, Rush County:', which is the jurisdiction of the filing. The inference is conventional and almost certainly right; it is an inference all the same and is labelled one here. CORRECTION, RV014: the quote first gave the signature flatly as 'Samuel D. Harlan'. THE MIDDLE INITIAL IS NOT READ. Its target was put to both strong readers and only one vote survives: cowork-opus VOIDED on a control and reported, unprompted, that the crop CLIPPED THE TOPS OF ALL THREE CAPITALS - the orchestrator's crop, proved by eye and still wrong, the fourth session running in which a blind reader has caught a clipped crop of mine. On the part it could see it read L where cowork-fable read D. The verifier, looking at the full page, said the two are not separable in this hand at this resolution and that there is no second specimen of this signer's capitals on the opening to calibrate against. The initial is carried as [D/L] and the reading is NOT registered (check Q: one passing reader is not two). A re-ask on a re-cut crop is owed. CHECK S, and the gate was right twice: Grover Knotts's 1951 licence names BOTH his parents, and ID012 leans on it for the groom's identity, so it belongs among this event's sources and not only in the identity block. It is an INDEX entry with no image, as RV014 and RV015 both insisted be said.",
+    "person_id": "P0044"
+   },
    {
     "event_id": "E0165",
     "type": "household",
@@ -5094,7 +5119,18 @@
   ],
   "birth": null,
   "death": null,
-  "marriage": null,
+  "marriage": {
+   "date": "1871-09-27",
+   "precision": "day",
+   "place": "Rush County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+    "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "familysearch:1951-Grover-Knotts-Smith-marriage"
+   ],
+   "event_id": "E0326"
+  },
   "burial": null,
   "sourced": true
  },
@@ -5110,8 +5146,10 @@
   "father_id": null,
   "mother_id": null,
   "source_ids": [
+   "familysearch:1951-Grover-Knotts-Smith-marriage",
    "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
-   "media/352_Vannatter_Lelia_Knotts_1900_Indiana_death_certificate_Delaware_Co.jpg"
+   "media/352_Vannatter_Lelia_Knotts_1900_Indiana_death_certificate_Delaware_Co.jpg",
+   "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg"
   ],
   "notes": [
    "Mother of Grover — 1900 census, Monroe Twp, Madison Co., IN: wife of Joseph, born Indiana. Maiden name UNKNOWN — nothing assumed. Recovery path: the Joseph × Susanna marriage record and the mother line of the 1967 death certificate. Age not yet transcribed — sheet image capture queued.",
@@ -5124,10 +5162,66 @@
    "yr": "? – ?",
    "src": "1900 census, Ancestry 7602/13597443"
   },
-  "events": [],
+  "events": [
+   {
+    "event_id": "E0327",
+    "type": "marriage",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1871-09-27",
+    "date_precision": "day",
+    "place": "Rush County, Indiana",
+    "source_ids": [
+     "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+     "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+     "familysearch:1951-Grover-Knotts-Smith-marriage"
+    ],
+    "spouse_ahn": 48,
+    "confidence": "CONFIRMED",
+    "reading_id": "RT29-379-return-bride",
+    "identity_id": "ID011",
+    "quote": "[margin] Joseph Knotts TO Susannah Sherry  ||  This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871.",
+    "basis": "THE FIRST DOCUMENT OF HER LIFE. ahn 49 has stood on the chart with no event of her own, no birth or death, no confidence value and no maiden name - one of the 31 chart persons with nothing sourced. Her marriage is now on the county's own record of it, which names her personally as one of the two parties joined. Her name appears three times in the entry in the clerk's hand; two of the three were cut as separate crops and read blind by cowork-opus and cowork-fable, all four readings agreeing. The identification of this bride as ahn 49 is argued in ID011.",
+    "read_by": "Blind engine readings m1871-index-second-name and m1871-return-second-name, each with cowork-opus and cowork-fable passing their controls - four independent readings of her name on two separate crops, all four agreeing.",
+    "note": "HER MAIDEN NAME IS SHERRY, and that is what this record adds to the chart. The readers' own reservations are kept on the readings and are not smoothed away: cowork-fable offered 'Sherrey' as a live alternative on the terminal letter, cowork-opus named 'rr' versus 'nr' as a distinction this scan does not deliver, and both said the interior minims of the given name will not separate, so Susanah and Susanna cannot be excluded from the strokes alone. CORRECTION, RV014 (verifier): THE PLACE IS AN INFERENCE, NOT A READING. The return does not say where the ceremony happened. 'Rush County, Indiana' is the county that ISSUED the licence and in which the return was FILED - the return sits under the printed heading 'Indiana, to-wit, Rush County:', which is the jurisdiction of the filing. The inference is conventional and almost certainly right; it is an inference all the same and is labelled one here.",
+    "person_id": "P0045"
+   },
+   {
+    "event_id": "E0328",
+    "type": "attribute",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1871-09-27",
+    "date_precision": "day",
+    "place": "Rush County, Indiana",
+    "source_ids": [
+     "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+     "familysearch:1951-Grover-Knotts-Smith-marriage"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "RT29-379-index-bride",
+    "identity_id": "ID011",
+    "quote": "[margin] Joseph Knotts TO Susannah Sherry",
+    "basis": "HER MAIDEN NAME, stated at the moment it mattered most - on her own marriage record, before she was a Knotts. Two independent sources now give it: this record, and her son Grover's own 1951 marriage licence naming his parents as Joseph Knotts and Susanna Sherry. C038, open since 31 August, asked whether she was SUSANNA SHERRY or SARAH SHEERY and named finding this very record as its resolution; it is settled in her favour on the given name and on the spelling SHERRY.",
+    "read_by": "Blind engine readings m1871-index-second-name and m1871-return-second-name, four passing readings across two crops, all agreeing on Sherry.",
+    "note": "The person's NAME FIELD on the chart is not rewritten by this event. persons.json still reads 'Susanna Knott(s)'; a name change to the chart is a separate act and is left for a session that wants to make it deliberately. CORRECTION, RV014 (verifier): THE PLACE IS AN INFERENCE, NOT A READING. The return does not say where the ceremony happened. 'Rush County, Indiana' is the county that ISSUED the licence and in which the return was FILED - the return sits under the printed heading 'Indiana, to-wit, Rush County:', which is the jurisdiction of the filing. The inference is conventional and almost certainly right; it is an inference all the same and is labelled one here.",
+    "person_id": "P0045"
+   }
+  ],
   "birth": null,
   "death": null,
-  "marriage": null,
+  "marriage": {
+   "date": "1871-09-27",
+   "precision": "day",
+   "place": "Rush County, Indiana",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+    "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "familysearch:1951-Grover-Knotts-Smith-marriage"
+   ],
+   "event_id": "E0327"
+  },
   "burial": null,
   "sourced": true
  },

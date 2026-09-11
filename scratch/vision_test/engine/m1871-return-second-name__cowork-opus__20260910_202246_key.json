@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "empowered",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "authorized",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "marriage",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop is part of a hand-completed line in a printed county register. Transcribe every hand-written word in the crop exactly as written. Then spell the LAST word out letter by letter, saying which letters are certain."
+  }
+ },
+ "NOT_FOR_READER": true
+}

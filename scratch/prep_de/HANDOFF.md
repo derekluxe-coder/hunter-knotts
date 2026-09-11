@@ -1,8 +1,11 @@
-# German prep hand-off — 10 Sep 2026, ~17:15 ET (ZCode prep lane, PREP ONLY)
+# German prep hand-off — UPDATED 10 Sep 2026, ~20:20 ET (ZCode prep lane, PREP ONLY)
 
 Lane rules obeyed: nothing under record/ touched, no publish, no commit, no night_owner.
 Everything in this folder is LEAD MATERIAL for the record session to certify through
 the reading engine. Nothing here is a fact until it passes the blind readers.
+
+Sections 1-3 are the 17:15 hand-off, unchanged. Section 4 is RESOLVED (see 4a).
+Section 5 is rewritten for the record session.
 
 ## 1. AUTH LANE — FIXED (read this first)
 
@@ -19,6 +22,8 @@ Minted keys live ~300 s and INCLUDE a working refresh_token. Save to
 ~/.zcode/tk_tokens.json {at, rt, exp} — the reading-server MCP reads that file per call.
 Session-cookie auth (tk_pipeline login()) mints but gets 401 on Bearer endpoints; use the
 password grant, not the session.
+ONE-LINER NOW EXISTS: `python scratch/prep_de/mint_token.py` (proven twice tonight).
+Prints expiry only, never the secrets.
 
 ## 2. COLLECTION INTELLIGENCE (free, from fulltext KWS over collection 2495613)
 
@@ -50,31 +55,85 @@ Context already in local transcripts (scratch/tk_results/):
 - crop_20260910_170848.jpg  03161_03_0007 — Magdalena/Elisabetha Brünner lines
 - crop_20260910_170849.jpg  03168_01_0035 — Petrus Brunner & Barbara Sack household
 
-## 4. THE HEINLEIN H-BLOCK READ — status and how to finish it
+## 4a. HEINLEIN H-BLOCK READ — RESOLVED 10 Sep ~20:15 ET (supersedes section 4)
 
-Targets: scratch/calibration/03161_03_0016.jpg / _0017.jpg / _0018.jpg (on disk).
-Model: 579509 Text Titan II (the control-tested default; see scratch/tk_pipeline.py header).
+The 17:15 fear of double-paying was checked first: collection 2495613 was listed BEFORE
+any re-run. Result — NO re-run was ever needed for 0016/0017:
 
-STATUS at hand-off:
-- 0016 and 0017: MCP read calls TIMED OUT client-side (60 s wait). The jobs may exist and
-  still be processing server-side. BEFORE re-running anything, CHECK the collection for
-  documents titled 03161_03_0016 / 03161_03_0017 (browser: app.transkribus.org recent
-  documents, or the collection view). Re-running blind risks paying twice (~2 credits).
-- 0018: never started (401 dead key before upload). Needs one clean run.
+- 03161_03_0016: the "timed-out" MCP job HAD completed server-side (docId 18784726).
+  The transcript pulled locally at 17:10 (tk_results/03161_03_0016.txt/.page.xml, 206
+  lines) IS that job's recognition — verified line-identical to the server transcript
+  this evening. Differs from the Sep-2 read in 10/206 lines (a genuinely fresh run).
+- 03161_03_0017: the same — job completed server-side (docId 18784795). Transcript
+  PULLED FREE this evening -> tk_results/03161_03_0017.txt/.page.xml (206 lines).
+- 03161_03_0018: run CLEAN once this evening via tk_pipeline (re-minted token first),
+  doc titled '03161_03_0018' (MCP naming, no .jpg) -> tk_results/03161_03_0018.txt/
+  .page.xml (206 lines). One frame, one pass, ~2 credits, no waste.
+- SERVER QUIRK worth knowing: the MCP jobs' transcripts sit at status IN_PROGRESS with
+  FULL content (206 lines) — the 60 s client timeout cut the final status update. Judge
+  transcripts by content, not by status field.
+- Scripts kept for reuse: scratch/prep_de/mint_token.py, check_jobs.py (collection
+  pre-flight), pull_0017.py (free transcript pull pattern), cut_hblock_crops.py.
 
-HOW TO RUN CLEANLY: re-mint (section 1), then either the reading-server MCP
-transkribus_read (accept its 60 s timeout — the job continues; check the collection after
-a few minutes and pull the transcript), or scratch/tk_pipeline.py which polls properly
-(CAUTION: its token() refresh still uses the dead webui client — re-mint the token file
-shortly before each frame, one frame at a time).
+WHAT THE FRAMES HOLD (from the machine reads — lead, not fact):
+- 0016, 0017: tail of the G block (Grünwald/Glückert/Gerhard/Gehling...). No Hein- names.
+- 0018: right page = START OF THE H BLOCK (big heading at 'Register/Tauf/Familien
+  Namen'): Hetzel, Heinz, Heinrich, Huppner, Hißförter, Häger, Hertrich, Hastfurter,
+  Haffeter, Opferter, Hochsucher... down to Ho- at page bottom.
+- 0019 (left page): H block CONTINUES (her, Hiller, Hastfurter, Hammerschmid, Hirkel,
+  Herold, Hartling, Hassfurter, Hochrein, Husslein...) — Sep-2 finding-aid read only
+  (03161_03_0019_deathindex7783.txt); NOT re-read tonight. If the record session wants
+  the whole H block at fresh-read grade it costs one more frame (~2 credits). Hein-
+  sorts before Ho-, so 0018 alone carries the Hein- sweep; 0019 is context/exemplars.
 
-## 5. SUGGESTED ORDER FOR THE RECORD SESSION
+## 4b. HEINLEIN-CANDIDATE CELLS (why "0 KWS hits" proves nothing)
+
+Titan reads the H surnames as garbles; several garbles have the Heinlein SHAPE
+(H + ei/ü + n/l cluster). Row-band crops cut at 2x from the full-res frames, logged in
+scratch/mcp_crops/manifest.jsonl (crop_20260910_201739_00..07):
+
+On 03161_03_0018 (right page, Familien-Namen column; y = band on the 3096x2748 spread):
+- 'hilsmandel'  y~900   crop ..._00.jpg   <- STRONGEST: a quick vision pass on the
+  crop reads an H + -einlein-shaped word (lead only — blind readers must adjudicate)
+- 'hilfwandel'  y~1410  crop ..._01.jpg
+- 'hüwich'      y~1860  crop ..._03.jpg
+- 'haffeter'    y~1980  crop ..._02.jpg
+On 03161_03_0019 (left page):
+- 'husslin'     y~700   crop ..._06.jpg
+- 'hüllmendt'   y~1300  crop ..._04.jpg
+- 'Husslein'    y~2260  crop ..._07.jpg
+- 'Hilmendel'   y~2330  crop ..._05.jpg
+Manifest note: these entries' base_id is a source reference (tk:03161_03_0018 etc.),
+NOT a reading-server IIIF key — the reading engine must re-aim from the frame + region
+fields if it wants server-side re-cuts.
+
+## 4c. THE 03168 FAMILY-BOOK H SECTION — LOCATED (was 5.4)
+
+- The surname-index H section of 03168_01 lives ENTIRELY on frame 0012 (on disk at
+  scratch/matricula/03168_01_0012.jpg): G ends mid-left-page, the big H heading sits at
+  the BOTTOM of the left half, and the full H list fills the right half (Heinrich,
+  Häberle, Hiller, Häcker, Hagenbuch, Hergert, Hessdoerfer...). Frame 0013 starts I/J,
+  so 0012 is the complete H sweep for this source.
+- The Sep-2 machine read of 0012 (tk_results/03168_01_0012.txt, 698 bytes) captured
+  almost none of this — treat the H block as UNREAD at certifiable grade.
+- Crops cut and logged: crop_20260910_201739_08.jpg (right half, native scale, the H
+  list) and crop_20260910_201739_09.jpg (bottom-left, H heading + first rows, 2x).
+- Letter geography confirmed tonight: 0004-0005 B, 0007 D, 0010-0011 G, 0012 G->H,
+  0013 I/J. (0008/0009 presumed E/F — unread, unneeded for H.)
+
+## 5. SUGGESTED ORDER FOR THE RECORD SESSION (rewritten ~20:20 ET)
 
 1. Certify the 1777 Kaspar Brunner entry first (crop ...170847) — it feeds the open
    two-Kaspars question (E0060 / N019-N020 context) and needs no credits.
 2. The Petrus Brunner / Barbara Sack household (crop ...170849) and the 0004/0005/0014
    mentions — all cropped, all free to read blind.
-3. The H-block frames once section 4 resolves — every surname cell, per the standing order.
-4. "Heinlein" having 0 hits anywhere means the 03168 surname-index page for the letter H
-   has NOT been reached by any read so far; the index pages already read are 0004-0007,
-   so the H-section is on a later index page — locate before spending.
+3. The Heinlein sweep, TWO targets, both fully prepped:
+   a. 03161_03_0018 right page (+0019 left for context) — frames on disk, fresh
+      transcripts local, candidate cells cropped (4b). Every surname cell, per the
+      standing order. This is the page where a Heinlein baptism-family would sit.
+   b. 03168_01_0012 H section (4c) — a Heinlein household with a daughter Agnes
+      married to a Brünner turns the clerk-error reading into a two-Kaspars question;
+      its absence leaves clerk error as the only reading standing (C035 update_5sep
+      open route (b)).
+4. If 3a/3b find Heinlein, re-check the two-Kaspar frames (216 folio97; 03161 folio 97)
+   with the new surname in hand.

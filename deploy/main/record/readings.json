@@ -2800,5 +2800,74 @@
   "engine_targets": [
    "h1907-f-name"
   ]
+ },
+ {
+  "reading_id": "RT29-379-index-bride",
+  "image": "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+  "image_sha256": "ce68fed6f41aa13b",
+  "box_fractional": [
+   0.5175224123879381,
+   0.5836368050497693,
+   0.6336593317033414,
+   0.6088856518572469
+  ],
+  "scale": 3,
+  "text_read": "Susannah Sherry",
+  "note": "THE MARGIN INDEX LINE - the bride's name as the clerk entered it in the book's own index. Read BLIND by cowork-opus AND cowork-fable, three same-hand single-word controls each (empowered, authorized, marriage); all controls passed. Both read Susannah Sherry. cowork-opus traced the terminal descender row by row below the baseline and showed its two limbs CONVERGE and merge into a single run before leaving the crop - a closed y-loop, not the two separate strokes of a terminal double-s, which is the reading it was testing against. cowork-fable named 'Sherrey' as a live alternative, on the reading that the letter before the descender is an e rather than part of a flourished y, and declined to settle it on the ink; that alternative is carried here and not smoothed away. BOTH readers stated that the interior minims of the GIVEN name are not separable in this hand and that Susanah / Susanna cannot be excluded on stroke evidence - the form Susannah is taken from the length of the minim run and from Grover Knotts's 1951 statement of his mother's name, not claimed from these strokes. CONTEXT LEAK CHECKED AND CLEAN: the five-commit window injected into every subagent was grepped for Sherry, Susannah, Susanna, Harlan, Tingley, Rushville and 1871 before dispatch and contained none of them. Both readers disclosed their context unprompted and neither had the answer.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "m1871-index-second-name"
+  ],
+  "exhausted": {
+   "same_hand_search": "The three controls put to every reader - empowered, authorized, marriage - are this same clerk's hand on this same page, and both readers used them as exemplars rather than as a pass/fail gate: cowork-fable matched the surname's doubled letter against the rr of the control word 'marriage' and against this writer's own s in 'Susannah' (a tall pointed loop closing in a bowl, twice the height of the doubled letter) and excluded a doubled s on that comparison. The facing entries on the same opening - Wiley x Murray, Smelser x Hinchman, Ayers x Kiser - are the same clerk on the same day and were available as further exemplars; they were not needed once the surname had four agreeing votes.",
+   "second_instance": "THE SURNAME OCCURS THREE TIMES IN THIS ENTRY in the clerk's hand - in the margin index, in the body of the licence, and in the minister's return - and TWO of the three were cut as separate crops and put to two strong readers each. All four blind readings give Sherry. The third instance (the licence body) is the orchestrator's read and agrees.",
+   "independent_route": "The surname does not depend on these strokes at all. GROVER KNOTTS, a son of this couple (he is on the 1900 census sheet, image 351, as 'Grover - Son'), stated his parents on his OWN marriage licence of 17 February 1951 in Wells County as Joseph Knotts and SUSANNA SHERRY - a different record, a different century, a different clerk, and already a registered source. Beyond that: a SHERRY household in Rush County in the 1870 census containing a Susannah of about twenty, and her own later death record, would each settle it independently."
+  }
+ },
+ {
+  "reading_id": "RT29-379-return-bride",
+  "image": "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+  "image_sha256": "ce68fed6f41aa13b",
+  "box_fractional": [
+   0.5226161369193154,
+   0.8477785870356883,
+   0.6479217603911981,
+   0.8749696528283564
+  ],
+  "scale": 3,
+  "text_read": "and Susannah Sherry",
+  "note": "THE MINISTER'S RETURN - a second, independent instance of the bride's name in the same entry. Read BLIND by cowork-opus AND cowork-fable, three same-hand single-word controls each, all passed; both read 'and Susannah Sherry'. cowork-opus measured the surname's ascender loop at 60 px against the known h-loop of Susannah at 57 px and against the first-name capital's plain stem at 25 px, and on that measurement - not on impression - reported an ascender letter standing between the capital and the body of the word, i.e. Sh- and not a bare capital. It ALSO named the one stroke it would not resolve: whether the middle is 'rr' or 'nr', which it said differs by a single baseline contact this scan does not deliver. cowork-fable compared the doubled letter at 8x against this writer's own s in Susannah and excluded a doubled s on height and bowl. The surname is recorded as Sherry with both reservations named on it.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "m1871-return-second-name"
+  ],
+  "exhausted": {
+   "same_hand_search": "The three controls put to every reader - empowered, authorized, marriage - are this same clerk's hand on this same page, and both readers used them as exemplars rather than as a pass/fail gate: cowork-fable matched the surname's doubled letter against the rr of the control word 'marriage' and against this writer's own s in 'Susannah' (a tall pointed loop closing in a bowl, twice the height of the doubled letter) and excluded a doubled s on that comparison. The facing entries on the same opening - Wiley x Murray, Smelser x Hinchman, Ayers x Kiser - are the same clerk on the same day and were available as further exemplars; they were not needed once the surname had four agreeing votes.",
+   "second_instance": "THE SURNAME OCCURS THREE TIMES IN THIS ENTRY in the clerk's hand - in the margin index, in the body of the licence, and in the minister's return - and TWO of the three were cut as separate crops and put to two strong readers each. All four blind readings give Sherry. The third instance (the licence body) is the orchestrator's read and agrees.",
+   "independent_route": "The surname does not depend on these strokes at all. GROVER KNOTTS, a son of this couple (he is on the 1900 census sheet, image 351, as 'Grover - Son'), stated his parents on his OWN marriage licence of 17 February 1951 in Wells County as Joseph Knotts and SUSANNA SHERRY - a different record, a different century, a different clerk, and already a registered source. Beyond that: a SHERRY household in Rush County in the 1870 census containing a Susannah of about twenty, and her own later death record, would each settle it independently."
+  }
+ },
+ {
+  "reading_id": "RT29-379-return-date",
+  "image": "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+  "image_sha256": "ce68fed6f41aa13b",
+  "box_fractional": [
+   0.6662591687041565,
+   0.8487496965282836,
+   0.9005704971475142,
+   0.8701141053653799
+  ],
+  "scale": 3,
+  "text_read": "on the 27th day of September 1871",
+  "note": "THE DATE OF THE SOLEMNISATION, from the minister's return. Read BLIND by cowork-opus AND cowork-fable, three same-hand single-word controls each, all passed; both read 27 September 1871. cowork-opus measured the hand's slant from a long descender (dx/dy = -1.16, about 41 degrees), sheared the crop upright, located the pen-drawn fill rule by its rows and removed it so it could not be mistaken for part of a figure, and then excluded 0,2,3,4,5,6,8,9 for the year's last figure on the absence of bowl, crossbar and descender. ** CONTEXT LEAK, AND IT IS THE ORCHESTRATOR'S OWN FAULT: the engine target id is 'm1871-return-date', which contains the four digits 1871. BOTH readers found that string in the folder path handed to them, both disclosed it unprompted before giving their answer, and both said in terms that the DAY (27) and the MONTH (September) were hinted by nothing in their context and are clean blind reads, while the YEAR was pre-announced to them and must be treated as primed. ** That is section 19's folder-name leak repeating, committed by the orchestrator in the target id rather than in a commit message. The day and the month stand as blind readings. The year does NOT rest on these runs: it is fixed by the volume (Rush County marriages 1869-1876), by the entries either side of it on the same opening, and by the licence line of this same entry.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "m1871-return-date"
+  ],
+  "exhausted": {
+   "same_hand_search": "The same clerk wrote the licence date higher in the same entry ('Rushville, this 25th day of Sept, 1871') and wrote the three neighbouring entries on the same opening, all of September 1871 - so this hand's 2, 7, 1 and 8 are available in quantity on the page itself. cowork-opus used exactly that: it matched the year's third figure to the day's 7 by construction, and the year's fourth figure to the 1 of '18'.",
+   "second_instance": "The ORDINAL SUFFIX is what does not resolve, not the figure. Both readers gave the day figure as 27 without reservation and both reported the superscript letters after it as not verifiable stroke by stroke, reading 'th' by inference from the figure. The same clerk's ordinal appears on the licence line of this entry ('25th') and on all three neighbouring entries, so the form is corroborated even where these particular strokes are not. Nothing in the record turns on the suffix.",
+   "independent_route": "The volume is Rush County marriages 1869-1876 and the entry sits between two others dated September 1871, so the year is fixed by the book irrespective of the figures. The 1900 census (image 351) independently gives the couple as married 28 years at 15 June 1900, which computes to a marriage in 1871-72."
+  }
  }
 ]

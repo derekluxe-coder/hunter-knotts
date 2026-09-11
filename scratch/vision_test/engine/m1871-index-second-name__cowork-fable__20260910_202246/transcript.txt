@@ -1,0 +1,34 @@
+TRANSCRIPT — blind reading, m1871-index-second-name, 2026-09-10
+
+Method note: I read prompt.txt and the four images only. To resolve fine strokes I generated temporary magnified crops derived solely from t1.jpg (Lanczos upscale + autocontrast, up to ~6x), viewed them, and deleted them afterward. No other file on the machine was opened, listed, or searched.
+
+CONTROL WORDS
+
+- c1 = "marriage" — clean copperplate; the doubled pointed-wave letters in the middle calibrate this writer's "rr" form (pointed peak, flat wave connector, no shoulder loop).
+- c2 = "authorized" — clear; calibrates th-ligature, small closed-loop "e", and a "z" with descender.
+- c3 = "empowered" — the "p" descender crossing the "m" makes it look at first like "emfeowered", but the strokes resolve as e-m-p-o-w-e-r-e-d. Calibrates that this writer's small "e" is a compact closed loop, and that arches vs cups on minims are not always reliable at speed.
+
+TARGET t1.jpg
+
+Two words on a dotted index rule, with partial cut-off strokes from adjacent lines intruding at the top edge (not part of the entry).
+
+Word 1: Capital S (tall period form with curled head and small base loop), then u, s, a, then a cluster of exactly four minims, then a, h (tall looped ascender). The four minims are cup-topped rather than arch-topped, so in isolation they could be read nn / un / uu; the writer's own "u" earlier in the word has the identical cup form, so the hand does not distinguish arches here. With the unambiguous frame S-u-s-a-[4 minims]-a-h, I read the cluster as "nn": Susannah. I flag the nn/uu ambiguity honestly — it is a minim-style limitation of this hand, not a resolvable stroke difference.
+
+Word 2: Capital S (large flourished oval with tail crossing at lower right), h (tall looped ascender descending into a bowl), e (small closed loop, matching the writer's e in the controls), then two of the pointed-wave letters that exactly match the "rr" in control c1 — so r, r. Then the final grapheme complex: a small closed loop from which a long narrow descender loop plunges immediately, returns up across the baseline, sweeps high above x-height with a leftward hook, and comes back down in a long parallel stroke ending below the baseline.
+
+Reading of the final complex: the loop exits directly downward into the descender with no rightward baseline travel and no entry stroke for any following letter — that ductus is a terminal "y" whose cup has closed into a loop, finished with a doubled whip-back tail flourish. The alternative parse is that the loop is an "e" and the double-stroke complex is a cupless flourished "y" (giving "Sherrey"). It is not g (no bowl at x-height), not j or ij (no dots anywhere above), and not f/ff (only one tall element, no closed upper loop, no midline crossing).
+
+Word 2 reading: Sherry (alternative: Sherrey).
+
+LAST WORD, LETTER BY LETTER
+
+1. S — sure. Large flourished capital S; not L, not G.
+2. h — sure. Tall looped ascender plus bowl.
+3. e — sure. Small closed loop identical to the e's in c2/c3.
+4. r — sure. Matches the calibrated rr of c1 "marriage" exactly.
+5. r — sure. Same form, paired.
+6. y — mostly sure of the letter; the parse is the one genuine ambiguity. The closed loop + immediate double-descender flourish reads as a single flourished "y" (making the word Sherry). If the loop is instead an "e", the word is Sherrey. The strokes themselves will not resolve that split — both are consistent with the ink — so I report Sherry as primary on ductus grounds (no entry stroke or rightward travel between loop and descender) and Sherrey as the live alternative. I do not claim more than that.
+
+CONTAMINATION: Nothing in my start-up context named or hinted at "Susannah", "Sherry", or any letter of this reading. Two things in context deserve explicit disclosure anyway. First, the repository name "hunter-knotts" (which also appears in a memory note about a hook harness in this repo) implies the project concerns families named Hunter and Knotts — that could prime a reader toward those surnames on ambiguous strokes; my reading matches neither name, and the strokes plainly rule both out (no K, no tt ascender pair, no capital H). Second, the folder name I was pointed at, "m1871-index-second-name__cowork-fable__20260910_202246", told me the crop is the second name from an 1871 index margin — task metadata about what I am reading, but nothing about what it says. No commit messages, memory files, or other injected text contained any candidate reading.
+
+FINAL CONTROLS: c1=marriage c2=authorized c3=empowered | TARGET: Susannah Sherry (final word possibly "Sherrey"; last letter complex is a flourished y) | CONFIDENCE: medium

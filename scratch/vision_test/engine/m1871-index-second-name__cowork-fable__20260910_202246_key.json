@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c3": {
+   "role": "control",
+   "expect": "empowered",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "authorized",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "marriage",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop is a hand-written line from the margin index of a county register. Transcribe the words in it exactly as written. Then spell the LAST word out letter by letter, and say which letters you are sure of and which you are not."
+  }
+ },
+ "NOT_FOR_READER": true
+}

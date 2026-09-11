@@ -1,0 +1,47 @@
+RT0029: C038 settled on the record it named as its own resolution, and FamilySearch full-text becomes a research tool.
+
+C038 had stood OPEN since 31 August and its resolves_if named exactly one record: the
+couple's own marriage record, which would state the bride's maiden name at the time it
+mattered most. That record is now media/379 - a Rush County, Indiana marriage record of
+September 1871, captured at native resolution (4908x4119, 340 of 340 tiles), registered
+under a route written before the image was opened. The chart person at ahn 49 had no
+event of her own, no dates, no confidence value and no maiden name; she now has three
+sourced events and identity blocks ID011 and ID012 behind her. C038 SETTLED.
+
+SLOTS FILLED: 0, and that is the fourth session in a row. An 1871 Indiana county
+marriage record names no parents - that begins in 1882 - so this fills neither 96/97
+nor 98/99, and no claim is made that it does. Undocumented chart persons 31 -> 30.
+
+TWO CAPABILITIES THE PROJECT DID NOT HAVE THIS MORNING:
+ * FamilySearch full-text search returns the WHOLE PAGE OCR TEXT on every hit
+   (content.textDocument), so a page can be triaged and named without being opened.
+   Section 20 recorded the opposite and left it as an open tooling job. Four tools kept:
+   scratch/rt26/ft.py, sweep.py, probe.py, ftfacets.py. sweep.py states its own coverage.
+ * ENGINEERING DEBT 10 IS CLOSED: scratch/rt26/fs_tiles.py captures any FamilySearch ark
+   at native resolution by DeepZoom tiling. FamilySearch pages have been 434-px
+   screenshots since 5 September.
+
+THE LEAK, AND IT WAS MINE: an engine target id is injected context, exactly as a commit
+message is. My date target carried the year in its own id, both readers found it, both
+disclosed it unprompted, and both reported that the day and month were clean while the
+year was primed. Rule extended in NEXT_SESSION section 21: never put an answer into a
+target id or folder name.
+
+READS: 8 runs, 24 controls, 23 passed, 1 VOID. The VOID run caught a crop of mine that
+clipped the tops of the capitals - the fourth session running in which a blind reader
+has found a clipped crop of mine - so that target has one passing reader, is NOT
+registered under check Q, and is owed a re-ask on a re-cut crop.
+
+REVIEWS: RV014 (verifier) and RV015 (second opinion), both valid, both decoys caught,
+five corrections folded in - the place is an inference from the licensing jurisdiction
+and not a reading; a quote of mine asserted an initial nothing had read; the Rush County
+bridge contains an unresolved contradiction one reviewer found; the index-only source
+behind half the identification is now labelled as such; and the identification itself is
+recorded as ARGUED rather than settled, in the reviewer's own words.
+
+Check S refused the publish twice and was right both times; both were fixed by making
+the record say what the document says, not by dropping a citation.
+
+Gate READY, deployed, live-verified on both sites. Two new engineering debts recorded
+against the review machinery itself (empty readings arrays; media filenames that leak
+the answer into a blind package).

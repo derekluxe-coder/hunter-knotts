@@ -1,0 +1,32 @@
+TRANSCRIPT
+
+METHOD
+I read prompt.txt, then viewed c1.jpg, c2.jpg, c3.jpg and t1.jpg at native size, then made magnified crops (4x-8x, grayscale, autocontrast) of t1 only — including a side-by-side panel comparing the disputed doubled letter of the last word against a known letter from the same hand elsewhere in the same crop. No other files were opened.
+
+CONTROLS
+- c1: printed letterpress italic, fully clear: **marriage** — every letter certain.
+- c2: copperplate cursive: **empowered** — e-m-p-o-w-e-r-e-d; the p's looped stem crowds the o but all letters resolve; certain.
+- c3: copperplate cursive: **authorized** — a-u-t-h-o-r-i-z-e-d, with the z carrying a descender loop; certain.
+
+TARGET t1.jpg
+The crop is the end of a hand-completed line on a printed register form (dotted rule under the writing). Three handwritten words:
+
+1. **and** — small cursive a-n-d, unambiguous at 5x.
+2. **Susannah** — Ornate Spencerian capital S: large oval body with the finishing tail crossing down through it below the baseline. Then u (two clean minims), s (this writer's s is distinctive: a tall, narrow, sharply pointed loop reaching almost ascender height, closing into a small bowl at the baseline), a, then four minims forming two letters, then a, then a final h with looped ascender and a bottom hook. The four middle minims read as **nn**; at this resolution the top-junctions (overturn vs underturn) are slightly soft, so n-n vs u-n is the only soft spot, but the strokes favor nn.
+3. Last word, letter by letter:
+   - **S** — certain. Stroke-for-stroke identical to the capital opening "Susannah": same oval body, same tail crossing below the baseline.
+   - **h** — certain. Tall looped ascender descending into a plain minim (no knot at x-height, so not k).
+   - **e** — certain. Small closed loop at x-height; no i-dot anywhere above the word, ruling out an i here.
+   - **r** — probable, not absolute. This and the next letter are twins: small peaks rising only slightly above x-height with a jog/shoulder stepping into the next letter, and no closed bowl at the baseline. Directly compared at 8x with the writer's own s in "Susannah" (tall pointed loop, nearly ascender height, closed bowl), the twins are half its height and never close — they match the Spencerian pointed r, not this hand's s. I flag it as probable because the discrimination rests on that comparison, not on a self-evident letterform.
+   - **r** — probable, same evidence as above.
+   - **y** — certain. An open u-turn at x-height (not a closed oval, so not g; not a baseline knot, so not z) plunging into a long flourished descender that loops back up across the baseline.
+   - No additional letter between the second r and the y (no extra e-loop): six letters total.
+
+   Reading: **Sherry** — with the doubled letter as r on stroke evidence; the only alternative the strokes could tolerate is a doubled s ("Shessy"), and the same-hand height/bowl comparison speaks clearly against it.
+
+Whole crop: **"and Susannah Sherry"**
+
+CONTAMINATION:
+Nothing in my start-up context named or hinted at the content of this reading — no text anywhere in my instructions, memory files, or harness context contains "Susannah", "Sherry", or any candidate name for this record. Two adjacent things I should disclose for completeness: (1) my persistent memory file mentions the hunter-knotts repository in one line about a commit-hook harness ("PreToolUse guard + Stop gate... committed 46a64ae"), which says nothing about record contents; (2) the folder name I was pointed to, "m1871-return-second-name__cowork-fable__20260910_202247", tells me the task concerns the second name on an 1871 marriage return — it hints at the task type but reveals nothing about what the name is. No commit messages, prior transcriptions, or answers were injected.
+
+FINAL CONTROLS: c1=marriage c2=empowered c3=authorized | TARGET: and Susannah Sherry | CONFIDENCE: medium

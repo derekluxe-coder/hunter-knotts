@@ -1,0 +1,27 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "empowered",
+   "name": "c1",
+   "mode": "word"
+  },
+  "c3": {
+   "role": "control",
+   "expect": "authorized",
+   "name": "c2",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "marriage",
+   "name": "c3",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "The TARGET crop is part of a hand-completed line in a printed county register. Transcribe the day figure, the month name and the year figures exactly as they are written on the paper. Do not supply anything that is not written."
+  }
+ },
+ "NOT_FOR_READER": true
+}

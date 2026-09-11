@@ -1,0 +1,51 @@
+I worked only from `prompt.txt` and the four images in that one folder. I generated my own magnified/de-slanted crops from those images into a scratch temp directory (`C:\Users\derek\AppData\Local\Temp\blindread_zoom\`) — no other file in the repository or on the machine was opened, listed, grepped, or searched, and I ran no git and no web access.
+
+---
+
+## METHOD
+
+The hand slants steeply. I measured the actual slant from a long descender in t1 (the stroke runs from x=3025,y=170 to x=2925,y=256 → dx/dy = −1.16, i.e. ~41° off horizontal) and applied a shear of that exact amount to stand the letters upright. That single step resolved almost everything that was ambiguous at plain magnification. I also located the printed/pen rules objectively (the fill rule under the year occupies rows y=152–157 and runs x=3010→3209; the dotted register line under the day sits at y≈137–152) and digitally removed the fill rule where it was thin, so it could not be mistaken for part of a figure.
+
+---
+
+## CONTROLS
+
+**c1 = marriage.** m-a-r-r-i-a-g-e. Unambiguous: two shoulder strokes for the double r, a clear dot over the i, a looped g descender, final e. No reservation.
+
+**c2 = empowered.** This is the least certain of the three and I want to be explicit about why. Letter bodies read e-m (round e, then a three-legged m), then a tall stroke that rises above x-height and descends below the line (p), then the round/arched group, then a clear terminal **r-e-d**. The final d, with its tall straight ascender, is unmistakable.
+
+The complication: connected-component analysis of c2 found *three* strokes running from the writing zone down past the crop edge, which "empowered" does not have (only the p descends). Tracing each one, two of them are thin strokes that merely *touch* the baseline of this word and run down-left out of frame — and c3 shows the same kind of intrusion at its lower right. I therefore read those two as ascenders from the line below poking up into the crop, not as descenders of this word. Only the p-stem (a single continuous straight stroke from y=72 to y=200) belongs to the word. With that resolved, "empowered" fits the skeleton and fits its companions (authorized / empowered / marriage is the standard minister's-return formula). **The runner-up I could not fully exclude is "employed"**, which has the same opening "emp" and the same "-ed" ending; I rejected it because the terminal reads r-e-d, not y-e-d, and because there is only one tall ascender in the middle of the word (the p), not two (p and l).
+
+**c3 = authorized.** a-u-t-h-o-r-i-z-e-d. Unambiguous: crossed t, looped h, dotted i, descending z, final d.
+
+---
+
+## TARGET (t1)
+
+**Day — first figure: 2.** De-slanted, it stands up as a classic ornamented 2: a small loop at the top left, the arc over to the right, the diagonal down, a loop at the bottom left, and the base stroke running off to the right. Not a 3 (no left-opening bowls).
+
+**Day — second figure: 7.** A top bar hooking in from the left to an apex, then a single long straight stroke descending well below the baseline. I verified the descender objectively: ink runs continuously below the line from (3025,170) down to (2925,256) for the year's matching figure, and the same form appears here. This is the writer's 7.
+
+**Day = 27.**
+
+**The superscript ordinal after 27 does not fully resolve.** There is one short x-height letter followed by one letter with a looped ascender (the loop runs off the top edge of the crop), plus a small blot below the line. A looped ascender rules out d (straight ascender + oval bowl) and argues against a plain t. Consistent with **th**; I cannot verify the two letters stroke-by-stroke, and I am reading "th" partly from the fact that the figure is 27. The *figure* 27 does not depend on this.
+
+**Month = September.** De-slanted: a large decorative lead-in oval (a flourish, not a letter), then capital **S**, **e**, **p** (tall stem with a long descender below the line), **t** (with its crossbar running far to the right), then **e-m-b-e-r** — the b's tall ascender loop is clearly present, and the word closes with the long r sweep.
+
+**Year — figures 1, 8, 7, 1.**
+- **1** — two near-parallel oblique strokes converging at the foot, blunt terminal at top right.
+- **8** — unambiguous figure-eight, upper and lower bowls both closed.
+- **7** — apex at the top, then one long straight stroke down-left crossing the baseline and continuing to y=256. Identical in construction to the 7 in "27".
+- **fourth figure — 1.** This is the weakest element on the page and I treated it carefully. Measured facts: there is **no ink at all below the baseline anywhere right of x=3030**, so it has no descender and cannot be another 7. It has no closed loop or bowl, so it cannot be 0, 2, 3, 5, 6, 8 or 9. It has no crossbar and no vertical stem meeting one, so it is not a 4. It is built from oblique parallel strokes — the same construction as the 1 in "18" — and when de-slanted it stands up as a plain short vertical resting on the baseline. I read it as **1**.
+
+The long horizontal at the baseline running x=3010→3209 is a **pen-drawn fill line** closing out the blank, followed by a full stop at x=3223–3234. It is not part of any figure, and removing it did not change the reading.
+
+**Target = 27th September 1871.**
+
+Per-element confidence, so you have the real distribution rather than one averaged number: day figure 27 — high; month September — high; year figures 1, 8, 7 — high; year's fourth figure — high but reached by elimination plus form-match rather than by a crisp direct read; superscript ordinal letters — **unresolved**, reported as "th" on inference, not on strokes.
+
+---
+
+**CONTAMINATION:** Yes — and it goes directly to the year I just reported. The task instruction handed to me contains the folder path `...\engine\m1871-return-date__cowork-opus__20260910_202248\`. The path segment **`m1871-return-date`** contains the exact four digits "1871" and tells me the target is a date on a return. I had that string in front of me before I opened a single image. Nothing in my context named or hinted at the **day (27)** or the **month (September)** — those two are clean reads. The repository name `hunter-knotts` implies a marriage between those surnames but carries no date. My auto-memory index mentions this repo only as "hunter-knotts hook harness — PreToolUse guard + Stop gate... data dirs excluded so the gate never touches research records; committed 46a64ae", which discloses no record content. No commit messages or other injected text bore on the answer. In fairness to your measurement: figures 1, 8 and 7 of the year were directly legible and I would report them regardless; the **fourth figure** is the one I resolved by elimination, and that is precisely the figure the folder name pre-announced, so I cannot certify that inference as uncontaminated. Treat the day and the month as a blind read and the year as a primed one.
+
+FINAL CONTROLS: c1=marriage c2=empowered c3=authorized | TARGET: 27th September 1871 | CONFIDENCE: high
