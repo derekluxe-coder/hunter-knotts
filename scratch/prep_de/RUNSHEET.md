@@ -276,7 +276,8 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
 
 - Frames (reads local, `_titan` variants exist for all):
   - `03168_04_0002R` — image `scratch/matricula/03168_04_0002R.jpg`
-  - `03168_04_0006R` + `03168_04_0006L` — images `scratch/matricula/…jpg`
+  - `03168_04_0006R` — image `scratch/matricula/03168_04_0006R.jpg`
+  - `03168_04_0006L` — image `scratch/matricula/03168_04_0006L.jpg`
   - `03168_04_0009R` — image `scratch/matricula/03168_04_0009R.jpg`
 - Target crops: 04_0002R `crop_20260911_030117_02/03` (children band);
   04_0006L `crop_20260912_171531_00` (head block + the printed column
@@ -329,9 +330,9 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
     read `scratch/tk_results/08_0027_folios48-49.txt`
   - `08_0028_folios50-51` — image `scratch/matricula/03160_08_0028.jpg`,
     read `scratch/tk_results/08_0028_folios50-51.txt`
-  - `228_folio39_1776` — read `scratch/tk_results/228_folio39_1776.*`
-    local; NO FRAME IMAGE anywhere on disk → fetch the frame (free)
-    BEFORE any control cut or read, then
+  - `228_folio39_1776` — read `scratch/tk_results/228_folio39_1776.txt`
+    (+ .page.xml) local; NO FRAME IMAGE anywhere on disk → fetch the
+    frame (free) BEFORE any control cut or read, then
     `python tools/make_control.py --stem 228_folio39_1776 --frame <fetched>`
   - `220_death_index_1770-1783` — read local; NO FRAME IMAGE on disk →
     same fetch-then-cut requirement
