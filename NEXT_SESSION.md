@@ -366,6 +366,65 @@ fol.10 hunt) until the backlog is worked.
     and 26a-clean questions. The record session still eye-confirms every
     control card; blind reads remain the only path to certified fact.
 
+22.10 (12 Sep, the Z.AI-routed STAGING session that followed 22.9 — the
+    owed-cuts/steps-6-10 pass)
+    CORRECTIONS SWEEP: the corrections-gate fired again on message count
+    ("17 human messages"); the session's real inputs were ONE tasking
+    message from Derek plus system/task notifications (explicitly not
+    user input). NO mid-session correction from Derek. The tasking
+    restated lane discipline verbatim ("no writes under record/ except
+    the two derived ledgers via their build tools") and re-set /effort
+    ultracode — confirming 22.8/22.9's reading that it is per-session,
+    re-set each time. WEIGHED against the standing order and the gates:
+    no conflict; nothing in the session's inputs alters any gate, and
+    none was treated as altering one.
+    LANE NOTE (conflict recorded per the hook's own protocol): the PIN's
+    compressed lane line reads "GLM writes only tools/, scratch/, and
+    the two derived ledgers", which would bar this file; CLAUDE.md's
+    full text scopes the ban to record/ files, NEXT_SESSION.md is
+    procedure not record data, the stop hook orders the capture, and
+    22.9 is the accepted precedent. record/ itself was never written
+    (read-only grep of work_ledger.json only).
+    SESSION FACTS the next session must not rediscover (all detail lives
+    in scratch/prep_de/RUNSHEET.md staging notes 5-8 + section 8):
+    (1) make_control's same-second name collision hit TWICE IN ONE BATCH
+    (170523: 0033R clobbered by 0006R; 170524: 0019R by 0021R) — FIXED in
+    the tool (wait-for-next-second guard), verified by deliberately
+    triggering the failure; the four clobbered manifest entries removed,
+    the truthful ones kept. The prior session's 143916 cross-base
+    history stays superseded-by-v2 as recorded.
+    (2) 6l's '021447' crop series NEVER existed (zero manifest entries)
+    — do not hunt for it; the re-cuts are crop_20260912_170912_00/01.
+    (3) 228_folio39_1776 and 220_death_index_1770-1783 have reads + page
+    coords but NO frame image on disk — fetch-then-cut owed (free).
+    (4) 04_0006L/R had zero target crops; bands cut (crop_20260912_
+    171531_00/01/02, eye-framed; _01 is a superset of _00 — its anchor
+    caught the printed header line).
+    (5) The overnight de1777 asks (01:35-02:00 session) are a RE-ASK:
+    controls Ibidem/Nagel are not the run-sheet step-1 set, and t1's
+    question pre-states a five-line entry and a Feb-6 date (26a). The
+    t1 BAND itself is worth re-staging verbatim — a 1777 baptism band
+    naming a Kaspar father with a Bäunlein-shaped mother, the C035
+    window's own evidence.
+    (6) v3 control grading: 61 cards = 2 CLEAN + 17 CLEAN+FLAG + 42
+    VOID (ctrl_grades_12sep_v3.json; chair + 13-agent same-model panel,
+    staging-grade as always). One SPLIT: 0022R 'Baunlein' — panel reads
+    'Fräulein/Gräulein' in the same ink; unavailable until an eye
+    settles it. Five frames ended control-less (04_0002R, 04_0006R,
+    04_0009R, 03161_03_0009, 08_0025) and MUST NOT run blind until
+    eye-pick/re-cut. The wrong-word card (171016_02: expect 'Engelbrösel'
+    framing 'Engelbrecht' ink) is the manifest eye-confirm rule working
+    as designed — a control runs only when its expect matches the ink.
+    (7) Certification entry point MOVED: RUNSHEET.md now carries steps
+    1-10 (6-10 = the two-Kaspars crucible); HANDOFF section 8 says so.
+    (8) Cutter dedup gap for the debt list: 08_0025's 170528_01/_02 are
+    the same frame issued under two different expects.
+    SESSION OUTPUT: RUNSHEET steps 6-10 + owed cuts delivered; both
+    verifiers (scratch/verify_runsheet_12sep.py, _v3.py) pass with zero
+    problems — 58/58 crops and 92/92 control cards on disk. Every
+    control card still says CONFIRM BY EYE BEFORE USE; the record
+    session's eye pass remains the gate.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
