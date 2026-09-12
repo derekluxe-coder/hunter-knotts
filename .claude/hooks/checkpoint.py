@@ -39,6 +39,7 @@ os.environ["PYTHONUTF8"] = "1"
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 STATE_DIR = PROJECT_ROOT / ".claude" / "session-state"
 DEBOUNCE_SEC = 90.0
+PUSH_EVERY_SEC = 600.0
 
 # only these paths are durable enough to auto-bank
 DURABLE = (
@@ -135,6 +136,29 @@ def debounce_ok(rel: str) -> bool:
     return True
 
 
+def maybe_push():
+    """Debounced off-site backup: commits bank instantly but a push only
+    every PUSH_EVERY_SEC (12 Sep pattern: three separate sessions each left
+    15-25 commits unpushed for hours — saved is not backed up). Failures are
+    logged and never fatal."""
+    st = STATE_DIR / "push_state.json"
+    try:
+        last = json.loads(st.read_text(encoding="utf-8"))["ts"]
+    except (OSError, ValueError, KeyError):
+        last = 0.0
+    if time.time() - last < PUSH_EVERY_SEC:
+        return
+    try:
+        st.write_text(json.dumps({"ts": time.time()}), encoding="utf-8")
+    except OSError:
+        pass
+    p = git(["push", "origin", "main"])
+    if p is not None and p.returncode == 0:
+        log("pushed to origin (debounced backup)")
+    elif p is not None:
+        log(f"push failed (non-fatal): {(p.stderr or '')[:150]}")
+
+
 def bank(paths) -> str:
     """Stage + commit exactly these paths. Returns commit hash or ''."""
     p = git(["add", "--"] + sorted(paths))
@@ -151,7 +175,9 @@ def bank(paths) -> str:
         log(f"git commit failed: {(c.stderr if c else '')[:200]}")
         return ""
     m = re.search(r"\[main ([0-9a-f]{7,})", c.stdout or "")
-    return m.group(1) if m else c.stdout.strip().splitlines()[0][:7]
+    h = m.group(1) if m else c.stdout.strip().splitlines()[0][:7]
+    maybe_push()
+    return h
 
 
 def main() -> int:

@@ -47,9 +47,18 @@ def find_transcript(session_id, hinted):
     return None
 
 
+NOISE_MARKERS = (
+    "[Request interrupted", "task-notification", "system-reminder",
+    "<system-", "[Attached", "Media omitted",
+)
+
+
 def human_messages(path):
-    """(count, last_epoch_or_None) of real human messages in the transcript:
-    user-role entries whose content is plain text, not tool results."""
+    """(count, last_epoch_or_None) of REAL human messages in the transcript:
+    user-role entries whose content is plain text, not tool results AND not
+    harness noise (task notifications / system reminders / attachments —
+    12 Sep defect: the gate counted 17 'human messages' of which 16 were
+    system noise, forcing a fake corrections sweep)."""
     count, last = 0, None
     try:
         with open(path, encoding="utf-8", errors="replace") as f:
@@ -68,17 +77,18 @@ def human_messages(path):
                         isinstance(b, dict) and b.get("type") == "tool_result"
                         for b in c):
                     continue
-                if isinstance(c, str) and c.strip():
-                    count += 1
+                text = ""
+                if isinstance(c, str):
+                    text = c
                 elif isinstance(c, list):
-                    txt = [b.get("text", "") for b in c
-                           if isinstance(b, dict) and b.get("type") == "text"]
-                    if any(t.strip() for t in txt):
-                        count += 1
-                    else:
-                        continue
-                else:
+                    text = " ".join(b.get("text", "") for b in c
+                                    if isinstance(b, dict)
+                                    and b.get("type") == "text")
+                if not text.strip():
                     continue
+                if any(m in text for m in NOISE_MARKERS):
+                    continue  # harness noise, not Derek
+                count += 1
                 ts = d.get("timestamp")
                 if ts:
                     try:

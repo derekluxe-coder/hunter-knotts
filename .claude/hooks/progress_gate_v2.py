@@ -66,7 +66,10 @@ def allow(why: str) -> int:
 
 
 def audit_breakglass(payload: dict) -> None:
-    """BREAK_GLASS use is logged, never silent."""
+    """BREAK_GLASS use is logged AND CONSUMED — one note buys one stop.
+    (12 Sep defect, measured: a 3.8-hour-old note from an earlier session
+    let a later session stop without writing its own reason. Single-use
+    closes that ride-along.)"""
     try:
         log = STATE_DIR / "breakglass_log.jsonl"
         log.parent.mkdir(parents=True, exist_ok=True)
@@ -76,7 +79,11 @@ def audit_breakglass(payload: dict) -> None:
                 "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
                 "session": payload.get("session_id", "?"),
                 "reason": reason or "(none written)",
+                "consumed": True,
             }) + "\n")
+        BREAK.unlink()
+        print("[progress-gate-v2] BREAK_GLASS consumed (single-use); a new "
+              "stop needs a new reason written", file=sys.stderr)
     except OSError:
         pass
 
