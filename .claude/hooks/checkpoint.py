@@ -233,11 +233,12 @@ def selftest() -> int:
     results.append(("multiedit + outside filtered",
                     p == {"record/persons.json"}))
 
-    # 2. durable filter: scratch/cruddir is not durable, record is
+    # 2. durable filter: scratch/cruddir is not durable, record/tools are
     d = durable({"scratch/crud/x.txt", "record/readings.json",
-                 "scratch/prep_de/HANDOFF.md", "tools/x.py"})
+                 "scratch/prep_de/HANDOFF.md", "tools/x.py", "deploy/y.html"})
     results.append(("durable filter", d == {"record/readings.json",
-                                            "scratch/prep_de/HANDOFF.md"}))
+                                            "scratch/prep_de/HANDOFF.md",
+                                            "tools/x.py"}))
 
     # 3. debounce: first hit true, immediate second false (isolated state file)
     global STATE_DIR
