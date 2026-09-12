@@ -85,10 +85,14 @@ controls and crops are free; the reads are subagent reads.
   read `scratch/tk_results/03168_03_0019L.txt`
 - Target crops: `crop_20260911_025614_00..05`
 - Controls (cut + graded 12 Sep; eye-confirm before use):
-  - `ctrl_20260912_153108_00` expect~`Eltern` — CLEAN (hand = kurrent
-    confirmed at grading; it is a table-label word)
+  - `ctrl_20260912_153108_00` expect~`Eltern` — CLEAN (graded kurrent by the
+    panel; the eye must still confirm the hand before use — §8's first pass
+    had this card print-risk). NOTE the pairing caution below: the step's
+    questions deliberately avoid this word.
   - `ctrl_20260912_153108_01` expect~`Alter` — CLEAN
-  - `ctrl_20260912_153108_02` expect~`Name` — CLEAN
+  - `ctrl_20260912_153108_02` expect~`Name` — CLEAN, but the word `Name` is
+    near-unavoidable in question prose; if the ask-side 26a check is a
+    literal match, drop this card and control with Alter/Johannes/Nicolaus.
   - `ctrl_20260912_153108_03` expect~`Brunner` — CLEAN but FLAGGED (one
     grader saw possible umlaut dots; same 26a caution as step 3's flagged
     card — eye must confirm before this word controls anything)
@@ -96,11 +100,12 @@ controls and crops are free; the reads are subagent reads.
   - `ctrl_20260912_153108_05` expect~`Nicolaus` — CLEAN
   - `ctrl_20260912_153108_07` expect~`Mohr` — CLEAN
   - (`153108_06` 'der' — VOID)
-- Questions the blind reads ask:
-  1. Transcribe the Hausvater block exactly — the name, every date beside
-     it, and the Eltern line under it.
-  2. Transcribe the Hausmutter block exactly — her name and the two parent
-     names on her Eltern line.
+- Questions the blind reads ask (worded to avoid every control expect of
+  this step, per 26a — no 'Eltern', no bare 'Name'):
+  1. Transcribe the first household block exactly — the head's name, every
+     date beside it, and the parents line written under it.
+  2. Transcribe the second household block exactly — the head's name and
+     the two parent names written under it.
   3. Transcribe the Copulations-column dates, and any cross-reference line
      containing a 'fol.' or volume pointer, exactly as written.
 
