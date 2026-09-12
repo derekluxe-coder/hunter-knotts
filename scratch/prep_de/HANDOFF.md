@@ -760,9 +760,10 @@ ctrl_sheet_v2_1..5.png; RUNSHEET.md carries the per-step CLEAN lists):
   full size - expect not crisply legible / trailing dot) - treat as
   unavailable unless a human eye passes them.
 - 03168_03_0009R: Nicolaus/Hofmann/Klöffel CLEAN; 'Brunner' card is CLEAN
-  BUT the ink shows u-umlaut dots - do not use it on a read whose question
+  BUT graders report umlaut-like dots over the u (eye confirms; the dots
+  are what the reads adjudicate) - do not use it on a read whose question
   concerns that spelling (26a).
-- 03168_03_0019L: Eltern (hand=kurrent confirmed)/Alter/Name/Johannes/
+- 03168_03_0019L: Eltern (graded kurrent; eye confirms hand before use)/Alter/Name/Johannes/
   Nicolaus/Mohr CLEAN; 'Brunner' CLEAN-flagged (possible dots - eye
   confirms); 'der' VOID.
 
