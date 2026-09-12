@@ -117,9 +117,14 @@ Frames and reads (all local):
 - `03161_03_0019` (+ `_deathindex7783` variant) — frame `scratch/matricula/03161_03_0019.jpg`
 - `03168_01_0013` — Sep-2 full-frame read covers it (fresh left-half read failed; handoff 6p #3)
 - `03168_01_0017` — Sep-2 read (22 lines, holds the Kaspar cell)
-- `03168_01_0033R` — read local; NO controls cut this pass (outside the
-  staged five). OWED before its blind reads:
-  `python tools/make_control.py --stem 03168_01_0033R`
+- `03168_01_0033R` — read local. OWED CONTROLS DELIVERED 12 Sep (graded;
+  eye-confirm before use):
+  - `ctrl_20260912_170907_00` expect~`Ullrich` (4x) — CLEAN
+  - `ctrl_20260912_170907_01` expect~`Barbara` (2x) — CLEAN (partial
+    second row below)
+  - (`170908_00`/`_01` are the SAME ink cut again on purpose, to verify
+    the same-second guard fix of 12 Sep — CLEAN duplicates, unused
+    spares)
 
 Controls (cut + graded 12 Sep; eye-confirm before use):
 - 0013 — `ctrl_20260912_153048_00` Maria, `_01` Georg, `_02` Hepp,
@@ -155,9 +160,12 @@ Target cell crops (all on disk, manifest purposes verified):
 - 0033R: `crop_20260911_023154_00` ('Andreas Heinisch'), `_01` ('Nicolaus
   Glückert'), `_02` ('Unterlach Katharina')
 - 0013: `crop_20260911_015932_00` ('Hemmerich Philipp'), `_01` ('Hemmerich
-  Ottilia'). OWED RE-CUT: 6l's '021447' series (0013 'Heinisch Elisabetha' +
-  Heinrich-Andreas household cells) is NOT on disk under that name — re-cut
-  those two cells from the Sep-2 read before their reads.
+  Ottilia'). OWED RE-CUT DELIVERED 12 Sep (framing eye-checked this pass):
+  6l's '021447' series never existed on disk or manifest — re-cut as
+  `crop_20260912_170912_00` ('Heinisch Elisabetha' row with its refs,
+  right page) and `crop_20260912_170912_01` ('Heinrich Andreas' household
+  block; the band is the y-union of four machine lines, so the facing
+  page's neighboring rows ride along — usable, said plainly).
 - wife cells on the B index: `crop_20260911_015651_06` ('Ottilia Hemerich',
   0004), `crop_20260911_015651_08` ('Elisabetha Heimich', 0005),
   `crop_20260911_003120` (three 0006 C-section cells with Bäumlein-shaped
@@ -187,6 +195,7 @@ Questions the blind reads ask (one per cell crop; all open-form):
   pile (c) to (a) (the children window) — already noted in HANDOFF §8.
 - If step 5 finds the surname spelled with dots (or otherwise), re-read the
   two-Kaspar frames with that finding in hand — HANDOFF §8 two-Kaspars list.
+  Steps 6-10 ARE that staged re-read: run them after (or alongside) step 5.
 - Each certified read goes through review_pack (verifier kind) before any
   chart use; slot effects close only via tools/queue_ledger.py.
 
