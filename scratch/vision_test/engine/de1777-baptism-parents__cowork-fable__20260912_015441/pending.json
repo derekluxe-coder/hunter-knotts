@@ -1,0 +1,45 @@
+{
+ "run_id": "de1777-baptism-parents__cowork-fable__20260912_015441",
+ "target_id": "de1777-baptism-parents",
+ "reader": "cowork-fable",
+ "ts": "20260912_015441",
+ "new_evidence": null,
+ "target_spec": {
+  "image": "scratch/matricula/216_folio97_1777.jpg",
+  "base": null,
+  "region": [
+   1567,
+   1010,
+   1448,
+   330
+  ],
+  "scale": 2,
+  "padded": false
+ },
+ "control_specs": [
+  {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    211,
+    1784,
+    221,
+    105
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    301,
+    1242,
+    177,
+    68
+   ],
+   "scale": 4,
+   "padded": false
+  }
+ ]
+}
