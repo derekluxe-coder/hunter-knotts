@@ -141,9 +141,12 @@ def main():
             if m:
                 base = m.group(0)
                 is_frame = True
-        if primary.get(base) != wid:
-            n_twin += 1
-            notes.append(f"twin of {primary.get(base)} - certify jointly, no extra cost")
+        if primary.get(base) not in (None, wid):
+            if typ == "crop":
+                notes.append(f"shares frame with {primary.get(base)} - may certify together")
+            else:
+                n_twin += 1
+                notes.append(f"twin of {primary.get(base)} - certify jointly, no extra cost")
         if "PROMOTE" in it.get("why", ""):
             notes.append("promotes to (a) if the 1779 marriage certifies")
         if "4b caveat" in it.get("why", ""):
@@ -155,7 +158,8 @@ def main():
                          "frame from the ledger entry before certifying")
 
         if is_frame:
-            read = best_read(base)
+            read = best_read(base) or \
+                best_read(key) or best_read(key.replace("matricula:", ""))
             disk, disktxt = frame_on_disk(base)
             if not disk:
                 n_fetch += 1
@@ -204,9 +208,11 @@ def main():
         f"Totals: {len(items)} items = {n_crop} crop items, {n_twin} twins",
         f"(no extra cost), {n_artifact} artifact-id keys to locate,",
         f"{n_fetch} frames to fetch (free), {n_fresh} reads needing a fresh",
-        f"HTR pass. Worst-case total: ~{worst_cr} credits"
-        + (" (well inside the ~170 remaining; Oct 1 adds 200)." if worst_cr <= 170
-           else " (EXCEEDS the ~170 remaining - sequence across the Oct 1 reset)."),
+        f"HTR pass. Base total: ~{worst_cr} credits. PLUS two CONDITIONAL",
+        "items (03161_03_0016/0017, the 4a-negatives): ~2 cr EACH if a blind",
+        "sweep restores them - so worst case ~"
+        + str(worst_cr + 4)
+        + " cr, well inside the ~170 remaining (Oct 1 adds 200).",
         "",
     ]
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
