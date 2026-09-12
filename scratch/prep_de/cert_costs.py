@@ -40,8 +40,9 @@ CAL = os.path.join(ROOT, "scratch", "calibration")
 OUT = os.path.join(ROOT, "scratch", "prep_de", "cert_costs_lines.txt")
 
 SUFFIXES = (".jpg", "_titan", "_deathindex7783", "_deathindex",
-            "_kurrent27457", "_household")
-FRAME_RE = re.compile(r"^03\d{4}_\d{2}_\d{4}[LR]?$")
+            "_kurrent27457", "_household", "_baptism_index", "_b1783",
+            "_index")
+FRAME_RE = re.compile(r"^03\d{3}_\d{2}_\d{4}[LR]?$")
 
 
 def base_key(key):
@@ -95,6 +96,19 @@ def frame_on_disk(frame):
     return False, "frame FETCH (free, Matricula)"
 
 
+def crop_file(garble_key):
+    """First manifest crop file whose base_id matches, or None."""
+    for l in open(os.path.join(ROOT, "scratch", "mcp_crops", "manifest.jsonl"),
+                  encoding="utf-8"):
+        if not l.strip():
+            continue
+        e = json.loads(l)
+        if e.get("base_id") == garble_key and os.path.exists(
+                os.path.join(ROOT, "scratch", "mcp_crops", e["file"])):
+            return e["file"]
+    return None
+
+
 def main():
     draft = json.load(open(DRAFT, encoding="utf-8"))
     items = draft["c"]
@@ -117,7 +131,16 @@ def main():
         is_frame = bool(FRAME_RE.match(base))
         if typ == "crop":
             n_crop += 1
-            notes.append("crop already cut")
+            cf = crop_file(key)
+            notes.append("crop already cut"
+                         + (f" ({cf}) - certify the crop as-is; blind pair on "
+                            "the crop, re-cut from the frame only if a read "
+                            "requests it" if cf else " - FILE NOT FOUND, re-cut"))
+            # the crop's frame comes from its why-text
+            m = re.search(r"03\d{3}_\d{2}_\d{4}[LR]?", it.get("why", ""))
+            if m:
+                base = m.group(0)
+                is_frame = True
         if primary.get(base) != wid:
             n_twin += 1
             notes.append(f"twin of {primary.get(base)} - certify jointly, no extra cost")
