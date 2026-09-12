@@ -722,6 +722,59 @@ FINAL COUNTS: (a) 181 thread-critical | (b) 23 dead/superseded | (c) 193 breadth
   step 3b makes a Heinlein daughter Agnes x Bruenner cell DECISIVE for the
   two-Kaspars reading; re-aim the crop, do not bury (doctrine 5).
 
+### CONTROLS, 12 Sep second pass (SUPERSEDES the 12 Sep first-pass control
+lines in (a) above - read before using any ctrl_ card)
+
+Three make_control defects found and fixed this pass (all measured, tool
+committed):
+1. ASCII-only tokens split words at umlauts ('Klöffel'->'Kl'+'ffel',
+   'Bränner'->'Br'+'nner') - the root cause of the 'ffel'/'nner' fragment
+   cards this file recorded earlier today.
+2. The merged-blob guard (segment > 0.6x line width rejected) also rejected
+   every ONE-WORD-per-line index cell, so 03161_03_0018 yielded zero
+   candidates. Full-width segments are now admitted on single-token lines
+   only; the blob guard stays on multi-token lines.
+3. zip(want, segs) paired the first wanted token with the first segment
+   whatever its position. CONSEQUENCE FOR THE FIRST-PASS CARDS: 143916_01
+   'Brunner' frames LORENZ ink, 144023_03 'Brunner' frames KASPAR+Anna ink,
+   143916_06 'Mohr' frames BARBARA ink. Those batches (143829/143916/144023)
+   are UNSAFE with their written expects - the re-cuts below supersede them.
+   Rule that follows: a control runs only when its expect matches the ink
+   the eye actually sees in the crop.
+Also fixed: CLAHE witnesses had silently failed since 11 Sep (stale
+preprocess.process call swallowed) - fixed + backfilled, 116 witnesses now
+exist for every cut.
+
+V2 CUTS + GRADES (49 cards, ctrl_20260912_153* batches; full per-card detail
+in scratch/prep_de/ctrl_grades_12sep_v2.json; contact sheets
+ctrl_sheet_v2_1..5.png; RUNSHEET.md carries the per-step CLEAN lists):
+- 03168_01_0013: 7 CLEAN (Maria/Georg/Hepp/Elisabetha/Hofmann/Nicolaus/
+  Katharina; 'Kath.' VOID abbreviation).
+- 03168_01_0017: 3 CLEAN (Jacob/Katharina/Jaeger).
+- 03168_01_0005: 6 CLEAN (Johann/Kaspar/Anna/Bauer/Eva/Johannes) + Marg
+  CLEAN-with-note + Bulheller VOID (3x stacked instances).
+- 03161_03_0018 (death index): ONE clean control - Gehling (153055_03).
+  Everything else VOID: printed fraktur headers, abbreviations, 3x stacks.
+- 03161_03_0019 (death index): Jakob + Adam CLEAN (eye-confirm Adam's
+  capital); 'Johannes' and 'Mai' SPLIT grades (panel CLEAN, chair VOID at
+  full size - expect not crisply legible / trailing dot) - treat as
+  unavailable unless a human eye passes them.
+- 03168_03_0009R: Nicolaus/Hofmann/Klöffel CLEAN; 'Brunner' card is CLEAN
+  BUT the ink shows u-umlaut dots - do not use it on a read whose question
+  concerns that spelling (26a).
+- 03168_03_0019L: Eltern (hand=kurrent confirmed)/Alter/Name/Johannes/
+  Nicolaus/Mohr CLEAN; 'Brunner' CLEAN-flagged (possible dots - eye
+  confirms); 'der' VOID.
+
+STAGING-GRADE CAVEAT: the grading panel was same-model (Z.AI routing) - NOT
+the two-family independence the record lane requires. Every card still says
+CONFIRM BY EYE BEFORE USE; the record session's eye pass remains the gate.
+
+OWED cuts (free, minutes): 03168_01_0033R controls
+(make_control --stem 03168_01_0033R); re-cut of the 0013 'Heinisch
+Elisabetha' + Heinrich-Andreas household cells (6l's '021447' series is not
+on disk under that name; 6j's '021517' = the 021448 files).
+
 ### (b) DEAD / SUPERSEDED - 23 items, never re-pay
 
 - BLANK machine-verified (4c/6j ink measurements): 01_0025L reads x2;
