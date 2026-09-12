@@ -203,14 +203,19 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
 - Target crops: 0006R `crop_20260911_023736_03/04/05` (household block +
   children rows; 6l's '024347' id = these files); 0019R
   `crop_20260911_024111_12..16` (children columns incl. the Apr-1779 row)
-- Controls (cut + graded 12 Sep; eye-confirm before use):
+- Controls (cut + graded 12 Sep, chair+panel reconciled; eye-confirm
+  before use):
   - 0006R — `ctrl_20260912_170909_01` expect~`Georg` — CLEAN (flourish
-    under the g); `_03` expect~`Adam` — CLEAN (bold, ornamented A);
-    `_00` expect~`Juni` — CLEAN+FLAG (month token, poor 26a control —
-    use only as a third card); `_02` Johannes / `_04` Sebastian VOID
-    (multi-row stacks); `_05` Mai VOID (year+month token '1758 Mai')
-  - 0019R — `ctrl_20260912_170910_00` expect~`Nicolaus` — CLEAN (partial
-    row above); `_02` expect~`Maria` — CLEAN; `_01` Jan VOID (two stacked
+    under the g, clearly separate strokes); `_03` expect~`Adam` —
+    CLEAN+FLAG (ink blot over the d-a; reads via the A, the d ascender,
+    the final m); `_00` expect~`Juni` — VOID (month token, 26a-poor —
+    the ink itself is clean, panel verified the trailing mark is an
+    i-dot not a period); `_02` Johannes / `_04` Sebastian VOID
+    (multi-row stacks); `_05` Mai VOID (year+month straddle)
+  - 0019R — `ctrl_20260912_170910_00` expect~`Nicolaus` — CLEAN+FLAG
+    (clipped neighbor fragments at the top edge, NOT touching the word);
+    `_02` expect~`Maria` — CLEAN+FLAG (dry, broken lowercase ink — every
+    letter resolves in raw and witness); `_01` Jan VOID (two stacked
     date rows); `_03` Apr VOID (trailing period)
 - Questions the blind reads ask (worded to avoid every in-use control
   expect of this step, per 26a):
@@ -231,25 +236,32 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
     `scratch/tk_results/03168_03_0022R.txt` (+ `_titan`)
 - Target crops: 0021R `crop_20260911_041650_04/05/06` (Nro.21 children +
   the frater note); 0022R `crop_20260911_041650_07/08/09` (the couple rows)
-- Controls (cut + graded 12 Sep; eye-confirm before use):
-  - 0021R — `ctrl_20260912_170911_00` expect~`Kaspar` — CLEAN (left rule
-    hugging the word; NOTE the word also occurs in this page's own rows —
-    keep it out of question prose, 26a); `_02` expect~`Maria` — CLEAN;
-    `_01` Jan VOID (ink shows two stacked dates — expect absent)
+- Controls (cut + graded 12 Sep, chair+panel reconciled; eye-confirm
+  before use):
+  - 0021R — `ctrl_20260912_170911_00` expect~`Kaspar` — CLEAN+FLAG (the
+    left rule nearly touches the K's lead-in; the open-bowl Kurrent K is
+    exactly what tests initial-letter discrimination — keep the word out
+    of question prose, 26a); `_02` expect~`Maria` — CLEAN+FLAG (the final
+    a's exit stroke runs to the right edge — flourish or clipped letter,
+    eye decides); `_01` Jan VOID (ink shows two stacked dates, '1792
+    Nov.'/'1796 Jun.' — expect absent)
   - 0022R (all freq-1 singletons — this sparse frame needed --min-freq 1;
     extra eye weight on every card) — `ctrl_20260912_171015_00`
-    expect~`Peter` — CLEAN (ornamented P, clipped tail below); `_01`
-    expect~`Margar` — CLEAN (abbreviated form, matches the transcript
-    token; clipped neighbor above); `_06` expect~`Baunlein` — CLEAN but
-    DISPUTE-SHAPE: this ink is exactly what the reads adjudicate — do NOT
-    use it on question 3's run (the step-3 flagged-card rule, 26a);
-    `_02` expect~`Schöffner` — CLEAN+FLAG (the umlaut/ff needs the eye);
-    `_03` expect~`haspar` — CLEAN+FLAG: the initial letter IS the K/H
-    question itself — the eye must fix that letter before the card
-    controls anything, and it never controls the dispute read;
-    `_05` expect~`Anna` — CLEAN+FLAG (prominent clipped row above);
-    `_04` grünner VOID (two rows — a raised insertion plus a complete
-    second word); `_07` Joh VOID (trailing period)
+    expect~`Peter` — CLEAN+FLAG (neighbor tips intrude at the bottom
+    edge; the lead-in flourish runs off the left edge; common-name prose
+    risk); `_03` expect~`haspar` — CLEAN+FLAG: complete and matching,
+    but the bold h could be misread as a capital K — the initial letter
+    IS the dispute, so the eye must fix it first and the card never
+    controls the dispute read itself; `_01` expect~`Margar` — VOID (the
+    complete 'Peter' line rides in above; the target's last stroke looks
+    clipped); `_02` expect~`Schöffner` — VOID (prominent second fragment
+    merged in from the line above; umlaut ticks ambiguous);
+    `_05` expect~`Anna` — VOID (the whole 'haspar' word readable above);
+    `_06` expect~`Baunlein` — SPLIT, treat as unavailable: chair reads a
+    Baunlein shape, panel reads 'Fräulein/Gräulein' (the same word that
+    rides in under `_04`) — ink identity disputed, eye settles it;
+    `_04` grünner VOID (raised insertion + a complete second word below
+    + blot); `_07` Joh VOID (trailing period)
 - Questions the blind reads ask:
   1. (0021R) Transcribe the children columns row by row — name and full
      date exactly as written — then transcribe every hand-written note
@@ -273,13 +285,18 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
   spouse block — use either, said plainly; eye-framed); 04_0006R
   `crop_20260912_171531_02` (children columns, eye-framed; top row rides
   in clipped); 04_0009R `crop_20260911_030449_00..03` (the Fol.156 rows)
-- Controls (cut + graded 12 Sep; eye-confirm before use):
+- Controls (cut + graded 12 Sep, chair+panel reconciled; eye-confirm
+  before use):
   - 04_0006L — `ctrl_20260912_170912_02` expect~`Eltern` (lowercase
-    expect, capital ink) — CLEAN (partial row above; this is the ENTRIES'
-    hand, not the printed header); `_03` expect~`Barbara` — CLEAN
-    (partial row below). `_00` der VOID (printed header word + function
-    word); `_01` Alter VOID (printed table-header hand — the print-risk
-    §8 first flagged for this class of label)
+    expect, capital ink — normal noun capitalization) — CLEAN+FLAG
+    (clipped fragments of the line above at the top edge, not touching);
+    `_01` expect~`Alter` — CLEAN+FLAG (panel's letter-read says
+    handwritten Kurrent with the t-crossbar present; the chair's
+    first pass called print-risk on this header class — the EYE confirms
+    the HAND before use, the v2 'Eltern' precedent); `_03` expect~`
+    Barbara` — CLEAN+FLAG (the next row's word-start rides in at the
+    bottom-right corner, separate line). `_00` der VOID (function word —
+    panel reads the ink clean, it still controls nothing under 26a)
   - 04_0002R, 04_0006R, 04_0009R — NO usable controls. The sole
     candidates on the first two (`ctrl_20260912_170525_00` Joseph,
     `170526_00` Maria) are multi-row stacks (VOID); all seven 04_0009R
@@ -318,23 +335,32 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
     `python tools/make_control.py --stem 228_folio39_1776 --frame <fetched>`
   - `220_death_index_1770-1783` — read local; NO FRAME IMAGE on disk →
     same fetch-then-cut requirement
-- Controls (cut + graded 12 Sep; eye-confirm before use):
-  - 08_0025 — `ctrl_20260912_170528_03` expect~`Ibidem` (8x) — CLEAN+FLAG
-    (scribal contraction loop; clipped place-line sliver above — the eye
-    confirms the contraction before use). `_00` Parocho VOID (word+year
-    + second row); `_01` Sub / `_02` eodem VOID (multi-word bands,
-    function words); `_04` sua / `_05` sie VOID (fragments / expect
-    absent)
+- Controls (cut + graded 12 Sep, chair+panel reconciled; eye-confirm
+  before use):
+  - 08_0025 — NO usable controls, all six VOID: `_00` Parocho (word+year
+    + second line merged), `_01` Sub / `_02` eodem (multi-word bands,
+    function words — the cutter also issued the SAME frame under both
+    expects, pixel-identical), `_03` Ibidem (clipped neighbor word above
+    + genuine Ibdem/Ibidem contraction ambiguity), `_04` sua / `_05` sie
+    (fragments / expect absent). Panel notes the ink itself is often
+    fine — tight single-line re-cuts would likely grade CLEAN; eye-pick
+    or re-cut owed before this frame runs blind.
   - 08_0027 — `ctrl_20260912_170529_01` expect~`annorum` (13x) —
-    CLEAN+FLAG (the nn/m shape is ambiguous at this resolution and a
-    faint trailing dot; clipped row above). `_00` Aprilis VOID (3-row
-    stack); `_02` aetatis VOID (right-clipped); `_03` erat VOID
-    (function word); `_04` munita VOID (two multi-word rows)
-  - 08_0028 — `ctrl_20260912_170530_03` expect~`ibidem` (6x) — CLEAN
-    (sliver above); `_02` expect~`annorum` (11x) — CLEAN+FLAG (same nn/m
-    ambiguity, faint dot, partial row below). `_00` filius VOID
-    (fragment); `_01` Aprilis VOID (stack); `_04` Catharina VOID (two
-    2-word rows); `_05` Georgii VOID (3-row stack)
+    CLEAN+FLAG (clipped surname fragment rides in at the top edge, not
+    touching; panel letter-reads the nn unambiguous and the trailing dot
+    as clause punctuation, not an abbreviation mark). `_00` Aprilis VOID
+    (3-row stack); `_02` aetatis VOID (expect absent — ink reads more
+    like 'aetali/actali'); `_03` erat VOID (function verb, 26a-poor —
+    ink itself clean); `_04` munita VOID (two multi-word rows)
+  - 08_0028 — `ctrl_20260912_170530_00` expect~`filius` — CLEAN+FLAG
+    (panel letter-read complete f-i-l-i-u-s; clipped fragments at top
+    and bottom edges do not touch the word); `_02` expect~`annorum` —
+    CLEAN+FLAG (a trailing mark reads as period or line-end hyphen — if
+    a hyphen the word continues on the next line; eye decides); `_03`
+    expect~`ibidem` — CLEAN+FLAG (final m's tail runs to the crop edge;
+    clipped neighbor word above). `_01` Aprilis VOID (3-row stack);
+    `_04` Catharina VOID (two 2-word rows); `_05` Georgii VOID (3-row
+    stack)
   - 228 + 220 — controls OWED behind the frame fetch (nothing cut)
 - Questions the blind reads ask:
   1. (08_0025) List every burial entry on this spread in order — place
@@ -432,14 +458,25 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
    re-cuts.
 6. v3 control cuts + grading (this pass): 61 cards over 13 frames
    (batches 170525/170526/170528/170529/170530/170531/170907/170908/
-   170909/170910/170911/170912/171015/171016). Grades +
-   per-card notes: `scratch/prep_de/ctrl_grades_12sep_v3.json`; contact
-   sheets `ctrl_sheet_v3_20260912_171854_0..7.png`. Method as v2 (chair
-   + same-model panel, SPLIT votes recorded). 03_0022R and 04_0009R
-   needed `--min-freq 1` (sparse frames — every card a singleton; extra
-   eye weight). Frames 04_0002R/04_0006R/04_0009R/03161_03_0009 end the
-   pass with NO usable controls (stacks / wrong-word / printed fraktur;
-   per-frame detail in steps 8 and 10) — eye-pick owed there.
+   170909/170910/170911/170912/171015/171016). Grades + per-card notes:
+   `scratch/prep_de/ctrl_grades_12sep_v3.json`; contact sheets
+   `ctrl_sheet_v3_20260912_171854_0..7.png`. Method as v2 (chair +
+   same-model 13-agent panel, disagreements resolved or recorded as
+   SPLIT): 2 CLEAN + 17 CLEAN+FLAG + 42 VOID, 0 FRAGMENT. The one SPLIT
+   is 0022R 'Baunlein' (chair and panel read different words in the same
+   ink) — unavailable either way. Frames ending the pass with NO usable
+   controls: 04_0002R, 04_0006R, 04_0009R, 03161_03_0009, 08_0025
+   (stacks / wrong-word / printed fraktur / month-function tokens;
+   per-frame detail in steps 8-10) — eye-pick owed there. The panel's
+   standing observation, recorded honestly: on 04_0009R and 0009 the
+   target words EXIST as clean single lines — tight single-word re-cuts
+   would likely grade CLEAN. 03_0022R and 04_0009R needed `--min-freq 1`
+   (sparse frames — every card a singleton; extra eye weight). Two
+   cutter observations for the debt list: 170908_00/01 are MD5-identical
+   to the 170907 pair (expected — the deliberate same-second-guard
+   verification cut proves deterministic output), and 08_0025's
+   170528_01/_02 are the same frame issued under two expects — a
+   dedup gap in candidate selection, harmless here, worth a guard.
 7. Frames NOT on disk: `228_folio39_1776` and `220_death_index_1770-1783`
    (reads + page-xml coords local, images never fetched). Their controls
    and blind reads are blocked on a FREE Matricula fetch — marked OWED in
