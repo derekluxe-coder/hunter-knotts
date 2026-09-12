@@ -222,3 +222,15 @@ Questions the blind reads ask (one per cell crop; all open-form):
    BEFORE USE, and why the record session's eye pass remains the gate.
 4. `03168_01_0033R` controls and the 0013 Heinisch/Heinrich cell re-cuts
    are the two OWED cuts this run-sheet carries (both free, minutes).
+
+## INTEGRATION NOTE (added 12 Sep ~16:30, infra lane)
+
+The unattributed 01:35-02:00 session of 12 Sep left PENDING reading-engine
+asks for step 1: scratch/vision_test/engine/de1777-baptism-parents__
+cowork-{opus,fable}__20260912_015441 (blind folders built, controls c1/c2,
+targets t1; NO transcript.txt yet). Tomorrow's record session should check
+`reading_engine.py log` for these BEFORE re-asking: the folders are usable
+as-is if their controls match this run-sheet's eye-confirmed set — read the
+_key.json, verify the control expects, then run the readers and answer into
+them. If the asks predate a routing concern, discard and re-ask per this
+run-sheet (the asks are free; only answers matter).
