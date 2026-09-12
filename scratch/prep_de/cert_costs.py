@@ -134,6 +134,8 @@ def main():
         if is_frame:
             read = best_read(base)
             disk, disktxt = frame_on_disk(base)
+            if not disk:
+                n_fetch += 1
             if read is None:
                 rtxt = "NO local read - fresh HTR pass owed"
                 if not disk:
