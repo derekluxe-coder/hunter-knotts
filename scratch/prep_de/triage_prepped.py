@@ -124,7 +124,9 @@ for o in dump:
                 buckets['b'].append((o, 'EMPTY read of machine-verified BLANK page - do not re-pay'))
             elif stem in HUMAN_EYES:
                 buckets['b'].append((o, 'EMPTY read x2 of a CONTENT-BEARING page - machine can never read it; frame goes to HUMAN EYES list'))
-            elif stem == '03168_01_0008':
+            elif stem in real_frames:
+                buckets['b'].append((o, 'EMPTY re-read; superseded by the surviving real transcript of the same frame (do not re-pay)'))
+            elif stem.startswith('03168_01_0008L'):
                 buckets['b'].append((o, 'EMPTY left page (one-live-page spread); E/F right page still owed (6p #5 index gaps)'))
             else:
                 buckets['b'].append((o, f'EMPTY machine read ({nl} lines) - dead artifact (shell/strip/blank)'))
