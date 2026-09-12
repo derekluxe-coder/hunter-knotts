@@ -429,7 +429,7 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
    the truthful ones for the surviving ink remain (170523_00 = Juni ink,
    170524_00/01 = Kaspar/Jan ink), superseded by the 170909/170910/170911
    re-cuts.
-6. v3 control cuts + grading (this pass): 60 cards over 13 frames
+6. v3 control cuts + grading (this pass): 61 cards over 13 frames
    (batches 170525/170526/170528/170529/170530/170531/170907/170908/
    170909/170910/170911/170912/171015/171016). Grades +
    per-card notes: `scratch/prep_de/ctrl_grades_12sep_v3.json`; contact
