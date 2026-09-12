@@ -277,7 +277,7 @@ before paying (blank right halves are one-live-page spreads). ~170 credits
 left; policy: certify-first, thread-critical reads only (W-households,
 fol.10 hunt) until the backlog is worked.
 
-## 5. DEREK'S CORRECTIONS AND STANDING CLARIFICATIONS (9-11 Sep; the gates always win, conflicts recorded)
+## 5. DEREK'S CORRECTIONS AND STANDING CLARIFICATIONS (9-12 Sep; the gates always win, conflicts recorded)
 
 22.1 "Do not ask me questions; my answers are already in the procedure."
     STANDING. Asking is forbidden; REPORTING a substitution is still required.
@@ -305,6 +305,34 @@ fol.10 hunt) until the backlog is worked.
     two CLI-native checks to it (record/ porcelain + newest record/ mtime —
     it said QUIET wrongly on 10 Sep); (2) the German certification (22.4);
     (3) the scheduling options to Derek (22.3); (4) the growth queue.
+
+22.8 (12 Sep, the session after the 12 Sep night failure) Session effort set
+    to ULTRACODE — "this session only": xhigh reasoning + dynamic workflow
+    orchestration, token cost explicitly not a constraint. CLARIFICATION
+    given with it: "What model are you on?" -> Opus 5, id claude-opus-5[1m],
+    Anthropic routing. The ultracode toggle is an effort knob, NOT a model
+    change and NOT routing evidence — status_dashboard.py's routing line
+    stays the only gate that clears record work.
+    WEIGHED: no conflict with the gates. Ultracode is a standing opt-in to
+    workflow orchestration, i.e. MORE fan-out and adversarial verification
+    per substantive task — it serves "accurate", it does not relax any
+    never-list item. Readers/verifiers spawned under it inherit the session
+    model (opus family), so the model-roles gate (check Q, review kinds)
+    is untouched and still enforced.
+    NOT STANDING: it expires with this session — a fresh session is not
+    ultracode unless Derek sets /effort again; do not assume it.
+    For the record: no rule was caught broken this session. The gate fired
+    on session activity; what Derek said is absorbed above, not a catch.
+    AMENDED LATER THE SAME SESSION: preflight_routing.py returned VERDICT
+    NON-ANTHROPIC — ANTHROPIC_BASE_URL=https://api.z.ai/api/anthropic +
+    ANTHROPIC_AUTH_TOKEN were set by hand in the PowerShell window that
+    launched claude.exe (traced 12 Sep: no registry entry, no shell
+    profile, no settings file, no launcher script; bare powershell.exe is
+    the parent). The "Anthropic routing" phrase above was the harness
+    self-report; the gate verdict governs — NO record work from that
+    window. Record sessions relaunch from a CLEAN terminal (check
+    `echo $env:ANTHROPIC_BASE_URL` prints empty first). HK-Night is
+    unaffected: Task Scheduler builds env from machine+user scope only.
 
 ## 6. Debts and ledgers
 
