@@ -127,3 +127,35 @@ ALSO FOUND, SEPARATE: the job runner (out\runner2.cmd) is NOT running - the
 last job it executed was job_210 on 8 Sep. A probe job dropped this session
 sat untouched and was removed again. Any procedure step that routes native
 commands through out\jobs\ is dead until Derek reopens that window.
+
+## 35. OPEN (12 Sep, remediation v2) — headless permissions decision (Derek's)
+Root fix for debt #34: paste scratch/night/settings_permissions_block.json
+into .claude/settings.json (one interactive approval). The allowlist+probe
+in night_run.bat may suffice without it — tonight's fire is the live test.
+Options (a) permissions block (recommended) / (b) --dangerously-skip-permissions
+/ (c) attended nights only. NOT decided silently.
+
+## 36. OPEN (12 Sep) — night probe never executed its self-test
+The 12 Sep fall-through second run did not happen (single pass in the log);
+tonight's 01:03 fire is the first real exercise of the probe + allowlist.
+FIRST CHECK TOMORROW: "permission probe OK" in scratch/night/night_*.log or
+BLOCKERS.txt. The 01:35 deploy/ + record/ changes and the 01:54 de1777
+engine runs are banked but their authoring session is unattributed (likely
+Derek's attended session; verify before relying on the runs' answers).
+
+## 37. RESOLVED (12 Sep, remediation v2) — the v2-build audit gaps
+Constraint pinning live (CLAUDE.md + PIN + compact re-injection, 5/5);
+BLOCK_CAP=24; gate v2.1 strict stop + BREAK_GLASS 12h TTL; queue-ledger hash
+chain + --since recycling guard; checkpoint Bash-scan banking (proven live:
+banked 8 files on first fire); night_owner record-mtime signal (false-QUIET
+fixed); atomic scorecard + token writes; commit-msg year-check absolute;
+subagent lineage log; post-session audit; set_night_hour.ps1 one-liner.
+
+## 38. OPEN (12 Sep) — processing/v2 migration
+When the Transkribus plan allows it, processing/v2 halves credit cost and is
+better documented than legacy TrpServer. Not urgent; broker stays legacy.
+
+## 39. NOTED (12 Sep) — non-citable sources
+caveman.so and mywrittenword.com (cited by the blueprint report) are content
+farms; the underlying arXiv 2606.22528 is real and is the only source to
+cite for Governance Decay numbers.

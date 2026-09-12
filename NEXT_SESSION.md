@@ -175,20 +175,27 @@ the scorecard to move.
   pipeline from it (index.lock). It cannot delete on the mount; temp goes in
   out\_tmp (gitignored).
 
-## 3. The gates (the reliability stack, built 9-11 Sep 2026)
+## 3. The gates (the reliability stack, built 9-12 Sep 2026)
 
 | gate | when | what it enforces |
 |---|---|---|
 | session-baseline.py | SessionStart | snapshot for the progress gate |
 | armed-check.py | SessionStart | warns: night-job expiry/stalls, unpushed commits, Z.AI routing, sleep-on-AC |
+| pin_reinject.py | SessionStart (matcher compact) + UserPromptSubmit | CONSTRAINT PINNING (the Governance-Decay fix): re-injects .claude/PIN.md after every compaction and hourly; CLAUDE.md itself survives compaction verbatim; sweeps stale BREAK_GLASS |
 | launch-guard.py | PreToolUse (global) | refuses work launched outside the project folder |
 | pre-tool-guard.py (v5) | PreToolUse | denies destructive cmds, outside writes, `git add -A`/`.`, record/ writes under Z.ai routing |
-| checkpoint.py | PostToolUse | auto-commits the exact changed file (record/, tk_results/, crops manifest, prep_de/) — the durability layer that survives a hard kill |
+| checkpoint.py | PostToolUse (Bash AND Write/Edit) | auto-banks the exact changed file AND durable-prefix Bash artifacts (crops, transcripts, frames, journals) — the kill-safe durability layer |
+| subagent_log.py | SubagentStop | one lineage line per finished subagent (scratch/subagent_log.jsonl) |
 | stop-gate.py | Stop | pre-commit must pass on changed code files |
-| progress_gate_v2.py | Stop | FAILS CLOSED: record/ changes require a queue-ledger movement, a session report, or BREAK_GLASS |
+| progress_gate_v2.py (v2.1) | Stop | FAILS CLOSED: record/ changes require a queue-ledger movement, a session report, or a FRESH BREAK_GLASS (<12h); proof required even after a forced continuation; engine cap raised to 24 via CLAUDE_CODE_STOP_HOOK_BLOCK_CAP |
 | corrections-gate.py | Stop | Derek's mid-session corrections must be absorbed into this file before the session ends |
-| .git/hooks/commit-msg | commit | no names/dates in subjects (kills the contamination channel at source) |
+| .git/hooks/commit-msg | commit | no years (never, allowlist cannot exempt), no person-name runs (unless allowlisted phrase), ASCII only |
+| queue_ledger.py | manual | hash-chained movements (verify subcommand); --since refuses ids predating the session |
 | publish.py | manual | READY/REFUSED; integrity, rules, no-guess, attribution, exhaustion, completeness |
+
+BREAK_GLASS has a 12-HOUR TTL: stale ones are swept at SessionStart and
+ignored by the gate — write a fresh one with a reason when you need a
+documented stop. Close-out receipt: python tools\post_session_audit.py.
 
 BREAK_GLASS: `type nul > .claude\BREAK_GLASS` (put a reason inside). It allows
 a legitimate stop through the progress gate and its use is logged to

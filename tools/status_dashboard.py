@@ -121,7 +121,27 @@ def main() -> int:
     print("night task  :", night_line())
     print("sessions    :", live_sessions())
     bg = ROOT / ".claude" / "BREAK_GLASS"
-    print("break glass :", "SET — gates allow a documented stop" if bg.exists() else "not set")
+    if bg.exists():
+        try:
+            age_h = (time.time() - bg.stat().st_mtime) / 3600
+            print(f"break glass : SET ({age_h:.1f}h old"
+                  + (" — EXPIRED, gate ignores it" if age_h > 12 else "") + ")")
+        except OSError:
+            print("break glass : SET")
+    else:
+        print("break glass : not set")
+    try:
+        st = json.loads((ROOT / ".claude" / "session-state" / "pin_state.json")
+                        .read_text(encoding="utf-8"))
+        print(f"pin         : {st.get('pins_issued', 0)} issued, "
+              f"{st.get('decay_events', 0)} decay event(s), "
+              f"last {time.strftime('%H:%M', time.localtime(st.get('last_pin', 0)))}")
+    except (OSError, ValueError):
+        print("pin         : no state yet (pin_reinject has not fired)")
+    sub = ROOT / "scratch" / "subagent_log.jsonl"
+    if sub.exists():
+        n = len(sub.read_text(encoding="utf-8").splitlines())
+        print(f"subagents   : {n} lineage entries")
     debts = ROOT / "scratch" / "INFRASTRUCTURE_DEBTS.md"
     open_debts = 0
     if debts.exists():
