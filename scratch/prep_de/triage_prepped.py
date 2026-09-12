@@ -59,9 +59,18 @@ THREAD_FRAMES = {
     '03168_02_0015', '03168_02_0021', '03168_02_0022', '03168_02_0025',
     '03168_02_0026',
     # round-one parish prep (216/225/228/08_002x/220 staged 10.6d ago for cert path)
-    'CROP_FOLIO48',
+    'crop_folio48_top_1777', 'crop_folio45_bottom',
     # Werb x Baeurlein + Haeuringer (04_0007R); vol04 thread pages
     '03168_04_0001R', '03168_04_0007R',
+}
+# special keys verified unique-content by the adversarial round (not bucketable by frame rules)
+SPECIAL_A = {
+    'entry_dispute_2x': 'UNIQUE CONTENT in a test artifact: the only read anywhere of "vidua Eva '
+                        'Brunlein de Homb[rechtshausen]" - C035 surname at the C035 parish; '
+                        're-stage as an evidence crop before any ledger cleanup',
+    'p128_agnes_half': 'UNCERTAIN READ, kept on thread: the only Agnes-named artifact; handoff 5 '
+                       'step 3b makes a Heinlein daughter Agnes x Bruenner cell decisive for the '
+                       'two-Kaspars reading - re-aim the crop, do not bury (doctrine 5)',
 }
 # whole-volume thread runs: 03168_03 right-page Br-block 0003R-0027R (incl. Nro.20-23)
 def is_br_block(stem):
@@ -127,8 +136,12 @@ for o in dump:
     key, typ, art = o['key'], o['type'], o['art']
     reason = ''
     if typ == 'transkribus_read':
+        if key in SPECIAL_A:
+            buckets['a'].append((o, SPECIAL_A[key]))
+            continue
         if key in TEST_KEYS:
-            buckets['b'].append((o, 'test/dead: ' + ('zero-byte second artifact' if 0 in o['sz'] else 'test read')))
+            buckets['b'].append((o, 'duplicate test read (byte-identical primary artifact to the '
+                                    'kept real read; zero marginal content; second artifact empty)'))
             continue
         state, nl = txt_state(art)
         stem = canonical(norm_stem(key))
@@ -140,7 +153,7 @@ for o in dump:
             elif stem in real_frames:
                 buckets['b'].append((o, 'EMPTY re-read; superseded by the surviving real transcript of the same frame (do not re-pay)'))
             elif stem.startswith('03168_01_0008L'):
-                buckets['b'].append((o, 'EMPTY left page (one-live-page spread); E/F right page still owed (6p #5 index gaps)'))
+                buckets['b'].append((o, 'EMPTY left page (one-live-page spread); E/F right page has a real read in (c) - check E/F completeness there'))
             else:
                 buckets['b'].append((o, f'EMPTY machine read ({nl} lines) - dead artifact (shell/strip/blank)'))
             continue
@@ -155,10 +168,10 @@ for o in dump:
             bucket, reason = 'a', 'thread-critical: vol-02 Baeumlein household tables pp.64-83'
         else:
             bucket, reason = 'c', 'breadth-only'
-        if stem == '03168_04_0012':
-            reason += ' [Stephan-cluster adjacent: copulirt 1810 Joh. Gg. Stephan]'
         if stem.startswith('03161_03_0013') or stem.startswith('03161_03_0014'):
             reason += ' [PROMOTE to (a) for C035 children if 1779 marriage certifies: baptisms 1783 = the children window]'
+        if stem.startswith('03161_03_0016') or stem.startswith('03161_03_0017'):
+            reason += ' [4a explicit negative: no Hein- names on machine read; kept out of (a) but 4b caveat applies - KWS absence proves nothing]'
         if state == 'THIN':
             reason += f' [THIN: {nl} lines - re-aim/re-read before certifying off it]'
         buckets[bucket].append((o, reason))
