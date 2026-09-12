@@ -323,8 +323,8 @@ Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
     `scratch/calibration/08_0025_folio44-45.jpg` (image filename says
     folio, the read stem says folios), read
     `scratch/tk_results/08_0025_folios44-45.txt` (+ `_kurrent27457`);
-    crop read `scratch/tk_results/crop_folio45_bottom.*` (its only
-    prepped read per §8)
+    crop read `scratch/tk_results/crop_folio45_bottom.txt` (+ .jpg,
+    .page.xml — its only prepped read per §8)
   - `08_0027_folios48-49` — image `scratch/matricula/03160_08_0027.jpg`,
     read `scratch/tk_results/08_0027_folios48-49.txt`
   - `08_0028_folios50-51` — image `scratch/matricula/03160_08_0028.jpg`,
