@@ -125,14 +125,23 @@ def _ink_word_boxes(im, ln, scale_hint=3):
             merged[-1] = (merged[-1][0], s + wd - merged[-1][0])
         else:
             merged.append((s, wd))
-    # keep plausible word widths, map back to native frame coords
-    return [(x0 + s, wd) for s, wd in merged if 12 <= wd <= ln["w"] * 0.6]
+    # keep plausible word widths, map back to native frame coords. Upper
+    # bound is the line box itself; a segment wider than the LINE is scan
+    # bleed, not a word. (Full-width SINGLE words used to die at 0.6*w here —
+    # one-word-per-line index frames like the 03161_03 death indexes yielded
+    # zero candidates; candidates() now applies the merged-blob guard only
+    # where merging is possible, i.e. multi-token lines.)
+    return [(x0 + s, wd) for s, wd in merged if 12 <= wd <= ln["w"]]
 
 
 def candidates(im, lines, min_freq):
+    # token regex is UNICODE-aware: the old [A-Za-z]{3,} split words at
+    # umlauts ('Klöffel' -> 'Kl'+'ffel', 'Bränner' -> 'Br'+'nner'), which is
+    # where the fragment-token control cards of 12 Sep came from.
+    tok_re = r"[^\W\d_]{3,}"
     freq = {}
     for ln in lines:
-        for tok in re.findall(r"[A-Za-z]{3,}", ln["text"]):
+        for tok in re.findall(tok_re, ln["text"]):
             freq[tok.lower()] = freq.get(tok.lower(), 0) + 1
     good = {w for w, n in freq.items() if n >= min_freq} | \
            {w for w in FORMULA if freq.get(w, 0) >= 1}
@@ -142,7 +151,9 @@ def candidates(im, lines, min_freq):
     for ln in lines:
         if not (0.5 * med_h <= ln["h"] <= 1.8 * med_h):
             continue  # degenerate line boxes (fragment or multi-line)
-        toks = [m.group(0) for m in re.finditer(r"[A-Za-z]{3,}", ln["text"])]
+        spans = [(m.group(0), m.start(), m.end())
+                 for m in re.finditer(tok_re, ln["text"])]
+        toks = [t for t, _, _ in spans]
         want = [t for t in toks if t.lower() in good]
         if not want:
             continue
@@ -151,13 +162,36 @@ def candidates(im, lines, min_freq):
             continue
         # a word can be NARROWER than the line box (short words vs ascender+
         # descender height) — lower bound only rejects specks (>=12px inside
-        # _ink_word_boxes); the UPPER bound rejects merged multi-word blobs
-        wordish = [s for s in segs if ln["h"] * 0.4 <= s[1] <= ln["h"] * 4.0]
+        # _ink_word_boxes); the UPPER bound rejects merged multi-word blobs —
+        # but only on MULTI-token lines, where merging is possible. A
+        # single-token line's full-width segment IS that word (measured:
+        # 03161_03_0018 death index, one bare surname per cell).
+        wordish = [s for s in segs if ln["h"] * 0.4 <= s[1] <= ln["h"] * 4.0
+                   and (s[1] <= ln["w"] * 0.6 or len(toks) == 1)]
         if not wordish:
             continue
-        alpha_segs = wordish
-        if abs(len(alpha_segs) - len(toks)) <= max(2, len(toks) // 3):
-            for tok, seg in zip(want, [s for s in alpha_segs][:len(toks)]):
+        if abs(len(wordish) - len(toks)) <= max(2, len(toks) // 3):
+            # map each wanted token to the segment covering its PROPORTIONAL
+            # x-position. The old zip(want, segs) paired want[0] with segs[0]
+            # whatever the position: on multi-token lines it labeled the LEFT
+            # word's ink with a RIGHT token's expect (measured 12 Sep: the
+            # banked 'Brunner' card frames 'Lorenz', 'Mohr' frames 'Barbara').
+            total = max(1, len(ln["text"]))
+            lw = max(1, ln["w"])
+            for tok, cs, ce in spans:
+                if tok.lower() not in good:
+                    continue
+                xc = ln["x"] + ((cs + ce) / 2 / total) * lw
+                hit = [s for s in wordish if s[0] <= xc <= s[0] + s[1]]
+                if not hit:
+                    near = min(wordish, key=lambda s: min(abs(s[0] - xc),
+                                                          abs(s[0] + s[1] - xc)))
+                    if min(abs(near[0] - xc),
+                           abs(near[0] + near[1] - xc)) <= lw * 0.15:
+                        hit = [near]
+                if not hit:
+                    continue
+                seg = hit[0]
                 picks.append({"word": tok, "line": ln["text"][:70],
                               "x": seg[0], "y": ln["y"], "w": seg[1],
                               "h": ln["h"], "freq": freq.get(tok.lower(), 0)})
@@ -178,22 +212,61 @@ def clahe_variant(src: Path, dst: Path):
     sys.path.insert(0, str(ROOT / "tools"))
     try:
         import preprocess
-        preprocess.process(str(src), str(dst), "clahe", {})
+        from PIL import Image
+        preprocess.clahe(Image.open(src)).save(dst, quality=95)
         return dst.exists()
-    except Exception:
+    except Exception as e:
+        # LOUD, not silent: the 11 Sep build lost every witness to a stale
+        # process() call swallowed here (section-7 debt, fixed 12 Sep).
+        print(f"WARN: CLAHE witness failed for {src.name}: {e}")
         return False
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stem", required=True,
-                    help="tk_results stem (frame id); uses <stem>.page.xml")
+    ap.add_argument("--stem", default=None,
+                    help="tk_results stem (frame id); uses <stem>.page.xml "
+                         "(--backfill-clahe alone regenerates missing "
+                         "witnesses for every cut in the manifest)")
     ap.add_argument("--frame", default=None,
                     help="source image (default: scratch/matricula/<stem>.jpg)")
     ap.add_argument("--top", type=int, default=6)
     ap.add_argument("--min-freq", type=int, default=3)
     ap.add_argument("--scale", type=int, default=3)
+    ap.add_argument("--backfill-clahe", action="store_true",
+                    help="ignore --stem: add missing CLAHE witnesses for all "
+                         "raw control cards already in the manifest")
     a = ap.parse_args()
+
+    if a.backfill_clahe:
+        made = 0
+        seen = {json.loads(l)["file"]
+                for l in MANIFEST.open(encoding="utf-8") if l.strip()}
+        for l in MANIFEST.open(encoding="utf-8"):
+            if not l.strip():
+                continue
+            e = json.loads(l)
+            f = e["file"]
+            if not f.startswith("ctrl_") or f.endswith("_clahe.jpg"):
+                continue
+            raw, wit = CROPS / f, CROPS / f.replace(".jpg", "_clahe.jpg")
+            if not raw.exists() or wit.exists():
+                continue
+            if clahe_variant(raw, wit):
+                with MANIFEST.open("a", encoding="utf-8") as fh:
+                    fh.write(json.dumps({
+                        "base_id": e["base_id"], "delivered": e["delivered"],
+                        "file": wit.name, "native": e["native"],
+                        "purpose": f"CLAHE WITNESS of {f} (separate witness, "
+                                   f"never a replacement) [backfill]",
+                        "region": e["region"], "scale": e.get("scale", 3),
+                        "ts": dt.datetime.now().isoformat(timespec="seconds")})
+                        + "\n")
+                made += 1
+        print(f"backfill: {made} CLAHE witness(es) written")
+        return 0
+    if not a.stem:
+        ap.error("--stem is required unless --backfill-clahe is given")
 
     page_xml = TKR / f"{a.stem}.page.xml"
     frame = Path(a.frame) if a.frame else ROOT / "scratch" / "matricula" / f"{a.stem}.jpg"
