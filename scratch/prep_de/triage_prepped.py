@@ -44,7 +44,9 @@ THREAD_FRAMES = {
     # vol 02 Baeumlein household tables pp.64-82 + Barth Nr.3/4 (ref Nr.4) + Jochim Dauelin
     '03168_02_0007R', '03168_02_0009R', '03168_02_0019R',
     '03168_02_0015', '03168_02_0021', '03168_02_0022', '03168_02_0025',
-    '03168_02_0026', '03168_02_0027', '03168_02_0029',
+    '03168_02_0026',
+    # round-one parish prep (216/225/228/08_002x/220 staged 10.6d ago for cert path)
+    'CROP_FOLIO48',
     # Werb x Baeurlein + Haeuringer (04_0007R); vol04 thread pages
     '03168_04_0001R', '03168_04_0007R',
 }
@@ -52,10 +54,13 @@ THREAD_FRAMES = {
 def is_br_block(stem):
     m = re.match(r'^03168_03_(\d{4})R$', stem)
     return bool(m) and 3 <= int(m.group(1)) <= 27
-# vol 02 frames 0013-0030 = Baeumlein household tables pp.64-82
+# vol 02 frames 0013-0026 = Baeumlein/Baendlein household tables pp.64-83
 def is_v02_baeumlein(stem):
     m = re.match(r'^03168_02_(\d{4})(R|L|\.jpg)?$', stem)
-    return bool(m) and 13 <= int(m.group(1)) <= 30
+    return bool(m) and 13 <= int(m.group(1)) <= 26
+# variant suffixes that denote the SAME frame as the bare stem (bucket consistency)
+def canonical(stem):
+    return re.sub(r'_(deathindex7783|deathindex|b1783|kurrent27457|household|baptism_index|index)$', '', stem)
 
 # blank pages machine-verified (do-not-re-pay, 4c/6j/reconcile)
 BLANK = {
@@ -82,7 +87,7 @@ def txt_state(art):
             t = open(a, encoding='utf-8', errors='replace').read()
             tot_chars += len(t.strip())
             tot_lines += sum(1 for ln in t.splitlines() if ln.strip())
-    if tot_chars < 10:
+    if tot_chars < 40 or tot_lines <= 1:
         return 'EMPTY', tot_lines
     return ('THIN' if tot_lines < 6 else 'REAL'), tot_lines
 
@@ -106,14 +111,16 @@ for o in dump:
             buckets['b'].append((o, 'test/dead: ' + ('zero-byte second artifact' if 0 in o['sz'] else 'test read')))
             continue
         state, nl = txt_state(art)
-        stem = norm_stem(key)
+        stem = canonical(norm_stem(key))
         if state == 'EMPTY':
             if stem in BLANK:
                 buckets['b'].append((o, 'EMPTY read of machine-verified BLANK page - do not re-pay'))
             elif stem in HUMAN_EYES:
                 buckets['b'].append((o, 'EMPTY read x2 of a CONTENT-BEARING page - machine can never read it; frame goes to HUMAN EYES list'))
+            elif stem == '03168_01_0008':
+                buckets['b'].append((o, 'EMPTY left page (one-live-page spread); E/F right page still owed (6p #5 index gaps)'))
             else:
-                buckets['b'].append((o, f'EMPTY machine read ({nl} lines) - dead artifact'))
+                buckets['b'].append((o, f'EMPTY machine read ({nl} lines) - dead artifact (shell/strip/blank)'))
             continue
         # real/thin read -> classify by frame
         if stem in CERT_FRAMES:
@@ -123,9 +130,13 @@ for o in dump:
         elif is_br_block(stem):
             bucket, reason = 'a', 'thread-critical: 03168_03 Br-block right page (Bruenner cluster at table grade)'
         elif is_v02_baeumlein(stem):
-            bucket, reason = 'a', 'thread-critical: vol-02 Baeumlein household tables pp.64-82'
+            bucket, reason = 'a', 'thread-critical: vol-02 Baeumlein household tables pp.64-83'
         else:
             bucket, reason = 'c', 'breadth-only'
+        if stem == '03168_04_0012':
+            reason += ' [Stephan-cluster adjacent: copulirt 1810 Joh. Gg. Stephan]'
+        if stem.startswith('03161_03_0013') or stem.startswith('03161_03_0014'):
+            reason += ' [PROMOTE to (a) for C035 children if 1779 marriage certifies: baptisms 1783 = the children window]'
         if state == 'THIN':
             reason += f' [THIN: {nl} lines - re-aim/re-read before certifying off it]'
         buckets[bucket].append((o, reason))
@@ -136,10 +147,13 @@ for o in dump:
         if key == 'matricula:03168_01_0012':
             buckets['b'].append((o, 'SUPERSEDED by corrected 4c: 0012 right half + bottom-left are BLANK/shadow (crops 201739_08/09)'))
             continue
+        if key == 'crop_folio48_top_1777':
+            buckets['a'].append((o, 'round-one certification prep (folio 48 top, 1777 deaths context)'))
+            continue
         frame = GARBLE_FRAME.get(key)
         if frame is None:
             m = re.match(r'^(?:matricula:|tk:)(.+?)(\.jpg)?$', key)
-            frame = norm_stem(m.group(1)) if m else norm_stem(key)
+            frame = canonical(norm_stem(m.group(1) if m else key))
         if frame in CERT_FRAMES:
             bucket, reason = 'a', 'certification-path crop'
         elif frame in THREAD_FRAMES or is_br_block(frame):

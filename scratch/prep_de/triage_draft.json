@@ -1,6 +1,20 @@
 {
  "a": [
   {
+   "id": "WL-3a633e68",
+   "key": "03161_03_0007",
+   "type": "transkribus_read",
+   "created": "2026-09-02",
+   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
+  },
+  {
+   "id": "WL-7aebd5af",
+   "key": "03161_03_0007.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
+  },
+  {
    "id": "WL-43b7784c",
    "key": "03161_03_0016.jpg",
    "type": "transkribus_read",
@@ -17,6 +31,13 @@
   {
    "id": "WL-dc949347",
    "key": "03161_03_0018.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
+  },
+  {
+   "id": "WL-c0b17aab",
+   "key": "03161_03_0019_deathindex7783.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
    "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
@@ -99,29 +120,15 @@
    "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
   },
   {
-   "id": "WL-ff6c0a5f",
-   "key": "03168_02_0001R",
+   "id": "WL-6e6c0a6d",
+   "key": "03168_01_0035_household",
    "type": "transkribus_read",
-   "created": "2026-09-11",
+   "created": "2026-09-02",
    "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
   },
   {
-   "id": "WL-51630d8c",
-   "key": "03168_02_0001R_titan",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-9bb9fb18",
-   "key": "03168_02_0002R",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-57968d40",
-   "key": "03168_02_0002R_titan",
+   "id": "WL-b4c725b8",
+   "key": "03168_01_0035_household.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
    "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
@@ -159,28 +166,28 @@
    "key": "03168_02_0013",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-c2eebe1d",
    "key": "03168_02_0013.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-a7743367",
    "key": "03168_02_0014",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-41535c30",
    "key": "03168_02_0014.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-b162da48",
@@ -201,56 +208,56 @@
    "key": "03168_02_0016",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-9ec90b10",
    "key": "03168_02_0016.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-d39abc54",
    "key": "03168_02_0017",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-01b751c4",
    "key": "03168_02_0017.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-a440c764",
    "key": "03168_02_0018",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-89cc1c63",
    "key": "03168_02_0018.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-e618b3ec",
    "key": "03168_02_0019",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-e0dc6b7a",
    "key": "03168_02_0019.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82 [THIN: 3 lines - re-aim/re-read before certifying off it]"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83 [THIN: 3 lines - re-aim/re-read before certifying off it]"
   },
   {
    "id": "WL-e7e5d1eb",
@@ -271,14 +278,14 @@
    "key": "03168_02_0020",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-126e1353",
    "key": "03168_02_0020.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-6e7a975b",
@@ -313,28 +320,28 @@
    "key": "03168_02_0023",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-79aa0b2d",
    "key": "03168_02_0023.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-0e015f2f",
    "key": "03168_02_0024",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-48986bb0",
    "key": "03168_02_0024.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
+   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-83"
   },
   {
    "id": "WL-14d71fe0",
@@ -363,62 +370,6 @@
    "type": "transkribus_read",
    "created": "2026-09-11",
    "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-220bd133",
-   "key": "03168_02_0027",
-   "type": "transkribus_read",
-   "created": "2026-09-02",
-   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-db3e1015",
-   "key": "03168_02_0027.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-1a4297e8",
-   "key": "03168_02_0028",
-   "type": "transkribus_read",
-   "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
-  },
-  {
-   "id": "WL-05a602ca",
-   "key": "03168_02_0028.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
-  },
-  {
-   "id": "WL-53899a32",
-   "key": "03168_02_0029",
-   "type": "transkribus_read",
-   "created": "2026-09-02",
-   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-b0204564",
-   "key": "03168_02_0029.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
-  },
-  {
-   "id": "WL-2a395ca8",
-   "key": "03168_02_0030",
-   "type": "transkribus_read",
-   "created": "2026-09-02",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
-  },
-  {
-   "id": "WL-3e0e5110",
-   "key": "03168_02_0030.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "thread-critical: vol-02 Baeumlein household tables pp.64-82"
   },
   {
    "id": "WL-7f2f5f10",
@@ -911,6 +862,13 @@
    "why": "thread-critical (handoff 6c-6q: two-Kaspars/C035/Lorenz/Heinlein/W)"
   },
   {
+   "id": "WL-dc80c84f",
+   "key": "CQHTMUUSTLFXUGQRVFAAZDGU",
+   "type": "crop",
+   "created": "2026-09-10",
+   "why": "thread crop | prep_de: Magdalena/Elisabetha Brünner mention, 03161_03_0007 (same fiche as H-block)"
+  },
+  {
    "id": "WL-6838d3b4",
    "key": "FIRJBVHVQGUCLTHOCCMOBELD",
    "type": "crop",
@@ -1162,14 +1120,21 @@
    "key": "03168_01_0008L",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-1790c7b2",
    "key": "03168_01_0008L_titan",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
+  },
+  {
+   "id": "WL-c5d60419",
+   "key": "03168_01_0016.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "EMPTY machine read (4 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-d72a81bf",
@@ -1186,109 +1151,116 @@
    "why": "EMPTY read of machine-verified BLANK page - do not re-pay"
   },
   {
+   "id": "WL-462e84d4",
+   "key": "03168_03_0000",
+   "type": "transkribus_read",
+   "created": "2026-09-02",
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
+  },
+  {
    "id": "WL-aa0319b0",
    "key": "crop_bi10L_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-fd815074",
    "key": "crop_bi10L_1",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-4f30844c",
    "key": "crop_bi10R_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-963dd659",
    "key": "crop_di10L_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-25920806",
    "key": "crop_di10L_1",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-f152b921",
    "key": "crop_di10L_2",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-341bf885",
    "key": "crop_di10R_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-33d1a8a9",
    "key": "crop_di11L_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-a8bb73e5",
    "key": "crop_di11R_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-f49528a4",
    "key": "crop_di11R_1",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-b6f5a353",
    "key": "crop_di11R_2",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-82367c02",
    "key": "crop_di11R_3",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-30834a11",
    "key": "crop_di12L_0",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-ec2a4f11",
    "key": "crop_di12L_1",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (0 lines) - dead artifact"
+   "why": "EMPTY machine read (0 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-55b7c0fe",
    "key": "crop_di12L_2",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "EMPTY machine read (1 lines) - dead artifact"
+   "why": "EMPTY machine read (1 lines) - dead artifact (shell/strip/blank)"
   },
   {
    "id": "WL-3ade2988",
@@ -1629,20 +1601,6 @@
    "why": "breadth-only"
   },
   {
-   "id": "WL-3a633e68",
-   "key": "03161_03_0007",
-   "type": "transkribus_read",
-   "created": "2026-09-02",
-   "why": "breadth-only"
-  },
-  {
-   "id": "WL-7aebd5af",
-   "key": "03161_03_0007.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "breadth-only"
-  },
-  {
    "id": "WL-f1c791f6",
    "key": "03161_03_0008",
    "type": "transkribus_read",
@@ -1710,35 +1668,28 @@
    "key": "03161_03_0013_b1783",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "breadth-only"
+   "why": "breadth-only [PROMOTE to (a) for C035 children if 1779 marriage certifies: baptisms 1783 = the children window]"
   },
   {
    "id": "WL-ca952679",
    "key": "03161_03_0013_b1783.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "breadth-only"
+   "why": "breadth-only [PROMOTE to (a) for C035 children if 1779 marriage certifies: baptisms 1783 = the children window]"
   },
   {
    "id": "WL-a059dde4",
    "key": "03161_03_0014_b1783",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "breadth-only"
+   "why": "breadth-only [PROMOTE to (a) for C035 children if 1779 marriage certifies: baptisms 1783 = the children window]"
   },
   {
    "id": "WL-b35337f4",
    "key": "03161_03_0014_b1783.jpg",
    "type": "transkribus_read",
    "created": "2026-09-11",
-   "why": "breadth-only"
-  },
-  {
-   "id": "WL-c0b17aab",
-   "key": "03161_03_0019_deathindex7783.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "breadth-only"
+   "why": "breadth-only [PROMOTE to (a) for C035 children if 1779 marriage certifies: baptisms 1783 = the children window]"
   },
   {
    "id": "WL-065f4c60",
@@ -1993,13 +1944,6 @@
    "why": "breadth-only"
   },
   {
-   "id": "WL-c5d60419",
-   "key": "03168_01_0016.jpg",
-   "type": "transkribus_read",
-   "created": "2026-09-11",
-   "why": "breadth-only [THIN: 4 lines - re-aim/re-read before certifying off it]"
-  },
-  {
    "id": "WL-642ab1f2",
    "key": "03168_01_0023R",
    "type": "transkribus_read",
@@ -2070,15 +2014,15 @@
    "why": "breadth-only"
   },
   {
-   "id": "WL-6e6c0a6d",
-   "key": "03168_01_0035_household",
+   "id": "WL-ff6c0a5f",
+   "key": "03168_02_0001R",
    "type": "transkribus_read",
-   "created": "2026-09-02",
+   "created": "2026-09-11",
    "why": "breadth-only"
   },
   {
-   "id": "WL-b4c725b8",
-   "key": "03168_01_0035_household.jpg",
+   "id": "WL-51630d8c",
+   "key": "03168_02_0001R_titan",
    "type": "transkribus_read",
    "created": "2026-09-11",
    "why": "breadth-only"
@@ -2093,6 +2037,20 @@
   {
    "id": "WL-f6177df9",
    "key": "03168_02_0001_household.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-9bb9fb18",
+   "key": "03168_02_0002R",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-57968d40",
+   "key": "03168_02_0002R_titan",
    "type": "transkribus_read",
    "created": "2026-09-11",
    "why": "breadth-only"
@@ -2210,11 +2168,60 @@
    "why": "breadth-only"
   },
   {
-   "id": "WL-462e84d4",
-   "key": "03168_03_0000",
+   "id": "WL-220bd133",
+   "key": "03168_02_0027",
    "type": "transkribus_read",
    "created": "2026-09-02",
-   "why": "breadth-only [THIN: 1 lines - re-aim/re-read before certifying off it]"
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-db3e1015",
+   "key": "03168_02_0027.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-1a4297e8",
+   "key": "03168_02_0028",
+   "type": "transkribus_read",
+   "created": "2026-09-02",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-05a602ca",
+   "key": "03168_02_0028.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-53899a32",
+   "key": "03168_02_0029",
+   "type": "transkribus_read",
+   "created": "2026-09-02",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-b0204564",
+   "key": "03168_02_0029.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-2a395ca8",
+   "key": "03168_02_0030",
+   "type": "transkribus_read",
+   "created": "2026-09-02",
+   "why": "breadth-only"
+  },
+  {
+   "id": "WL-3e0e5110",
+   "key": "03168_02_0030.jpg",
+   "type": "transkribus_read",
+   "created": "2026-09-11",
+   "why": "breadth-only"
   },
   {
    "id": "WL-fe6cb62f",
@@ -2698,13 +2705,6 @@
    "type": "crop",
    "created": "2026-09-11",
    "why": "breadth crop | 03168_02_0022 household-table row, KWS 'Baeunlein' at (675,629) - Baeumlein person in fami"
-  },
-  {
-   "id": "WL-dc80c84f",
-   "key": "CQHTMUUSTLFXUGQRVFAAZDGU",
-   "type": "crop",
-   "created": "2026-09-10",
-   "why": "breadth crop | prep_de: Magdalena/Elisabetha Brünner mention, 03161_03_0007 (same fiche as H-block)"
   },
   {
    "id": "WL-46250cee",
