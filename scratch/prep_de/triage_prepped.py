@@ -31,12 +31,12 @@ THREAD_FRAMES = {
     # two-Kaspars crucible (E0060)
     '03168_03_0006R', '03168_03_0019R', '03168_03_0021R', '03168_03_0022R',
     '03168_04_0002R', '03168_04_0006R', '03168_04_0009R',
-    '03168_02_0001R', '03168_02_0002R',
     '08_0025_folios44-45', '228_folio39_1776',
     '220_death_index_1770-1783', '08_0027_folios48-49', '08_0028_folios50-51',
     # B/C index cells (Kaspar cells, Lorenz, Baeunlein wives)
     '03168_01_0004', '03168_01_0005', '03168_01_0006',
-    # Heinlein/Heinisch census (6m list + 4a/4b)
+    # Heinlein/Heinisch census (6m list + 4a/4b) + the Bruenner-lines frame (section 2)
+    '03161_03_0007',
     '03161_03_0016', '03161_03_0017', '03161_03_0018', '03161_03_0019',
     '03168_01_0013', '03168_01_0017', '03168_01_0033R',
     # S/W index rows with thread names (Schnaus x Bruehner; Wohlfart/Werb refs)
