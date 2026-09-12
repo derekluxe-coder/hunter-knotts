@@ -12,16 +12,19 @@ COST MODEL (constants measured in HANDOFF 4a/6p/7):
   - blind pair             free (one cowork-opus + one cowork-fable subagent
                            pair per target; policy blind_reader_handwriting)
   So an item whose machine read is ALREADY local certifies for 0 credits;
-  only a frame needing a fresh/complete HTR pass costs (~2 cr).
+  only a frame with NO local read costs a fresh pass (~2 cr).
 
-Reads real vs shell: pile (c) was classified content-aware (HANDOFF section 8
-method: tiny right-page table reads are REAL). Shell detection here is only a
-guard: <20 lines AND <400 chars flags 'sparse read - judge before certifying'.
+TWINS: the same read is ledgered under several names ('X', 'X.jpg',
+'X_titan', 'X_deathindex*', 'X_kurrent27457', 'X_household'). All twins of a
+frame certify JOINTLY - one control + one blind pair covers every twin entry;
+each twin line says so and adds no cost. A variant whose base has no own item
+is itself the primary.
 
-Twins: ledger items 'X' and 'X.jpg' are the same read under two naming
-passes; the twin line points at the first item and adds no cost.
+Frames on disk: exact <frame>.jpg, else the full-frame name with any L/R
+half suffix stripped (halves are cut from the full frame), in
+scratch/matricula/ then scratch/calibration/.
 
-Output: scratch/prep_de/cert_costs_lines.txt (one line per item, ledger order)
+Output: scratch/prep_de/cert_costs_lines.txt (193 lines, ledger order).
 """
 import json
 import os
@@ -33,13 +36,33 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 DRAFT = os.path.join(ROOT, "scratch", "prep_de", "triage_draft.json")
 TKR = os.path.join(ROOT, "scratch", "tk_results")
 MAT = os.path.join(ROOT, "scratch", "matricula")
+CAL = os.path.join(ROOT, "scratch", "calibration")
 OUT = os.path.join(ROOT, "scratch", "prep_de", "cert_costs_lines.txt")
+
+SUFFIXES = (".jpg", "_titan", "_deathindex7783", "_deathindex",
+            "_kurrent27457", "_household")
+FRAME_RE = re.compile(r"^03\d{4}_\d{2}_\d{4}[LR]?$")
+
+
+def base_key(key):
+    k = key
+    if k.startswith("matricula:"):
+        k = k[len("matricula:"):]
+    changed = True
+    while changed:
+        changed = False
+        for suf in SUFFIXES:
+            if k.endswith(suf) and len(k) > len(suf):
+                k = k[: -len(suf)]
+                changed = True
+    return k
 
 
 def best_read(stem):
-    """Best local transcript for a stem: (label, lines, chars) or None."""
+    """Best local transcript for a stem: (file, lines, chars) or None."""
     cands = []
-    for suf in ("", ".jpg", "_titan", "_deathindex", "_deathindex7783"):
+    for suf in ("", ".jpg", "_titan", "_deathindex", "_deathindex7783",
+                "_kurrent27457", "_household"):
         for ext, isxml in ((".txt", False), (".page.xml", True)):
             p = os.path.join(TKR, stem + suf + ext)
             if not os.path.exists(p):
@@ -48,11 +71,9 @@ def best_read(stem):
                 txt = open(p, encoding="utf-8", errors="replace").read()
             except OSError:
                 continue
-            if isxml:
-                lines = txt.count("<TextLine")
-            else:
-                lines = sum(1 for l in txt.splitlines() if l.strip())
-            cands.append((stem + suf + ext, lines, len(txt)))
+            lines = txt.count("<TextLine") if isxml else \
+                sum(1 for l in txt.splitlines() if l.strip())
+            cands.append((os.path.basename(p), lines, len(txt)))
     if not cands:
         return None
     cands.sort(key=lambda c: (c[1], c[2]), reverse=True)
@@ -60,10 +81,18 @@ def best_read(stem):
 
 
 def frame_on_disk(frame):
-    for d in (MAT, os.path.join(ROOT, "scratch", "calibration")):
-        if os.path.exists(os.path.join(d, frame + ".jpg")):
-            return True
-    return False
+    """(status, note): exact file, full-frame fallback, or missing."""
+    halves = [frame]
+    m = re.match(r"^(.*\d{4})([LR])$", frame)
+    if m:
+        halves.append(m.group(1))
+    for d, tag in ((MAT, ""), (CAL, " (calibration/)")):
+        for h in halves:
+            if os.path.exists(os.path.join(d, h + ".jpg")):
+                if h != frame:
+                    return True, f"full frame {h}.jpg on disk{tag} - cut halves from it"
+                return True, f"frame disk{tag}"
+    return False, "frame FETCH (free, Matricula)"
 
 
 def main():
@@ -71,82 +100,96 @@ def main():
     items = draft["c"]
     assert len(items) == 193, f"expected 193 pile-(c) items, got {len(items)}"
 
-    # twins: same read keyed 'X' and 'X.jpg' -> first occurrence is primary
+    # primary item per base frame (first occurrence in ledger order)
     primary = {}
     for it in items:
-        k = it["key"]
-        base = k[:-4] if k.endswith(".jpg") else k
-        primary.setdefault(base, it["id"])
+        b = base_key(it["key"])
+        if b not in primary:
+            primary[b] = it["id"]
 
     lines = []
-    n_twin = n_sparse = n_crop = n_fetch = n_fresh = 0
+    n_twin = n_crop = n_fetch = n_fresh = n_artifact = 0
+    worst_cr = 0
     for it in items:
         wid, key, typ = it["id"], it["key"], it["type"]
         notes = []
+        base = base_key(key)
+        is_frame = bool(FRAME_RE.match(base))
         if typ == "crop":
             n_crop += 1
-            m = re.search(r"(03\d{3}_[0-9A-Za-z_]+?)[ ,.]", it["why"] + " ")
-            frame = m.group(1) if m else "?"
-            frame = frame.rstrip("_")
             notes.append("crop already cut")
-            read = best_read(frame)
-            disk = frame_on_disk(frame)
-        else:
-            base = key[:-4] if key.endswith(".jpg") else key
-            frame = base
-            if key.endswith(".jpg") and primary.get(base) != wid:
-                n_twin += 1
-                notes.append(f"TWIN of {primary.get(base)} - certify jointly, no extra cost")
-            read = best_read(base)
-            disk = frame_on_disk(base)
+        if primary.get(base) != wid:
+            n_twin += 1
+            notes.append(f"twin of {primary.get(base)} - certify jointly, no extra cost")
         if "PROMOTE" in it.get("why", ""):
             notes.append("promotes to (a) if the 1779 marriage certifies")
         if "4b caveat" in it.get("why", ""):
-            notes.append("4a-negative; blind sweep to restore costs a fresh read ~2 cr")
-            n_fresh += 1
+            notes.append("4a-negative; a blind sweep restoring it costs a fresh read ~2 cr")
 
-        if read is None:
-            rtxt = "NO local read"
-            n_fresh += 1
-            credits = 2
-        else:
-            _, ln, ch = read
-            if ln < 20 and ch < 400:
-                rtxt = f"sparse read ({ln} ln) - judge before certifying"
-                n_sparse += 1
+        if not is_frame:
+            n_artifact += 1
+            notes.append("key is an artifact id, not a frame - locate its "
+                         "frame from the ledger entry before certifying")
+
+        if is_frame:
+            read = best_read(base)
+            disk, disktxt = frame_on_disk(base)
+            if read is None:
+                rtxt = "NO local read - fresh HTR pass owed"
+                if not disk:
+                    notes.append("fetch the frame first (free)")
+                n_fresh += 1
+                credits = 2
             else:
-                rtxt = f"read local ({ln} ln)"
-            credits = 2 if (ln < 20 and ch < 400) else 0
-        if not disk:
-            n_fetch += 1
-            disktxt = "frame FETCH (free)"
+                rtxt = f"read local ({read[1]} ln)"
+                credits = 0
         else:
-            disktxt = "frame disk"
+            read = best_read(key) or best_read(key.replace("matricula:", ""))
+            disk = None
+            disktxt = "frame n/a (artifact id)"
+            if read is None:
+                rtxt = "NO local read found"
+                credits = 2
+                n_fresh += 1
+            else:
+                rtxt = f"read local ({read[1]} ln)"
+                credits = 0
+        worst_cr += credits
 
         readers = "blind pair opus+fable"
-        line = (f"- {wid} {frame}: {rtxt}, {disktxt} | certify: 1 same-hand ctrl "
-                f"+ cell crops (free) -> {readers} | est {credits} cr"
-                + (f" | {', '.join(notes)}" if notes else ""))
+        line = (f"- {wid} {base if is_frame else key}: {rtxt}, {disktxt} | "
+                f"certify: same-hand ctrl + cell crops (free) -> {readers} | "
+                f"est {credits} cr")
+        if notes:
+            line += " | " + "; ".join(notes)
         lines.append(line)
 
     hdr = [
         "### pile (c) certification costs — one line per item (staging breadth",
         "pass, 12 Sep; regenerate: scratch/prep_de/cert_costs.py). Cost model:",
-        "fresh HTR ~2 cr/frame (4a/6p), frame fetch / control cut / crops /",
-        "blind pair all free. A frame with its read already local certifies",
-        "for 0 cr; readers are per policy one cowork-opus + one cowork-fable",
-        f"blind pair per target. Totals: {len(lines)} items — {n_crop} crops,",
-        f"{n_twin} twins (no extra cost), {n_sparse} sparse reads to judge,",
-        f"{n_fetch} frames to fetch (free), {n_fresh} possible fresh reads",
-        "(~2 cr each, worst case).",
+        "fresh HTR ~2 cr/frame (measured 4a/6p); frame fetch, control cuts,",
+        "cell crops and the blind pair are all free, so a frame whose read is",
+        "already local certifies for 0 cr. Readers per policy: ONE",
+        "cowork-opus + ONE cowork-fable blind pair per target (two votes;",
+        "courier is an optional third, never required). Twin entries (same",
+        "read re-ledgered as .jpg / _titan / _deathindex* / _kurrent27457 /",
+        "_household) certify JOINTLY - one control + one blind pair covers",
+        "them all.",
+        "",
+        f"Totals: {len(items)} items = {n_crop} crop items, {n_twin} twins",
+        f"(no extra cost), {n_artifact} artifact-id keys to locate,",
+        f"{n_fetch} frames to fetch (free), {n_fresh} reads needing a fresh",
+        f"HTR pass. Worst-case total: ~{worst_cr} credits"
+        + (" (well inside the ~170 remaining; Oct 1 adds 200)." if worst_cr <= 170
+           else " (EXCEEDS the ~170 remaining - sequence across the Oct 1 reset)."),
         "",
     ]
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(hdr))
         f.write("\n".join(lines) + "\n")
     print(f"wrote {len(lines)} lines -> {OUT}")
-    print(f"totals: crops={n_crop} twins={n_twin} sparse={n_sparse} "
-          f"fetch={n_fetch} fresh-possible={n_fresh}")
+    print(f"totals: crops={n_crop} twins={n_twin} artifacts={n_artifact} "
+          f"fetch={n_fetch} fresh={n_fresh} worst_cr={worst_cr}")
 
 
 if __name__ == "__main__":
