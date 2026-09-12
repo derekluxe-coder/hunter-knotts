@@ -33,8 +33,10 @@ THREAD_FRAMES = {
     '03168_04_0002R', '03168_04_0006R', '03168_04_0009R',
     '08_0025_folios44-45', '228_folio39_1776',
     '220_death_index_1770-1783', '08_0027_folios48-49', '08_0028_folios50-51',
-    # B/C index cells (Kaspar cells, Lorenz, Baeunlein wives)
+    # B/C index cells (Kaspar cells, Lorenz, Baeunlein wives) + 0014 Barb. Brunner
+    # column + 0024R W-index fragment (Wohlfart/Werb refs) - section-2 KWS hits
     '03168_01_0004', '03168_01_0005', '03168_01_0006',
+    '03168_01_0014', '03168_01_0024',
     # Heinlein/Heinisch census (6m list + 4a/4b) + the Bruenner-lines frame (section 2)
     '03161_03_0007',
     '03161_03_0016', '03161_03_0017', '03161_03_0018', '03161_03_0019',
