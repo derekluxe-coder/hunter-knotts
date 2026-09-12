@@ -68,9 +68,10 @@ controls and crops are free; the reads are subagent reads.
   - `ctrl_20260912_153106_01` expect~`Hofmann` — CLEAN
   - `ctrl_20260912_153106_02` expect~`Klöffel` — CLEAN (umlaut on ink
     matches expect)
-  - `ctrl_20260912_153106_03` expect~`Brunner` — CLEAN but FLAGGED: the ink
-    itself shows u-umlaut dots (a disputed-spelling word). Do NOT use this
-    card on a read whose question concerns that surname (26a). Use
+  - `ctrl_20260912_153106_03` expect~`Brunner` — CLEAN but FLAGGED: graders
+    report umlaut-like dots over the u (eye must confirm; the dots are
+    precisely what the reads below adjudicate). Do NOT use this card on a
+    read whose question concerns that surname (26a). Use
     Nicolaus / Hofmann / Klöffel here.
 - Questions the blind reads ask:
   1. Transcribe the household row exactly — husband's name, wife's name,
@@ -167,8 +168,8 @@ Questions the blind reads ask (one per cell crop; all open-form):
    names, and every trailing number.
 2. In the surname as written, is the vowel after the first consonant
    written plain, dotted, or as a two-vowel group? Answer from the ink.
-3. (Kaspar cell) What is the first name and what is the surname, exactly
-   as written?
+3. (cell crop `crop_20260911_021448_00`) What is the first name and what is
+   the surname, exactly as written?
 4. (wife cells) Whose wife is this — quote the husband's cell — and what
    is her surname as written?
 5. (sweep, both death-index pages) List every cell on this page that pairs
@@ -208,8 +209,9 @@ Questions the blind reads ask (one per cell crop; all open-form):
    - CLAHE witnesses were silently failing since 11 Sep (stale
      `preprocess.process()` call in a swallow-everything except); fixed and
      backfilled — 116 witnesses now exist for every cut (raw + witness).
-2. Control-card grading this pass = 49 cards → 31 CLEAN, 18 VOID, 0
-   FRAGMENT. VOID causes: printed-fraktur headers (4), abbreviations with
+2. Control-card grading this pass = 49 cards → 29 CLEAN + 2 CLEAN-flagged
+   (the two disputed-surname cards) + 18 VOID, 0 FRAGMENT. VOID causes:
+   printed-fraktur headers (4), abbreviations with
    trailing periods (5), function words (3), expect-absent/unreadable (5),
    multi-instance stacks (1). Grades + per-card notes:
    `scratch/prep_de/ctrl_grades_12sep_v2.json`; contact sheets
