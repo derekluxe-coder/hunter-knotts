@@ -458,3 +458,13 @@ as-is if their controls match this run-sheet's eye-confirmed set — read the
 _key.json, verify the control expects, then run the readers and answer into
 them. If the asks predate a routing concern, discard and re-ask per this
 run-sheet (the asks are free; only answers matter).
+
+VERDICT (12 Sep ~17:40, staging lane): RE-ASK — the asks' controls expect
+`Ibidem`/`Nagel` (ink↔expect pairs verified by eye; the key's `name`
+fields are crossed but harmless), NOT this run-sheet's step-1 set
+(`parocho`/`Levante`/`Margaretha`/`baptizante`), and t1's question
+pre-states a five-line entry and a Feb-6 date, which 26a refuses.
+Discard both folders; rebuild from step 1's cards + questions. The t1
+band itself is worth re-staging verbatim — it is a 1777 baptism band
+naming a Kaspar father with a Bäunlein-shaped mother, i.e. the C035
+window's own evidence.
