@@ -43,6 +43,16 @@ STATE_DIR = PROJECT_ROOT / ".claude" / "session-state"
 REPORT_DIR = PROJECT_ROOT / ".claude" / "session-reports"
 BREAK = PROJECT_ROOT / ".claude" / "BREAK_GLASS"
 LEDGER = REC / "queue_ledger.json"
+BREAK_GLASS_TTL = 12 * 3600  # a stale BREAK_GLASS silently disables the gate
+
+
+def breakglass_fresh() -> bool:
+    """BREAK_GLASS exists AND is younger than the TTL (stale ones are swept
+    by pin_reinject at SessionStart; this is the in-session guard)."""
+    try:
+        return (time.time() - BREAK.stat().st_mtime) < BREAK_GLASS_TTL
+    except OSError:
+        return False
 
 
 def block(reason: str) -> int:
@@ -121,15 +131,38 @@ def main() -> int:
     except ValueError:
         block("progress_gate_v2: unparsable stdin — refusing to stop (fail closed)")
 
-    if payload.get("stop_hook_active"):
-        return allow("stop_hook_active (engine loop guard)")
-
-    if BREAK.exists():
-        audit_breakglass(payload)
-        return allow("BREAK_GLASS present (use is logged)")
-
     sid = payload.get("session_id")
     sid = re.sub(r"[^A-Za-z0-9_-]", "_", sid)[:64] if isinstance(sid, str) else ""
+
+    if payload.get("stop_hook_active"):
+        # v2.1: a forced continuation is NOT a free pass anymore. After one
+        # block, stopping still requires proof: a fresh BREAK_GLASS or a
+        # filed report. The engine's block cap (raised via
+        # CLAUDE_CODE_STOP_HOOK_BLOCK_CAP=24) remains the final relief for a
+        # genuinely wedged session.
+        if breakglass_fresh():
+            audit_breakglass(payload)
+            return allow("stop_hook_active with fresh BREAK_GLASS (logged)")
+        if sid and (REPORT_DIR / f"{sid}.txt").exists():
+            return allow("stop_hook_active with a filed session report")
+        block("Progress gate v2.1: this session was already forced to continue "
+              "once and still wants to stop without proof of progress or a "
+              "documented stall. Either close a slot via tools/queue_ledger.py, "
+              "file the session report, or write a reason into "
+              ".claude/BREAK_GLASS (a legitimate, LOGGED stop).")
+
+    if breakglass_fresh():
+        audit_breakglass(payload)
+        return allow("BREAK_GLASS present and fresh (use is logged)")
+
+    try:
+        if BREAK.exists():
+            warn = ("[progress-gate-v2] BREAK_GLASS is stale (>12h) and is "
+                    "being ignored; write a fresh one with a reason")
+            print(warn, file=sys.stderr)
+    except OSError:
+        pass
+
     baseline = None
     if sid:
         try:

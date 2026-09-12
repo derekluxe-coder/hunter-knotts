@@ -1,4 +1,8 @@
 {
+  "env": {
+    "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP": "24",
+    "PYTHONUTF8": "1"
+  },
   "hooks": {
     "SessionStart": [
       {
@@ -17,6 +21,27 @@
             "timeout": 60
           }
         ]
+      },
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\pin_reinject.py\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\pin_reinject.py\"",
+            "timeout": 30
+          }
+        ]
       }
     ],
     "PreToolUse": [
@@ -32,12 +57,23 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit",
         "hooks": [
           {
             "type": "command",
             "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\checkpoint.py\"",
             "timeout": 180
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\Users\\derek\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" \"C:\\Users\\derek\\hunter-knotts\\.claude\\hooks\\subagent_log.py\"",
+            "timeout": 30
           }
         ]
       }
