@@ -651,3 +651,112 @@ the 395-item backlog is worked. Volumes 09-12 stay unread until then.
 
 Minor debt: make_control CLAHE witness silently failed (preprocess.process
 signature mismatch); raw crops verified clean without it.
+
+
+## 8. PREP TRIAGE — all 397 prepped work-ledger items (12 Sep, staging lane)
+
+Ledger state at triage: 397 prepped / 0 certified / 287 registered; 234 items
+stale >24h. Method: content-aware classification (every .txt opened; tiny
+right-page table reads are REAL - one-live-page spreads hold ~6 household
+rows), then an adversarial verification round (4 independent lenses: cert-path
+completeness, dead-lead risk, hidden-thread-in-breadth, mechanical arithmetic)
+that moved 23 items and killed 3 classifier bugs. Every placement is traceable
+to a handoff section; item-level detail with ledger ids + reasons lives in
+scratch/prep_de/triage_draft.json (regenerate: scratch/prep_de/triage_prepped.py).
+
+FINAL COUNTS: (a) 181 thread-critical | (b) 23 dead/superseded | (c) 193 breadth.
+
+### (a) THREAD-CRITICAL, 181 items, in certification order
+
+- STEP 1 - 1777 Kaspar entry: 216_folio97_1777 (read + entry crop YPOZ... +
+  4 control crops: parocho/Levante/Margaretha/baptizante).
+- STEP 2 - 1779 entry: 225_folio43_1779 (read + crops 003126/003402 +
+  controls nata/Joannes MACHINE-VERIFIED, Georgius/conjugum candidates).
+- STEP 3 - C035 couple p.103: 03168_03_0009R (reads plain+titan + crops
+  024347-series; ledgered under 023736_00..02 - naming discrepancy, same
+  frames) - NEW CONTROLS 12 Sep: Nicolaus/Hofmann/Brunner CLEAN
+  (ctrl_20260912_144023_00/02/03); 'ffel' = FRAGMENT, VOID.
+- STEP 4 - Lorenz household p.118: 03168_03_0019L (reads + 025614_00..05) -
+  NEW CONTROLS 12 Sep: Brunner/Johannes/Nicolaus/Mohr/Werb CLEAN
+  (ctrl_20260912_143916_01/02/04/06/07); 'Eltern' = PRINT-RISK (table label,
+  likely printed hand - eye must confirm hand before use); 'nner'/'der' VOID
+  (fragment / function word).
+- STEP 5 - Heinlein/Heinisch cells: 03161_03_0018 + 0019 (+deathindex7783
+  variants), 03168_01_0013, 03168_01_0017 ('Kaspar Haeuntein'),
+  03168_01_0033R (Andreas Heinisch), + cell crops (201739_00..07,
+  021219_*, 021448_*, 023154_*).
+- TWO-KASPARS CRUCIBLE (E0060): 03_0006R (Brnkon Cas), 03_0019R (Kaspar
+  Glueckert b.1779), 03_0021R (frater Laurits fol.10), 03_0022R (Haspar
+  Gruenner x Anna Baunlein), 04_0002R (KASPER LORENTZ), 04_0006R + 04_0006L
+  (ref-152 children + household head - 0006L was 6o-queued, nearly buried
+  in breadth, promoted), 04_0009R (Fol.156), 08_0025_folios44-45 (Brünner
+  death 1775; crop-read crop_folio45_bottom = its only prepped read),
+  228_folio39_1776 + 08_0027/08_0028 (1776-78 death window; NOT handoff-named
+  - kept for the window incl. 'Vidua Barbara Bruecknerin'; record session may
+  demote), 220_death_index_1770-1783 (same caveat), 03161_03_0009
+  (kurrent27457 read: B-register rows, Lorenz x Kunigunde class).
+- BR-BLOCK TABLE RUN: 03168_03_0003R-0027R right pages (reads + crops
+  023736/024111/041650 series) + 04_0012R (Stephanus children, copulirt 1810
+  Joh. Gg. Stephan).
+- BAEUMLEIN TABLES vol-02: 03168_02_0013-0026 + 0007R/0009R (Barth Nr.3/4 =
+  Kaspar ref Nr.4) + 0019R (Jochim x 'Dauelin') + 6f cell crops
+  (003143/003159/003205/003212/003220/003228 garble keys).
+- W/WERB (6p owed #2, section-7 policy): 03168_07_0001R (Nr.79 p.374,
+  Heinrich Herrmann x A. Maria WERB), 03168_02_0001R + 02_0001_household
+  (W index, five Werb households), 04_0001R, 04_0007R (Werb x Baeurlein +
+  Haeuringer), 01_0035 (+household; Wohlfart x Brunner/Sack daughter),
+  01_0029L (Schnaus x Anna BRUEHNER), 01_0024 (Valentin Werk/Werb refs
+  156.157 - the 6o anchor; kept (a) on content against a superseded-map
+  demote claim).
+- INDEX CELLS WITH THREAD ROWS: 01_0004/0005/0006 (Kaspar cells, Lorenz x
+  Kuenigunde, Baeunlein wives; 0004's transcript is local but NOT a ledger
+  item), 01_0014 (Barb. Brunner column), 01_0023R (NICLAUS BRUNNER),
+  01_0026R (Kaspar GLUECKORF - Glueckert thread), 01_0029R (GLUECKERT +
+  Stinus KASPAR), 02_0002R (Anton KASPAR) + section-2 KWS crops
+  (FIRJ/UQKG/CQHT/OJUY/YPOZ/ZHMS/HESM).
+- prep_de tooling bundle (infra enabling cert, not itself evidence).
+- entry_dispute_2x: TEST artifact holding the ONLY read anywhere of
+  'vidua Eva Brunlein de Homb[rechtshausen]' - C035 surname/parish;
+  re-stage as evidence crop before any ledger cleanup.
+- p128_agnes_half: uncertain half-page read, kept on-thread - handoff 5
+  step 3b makes a Heinlein daughter Agnes x Bruenner cell DECISIVE for the
+  two-Kaspars reading; re-aim the crop, do not bury (doctrine 5).
+
+### (b) DEAD / SUPERSEDED - 23 items, never re-pay
+
+- BLANK machine-verified (4c/6j ink measurements): 01_0025L reads x2;
+  matricula:03168_01_0012 crops (201739_08/09 - superseded by corrected 4c,
+  right half + bottom-left are blank/shadow).
+- EMPTY re-read with surviving real transcript: 01_0016.jpg (Sep-2 K-index
+  transcript stands in (c)).
+- EMPTY left page (spread protocol): 01_0008L x2 (E/F right page has a real
+  read in (c) - check E/F completeness there).
+- SHELL/STRIP: 03_0000.
+- ZERO-BYTE crops: crop_bi10L/R, crop_di10-12 x13.
+- DUPLICATE TEST read: 0009_kurrent27457_test (byte-identical primary to the
+  kept real read; nothing lost).
+- HUMAN EYES (not ledger items - their failed reads were never ledgered):
+  01_0009L + 0013L machine-unreadable twice (6p #3); frames go to Derek's
+  eyes; 0013L content is covered by the Sep-2 full-frame read (in (a)).
+
+### (c) BREADTH - 193 items
+
+Index completeness (E/F/G/K-Z tails incl. 01_0012 stray G-only read),
+03158-03160 non-thread frames, 03161_01/02/04 index frames, vol-02 A-block
++ 0027-0030, 03_0001/0002 A-block, 03159_04 (concurrent-lane frames, out of
+prep scope). PROMOTION NOTES: 03161_03_0013/0014_b1783 -> (a) if the 1779
+marriage certifies (C035 children window); 03161_03_0016/0017 demoted here
+per 4a's explicit negative BUT 4b's caveat stands (KWS absence proves
+nothing) - a blind sweep may restore them.
+
+### Ledger gaps found while triaging (input fixes for the next ledger pass)
+
+- Handoff-named frames with NO prepped ledger item (transcript local in
+  tk_results or frame fetched, never ledgered - do not hunt for them):
+  03168_01_0004, 08_0025_folios44-45 (reads), 01_0009L/0013L (failed reads),
+  01_0012R, 03161_03_0000, 01_0001/0003, 02_0002, 03_0015, 04_0000.
+- 6l's crop series '024347' is ledgered as '023736' (same frames/purposes).
+- make_control output names use second-resolution timestamps: two runs in the
+  same second OVERWRITE each other (bit this session: 0009R's first wide run
+  was clobbered by 0019L; re-cut after). Manifest keeps both base_ids - newest
+  timestamp per base_id wins.
