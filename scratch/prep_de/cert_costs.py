@@ -131,7 +131,7 @@ def main():
         is_frame = bool(FRAME_RE.match(base))
         if typ == "crop":
             n_crop += 1
-            cf = crop_file(key)
+            cf = crop_file(key) or crop_file(base)
             notes.append("crop already cut"
                          + (f" ({cf}) - certify the crop as-is; blind pair on "
                             "the crop, re-cut from the frame only if a read "
