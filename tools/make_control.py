@@ -291,6 +291,16 @@ def main() -> int:
 
     made = []
     ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+    # SAME-SECOND GUARD: output names carry second resolution, so two runs
+    # in the same second OVERWRITE each other's cards (bit 12 Sep twice the
+    # same afternoon: 0033R's 'Ullrich' clobbered by 0006R's 'Juni', then
+    # 0019R's 'Nicolaus' by 0021R's 'Kaspar' - the 11 Sep debt note's
+    # "re-cut after" workaround). If this second already has cards on disk,
+    # wait for the next one: sequential runs lose ~1s at most, and every
+    # manifest entry then names a file whose ink is really its own.
+    while (CROPS / f"ctrl_{ts}_00.jpg").exists():
+        time.sleep(0.05)
+        ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
     for i, p in enumerate(ranked):
         # cut from the DESKEWED band: rotate by the line's own angle, then
         # bound the word by its own ink rows inside the segment's columns
