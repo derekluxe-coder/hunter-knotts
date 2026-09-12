@@ -30,16 +30,27 @@ CERT_FRAMES = {
 THREAD_FRAMES = {
     # two-Kaspars crucible (E0060)
     '03168_03_0006R', '03168_03_0019R', '03168_03_0021R', '03168_03_0022R',
-    '03168_04_0002R', '03168_04_0006R', '03168_04_0009R',
+    '03168_04_0002R', '03168_04_0006R', '03168_04_0006L', '03168_04_0009R',
+    '03168_04_0012R',  # Stephanus children, copulirt 1810 Joh. Gg. Stephan (6o)
     '08_0025_folios44-45', '228_folio39_1776',
     '220_death_index_1770-1783', '08_0027_folios48-49', '08_0028_folios50-51',
+    '03161_03_0009',   # kurrent27457 read: B-register rows (Lorenz x Kunigunde class)
     # B/C index cells (Kaspar cells, Lorenz, Baeunlein wives) + 0014 Barb. Brunner
-    # column + 0024R W-index fragment (Wohlfart/Werb refs) - section-2 KWS hits
+    # column + 0024 Werk/Werb 156.157 row - section-2 KWS hits
     '03168_01_0004', '03168_01_0005', '03168_01_0006',
     '03168_01_0014', '03168_01_0024',
+    # 6j/6k named index leads (verification round: 0023R Niclaus Brunner,
+    # 0026R Kaspar Glueckorf + Baeumlein-cluster wives, 0029R Glueckert/Stinus
+    # Kaspar, 02_0001R W index, 02_0002R Anton Kaspar)
+    '03168_01_0023R', '03168_01_0026R', '03168_01_0029R',
+    '03168_02_0001R', '03168_02_0002R',
+    # W-household thread (6p owed #2, section-7 policy; 6q vol-07 p.374)
+    '03168_07_0001R',
     # Heinlein/Heinisch census (6m list + 4a/4b) + the Bruenner-lines frame (section 2)
+    # NOTE 03161_03_0016/0017 DEMOTED: 4a explicit negative 'no Hein- names'
+    # (kept noted in HANDOFF prose; 4b caveat - absence proves nothing)
     '03161_03_0007',
-    '03161_03_0016', '03161_03_0017', '03161_03_0018', '03161_03_0019',
+    '03161_03_0018', '03161_03_0019',
     '03168_01_0013', '03168_01_0017', '03168_01_0033R',
     # S/W index rows with thread names (Schnaus x Bruehner; Wohlfart/Werb refs)
     '03168_01_0029L', '03168_01_0035',
