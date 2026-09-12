@@ -120,11 +120,12 @@ Frames and reads (all local):
 - `03168_01_0033R` — read local. OWED CONTROLS DELIVERED 12 Sep (graded;
   eye-confirm before use):
   - `ctrl_20260912_170907_00` expect~`Ullrich` (4x) — CLEAN
-  - `ctrl_20260912_170907_01` expect~`Barbara` (2x) — CLEAN (partial
-    second row below)
-  - (`170908_00`/`_01` are the SAME ink cut again on purpose, to verify
-    the same-second guard fix of 12 Sep — CLEAN duplicates, unused
-    spares)
+  - `ctrl_20260912_170907_01` expect~`Barbara` (2x) — CLEAN+FLAG
+    (next-line letter-tops ride in at the bottom edge, clear whitespace
+    gap, not merged)
+  - (`170908_00`/`_01` = the same ink cut again on purpose to verify the
+    same-second guard fix — panel MD5-verified byte-identical to the
+    170907 pair; graded VOID-as-duplicates, not independent controls)
 
 Controls (cut + graded 12 Sep; eye-confirm before use):
 - 0013 — `ctrl_20260912_153048_00` Maria, `_01` Georg, `_02` Hepp,
