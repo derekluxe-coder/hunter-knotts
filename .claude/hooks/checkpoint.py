@@ -263,7 +263,7 @@ def selftest() -> int:
                     all(p == p and any(p.startswith(d.rstrip("/"))
                                        for d in DURABLE) for p in scan)))
     results.append(("bash scan excludes non-durable",
-                    not any(p.startswith(("tools/", "deploy/", ".claude/"))
+                    not any(p.startswith(("deploy/", "out/", "snap/"))
                             for p in scan)))
 
     fails = sum(1 for _, ok in results if not ok)
