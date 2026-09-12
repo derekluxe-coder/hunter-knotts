@@ -189,6 +189,193 @@ Questions the blind reads ask (one per cell crop; all open-form):
 
 ---
 
+## STEP 6 — one generation up (p.96-97) + the p.119 children columns
+
+Two-Kaspars crucible (HANDOFF §8): the putative father's household and the
+1779-class children rows.
+
+- Frames:
+  - `03168_03_0006R` — image `scratch/matricula/03168_03_0006R.jpg`, read
+    `scratch/tk_results/03168_03_0006R.txt` (+ `_titan`)
+  - `03168_03_0019R` — image `scratch/matricula/03168_03_0019R.jpg`, read
+    `scratch/tk_results/03168_03_0019R.txt` (+ `_titan`)
+- Target crops: 0006R `crop_20260911_023736_03/04/05` (household block +
+  children rows; 6l's '024347' id = these files); 0019R
+  `crop_20260911_024111_12..16` (children columns incl. the Apr-1779 row)
+- Controls (cut + graded 12 Sep; eye-confirm before use):
+  - 0006R — `ctrl_20260912_170909_01` expect~`Georg` — CLEAN (flourish
+    under the g); `_03` expect~`Adam` — CLEAN (bold, ornamented A);
+    `_00` expect~`Juni` — CLEAN+FLAG (month token, poor 26a control —
+    use only as a third card); `_02` Johannes / `_04` Sebastian VOID
+    (multi-row stacks); `_05` Mai VOID (year+month token '1758 Mai')
+  - 0019R — `ctrl_20260912_170910_00` expect~`Nicolaus` — CLEAN (partial
+    row above); `_02` expect~`Maria` — CLEAN; `_01` Jan VOID (two stacked
+    date rows); `_03` Apr VOID (trailing period)
+- Questions the blind reads ask (worded to avoid every in-use control
+  expect of this step, per 26a):
+  1. (0006R) Transcribe the household block exactly — the head's name as
+     written, the spouse, every child's name, and the date written
+     beside each child.
+  2. (0019R) List every child row on this page in order — given name and
+     full birth date exactly as written.
+  3. (both) Quote every cross-reference or note line on these pages (any
+     'fol.' pointer or marginal note) exactly as written.
+
+## STEP 7 — the fol.10 pointer page + the ambiguous-couple rows (p.122-123)
+
+- Frames:
+  - `03168_03_0021R` — image `scratch/matricula/03168_03_0021R.jpg`, read
+    `scratch/tk_results/03168_03_0021R.txt` (+ `_titan`)
+  - `03168_03_0022R` — image `scratch/matricula/03168_03_0022R.jpg`, read
+    `scratch/tk_results/03168_03_0022R.txt` (+ `_titan`)
+- Target crops: 0021R `crop_20260911_041650_04/05/06` (Nro.21 children +
+  the frater note); 0022R `crop_20260911_041650_07/08/09` (the couple rows)
+- Controls (cut + graded 12 Sep; eye-confirm before use):
+  - 0021R — `ctrl_20260912_170911_00` expect~`Kaspar` — CLEAN (left rule
+    hugging the word; NOTE the word also occurs in this page's own rows —
+    keep it out of question prose, 26a); `_02` expect~`Maria` — CLEAN;
+    `_01` Jan VOID (ink shows two stacked dates — expect absent)
+  - 0022R (all freq-1 singletons — this sparse frame needed --min-freq 1;
+    extra eye weight on every card) — `ctrl_20260912_171015_00`
+    expect~`Peter` — CLEAN (ornamented P, clipped tail below); `_01`
+    expect~`Margar` — CLEAN (abbreviated form, matches the transcript
+    token; clipped neighbor above); `_06` expect~`Baunlein` — CLEAN but
+    DISPUTE-SHAPE: this ink is exactly what the reads adjudicate — do NOT
+    use it on question 3's run (the step-3 flagged-card rule, 26a);
+    `_02` expect~`Schöffner` — CLEAN+FLAG (the umlaut/ff needs the eye);
+    `_03` expect~`haspar` — CLEAN+FLAG: the initial letter IS the K/H
+    question itself — the eye must fix that letter before the card
+    controls anything, and it never controls the dispute read;
+    `_05` expect~`Anna` — CLEAN+FLAG (prominent clipped row above);
+    `_04` grünner VOID (two rows — a raised insertion plus a complete
+    second word); `_07` Joh VOID (trailing period)
+- Questions the blind reads ask:
+  1. (0021R) Transcribe the children columns row by row — name and full
+     date exactly as written — then transcribe every hand-written note
+     line below the table, letter for letter.
+  2. (0021R) Quote exactly any line that points to another folio or that
+     states a family relationship between people on this page.
+  3. (0022R) Transcribe each household row exactly — husband, wife, and
+     every trailing number or mark — reproducing each initial capital
+     precisely as inked.
+
+## STEP 8 — the vol-04 reference pages (p.146; p.152 head + children; p.156)
+
+- Frames (reads local, `_titan` variants exist for all):
+  - `03168_04_0002R` — image `scratch/matricula/03168_04_0002R.jpg`
+  - `03168_04_0006R` + `03168_04_0006L` — images `scratch/matricula/…jpg`
+  - `03168_04_0009R` — image `scratch/matricula/03168_04_0009R.jpg`
+- Target crops: 04_0002R `crop_20260911_030117_02/03` (children band);
+  04_0006L `crop_20260912_171531_00` (head block + the printed column
+  headers — eye-framed 12 Sep) and `_01` (its anchor caught the printed
+  header line, so `_01` is a SUPERSET of `_00` that also carries the
+  spouse block — use either, said plainly; eye-framed); 04_0006R
+  `crop_20260912_171531_02` (children columns, eye-framed; top row rides
+  in clipped); 04_0009R `crop_20260911_030449_00..03` (the Fol.156 rows)
+- Controls (cut + graded 12 Sep; eye-confirm before use):
+  - 04_0006L — `ctrl_20260912_170912_02` expect~`Eltern` (lowercase
+    expect, capital ink) — CLEAN (partial row above; this is the ENTRIES'
+    hand, not the printed header); `_03` expect~`Barbara` — CLEAN
+    (partial row below). `_00` der VOID (printed header word + function
+    word); `_01` Alter VOID (printed table-header hand — the print-risk
+    §8 first flagged for this class of label)
+  - 04_0002R, 04_0006R, 04_0009R — NO usable controls. The sole
+    candidates on the first two (`ctrl_20260912_170525_00` Joseph,
+    `170526_00` Maria) are multi-row stacks (VOID); all seven 04_0009R
+    candidates are VOID — stacks plus one WRONG-WORD card
+    (`ctrl_20260912_171016_02` expect~`Engelbrösel` frames
+    'Engelbrecht' ink — precisely the expect-ink mismatch the manifest
+    rule exists for). These three frames MUST NOT run blind until
+    controls exist: eye-pick single-word rows from the frames (free) per
+    the §8 fallback.
+- Questions the blind reads ask:
+  1. (04_0002R) Transcribe every row of the children columns in order —
+     each given name and the exact date beside it, exactly as written.
+  2. (04_0006L) Transcribe the household block exactly — the head's name
+     and any origin note under it, the parents line, the spouse's name,
+     her parents line, and every date in the margin columns.
+  3. (04_0006R + 04_0009R) List every name-and-date row on these pages in
+     order, exactly as written, and quote any page-number, folio, or
+     cross-reference marks.
+
+## STEP 9 — the death window 1775-1781 (burial registers + K index)
+
+- Frames and reads:
+  - `08_0025_folios44-45` — image
+    `scratch/calibration/08_0025_folio44-45.jpg` (image filename says
+    folio, the read stem says folios), read
+    `scratch/tk_results/08_0025_folios44-45.txt` (+ `_kurrent27457`);
+    crop read `scratch/tk_results/crop_folio45_bottom.*` (its only
+    prepped read per §8)
+  - `08_0027_folios48-49` — image `scratch/matricula/03160_08_0027.jpg`,
+    read `scratch/tk_results/08_0027_folios48-49.txt`
+  - `08_0028_folios50-51` — image `scratch/matricula/03160_08_0028.jpg`,
+    read `scratch/tk_results/08_0028_folios50-51.txt`
+  - `228_folio39_1776` — read `scratch/tk_results/228_folio39_1776.*`
+    local; NO FRAME IMAGE anywhere on disk → fetch the frame (free)
+    BEFORE any control cut or read, then
+    `python tools/make_control.py --stem 228_folio39_1776 --frame <fetched>`
+  - `220_death_index_1770-1783` — read local; NO FRAME IMAGE on disk →
+    same fetch-then-cut requirement
+- Controls (cut + graded 12 Sep; eye-confirm before use):
+  - 08_0025 — `ctrl_20260912_170528_03` expect~`Ibidem` (8x) — CLEAN+FLAG
+    (scribal contraction loop; clipped place-line sliver above — the eye
+    confirms the contraction before use). `_00` Parocho VOID (word+year
+    + second row); `_01` Sub / `_02` eodem VOID (multi-word bands,
+    function words); `_04` sua / `_05` sie VOID (fragments / expect
+    absent)
+  - 08_0027 — `ctrl_20260912_170529_01` expect~`annorum` (13x) —
+    CLEAN+FLAG (the nn/m shape is ambiguous at this resolution and a
+    faint trailing dot; clipped row above). `_00` Aprilis VOID (3-row
+    stack); `_02` aetatis VOID (right-clipped); `_03` erat VOID
+    (function word); `_04` munita VOID (two multi-word rows)
+  - 08_0028 — `ctrl_20260912_170530_03` expect~`ibidem` (6x) — CLEAN
+    (sliver above); `_02` expect~`annorum` (11x) — CLEAN+FLAG (same nn/m
+    ambiguity, faint dot, partial row below). `_00` filius VOID
+    (fragment); `_01` Aprilis VOID (stack); `_04` Catharina VOID (two
+    2-word rows); `_05` Georgii VOID (3-row stack)
+  - 228 + 220 — controls OWED behind the frame fetch (nothing cut)
+- Questions the blind reads ask:
+  1. (08_0025) List every burial entry on this spread in order — place
+     name, date line, decedent's name, and age statement — exactly as
+     written.
+  2. (08_0027) The same sweep on this spread; then mark any entry pairing
+     a given name with a B-initial surname.
+  3. (08_0028 + `crop_folio45_bottom`) List every entry recording a death
+     in the first days or weeks of life — name, date, and the father's
+     name if stated — exactly as written; then transcribe the crop-read's
+     rows verbatim.
+  4. (228, after the fetch) List every marriage entry on this page in
+     order — groom, bride, their fathers, their mothers, and the
+     mothers' maiden surnames — exactly as written.
+  5. (220, after the fetch) Transcribe every row whose surname cell
+     begins with the letter K, in order — surname, first names, and every
+     trailing date — exactly as written.
+
+## STEP 10 — the B-block death-index rows (03161_03_0009)
+
+- Frame: `03161_03_0009` — image `scratch/calibration/03161_03_0009.jpg`,
+  reads `scratch/tk_results/03161_03_0009.txt` and
+  `03161_03_0009_kurrent27457.txt` (twin entries certify jointly; controls
+  below were cut from the kurrent read's coords)
+- Target crops: none cut — the reads cover the page; row-band cell crops
+  owed (free) if the blind pair needs them
+- Controls (cut + graded 12 Sep; eye-confirm before use): ALL SIX
+  candidates VOID — `ctrl_20260912_170531_00` Mich (abbreviated month
+  token amid substantial partial rows), `_01` berth / `_04` Mach (3x
+  stacked repetitions of the column word), `_02` Burth (substantial
+  partial rows above/below), `_03` Joh (trailing period), `_05` Namen
+  (printed fraktur 'Tauf/Namen' header). This frame MUST NOT run blind
+  until controls exist: eye-pick words from the frame (free), per the
+  §8 fallback.
+- Questions the blind reads ask (once controls exist):
+  1. Transcribe every row that pairs a surname cell with a first-name
+     cell and a date, in order, exactly as written.
+  2. For each surname cell, state its first letter and reproduce its
+     vowel group or groups exactly as inked — plain, dotted, or as a
+     multi-letter group.
+  3. Quote every margin or remarks entry on the page exactly as written.
+
 ## AFTER THE STEPS (feeds, not staged work)
 
 - If step 2 certifies, `03161_03_0013_b1783` / `_0014_b1783` promote from
@@ -231,6 +418,34 @@ Questions the blind reads ask (one per cell crop; all open-form):
    BEFORE USE, and why the record session's eye pass remains the gate.
 4. `03168_01_0033R` controls and the 0013 Heinisch/Heinrich cell re-cuts
    are the two OWED cuts this run-sheet carries (both free, minutes).
+   BOTH DELIVERED this pass — see step 5.
+5. make_control same-second fix (12 Sep ~17:09): output names carry
+   second resolution, so two runs in one second OVERWROTE each other's
+   cards — hit TWICE this pass (170523: 0033R 'Ullrich' clobbered by
+   0006R 'Juni'; 170524: 0019R 'Nicolaus' by 0021R 'Kaspar') before the
+   fix. The tool now waits for the next free second; verified by
+   triggering the exact failure (two back-to-back runs landed on
+   170907/170908). The four clobbered manifest entries were removed;
+   the truthful ones for the surviving ink remain (170523_00 = Juni ink,
+   170524_00/01 = Kaspar/Jan ink), superseded by the 170909/170910/170911
+   re-cuts.
+6. v3 control cuts + grading (this pass): 60 cards over 13 frames
+   (batches 170525/170526/170528/170529/170530/170531/170907/170908/
+   170909/170910/170911/170912/171015/171016). Grades +
+   per-card notes: `scratch/prep_de/ctrl_grades_12sep_v3.json`; contact
+   sheets `ctrl_sheet_v3_20260912_171854_0..7.png`. Method as v2 (chair
+   + same-model panel, SPLIT votes recorded). 03_0022R and 04_0009R
+   needed `--min-freq 1` (sparse frames — every card a singleton; extra
+   eye weight). Frames 04_0002R/04_0006R/04_0009R/03161_03_0009 end the
+   pass with NO usable controls (stacks / wrong-word / printed fraktur;
+   per-frame detail in steps 8 and 10) — eye-pick owed there.
+7. Frames NOT on disk: `228_folio39_1776` and `220_death_index_1770-1783`
+   (reads + page-xml coords local, images never fetched). Their controls
+   and blind reads are blocked on a FREE Matricula fetch — marked OWED in
+   step 9, not silently skipped.
+8. New target bands cut this pass for step 8 (04_0006L/R had ZERO crops):
+   `crop_20260912_171531_00/01/02`, framing eye-checked (the `_01`
+   superset caveat is written on the crop line in step 8).
 
 ## INTEGRATION NOTE (added 12 Sep ~16:30, infra lane)
 
