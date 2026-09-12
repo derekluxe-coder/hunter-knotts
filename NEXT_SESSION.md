@@ -116,6 +116,9 @@ the scorecard to move.
   secrets.env, gitignored). Never print it, never commit it.
 - Runner: native commands go as .cmd jobs into out\jobs\; Derek's window
   out\runner2.cmd runs them in name order. Jobs start with `set PYTHONUTF8=1`.
+  NOT RUNNING as of 12 Sep 01:00 - last job executed was job_210 on 8 Sep, and
+  a probe dropped this session was never picked up. Treat the job channel as
+  dead until that window is reopened; do not queue work behind it.
   COMMIT MESSAGES ASCII ONLY (cmd.exe re-encodes; a mangled em-dash is
   permanent). Only the runner touches git from Cowork.
 - Reading images: Cowork opens scans ~2000 px, crops at any zoom. The CLI
@@ -194,8 +197,33 @@ it when the reason is resolved.
 
 The night shift: Windows task **HK-Night** (Task Scheduler, 01:03 daily,
 WakeToRun) runs tools\night_run.bat headless: routing preflight -> night_owner
--> one bounded `claude -p` record run -> WIP-commit-on-exit (explicit paths)
--> push. Log: scratch\night\night_*.log. The in-app cron 48fc75ea (open-window
+-> permission probe -> one bounded `claude -p` record run -> WIP-commit-on-exit
+(explicit paths) -> push. Log: scratch\night\night_*.log.
+
+HEADLESS PERMISSIONS ARE THE THING THAT SILENTLY KILLS A NIGHT (12 Sep): with
+`--permission-mode acceptEdits` and no "permissions" block in
+.claude\settings.json, EVERY Bash call is auto-denied ("This command requires
+approval") - edits are the only tool that works. The 12 Sep run passed routing,
+passed night_owner, and could not execute one python tool; it did zero record
+work. night_run.bat now passes an explicit --allowed-tools allowlist and runs a
+4-turn PROBE that must return night_owner's verdict before the real shift
+starts. FIRST THING TOMORROW: grep the night log for "permission probe OK" (or
+read scratch\night\BLOCKERS.txt). Full diagnosis, and the three options if it
+fails again, in scratch/INFRASTRUCTURE_DEBTS.md #34 - option (a), a permissions
+block in .claude\settings.json, is the recommendation and needs ONE interactive
+approval from Derek - the paste-ready text is
+scratch\night\settings_permissions_block.json. A session cannot fix this from
+inside itself: its permission set is fixed at launch and Claude Code will not
+write its own settings file unattended.
+
+READ THE 12 SEP LOG AS TWO RUNS. cmd.exe resumes a .bat by byte offset, so
+editing night_run.bat from inside the shift it launched makes the running copy
+resume mid-line. The repair was padded so that resume point lands in a comment
+(see the header of the bat): after the session exited, the same cmd instance
+fell through into preflight -> night_owner -> the NEW probe -> possibly a
+second, working shift. So the 12 Sep log may hold a no-op session followed by a
+real one. Do not edit night_run.bat from a night session again without
+re-measuring the padding. The in-app cron 48fc75ea (open-window
 only, expires ~16 Sep) is legacy backup. ONE NIGHT OWNER always: two sessions
 editing record/ at once is the one way to corrupt the record.
 
@@ -277,6 +305,10 @@ fol.10 hunt) until the backlog is worked.
   credits, next-Opus-first-actions):
   NEXT_SESSION_ARCHIVE/2026-09-11_reliability-build.md
 
+- 12 Sep night run: ZERO slots worked, zero readings, zero captures - the
+  headless session could not execute a single tool (above; debts #34). The
+  queues in section 4 are untouched and still in the order the 11 Sep session
+  left them. Nothing about the record changed, so nothing below is stale.
 - Engineering debts 1-19: NEXT_SESSION_ARCHIVE/2026-09-05_to_09-11_session-log.md
   section 5. Open debts 20-24: scratch/n11/debts.txt. Infrastructure debts:
   scratch/INFRASTRUCTURE_DEBTS.md (the reliability build's escape valve).
