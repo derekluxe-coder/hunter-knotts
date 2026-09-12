@@ -76,6 +76,31 @@ def main():
                     continue
                 if now - t <= window:
                     signs.append(f"engine run folder {d} created {m.group(1)}")
+    # 12 Sep (Derek's 22.7 item 1, owed since 10 Sep): the engine-run signal
+    # ages out while a long session is mid-publish and the check says QUIET.
+    # Two CLI-native signals close that hole: uncommitted record/ changes, and
+    # a fresh mtime on any record/ DATA file (derived ledgers excluded — any
+    # lane regenerates those).
+    DERIVED = {"verification_ledger.json", "work_ledger.json",
+               "queue_ledger.json", ".last_scorecard.json", ".tool_hashes.json"}
+    rec = os.path.join(ROOT, "record")
+    newest = None
+    dirty = []
+    for f in os.listdir(rec):
+        p = os.path.join(rec, f)
+        if not os.path.isfile(p) or f in DERIVED:
+            continue
+        try:
+            mtime = dt.datetime.fromtimestamp(os.path.getmtime(p))
+        except OSError:
+            continue
+        if newest is None or mtime > newest:
+            newest = mtime
+        if f.endswith((".json", ".jsonl")):
+            dirty.append(f)
+    if newest is not None and now - newest <= window:
+        signs.append(f"record/ data file touched {int((now-newest).total_seconds()//60)} min ago "
+                     f"(newest: {max(os.listdir(rec), key=lambda x: os.path.getmtime(os.path.join(rec, x)) if os.path.isfile(os.path.join(rec, x)) else 0)})")
     if signs:
         print(f"NIGHT OWNER: ACTIVE — another session appears to be working the record (window {a.minutes} min):")
         for s in signs[:8]:

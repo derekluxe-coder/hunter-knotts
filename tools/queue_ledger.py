@@ -18,6 +18,7 @@ movements; `seed` preserves movement history and closed slots.
 """
 
 import datetime as dt
+import hashlib
 import json
 import os
 import subprocess
@@ -76,7 +77,30 @@ def _id_exists(kind, ident):
     return any(str(x.get(key, "")) == ident for x in data), None
 
 
-def close(action, slot, via):
+def _chain_next(prev: str, movement: dict) -> str:
+    """Tamper-evident chain: each movement seals the previous hash. Rewriting
+    or deleting history breaks verification (Deterministic-Control-Plane
+    recipe, adapted)."""
+    payload = {k: v for k, v in movement.items() if k != "chain"}
+    return hashlib.sha256(
+        (prev + json.dumps(payload, sort_keys=True, ensure_ascii=False))
+        .encode("utf-8")).hexdigest()
+
+
+def verify_chain(ledger) -> str:
+    prev = ""
+    for i, m in enumerate(ledger.get("movements", [])):
+        want = m.get("chain")
+        calc = _chain_next(prev, m)
+        if want != calc:
+            return (f"CHAIN BREAK at movement {i} ({m.get('slot')}/{m.get('via')}): "
+                    f"recorded {str(want)[:12]}, computed {calc[:12]} — history "
+                    f"was rewritten or forged")
+        prev = calc
+    return f"chain intact over {len(ledger.get('movements', []))} movement(s)"
+
+
+def close(action, slot, via, session=None, since=None):
     led = load_ledger()
     if via.startswith("E"):
         kind = "event"
@@ -92,6 +116,20 @@ def close(action, slot, via):
         why = err or f"{via} does not exist in the record"
         print(f"REFUSED: {why}. A slot never closes on narration — register the "
               f"document/negative first, then close."); return 2
+    if since is not None:
+        # id-recycling guard: the record file carrying the via-id must have
+        # been touched THIS session (mtime after the baseline). An id minted
+        # days ago cannot close tonight's slot without new work.
+        name = {"event": "events.json", "negative": "negatives.json",
+                "identity": "identities.json"}[kind]
+        try:
+            mtime = (REC / name).stat().st_mtime
+        except OSError:
+            mtime = 0.0
+        if mtime < since:
+            print(f"REFUSED: {via} predates this session (record/{name} "
+                  f"unchanged since before the baseline). Close a slot with "
+                  f"work THIS session produced, not an old id."); return 2
     if action == "close":
         action_word = "CLOSED" if kind == "negative" else "FILLED"
     else:
@@ -99,6 +137,11 @@ def close(action, slot, via):
     movement = {"slot": slot, "action": action_word, "via": via, "kind": kind,
                 "ts": dt.datetime.now().isoformat(timespec="seconds"),
                 "ts_epoch": dt.datetime.now().timestamp()}
+    if session:
+        movement["session"] = session
+    prev_chain = (led.get("movements") or [{}])[-1].get("chain", "") \
+        if led.get("movements") else ""
+    movement["chain"] = _chain_next(prev_chain, movement)
     led.setdefault("movements", []).append(movement)
     led["open_slots"] = [s for s in led.get("open_slots", []) if s["slot"] != slot]
     led["closed_slots"] = sorted({m["slot"] for m in led["movements"]})
@@ -115,7 +158,7 @@ def show():
     print(f"queue ledger ({led['generated']}): "
           f"{len(led.get('open_slots', []))} open | "
           f"{len(led.get('closed_slots', []))} closed | "
-          f"{len(led.get('movements', []))} movements")
+          f"{len(led.get('movements', []))} movements | {verify_chain(led)}")
     for m in led.get("movements", [])[-10:]:
         print(f"  {m['ts']}  slot {m['slot']:>4} {m['action']:<7} via {m['via']}")
     return 0
@@ -127,13 +170,21 @@ def main():
         return seed()
     if args[0] == "show":
         return show()
+    if args[0] == "verify":
+        msg = verify_chain(load_ledger())
+        print(msg)
+        return 1 if "CHAIN BREAK" in msg else 0
     if args[0] in ("close", "block"):
         import argparse
         ap = argparse.ArgumentParser()
         ap.add_argument("--slot", type=int, required=True)
         ap.add_argument("--via", required=True)
+        ap.add_argument("--session", default=None,
+                        help="session id stamped into the movement")
+        ap.add_argument("--since", type=float, default=None,
+                        help="baseline epoch: refuse via-ids predating it")
         a = ap.parse_args(args[1:])
-        return close(args[0], a.slot, a.via)
+        return close(args[0], a.slot, a.via, session=a.session, since=a.since)
     print(__doc__)
     return 2
 

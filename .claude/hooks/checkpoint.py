@@ -42,9 +42,32 @@ DEBOUNCE_SEC = 90.0
 
 # only these paths are durable enough to auto-bank
 DURABLE = (
-    "record/", "scratch/tk_results/", "scratch/mcp_crops/manifest.jsonl",
-    "scratch/prep_de/",
+    "record/", "scratch/tk_results/", "scratch/mcp_crops/", "scratch/prep_de/",
+    "scratch/matricula/", "scratch/night/",
+    "scratch/read_log.jsonl", "scratch/tk_jobs.jsonl",
+    "scratch/subagent_log.jsonl",
 )
+
+
+def bash_scan_paths():
+    """Durable-prefix scan after a Bash call: expensive artifacts (crops,
+    transcripts, fetched frames, broker journals) are written by python
+    scripts, not by Write/Edit — the original hook never saw them. Scoped to
+    the DURABLE prefixes by name; NEVER `git add -A`."""
+    p = git(["status", "--porcelain"])
+    if p is None:
+        return set()
+    out = set()
+    for line in (p.stdout or "").splitlines():
+        if len(line) <= 3:
+            continue
+        name = line[3:].strip().strip('"')
+        if " -> " in name:
+            name = name.split(" -> ")[-1].strip()
+        norm = name.replace("\\", "/")
+        if any(norm == d.rstrip("/") or norm.startswith(d) for d in DURABLE):
+            out.add(norm)
+    return out
 
 
 def log(msg: str) -> None:
@@ -138,6 +161,20 @@ def main() -> int:
         payload = json.loads(raw) if raw.strip() else {}
     except ValueError:
         return 0
+    if payload.get("tool_name") == "Bash":
+        try:
+            if not debounce_ok("<bash-scan>"):
+                return 0
+            paths = bash_scan_paths()
+            if not paths:
+                return 0
+            h = bank(paths)
+            if h:
+                log(f"banked {len(paths)} durable file(s) from bash scan as {h}")
+        except Exception as e:  # never break the session's tool call
+            log(f"bash-scan error ({e}); continuing")
+        return 0
+
     if payload.get("tool_name") not in ("Write", "Edit", "MultiEdit", "NotebookEdit"):
         return 0
     try:
@@ -192,6 +229,15 @@ def selftest() -> int:
         git(["rm", "--cached", "-q", "--", "scratch/tk_results/.checkpoint_selftest"])
         git(["commit", "-m", "checkpoint: selftest cleanup (revert fixture)"])
     fixture.unlink(missing_ok=True)
+
+    # 5. bash_scan_paths(): prefix-scoped, never a bare sweep
+    scan = bash_scan_paths()
+    results.append(("bash scan prefix-scoped",
+                    all(p == p and any(p.startswith(d.rstrip("/"))
+                                       for d in DURABLE) for p in scan)))
+    results.append(("bash scan excludes non-durable",
+                    not any(p.startswith(("tools/", "deploy/", ".claude/"))
+                            for p in scan)))
 
     fails = sum(1 for _, ok in results if not ok)
     for name, ok in results:

@@ -50,6 +50,18 @@ def _req(method, url, headers=None, data=None, timeout=180):
         return resp.status, resp.read()
 
 
+def _atomic_tokens_write(rec):
+    """tmp + os.replace: concurrent readers (tk_pipeline, tk_broker, the
+    reading server) share this file; a non-atomic rewrite truncated it mid-
+    read twice (the rotation-orphan class of failure)."""
+    import tempfile as _tf
+    d = os.path.dirname(TOKPATH)
+    fd, tmp = _tf.mkstemp(dir=d, prefix='tk_tokens.', suffix='.tmp')
+    with os.fdopen(fd, 'w') as f:
+        json.dump(rec, f)
+    os.replace(tmp, TOKPATH)
+
+
 def token():
     t = json.load(open(TOKPATH))
     if t.get('exp', 0) > time.time() * 1000 + 120000:
@@ -61,9 +73,8 @@ def token():
     }).encode()
     st, b = _req('POST', TOKEN_URL, {'Content-Type': 'application/x-www-form-urlencoded'}, body)
     o = json.loads(b)
-    json.dump({'at': o['access_token'], 'rt': o['refresh_token'],
-               'exp': time.time() * 1000 + (o['expires_in'] - 60) * 1000},
-              open(TOKPATH, 'w'))
+    _atomic_tokens_write({'at': o['access_token'], 'rt': o['refresh_token'],
+               'exp': time.time() * 1000 + (o['expires_in'] - 60) * 1000})
     return o['access_token']
 
 
