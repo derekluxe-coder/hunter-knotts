@@ -334,6 +334,38 @@ fol.10 hunt) until the backlog is worked.
     `echo $env:ANTHROPIC_BASE_URL` prints empty first). HK-Night is
     unaffected: Task Scheduler builds env from machine+user scope only.
 
+22.9 (12 Sep, the Z.AI-routed STAGING session that followed 22.8's window)
+    CORRECTIONS SWEEP: the corrections-gate fired on message count; a full
+    sweep of the session's inputs found NO mid-session correction. One
+    substantive input: the staging tasking (breadth pass over the 193
+    pile-(c) items; control cards for the five Heinlein-cell stems; a
+    run-sheet for certification steps 1-5). It re-affirmed lane discipline
+    rather than amending it - "no writes under record/ except the two
+    derived ledgers via their build tools" restates CLAUDE.md verbatim,
+    and "you write the questions, you never answer them" restates the
+    staging boundary. /effort ultracode was re-set for this session too -
+    confirming 22.8's reading that it is per-session, re-set each time,
+    never assumed. WEIGHED against the standing order and the gates: no
+    conflict; nothing in this session's inputs alters any gate, and none
+    was treated as altering one.
+    SESSION FACT for the next session: publish.py, run at close-out per
+    the session-start order, refreshes record/.last_scorecard.json and
+    the deploy manifests even on a no-change run - so a staging session
+    can leave fresh mtimes on the GATE'S OWN bookkeeping files. Do not
+    read that as a record write (scorecard counters were unchanged, gate
+    returned READY). Suggestion to weigh, not done from the staging lane:
+    night_owner's record-porcelain check could whitelist the gate's own
+    files so a gate-only run never reads as record activity.
+    SESSION OUTPUT (all staging-grade, in scratch/prep_de/): HANDOFF
+    section 8 now carries per-item certification costs for all 193
+    pile-(c) items (~0 credits - reads are local), the 12 Sep controls
+    second pass (three make_control bugs fixed; first-pass control cards
+    143829/143916/144023 UNSAFE with their written expects - superseded by
+    the 153* re-cuts; grades in ctrl_grades_12sep_v2.json), and
+    RUNSHEET.md staging certification steps 1-5 with verified file ids
+    and 26a-clean questions. The record session still eye-confirms every
+    control card; blind reads remain the only path to certified fact.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
