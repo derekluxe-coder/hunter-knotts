@@ -655,6 +655,11 @@ signature mismatch); raw crops verified clean without it.
 
 ## 8. PREP TRIAGE — all 397 prepped work-ledger items (12 Sep, staging lane)
 
+CERTIFICATION ENTRY POINT (12 Sep ~17:45): certification now runs from
+RUNSHEET.md steps 1-10 — steps 1-5 as before, steps 6-10 staging the
+two-Kaspars crucible frames listed below. This section's per-frame notes
+remain the background map; the run-sheet is the operating order.
+
 Ledger state at triage: 397 prepped / 0 certified / 287 registered; 234 items
 stale >24h. Method: content-aware classification (every .txt opened; tiny
 right-page table reads are REAL - one-live-page spreads hold ~6 household
