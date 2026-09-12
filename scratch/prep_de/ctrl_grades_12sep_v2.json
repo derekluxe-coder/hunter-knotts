@@ -1,0 +1,405 @@
+{
+ "pass": "12 Sep 2026 v2 (ctrl_20260912_153*)",
+ "method": "chair grades reconciled with a 3-lens same-model panel (completeness / contamination / expect-match); split votes recorded. STAGING-GRADE ONLY (Z.AI routing, one model family) - the record session's eye-confirm remains the gate per manifest.",
+ "totals": {
+  "cards": 49,
+  "CLEAN": 29,
+  "CLEAN+FLAG": 2,
+  "VOID": 18
+ },
+ "superseded": "first-pass 12 Sep batches (143829/143916/144023) and the 11 Sep 0018-era batches: the zip-mapping bug labeled several cards with the wrong word's ink ('Brunner' cards framed 'Lorenz'/'Kaspar' ink; 'Mohr' framed 'Barbara'). Do not use those with their written expects; the v2 cards here supersede them.",
+ "cards": [
+  {
+   "card": "153048_00",
+   "frame": "03168_01_0013",
+   "expect": "Maria",
+   "ink": "Maria",
+   "grade": "CLEAN",
+   "note": "neighbor sliver above only; consensus"
+  },
+  {
+   "card": "153048_01",
+   "frame": "03168_01_0013",
+   "expect": "Georg",
+   "ink": "Georg",
+   "grade": "CLEAN",
+   "note": "flourish after g; partial row below; consensus"
+  },
+  {
+   "card": "153048_02",
+   "frame": "03168_01_0013",
+   "expect": "Hepp",
+   "ink": "Hepp",
+   "grade": "CLEAN",
+   "note": "clipped sliver above; consensus"
+  },
+  {
+   "card": "153048_03",
+   "frame": "03168_01_0013",
+   "expect": "Elisabetha",
+   "ink": "Elisabetha",
+   "grade": "CLEAN",
+   "note": "partial second row; consensus"
+  },
+  {
+   "card": "153048_04",
+   "frame": "03168_01_0013",
+   "expect": "Hofmann",
+   "ink": "Hofmann",
+   "grade": "CLEAN",
+   "note": "heavy scan-border band top, word unobstructed; consensus"
+  },
+  {
+   "card": "153048_05",
+   "frame": "03168_01_0013",
+   "expect": "Nicolaus",
+   "ink": "Nicolaus",
+   "grade": "CLEAN",
+   "note": "partial row below; consensus"
+  },
+  {
+   "card": "153048_06",
+   "frame": "03168_01_0013",
+   "expect": "Kath",
+   "ink": "Kath.",
+   "grade": "VOID",
+   "note": "bare abbreviation with trailing period; consensus"
+  },
+  {
+   "card": "153048_07",
+   "frame": "03168_01_0013",
+   "expect": "Katharina",
+   "ink": "Katharina",
+   "grade": "CLEAN",
+   "note": "th-spelling; clipped sliver above; consensus"
+  },
+  {
+   "card": "153050_00",
+   "frame": "03168_01_0017",
+   "expect": "Jacob",
+   "ink": "Jacob",
+   "grade": "CLEAN",
+   "note": "isolated; consensus"
+  },
+  {
+   "card": "153050_01",
+   "frame": "03168_01_0017",
+   "expect": "Katharina",
+   "ink": "Katharina",
+   "grade": "CLEAN",
+   "note": "second row partial; consensus"
+  },
+  {
+   "card": "153050_02",
+   "frame": "03168_01_0017",
+   "expect": "Jaeger",
+   "ink": "Jaeger",
+   "grade": "CLEAN",
+   "note": "confirm ae-expansion not umlaut at eye-confirm; consensus"
+  },
+  {
+   "card": "153053_00",
+   "frame": "03168_01_0005",
+   "expect": "Marg",
+   "ink": "Marg",
+   "grade": "CLEAN",
+   "note": "SPLIT 2-1: trailing mark = flourish not period; abbreviated form matches transcript token; eye-confirm"
+  },
+  {
+   "card": "153053_01",
+   "frame": "03168_01_0005",
+   "expect": "Johann",
+   "ink": "Johann",
+   "grade": "CLEAN",
+   "note": "consensus"
+  },
+  {
+   "card": "153053_02",
+   "frame": "03168_01_0005",
+   "expect": "Kaspar",
+   "ink": "Kaspar",
+   "grade": "CLEAN",
+   "note": "umlaut dots on the NEIGHBOR surname, not on expect word; one full foreign row below; consensus"
+  },
+  {
+   "card": "153053_03",
+   "frame": "03168_01_0005",
+   "expect": "Bulheller",
+   "ink": "Bulheller x3",
+   "grade": "VOID",
+   "note": "three stacked instances + foreign rows = ambiguous exact-match target; 2-1"
+  },
+  {
+   "card": "153053_04",
+   "frame": "03168_01_0005",
+   "expect": "Anna",
+   "ink": "Anna",
+   "grade": "CLEAN",
+   "note": "consensus"
+  },
+  {
+   "card": "153053_05",
+   "frame": "03168_01_0005",
+   "expect": "Bauer",
+   "ink": "Bauer",
+   "grade": "CLEAN",
+   "note": "initial B faint/broken - eye-confirm; consensus"
+  },
+  {
+   "card": "153053_06",
+   "frame": "03168_01_0005",
+   "expect": "Eva",
+   "ink": "Eva",
+   "grade": "CLEAN",
+   "note": "consensus"
+  },
+  {
+   "card": "153053_07",
+   "frame": "03168_01_0005",
+   "expect": "Johannes",
+   "ink": "Johannes",
+   "grade": "CLEAN",
+   "note": "neighbor rows partial; consensus"
+  },
+  {
+   "card": "153055_00",
+   "frame": "03161_03_0018",
+   "expect": "Mich",
+   "ink": "Mich.",
+   "grade": "VOID",
+   "note": "abbreviation w/ period; rows partial; consensus"
+  },
+  {
+   "card": "153055_01",
+   "frame": "03161_03_0018",
+   "expect": "hier",
+   "ink": "(not identifiable)",
+   "grade": "VOID",
+   "note": "function word + expect absent; consensus"
+  },
+  {
+   "card": "153055_02",
+   "frame": "03161_03_0018",
+   "expect": "Namen",
+   "ink": "Tauf: Namen (printed)",
+   "grade": "VOID",
+   "note": "printed fraktur header; consensus"
+  },
+  {
+   "card": "153055_03",
+   "frame": "03161_03_0018",
+   "expect": "Gehling",
+   "ink": "Gehling",
+   "grade": "CLEAN",
+   "note": "middle row complete; THE one clean control on this frame; consensus"
+  },
+  {
+   "card": "153055_04",
+   "frame": "03161_03_0018",
+   "expect": "Imp",
+   "ink": "Imp/Jmg x3",
+   "grade": "VOID",
+   "note": "abbreviation stacked 3x w/ period marks; 2-1"
+  },
+  {
+   "card": "153055_05",
+   "frame": "03161_03_0018",
+   "expect": "Heinrich",
+   "ink": "Henrich x3?",
+   "grade": "VOID",
+   "note": "three stacked instances, spelling variants, marginal legibility; 2-1"
+  },
+  {
+   "card": "153055_06",
+   "frame": "03161_03_0018",
+   "expect": "her",
+   "ink": "(not identifiable)",
+   "grade": "VOID",
+   "note": "function word + blot; consensus"
+  },
+  {
+   "card": "153055_07",
+   "frame": "03161_03_0018",
+   "expect": "Familien",
+   "ink": "Familien. Namen (printed)",
+   "grade": "VOID",
+   "note": "printed fraktur header; consensus"
+  },
+  {
+   "card": "153104_00",
+   "frame": "03161_03_0019",
+   "expect": "Mich",
+   "ink": "Mai. (not Mich)",
+   "grade": "VOID",
+   "note": "expect absent - crop caught month cell; consensus"
+  },
+  {
+   "card": "153104_01",
+   "frame": "03161_03_0019",
+   "expect": "Joh",
+   "ink": "Joh.",
+   "grade": "VOID",
+   "note": "abbreviation w/ period + rule band; consensus"
+  },
+  {
+   "card": "153104_02",
+   "frame": "03161_03_0019",
+   "expect": "Johannes",
+   "ink": "(uncertain)",
+   "grade": "VOID",
+   "note": "SPLIT 3-1 panel CLEAN, chair VOID at full size: expect word plausible but not crisply legible, neighbors right-clipped; conservatism rule: a doubtful control voids whole runs downstream"
+  },
+  {
+   "card": "153104_03",
+   "frame": "03161_03_0019",
+   "expect": "Heinrich",
+   "ink": "Henrich x3?",
+   "grade": "VOID",
+   "note": "same 3x-variant block as 153055_05; 2-1"
+  },
+  {
+   "card": "153104_04",
+   "frame": "03161_03_0019",
+   "expect": "Jakob",
+   "ink": "Jakob",
+   "grade": "CLEAN",
+   "note": "chair flipped to CLEAN at full size: middle word legible, neighbors abbreviated rows; consensus with panel"
+  },
+  {
+   "card": "153104_05",
+   "frame": "03161_03_0019",
+   "expect": "Bemerkungen",
+   "ink": "Bemerkungen (printed)",
+   "grade": "VOID",
+   "note": "printed fraktur; consensus"
+  },
+  {
+   "card": "153104_06",
+   "frame": "03161_03_0019",
+   "expect": "Mai",
+   "ink": "Mai.",
+   "grade": "VOID",
+   "note": "SPLIT 3-1 panel CLEAN-with-flag, chair VOID: trailing dot = exact-match risk, same rubric family as Kath./Mich./Joh."
+  },
+  {
+   "card": "153104_07",
+   "frame": "03161_03_0019",
+   "expect": "Adam",
+   "ink": "Adam",
+   "grade": "CLEAN",
+   "note": "dominant complete word; capital ambiguous at grading resolution - eye-confirm; consensus"
+  },
+  {
+   "card": "153106_00",
+   "frame": "03168_03_0009R",
+   "expect": "Nicolaus",
+   "ink": "Nicolaus",
+   "grade": "CLEAN",
+   "note": "consensus"
+  },
+  {
+   "card": "153106_01",
+   "frame": "03168_03_0009R",
+   "expect": "Hofmann",
+   "ink": "Hofmann",
+   "grade": "CLEAN",
+   "note": "consensus"
+  },
+  {
+   "card": "153106_02",
+   "frame": "03168_03_0009R",
+   "expect": "Klöffel",
+   "ink": "Klöffel",
+   "grade": "CLEAN",
+   "note": "umlaut matches expect; consensus"
+  },
+  {
+   "card": "153106_03",
+   "frame": "03168_03_0009R",
+   "expect": "Brunner",
+   "ink": "Brünner (umlaut on ink)",
+   "grade": "CLEAN+FLAG",
+   "note": "umlaut dots clearly on ink vs dotless expect - exact-match + 26a risk: do NOT control a read whose question concerns this surname; consensus"
+  },
+  {
+   "card": "153108_00",
+   "frame": "03168_03_0019L",
+   "expect": "Eltern",
+   "ink": "Eltern",
+   "grade": "CLEAN",
+   "note": "hand = kurrent confirmed (not print); table-label word; consensus"
+  },
+  {
+   "card": "153108_01",
+   "frame": "03168_03_0019L",
+   "expect": "Alter",
+   "ink": "Alter",
+   "grade": "CLEAN",
+   "note": "dark band bottom edge; consensus"
+  },
+  {
+   "card": "153108_02",
+   "frame": "03168_03_0019L",
+   "expect": "Name",
+   "ink": "Name",
+   "grade": "CLEAN",
+   "note": "consensus"
+  },
+  {
+   "card": "153108_03",
+   "frame": "03168_03_0019L",
+   "expect": "Brunner",
+   "ink": "Brunner (1 of 3 graders saw possible dots)",
+   "grade": "CLEAN+FLAG",
+   "note": "eye must confirm umlaut absence; same 26a caution; split on the dots"
+  },
+  {
+   "card": "153108_04",
+   "frame": "03168_03_0019L",
+   "expect": "Johannes",
+   "ink": "Johannes",
+   "grade": "CLEAN",
+   "note": "rule band left; Rosina row below; consensus"
+  },
+  {
+   "card": "153108_05",
+   "frame": "03168_03_0019L",
+   "expect": "Nicolaus",
+   "ink": "Nicolaus",
+   "grade": "CLEAN",
+   "note": "gray band top; consensus"
+  },
+  {
+   "card": "153108_06",
+   "frame": "03168_03_0019L",
+   "expect": "der",
+   "ink": "(not identifiable)",
+   "grade": "VOID",
+   "note": "function word + blurry mass; consensus"
+  },
+  {
+   "card": "153108_07",
+   "frame": "03168_03_0019L",
+   "expect": "Mohr",
+   "ink": "Mohr",
+   "grade": "CLEAN",
+   "note": "isolated; consensus - SUPERSEDES the mislabeled 143916_06 'Mohr' card (which framed Barbara ink)"
+  },
+  {
+   "card": "153359_08",
+   "frame": "03161_03_0019",
+   "expect": "Zeit",
+   "ink": "Zeit (printed)",
+   "grade": "VOID",
+   "note": "printed fraktur; consensus"
+  },
+  {
+   "card": "153359_09",
+   "frame": "03161_03_0019",
+   "expect": "Kluss",
+   "ink": "(not identifiable)",
+   "grade": "VOID",
+   "note": "expect absent; consensus"
+  }
+ ]
+}
