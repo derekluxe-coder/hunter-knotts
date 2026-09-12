@@ -43,7 +43,7 @@ DEBOUNCE_SEC = 90.0
 # only these paths are durable enough to auto-bank
 DURABLE = (
     "record/", "scratch/tk_results/", "scratch/mcp_crops/", "scratch/prep_de/",
-    "scratch/matricula/", "scratch/night/",
+    "scratch/matricula/", "scratch/night/", "NEXT_SESSION.md",
     "scratch/read_log.jsonl", "scratch/tk_jobs.jsonl",
     "scratch/subagent_log.jsonl",
 )
