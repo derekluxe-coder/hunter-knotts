@@ -1,4 +1,4 @@
-# RUN-SHEET — German certification, steps 1–5
+# RUN-SHEET — German certification, steps 1–10
 
 Staged 12 Sep 2026 by the prep lane (staging only). This file NAMES the
 frames, the controls, the crops already cut, and the question each blind
