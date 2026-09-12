@@ -103,6 +103,13 @@ GARBLE_FRAME = {
 }
 
 buckets = {'a': [], 'b': [], 'c': []}
+# pass 0: which canonical frames have a REAL surviving transcript among reads
+real_frames = set()
+for o in dump:
+    if o['type'] == 'transkribus_read' and o['key'] not in TEST_KEYS:
+        st, _ = txt_state(o['art'])
+        if st != 'EMPTY':
+            real_frames.add(canonical(norm_stem(o['key'])))
 for o in dump:
     key, typ, art = o['key'], o['type'], o['art']
     reason = ''
