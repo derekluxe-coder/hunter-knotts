@@ -23,6 +23,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 os.environ["PYTHONUTF8"] = "1"
@@ -164,10 +165,65 @@ def show():
     return 0
 
 
+def _selftest():
+    """13 Sep, belt 5: the ledger's break-tests, made repeatable — the 11 Sep
+    manual battery (bogus id refused, chain intact, tamper detected) plus the
+    --since recycling guard, run against a synthetic record so the real
+    ledgers are untouched."""
+    import tempfile
+    import shutil
+    tmp = Path(tempfile.mkdtemp(prefix="ql_selftest_"))
+    results = []
+    global OUT, REC
+    saved_out, saved_rec = OUT, REC
+    try:
+        (tmp / "record").mkdir()
+        REC = tmp / "record"
+        OUT = REC / "queue_ledger.json"
+        json.dump([{"event_id": "E0900"}], open(REC / "events.json", "w"))
+        json.dump([{"negative_id": "N090"}], open(REC / "negatives.json", "w"))
+        json.dump([{"identity_id": "ID090"}], open(REC / "identities.json", "w"))
+        # 1. bogus via refused
+        rc = close("close", 501, "E9999")
+        results.append(("bogus event id refused", rc == 2))
+        # 2. valid close, chain stamped
+        rc = close("close", 501, "E0900")
+        led = json.loads(OUT.read_text(encoding="utf-8"))
+        results.append(("valid close recorded", rc == 0 and
+                        any(m["via"] == "E0900" for m in led["movements"])))
+        results.append(("chain stamped", all(m.get("chain") for m in led["movements"])))
+        # 3. verify passes clean
+        results.append(("verify clean", "intact" in verify_chain(led)))
+        # 4. tamper detected
+        led["movements"][0]["via"] = "E0888"
+        write_atomic(OUT, led, indent=1)
+        results.append(("tamper detected", "CHAIN BREAK" in verify_chain(json.loads(OUT.read_text(encoding="utf-8")))))
+        # restore a clean ledger, then 5. --since recycling guard
+        led["movements"] = []
+        write_atomic(OUT, led, indent=1)
+        old = time.time() - 3600
+        os.utime(REC / "events.json", (old, old))
+        rc = close("close", 502, "E0900", since=time.time())
+        results.append(("--since refuses ids predating session", rc == 2))
+        os.utime(REC / "events.json", (time.time(), time.time()))
+        rc = close("close", 502, "E0900", since=time.time() - 60)
+        results.append(("--since allows fresh record", rc == 0))
+    finally:
+        OUT, REC = saved_out, saved_rec
+        shutil.rmtree(tmp, ignore_errors=True)
+    fails = [n for n, c in results if not c]
+    for n, c in results:
+        print(("PASS" if c else "FAIL"), "|", n)
+    print("QUEUE LEDGER SELFTEST PASS" if not fails else f"QUEUE LEDGER SELFTEST: {len(fails)} FAILURES")
+    return 1 if fails else 0
+
+
 def main():
     args = sys.argv[1:]
     if not args or args[0] == "seed":
         return seed()
+    if args[0] == "--selftest" or (args[0] == "selftest"):
+        return _selftest()
     if args[0] == "show":
         return show()
     if args[0] == "verify":
