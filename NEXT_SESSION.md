@@ -423,6 +423,38 @@ fol.10 hunt) until the backlog is worked.
     control card still says CONFIRM BY EYE BEFORE USE; the record
     session's eye pass remains the gate.
 
+22.11 (13 Sep, the first conveyor run under Anthropic routing)
+    Pre-flight all green: preflight_routing anthropic-direct (exit 0),
+    night_owner QUIET, daily_check 3 WARNs / no FAIL (no slot movement yet
+    today; 5 engine runs pending >4h; last night's probe not on record -
+    that last one is still owed a look at scratch\night\).
+    STEP 1 RAN THE FULL CONVEYOR AND HALTED AT COLLECT. Nothing was
+    registered; record/ was never written. Detail lives in
+    scratch/prep_de/RUNSHEET.md under STEP 1 - read it before re-staging.
+    The three things that matter next session:
+    (a) THE 11 SEP CONTROL SETS ARE SUSPECT AS A CLASS. Step 1's four cards
+        were cut 11 Sep 18:54, BEFORE the 12 Sep cutter fix, and three of
+        four framed the wrong word entirely. They were never graded in
+        ctrl_grades_12sep_v2/v3. Step 2's ctrl_20260911_185419_* set is
+        from the same pre-fix batch and the same minute - two of its four
+        are marked "machine-verified", the other two are candidates. EYE
+        THEM BEFORE STEP 2, and assume nothing from that batch is safe.
+    (b) make_control.py gained a NEIGHBOUR CLAMP (13 Sep): the old
+        "+50% of the word's height" headroom reached into the lines above
+        and below whenever a line's ink nearly filled its own box, which is
+        how parocho came out a 3-line band. Padding is now capped at half
+        the gap to the nearest TextLine sharing the word's columns.
+        Measured on this frame: 168 px -> 102 px. Selftest 6/6 still passes.
+    (c) STEP 1's TARGET REGION IS WRONG AND MUST BE RE-FRAMED. Both readers
+        independently reported THREE consecutive baptism entries inside
+        region [1567,1010,1448,330], and NO year anywhere in the crop. The
+        step asks about "the entry" (singular) and about a folio reference,
+        neither of which the crop can settle. Re-frame to the single entry
+        and put the year's source outside it before any re-ask.
+    NOT DONE, and deliberately: the VOID reader was NOT re-rolled. Getting a
+    pass by re-running readers until one agrees is shopping for agreement;
+    a re-ask needs --new-evidence. The halt is the chain working.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
