@@ -196,6 +196,13 @@ the section 4 queues. The full rule map is scratch\prep_de\TRACEABILITY.md.
 | queue_ledger.py | manual | hash-chained movements (verify subcommand); --since refuses ids predating the session |
 | publish.py | manual | READY/REFUSED; integrity, rules, no-guess, attribution, exhaustion, completeness; fail-fast before sync; clean-tree inputs at deploy; success-only tool hashes |
 
+CLOSE_PRINT TAKES ~20 MINUTES — RUN IT IN THE BACKGROUND AND WATCH IT. Gates
+alone are 7-10 min, deploy + live verify another 7-10 (measured 13 Sep:
+18:23:36 start, 18:37:31 OK; the 05:12 run was 20 min). A 10-minute foreground
+timeout kills it MID-DEPLOY at step 3, after it has already committed and
+pushed — the tree is then fine but the sites are half-printed. Re-running is
+safe and idempotent; it re-gates, re-commits and re-deploys cleanly.
+
 BREAK_GLASS: single-use, 12-hour TTL, logged. `type nul >
 .claude\BREAK_GLASS` with a reason inside; the stop that uses it consumes it.
 Close-out receipt: python tools\post_session_audit.py.
