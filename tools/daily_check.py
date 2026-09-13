@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""daily_check.py — the morning thermometer: seven machine-read numbers that
+define a good project day. No adjectives. Exit 0 pass / 1 warn / 2 fail.
+
+    python tools/daily_check.py          (the dashboard and the night runner
+                                          both call this; FAIL writes the
+                                          BLOCKERS file the night task obeys)
+"""
+
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.request
+
+os.environ["PYTHONUTF8"] = "1"
+ROOT = r"C:\Users\derek\hunter-knotts"
+PY = sys.executable
+BLOCKERS = os.path.join(ROOT, "scratch", "night", "BLOCKERS.txt")
+
+
+def sh(cmd, timeout=180):
+    try:
+        p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True,
+                           encoding="utf-8", errors="replace", timeout=timeout)
+        return p.returncode, (p.stdout or "") + (p.stderr or "")
+    except Exception as e:
+        return 1, f"ERR {e}"
+
+
+def today():
+    return time.strftime("%Y-%m-%d")
+
+
+def main():
+    fails, warns, lines = [], [], []
+
+    # 1. certified readings today (queue ledger movements + engine OK runs)
+    rc, out = sh([PY, os.path.join(ROOT, "tools", "queue_ledger.py"), "show"])
+    moved = 0
+    try:
+        led = json.load(open(os.path.join(ROOT, "record", "queue_ledger.json"),
+                             encoding="utf-8"))
+        moved = sum(1 for m in led.get("movements", [])
+                    if str(m.get("ts", "")).startswith(today()))
+    except (OSError, ValueError):
+        pass
+    lines.append(f"queue movement today : {moved}")
+    if moved == 0:
+        warns.append("no slot movement today (certification or a filed "
+                     "NOT-ATTEMPTED is owed)")
+
+    # 2. work ledger certified count + stranded
+    certified = prepped = 0
+    try:
+        items = json.load(open(os.path.join(ROOT, "record", "work_ledger.json"),
+                               encoding="utf-8")).get("items", [])
+        certified = sum(1 for i in items if i.get("status") == "certified")
+        prepped = sum(1 for i in items if i.get("status") == "prepped")
+    except (OSError, ValueError):
+        pass
+    lines.append(f"certified of prepped : {certified} of {prepped}")
+
+    # 3. gates clean (rules gate)
+    rc, out = sh([PY, os.path.join(ROOT, "rules_gate.py")])
+    lines.append(f"rules gate           : {'PASS' if rc == 0 else 'FAIL'}")
+    if rc != 0:
+        fails.append("rules gate failing")
+
+    # 4. integrity warnings / breakglass standing
+    bg = os.path.join(ROOT, ".claude", "BREAK_GLASS")
+    bg_age = None
+    if os.path.exists(bg):
+        bg_age = (time.time() - os.path.getmtime(bg)) / 3600
+    alarm = os.path.join(ROOT, "scratch", "night", "DEPLOY_ALARM.txt")
+    alarm_lines = []
+    if os.path.exists(alarm):
+        alarm_lines = [l for l in open(alarm, encoding="utf-8",
+                                       errors="replace").read().splitlines()
+                       if l.strip()]
+    lines.append(f"standing alarms      : breakglass "
+                 f"{'%.1fh old' % bg_age if bg_age is not None else 'none'}, "
+                 f"deploy alarms {len(alarm_lines)}")
+    if alarm_lines:
+        fails.append(f"{len(alarm_lines)} deploy alarm(s) standing — printers "
+                     "diverged and never reconciled")
+
+    # 5. stranded work: uncommitted durable + unpushed + pending engine runs
+    rc, out = sh(["git", "status", "--porcelain"])
+    uncommitted = len([l for l in out.splitlines() if l.strip()])
+    rc, out = sh(["git", "log", "origin/main..HEAD", "--oneline"])
+    unpushed = len([l for l in out.splitlines() if l.strip()])
+    pend = 0
+    eng = os.path.join(ROOT, "scratch", "vision_test", "engine")
+    for d in os.listdir(eng) if os.path.isdir(eng) else []:
+        if os.path.isfile(os.path.join(eng, d, "pending.json")):
+            if time.time() - os.path.getmtime(os.path.join(eng, d)) > 4 * 3600:
+                pend += 1
+    lines.append(f"stranded work        : {uncommitted} uncommitted, "
+                 f"{unpushed} unpushed, {pend} stale pending runs")
+    if unpushed > 5:
+        fails.append(f"{unpushed} unpushed commits — saved is not backed up")
+    if pend:
+        warns.append(f"{pend} engine run(s) pending >4h — transcripts owed")
+
+    # 6. printer alignment
+    rc, out = sh([PY, os.path.join(ROOT, "tools", "alignment_check.py")], 240)
+    aligned = rc == 0
+    lines.append(f"printers aligned     : {'YES' if aligned else 'NO'}")
+    if not aligned:
+        fails.append("printers misaligned (local / GitHub / live sites differ)")
+
+    # 7. night evidence
+    nlog = None
+    ndir = os.path.join(ROOT, "scratch", "night")
+    if os.path.isdir(ndir):
+        logs = sorted((f for f in os.listdir(ndir)
+                       if f.startswith("night_") and f.endswith(".log")),
+                      key=lambda f: os.path.getmtime(os.path.join(ndir, f)))
+        if logs:
+            nlog = os.path.join(ndir, logs[-1])
+    probe_ok = False
+    if nlog:
+        try:
+            probe_ok = "permission probe OK" in open(nlog, encoding="utf-8",
+                                                     errors="replace").read()
+        except OSError:
+            pass
+    lines.append(f"night probe          : {'OK' if probe_ok else 'not on record'}")
+    if nlog and time.strftime("%m-%d") in nlog and not probe_ok:
+        warns.append("last night's probe did not pass — check the night log")
+
+    print("=== DAILY CHECK —", today(), "===")
+    for l in lines:
+        print(" ", l)
+    if warns:
+        print("WARN:")
+        for w in warns:
+            print("  -", w)
+    if fails:
+        print("FAIL:")
+        for f in fails:
+            print("  !!", f)
+        try:
+            os.makedirs(os.path.dirname(BLOCKERS), exist_ok=True)
+            open(BLOCKERS, "a", encoding="utf-8").write(
+                f"{today()} daily_check FAIL: " + "; ".join(fails) + "\n")
+        except OSError:
+            pass
+        return 2
+    return 1 if warns else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
