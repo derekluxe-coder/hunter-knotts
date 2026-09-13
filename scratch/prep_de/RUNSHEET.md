@@ -23,12 +23,19 @@ controls and crops are free; the reads are subagent reads.
 - Frame: `216_folio97_1777` — image `scratch/matricula/216_folio97_1777.jpg`,
   read `scratch/tk_results/216_folio97_1777.txt` (+ .page.xml)
 - Target crop: `crop_20260910_170847.jpg` (the entry; machine Latin garbled)
-- Controls (candidates cut 11 Sep, NOT yet eye-graded — eye pass is the gate;
-  use any two that pass):
-  - `ctrl_20260911_185418_00` expect~`parocho` (4x)
-  - `ctrl_20260911_185418_01` expect~`Levante` (4x)
-  - `ctrl_20260911_185418_02` expect~`Margaretha` (4x)
-  - `ctrl_20260911_185418_03` expect~`baptizante` (3x)
+- Controls — the 11 Sep `185418_*` set is **VOID on the 13 Sep eye pass. Do not
+  use it.** All four were cut before the 12 Sep cutter fix, so their boxes come
+  from the old `zip(want, segs)` pairing (this frame's PAGE XML has 126
+  TextLine and ZERO Word elements, so there were never real word boxes). Eye
+  pass: `_01` "Levante" and `_02` "Margaretha" frame **Hartlingen** and the
+  page edge; `_03` "baptizante" frames **R. P.**; `_00` "parocho" did frame its
+  word but as a 3-line band. The 13 Sep re-cut independently relabels box
+  `[2692,1978]` as **Hartlingen**, confirming the mislabel. This set was never
+  graded in `ctrl_grades_12sep_v2/v3` — it fell through that pass.
+- Controls IN USE (cut + eye-confirmed 13 Sep, both clear of the target region):
+  - `ctrl_20260913_175857_01` expect `Ibidem` (7x) — clean isolated word
+  - `ctrl_20260913_175857_00` expect `parocho` (4x) — complete word; some
+    unavoidable stroke-bleed from the lines above/below on a dense page
 - Questions the blind reads ask:
   1. Transcribe the entry line by line — every name, date, relationship
      word, and godparent — exactly as written.
@@ -36,6 +43,34 @@ controls and crops are free; the reads are subagent reads.
      written?
   3. What day-and-month date does the entry carry, and what page or folio
      reference appears with it?
+
+### 13 Sep run — HALTED at collect, nothing registered
+
+Q1 asked (`s1q1`), both readers dispatched blind. `cowork-fable` (r0479)
+PASSED both controls; `cowork-opus` (r0478) **VOID — control failure**
+(read `parocho`→"Jacobo", `Ibidem`→"Hillerin"). One family only, so
+`register` refused and the record took nothing. Verified the VOID is real and
+not a harness artifact: the engine randomizes control position per run and
+keeps the key OUTSIDE the blind folder, and `r0478_key.json` /
+`r0479_key.json` match the images byte-for-byte (Ibidem 72795 B, parocho
+44923 B). **Do not re-roll the opus reader to get a pass — that is shopping
+for agreement.** A re-ask needs `--new-evidence`.
+
+TWO FINDINGS FOR THE RE-STAGE (both readers agree independently, so they
+survive the VOID as leads about the FRAME, not as certified fact):
+1. **The target region spans THREE consecutive baptism entries, not one.**
+   Region `[1567,1010,1448,330]` catches a 24 Jan entry, a 6 Feb entry and a
+   28 Feb Kleinsteinach entry. Re-frame to the single Kaspar entry before the
+   re-ask, or Q1's "the entry" is ambiguous on its face.
+2. **No year appears anywhere in the crop.** Both readers said so
+   unprompted; opus flagged that "1777" came from the brief, not the pixels.
+   The year must come from the page header, outside this region — so Q3's
+   "what page or folio reference appears with it" cannot be answered from
+   this crop as framed.
+   Also worth knowing before the re-stage: the passing reader read the 6 Feb
+   father's surname initial as UNRESOLVED (M/Br-) and the mother as
+   `Heinleinin` — not the Bäumlein-shaped mother the prep expected. That is
+   a lead only; it is not certified and must not move the chart.
 
 ## STEP 2 — the 1779 marriage entry
 
