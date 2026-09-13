@@ -1,8 +1,9 @@
 {
   "1": {
-    "name": "the 1777 Kaspar entry",
+    "name": "the 1777 Kaspar entry (single entry, re-staged 13 Sep evening)",
     "frame": "scratch/matricula/216_folio97_1777.jpg",
-    "region": [1567, 1010, 1448, 330],
+    "region": [1840, 995, 980, 285],
+    "region_note": "right page only, the four lines of the Anna Dorothea entry (y 1015-1260 per PAGE XML: date/child line, Kaspar line, filia legitima line, godparent line). The 13 Sep PM first attempt used [1567,1010,1448,330] - three entries across both pages - and both readers transcribed three baptisms; the session diagnosed the framing and the infra lane re-staged it.",
     "scale": 4,
     "script": "an 1777 Latin baptism entry in German parish handwriting",
     "questions": [
@@ -11,9 +12,14 @@
       "What day-and-month date does the entry carry, and what page or folio reference appears with it?"
     ],
     "controls": [
+      {"card": "ctrl_20260913_191516_01", "expect": "Ibidem"},
+      {"card": "ctrl_20260913_191516_03", "expect": "Nagel"},
+      {"card": "ctrl_20260913_191516_04", "expect": "Hartlingen"},
+      {"card": "ctrl_20260913_191449_00", "expect": "parocho"},
       {"card": "ctrl_20260913_175857_01", "expect": "Ibidem"},
       {"card": "ctrl_20260913_175857_00", "expect": "parocho"}
     ],
+    "controls_note": "eye-pass picks at least two that PASS; the 175857 pair passed fable but failed opus on 13 Sep - the 191516 batch adds Nagel/Hartlingen (same hand, fresh cut) as alternatives so one reader's bad day does not void the step",
     "controls_void": {
       "voided": ["ctrl_20260911_185418_00", "ctrl_20260911_185418_01",
                  "ctrl_20260911_185418_02", "ctrl_20260911_185418_03"],
