@@ -34,6 +34,8 @@ ROOT = _os.environ.get("HK_ROOT") or _os.path.dirname(_os.path.abspath(__file__)
 BUILD = ROOT
 DEPLOY = _os.path.join(ROOT, "deploy")
 SNAP = _os.path.join(ROOT, "snap")
+sys.path.insert(0, _os.path.join(ROOT, "tools"))
+from atomic_json import write_atomic  # record outputs are atomic (kill-safe)
 SITES = {"main": "https://dmhtree.netlify.app/", "share": "https://dmhtree-share.netlify.app/"}
 FAILURES = []
 
@@ -884,7 +886,7 @@ for k in ("people", "events", "documents", "conflicts", "negatives"):
     was = prev.get(k)
     delta = "" if was is None else (f"  ({was} -> {now[k]}, {now[k]-was:+d})" if was != now[k] else "  (unchanged)")
     print(f"     {k:<11}{now[k]:>5}{delta}")
-json.dump(now, open(_pf, "w"), indent=1)
+write_atomic(_pf, now, indent=1)
 if _vl:
     _vls = _vl.get("summary", {})
     _nver = sum(1 for v in _vl.get("audit_overrides", {}).values() if v.get("status") == "verified_two_ways")
