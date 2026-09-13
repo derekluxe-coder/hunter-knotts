@@ -1,0 +1,63 @@
+[2026-09-13 03:55:13] STEP 1: publish gates + build (dry)
+[2026-09-13 04:04:49]   gates READY
+[2026-09-13 04:04:49] STEP 2: commit + push the printed state
+[2026-09-13 04:04:52]   committed
+[2026-09-13 04:04:54]   pushed to GitHub
+[2026-09-13 04:04:54] STEP 3: deploy both sites + live verify
+[2026-09-13 04:14:35] ries all 122 expected cards
+  ok    main: live database.html complete, 256 documents in gallery
+  FAIL  main LIVE record/RESUME.md does not match what was deployed
+  ok    main: live record files match the deployed bytes
+  ok    main: newest documents fetch clean
+  ok    share: live chart carries all 122 expected cards
+  ok    share: live database.html complete, 256 documents in gallery
+  FAIL  share LIVE record/RESUME.md does not match what was deployed
+  ok    share: live record files match the deployed bytes
+  ok    share: newest documents fetch clean
+
+LIVE VERIFICATION FAILED — 2 problems
+
+[2026-09-13 04:14:35] ALARM: CLOSE PRINT FAILED at step 3 (deploy/verify): sites may be stale or divergent — see close_print.log and DEPLOY_ALARM
+[2026-09-13 04:31:22] STEP 1: publish gates + build (dry)
+[2026-09-13 04:41:02]   gates READY
+[2026-09-13 04:41:02] STEP 2: commit + push the printed state
+[2026-09-13 04:41:05]   committed
+[2026-09-13 04:41:08]   pushed to GitHub
+[2026-09-13 04:41:08] STEP 3: deploy both sites + live verify
+[2026-09-13 04:50:41] ess events 251 · multi-source 80 · readings recorded 186 · links verified 8/122 chart persons
+  ok    RESUME.md left as deployed (verify-live mode)
+  ok    deploy manifest rebuilt and copied into both trees before deploy
+
+[6] READY. Both trees complete and consistent.
+
+[8] DEPLOY BOTH SITES — reached only with zero failures above
+ABORTING BEFORE DEPLOY - 2 uncommitted change(s) under record/ deploy/ tools/ or the root scripts. The rule is deploy-what-is-committed. Commit and push first (tools/close_print.py does this in one command), or pass --i-know-the-tree-is-dirty to override consciously.
+
+[2026-09-13 04:50:41] ALARM: CLOSE PRINT FAILED at step 3 (deploy/verify): sites may be stale or divergent — see close_print.log and DEPLOY_ALARM
+[2026-09-13 04:52:19] STEP 1: publish gates + build (dry)
+[2026-09-13 05:02:09]   gates READY
+[2026-09-13 05:02:09] STEP 2: commit + push the printed state
+[2026-09-13 05:02:12]   committed
+[2026-09-13 05:02:14]   pushed to GitHub
+[2026-09-13 05:02:14] STEP 3: deploy both sites + live verify
+[2026-09-13 05:12:01] ess events 251 · multi-source 80 · readings recorded 186 · links verified 8/122 chart persons
+  ok    RESUME.md left as deployed (verify-live mode)
+  ok    deploy manifest rebuilt and copied into both trees before deploy
+
+[6] READY. Both trees complete and consistent.
+
+[8] DEPLOY BOTH SITES — reached only with zero failures above
+ABORTING BEFORE DEPLOY - 7 uncommitted change(s) under record/ deploy/ tools/ or the root scripts. The rule is deploy-what-is-committed. Commit and push first (tools/close_print.py does this in one command), or pass --i-know-the-tree-is-dirty to override consciously.
+
+[2026-09-13 05:12:01] ALARM: CLOSE PRINT FAILED at step 3 (deploy/verify): sites may be stale or divergent — see close_print.log and DEPLOY_ALARM
+[2026-09-13 05:12:59] STEP 1: publish gates + build (dry)
+[2026-09-13 05:22:38]   gates READY
+[2026-09-13 05:22:38] STEP 2: commit + push the printed state
+[2026-09-13 05:22:41]   committed
+[2026-09-13 05:22:44]   pushed to GitHub
+[2026-09-13 05:22:44] STEP 3: deploy both sites + live verify
+[2026-09-13 05:32:59]   both sites live-verified
+[2026-09-13 05:32:59] STEP 3b: commit derived outputs + push
+[2026-09-13 05:33:03]   derived outputs committed and pushed
+[2026-09-13 05:33:03] STEP 4: alignment check (local == GitHub == live)
+[2026-09-13 05:33:06] CLOSE PRINT OK — all printers aligned
