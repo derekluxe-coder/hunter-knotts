@@ -126,7 +126,11 @@ if _changed:
     print("  ^ these MUST be reported to Derek in this round, with what and why.")
 else:
     print("  none")
-json.dump(_now, open(_hf, "w"), indent=1)
+# 13 Sep, print-lane 7: the hash file is written only AFTER a successful
+# round (READY or DEPLOYED-AND-VERIFIED) — see _persist_tool_hashes() at the
+# end. Writing it here meant a REFUSED run consumed the change signal: a tool
+# that changed during a failed round was never re-reported, and mid-run writes
+# tripped the clean-tree deploy guard on files the run itself had just made.
 
 print("\n[1] BUILD DATABASE")
 run([PY, "build.py"])
@@ -1078,6 +1082,16 @@ def verify_live():
                 fail(f"{site} LIVE document unreachable: {s_['image']} — {e}")
         ok(f"{site}: newest documents fetch clean")
 
+def _persist_tool_hashes():
+    """Success-only tape gun (print-lane 7): the ledger records the hash state
+    of a round that PASSED, so the next run re-reports anything that changed
+    during a failed one."""
+    try:
+        json.dump(_now, open(_hf, "w"), indent=1)
+    except OSError:
+        pass
+
+
 if "--verify-live" in sys.argv and "--deploy" not in sys.argv:
     # 13 Sep, print-lane fix: this early exit used to fire EVEN WHEN --deploy
     # was passed — so 'publish.py --deploy --verify-live' verified the OLD
@@ -1090,10 +1104,12 @@ if "--verify-live" in sys.argv and "--deploy" not in sys.argv:
     if FAILURES:
         print(f"LIVE VERIFICATION FAILED — {len(FAILURES)} problems"); sys.exit(1)
     print("LIVE VERIFIED — every person, document and record file is published on both sites.")
+    _persist_tool_hashes()
     sys.exit(0)
 
 if "--deploy" not in sys.argv:
     print("    (dry run — pass --deploy to publish; deploy now verifies live automatically)")
+    _persist_tool_hashes()
     sys.exit(0)
 
 # ------------------------------------------------------------- 8. DEPLOY
@@ -1145,3 +1161,4 @@ if FAILURES:
           f"The trees above are correct; re-run the deploy or investigate.")
     sys.exit(1)
 print("DEPLOYED AND LIVE VERIFIED — both sites carry every person, document and record file.")
+_persist_tool_hashes()
