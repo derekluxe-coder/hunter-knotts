@@ -11,11 +11,15 @@
       "What day-and-month date does the entry carry, and what page or folio reference appears with it?"
     ],
     "controls": [
-      {"card": "ctrl_20260911_185418_00", "expect": "parocho"},
-      {"card": "ctrl_20260911_185418_01", "expect": "Levante"},
-      {"card": "ctrl_20260911_185418_02", "expect": "Margaretha"},
-      {"card": "ctrl_20260911_185418_03", "expect": "baptizante"}
+      {"card": "ctrl_20260913_175857_01", "expect": "Ibidem"},
+      {"card": "ctrl_20260913_175857_00", "expect": "parocho"}
     ],
+    "controls_void": {
+      "voided": ["ctrl_20260911_185418_00", "ctrl_20260911_185418_01",
+                 "ctrl_20260911_185418_02", "ctrl_20260911_185418_03"],
+      "reason": "cut 11 Sep 18:54 by the PRE-FIX cutter: the frame's PAGE XML has 126 TextLine and ZERO Word elements, so word boxes came from the old zip(want,segs) pairing, which labels the LEFT word's ink with a RIGHT token's expect. Eye pass 13 Sep: _01 'Levante' and _02 'Margaretha' frame 'Hartlingen' and the page edge; _03 'baptizante' frames 'R. P.'; _00 'parocho' framed its word but as a 3-line band (single-word control rule). The 13 Sep re-cut independently relabels box [2692,1978] as Hartlingen, confirming the mislabel. Never graded in ctrl_grades_12sep_v2/v3 - this set fell through that pass.",
+      "eye_by": "certify session 2026-09-13"
+    },
     "feeds": "E0060 / C035 (two-Kaspars)"
   },
   "2": {
