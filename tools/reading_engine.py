@@ -551,8 +551,8 @@ def _selftest():
     # padding math (the void-by-construction killer of 6-7 Sep)
     r = pad_region([100, 100, 50, 20])
     ok("pad: min padding 14 applied", r == [86, 86, 78, 48])
-    r2 = pad_region([0, 0, 10, 100])   # pad = max(14, round(10*.35)=4) = 14; x clamps at 0
-    ok("pad: clamped at zero", r2 == [0, 0, 38, 128])
+    r2 = pad_region([0, 0, 10, 100])   # pad = max(14, 4) = 14; left edge clamps at 0 (adds 0), right adds 14
+    ok("pad: clamped at zero", r2 == [0, 0, 24, 114])
     ok("pad: None region stays None", pad_region(None) is None)
 
     # FINAL-line parser
