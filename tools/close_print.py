@@ -112,6 +112,27 @@ def main():
             return 1
         log("  both sites live-verified")
 
+    # 3b. commit the pipeline's derived outputs (manifest, hashes, VALIDATION,
+    # RESUME, scorecard) so the tree is clean for the alignment check and
+    # GitHub holds exactly what the sites serve.
+    step("3b", "commit derived outputs + push")
+    for p in ["record", "deploy"]:
+        sh(["git", "add", "--", p])
+    rc, out = sh(["git", "diff", "--cached", "--name-only", "HEAD"])
+    if out.strip():
+        rc, out = sh(["git", "commit", "-m",
+                      "close print: derived outputs of the deployed round"])
+        if rc != 0:
+            alarm(f"CLOSE PRINT FAILED at step 3b (commit): {out[-300:]}")
+            return 1
+        rc, out = sh(["git", "push", "origin", "main"])
+        if rc != 0:
+            alarm(f"CLOSE PRINT FAILED at step 3b (push): {out[-300:]}")
+            return 1
+        log("  derived outputs committed and pushed")
+    else:
+        log("  no derived output changes")
+
     # 4. alignment
     step(4, "alignment check (local == GitHub == live)")
     rc, out = sh([PY, os.path.join(ROOT, "tools", "alignment_check.py")])
