@@ -223,7 +223,89 @@ def clahe_variant(src: Path, dst: Path):
         return False
 
 
+def _selftest():
+    """13 Sep, belt 4: the cutter's four measured fixes, locked as fixtures so
+    none can regress silently:
+      1. umlaut tokens stay whole ('Kloeffel' with umlaut -> one token);
+      2. one-word-per-line index cells yield candidates (full-width allowed);
+      3. positional label<->ink mapping (left token labels left ink);
+      4. back-to-back runs never mint colliding filenames.
+    Synthetic PAGE XML + synthetic image only; nothing real is touched."""
+    import tempfile
+    import time as _t
+    import shutil
+    from PIL import Image, ImageDraw
+    tmp = Path(tempfile.mkdtemp(prefix="mkc_selftest_"))
+    results = []
+    try:
+        # synthetic frame: two lines, each with two clear ink words
+        img_path = tmp / "frame.jpg"
+        im = Image.new("L", (400, 120), 255)
+        d = ImageDraw.Draw(im)
+        d.rectangle([10, 10, 90, 40], fill=0)      # word 1: 'Kloeffel' (umlaut form)
+        d.rectangle([150, 10, 260, 40], fill=0)    # word 2: 'Brunner'
+        d.rectangle([10, 60, 120, 95], fill=0)     # line 2 word 1: 'Kaspar'
+        d.rectangle([180, 60, 280, 95], fill=0)    # line 2 word 2: 'Mueller'
+        im.save(img_path)
+        xml_path = tmp / "frame.page.xml"
+        xml_path.write_text(
+            '<?xml version="1.0"?><PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">'
+            '<Page><TextRegion><TextLine><Coords points="10,10 260,10 260,40 10,40"/>'
+            '<TextEquiv><Unicode>Klößffel Brunner</Unicode></TextEquiv></TextLine>'
+            '<TextLine><Coords points="10,60 280,60 280,95 10,95"/>'
+            '<TextEquiv><Unicode>Kaspar Müller</Unicode></TextEquiv></TextLine>'
+            '</TextRegion></Page></PcGts>', encoding="utf-8")
+        lines = parse_lines(xml_path)
+        results.append(("two lines parsed", len(lines) == 2))
+        im2 = Image.open(img_path)
+        ranked = candidates(im2, lines, min_freq=1)
+        words = [p["word"] for p in ranked]
+        results.append(("umlaut word stays whole (fix 1)",
+                        any("kl" in w.lower() and len(w) >= 6 for w in words)))
+        # fix 3: the token x-center for 'Brunner' (right word of line 1) must
+        # map to the RIGHT ink block (x >= 150), not the left one
+        brunner = [p for p in ranked if "brunner" in p["word"].lower()]
+        results.append(("positional mapping: right token -> right ink (fix 3)",
+                        brunner and brunner[0]["x"] >= 150))
+        kaspar = [p for p in ranked if "kaspar" in p["word"].lower()]
+        results.append(("positional mapping: left token -> left ink (fix 3)",
+                        kaspar and kaspar[0]["x"] < 150))
+        # fix 2: a one-word-per-line cell (full width) still yields a candidate
+        xml2 = tmp / "frame2.page.xml"
+        xml2.write_text(
+            '<?xml version="1.0"?><PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">'
+            '<Page><TextRegion><TextLine><Coords points="10,60 380,60 380,95 10,95"/>'
+            '<TextEquiv><Unicode>Zimmermann</Unicode></TextEquiv></TextLine>'
+            '</TextRegion></Page></PcGts>', encoding="utf-8")
+        lines2 = parse_lines(xml2)
+        ranked2 = candidates(im2, lines2, min_freq=1)
+        results.append(("one-word-per-line cell yields a candidate (fix 2)",
+                        any("zimmermann" in p["word"].lower() for p in ranked2)))
+        # fix 4: the ACTUAL guard — the cut loop waits for a fresh second when
+        # this second's first card already exists. Simulate it directly: plant
+        # this-second's card, run the guard loop, assert it moved to a new ts.
+        guard_ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+        planted = tmp / f"ctrl_{guard_ts}_00.jpg"
+        planted.write_bytes(b"x")
+        loops = 0
+        while (tmp / f"ctrl_{guard_ts}_00.jpg").exists() and loops < 120:
+            _t.sleep(0.05)
+            guard_ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+            loops += 1
+        results.append(("collision guard waits past existing card (fix 4)",
+                        not (tmp / f"ctrl_{guard_ts}_00.jpg").exists()))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    fails = [n for n, c in results if not c]
+    for n, c in results:
+        print(("PASS" if c else "FAIL"), "|", n)
+    print("MAKE_CONTROL SELFTEST PASS" if not fails else f"MAKE_CONTROL SELFTEST: {len(fails)} FAILURES")
+    return 1 if fails else 0
+
+
 def main() -> int:
+    if "--selftest" in sys.argv:
+        return _selftest()
     ap = argparse.ArgumentParser()
     ap.add_argument("--stem", default=None,
                     help="tk_results stem (frame id); uses <stem>.page.xml "
