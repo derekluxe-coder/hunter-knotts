@@ -1,0 +1,21 @@
+{
+ "1": {
+  "eye_confirmed": [
+   "ctrl_20260913_175857_00",
+   "ctrl_20260913_175857_01"
+  ],
+  "eye_at": "2026-09-13T18:00:49",
+  "asks": {
+   "1": {
+    "target_id": "s1q1",
+    "runs": {
+     "cowork-opus": "r0478_20260913_180111",
+     "cowork-fable": "r0479_20260913_180111"
+    },
+    "asked_at": "2026-09-13T18:01:12",
+    "verdict": "VOID",
+    "void_reason": "control failure: {'c2': False, 'c1': False}"
+   }
+  }
+ }
+}
