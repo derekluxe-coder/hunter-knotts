@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""close_print.py — the one-command closing print: session ends, everything
+prints, all three printers agree or a loud alarm names the one that doesn't.
+
+    python tools/close_print.py [--skip-deploy]
+
+Sequence (each step must pass before the next):
+  1. gates+build   publish.py (dry)        -> READY or STOP
+  2. commit+push   record/, deploy/, tools/, root scripts, CLAUDE.md,
+                   NEXT_SESSION.md — explicit paths, never -A
+  3. deploy+verify publish.py --deploy --verify-live (skipped with --skip-deploy)
+  4. alignment     tools/alignment_check.py -> local == GitHub == live sites
+
+Result line (also appended to scratch/night/close_print.log):
+    CLOSE PRINT OK — all printers aligned at <commit>
+or  CLOSE PRINT FAILED at step N — <reason>   (alarm also written to
+    scratch/night/DEPLOY_ALARM.txt, which the dashboard carries)
+"""
+
+import datetime as dt
+import os
+import subprocess
+import sys
+import time
+
+os.environ["PYTHONUTF8"] = "1"
+ROOT = r"C:\Users\derek\hunter-knotts"
+PY = sys.executable
+LOG = os.path.join(ROOT, "scratch", "night", "close_print.log")
+ALARM = os.path.join(ROOT, "scratch", "night", "DEPLOY_ALARM.txt")
+
+
+def sh(cmd, cwd=ROOT, timeout=1800):
+    p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
+                       encoding="utf-8", errors="replace", timeout=timeout)
+    return p.returncode, (p.stdout or "") + (p.stderr or "")
+
+
+def log(msg):
+    line = f"[{dt.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
+    print(line)
+    try:
+        os.makedirs(os.path.dirname(LOG), exist_ok=True)
+        open(LOG, "a", encoding="utf-8").write(line + "\n")
+    except OSError:
+        pass
+
+
+def alarm(msg):
+    log("ALARM: " + msg)
+    try:
+        os.makedirs(os.path.dirname(ALARM), exist_ok=True)
+        open(ALARM, "a", encoding="utf-8").write(
+            f"{dt.datetime.now().isoformat(timespec='seconds')} {msg}\n")
+    except OSError:
+        pass
+
+
+def step(n, name):
+    log(f"STEP {n}: {name}")
+
+
+def main():
+    skip_deploy = "--skip-deploy" in sys.argv
+
+    # 1. gates + build (dry run must be READY)
+    step(1, "publish gates + build (dry)")
+    rc, out = sh([PY, os.path.join(ROOT, "publish.py")])
+    if rc != 0 or "[6] READY" not in out:
+        log(out[-600:])
+        alarm(f"CLOSE PRINT FAILED at step 1 (gates/build): see close_print.log")
+        return 1
+    log("  gates READY")
+
+    # 2. commit + push (explicit paths only — never -A)
+    step(2, "commit + push the printed state")
+    paths = ["record", "deploy", "tools", "CLAUDE.md", "NEXT_SESSION.md",
+             "build.py", "publish.py", "generate.py", "netlify.py",
+             "verify.py", "verify_all.py", "integrity.py", "crop.py",
+             "rules_gate.py", "arith.py", "sweep.py", "tworead.py",
+             "no_guess_audit.py", "rules"]
+    for p in paths:
+        sh(["git", "add", "--", p])
+    rc, out = sh(["git", "diff", "--cached", "--name-only", "HEAD"])
+    if out.strip():
+        rc, out = sh(["git", "commit", "-m",
+                      "close print: record and website trees at one commit"])
+        if rc != 0:
+            alarm(f"CLOSE PRINT FAILED at step 2 (commit): {out[-300:]}")
+            return 1
+        log("  committed")
+    else:
+        log("  nothing new to commit")
+    rc, out = sh(["git", "push", "origin", "main"])
+    if rc != 0:
+        alarm(f"CLOSE PRINT FAILED at step 2 (push): {out[-300:]}")
+        return 1
+    log("  pushed to GitHub")
+
+    # 3. deploy + live-verify
+    if skip_deploy:
+        step(3, "SKIPPED (--skip-deploy)")
+        log("  sites NOT deployed this run")
+    else:
+        step(3, "deploy both sites + live verify")
+        rc, out = sh([PY, os.path.join(ROOT, "publish.py"), "--deploy",
+                      "--verify-live"])
+        if rc != 0 or "DEPLOYED AND LIVE VERIFIED" not in out:
+            log(out[-600:])
+            alarm("CLOSE PRINT FAILED at step 3 (deploy/verify): sites may be "
+                  "stale or divergent — see close_print.log and DEPLOY_ALARM")
+            return 1
+        log("  both sites live-verified")
+
+    # 4. alignment
+    step(4, "alignment check (local == GitHub == live)")
+    rc, out = sh([PY, os.path.join(ROOT, "tools", "alignment_check.py")])
+    print(out)
+    if rc != 0:
+        alarm("CLOSE PRINT FAILED at step 4 (alignment): printers disagree")
+        return 1
+
+    log("CLOSE PRINT OK — all printers aligned")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

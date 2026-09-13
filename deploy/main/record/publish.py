@@ -20,6 +20,7 @@ every document must be present in every output, and after deploying, in the LIVE
 page fetched back over the network. Anything missing anywhere is a hard failure.
 """
 import json, os, re, subprocess, sys, shutil, hashlib, urllib.request, tempfile
+import datetime as dt
 
 # PORTABILITY, 1 Sep 2026 (Derek approved): the pipeline hard-coded "python3"
 # and /tmp, both of which crash on Windows — the machine the project now runs
@@ -54,6 +55,22 @@ def run(cmd, cwd=BUILD):
     if r.returncode != 0:
         fail(f"{' '.join(cmd)} exited {r.returncode}: {(r.stderr or r.stdout)[-400:]}")
     return r
+
+
+def run_quiet(cmd, cwd=BUILD):
+    """Deploy-step helper: streams output, returns True/False (a half-deploy
+    needs the boolean, not just a FAILURES entry)."""
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    out = (r.stdout or "") + (r.stderr or "")
+    for line in out.splitlines():
+        print("   " + line)
+    if r.returncode != 0:
+        fail(f"{' '.join(cmd)} exited {r.returncode}")
+    return r.returncode == 0
+
+
+def _len_staged(lines):
+    return len(lines)
 
 
 def extract_P(html):
@@ -113,6 +130,13 @@ json.dump(_now, open(_hf, "w"), indent=1)
 
 print("\n[1] BUILD DATABASE")
 run([PY, "build.py"])
+# 13 Sep, print-lane 2 — FAIL-FAST: a failed build used to be recorded and the
+# pipeline continued on STALE out/ files, mutating both deploy trees before
+# aborting at the end. Nothing is touched now until the build has passed.
+if FAILURES:
+    print(f"\nABORTING BEFORE SYNC - {len(FAILURES)} failure(s) in the build stage. "
+          "No deploy tree was touched.")
+    sys.exit(1)
 persons = json.load(open(f"{BUILD}/out/persons_joined.json"))
 events = json.load(open(f"{BUILD}/record/events.json"))
 sources = json.load(open(f"{BUILD}/record/sources.json"))
@@ -1074,8 +1098,40 @@ if "--deploy" not in sys.argv:
 # enforced by construction: verification runs immediately after the upload,
 # in the same invocation, and a failed verification fails the deploy command.
 print("\n[8] DEPLOY BOTH SITES — reached only with zero failures above")
-run([PY, "netlify.py", f"{DEPLOY}/main", "main"])
-run([PY, "netlify.py", f"{DEPLOY}/share", "share"])
+# 13 Sep, print-lane 3 — CLEAN-TREE RULE ENFORCED: the constitution says
+# "NEVER deploy from an uncommitted tree"; until now that was prose with no
+# check. A deploy ships only what is committed, so GitHub and Netlify can
+# never diverge by construction.
+if "--i-know-the-tree-is-dirty" not in sys.argv:
+    _dirty = subprocess.run(
+        ["git", "-C", BUILD, "status", "--porcelain", "--",
+         "record", "deploy", "tools", "*.py"],
+        capture_output=True, text=True, encoding="utf-8", errors="replace").stdout or ""
+    _dirty = [l for l in _dirty.splitlines() if l.strip()]
+    if _dirty:
+        print(f"ABORTING BEFORE DEPLOY - {_len_staged(_dirty)} uncommitted change(s) under "
+              "record/ deploy/ tools/ or the root scripts. The rule is deploy-what-is-"
+              "committed. Commit and push first (tools/close_print.py does this in one "
+              "command), or pass --i-know-the-tree-is-dirty to override consciously.")
+        sys.exit(1)
+_dep_main = run_quiet([PY, "netlify.py", f"{DEPLOY}/main", "main"])
+_dep_share = run_quiet([PY, "netlify.py", f"{DEPLOY}/share", "share"])
+# 13 Sep, print-lane 8 — HALF-DEPLOY PROTECTION: a one-sided Netlify failure
+# used to leave the sites permanently divergent with one console line as the
+# only trace. A standing alarm is written; the dashboard carries it.
+if _dep_main != _dep_share:
+    _alarm = os.path.join(BUILD, "scratch", "night", "DEPLOY_ALARM.txt")
+    _which = "main" if _dep_main else "share"
+    _msg = (f"{dt.datetime.now().isoformat(timespec='seconds')} HALF-DEPLOY: "
+            f"{_which} deployed, the other FAILED. The sites are DIVERGENT. "
+            f"Re-run the failed side (python netlify.py deploy/{_which} {_which}) "
+            f"or redeploy both. This line stays until both sides verify.")
+    try:
+        os.makedirs(os.path.dirname(_alarm), exist_ok=True)
+        open(_alarm, "a", encoding="utf-8").write(_msg + "\n")
+        fail(f"HALF-DEPLOY: {_msg}")
+    except OSError:
+        fail(f"HALF-DEPLOY (alarm unwritable): {_msg}")
 verify_live()
 print()
 if FAILURES:

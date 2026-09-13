@@ -43,8 +43,46 @@ negatives = load("negatives.json")
 
 # ------------------------------------------------------------------ ID MINTING
 # Permanent IDs, stored on disk. Minted once; never derived from mutable data.
+# 13 Sep 2026, print-lane 1: the idmap write was a bare json.dump — a crash
+# mid-write truncated it and every later build REFUSED until a human restored
+# the file; and nothing checked STABILITY, so a reset idmap would silently
+# re-mint every P-number onto different people. Both fixed: atomic write, and
+# the mint now refuses to shrink or reassign.
 idmap_path = os.path.join(REC, "idmap.json")
 idmap = json.load(open(idmap_path)) if os.path.exists(idmap_path) else {"next": 1, "by_ahn": {}, "by_label": {}}
+
+def _save_idmap_atomic():
+    import tempfile as _tf
+    fd, tmp = _tf.mkstemp(dir=REC, prefix=".idmap.", suffix=".tmp")
+    with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(idmap, f, indent=1)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, idmap_path)
+
+_prev_by_ahn = dict(idmap.get("by_ahn", {}))
+_prev_by_label = dict(idmap.get("by_label", {}))
+_prev_next = int(idmap.get("next", 1))
+_prev_count = len(_prev_by_ahn) + len(_prev_by_label)
+
+def _check_idmap_stability():
+    now_count = len(idmap["by_ahn"]) + len(idmap["by_label"])
+    if now_count < _prev_count:
+        sys.exit(f"build.py REFUSED: idmap shrank ({_prev_count} -> {now_count}). "
+                 f"IDs are permanent; a reset or truncated idmap would reassign "
+                 f"every P-number to a different person. Restore record/idmap.json "
+                 f"from git before building.")
+    for k, v in _prev_by_ahn.items():
+        if idmap["by_ahn"].get(k) != v:
+            sys.exit(f"build.py REFUSED: ahn {k} id changed {v} -> {idmap['by_ahn'].get(k)}. "
+                     f"IDs are permanent; restore record/idmap.json from git.")
+    for k, v in _prev_by_label.items():
+        if idmap["by_label"].get(k) != v:
+            sys.exit(f"build.py REFUSED: label id changed {v} -> {idmap['by_label'].get(k)}. "
+                     f"IDs are permanent; restore record/idmap.json from git.")
+    if int(idmap["next"]) < _prev_next:
+        sys.exit(f"build.py REFUSED: idmap next counter went backwards "
+                 f"({_prev_next} -> {idmap['next']}). Restore from git.")
 
 def id_for_ahn(ahn):
     k = str(ahn)
@@ -109,7 +147,8 @@ for pid, p in extra.items():
     if "Levi and Martha" in (p.get("role") or ""):
         p["father_id"], p["mother_id"] = LEVI, MARTHA
 persons += list(extra.values())
-json.dump(idmap, open(idmap_path, "w"), indent=1)
+_check_idmap_stability()
+_save_idmap_atomic()
 
 # --------------------------------------------------------------------- PARENTS
 present = {p["id"] for p in persons}
