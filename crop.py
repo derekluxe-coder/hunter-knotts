@@ -28,10 +28,12 @@ It does not stop a misreading. It removes Claude from the position of being the
 only one who can find it: the claim now carries the coordinates of its own
 evidence, and checking takes one command instead of a conversation.
 """
+import contextlib
 import hashlib
 import json
 import os
 import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 READS = os.path.join(ROOT, "record", "readings.json")
@@ -61,6 +63,11 @@ def record(image, box, scale, text, reading_id, note=None, hand=None, engine_tar
               readings registered after the policy cutoff; the gate cannot tell type from script
     engine_targets  list of reading_engine target ids whose blind controlled runs read this crop -
               REQUIRED when hand is handwritten or mixed (policy: cowork-opus + cowork-fable passing)
+
+    13 Sep 2026, belt 3: this was the only record-writing tool without an atomic
+    write or a lock — a crash or concurrent session here truncated readings.json,
+    which feed build_ledger, review_pack, check R and publish. The write is now
+    tmp+os.replace under an O_EXCL lock (the reading_engine _locked pattern).
     """
     src = None
     for base in BASES:
@@ -71,23 +78,44 @@ def record(image, box, scale, text, reading_id, note=None, hand=None, engine_tar
     if not src:
         raise SystemExit(f"crop.py: cannot find {image}")
     raw = open(src, "rb").read()
-    rows = _load()
-    rows = [r for r in rows if r.get("reading_id") != reading_id]
-    rows.append({
-        "reading_id": reading_id,
-        "image": image,
-        "image_sha256": hashlib.sha256(raw).hexdigest()[:16],
-        "box_fractional": list(box),
-        "scale": scale,
-        "text_read": text,
-        "note": note,
-    })
-    if hand is not None:
-        rows[-1]["hand"] = hand
-    if engine_targets:
-        rows[-1]["engine_targets"] = list(engine_targets)
-    json.dump(rows, open(READS, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-    return rows[-1]
+    import time as _time
+    lock = READS + ".lock"
+    deadline = _time.time() + 60
+    while True:
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode()); os.close(fd)
+            break
+        except FileExistsError:
+            if _time.time() > deadline:
+                raise SystemExit("crop.py: readings.json lock busy >60s - another recorder is active")
+            _time.sleep(0.25)
+    try:
+        rows = _load()
+        rows = [r for r in rows if r.get("reading_id") != reading_id]
+        rows.append({
+            "reading_id": reading_id,
+            "image": image,
+            "image_sha256": hashlib.sha256(raw).hexdigest()[:16],
+            "box_fractional": list(box),
+            "scale": scale,
+            "text_read": text,
+            "note": note,
+        })
+        if hand is not None:
+            rows[-1]["hand"] = hand
+        if engine_targets:
+            rows[-1]["engine_targets"] = list(engine_targets)
+        fd, tmp = tempfile.mkstemp(dir=os.path.dirname(READS), prefix=".readings.", suffix=".tmp")
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(rows, f, indent=1, ensure_ascii=False)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, READS)
+        return rows[-1]
+    finally:
+        with contextlib.suppress(FileNotFoundError):
+            os.unlink(lock)
 
 
 def regenerate(reading_id, out=None):
