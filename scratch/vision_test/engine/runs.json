@@ -15851,5 +15851,93 @@
   },
   "answer": "Del. Del. (both cells the same word)",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0478_20260913_180111",
+  "target_id": "s1q1",
+  "reader": "cowork-opus",
+  "ts": "20260913_180111",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1452,
+    895,
+    1678,
+    560
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_00.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Jacobo",
+   "c2": "Hillerin"
+  },
+  "answer": "three consecutive baptisms — (1) \"Ibidem 24 Jan: nat[us] est [name illegible]\" ch. of Kaspari Jacob: Bu[tt]heller et Eva [Maria] nata Ho[ck]erin, levante Kasparo Gerhard communitatis famulo, baptizante ut supra; (2) \"Ibidem 6 Feb. nata est Anna Dorothea\" Kaspari [G]rünner et Agnes nata Heinleinin conjugum filia legitima, levante Anna En[■■]essin soluta, Bapt. Jacobo ut supra; (3) \"Kleinsteinach 28 Februarii nata est Maria Kunegunda\" honesti viri Bernardi Jacob et Barbara nata Hillerin conjugum filia legitima, levante Maria Kunegunda [surname clipped]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0479_20260913_180111",
+  "target_id": "s1q1",
+  "reader": "cowork-fable",
+  "ts": "20260913_180111",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1452,
+    895,
+    1678,
+    560
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_00.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ibidem",
+   "c2": "parocho"
+  },
+  "answer": "three baptisms — (1) Ibidem 24 Jan: natus est [child clipped], Jacobi Bathellier(?) et Evæ natæ Hocheninn(?) conjugum, levante Kasparo Gerhard communitatis fabro, baptizante utsupra; (2) Ibidem 6 Feb: nata est Anna Dorothea, Kaspari M/Brünner(?, initial unresolved) et Annæ natæ Heinleinin conjugum filia legitima, levante Anna Endressin(?) soluta, baptizante utsupra; (3) Kleinsteinach 28 Februarij nata est Maria Kunegunda, honesti viri Bernardi Jacob et Barbaræ natæ Hillerin conjugum filia legitima, levante Maria Kunegunda [remainder cut off]",
+  "confidence": "medium"
  }
 ]

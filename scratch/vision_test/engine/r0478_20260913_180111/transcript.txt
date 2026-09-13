@@ -1,0 +1,76 @@
+I read the three images with the Read tool only. No other file, directory, or command was touched. My findings follow.
+
+---
+
+## CONTROL 1 — c1.jpg
+
+Heavily blurred, thick ink, with the lower halves of the line above and the upper halves of the line below intruding into the crop (so mid-word descenders cannot be separated from the intruding line).
+
+Stroke-by-stroke on the single central word:
+
+1. Large flourished initial, ~1.5 letter-widths, with a tall right-leaning loop and a long tail sweeping left along the baseline — a capital **J/I** form (a kurrent lowercase **f** cannot be ruled out on this blur).
+2. Round bowl, closed at top left — **a** (an **o** is possible).
+3. + 4. Two fused rounded elements, ink-blobbed together across ~110 px — best read **c + o**. A picket-fence of minims (**m + u**) would be expected to run wider than this.
+5. Short hooked stroke — part of the preceding fusion, or a connective.
+6. Tall ascender with a clear closed loop — **b**, **h**, or **l**. (This is the single most confident letter in the word.)
+7. Final round **o**, followed by a clear **period**.
+
+No i-dots anywhere in the word.
+
+**c1 = Jacobo.** — medium confidence. The only serious alternative on these strokes is **famulo.** (same skeleton: tall initial, a, two-element middle, tall loop, final o, period); I rejected it because the middle is too narrow for the five minims of "mu". **Josepho.** was considered and rejected because letter 2 is a bowl with a flat top-left entry, i.e. **a**, not **o**. I did not force the reading to a name found elsewhere.
+
+## CONTROL 2 — c2.jpg
+
+Badly foxed — the background carries many dark specks the size of an i-dot, so dot evidence is unreliable here.
+
+1. Large capital with a small basal loop at far left, a long horizontal approach stroke, and a tall right-leaning loop — **H** (the same capital form recurs three times in t1).
+2. Short minim with a dot above — **i**.
+3. Tall narrow loop (possibly two loops written tight) — **ll** (a single **d** is possible).
+4. Round — **e**.
+5. Small hooked stroke — **r**.
+6. Minim, dot above (this dot could be a foxing speck) — **i**.
+7. Final **n** with a trailing rightward flourish.
+
+**c2 = Hillerin** — medium confidence. This is the German feminine surname suffix -in ("née Hiller"). Independently supported: the identical word occurs in t1, entry 3 line 3, in clearer ink.
+
+---
+
+## TARGET — t1.jpg
+
+Brown ink, one hand, Latin written in a humanist cursive with German-kurrent letterforms for the vernacular surnames. **Three** consecutive baptism entries are visible, not one. **No year appears anywhere in the crop** — 1777 is from your brief, not from these pixels.
+
+Modern finding-aid marks are present and are NOT original: a ruled horizontal line under one surname in each entry (Buttheller / Grünner / Jacob), and a "1" or "I" in the right margin at top.
+
+### Entry 1 (top — first line is cut by the crop edge)
+
+- **L1:** `Ibidem 24 Jan: nat[us?] est ——————` — only the lower halves of the letters survive on this line. "Ibidem 24 Jan:" is secure; the verb ending and the child's given name are **illegible** (clipped, not faded).
+- **L2:** `Kaspari Jacob: Bu[tt]heller et Eva` — surname underlined. Letters: B·u·[t/tt]·h·e·l·l·e·r; the doubled letter after "Bu" will not resolve (alternatives: Butkeller, Buchheller).
+- **L3:** `[conjuḡ / Mariæ — short word under an abbreviation macron, unresolved] nata Ho[ck?]erin levante` — the underlined maiden name begins with the same capital **H** as "Heinleinin" and "Hillerin" below; interior reads H·o·[ck or ff]·e·r·i·n, terminal flourish uncertain. **Word order of tokens 1–2 is uncertain** because the macron word will not resolve.
+- **L4:** `Kaspar[o] Gerhard communitatis famulo` ("communitatis" written with a macron for the mm) — the godfather: Kaspar Gerhard, servant of the community. Last word could be famulo or fabro.
+- **L5:** `baptizante ut supra.`
+
+### Entry 2 (complete and the most legible)
+
+- **L1:** `Ibidem 6 Feb. nata est Anna Dorothea`
+- **L2:** `Kaspari [G?]rünner et Agne[s/tis] nata` — surname underlined; initial capital is **unresolved between G, B and Z**; two dots over the third letter read as an umlaut (ü).
+- **L3:** `Heinleinin. conjug[um] filia legitima` — initial capital H matches c2's capital.
+- **L4:** `levante Anna En[■■]essin soluta` — a heavy ink blot/strike sits over two or three letters mid-word; those letters are **illegible**. "soluta" = unmarried.
+- **L5:** `Bapt[izante] Jacob[o] ut supra.`
+
+### Entry 3 (runs off the bottom of the crop)
+
+- **L1:** `Kleinsteinach 28 Februarii nat[a] est Maria`
+- **L2:** `Kunegunda honesti viri Bernardi Jacob` — "Jacob" underlined (surname).
+- **L3:** `et Barbara nata Hillerin conjug[um] filia` — **this is the same word as control c2.**
+- **L4:** `legitima levante Maria Kunegunda`
+- **L5:** clipped by the crop edge — only ascender tips and one `conjug`-like token survive; **illegible**.
+
+### Relationships as recorded
+
+- E1: child (name lost) of Kaspar Jacob Buttheller and Eva [Maria] née Ho[ck]erin; sponsor Kaspar Gerhard, community servant.
+- E2: Anna Dorothea, legitimate daughter of Kaspar Grünner and Agnes née Heinlein; sponsor Anna En[?]ess[in], unmarried; baptized by Jacob[us], as above.
+- E3: Maria Kunegunda, legitimate daughter of the honest man Bernard Jacob and Barbara née Hiller, of Kleinsteinach; sponsor Maria Kunegunda [surname clipped].
+
+Unresolved and not guessed: E1 child's name, E1 L3 macron word and maiden-name interior, E1/E2 surname interiors (Bu-tt-heller, the G/B/Z initial), E2 L4 blotted surname, E3 L5 entirely.
+
+FINAL CONTROLS: c1=Jacobo c2=Hillerin | TARGET: three consecutive baptisms — (1) "Ibidem 24 Jan: nat[us] est [name illegible]" ch. of Kaspari Jacob: Bu[tt]heller et Eva [Maria] nata Ho[ck]erin, levante Kasparo Gerhard communitatis famulo, baptizante ut supra; (2) "Ibidem 6 Feb. nata est Anna Dorothea" Kaspari [G]rünner et Agnes nata Heinleinin conjugum filia legitima, levante Anna En[■■]essin soluta, Bapt. Jacobo ut supra; (3) "Kleinsteinach 28 Februarii nata est Maria Kunegunda" honesti viri Bernardi Jacob et Barbara nata Hillerin conjugum filia legitima, levante Maria Kunegunda [surname clipped] | CONFIDENCE: medium
