@@ -452,7 +452,8 @@ def main() -> int:
         region = [x0, y0, cx1 - cx0, cy1 - cy0]  # band origin; crop is deskewed
         purpose = (f"CONTROL CANDIDATE {a.stem} word={p['word']} "
                    f"(freq {p['freq']}x in frame, prescaled {a.scale}x, "
-                   f"deskewed {p.get('ang', 0):.1f}deg, +50% headroom) "
+                   f"deskewed {p.get('ang', 0):.1f}deg, headroom +50% of word "
+                   f"clamped to half the gap to the nearest line above/below) "
                    f"line='{p['line'][:50]}' "
                    f"EXPECT={p['word']} -- CONFIRM BY EYE BEFORE USE")
         with MANIFEST.open("a", encoding="utf-8") as f:
