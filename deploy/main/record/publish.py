@@ -1125,13 +1125,21 @@ print("\n[8] DEPLOY BOTH SITES — reached only with zero failures above")
 # check. A deploy ships only what is committed, so GitHub and Netlify can
 # never diverge by construction.
 if "--i-know-the-tree-is-dirty" not in sys.argv:
+    # Derived outputs the pipeline itself regenerates every run (deterministic
+    # functions of the committed inputs — they are what is being shipped, and
+    # close_print commits them right after a successful deploy). INPUT dirt
+    # (record data, tools, scripts) still aborts: deploy-what-is-committed.
+    _DERIVED = {"deploy_manifest.json", ".tool_hashes.json", "VALIDATION.txt",
+                ".last_scorecard.json", "RESUME.md", "completion.json",
+                "persons_joined.json", "hunter-knotts.ged"}
     _dirty = subprocess.run(
         ["git", "-C", BUILD, "status", "--porcelain", "--",
          "record", "deploy", "tools", "*.py"],
         capture_output=True, text=True, encoding="utf-8", errors="replace").stdout or ""
-    _dirty = [l for l in _dirty.splitlines() if l.strip()]
+    _dirty = [l for l in _dirty.splitlines()
+              if l.strip() and os.path.basename(l[3:].strip().strip('"')) not in _DERIVED]
     if _dirty:
-        print(f"ABORTING BEFORE DEPLOY - {_len_staged(_dirty)} uncommitted change(s) under "
+        print(f"ABORTING BEFORE DEPLOY - {_len_staged(_dirty)} uncommitted INPUT change(s) under "
               "record/ deploy/ tools/ or the root scripts. The rule is deploy-what-is-"
               "committed. Commit and push first (tools/close_print.py does this in one "
               "command), or pass --i-know-the-tree-is-dirty to override consciously.")
