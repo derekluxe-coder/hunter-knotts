@@ -92,18 +92,17 @@ open, Chrome open and logged into FamilySearch / Ancestry / newspapers.com; the
 research browser logged into Ancestry. He does not want to be asked; he wants
 the scorecard to move.
 
-## 1. First action of every session
+## 1. First action of every session (three commands, thirty seconds)
 
-1. `python tools\status_dashboard.py` — routing, uncommitted count, ledger
-   rollup, night-task state, live sessions, BREAK_GLASS, all on one screen. If
-   the routing line says Z.AI, stop: no record work this session (run
-   tools\preflight_routing.py for the detail).
-2. `python tools\session_start.py` — last commits, growth queue, routes,
-   conflicts, engine ledger, runner/token/remote state.
-3. Read record/RESUME.md for the rules and the computed scorecard. Never
-   retype either computed block.
-4. `python tools\night_owner.py` — QUIET before anything touches record/.
-5. Run the gate (`python publish.py`) and confirm READY before close-out work.
+1. `python tools\preflight_routing.py --quiet` — exit 0 = anthropic-direct.
+   Any other result: NO record work this session. Full stop.
+2. `python tools\night_owner.py` — QUIET before anything touches record/.
+3. `python tools\daily_check.py` — the seven readings. Any FAIL line is this
+   session's FIRST work item, before any research.
+
+Then, for German certification: `python tools\certify.py status` and follow
+the conveyor (eye -> ask -> readers -> collect -> register). For the US lane:
+the section 4 queues. The full rule map is scratch\prep_de\TRACEABILITY.md.
 
 ## 2. The working setup — permanent rules (each learned the hard way; condensed 11 Sep)
 
@@ -175,7 +174,7 @@ the scorecard to move.
   pipeline from it (index.lock). It cannot delete on the mount; temp goes in
   out\_tmp (gitignored).
 
-## 3. The gates (the reliability stack, built 9-12 Sep 2026)
+## 3. The gates (the reliability stack, built 9-13 Sep 2026)
 
 | gate | when | what it enforces |
 |---|---|---|
@@ -184,23 +183,22 @@ the scorecard to move.
 | pin_reinject.py | SessionStart (matcher compact) + UserPromptSubmit | CONSTRAINT PINNING (the Governance-Decay fix): re-injects .claude/PIN.md after every compaction and hourly; CLAUDE.md itself survives compaction verbatim; sweeps stale BREAK_GLASS |
 | launch-guard.py | PreToolUse (global) | refuses work launched outside the project folder |
 | pre-tool-guard.py (v5) | PreToolUse | denies destructive cmds, outside writes, `git add -A`/`.`, record/ writes under Z.ai routing |
-| checkpoint.py | PostToolUse (Bash AND Write/Edit) | auto-banks the exact changed file AND durable-prefix Bash artifacts (crops, transcripts, frames, journals) — the kill-safe durability layer |
+| checkpoint.py | PostToolUse (Bash AND Write/Edit) | auto-banks the exact changed file AND durable-prefix Bash artifacts (crops, transcripts, frames, journals) + debounced push — the kill-safe durability layer |
 | subagent_log.py | SubagentStop | one lineage line per finished subagent (scratch/subagent_log.jsonl) |
 | stop-gate.py | Stop | pre-commit must pass on changed code files |
-| progress_gate_v2.py (v2.1) | Stop | FAILS CLOSED: record/ changes require a queue-ledger movement, a session report, or a FRESH BREAK_GLASS (<12h); proof required even after a forced continuation; engine cap raised to 24 via CLAUDE_CODE_STOP_HOOK_BLOCK_CAP |
-| corrections-gate.py | Stop | Derek's mid-session corrections must be absorbed into this file before the session ends |
+| progress_gate_v2.py (v2.1) | Stop | FAILS CLOSED: record/ changes require a queue-ledger movement, a session report, or a FRESH single-use BREAK_GLASS (<12h); proof required even after a forced continuation; engine cap raised to 24 via CLAUDE_CODE_STOP_HOOK_BLOCK_CAP |
+| corrections-gate.py | Stop | Derek's real mid-session corrections (system noise filtered) absorbed into this file before the session ends |
 | .git/hooks/commit-msg | commit | no years (never, allowlist cannot exempt), no person-name runs (unless allowlisted phrase), ASCII only |
+| certify.py | the conveyor | eye-confirm gate, two-family asks, machine answer comparison, registration chain, closing print; refuses every thin path |
+| close_print.py | session end | gates -> commit -> deploy BOTH sites -> live verify -> derived-commit -> alignment |
+| alignment_check.py | daily + dashboard | local == GitHub == live sites, or a named alarm |
+| daily_check.py | morning + night | the seven readings; FAIL writes BLOCKERS.txt the night task obeys |
 | queue_ledger.py | manual | hash-chained movements (verify subcommand); --since refuses ids predating the session |
-| publish.py | manual | READY/REFUSED; integrity, rules, no-guess, attribution, exhaustion, completeness |
+| publish.py | manual | READY/REFUSED; integrity, rules, no-guess, attribution, exhaustion, completeness; fail-fast before sync; clean-tree inputs at deploy; success-only tool hashes |
 
-BREAK_GLASS has a 12-HOUR TTL: stale ones are swept at SessionStart and
-ignored by the gate — write a fresh one with a reason when you need a
-documented stop. Close-out receipt: python tools\post_session_audit.py.
-
-BREAK_GLASS: `type nul > .claude\BREAK_GLASS` (put a reason inside). It allows
-a legitimate stop through the progress gate and its use is logged to
-.claude/session-state/breakglass_log.jsonl and shown on the dashboard. Delete
-it when the reason is resolved.
+BREAK_GLASS: single-use, 12-hour TTL, logged. `type nul >
+.claude\BREAK_GLASS` with a reason inside; the stop that uses it consumes it.
+Close-out receipt: python tools\post_session_audit.py.
 
 The night shift: Windows task **HK-Night** (Task Scheduler, 01:03 daily,
 WakeToRun) runs tools\night_run.bat headless: routing preflight -> night_owner
