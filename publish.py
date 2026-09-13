@@ -1078,7 +1078,13 @@ def verify_live():
                 fail(f"{site} LIVE document unreachable: {s_['image']} — {e}")
         ok(f"{site}: newest documents fetch clean")
 
-if "--verify-live" in sys.argv:
+if "--verify-live" in sys.argv and "--deploy" not in sys.argv:
+    # 13 Sep, print-lane fix: this early exit used to fire EVEN WHEN --deploy
+    # was passed — so 'publish.py --deploy --verify-live' verified the OLD
+    # live sites and exited BEFORE the deploy section was ever reached. The
+    # closing print failed on stale sites three times tonight before the
+    # culprit was found. Deploy takes precedence: --deploy alone (or with
+    # --verify-live) falls through to [8], deploys, then verifies at the end.
     verify_live()
     print()
     if FAILURES:
