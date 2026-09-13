@@ -418,10 +418,26 @@ def main() -> int:
             continue
         vy = max(10, int(word_h * 0.5))          # +50% of the WORD's height
         vx = max(8, int(p["w"] * 0.2))
+        # NEIGHBOUR CLAMP: +50% of the word's height reaches INTO the line
+        # above/below whenever a line's ink nearly fills its own line box —
+        # the crop then frames three partial lines and the single-word control
+        # rule VOIDs it. (Measured 13 Sep on 216_folio97_1777: 'parocho', line
+        # h=85 in a page with ~90px line pitch, came out a 3-line band and
+        # blocked certification step 1.) Never pad past halfway to a
+        # neighbouring TextLine that shares this word's columns.
+        wt, wb = by0 + min(rows), by0 + max(rows)   # word extent, native coords
+        up, dn = vy, vy
+        for ln2 in lines:
+            if ln2["x"] + ln2["w"] <= p["x"] or ln2["x"] >= p["x"] + p["w"]:
+                continue                            # no column overlap
+            if ln2["y"] + ln2["h"] <= wt:           # a line above the word
+                up = min(up, max(4, (wt - (ln2["y"] + ln2["h"])) // 2))
+            elif ln2["y"] >= wb:                    # a line below the word
+                dn = min(dn, max(4, (ln2["y"] - wb) // 2))
         cx0 = max(0, sx - vx)
-        cy0 = max(0, min(rows) - vy)
+        cy0 = max(0, min(rows) - up)
         cx1 = min(bw, sx + sw + vx)
-        cy1 = min(bh, max(rows) + vy)
+        cy1 = min(bh, max(rows) + dn)
         if cx1 - cx0 < 30 or cy1 - cy0 < 20:
             continue  # too thin to be a readable control even padded
         crop = band.crop((cx0, cy0, cx1, cy1))
