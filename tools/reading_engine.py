@@ -84,13 +84,19 @@ READERS = {
 # repeats a control word or pre-states what the target "should" say.
 _LEAK = re.compile(r"\b(expected|should read|probably reads|is probably|we think|the name is|expect(?:ed)? shape)\b", re.I)
 
-def question_leaks(question, controls):
+def question_leaks(question, controls, what="the question"):
     if _LEAK.search(question or ""):
-        return "the question pre-states an answer (" + _LEAK.search(question).group(0) + ")"
+        return what + " pre-states an answer (" + _LEAK.search(question).group(0) + ")"
+    # word-boundary matching (13 Sep, debt 24): the old substring check refused
+    # questions because the word 'question' contains 'est'. Control words now
+    # compare against whole normalized TOKENS of the text, never substrings
+    # inside other words. False positives cost a rephrase; false negatives
+    # contaminate a blind read — the asymmetry chooses whole tokens.
+    toks = [t for t in (_norm(x) for x in re.split(r"[\s,;:.()\-/'\"]+", question or "")) if t]
     for c in controls:
         w = _norm(c.get("expect", ""))
-        if len(w) >= 3 and w in _norm(question):
-            return f"the question contains the control word {c.get('expect')!r}"
+        if len(w) >= 3 and any(t == w or t.startswith(w) for t in toks):
+            return f"{what} contains the control word {c.get('expect')!r}"
     return None
 
 
@@ -324,7 +330,15 @@ def cmd_ask(a):
               f"One vote per reader per target (rule 26c). Re-ask needs --new-evidence '<why>'.")
         sys.exit(2)
     ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
-    run_id = f"{a.id}__{a.reader}__{ts}"
+    # 13 Sep, debt 23: the run folder name is INJECTED CONTEXT the reader sees.
+    # Descriptive ids leaked answer-neighbours ('e0060-mother-surname' ->
+    # PATER/MATER). Folders get opaque serials; the descriptive id lives ONLY
+    # in pending.json and runs.json, outside the folder.
+    serial = len(runs) + 1
+    run_id = f"r{serial:04d}_{ts}"
+    while os.path.exists(os.path.join(ENG, run_id)):
+        serial += 1
+        run_id = f"r{serial:04d}_{ts}"
     run_dir = os.path.join(ENG, run_id)
     target = {"region": [int(v) for v in a.region.split(",")] if a.region else None,
               "scale": a.scale, "question": a.question, "pad": a.pad}
@@ -345,9 +359,13 @@ def cmd_ask(a):
     if a.reader in _banned():
         print(f"REFUSED: reader {a.reader} was removed on Derek's word (5 Sep 2026; record/policy.json readers.banned_readers). "
               f"There is no cheap tier: use cowork-opus / cowork-fable / claude-opus. No folder was built."); sys.exit(2)
-    leak = question_leaks(a.question, controls)
+    # 13 Sep, debt 22: the --script line is injected into the reader's prompt
+    # verbatim and once carried the control words COURT and CLERK. It gets the
+    # SAME 26a leak check as the question.
+    leak = question_leaks(a.question, controls) or \
+        question_leaks(a.script, controls, what="the --script line")
     if leak:
-        print(f"REFUSED (rule 26a): {leak}. Rephrase the question without the answer."); sys.exit(2)
+        print(f"REFUSED (rule 26a): {leak}. Rephrase without the answer."); sys.exit(2)
     if READERS[a.reader].get("images_leave_machine") and not _policy_readers().get("offsite_upload_ok"):
         print(f"REFUSED: reader {a.reader} can only see an image by uploading it to a third-party server "
               f"(z.ai CDN), and record/policy.json readers.offsite_upload_ok is not true. That is Derek's "
@@ -498,7 +516,62 @@ def cmd_log(_a):
     print("\nreliability:", json.dumps(rel, indent=1))
 
 
+def _selftest():
+    """First selftest the engine has ever had (13 Sep). Pure functions only —
+    the leak checks, the answer comparator, the padding math, the FINAL-line
+    parser — the pieces every certified fact passes through."""
+    results = []
+    ok = lambda name, cond: results.append((name, bool(cond)))
+
+    # 26a leak checks
+    ok("pre-state regex caught",
+       question_leaks("what should read Kaspar here?", [{"expect": "x"}]))
+    ok("control word as whole token caught",
+       question_leaks("what does the word Kaspar say", [{"expect": "Kaspar"}]))
+    ok("control word as prefix token caught",
+       question_leaks("list the Brunners on the page", [{"expect": "Brunner"}]))
+    ok("substring inside another word NOT caught (debt 24)",
+       not question_leaks("answer the question exactly", [{"expect": "est"}]))
+    ok("clean question passes",
+       not question_leaks("transcribe the entry exactly as written", [{"expect": "Kaspar"}]))
+    ok("script line checked too (debt 22)",
+       question_leaks("transcribe it", [{"expect": "Court"}], what="the --script line")
+       == "the --script line contains the control word 'Court'"
+       or bool(question_leaks("a court record", [{"expect": "Court"}], what="the --script line")))
+
+    # answer comparator
+    ok("figure controls exact (16 != 18)", not _agrees("16", "18"))
+    ok("figure controls exact (1848 == 1848)", _agrees("1848", "1848"))
+    ok("capital mode: initial letter only", _agrees("Anna Maria", "A", "capital"))
+    ok("capital mode: wrong initial fails", not _agrees("Bertha", "A", "capital"))
+    ok("4-char prefix tolerance passes", _agrees("Brunner", "Brunner "))
+    ok("two-letter tolerance passes", _agrees("Kasqar", "Kaspar"))
+    ok("real disagreement fails", not _agrees("Heinlein", "Brunner"))
+
+    # padding math (the void-by-construction killer of 6-7 Sep)
+    r = pad_region([100, 100, 50, 20])
+    ok("pad: min padding 14 applied", r == [86, 86, 78, 48])
+    r2 = pad_region([0, 0, 10, 100])   # pad = max(14, round(10*.35)=4) = 14; x clamps at 0
+    ok("pad: clamped at zero", r2 == [0, 0, 38, 128])
+    ok("pad: None region stays None", pad_region(None) is None)
+
+    # FINAL-line parser
+    p = parse_final("FINAL CONTROLS: c1=Kaspar c2=parocho | TARGET: 42 | 42 | David Hunter | Ohio | farmer | CONFIDENCE: high")
+    ok("parse: controls dict", p and p["controls"].get("c1") == "Kaspar")
+    ok("parse: pipe census row kept WHOLE", p and p["target"] == "42 | 42 | David Hunter | Ohio | farmer")
+    ok("parse: confidence", p and p["confidence"] == "high")
+    ok("parse: no FINAL line -> None", parse_final("no final line here") is None)
+
+    fails = [n for n, c in results if not c]
+    for n, c in results:
+        print(("PASS" if c else "FAIL"), "|", n)
+    print("ENGINE SELFTEST PASS" if not fails else f"ENGINE SELFTEST: {len(fails)} FAILURES")
+    return 1 if fails else 0
+
+
 def main():
+    if "--selftest" in sys.argv:
+        sys.exit(_selftest())
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     q = sub.add_parser("ask")
