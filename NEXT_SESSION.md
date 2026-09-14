@@ -780,6 +780,40 @@ fol.10 hunt) until the backlog is worked.
         can NEVER move the American queue - if the standing dig is to
         progress it needs an ATTENDED window, and that is a scheduling fact,
         not a failure of effort.
+    (8) STEP 2 WAS CHECKED BEFORE IT COULD SPEND A VOTE, and it was wrong in
+        the same way step 1 was, plus a new way. BAND: the old region
+        [1620,610,900,340] clipped the entry on BOTH axes - horizontally the
+        lines run to x2840 but the band ended at x2544, cutting ~300px off
+        the RIGHT of every line; vertically it began at y610 and clipped the
+        groom's line (y572-691). Re-aimed from PAGE XML to [1460,560,1400,425]
+        pad 0, rendered and eyed: eight lines whole, place column and day
+        number included. CONTROLS: the pool collapsed from EIGHT cards to ONE.
+        - FOUR are CIRCULAR - cut from INSIDE the target band (Joannes,
+          Georgius, Hamprecht[220934_00], Krezer). A control cut from the
+          target destroys its own independence AND hands over the answer:
+          Krezer and Joannes/Georgius ARE the witnesses question 3 asks for.
+          NEW STANDING RULE, and step 1's manifest already implied it ("clear
+          of the step-1 target region"): A CONTROL MUST BE CUT FROM OUTSIDE
+          THE TARGET BAND. Check it whenever a band is re-aimed - a card that
+          was outside the old band can fall inside the new one.
+        - THE WHOLE 185419_* BATCH IS DEFECTIVE, same class as the voided
+          185418_* set: each is a THREE-LINE BAND whose expect word is not in
+          the card at all ('nata' shows "Cum pauc-/incolat in/Levissima";
+          'conjugum' shows "-a Virgine/Kerbfeld/filia :"). The old note's
+          claim that nata and Joannes were "machine-verified single words"
+          does NOT survive the eye. 22.11a holds absolutely.
+        - 220934_05 'henried' is a FRAGMENT of a place-name, not a word.
+        STEP 2 IS BLOCKED on control supply: it needs a second card cut from
+        clean ink OUTSIDE x1460-2860 y560-985, then an eye pass.
+    (9) A GATE HOLE, FOUND BY TRIGGERING IT, NOW FIXED. certify.py ask tested
+        len(eye_confirmed) >= 2 - it counted eye-confirmed NAMES, not controls
+        that actually ATTACH to the run. eye_confirmed is historical and cards
+        get voided out of the pool underneath it, so after step 2's pool was
+        cut to one card the tool cheerfully staged a blind read carrying ONE
+        control (r0484, superseded, never dispatched) and status printed the
+        tell-tale absurdity "eye 2/1". Half the calibration, silently. ask now
+        counts the controls it will really send and refuses with the stale
+        names and the valid pool listed. Selftest green.
 
 ## 6. Debts and ledgers
 
