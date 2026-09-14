@@ -9,3 +9,13 @@ NIGHT OWNER: QUIET — no runner job, marker, queued job or engine run in the la
 [ 1:03:03.99] permission probe exited rc=125 
 [ 1:03:04.05] PERMISSION PROBE FAILED - headless session cannot run tools. Shift skipped. 
 ﻿LAUNCH FAILED: This command cannot be run due to the error: %1 is not a valid Win32 application.
+[main 30c46cd] night run WIP checkpoint (record, harness, night artifacts)
+ 4 files changed, 13 insertions(+)
+ create mode 100644 scratch/night/BLOCKERS.txt
+ create mode 100644 scratch/night/night_Mon 09-14-2026.log
+ create mode 100644 scratch/night/probe_Mon 09-14-2026.log
+ create mode 100644 scratch/night/probe_Mon 09-14-2026.log.err
+To https://github.com/derekluxe-coder/hunter-knotts.git
+   ba204e0..30c46cd  main -> main
+This command requires administrator privileges and must be executed from an elevated command prompt.
+[ 1:03:14.12] night_run end 
