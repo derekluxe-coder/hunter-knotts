@@ -899,11 +899,20 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         fiche-09 continuation (6 frames fetched, nearest 0.287); flat
         image-number across a volume (12 frames fetched, nearest 0.322) - a
         true match is ~0.00. 18 free, human-paced Matricula fetches, logged.
-        OWED FROM DEREK, and it is seconds of his time: WHICH MATRICULA
-        REGISTER folio 97 came from. He uploaded the file by hand; the
-        register id + image 216 in the viewer pins the neighbour, and then
-        +/-1 is a free fetch. Do not brute-force this again - it was already
-        tried and it is expensive and uncertain.
+        CORRECTED BY DEREK THE SAME SESSION, and the error was mine twice
+        over: I wrote that HE uploaded the file by hand and that '216' might
+        be an archive number. Both wrong. THE SESSIONS uploaded it (the
+        Transkribus account is his, so the 'uploader' field carries his
+        address - an agent action wearing his name, and I read the field as a
+        human act). AND '216' IS JUST A LOCAL FILENAME minted by the original
+        fetching session - not an archive number at all, which is why it
+        matches no frame map: there was never anything to match. The whole
+        hypothesis chain in (d) was chasing a number that never meant
+        anything. LESSON, and it generalises: a local filename is not
+        provenance. Before inferring an archival position from a stem, check
+        that the stem came from the archive and not from a previous session's
+        naming convention - and never read an account field as evidence of
+        who acted.
     (e) I CORRECTED MY OWN PHASE-1 VERDICT RATHER THAN DEFEND IT, and the
         method is the point. "The page has no second control" had been reached
         with scans that used the very polygon-clipping defect the same session
