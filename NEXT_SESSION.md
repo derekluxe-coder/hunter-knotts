@@ -834,6 +834,15 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
   "Stop hook feedback:", and isMeta was not honoured. Fixed in
   .claude/hooks/corrections-gate.py; proven by replaying this session's
   transcript through the hook (exit 2 before, exit 0 after, count 5 -> 1).
+  SECOND GATE DEFECT CAUGHT (progress_gate_v2, v2.1 branch): after the
+  corrections-gate block, the engine set stop_hook_active on the next stop and
+  the progress gate evaluated its v2.1 "forced to continue once" branch BEFORE
+  its scope check, demanding record-progress proof from a session that never
+  wrote record/ (its own docstring says such a session is out of scope). That
+  ordering is how earlier infra sessions ended up writing BREAK_GLASS.
+  Fixed: scope is decided first; stop_hook_active/BREAK_GLASS/report logic is
+  unchanged for sessions that did change record/. Proven by replaying the
+  stop payload (rc=2 before, rc=0 after).
   STRUCTURE-RULE NOTE: this file is 852 lines against its own ~400 line rule;
   the audit's remediation plan addresses that (sweeps move to
   NEXT_SESSION_ARCHIVE/, never deleted).
