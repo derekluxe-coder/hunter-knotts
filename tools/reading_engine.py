@@ -564,6 +564,13 @@ def _selftest():
     r2 = pad_region([0, 0, 10, 100])   # pad = max(14, 4) = 14; left edge clamps at 0 (adds 0), right adds 14
     ok("pad: clamped at zero", r2 == [0, 0, 24, 114])
     ok("pad: None region stays None", pad_region(None) is None)
+    # 13 Sep 2026: an explicit --pad must mean EXACTLY that many px. Passed as the
+    # minimum it was silently ignored whenever it was smaller than 35% of the short
+    # side - which is the only case anyone ever passes it for.
+    ok("pad: explicit pad smaller than 35% is honoured",
+       pad_region([1840, 1015, 980, 245], frac=0, mn=20) == [1820, 995, 1020, 285])
+    ok("pad: explicit pad is not widened by the fraction",
+       pad_region([1840, 1015, 980, 245], frac=0, mn=20)[3] < pad_region([1840, 1015, 980, 245])[3])
 
     # FINAL-line parser
     p = parse_final("FINAL CONTROLS: c1=Kaspar c2=parocho | TARGET: 42 | 42 | David Hunter | Ohio | farmer | CONFIDENCE: high")
