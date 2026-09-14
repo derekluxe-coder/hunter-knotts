@@ -1,0 +1,35 @@
+{
+ "run_id": "r0482_20260913_213546",
+ "target_id": "s1q1",
+ "reader": "cowork-opus",
+ "ts": "20260913_213546",
+ "new_evidence": null,
+ "target_spec": {
+  "image": "scratch/matricula/216_folio97_1777.jpg",
+  "base": null,
+  "region": [
+   1772,
+   937,
+   1116,
+   331
+  ],
+  "scale": 4,
+  "padded": true
+ },
+ "control_specs": [
+  {
+   "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+   "base": null,
+   "region": null,
+   "scale": 1,
+   "padded": false
+  },
+  {
+   "image": "scratch/mcp_crops/ctrl_20260913_194702_03.jpg",
+   "base": null,
+   "region": null,
+   "scale": 1,
+   "padded": false
+  }
+ ]
+}

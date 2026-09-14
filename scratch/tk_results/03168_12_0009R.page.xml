@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_04:43</Creator>
+        <Created>2026-09-14T04:43:47.488+02:00</Created>
+        <LastChange>2026-09-14T04:43:58.068+02:00</LastChange>
+        <TranskribusMetadata docId="18848856" pageId="127342876" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=MYUOQLDGQUCXDHKEOYMWHQSJ" imageId="108567477"/>
+    </Metadata>
+    <Page imageFilename="03168_12_0009R.jpg" imageWidth="1752" imageHeight="2982">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="118,294 118,782 730,782 730,294"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="545,357 570,346 597,353 609,344 632,350 651,344 665,358 679,350 718,368 729,363 729,252 637,267 618,259 605,269 589,265 545,279"/>
+                <Baseline points="550,336 575,336 601,336 627,336 652,335 678,335 704,337 730,340"/>
+                <TextEquiv>
+                    <Unicode>N° 162.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="110,529 224,507 251,531 334,504 370,519 411,495 447,513 464,507 471,426 415,412 333,446 297,426 225,454 190,433 118,430"/>
+                <Baseline points="118,494 143,492 168,490 193,488 218,487 243,485 268,484 294,484 319,482 344,479 369,475 394,473 419,471 444,467 470,464"/>
+                <TextEquiv>
+                    <Unicode>Herz Wagenhäuser</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="124,613 184,596 247,616 343,577 486,583 489,533 418,497 358,525 340,514 221,531 129,518"/>
+                <Baseline points="132,566 157,566 183,568 208,568 234,567 259,566 285,565 311,562 336,560 362,559 387,556 413,554 438,553 464,552 490,552"/>
+                <TextEquiv>
+                    <Unicode>Dorothea Niclaus</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="150,743 217,737 271,705 307,733 429,681 447,695 507,692 513,621 469,632 440,624 375,655 345,635 295,637 259,607 245,616 162,601"/>
+                <Baseline points="158,704 183,702 208,698 233,696 258,695 283,692 308,689 334,688 359,686 384,684 409,681 434,679 459,677 484,675 510,672"/>
+                <TextEquiv>
+                    <Unicode>Georg Wagenhäuser</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="168,782 211,776 234,793 264,769 285,786 302,774 365,787 431,764 468,777 514,755 547,771 593,758 599,694 475,707 429,681 307,733 284,706 227,739 172,728"/>
+                <Baseline points="174,764 200,766 227,765 253,763 280,760 306,757 333,756 359,754 386,752 412,749 439,747 465,745 492,743 518,740 545,735 571,732 598,730"/>
+                <TextEquiv>
+                    <Unicode>Eva Barbara Happurter</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="802,338 802,506 1338,506 1338,338"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="796,475 883,484 955,458 1064,468 1113,496 1188,488 1337,441 1339,383 1039,368 982,386 911,360 799,385"/>
+                <Baseline points="802,456 828,454 855,454 882,452 909,451 936,450 962,449 989,448 1016,447 1043,445 1070,442 1096,440 1123,438 1150,438 1177,438 1204,439 1230,440 1257,439 1284,438 1311,438 1338,440"/>
+                <TextEquiv>
+                    <Unicode>von Barbara Hapfarter</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1346,132 1346,288 1496,288 1496,132"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1341,248 1358,253 1371,245 1380,252 1408,240 1437,250 1454,241 1495,252 1493,169 1468,178 1454,165 1445,172 1433,165 1421,176 1396,163 1369,177 1339,176"/>
+                <Baseline points="1346,234 1371,232 1396,232 1421,233 1446,235 1471,236 1496,238"/>
+                <TextEquiv>
+                    <Unicode>652</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_04:48</Creator>
+        <Created>2026-09-14T04:48:36.860+02:00</Created>
+        <LastChange>2026-09-14T04:48:52.322+02:00</LastChange>
+        <TranskribusMetadata docId="18849055" pageId="127343033" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=SRORHNFOHNTFXGTAXFKEXREZ" imageId="108567634"/>
+    </Metadata>
+    <Page imageFilename="03168_11_0017R.jpg" imageWidth="1768" imageHeight="2982">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="284,491 284,907 920,907 920,491"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="680,550 754,558 781,542 825,569 885,575 920,564 917,473 894,482 865,477 792,447 746,459 709,454 695,468 678,467"/>
+                <Baseline points="684,518 710,521 736,523 762,523 788,522 815,523 841,524 867,524 893,526 920,528"/>
+                <TextEquiv>
+                    <Unicode>Nro 150.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="278,727 308,728 364,688 446,694 469,674 512,692 630,693 632,603 474,615 424,590 394,604 281,597"/>
+                <Baseline points="284,682 310,680 337,680 364,680 391,680 417,680 444,679 471,677 498,676 524,675 551,674 578,674 605,674 632,674"/>
+                <TextEquiv>
+                    <Unicode>Johann Stühler</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="309,736 381,744 411,767 425,760 455,769 522,747 573,774 574,687 501,695 470,673 433,696 369,689 309,701"/>
+                <Baseline points="314,730 340,732 366,732 392,732 418,732 445,731 471,730 497,732 523,732 549,730 576,730"/>
+                <TextEquiv>
+                    <Unicode>Anna Hiller</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="325,836 441,838 470,855 511,843 531,861 586,836 633,854 667,836 720,837 721,775 633,765 537,806 498,786 441,799 360,787 326,806"/>
+                <Baseline points="330,832 356,834 382,835 408,835 434,835 460,836 486,836 512,834 539,834 565,832 591,832 617,832 643,832 669,832 695,830 722,826"/>
+                <TextEquiv>
+                    <Unicode>Joh. Adam Stühler</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="311,904 366,936 384,921 413,935 523,923 637,940 701,902 722,914 722,850 707,846 604,859 576,840 480,869 425,848 356,854 311,831"/>
+                <Baseline points="316,886 341,888 367,891 392,893 418,894 443,894 469,894 494,894 520,894 545,893 571,892 596,892 622,892 647,890 673,890 698,889 724,890"/>
+                <TextEquiv>
+                    <Unicode>Theresia Schleicher</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="918,629 918,742 1352,742 1352,629"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="913,672 1152,685 1350,667 1351,603 1308,615 1197,594 1099,632 1057,614 1017,624 978,599 914,623"/>
+                <Baseline points="918,662 943,665 969,666 994,668 1020,668 1045,668 1071,668 1096,667 1122,667 1147,668 1173,666 1198,664 1224,664 1249,664 1275,663 1300,661 1326,658 1352,658"/>
+                <TextEquiv>
+                    <Unicode>Johann Schleicher</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="920,763 1137,763 1231,730 1272,744 1318,732 1311,668 1094,687 1070,672 1010,687 921,677"/>
+                <Baseline points="926,724 952,725 978,727 1004,728 1031,728 1057,728 1083,728 1109,726 1136,726 1162,725 1188,724 1214,724 1241,724 1267,724 1293,722 1320,720"/>
+                <TextEquiv>
+                    <Unicode>Magdalena Weth</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1326,146 1326,316 1474,316 1474,146"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1319,276 1356,287 1371,301 1398,292 1416,295 1434,284 1467,298 1479,201 1455,199 1440,210 1411,199 1366,209 1330,187"/>
+                <Baseline points="1326,266 1355,264 1385,262 1414,260 1444,254 1474,246"/>
+                <TextEquiv>
+                    <Unicode>611</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,6 @@
+DISCARDED 2026-09-14 (infra session) - bookkeeping twin of SUPERSEDED.txt
+(same folder, 13 Sep 21:5x): this run was staged against the OLD oversized
+step-1 band, was never dispatched and must never be answered. The DISCARDED
+marker exists so daily_check stops counting this folder as a stale pending
+run; the evidence note lives in SUPERSEDED.txt. See certify_steps.json step
+1 pad_note for the measured defect this run proves.

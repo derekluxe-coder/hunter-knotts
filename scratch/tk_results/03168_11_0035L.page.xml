@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_04:34</Creator>
+        <Created>2026-09-14T04:34:25.552+02:00</Created>
+        <LastChange>2026-09-14T04:34:37.162+02:00</LastChange>
+        <TranskribusMetadata docId="18848975" pageId="127342857" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=KQOYUFQUBBEEGIWVZVAJWZPS" imageId="108567458"/>
+    </Metadata>
+    <Page imageFilename="03168_11_0035L.jpg" imageWidth="1732" imageHeight="2952">
+        <TextRegion id="tr_1">
+            <Coords points="1436,1118 1516,1118 1516,1180 1436,1180"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1431,1170 1437,1170 1444,1177 1470,1176 1480,1187 1495,1186 1502,1179 1515,1176 1516,1136 1504,1138 1491,1129 1483,1130 1459,1108 1432,1108"/>
+                <Baseline points="1436,1170 1466,1168 1496,1168 1516,1170"/>
+                <TextEquiv>
+                    <Unicode>.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

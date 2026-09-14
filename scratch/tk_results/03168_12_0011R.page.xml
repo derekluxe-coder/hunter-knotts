@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_04:44</Creator>
+        <Created>2026-09-14T04:43:57.659+02:00</Created>
+        <LastChange>2026-09-14T04:44:10.614+02:00</LastChange>
+        <TranskribusMetadata docId="18848918" pageId="127342956" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=KEASALKJNLELOWCSNVPLYIHC" imageId="108567557"/>
+    </Metadata>
+    <Page imageFilename="03168_12_0011R.jpg" imageWidth="1722" imageHeight="2931">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="131,587 131,781 561,781 561,587"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="116,838 234,811 275,826 341,794 373,827 549,801 552,656 488,673 425,614 264,665 137,620"/>
+                <Baseline points="131,731 156,728 181,726 206,724 232,721 257,719 282,715 308,711 333,707 358,705 383,705 409,703 434,703 459,701 485,698 510,696 535,692 561,687"/>
+                <TextEquiv>
+                    <Unicode>Johann Fleisinger</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="795,583 795,755 1333,755 1333,583"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="789,720 839,707 972,756 1111,728 1285,773 1328,757 1333,621 1222,612 1136,634 1081,618 1002,649 792,635"/>
+                <Baseline points="795,705 821,703 848,701 875,700 902,699 929,697 956,695 983,695 1010,694 1037,691 1064,689 1090,687 1117,687 1144,687 1171,688 1198,689 1225,689 1252,689 1279,689 1306,687 1333,683"/>
+                <TextEquiv>
+                    <Unicode>A. Domizille Klöffel</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="545,425 545,579 735,579 735,425"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="539,603 574,584 636,615 671,603 711,636 733,638 734,455 671,432 654,446 618,450 577,428 540,450"/>
+                <Baseline points="545,529 572,527 599,527 626,526 653,526 680,527 707,527 735,525"/>
+                <TextEquiv>
+                    <Unicode>Nº 163.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="1355,159 1355,315 1473,315 1473,159"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1352,290 1393,283 1425,283 1438,290 1454,275 1472,274 1466,172 1454,175 1439,166 1427,170 1412,165 1403,175 1390,174 1381,182 1371,177 1345,179"/>
+                <Baseline points="1355,259 1384,261 1414,261 1443,265 1473,265"/>
+                <TextEquiv>
+                    <Unicode>655</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_04:44</Creator>
+        <Created>2026-09-14T04:43:42.645+02:00</Created>
+        <LastChange>2026-09-14T04:44:01.508+02:00</LastChange>
+        <TranskribusMetadata docId="18848956" pageId="127342859" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=MFTIHMZXXVKCXRUTDLHZKZVY" imageId="108567460"/>
+    </Metadata>
+    <Page imageFilename="03168_12_0007R.jpg" imageWidth="1717" imageHeight="2952">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="244,643 244,767 634,767 634,643"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="239,686 368,701 399,688 444,701 484,687 588,694 591,613 530,602 492,570 412,593 387,574 330,566 282,585 243,561"/>
+                <Baseline points="244,682 270,683 297,682 323,684 350,682 377,680 403,680 430,679 456,678 483,677 510,676 536,676 563,674 590,674"/>
+                <TextEquiv>
+                    <Unicode>Johannes Teiger</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="262,771 346,780 385,756 513,782 571,758 618,765 632,761 634,710 561,710 525,690 483,710 410,691 361,708 265,688"/>
+                <Baseline points="268,752 294,749 320,748 346,747 372,746 398,746 424,744 451,742 477,740 503,740 529,739 555,738 581,738 607,736 634,734"/>
+                <TextEquiv>
+                    <Unicode>Elisabetha Kammer</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="660,270 660,428 846,428 846,270"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="655,392 683,405 719,400 727,409 767,393 797,407 825,400 843,410 847,306 815,301 784,283 753,288 687,331 672,318 657,325"/>
+                <Baseline points="660,378 686,377 713,374 739,372 766,371 792,370 819,371 846,376"/>
+                <TextEquiv>
+                    <Unicode>Nro. 161</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1262,130 1262,284 1382,284 1382,130"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1259,280 1272,277 1304,285 1316,280 1333,288 1350,273 1364,278 1383,275 1379,185 1328,169 1318,173 1304,168 1294,174 1286,168 1272,176 1255,172"/>
+                <Baseline points="1262,230 1292,232 1322,232 1352,234 1382,234"/>
+                <TextEquiv>
+                    <Unicode>649</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
