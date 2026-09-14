@@ -90,3 +90,8 @@ ABORTING BEFORE DEPLOY - 7 uncommitted change(s) under record/ deploy/ tools/ or
 [2026-09-13 21:05:57] STEP 4: alignment check (local == GitHub == live)
 [2026-09-13 21:06:03] CLOSE PRINT OK — all printers aligned
 [2026-09-14 02:05:05] STEP 1: publish gates + build (dry)
+[2026-09-14 02:14:13]   gates READY
+[2026-09-14 02:14:13] STEP 2: commit + push the printed state
+[2026-09-14 02:14:15]   committed
+[2026-09-14 02:14:17]   pushed to GitHub
+[2026-09-14 02:14:17] STEP 3: deploy both sites + live verify
