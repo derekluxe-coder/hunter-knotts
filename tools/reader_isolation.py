@@ -126,7 +126,10 @@ def main() -> int:
         # NOTE: no --bare — on claude 2.1.221 --bare skips credential loading
         # entirely ("Not logged in", measured). The temp-dir cwd alone removes
         # the repo context (no .git, no CLAUDE.md, no project hooks/settings).
+        # --allowedTools Read: without it the reader cannot open the crops it
+        # was spawned to read (reading_engine's own spawn path passes the same).
         cmd = ["claude", "-p", prompt,
+               "--allowedTools", "Read",
                "--append-system-prompt",
                "You are a blind reader. You never receive target answers. "
                "Transcribe only what is visibly written; mark uncertainty "
