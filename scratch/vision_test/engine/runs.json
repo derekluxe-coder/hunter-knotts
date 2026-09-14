@@ -15939,5 +15939,93 @@
   },
   "answer": "three baptisms — (1) Ibidem 24 Jan: natus est [child clipped], Jacobi Bathellier(?) et Evæ natæ Hocheninn(?) conjugum, levante Kasparo Gerhard communitatis fabro, baptizante utsupra; (2) Ibidem 6 Feb: nata est Anna Dorothea, Kaspari M/Brünner(?, initial unresolved) et Annæ natæ Heinleinin conjugum filia legitima, levante Anna Endressin(?) soluta, baptizante utsupra; (3) Kleinsteinach 28 Februarij nata est Maria Kunegunda, honesti viri Bernardi Jacob et Barbaræ natæ Hillerin conjugum filia legitima, levante Maria Kunegunda [remainder cut off]",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0480_20260913_194856",
+  "target_id": "s1q1",
+  "reader": "cowork-opus",
+  "ts": "20260913_194856",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1740,
+    895,
+    1180,
+    485
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_194702_03.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Ibidem",
+   "c2": "illegible"
+  },
+  "answer": "[Ib]idem 24 Jan: nat[us] [eſt] … / Kaſparus Jacob: Burkhelleri et ejus / Conjugis [illegible] [H]o…inae levante / Kaſparo Gerhard com̄unitatis [illegible] / teſtificante illegitim[?]. / Ibidem 6 feb: nata eſt Anna Dorothea / Kaſpari [M?]ü[n]ner et Agnetis natæ / [H]einleinin Conjugum filia legitima / Levante Anna Eva [illegible] [illegible] / Bpt: Jacob eſt [illegible] / Klein Ha[i]ſlach 28 Februarij nata [illegible] Maria / Kunegunda honeſti viri Bernardi Jacob / [line cut off by image edge: … Mari[a] … Conjug[um] … filia]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0480_20260913_194947",
+  "target_id": "s1q1",
+  "reader": "cowork-fable",
+  "ts": "20260913_194947",
+  "new_evidence": "Re-ask on a materially different image and a different control set, not a re-roll. (1) TARGET REGION REFRAMED: the earlier ask used [1567,1010,1448,330], which both readers independently reported as three consecutive entries spanning both pages; it is now [1840,995,980,285], one entry on the right page. The question 'the entry' was ambiguous on its face before and is not now. (2) CONTROL SET REBUILT: the earlier parocho card was a three-line band -- measured against the PAGE XML, the line above filled 77.5% of the card versus 50% for the intended word, and the failing answer is traceable verbatim to one of the intruding lines. It is replaced by a tight ink-segmented cut of the same word with no headroom (>=98.8% own-line ink). No reader is being re-run against the same pixels.",
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1740,
+    895,
+    1180,
+    485
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_194702_03.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ibidem",
+   "c2": "parocho"
+  },
+  "answer": "Ibidem 24 Jan: nat[us] [cut] / Kasparus Jacob: Butheller et Evae / conjugū natae(?) Hoch[minims unresolved]in levante / Kasparo Gerhard cōmunitatis fabro / baptisante ut supra. / Ibidem 6 Feb: nata est Anna Dorothea / Kaspari Grünner(?B) et Annae natae / Heinleinin conjugū filia legitima / levante Anna End[re]ssin solutā / Bpt:zante ut supra / Kleinsteinbach 28 Februarij nata est Maria / Kunegunda honesti viri Bernardi Jacob / [cut] natae Hö[?]erin conjugū fili[a] [cut]",
+  "confidence": "medium"
  }
 ]

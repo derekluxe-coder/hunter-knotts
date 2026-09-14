@@ -1,0 +1,100 @@
+I read the prompt, then worked the three images at full resolution — deskewing t1 by −4.0° (measured by maximising the row‑ink‑profile variance), splitting it into 13 line bands, and magnifying word by word. I also ran scaled template matching of both controls against the page to test where they come from.
+
+---
+
+# CONTROL TRANSCRIPTIONS
+
+**c1.jpg = `Ibidem`**
+Letter by letter: capital **I/J** (tall narrow loop whose stroke sweeps far down‑left and closes in a loop below the line) — **b** (second tall narrow loop) — **i** (dot present) — **d** (round‑backed, ascender curling right) — **e** — **m** (flattened, trailing into a terminal stroke). A second dot sits above the d/e region; it is either the i‑dot doubled by a spot or an inkblot, not a diacritic.
+Verified independently: placed side by side at matched scale with the first word of t1 line 6, the two are the same word in the same hand (same capital sweep, same b‑loop, same flattened "em"). Scaled template matching of c1 against the deskewed page peaks at exactly that word's position. **High confidence.**
+
+**c2.jpg = ILLEGIBLE — will not resolve.**
+Letter by letter as the ink actually runs: a long entry stroke rising from the lower left → a minim letter (**n**, possibly **u** or **m**) → **u** → a further minim (**n**/**u**) → a small round or **r**-like letter → a **tall looped ascender** (a closed narrow loop descending to the baseline then shouldering right: **h**, or **l**/**b**/**k**) → **e** → a final round letter with a terminal rightward curl (**e**, possibly **o**).
+So: `n/u/m – u – n/u – ?(c/r) – h/l/b – e – e/o`. No descenders anywhere, no i‑dots, no capital.
+I tested it against the target: scaled template matching gives only 0.53 at best, and the best hit (t1 line 11) is visibly a different word with different stroke weight and stroke count — **c2 is not from this page**, and the paper texture differs, so it comes from another image. Compared directly against `levante` on lines 3 and 9 it does not match: c2's penultimate tall letter carries a **loop**, whereas this hand's **t** is a bare tall stroke with a **crossbar** (as in `est`), and c2 carries two more minims than `levante` before that letter. I am not going to force a word onto it.
+
+---
+
+# TARGET — t1.jpg, LINE BY LINE
+
+Thirteen written lines are present. **Line 1 is sheared by the top page/scan edge and line 13 by the bottom edge** — the lines rise ~4° to the right, so line 1 runs off the top of the image beyond roughly the page's midpoint, and line 13's x‑height sits below the bottom edge on the left. A thin ruled horizontal line crosses the page (visible over lines 4, 8, 10, 13); it is ruling, not a strike‑through.
+
+**Line 1** (tops of letters clipped; right half of the line is above the image edge and is LOST)
+`[Ib]idem   24  Jan:   nat[us]  [eſt] …`
+— Only `…idem` survives of the first word; its ascenders are cut. By letterform and by control c1 this is `Ibidem`. `24` clear. `Jan:` with colon. `nat…` clear, the following short word is consistent with `eſt`. Everything after that is off‑image.
+
+**Line 2**
+`Kaſparus  Jacob:  Burkhelleri  et  ejus`
+— `Kaſparus`: K – a – ſ(long s) – p (a **tall looped p**, ink‑blotted; this hand loops the p's ascender, confirmed against `Kaſparo` L4 and `Kaſpari` L7) – a – r – u – s.
+— `Jacob:` with colon (suspension, i.e. *Jacobi*).
+— `Burkhelleri`: B – u – r – **kh** (single tall ligature) – e – ll – e – r – i. Could equally be read `Burckheller-`. Final `-i` genitive.
+— `ejus`: the top of this word is clipped by the page edge; e – j(descender) – u – s. Uncertain but the best fit.
+
+**Line 3**
+`Conjugis  [ILLEGIBLE]  [H]o…inae  levante`
+— Word 1: large looped capital + o/i + n + j/g(descender) + u + **suspension macron**. The identical form recurs on lines 8 and 13, where context fixes it as `Conjug‑`; here the ending reads `-is`, there `-um`. Read `Conjugis`, initial capital uncertain.
+— Word 2: **illegible.** Strokes: [tall ſ/f with descender loop][l/e][e][ſ][tall t/k][o] → `ſleſko`/`ſteſko`. Does not resolve.
+— Word 3: **illegible.** Opens with a capital `H`, then o, then a descender letter, then …`inae`/`inä`. Possibly a female surname or a place; I will not guess it.
+— `levante` — clear. Relationship word: the godparent lifting the child from the font.
+
+**Line 4**
+`Kaſparo  Gerhard  com̄unitatis  [ILLEGIBLE]`
+— `Kaſparo` (ablative, agreeing with `levante`). `Gerhard` — capital G, clear.
+— `com̄unitatis` = *communitatis*, written with a macron for the doubled m.
+— Last word **illegible**: [f, tall with descender loop][a][c/u][tall loop = b/l][e/r][o]. The shapes are compatible with *fabro* or *famulo* (an office of the community) but I cannot separate them and am not asserting either.
+
+**Line 5**
+`teſtificante  illegitim[?]·`
+— Word 1: [tall t or b][e][tall ſt][i, dot present][f, tall with descender][i][c][a][n][t][e] → `teſtificante`. The initial letter is the weak point (t or b). Medium confidence.
+— Word 2: [i][ll, tall double][e][g, descender][i, dot][t][i][m] + a **raised abbreviation mark** + full stop. `illegitim‑` with a suspension; the final vowel does not resolve (‑a / ‑o / ‑i).
+
+**Line 6** — fully legible, the cleanest line on the page
+`Ibidem  6  feb:  nata  eſt  Anna  Dorothea`
+— `Ibidem` (= control c1). `6` unambiguous. `feb:` abbreviated with colon. `nata eſt`. Child: **Anna Dorothea**.
+
+**Line 7**
+`Kaſpari  [M?]ü[n]ner  et  Agnetis  natæ`
+— `Kaſpari` (genitive) — clear.
+— Surname **uncertain**: a large loop‑and‑descender capital (M or O), then minims carrying a superscript double stroke (u‑bow or umlaut), then further minims, then e/r → reads `Mü‑n‑n‑e‑r`. I cannot exclude `Müller`/`Münner`/`Mürner`. Flagged.
+— `et`. `Agnetis` (A – g – n – e – t – i – s; the ending ‑is/‑ae is not firm). `natæ` = *née*.
+
+**Line 8**
+`[H]einleinin,  Conjugum  filia  legitima`
+— Surname: capital reads as **H** (a St‑ligature cannot be excluded), then e/ä – i – n – l – e – i – n, then the feminine suffix **‑in**: `Heinleinin`. The capital is the uncertain element; the `‑einlein‑in` body is firm.
+— `Conjugum` — same capital+macron form as line 3; here the plural genitive is fixed by what follows.
+— `filia` — daughter. `legitima` — legitimate. Both clear.
+
+**Line 9**
+`Levante  Anna  Eva  [ILLEGIBLE]:  [ILLEGIBLE]`
+— `Levante` — clear. `Anna` — clear. `Eva` — capital E + v + a; good, not certain.
+— Word 4 **illegible**: capital reading as P or B, then a tall ſ/f, then a/u, then n/i; closes with an abbreviation mark.
+— Word 5 (line‑final) **illegible**: [tall ſ/f][c/o][h][a][ll][a/er]. Looks like a `Sch‑…‑ll‑` surname. At low magnification this looked like `soluta`; at full magnification the strokes do **not** support that, so I withdraw it rather than assert it.
+
+**Line 10**
+`Bpt:  Jacob  eſt  [ILLEGIBLE]`
+— `Bpt:` — B, p, t, colon (suspension, presumably *Baptizans/Baptizavit*). `Jacob` — clear. `eſt`.
+— Final word **illegible**: [tall ſ/h][a/o][g/y with descender][z/s][a/e]. Will not resolve.
+
+**Line 11**
+`Klein  Ha[i]ſlach   28  Februarij  nata  [ILLEGIBLE]  Maria`
+— Place name, **not resolved**: word 1 = K – l – e/a – i/u – n/m (`Klein`, but `Kleim`/`Klaus` possible); word 2 = capital H – a/u – i (dot present) – tall ſ/k – l/e – a – c – h. I am deliberately not mapping this onto any known toponym.
+— `28` unambiguous. `Februarij` (with the ij/ÿ tail) clear. `nata` clear.
+— Then a 5–6 letter word, **illegible**: [tall looped ascender][e][c/u][y/z/p with descender][tall ſt with crossbar]. The parallel with line 6 demands `eſt`, but measured against this hand's own `eſt` on lines 6 and 10 it is ~50 % too wide and carries two extra strokes, so I mark it unresolved rather than read the expected word into it.
+— `Maria` — clear.
+
+**Line 12**
+`Kunegunda  honeſti  viri  Bernardi  Jacob`
+— All legible. `honeſti viri` = "of the honest man" (relationship/status phrase). `Bernardi` genitive. `Jacob` — either the surname or `Jacob[i]`; the line ends here at the binding.
+
+**Line 13** — LARGELY LOST
+The image is cut through this line's x‑height; on the left only the upper halves of ascenders survive and nothing can be read. Where the line rises into frame on the right I can make out `… Mari[a/æ] … Conjug[um] … filia/filii` (the `Conjugum` form matching lines 3 and 8). The rest is **illegible**.
+
+### Structure the legible text supports
+- **Entry A (lines 1–5):** Ibidem, 24 Jan., born [name lost] — Kasparus, of Jacob Burkheller and his wife; godparent Kaspar Gerhard, [an office] of the community; a "testificante … illegitim‑" clause.
+- **Entry B (lines 6–10):** Ibidem, 6 Feb., born **Anna Dorothea**, legitimate daughter of the spouses **Kaspar Mü[n]ner** and **Agnes née Heinlein**; godmother **Anna Eva [?]**; baptized by **Jacob [?]**.
+- **Entry C (lines 11–13):** [Klein Ha?slach], 28 February, born **Maria Kunegunda**, of the honest man **Bernard Jacob** and **Maria [?]**, spouses — legitimate daughter.
+
+### What did not resolve, explicitly
+Line 3 words 2–3; line 4's final word; line 5's final vowel; line 7's surname capital; line 8's surname capital; line 9's last two words; line 10's last word; line 11's place name and the word between `nata` and `Maria`; nearly all of line 13; the right half of line 1 (off‑image). None of these are guessed above.
+
+FINAL CONTROLS: c1=Ibidem c2=illegible | TARGET: [Ib]idem 24 Jan: nat[us] [eſt] … / Kaſparus Jacob: Burkhelleri et ejus / Conjugis [illegible] [H]o…inae levante / Kaſparo Gerhard com̄unitatis [illegible] / teſtificante illegitim[?]. / Ibidem 6 feb: nata eſt Anna Dorothea / Kaſpari [M?]ü[n]ner et Agnetis natæ / [H]einleinin Conjugum filia legitima / Levante Anna Eva [illegible] [illegible] / Bpt: Jacob eſt [illegible] / Klein Ha[i]ſlach 28 Februarij nata [illegible] Maria / Kunegunda honeſti viri Bernardi Jacob / [line cut off by image edge: … Mari[a] … Conjug[um] … filia] | CONFIDENCE: medium
