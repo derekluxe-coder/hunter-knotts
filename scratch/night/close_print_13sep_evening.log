@@ -1,0 +1,18 @@
+[2026-09-13 20:51:19] STEP 1: publish gates + build (dry)
+[2026-09-13 20:58:14]   gates READY
+[2026-09-13 20:58:14] STEP 2: commit + push the printed state
+[2026-09-13 20:58:16]   committed
+[2026-09-13 20:58:19]   pushed to GitHub
+[2026-09-13 20:58:19] STEP 3: deploy both sites + live verify
+[2026-09-13 21:05:55]   both sites live-verified
+[2026-09-13 21:05:55] STEP 3b: commit derived outputs + push
+[2026-09-13 21:05:57]   derived outputs committed and pushed
+[2026-09-13 21:05:57] STEP 4: alignment check (local == GitHub == live)
+=== PRINTER ALIGNMENT ===
+  GitHub: clean (committed copy == local)
+  main: live RESUME computed 2026-09-13
+  share: live RESUME computed 2026-09-13
+  local RESUME computed 2026-09-13
+ALIGNED — local == GitHub == both live sites
+
+[2026-09-13 21:06:03] CLOSE PRINT OK — all printers aligned
