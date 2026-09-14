@@ -72,6 +72,76 @@ survive the VOID as leads about the FRAME, not as certified fact):
    `Heinleinin` — not the Bäumlein-shaped mother the prep expected. That is
    a lead only; it is not certified and must not move the chart.
 
+### 13 Sep EVENING re-run — HALTED at collect again, nothing registered
+
+Second full conveyor pass on the re-staged step. `register` refused: "no
+two-family agreement on record." Runs `r0480_20260913_194856` (cowork-opus,
+VOID on control c2) and `r0480_20260913_194947` (cowork-fable, controls
+PASSED). record/ was never written.
+
+**THE EYE PASS VOIDED FIVE OF THE SIX STAGED CANDIDATES.** Measured, not
+judged — see `scratch/prep_de/seg_controls_13sep.py`:
+1. Three of the six "candidates" were BYTE-IDENTICAL re-issues, not fresh
+   cuts: `175857_00` = `191449_00` = `191516_00` (md5 5ca2d341, parocho) and
+   `175857_01` = `191449_01` = `191516_01` (md5 13fa707c, Ibidem). The pool
+   was five distinct cards, two of which were the ones opus already failed.
+2. The parocho card is a FOUR-TextLine band: the line above fills 77.5% of
+   the card against 50% for the intended word, and one intruder reads
+   `scrimary et dorbara nata Jacobum Hugu` — the verbatim source of r0478's
+   failing answer "Jacobo". **That VOID was the card's fault, not the
+   reader's.**
+3. `191516_02` ein — 3-letter function word, neighbour above 63.0% vs 56.2%.
+   `191516_03` Nagel — straddled by `Humpp: v. Flues...` at 59.6% vs 62.8%.
+   `191516_04` Hartlingen — a 69 px box on a page where 5-letter Nagel
+   measures 222 px; it cannot hold a 10-letter word, and its own expect line
+   is the least present of the three it catches (45.7%).
+
+**ROOT CAUSE (new, wider than the 13 Sep clamp fix):** this frame's TextLine
+polygons INTERLEAVE vertically. `Borthe bapt. parocho` (y1680-1765) is
+overlapped by `fity legitime...` (y1633-1712) above and `Humpp:...`
+(y1715-1830) below, both sharing its columns. make_control's neighbour clamp
+measures the gap only to lines strictly above/below, so a line that
+vertically OVERLAPS the word is never clamped against and bleeds in at ANY
+headroom, including zero. Cards on such lines cannot be rescued by
+tightening — they must be cut from INK, not from boxes.
+
+Controls now in use (both eye-confirmed 13 Sep evening, both >=98.8%
+own-line ink): `ctrl_20260913_175857_01` Ibidem, and
+`ctrl_20260913_194702_03` parocho — a NEW tight ink-segmented cut with no
+headroom (`scratch/prep_de/cut_controls_13sep.py`). Both readers read c1
+Ibidem correctly. fable read c2 parocho (medium confidence); opus called c2
+illegible and, separately, asserted c2 "is not from this page" — which is
+expected and correct, since controls are cut clear of the target region;
+opus mistook that for evidence of a foreign image.
+
+**THE REGION IS STILL NOT ONE ENTRY — AND THE REFRAME CANNOT FIX IT ALONE.**
+Both readers again independently reported 13 lines and three entries (24
+Jan, 6 Feb, 28 Feb Kleinsteinbach). Measured cause
+(`scratch/prep_de/check_region_pad_13sep.py`): reading_engine's `--pad`
+defaults to max(14, 35% of the short side) = **99 px per side**, and
+certify.py never passes `--pad`. Requested x1840 y995 980x285 renders as
+x1741 y896 1178x483 — **2.0x the intended entry height, 6 of the 13 lines
+dragged in by padding alone**. Secondarily, the re-staged y-extent
+(995-1280) already reached into the next entry on its own: the
+Kleinsteinbach line sits at y1227.
+FIX BEFORE ANY STEP-1 RE-ASK: pass an explicit small `--pad` (certify.py
+needs the passthrough), and tighten the region to about y1005-1200, which is
+the Anna Dorothea entry's own lines (y1015, y1019, y1082, y1128, y1161).
+This applies to EVERY step in this run-sheet, not just step 1.
+
+LEADS ONLY — NOT CERTIFIED, MUST NOT MOVE THE CHART (the step VOIDed):
+both readers place, at the 6 Feb entry, a child Anna Dorothea, `filia
+legitima`, mother `Heinleinin`. The father's surname is the C035-relevant
+cell and the readers DISAGREE on its first letter: fable reads
+`Grünner(?B)` and argues the capital matches the scribe's G rather than his
+B; opus reads `[M?]ü[n]ner` and cannot exclude M/O. Both see umlaut marks.
+That disagreement is itself the finding — it is exactly the cell C035 turns
+on, and it needs a clean single-entry re-ask, not an averaging.
+
+NOT DONE, deliberately: opus was not re-rolled after its VOID. A re-ask
+needs `--new-evidence`; this pass had it (region reframed AND the parocho
+card rebuilt), the next one needs its own.
+
 ## STEP 2 — the 1779 marriage entry
 
 - Frame: `225_folio43_1779` — image `scratch/matricula/225_folio43_1779.jpg`,
