@@ -142,6 +142,84 @@ NOT DONE, deliberately: opus was not re-rolled after its VOID. A re-ask
 needs `--new-evidence`; this pass had it (region reframed AND the parocho
 card rebuilt), the next one needs its own.
 
+### 14 Sep (attended) — NO READ ASKED. c2 VOIDED BY EYE; STEP 1 IS BLOCKED ON CONTROL SUPPLY
+
+Derek's directive applied literally: *a repeated halt is evidence about the
+rig, and the diagnosis is the work owed, not another reader roll.* Step 1 has
+halted four times on the same control. No reader was dispatched this session
+and no vote was spent. What follows is measured, not judged.
+
+**1. c2 is not a bad CUT — it is a bad CONTROL WORD, and it is now VOID.**
+`ctrl_20260913_194702_03` (expect `parocho`) was re-cut with the token's full
+own-ink extent plus 46 px of clamped headroom: **129 px tall against the 66 px
+staged** (`scratch/prep_de/_tokcand_14sep_00.jpg`). The token is unchanged — a
+minim run with one terminal loop. Contamination is not the problem either:
+0.00% foreign ink over the token's own columns, and the only intruder anywhere
+near it is the 4 px sliver of the `1776` marginal annotation (PAGE XML puts
+that annotation at x620-740 y210-281; the card is x736-937 y163-228). So
+22.14(1)'s "not a card defect" is **CONFIRMED by a second, independent
+method** — and the conclusion that follows is different from the one drawn
+there. The word has almost no ascender/descender content in this hand; the
+orchestrator's own eye can name it `parocho` **only because the PAGE XML line
+reads `Sub eodem parocho`**. Strip the transcript and the strokes do not
+determine the word — which is exactly the condition a control is read under.
+**cowork-opus's refusal is therefore correct and is what the blind prompt
+orders.** cowork-fable passes it at MEDIUM confidence. 22.14(1)(b) holds
+literally: a control one family systematically declines is a coin flip on
+reader identity, not a calibration. Card voided from the pool
+(`scratch/prep_de/void_c2_14sep.py`); the three prior VOIDs stand in runs.json
+as evidence; no reader re-rolled.
+
+**2. THE CUTTERS HAVE BEEN MANUFACTURING MINIM RUNS — a defect wider than
+step 1.** Every control cutter on this frame (`make_control.py`,
+`seg_controls_13sep.py`, `cut_controls_13sep.py`) derives a token's vertical
+extent from `ink & TextLine-polygon-mask`. On this frame **the TextLine
+polygons are tight bands that cut through ascenders and descenders**, so every
+"token's own ink extent" so computed is the **x-height strip, not the letters**
+— and cursive Latin in this hand is disambiguated almost entirely by ascenders
+and descenders. Proof by render: candidate `[1166,1634,154,40]` has a
+polygon extent of 40 px; at that extent its `l` and `t` ascenders are visibly
+sliced (`_cand02_x5_14sep.jpg`) and at +18 px they are whole
+(`_cand02_unclamped_14sep.jpg`). Measured over the frame: **236 of 245 tokens
+have a true glyph band at least 8 px taller than the polygon strip.** This is
+why the 194702_* pool came out 49-71 px tall while the one control both
+families read correctly (`175857_01` Ibidem, cut as a BOX from an isolated
+line) is 197 px. Applies to every step in this run sheet.
+
+**3. THE PAGE CANNOT SUPPLY A REPLACEMENT, and that is the blocker.** Three
+independent scans agree (`token_controls_14sep.py` strict,
+`token_controls_14sep_pass2.py` relaxed, `glyph_controls_14sep.py` by true
+glyph band), over 282 tokens outside the target band: **exactly one word on
+216_folio97_1777 is crisply legible in isolation — `Ibidem`**, in three
+instances, one already c1. Everything else eyed is a minim run (`parocho`,
+`Laurentius`, `Joannis`), an ambiguous initial (`Haupp.`, `Stamt/Staub`), a
+fragment, a multi-token strip (`natus est`), or a multi-line merge. The one
+distinct candidate, `Valentino/Valentini` at `[1166,1634]`, has an ending the
+eye cannot settle between `-o` and `-i`, so no expect string can be written
+for it honestly. A further constraint, measured: on this page the headroom
+clamp needed to exclude neighbouring ink and the headroom needed to include a
+token's ascenders are **in direct conflict** — the one word where both are
+possible is the `Ibidem` on the isolated short line.
+
+**DO NOT stage a second instance of `Ibidem` as c2.** It would attach and the
+tool would accept it. But step 1's questions are about NAMES (the father's
+surname, the mother's name as written), and a calibration proving only that a
+reader can read the most formulaic word in a Latin baptismal register tests
+the wrong skill. That is calibration theatre — it weakens the gate in the same
+act that passes it.
+
+**THE CLEAN UNBLOCK (recommended, free, Lane B):** widen the corpus, not the
+filenames (22.12(b)). Only two German frames are on disk —
+`216_folio97_1777` and `225_folio43_1779`. Fetch an adjacent folio of the same
+register from Matricula, in the same scribe's hand, and cut a control there:
+a crisply legible NAME-shaped word, from ink, with ascenders intact, with no
+transcript consulted for its expect. That supplies steps 1-10, not just step 1.
+
+**STILL OWED AND STILL DEREK'S CALL — 22.14(1)(a), untouched here:** an
+"unresolved" control is scored identically to a WRONG one, so the gate VOIDs a
+principled refusal and passes a reader willing to guess. Nothing in this
+session changed that, deliberately.
+
 ## STEP 2 — the 1779 marriage entry
 
 - Frame: `225_folio43_1779` — image `scratch/matricula/225_folio43_1779.jpg`,
