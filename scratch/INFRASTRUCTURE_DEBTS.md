@@ -134,14 +134,37 @@ into .claude/settings.json (one interactive approval). The allowlist+probe
 in night_run.bat may suffice without it — tonight's fire is the live test.
 Options (a) permissions block (recommended) / (b) --dangerously-skip-permissions
 / (c) attended nights only. NOT decided silently.
+REMINDER RENEWED 14 Sep (infra session): still not pasted — .claude/settings.json
+still has no "permissions" block. This remains the ONE interactive approval
+only Derek can give.
 
-## 36. OPEN (12 Sep) — night probe never executed its self-test
-The 12 Sep fall-through second run did not happen (single pass in the log);
-tonight's 01:03 fire is the first real exercise of the probe + allowlist.
-FIRST CHECK TOMORROW: "permission probe OK" in scratch/night/night_*.log or
-BLOCKERS.txt. The 01:35 deploy/ + record/ changes and the 01:54 de1777
-engine runs are banked but their authoring session is unattributed (likely
-Derek's attended session; verify before relying on the runs' answers).
+## 36. DIAGNOSED + FIXED (14 Sep infra session) — the 13 Sep silent probe death
+The 13 Sep 01:03 run was NOT (as first read) a merely-failed probe: the night
+bat DIED at the claude call. Sequence proven from the logs: preflight OK,
+night_owner QUIET, probe's claude -p hit the weekly-limit quota, wrote its
+one-line message to probe_Sun, and the batch's console went down WITH the
+child — so "PERMISSION PROBE FAILED", the BLOCKERS.txt write, and even the
+unconditional "night_run end" never executed. No cmd/claude process from
+01:03 survived to hang; the log just stops after night_owner.
+FIX (tested, committed): tools/night_probe.ps1 — the probe now runs in an
+ISOLATED hidden process with a 300 s hard timeout; night_run.bat line ~84
+calls it and echoes launch + rc breadcrumbs around it. Three paths verified
+with stub claude commands: normal exit (verdict captured, rc echoed), quota-
+style nonzero exit (parent survives; replay of the failure block writes
+"PERMISSION PROBE FAILED" to the night log AND creates BLOCKERS.txt — the
+exact lines missing on 13 Sep), and hang (killed at timeout, rc=124, sidecar
+note in <probe>.timeout; a probe log with no QUIET/ACTIVE reads as failure).
+Tonight's 01:03 fire (quota has reset) is the first live exercise.
+
+## 36a. NOTED (14 Sep) — three stale pending engine runs (pre-existing)
+Folders with pending.json older than 4h, not DISCARDED, flagged by
+daily_check every day:
+  kn1900-rel-line70__cowork-fable__20260906_050653  (184h)
+  sh1848-will-relword__cowork-opus__20260907_221912 (143h)
+  sh1848-will-relword__cowork-fable__20260907_221913 (143h)
+These are the record lane's reads (transcripts owed or runs to discard);
+NOT infra's to answer. The superseded r0482_20260913_213546 now carries a
+DISCARDED.txt (bookkeeping twin of its SUPERSEDED.txt) so it stops counting.
 
 ## 37. RESOLVED (12 Sep, remediation v2) — the v2-build audit gaps
 Constraint pinning live (CLAUDE.md + PIN + compact re-injection, 5/5);

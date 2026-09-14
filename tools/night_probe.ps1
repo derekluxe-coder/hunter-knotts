@@ -1,0 +1,56 @@
+# night_probe.ps1 - isolated, time-boxed wrapper for the HK-Night permission
+# probe (built 14 Sep infra session, closes the 22.12(4) logging debt).
+#
+# WHY THIS EXISTS: on 13 Sep 01:03 the probe's claude -p hit the weekly-limit
+# quota, and the night bat DIED at that line - no "PERMISSION PROBE FAILED",
+# no BLOCKERS.txt, no "night_run end". A child exiting abnormally took the
+# batch's console with it, so nothing after the call ever ran. Running the
+# probe in a SEPARATE hidden process guarantees the parent bat survives to
+# log the verdict; the timeout guarantees a hung probe cannot block the
+# shift forever.
+#
+# Usage: powershell -NoProfile -ExecutionPolicy Bypass -File night_probe.ps1
+#        -ProbeLog <path> -AllowTools "<allowlist>" [-TimeoutSec 300]
+# Exit code: the child claude's exit code, or 124 on timeout, or 125 on a
+# launch failure. Output streams go to the probe log/err files, not stdout.
+
+param(
+    [Parameter(Mandatory = $true)] [string] $ProbeLog,
+    [Parameter(Mandatory = $true)] [string] $AllowTools,
+    [int] $TimeoutSec = 300
+)
+
+$ErrorActionPreference = 'Stop'
+$prompt = 'Run this one command and reply with its first line only: python tools\night_owner.py'
+
+Remove-Item -LiteralPath $ProbeLog -ErrorAction SilentlyContinue
+$probeErr = "$ProbeLog.err"
+
+try {
+    $p = Start-Process -FilePath 'claude' `
+        -ArgumentList @('-p', $prompt,
+                        '--model', 'opus',
+                        '--max-turns', '4',
+                        '--permission-mode', 'acceptEdits',
+                        '--allowed-tools', $AllowTools) `
+        -RedirectStandardOutput $ProbeLog `
+        -RedirectStandardError $probeErr `
+        -WindowStyle Hidden -PassThru
+} catch {
+    "LAUNCH FAILED: $($_.Exception.Message)" | Out-File -LiteralPath $ProbeLog -Encoding utf8
+    exit 125
+}
+
+if (-not $p.WaitForExit($TimeoutSec * 1000)) {
+    try { $p.Kill() } catch { }
+    try { $p.WaitForExit() } catch { }
+    # The note goes to a SIDECAR file: both redirected logs can still be held
+    # by an orphaned grandchild for a while after the kill, and the note must
+    # land somewhere findstr-visible no matter what. A probe log containing
+    # neither QUIET nor ACTIVE reads as a failure to the night bat either way.
+    $note = "PROBE TIMEOUT after $TimeoutSec s - claude hung; killed."
+    try { $note | Out-File -LiteralPath "$ProbeLog.timeout" -Encoding utf8 } catch { }
+    exit 124
+}
+
+exit $p.ExitCode

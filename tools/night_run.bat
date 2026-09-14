@@ -81,7 +81,14 @@ rem The check is POSITIVE - it demands night_owner's own verdict back, because
 rem the absence of a denial would also be true of an unknown CLI flag or a
 rem launch that crashed before it ran anything.
 set "PROBE=%NIGHTDIR%\probe_%TODAY%.log"
-claude -p "Run this one command and reply with its first line only: python tools/night_owner.py" --model opus --max-turns 4 --permission-mode acceptEdits --allowed-tools "%HKTOOLS%" > "%PROBE%" 2>&1
+rem 14 Sep fix (22.12(4) debt): the probe runs in an ISOLATED hidden process
+rem with a hard timeout. On 13 Sep the quota-killed claude took the console
+rem down with it, so the failure echos and BLOCKERS.txt below never ran and
+rem the probe failure was silent. The wrapper always returns, so this bat
+rem always reaches the findstr verdict and the end-of-run bank and log lines.
+echo [%TIME%] permission probe launching (isolated, 300s cap) >> "%LOG%"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%REPO%\tools\night_probe.ps1" -ProbeLog "%PROBE%" -AllowTools "%HKTOOLS%" >> "%LOG%" 2>&1
+echo [%TIME%] permission probe exited rc=%ERRORLEVEL% >> "%LOG%"
 findstr /c:"QUIET" /c:"ACTIVE" "%PROBE%" >nul
 if errorlevel 1 (
     echo [%TIME%] PERMISSION PROBE FAILED - headless session cannot run tools. Shift skipped. >> "%LOG%"

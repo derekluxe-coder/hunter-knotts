@@ -1037,6 +1037,85 @@ sweep restores them - so worst case ~4 cr, well inside the ~170 remaining (Oct 1
 on this plan); Derek checked the Transkribus web UI. Authorization given for
 thread-critical reads while the Opus session certifies. Policy stays
 certify-first; breadth only after the thread-critical pile shrinks.
+14 Sep infra session spent 19 (volume-09-12 W-block hunt, section 6r below)
+=> ~204 remain. Broker journal cap 19/60 per rolling 24h.
+
+## 6r. THE W-BLOCK HUNT (14 Sep infra session, 19 credits, all lead-grade)
+
+VOLUME GEOGRAPHY, now measured (probe reads, margin numbers machine-read):
+- vol07 starts H, Nr.79, p.374 (known). vol09 starts Nr.112, p.480 (Roth/
+  Stadelmann). vol10 starts Nr.126, p.533 (Schleicher/Schnau). 11_0001R is
+  odd (column headers + teachers "Kasper Gerhard, Lehrer" / "Adam Weder,
+  Lehrer" + W names mixed - possibly a special section; both pages live).
+  11_0035L is BLANK (paid 1 credit to learn; profile said live, was shadow).
+- THE W-BLOCK STARTS AT 12_0001L: Johann Werb household, parents
+  "Joh. Georg Werb x Marg. Beauelein" (another Baumlein-shaped marriage),
+  Nr.158, then Wienheimer Nr.159 (12_0002R, p.641), Waechner/Wuechner
+  Nr.160 (12_0005R, p.646). THE W SECTION IS NOT INTERNALLY ALPHABETICAL
+  (Werb < Wienheimer < Waechner at consecutive Nrs) - letter-walking does
+  not work inside it; only Nr order rules.
+- 12_0003L/0004L (Nr.159 children): Wienheimer x Willinger cluster incl.
+  outside-parish leads (v. Ostheim, v. Kreuzthal, Ebertshausen reference).
+
+THE W-INDEX DECODED (01_0035 household transcript, already local - free):
+- TWO "Wohlfart Georg" cells: (1) x [daughter of Petus Brunner x Barbara
+  Sack] refs "35.16.29.40" - THE THREAD HOUSEHOLD; (2) x [v. Joh. Butheller
+  x A. Marg. Henneberger] refs "26. Uff / 25.16.29.40.". Plus Wohlfart
+  Johann x [Joh. Bulheller x Elisab. Kuempfen] "21. Uff".
+- "Werb Georg x Marg. Baeuslein b.7.1 fl." refs 35.36.29.80 - a FOURTH
+  Werb-Baumlein marriage for the C035 cluster.
+- "Werb Veltin ... 22.37.102.156.158. 10ff." - Valentin Werb (the 1777
+  Brackner-Dorothea groom, 6q) WITH A "10ff." REF. The W cells' trailing
+  small numbers ("21. Uff", "26. Uff", "10ff.", 35.16.29.40) are FOLIO-
+  SHAPED, NOT late-volume Nrs; "Uff" garbles "ff." What volume those folios
+  index is NOT settled (see 6p item 1 analysis below - all computable
+  readings of "fol. 10" land on already-read frames with no hit).
+- IN FLIGHT at write time: 12_0006L..12_0012L (Nr.160+ run) to bracket the
+  Wohlfart households and the five Werb cells of the W-index (02_0001R).
+  Collect: python tools/tk_broker.py collect.
+
+FINAL RESULTS of the 14 Sep spend (24 credits total, all lead-grade):
+- 12_0002R Nr.159 p.641 Wienheimer; 12_0003L/0004L Nr.159 children (mixed,
+  outside-parish leads v. Ostheim / v. Kreuzthal); 12_0005R Nr.160 p.646
+  Waechner/Wuechner; 12_0006L-12_0012L Nr.160+ with 1800s families
+  (12_0010R is a children table b.1861-1892). The W households of the
+  1700s thread generation are NOT in 12_0002-0012.
+- Vol-11 bracketed by probes: 11_0002R=Nr.143 p.588 (Stephan), 11_0017R=
+  Nr.150 p.611 (Stuehler) -> vol-11 = Nr.143-157, letters S/St. Werb@158
+  (12_0001L) is therefore the FIRST W household of the run, exactly.
+- THE VOL-04 HEADS (6o's owed left pages, now read):
+  * 04_0006L = CASPAR ENDRES x Barbara Mueller (copul. 1772 June; parents
+    Jacob et Elisabetha; wife's parents Sebaldus et Barbara; a Margaretha
+    Schneider v. Beckertshausen) - so the p.152 children of "Kaspar's ref
+    152" belong to the ENDRES household, not a Bruenner. The record session
+    must reconcile what "152" in Kaspar's index cell actually cites.
+  * 04_0007L = BLANK (terminal-empty; the Georg Werb x Margaretha Baeurlein
+    household at p.153 has NO left-page head - do not re-pay).
+  * 04_0002L = NICOLAUS BUTHELLEN household (parents Kaspar Bulheller x
+    Katharina Kloeffel; a Kaspar Mueller v. Kleinmuenster) - thread-adjacent
+    via the W-index cell "Wohlfart Georg v. Joh. Butheller".
+- WHERE THE THREAD WOHLFART STILL HIDES (next session's frontier): (a) the
+  unread OPPOSITE halves of vol-12 (12_0003R 9.84%, 12_0004R 6.92%,
+  12_0006R 9.26%, 12_0008R 10.56%, 12_0012R 6.55% - all above the 3%
+  live-bar on their side); (b) 11_0030-11_0034 (Nr.155-157 if the St-run
+  ends early); (c) KWS cannot help - those pages are unread server-side.
+  Any of these is a 1-2 credit read aimed by this map.
+
+FOL.10 HUNT, narrowed by elimination (free, from local transcripts):
+- printed p.10 = index B-section page (tables start ~p.48; index = pp.1-44)
+  -> impossible for a household.
+- table-folio restart counting (one live folio per frame from 02_0003):
+  fol.10 = 02_0012 -> read, holds Baumach households, no Brunner/Lorenz.
+- two-page-spread counting: fol.10 ~ 02_0014 -> read, Baunlein households
+  ("Casper Laurentius" b.1866 is a LATER descendant, dead end).
+- in-table citation style ("Fol. 156" from p.118 -> p.156 verified) implies
+  folio == printed page -> contradicts the two readings above only if the
+  index's small refs are table pointers. UNRESOLVED CLASS: the pointer may
+  use the ORIGINAL BINDING's foliation (pre-microfilm), not computable from
+  disk. KWS "frater" has exactly ONE hit corpus-wide (03_0021R itself).
+  RECOMMENDATION: record session adjudicates the W-index cell reading first
+  (the "10ff." sits in a WERB cell - if Valentin Werb's household is what
+  "fol.10" points at, the 12_0006-12_0012 reads may literally contain it).
 
 ## 10. MATRICULA FETCH METHOD — SOLVED (14 Sep infra session; supersedes the
 ##     13 Sep "owed documentation" note)
