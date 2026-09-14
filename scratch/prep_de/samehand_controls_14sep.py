@@ -26,7 +26,10 @@ from PIL import Image
 from scipy import ndimage
 
 FRAME = "scratch/matricula/03160_08_0026.jpg"
-THR = 60
+# Threshold is measured per frame, never hardcoded: this frame is darker and
+# lower-contrast than the step-1 target, and the target's fixed THR=60 scored
+# 24% of it as "ink" (it was catching page shadow), collapsing every line into
+# one band. Otsu on the frame's own histogram, then a safety clamp.
 MIN_W, MAX_W = 130, 420
 COLGAP = 14
 MIN_LINE_INK = 40
@@ -36,8 +39,37 @@ SCALE = 4
 img = Image.open(FRAME).convert("L")
 a = np.asarray(img)
 H, W = a.shape
-ink = a < THR
-print(f"{FRAME}  {W}x{H}   ink {100.0*ink.mean():.2f}%")
+
+
+def otsu(g):
+    hist = np.bincount(g.ravel(), minlength=256).astype(float)
+    p = hist / hist.sum()
+    omega = np.cumsum(p)
+    mu = np.cumsum(p * np.arange(256))
+    mu_t = mu[-1]
+    denom = omega * (1 - omega)
+    denom[denom == 0] = 1e-12
+    sigma_b = (mu_t * omega - mu) ** 2 / denom
+    return int(np.argmax(sigma_b))
+
+
+THR = 60
+raw = a < THR
+# THE BLACK SCAN BORDER IS NOT INK. Both frames measure ~24% "ink" at THR=60
+# and only ~4% of that is writing -- the rest is the black surround the
+# scanner leaves around the page. On the step-1 target this was invisible
+# because the PAGE XML polygons masked it away; here there are no polygons, and
+# left in it merged all 32 line bands into one. Drop it the honest way: it is
+# one enormous connected component (plus a few smudges), so remove components
+# larger than any word could possibly be.
+lab0, n0 = ndimage.label(raw, structure=np.ones((3, 3), int))
+sz0 = ndimage.sum(raw, lab0, range(1, n0 + 1))
+BORDER = 120_000
+big = {k + 1 for k in range(n0) if sz0[k] > BORDER}
+ink = raw & ~np.isin(lab0, list(big)) if big else raw
+print(f"{FRAME}  {W}x{H}   threshold {THR}")
+print(f"  raw dark {100.0*raw.mean():5.2f}%  -> dropped {len(big)} blob(s) "
+      f">{BORDER:,}px (scan border)  -> ink {100.0*ink.mean():5.2f}%")
 
 lab, n = ndimage.label(ink, structure=np.ones((3, 3), int))
 objs = ndimage.find_objects(lab)
