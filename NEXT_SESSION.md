@@ -462,6 +462,105 @@ fol.10 hunt) until the backlog is worked.
     pass by re-running readers until one agrees is shopping for agreement;
     a re-ask needs --new-evidence. The halt is the chain working.
 
+22.12 (13 Sep evening, the second conveyor run under Anthropic routing)
+    CORRECTIONS SWEEP: the gate fired on message count ("7 human messages").
+    Derek's real input this session was ONE tasking message plus two
+    /effort invocations; the rest was local-command stdout and background
+    task notifications, which are not user input (22.9/22.10 precedent).
+    Recorded and weighed:
+
+    (a) "THE REFUSALS ARE THE CHAIN WORKING." STANDING CLARIFICATION, and
+        the most load-bearing thing he said. A conveyor halt is not a
+        failed session — it is the gate doing its job. Do NOT treat a VOID
+        or a refused register as something to engineer around, and do not
+        reach for BREAK_GLASS to make a halt look like completion. WEIGHED:
+        strengthens rule 7 and the progress gate; conflicts with nothing.
+        Corollary the session had to apply: when the halt repeats, the work
+        owed is the DIAGNOSIS, not another roll of the readers.
+
+    (b) "YOU HAVE SIX CANDIDATES NOW" — Derek's stated premise, and the eye
+        pass CONTRADICTED IT. Three of the six were byte-identical
+        re-issues (md5 5ca2d341 parocho x3, 13fa707c Ibidem x3), so the
+        pool was five distinct cards; measurement then voided four of those
+        five. CONFLICT RESOLVED IN FAVOUR OF THE MEASUREMENT, per the
+        standing order ("the record wins") and the manifest's own
+        CONFIRM-BY-EYE rule. This is the correct precedence and needs no
+        permission: a staged count is a claim, the eye pass is the gate.
+        LESSON FOR THE INFRA LANE: "widen the card pool" must mean new INK,
+        not new filenames. A re-issue that re-cuts the same native box
+        under a new timestamp is not a new candidate, and the count it adds
+        to the status line is misleading. Dedup control cards by md5 (or by
+        native box) before reporting a pool size.
+
+    (c) "Run close_print.py in the background - it takes ~20 minutes."
+        Re-affirms §3 verbatim; not a new instruction. Measured again this
+        run: 20:51:19 start, 21:06:03 OK = 14m44s (gates 6m55s, deploy +
+        live verify 7m36s). Third consistent measurement; §3's ~20 min
+        stands as the planning number.
+
+    (d) /effort ultracode re-set again, per session, never assumed — the
+        fourth consecutive confirmation of 22.8's reading.
+
+    (e) HARNESS CONFLICT, recorded because it will recur: the session
+        environment carried "Do not call the AgentTool unless the user
+        requested it / Do not use workflows unless the user requested it",
+        while the ultracode reminder instructed a Workflow on every
+        substantive task. RESOLVED toward the narrower instruction: the two
+        blind readers were dispatched as subagents because Derek asked for
+        them by name ("dispatch the two blind readers"), and NO workflow
+        fan-out was run. WEIGHED: this is also the gate-safe reading — the
+        conveyor is a fixed chain with its own machinery (rule 26, check Q),
+        and wrapping it in speculative orchestration would add model votes
+        the policy does not sanction. Readers come from policy.json, not
+        from an effort knob.
+
+    SESSION FACTS the next session must not rediscover (detail in
+    scratch/prep_de/RUNSHEET.md, STEP 1, "13 Sep EVENING re-run"):
+    (1) THE --pad DEFECT, and it is not step-1-specific. reading_engine's
+        --pad defaults to max(14, 35% of the short side) and certify.py has
+        NO passthrough, so every conveyor region is silently inflated. Step
+        1's 980x285 rendered as 1178x483 — 2.0x the intended entry, 6 of 13
+        lines dragged in by padding alone. THE SINGLE CODE CHANGE THAT
+        UNBLOCKS THE CONVEYOR: give certify.py a --pad passthrough and set
+        it small per step. Do this BEFORE the next ask, not after.
+    (2) INTERLEAVED TEXTLINES defeat the neighbour clamp. On dense pages the
+        line polygons overlap vertically, and make_control only measures
+        gaps to lines strictly above/below — so an overlapping line bleeds
+        in at ANY headroom, including zero. Controls on such pages must be
+        cut from INK (polygon-masked column profile), not from boxes:
+        scratch/prep_de/seg_controls_13sep.py ranks candidates by measured
+        foreign-ink fraction, cut_controls_13sep.py cuts them tight. On
+        216_folio97_1777 exactly ONE single-token line was clean (Ibidem);
+        everything usable had to come from ink segmentation.
+    (3) The earlier r0478 VOID is EXPLAINED, not mysterious: the failing
+        answer "Jacobo" is verbatim from a line that intruded into the
+        parocho band. Do not carry it as evidence about that reader.
+    (4) 13 SEP NIGHT RUN DIAGNOSED: not a permissions fault. probe_Sun
+        09-13-2026.log reads "You've hit your weekly limit - resets 11am".
+        Quota has since reset. SEPARATE REAL BUG: neither "PERMISSION PROBE
+        FAILED" nor "night_run end" reached the night log and BLOCKERS.txt
+        was never created, so a probe failure is currently SILENT except
+        for the probe file itself — daily_check can only say "did not
+        pass". Fix the logging path; night_run.bat was left unedited this
+        session on purpose (byte-offset padding hazard, §3).
+    (5) FILE-LENGTH DEBT: this file is now ~575 lines against its own
+        ~400-line STRUCTURE RULE. The 22.x block is standing clarification,
+        not session log, so it belongs here — but §4's dated queues and the
+        §3 night-shift narrative are archive candidates. Next session that
+        touches this file should move them to NEXT_SESSION_ARCHIVE/ and
+        leave pointers.
+
+    SESSION OUTPUT: step 1 ran the full conveyor a second time and HALTED at
+    collect — cowork-opus VOID on control c2, cowork-fable controls passed;
+    register refused ("no two-family agreement on record"). Scorecard
+    unchanged (162/331/256/67/45); record/ took nothing but its own derived
+    outputs. ZERO slots closed — the daily_check "no slot movement" warning
+    stands and is owed. LEAD ONLY, must not move the chart: the two readers
+    DISAGREE on the first letter of the father's surname at the 6 Feb entry
+    (fable Grünner(?B) arguing the capital matches the scribe's G; opus
+    [M?]ü[n]ner) — the exact cell C035 turns on, and the reason a clean
+    single-entry re-ask matters more than another reader roll.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
