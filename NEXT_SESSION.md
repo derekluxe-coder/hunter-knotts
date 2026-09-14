@@ -956,6 +956,85 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     4's dated queues and section 3's night-shift narrative remain the archive
     candidates (22.12(5) asked for this two sessions ago and it is still owed).
 
+22.16 (14 Sep, attended; Opus 5 [1m], anthropic-direct, night_owner not yet
+    re-run — record/ never written this session)
+    ONE TASK ONLY, Derek: "Ask fable for its opinion on a design question —
+    dispatch a subagent with model fable." The design question IS the open
+    item standing at the close of 22.15 / 22.14(1)(a): should an honest
+    UNRESOLVED on a control card be scored identically to a WRONG one?
+    (a) FABLE NEVER ANSWERED. Two dispatches of the byte-identical prompt to
+        claude-fable-5-1 both died: HTTP 429, error type rate_limit, body
+        "You're out of usage credits. Run /usage-credits to keep using Fable
+        5.1." (req_011Cf4B4kdU2mcDwMEvQXh4M, req_011Cf4B5wAzjxsAVxVueWhaA).
+        Routing was verified anthropic-direct on BOTH env and file BEFORE the
+        first dispatch, so the Fable-lane rule was satisfied: the block is
+        BILLING, not routing. Under Z.ai routing this same call would have
+        come back as GLM wearing Fable's name — check routing first, always.
+    (b) NO SUBSTITUTE WAS PASSED OFF AS FABLE. An Opus answer here is the
+        orchestrator grading its own homework — precisely the fake
+        independence never-list #1 exists to prevent. Offered to Derek as a
+        LABELLED option; never taken silently.
+    (c) I ASKED DEREK A QUESTION — CONFLICT WITH 22.1, RECORDED. 22.1 forbids
+        asking ("my answers are already in the procedure") and permits only
+        REPORTING a substitution. The global standing file requires the
+        opposite for an unavailable resource: "give me the choice — wait,
+        retry, or accept the alternative." I asked. WEIGHED: 22.1's remedy
+        (report it) suffices when the substitute is a TOOL; it does NOT
+        suffice when the substitute is a MODEL IDENTITY, because an
+        undisclosed family swap is a record-integrity fault under never-list
+        #1, and the procedure holds no answer for "the second reader family
+        has no credits." Derek answered "2" rather than rebuking the ask.
+        NARROW READING, BINDING NEXT TIME: ask ONLY when the substitution
+        would change which MODEL FAMILY signed a reading. Otherwise 22.1
+        stands — report, do not ask.
+    (d) I OVERCLAIMED, AND CORRECTED IT INSIDE THE SAME SESSION. I told Derek
+        "the second-reader lane is down ... blind two-reader certification
+        can't run until credits are restored." NOT ESTABLISHED. The
+        certification path does not use the API model id that failed:
+        reading_engine.py:63 defines cowork-fable as {"model": None, "cost":
+        "cowork", "external": True}, and the comment at 58-62 states the
+        engine builds the blind folder and STOPS for an external Cowork
+        subagent to read. What was actually proven is narrower: the
+        API-billed claude-fable-5-1 route is credit-blocked. Whether
+        cowork-fable draws on the same pool is UNVERIFIED and must not be
+        asserted either way. WEIGHED against "verify what you actually got":
+        a single failed dispatch was reported as a system-wide outage. The
+        evidence bounded the claim; the claim had already run past it.
+    (e) EVIDENCE FOR THE OPEN QUESTION — STILL DEREK'S CALL, GATE UNTOUCHED.
+        The strongest argument on record for a middle ground is already in
+        this file at item (7)/line 642: a blind opus reader returned
+        "unresolvable" ON EVERY CONTROL because launch-guard refused Read in
+        its own folder. Under the present rule that run scored identically to
+        a reader who misread every word — so a TOTAL HARNESS FAILURE was
+        indistinguishable from reader incompetence, the diagnostic signature
+        (all-controls-unresolved = broken tooling, never a bad reader) was
+        destroyed, and the defect sat undetected from 11 Sep. Collapsing
+        honest uncertainty into error does not merely punish a scrupulous
+        reader; it blinds the gate to its own breakage.
+        THE GATE IS UNCHANGED AND STAYS UNCHANGED. This is evidence toward a
+        decision Derek has now reserved to himself three sessions running; it
+        is NOT authority to soften a control check, and no session may act on
+        it without him. Recorded so the next session argues FROM it instead
+        of rediscovering it a fourth time.
+    (f) DEREK CHOSE OPTION 2 — wait and retry — over /usage-credits now or a
+        labelled Opus stand-in. Backoff 10 min / 30 min / 1 hr, byte-identical
+        prompt each time, self-monitored (he is never the one who finds the
+        failure). If all three return the same "out of usage credits" text,
+        THAT IS THE EVIDENCE THRESHOLD for calling it a purchased BALANCE
+        rather than a resetting window — at which point only /usage-credits
+        clears it, and the retry loop stops instead of burning attempts.
+        Note the mixed signal that made waiting reasonable at all: the body
+        says "credits" (a balance) but the error TYPE is rate_limit (a
+        window). The two disagree; do not report either as settled.
+    (g) OWED, UNTOUCHED, CARRIED FORWARD: the launch_guard.patched.py INSTALL
+        still owed to Derek by hand (item 7) — until it lands, blind readers
+        cannot Read in their own folders and the "unresolvable" pathology in
+        (e) RECURS BY CONSTRUCTION, which would corrupt the very control
+        statistics any future decision on (e) would rest on. Also untouched:
+        397 prepped/certified unapplied >24h, and the missing night task
+        (dashboard: "NO Windows task; in-app cron open-window only, last
+        fired 18h ago"). No slot was opened, closed or touched.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
