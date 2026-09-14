@@ -537,8 +537,12 @@ STILL OWED (next session, in priority order; ~170 credits left):
    the Werb families (vol 07 p.374 has Heinrich Herrmann x A. Maria Werb;
    the W households sit late in the vol-08-12 run - use Nr. arithmetic:
    if Nr.79 = vol07 start, W ~ Nr.150-170 => vols 09-11).
-3. 03168_01_0009L: machine-unreadable twice (terminal empty) - HUMAN EYES.
-   0013L: fresh read failed same way; Sep-2 full-frame read covers it.
+3. 03168_01_0009L + 0013L: Transkribus returned terminal-empty twice on each
+   (0013L's content is still covered by the Sep-2 full-frame read). The
+   blind-reader path was NEVER tried on these frames - stage bands and run
+   the standard procedure before treating them as stuck. The old "HUMAN
+   EYES" note is retired (14 Sep, Derek's correction): the eye pass in this
+   project is the record session's vision, and Derek reads nothing.
 4. Vol 03_0028-0035R + 04_0013-0029R + all unread LEFT pages (breadth).
 5. 03168_01 index gaps 0001/0002/0003/0015/0016/0018-0022; vol 02_0031.
 6. Volumes 09-12 entirely (Nr. 130+, pp. 490+) - breadth for new threads.

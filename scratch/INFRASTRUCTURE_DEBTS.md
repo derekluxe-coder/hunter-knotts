@@ -33,9 +33,19 @@ run-folder names leak target ids; rule 26a substring check too naive
 referenced by no source. Either register or move to scratch by a record
 session.
 
-## 30. OPEN — 03168_01_0009L and 03168_01_0013L need human eyes
-Machine reads return terminal-empty twice on both (HANDOFF 6p item 3).
-No machine path exists; flagged to Derek directly.
+## 30. REFRAMED (14 Sep, after Derek's pushback) — 03168_01_0009L and 03168_01_0013L
+Transkribus returns terminal-empty on both (tried twice each, HANDOFF 6p
+item 3). That kills ONE machine path (the paid server transcription), not
+all of them: the reading-engine path — page cut into bands, controls,
+blind-reader pairs — has never been attempted on these two frames.
+The old framing ("needs human eyes", "flagged to Derek directly") is
+RETIRED. In this project every "eye pass" is the record session's own
+vision check; Derek's eyes are not part of any pipeline and must never be
+an action item. NEXT: staging cuts bands from both frames (0013L's content
+is already covered by the Sep-2 full-frame read, so 0009L is the real
+target); the record session runs them through the standard procedure. If
+the blind readers also fail, the status is BLOCKED with the blocker named —
+never "Derek must read 1700s German script."
 
 ## 31. OPEN — pre-Sep-10 transcript batches unaudited
 03161_01 index reads, 03158/03159_01/03/03160_08/09/10 parish reads, folios
