@@ -50,11 +50,27 @@ def neutral_name(src: Path) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("question")
-    ap.add_argument("--image", required=True)
+    ap.add_argument("question", nargs="?", default=None)
+    # 13 Sep 2026: --image repeats. The certification conveyor's runs are
+    # THREE images (two control words, then the target) and the engine's own
+    # prompt.txt names them c1/c2/t1 and dictates the FINAL CONTROLS line the
+    # answer parser reads back. A single-image reader could not carry that
+    # protocol, so certify reads were being dispatched outside this harness --
+    # i.e. outside the temp-dir isolation and the Z.ai refusal that are the
+    # whole point of it. Engine folder names (c1/c2/t1) are already neutral,
+    # so they are copied across unchanged and prompt.txt stays valid verbatim.
+    ap.add_argument("--image", required=True, action="append")
+    ap.add_argument("--prompt-file", default=None,
+                    help="use this file's text VERBATIM as the prompt (the "
+                         "reading engine's prompt.txt); mutually exclusive "
+                         "with a positional question")
     ap.add_argument("--model", default=None)
     ap.add_argument("--out", default=None, help="save reply to this path")
     a = ap.parse_args()
+
+    if not a.question and not a.prompt_file:
+        print("REFUSE: need a question or --prompt-file")
+        return 1
 
     if routing_is_zai():
         print("REFUSE: model routing is Z.ai — every reader would be GLM and "
@@ -62,29 +78,51 @@ def main() -> int:
               "Anthropic routing (run tools/preflight_routing.py).")
         return 1
 
-    img = Path(a.image)
-    if not img.exists():
-        print(f"REFUSE: no image at {img}")
-        return 1
+    imgs = [Path(p) for p in a.image]
+    for img in imgs:
+        if not img.exists():
+            print(f"REFUSE: no image at {img}")
+            return 1
+
+    if a.prompt_file:
+        pf = Path(a.prompt_file)
+        if not pf.exists():
+            print(f"REFUSE: no prompt file at {pf}")
+            return 1
+        question = pf.read_text(encoding="utf-8")
+    else:
+        question = a.question
 
     # a question may not carry the answer (rule 26a, word-boundary aware —
     # engineering debt 24 was the naive substring version)
     leak = re.findall(r"\b(expected|should read|probably reads|we think|"
-                      r"the name is)\b", a.question, re.I)
+                      r"the name is)\b", question, re.I)
     if leak:
         print(f"REFUSE: the question pre-states an answer ({leak[0]!r}). "
               "Blind means blind.")
         return 1
 
     with tempfile.TemporaryDirectory(prefix="hk_blind_") as d:
-        dest = Path(d) / neutral_name(img)
-        shutil.copy2(img, dest)
-        prompt = (
-            f"{a.question}\n\nThe image {dest.name} is open in the current "
-            f"directory. Read it at full resolution. Transcribe exactly what "
-            f"is written. If a word is uncertain, mark it [?] — never guess. "
-            f"You have no other context about this document; that is "
-            f"intentional.")
+        # An engine run folder ships its key OUTSIDE the folder, but copy
+        # defensively: only the images named on the command line cross over.
+        names = []
+        for img in imgs:
+            dest = Path(d) / (img.name if len(imgs) > 1 else neutral_name(img))
+            shutil.copy2(img, dest)
+            names.append(dest.name)
+        if a.prompt_file:
+            # verbatim: the engine wrote this prompt and parses the reply it asks for
+            prompt = (f"{question}\n\nThe image file(s) {', '.join(names)} are in "
+                      f"the current directory. Read them at full resolution. You "
+                      f"have no other context about this document; that is "
+                      f"intentional.")
+        else:
+            prompt = (
+                f"{question}\n\nThe image {names[0]} is open in the current "
+                f"directory. Read it at full resolution. Transcribe exactly what "
+                f"is written. If a word is uncertain, mark it [?] — never guess. "
+                f"You have no other context about this document; that is "
+                f"intentional.")
         # NOTE: no --bare — on claude 2.1.221 --bare skips credential loading
         # entirely ("Not logged in", measured). The temp-dir cwd alone removes
         # the repo context (no .git, no CLAUDE.md, no project hooks/settings).
