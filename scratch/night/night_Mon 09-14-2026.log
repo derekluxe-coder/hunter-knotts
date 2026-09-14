@@ -1,0 +1,11 @@
+[ 1:03:02.59] night_run start 
+This command requires administrator privileges and must be executed from an elevated command prompt.
+routing preflight
+  env  ANTHROPIC_BASE_URL : (anthropic-direct)
+  file ~/.claude/settings : (anthropic-direct)
+  VERDICT: anthropic-direct — record work may proceed.
+NIGHT OWNER: QUIET — no runner job, marker, queued job or engine run in the last 45 min. Clear to work.
+[ 1:03:03.03] permission probe launching (isolated, 300s cap) 
+[ 1:03:03.99] permission probe exited rc=125 
+[ 1:03:04.05] PERMISSION PROBE FAILED - headless session cannot run tools. Shift skipped. 
+﻿LAUNCH FAILED: This command cannot be run due to the error: %1 is not a valid Win32 application.
