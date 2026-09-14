@@ -114,7 +114,7 @@ def cmd_eye(n, cards):
     return 0
 
 
-def cmd_ask(n, qnum=1):
+def cmd_ask(n, qnum=1, new_evidence=None):
     steps, prog = load_steps(), load_prog()
     if n not in steps:
         return refuse(f"no step {n}")
@@ -130,36 +130,69 @@ def cmd_ask(n, qnum=1):
         return refuse(f"step {n} has {len(s['questions'])} question(s); #{qnum} does not exist")
     controls = [c for c in s["controls"] if c["card"] in confirmed][:2]
     target_id = f"s{n}q{qnum}"
+    pad = s.get("pad", 24)
     ask_cmd = [PY, os.path.join(ROOT, "tools", "reading_engine.py"), "ask",
                "--id", target_id,
                "--image", s["frame"],
                "--region", ",".join(str(v) for v in s["region"]),
                "--scale", str(s["scale"]),
-               # 13 Sep, the session's diagnosis: the engine's default pad is
-               # 35% of the SHORT side -- on a ~285px band that is 99px/side,
-               # which DOUBLED the target height and dragged in 6 neighbour
-               # lines (both readers read three entries; the run-sheet's
-               # regions are hand-aimed and want tight framing). Per-step pad,
-               # default 24 -- override in certify_steps.json via "pad".
-               "--pad", str(s.get("pad", 24)),
+               # Per-step pad from certify_steps.json ("pad"), default 24.
+               # 13 Sep night: passing it was not enough -- the engine took it
+               # as pad_region's MINIMUM against a 35%-of-short-side fraction,
+               # so every value below 35% was silently discarded and the band
+               # came out 68-100px/side either way. Fixed in reading_engine
+               # (an explicit --pad N now means exactly N); the selftest there
+               # pins it. Step 1 uses 0 = the PAGE-XML extent itself.
+               "--pad", str(pad),
                "--question", q,
                "--script", s["script"]]
+    if new_evidence:
+        ask_cmd += ["--new-evidence", new_evidence]
     for c in controls:
         ask_cmd += ["--control",
                     f"name=c;image=scratch/mcp_crops/{c['card']}.jpg;expect={c['expect']};scale=1"]
-    runs = {}
+    # 13 Sep night: staging is per-reader, recorded as it happens, and RESUMABLE.
+    # The old loop held both run ids in a local dict and wrote progress only
+    # after BOTH readers staged, so when fable hit the one-vote rule the opus
+    # run was already on disk, unrecorded and orphaned -- invisible to collect,
+    # and the next ask silently built a duplicate. It also never carried
+    # --new-evidence, so a reader that had already voted could not be re-asked
+    # through this tool at all.
+    geom = {"frame": s["frame"], "region": list(s["region"]),
+            "pad": pad, "scale": s["scale"]}
+    entry = st.setdefault("asks", {}).setdefault(str(qnum), {})
+    entry["target_id"] = target_id
+    if entry.get("geometry") and entry["geometry"] != geom:
+        # The run sheet was re-aimed since these runs were staged. Anything cut
+        # from the old band is SUPERSEDED, never reused -- reusing it would hand
+        # the reader pixels the record no longer stands behind.
+        entry.setdefault("superseded", []).append(
+            {"geometry": entry["geometry"], "runs": entry.get("runs", {})})
+        entry["runs"] = {}
+    entry["geometry"] = geom
+    if new_evidence:
+        entry["new_evidence"] = new_evidence
+    entry.setdefault("asked_at", dt.datetime.now().isoformat(timespec="seconds"))
+    runs = entry.setdefault("runs", {})
     for reader in ("cowork-opus", "cowork-fable"):
+        staged = runs.get(reader)
+        if staged and os.path.exists(os.path.join(ENG, staged, "pending.json")) \
+                and not os.path.exists(os.path.join(ENG, staged, "transcript.txt")):
+            print(f"  {reader}: reusing staged run {staged} (same band, not yet answered)")
+            continue
         rc, out = sh(ask_cmd + ["--reader", reader])
         print(out.strip())
         if rc != 0:
-            return refuse(f"engine refused the {reader} ask (above). Fix and re-run.")
+            save_prog(prog)
+            return refuse(f"engine refused the {reader} ask (above). Runs already "
+                          f"staged are recorded and will be reused on re-run: "
+                          f"{runs or 'none'}")
         m = re.search(r"PENDING (\S+)", out)
         if not m:
+            save_prog(prog)
             return refuse(f"engine did not report a PENDING run for {reader}")
         runs[reader] = m.group(1)
-    st.setdefault("asks", {})[str(qnum)] = {
-        "target_id": target_id, "runs": runs, "asked_at":
-            dt.datetime.now().isoformat(timespec="seconds")}
+        save_prog(prog)          # on disk before the next reader can refuse
     save_prog(prog)
     print(f"\nASKS STAGED for step {n} question {qnum} ({target_id}).")
     print("NEXT: dispatch ONE fresh subagent per run folder below — the reader gets")
