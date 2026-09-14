@@ -691,6 +691,96 @@ fol.10 hunt) until the backlog is worked.
     record/, so running it beside a registration risks shipping a torn
     record - it belongs AFTER the slot closes, never in parallel with it.
 
+22.14 (14 Sep, the unattended night run; Anthropic routing, night_owner QUIET)
+
+    OUTCOME: step 1 ran the full conveyor a THIRD time and HALTED at collect.
+    cowork-opus VOID (control c2 unresolved); cowork-fable controls PASSED.
+    register refused - no two-family agreement. ZERO slots closed, record/
+    took nothing but its own derived build outputs.
+
+    (1) THE REPEAT HALT, DIAGNOSED (Derek's directive: a repeated halt is
+        evidence about the rig). opus has now failed the SAME control word on
+        TWO DIFFERENT card cuts - r0478 on the old 3-line band, r0482 on the
+        new tight ink-segmented cut. fable passes it every time. The new card
+        is measurably near-clean: manifest records 1.2% foreign ink, and the
+        PAGE XML shows the only intruder is a 4px-wide sliver of the "1776"
+        marginal annotation clipping the bottom-left corner. SO IT IS NOT A
+        CARD DEFECT. opus explicitly REFUSED TO GUESS - "I cannot resolve this
+        to a word", listing candidates it would not commit to - which is
+        exactly what the blind prompt ORDERS it to do ("do not guess and do
+        not force a familiar name onto ambiguous strokes").
+        THE FAULT IS IN THE GATE, NOT THE READER: the control check scores a
+        principled refusal identically to a misreading and VOIDs the whole
+        run, including a target reading that may be sound, while a reader
+        willing to commit to a guess passes and is counted. AS BUILT, THE
+        CONTROL GATE REWARDS GUESSING - the precise opposite of the chain's
+        purpose. OWED, and it is Derek's call because it changes a gate:
+        (a) an "unresolved" control must be distinguishable from a WRONG one;
+        a refusal is not a misread and should not carry the same penalty.
+        (b) control words should be drawn only from words BOTH families read
+        at high confidence - a control one family systematically declines is
+        not a calibration, it is a coin flip on reader identity.
+        Until that is settled, expect step 1 to keep halting here.
+    (2) THE 13 SEP BAND FIX IS CONFIRMED BY THE READERS THEMSELVES. Both
+        families, independently and blind, reported that the top and bottom
+        edges of the band carry CLIPPED FRAGMENTS of neighbouring entries and
+        both EXCLUDED them by name instead of folding them in. That is the
+        residual_note being observed from the outside, and it is the first
+        run where no reader transcribed three baptisms.
+    (3) LEAD ONLY - MUST NOT MOVE THE CHART. fable's run is SINGLE (one
+        passing reader; hard gate, no chart extension) and opus's run is VOID
+        and is NOT evidence at all. Recorded as leads to re-ask, nothing more:
+        - Both families independently read the mother's maiden name as
+          Heinlein + feminine -in ("Heinleinin"). HANDOFF section 2 records
+          "Heinlein / Heinlin / Heinleinin: 0 hits anywhere - the name has
+          NEVER been read in this corpus." Two independent families now read
+          it at this entry. This bears directly on step 5's Heinlein question.
+        - Both read "Kaspari" followed by a surname in "-uenner" with an
+          umlaut, and DISAGREE on the capital: fable G (Gruenner), opus B
+          (Bruenner), each stating the other cannot be excluded. That is
+          C035's exact cell, still unresolved, now with the disagreement
+          located precisely at the capital rather than at the whole word.
+        - The two families otherwise DIVERGE on the entry's second half
+          (fable: conjugum filia legitima / godmother soluta; opus: fabri
+          lapicidae / godmother uxore of a second Kaspar). A dispute is a
+          finding, not something to average.
+    (4) STEP 2 EYE PASS DONE, 2 of 8 confirmed: Krezer (220934_03) and
+        Hamprecht (220934_11) - each one complete isolated word. REJECTED BY
+        EYE, against the staging note that graded them CLEAN: 220934_05
+        "henried" is a FRAGMENT of a longer place-name and the card carries
+        two tokens plus the page gutter; 220934_00 "Hamprecht" is legible but
+        carries an intruding numeral and a fragment at its right edge, so it
+        is not an isolated word. 22.11a stands: eye every card, trust no
+        machine grade.
+    (5) MY OWN ERROR, WRITTEN DOWN SO IT IS NOT REPEATED: publish.py was
+        declared hung after 14 minutes of silence and KILLED. The silence was
+        my own shell - `python -u publish.py | tail -40` - because tail emits
+        nothing until EOF. `-u` does nothing when the consumer is tail. The
+        process was probably healthy; its build phase completes in ~10s and
+        the long quiet phase is the gate sweep. WATCH A LONG JOB WITH A FILE
+        REDIRECT AND A SEPARATE TAIL, NEVER A PIPE INTO TAIL. "When a check
+        disagrees with reality, suspect the check" applies to checks I build
+        in the moment, not just the ones in tools/.
+    (6) THE LAUNCH GUARD PATCH FROM 22.13(7) WAS NOT INSTALLED, so
+        reader_isolation.py is still dead. Readers ran instead as in-harness
+        subagents of type Explore - deliberately Explore, because commit
+        subjects inject into every NON-Explore subagent, so that subagent type
+        sidesteps the contamination channel without the temp dir. This is a
+        usable second-best and should be written into the procedure if Derek
+        declines the guard change. Install still owed:
+          cp tools/launch_guard.patched.py ~/.claude/hooks/launch-guard.py
+          python tools/launch_guard_selftest.py "<installed path>"   # 11/11
+    (7) STANDING DIG SLOT 128 - NOT ATTEMPTED, BLOCKER NAMED. All four routes
+        are FamilySearch image sets (marriage bond, probate, census, deeds) =
+        LANE A, which needs Derek's logins worked at human pace. Rule 6
+        forbids automating them and there is no human at the keyboard at
+        01:50. The same is true of round-robin lines 2-5, all American /
+        FamilySearch. The German lane is the ONLY Lane-B work an unattended
+        night can do, which is where the run went. An unattended night run
+        can NEVER move the American queue - if the standing dig is to
+        progress it needs an ATTENDED window, and that is a scheduling fact,
+        not a failure of effort.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
