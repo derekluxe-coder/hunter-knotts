@@ -16,9 +16,12 @@ credit cap. Zero credits are spent by reconcile/status/collect.
     python tools/tk_broker.py submit scratch/matricula/03168_04_0013R.jpg [--model 579509]
     python tools/tk_broker.py status           # journal rollup
     python tools/tk_broker.py collect          # poll+collect journal jobs (idempotent)
+    python tools/tk_broker.py ink <image>...   # ink profile only (no credit)
     python tools/tk_broker.py reconcile        # collect + sweep orphans (docs with
                                                #   transcripts but no local copy)
 Credit cap: refuses submits past TK_CREDIT_CAP (default 60) per rolling 24 h.
+Ink profile: every submit measures the frame first (blank frame or one-live-page
+spread = REFUSED, no credit); the measurement is journaled with the job.
 """
 
 import datetime as dt
@@ -69,6 +72,59 @@ def credits_last_24h(rows):
                and not r.get("duplicate_of"))
 
 
+INK_MIN = float(os.environ.get("TK_INK_MIN", "0.03"))        # below: blank frame
+INK_LIVE = float(os.environ.get("TK_INK_LIVE", "0.10"))      # a half at/above this is a live page
+
+
+def ink_profile(img_path):
+    """Ink fraction of the frame and of each half (never-rule 8: ink-profile
+    BEFORE paying). Calibrated 14 Sep 2026 on scratch/matricula: real pages
+    measure 0.16-0.30 overall (lowest live half 0.099); a blank film strip
+    measures 0.0002. 'Ink' = pixels darker than 0.6 x the page median on a
+    <=900 px grayscale thumbnail, sampled every second row/column."""
+    from PIL import Image, ImageOps
+    with Image.open(img_path) as im0:
+        im = ImageOps.exif_transpose(im0).convert("L")
+        im.thumbnail((900, 900))
+        w, h = im.size
+        px = im.load()
+        hist = im.histogram()
+        total, cum, med = w * h, 0, 0
+        for i, c in enumerate(hist):
+            cum += c
+            if cum >= total / 2:
+                med = i
+                break
+        thr = int(med * 0.6)
+
+        def frac(x0, x1):
+            n = d = 0
+            for y in range(0, h, 2):
+                for x in range(x0, x1, 2):
+                    n += 1
+                    if px[x, y] < thr:
+                        d += 1
+            return round(d / max(n, 1), 4)
+        return {"ink_fraction": frac(0, w), "ink_left": frac(0, w // 2),
+                "ink_right": frac(w // 2, w), "ink_median": med,
+                "ink_checked_ts": dt.datetime.now().isoformat(timespec="seconds")}
+
+
+def ink_verdict(prof, allow_blank_half=False):
+    """(ok, reason). Refuses blank frames and one-live-page spreads."""
+    if prof["ink_fraction"] < INK_MIN:
+        return False, (f"blank frame: ink fraction {prof['ink_fraction']:.4f} < "
+                       f"{INK_MIN} (no credit spent)")
+    lo, hi = sorted((prof["ink_left"], prof["ink_right"]))
+    if lo < INK_MIN and hi >= INK_LIVE and not allow_blank_half:
+        side = "right" if prof["ink_right"] < prof["ink_left"] else "left"
+        return False, (f"one-live-page spread: {side} half ink {lo:.4f} < {INK_MIN} "
+                       f"while the other half is {hi:.4f} - crop the live half first "
+                       f"(or --allow-blank-half); no credit spent")
+    return True, (f"ink ok: {prof['ink_fraction']:.4f} "
+                  f"(L {prof['ink_left']:.4f} / R {prof['ink_right']:.4f})")
+
+
 def safe_stem(title):
     s = re.sub(r"\.(jpg|jpeg|png)$", "", str(title), flags=re.I)
     s = re.sub(r"[^A-Za-z0-9_.,-]+", "_", s)
@@ -117,6 +173,8 @@ def cmd_submit(argv):
     ap.add_argument("image")
     ap.add_argument("--model", type=int, default=tk_pipeline.MODEL)
     ap.add_argument("--title", default=None)
+    ap.add_argument("--allow-blank-half", action="store_true",
+                    help="accept a spread whose one half is blank (ink profile still journaled)")
     a = ap.parse_args(argv)
     img = Path(a.image)
     if not img.exists():
@@ -141,6 +199,12 @@ def cmd_submit(argv):
         if im.height < 400:
             print(f"REFUSED: {img.name} is {im.width}x{im.height}px — film strip, "
                   f"not a page (dimension proof, no credit spent)"); return 2
+    # never-rule 8: ink-profile FIRST, before any upload or credit
+    prof = ink_profile(img)
+    ok, why = ink_verdict(prof, allow_blank_half=a.allow_blank_half)
+    if not ok:
+        print(f"REFUSED: {img.name} {why}"); return 2
+    print(f"ink profile {img.name}: {why}")
     name = img.name
     key = "578865-" + str(int(time.time() * 1000)) + "/" + name
     q = urllib.parse.urlencode({"filename": key, "type": "image/jpeg",
@@ -174,7 +238,7 @@ def cmd_submit(argv):
     doc_id = json.loads(b)[0]["docId"]
     rows.append({"ts": dt.datetime.now().isoformat(timespec="seconds"),
                  "submitted_ts": time.time(), "image": str(img), "title": title,
-                 "docId": doc_id, "model": a.model, "collected": None})
+                 "docId": doc_id, "model": a.model, "collected": None, **prof})
     save_journal(rows)
     print(f"SUBMITTED docId={doc_id} title={title!r} "
           f"(credits last 24h: {spent + 1}/{CREDIT_CAP}). "
@@ -282,6 +346,12 @@ def main():
         return cmd_collect(sys.argv[2:])
     if cmd == "reconcile":
         return cmd_reconcile(sys.argv[2:])
+    if cmd == "ink":
+        for pth in sys.argv[2:]:
+            prof = ink_profile(pth)
+            ok, why = ink_verdict(prof)
+            print(f"{'OK     ' if ok else 'REFUSE '} {pth}: {why}")
+        return 0
     print(__doc__)
     return 2
 

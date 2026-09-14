@@ -221,6 +221,7 @@ def main() -> int:
 
 def selftest() -> int:
     import tempfile
+    global PROJECT_ROOT, STATE_DIR
     results = []
 
     # 1. path extraction: Write / Edit / MultiEdit / outside-repo ignored
@@ -241,28 +242,43 @@ def selftest() -> int:
                                             "tools/x.py"}))
 
     # 3. debounce: first hit true, immediate second false (isolated state file)
-    global STATE_DIR
     tmpdir = Path(tempfile.mkdtemp(prefix="ckpt_selftest_"))
     STATE_DIR = tmpdir
     results.append(("debounce first", debounce_ok("record/readings.json")))
     results.append(("debounce second blocked",
                     not debounce_ok("record/readings.json")))
 
-    # 4. bank(): end-to-end against the REAL repo with a scratch fixture
-    fixture = PROJECT_ROOT / "scratch" / "tk_results" / ".checkpoint_selftest"
-    fixture.write_text("selftest " + str(time.time()), encoding="utf-8")
-    h = bank({"scratch/tk_results/.checkpoint_selftest"})
-    results.append(("bank committed", bool(h)))
-    if h:
-        git(["rm", "--cached", "-q", "--", "scratch/tk_results/.checkpoint_selftest"])
-        git(["commit", "-m", "checkpoint: selftest cleanup (revert fixture)"])
-    fixture.unlink(missing_ok=True)
+    # 4. bank(): end-to-end against a THROWAWAY git repo (14 Sep: the old
+    # version committed twice to the live main and pushed to GitHub on every
+    # selftest run - a test must never mutate the thing it tests)
+    real_root = PROJECT_ROOT
+    tmp_repo = Path(tempfile.mkdtemp(prefix="ckpt_repo_"))
+    try:
+        PROJECT_ROOT = tmp_repo
+        for cmd in (["init", "-q"], ["config", "user.email", "selftest@local"],
+                    ["config", "user.name", "selftest"]):
+            git(cmd)
+        (tmp_repo / "README").write_text("seed", encoding="utf-8")
+        git(["add", "--", "README"]); git(["commit", "-q", "-m", "seed"])
+        fixture_rel = "scratch/tk_results/.checkpoint_selftest"
+        fixture = tmp_repo / fixture_rel
+        fixture.parent.mkdir(parents=True, exist_ok=True)
+        fixture.write_text("selftest " + str(time.time()), encoding="utf-8")
+        h = bank({fixture_rel})
+        results.append(("bank committed (temp repo)", bool(h)))
+        lg = git(["log", "--format=%s", "-n", "1"])
+        results.append(("bank subject is path-shaped",
+                        bool(lg) and lg.stdout.strip() == "checkpoint: " + fixture_rel))
+        results.append(("bank never touches the real repo",
+                        real_root != PROJECT_ROOT))
+    finally:
+        PROJECT_ROOT = real_root
 
     # 5. bash_scan_paths(): prefix-scoped, never a bare sweep
     scan = bash_scan_paths()
     results.append(("bash scan prefix-scoped",
-                    all(p == p and any(p.startswith(d.rstrip("/"))
-                                       for d in DURABLE) for p in scan)))
+                    all(any(p.startswith(d.rstrip("/")) for d in DURABLE)
+                        for p in scan)))
     results.append(("bash scan excludes non-durable",
                     not any(p.startswith(("deploy/", "out/", "snap/"))
                             for p in scan)))
