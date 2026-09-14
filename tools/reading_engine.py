@@ -190,7 +190,17 @@ def fetch_crop(spec, dest):
     # pad once, in place: _spec() runs after this and must record the region actually read
     if spec.get("region") and not spec.get("padded"):
         pad = spec.get("pad")
-        spec["region"] = spec["region"] if pad == 0 else pad_region(spec["region"], mn=(pad or PAD_MIN))
+        # 13 Sep 2026, measured: --pad was passed as pad_region's MINIMUM, so any value
+        # below 35% of the short side was silently discarded - the flag could only ever
+        # make the band BIGGER, never the smaller band its help text promises. Step 1's
+        # --pad 20 on a 195px-tall region still padded 68px/side and swallowed a COMPLETE
+        # neighbouring "Kaspars Gerhard..." line from the entry above - into a question
+        # about which Kaspar the entry names. An explicit --pad N now means exactly N px;
+        # pad=None keeps the 7 Sep default, max(14, 35% of the short side).
+        if pad is not None and pad != 0:
+            spec["region"] = pad_region(spec["region"], frac=0, mn=pad)
+        elif pad is None:
+            spec["region"] = pad_region(spec["region"])
         spec["padded"] = (pad != 0)
     if spec.get("image"):
         return local_crop(spec["image"], spec.get("region"), spec.get("scale", 1), dest)
