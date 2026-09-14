@@ -95,3 +95,8 @@ ABORTING BEFORE DEPLOY - 7 uncommitted change(s) under record/ deploy/ tools/ or
 [2026-09-14 02:14:15]   committed
 [2026-09-14 02:14:17]   pushed to GitHub
 [2026-09-14 02:14:17] STEP 3: deploy both sites + live verify
+[2026-09-14 02:22:18]   both sites live-verified
+[2026-09-14 02:22:18] STEP 3b: commit derived outputs + push
+[2026-09-14 02:22:21]   derived outputs committed and pushed
+[2026-09-14 02:22:21] STEP 4: alignment check (local == GitHub == live)
+[2026-09-14 02:22:24] CLOSE PRINT OK — all printers aligned

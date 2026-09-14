@@ -4,3 +4,15 @@
 [2026-09-14 02:14:15]   committed
 [2026-09-14 02:14:17]   pushed to GitHub
 [2026-09-14 02:14:17] STEP 3: deploy both sites + live verify
+[2026-09-14 02:22:18]   both sites live-verified
+[2026-09-14 02:22:18] STEP 3b: commit derived outputs + push
+[2026-09-14 02:22:21]   derived outputs committed and pushed
+[2026-09-14 02:22:21] STEP 4: alignment check (local == GitHub == live)
+=== PRINTER ALIGNMENT ===
+  GitHub: clean (committed copy == local)
+  main: live RESUME computed 2026-09-14
+  share: live RESUME computed 2026-09-14
+  local RESUME computed 2026-09-14
+ALIGNED — local == GitHub == both live sites
+
+[2026-09-14 02:22:24] CLOSE PRINT OK — all printers aligned
