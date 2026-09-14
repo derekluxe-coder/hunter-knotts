@@ -670,6 +670,18 @@ fol.10 hunt) until the backlog is worked.
         temp dir. Per the standing rule the real target gets retried, not
         substituted with another family - two families means THESE two.
 
+    (10) FILING A SESSION REPORT UNDER THE WRONG SID IS A GATE HOLE, and this
+        session made the mistake before catching it. The progress gate looks
+        for .claude/session-reports/<session_id>.txt. The sid was GUESSED from
+        the newest file in .claude/session-state/ — which, with two windows
+        open, was DEREK'S OTHER SESSION (baselined 22:03; this one 21:29).
+        Two failures at once: this session's gate stayed unsatisfied, and the
+        other window got a filed report it never wrote, which would have let
+        IT stop with no proof of progress. Verify the sid by BASELINE MTIME
+        against the session's real start time (the background-task temp path
+        .../Temp/claude/C--Users-derek-hunter-knotts/<sid>/ also carries it),
+        never by "newest file". Misfiled copy was deleted.
+
     SESSION OUTPUT: ZERO slots closed; record/ took nothing at all (no
     events, no negatives, no identities) - the "no slot movement" warning
     stands and is owed. What moved is the RIG: three defects in the step-1
