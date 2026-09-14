@@ -157,21 +157,17 @@ def preprocess_image(path: str, method: str, params_json: str = "{}") -> dict:
 
 @mcp.tool
 def transkribus_read(path: str, title: str = "", model_id: int = 579509) -> dict:
-    """Upload a page image and run Handwritten Text Recognition.
-    COSTS ~1 CREDIT PER PAGE — do not call casually; prefer existing
-    transcripts (page_witnesses) and kws_search first.
-    model_id: 579509 = Text Titan II (default), 27457 = German_Kurrent_17th-18th,
-    37789 = Early Kurrent M1 (untested here). Returns transcript lines +
-    saves .txt/.page.xml beside the other results in scratch/tk_results/."""
-    from tk_pipeline import read_image, MODEL, KURRENT_SPEC, EARLY_KURRENT
-    known = {579509: MODEL, 27457: KURRENT_SPEC, 37789: EARLY_KURRENT}
-    model = known.get(model_id, model_id)
-    xml, lines = _quiet(read_image, path, title=title or None, model=model)
-    base = os.path.join(WORKSPACE, "scratch", "tk_results", (title or os.path.splitext(os.path.basename(path))[0]))
-    open(base + ".page.xml", "w", encoding="utf-8").write(xml)
-    open(base + ".txt", "w", encoding="utf-8").write("\n".join(lines))
-    return {"model_id": model, "lines": len(lines), "transcript": base + ".txt",
-            "page_xml": base + ".page.xml", "preview": lines[:12]}
+    """REFUSED (14 Sep 2026): this was the synchronous, unjournaled,
+    uncapped Transkribus path - never-rule 8 forbids spending a credit
+    outside tools/tk_broker.py (ink-profile check, journal, credit cap).
+    ZCode/GLM sessions reached this tool through the MCP registration and
+    spent credits with no gate. The tool keeps its signature so MCP clients
+    do not break; it spends nothing and points at the broker."""
+    return {"refused": True,
+            "reason": "never-rule 8: Transkribus credits only via tools/tk_broker.py "
+                      "(ink-profile check + journal + credit cap); the sync path is retired",
+            "use": "python tools/tk_broker.py submit <image> [--model %d]" % model_id,
+            "path": path, "title": title}
 
 
 @mcp.tool
