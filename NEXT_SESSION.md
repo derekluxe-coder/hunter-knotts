@@ -847,6 +847,106 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
   the audit's remediation plan addresses that (sweeps move to
   NEXT_SESSION_ARCHIVE/, never deleted).
 
+22.15 (14 Sep, attended; Opus 5, anthropic-direct, night_owner QUIET)
+
+    CORRECTIONS SWEEP: TWO human messages, both taskings, both ending
+    "nothing else". No mid-session catch of an error of mine. But one carried
+    a FALSE PREMISE and two carried RATIFICATIONS that turn judgement calls
+    into standing rules - those are the load-bearing parts and they are
+    recorded below. The /model and /effort echoes were harness injections
+    (isMeta), not input - 22.9/22.10/22.12 precedent, and the gate's own
+    NOISE_MARKERS fix from the 14 Sep audit.
+
+    (a) RATIFIED, NOW A STANDING RULE: "expect assigned from the ink with no
+        transcript consulted." Derek said this in his own words after the
+        session measured why it matters, so it is no longer my inference - it
+        is instruction. WEIGHED: strengthens rule 26 and check Q; conflicts
+        with nothing. CONSEQUENCE THE NEXT SESSION MUST ACT ON: make_control.py
+        derives every candidate from words that "must appear in the
+        transcript" and stamps the machine's reading into the card's expect.
+        That makes the ENTIRE transcript-derived card stock suspect as a class,
+        not just c2 - a control so built tests a blind reader against a
+        LEAD-GRADE machine guess about the same ink and VOIDs the reader on
+        disagreement (22.4 says Transkribus output is a lead; check Q does not
+        accept it as a reading). A card is valid only if the eye can name the
+        word from the ink with the transcript closed.
+    (b) RATIFIED: "a clear, NAME-SHAPED word." This endorses the substitution
+        the session refused and reported - staging a second instance of
+        'Ibidem' as c2 would have attached, and step 1 would have run, but
+        step 1's questions are about NAMES and a control proving only that a
+        reader can read the most formulaic word in a Latin baptismal register
+        calibrates the wrong skill. WEIGHED: strengthens the gate; conflicts
+        with nothing. NOTE THE COST: on 216_folio97_1777 this requirement is
+        UNSATISFIABLE - four independent scans found exactly one crisply
+        legible isolated word on the frame, 'Ibidem', already in use as c1.
+    (c) PREMISE FALSE, MEASUREMENT WINS (same shape as 22.12(b)): "Fetch the
+        folio next to folio 97 ... from Transkribus (free - we already have
+        the collection)." The collection exists and holds folio 97, but it is
+        a BAG OF SEPARATELY UPLOADED SINGLE-PAGE FRAMES, not a paginated
+        register: '216_folio97_1777.jpg' is a SINGLETON among 251 documents -
+        no folio 96, no folio 98. Confirmed read-only twice (collection list;
+        the document's own fulldoc - 1 page, no archival pointer). The
+        neighbour is not there to fetch. RECORDED, NOT ARGUED: his premise was
+        reasonable - folio 97 IS in the collection - it just does not
+        generalise to the neighbour. ZERO credits were spent establishing this
+        (24 before, 24 after); listing and fulldoc are free.
+    (d) AND THE NEIGHBOUR CANNOT BE LOCATED FROM THE NAME. The '216' prefix
+        matches no frame number in any volume map (Matricula's scheme is
+        DAW_Amtsbuecher-aus-Pfarreien_<vol>_<fiche>_<NNNN>). Three hypotheses
+        were tested and each REFUTED by pixel signature against the two known
+        images: folio arithmetic from the collection's own
+        '08_00NN_foliosXX-YY' titles (predicts a frame past the fiche's end);
+        fiche-09 continuation (6 frames fetched, nearest 0.287); flat
+        image-number across a volume (12 frames fetched, nearest 0.322) - a
+        true match is ~0.00. 18 free, human-paced Matricula fetches, logged.
+        OWED FROM DEREK, and it is seconds of his time: WHICH MATRICULA
+        REGISTER folio 97 came from. He uploaded the file by hand; the
+        register id + image 216 in the viewer pins the neighbour, and then
+        +/-1 is a free fetch. Do not brute-force this again - it was already
+        tried and it is expensive and uncertain.
+    (e) I CORRECTED MY OWN PHASE-1 VERDICT RATHER THAN DEFEND IT, and the
+        method is the point. "The page has no second control" had been reached
+        with scans that used the very polygon-clipping defect the same session
+        had just diagnosed - so the verdict was re-derived with the right
+        algorithm (CONNECTED COMPONENTS: in cursive a letter and its ascender
+        are one stroke, so following components keeps ascenders that a polygon
+        mask slices off). The verdict held. WEIGHED against "if I ask are you
+        sure, re-derive from evidence": a conclusion reached with a tool you
+        have just proven broken must be re-run before it is relied on, even
+        when you expect the same answer - especially when it is about to
+        become a recommendation Derek acts on.
+    (f) NEW DEFECT, KEEP IT: THE BLACK SCAN BORDER IS NOT INK. Both German
+        frames measure ~24% "ink" at the standard THR=60 and only ~4-7% of
+        that is writing; the rest is the scanner surround. On the step-1
+        target this was INVISIBLE because the PAGE XML polygons masked it
+        away - so it will bite the first transcript-free cutter, and it did
+        (all 32 line bands merged into one). Drop it as one huge connected
+        component before any projection.
+    (g) SCOPE: "nothing else" was said twice and honoured - no steps 2-5, no
+        standing dig, no round-robin, no publish/close_print, record/ never
+        written (verified: empty diff against the session baseline). Where the
+        session came CLOSE to exceeding it - building a cutter for a
+        same-hand substitute frame Derek had not approved - it stopped and
+        reported instead. A same-hand source does exist on disk
+        (03160_08_0026 = the collection's '08_0026_folios46-47.jpg', a 1777
+        folio pair, nearest of 326 local frames by scan signature, hand
+        matching by eye, and with NO local transcript, which closes (a) at
+        source). It was NOT used: it is not the folio he named, and it
+        carries a death entry reading 'Elisabetha Schmittin' / 'nata
+        G|Bruennerin' - the exact cells C019 and C035 turn on. A control must
+        never hand a reader the cell the chart turns on. LEAD ONLY, not acted
+        on, must not move the chart.
+
+    STILL DEREK'S CALL, carried forward unchanged from 22.14(1)(a): an
+    "unresolved" control is scored identically to a WRONG one, so the gate
+    VOIDs a principled refusal and passes a reader willing to guess. Untouched
+    again this session, deliberately.
+
+    STRUCTURE-RULE NOTE: this file is now ~950 lines against its own ~400-line
+    rule. The 22.x block is standing clarification and belongs here; section
+    4's dated queues and section 3's night-shift narrative remain the archive
+    candidates (22.12(5) asked for this two sessions ago and it is still owed).
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
