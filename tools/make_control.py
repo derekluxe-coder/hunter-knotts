@@ -144,8 +144,13 @@ def candidates(im, lines, min_freq, exclude=None, only=None):
     for ln in lines:
         for tok in re.findall(tok_re, ln["text"]):
             freq[tok.lower()] = freq.get(tok.lower(), 0) + 1
-    good = {w for w, n in freq.items() if n >= min_freq} | \
-           {w for w in FORMULA if freq.get(w, 0) >= 1}
+    if only:
+        # an explicit ask bypasses the frequency floor but still must be a
+        # word the transcript actually contains (nothing to cut otherwise)
+        good = {w.lower() for w in only} & set(freq)
+    else:
+        good = {w for w, n in freq.items() if n >= min_freq} | \
+               {w for w in FORMULA if freq.get(w, 0) >= 1}
     # 14 Sep, the duplicate-card lesson (NEXT_SESSION 22.12b): a wider pool
     # must mean NEW INK, not new filenames. candidates() keeps one pick per
     # word, so re-running a stem re-cuts the same words under new timestamps
@@ -154,8 +159,6 @@ def candidates(im, lines, min_freq, exclude=None, only=None):
     # explicit ask. Both match lowercase.
     if exclude:
         good -= {w.lower() for w in exclude}
-    if only:
-        good &= {w.lower() for w in only}
     picks = []
     import statistics
     med_h = statistics.median(ln["h"] for ln in lines) if lines else 100
@@ -291,6 +294,17 @@ def _selftest():
         ranked2 = candidates(im2, lines2, min_freq=1)
         results.append(("one-word-per-line cell yields a candidate (fix 2)",
                         any("zimmermann" in p["word"].lower() for p in ranked2)))
+        # 14 Sep fix 5: exclude= drops carded words so a pool widens with NEW
+        # ink; only= restricts to an explicit ask
+        ranked3 = candidates(im2, lines2, min_freq=1,
+                             exclude={"zimmermann", "kaspar"})
+        results.append(("exclude drops already-carded words (fix 5)",
+                        not any("zimmermann" in p["word"].lower()
+                                for p in ranked3)))
+        ranked4 = candidates(im2, lines2, min_freq=99, only={"Zimmermann"})
+        results.append(("only= overrides frequency floor (fix 5)",
+                        any("zimmermann" in p["word"].lower()
+                            for p in ranked4)))
         # fix 4: the ACTUAL guard — the cut loop waits for a fresh second when
         # this second's first card already exists. Simulate it directly: plant
         # this-second's card, run the guard loop, assert it moved to a new ts.
@@ -326,6 +340,14 @@ def main() -> int:
     ap.add_argument("--top", type=int, default=6)
     ap.add_argument("--min-freq", type=int, default=3)
     ap.add_argument("--scale", type=int, default=3)
+    ap.add_argument("--words", default=None,
+                    help="comma-separated words to cut (case-insensitive); "
+                         "overrides ranking filter, still must appear in the "
+                         "transcript")
+    ap.add_argument("--force", action="store_true",
+                    help="re-cut words already carded for this stem (default: "
+                         "skip them so a pool widens with NEW ink, not "
+                         "re-issued filenames - 13 Sep duplicate-card lesson)")
     ap.add_argument("--backfill-clahe", action="store_true",
                     help="ignore --stem: add missing CLAHE witnesses for all "
                          "raw control cards already in the manifest")
@@ -377,7 +399,27 @@ def main() -> int:
     lines = parse_lines(page_xml)
     if not lines:
         print("REFUSED: PAGE XML has no readable lines"); return 2
-    ranked = candidates(im, lines, a.min_freq)[:a.top]
+    # words already carded for this stem: skip them unless --force, so
+    # "widen the pool" means new ink (a re-issue under a new timestamp is
+    # pixel-identical and adds nothing - measured 13 Sep, three of six
+    # "new" cards were byte-identical re-issues).
+    carded = set()
+    for l in MANIFEST.open(encoding="utf-8"):
+        if not l.strip():
+            continue
+        e = json.loads(l)
+        f = e.get("file", "")
+        if e.get("base_id") == a.stem and f.startswith("ctrl_") \
+                and not f.endswith("_clahe.jpg"):
+            m = re.search(r"word=(\S+)", e.get("purpose", ""))
+            if m:
+                carded.add(m.group(1).lower())
+    exclude = None if a.force else (carded or None)
+    only = [w.strip() for w in a.words.split(",")] if a.words else None
+    if exclude and not only:
+        print(f"skipping already-carded words for {a.stem}: "
+              f"{', '.join(sorted(exclude))}")
+    ranked = candidates(im, lines, a.min_freq, exclude=exclude, only=only)[:a.top]
     if not ranked:
         print("REFUSED: no consistent candidate words found"); return 2
 
