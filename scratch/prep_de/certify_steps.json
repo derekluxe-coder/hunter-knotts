@@ -46,13 +46,11 @@
   "2": {
     "name": "the 1779 marriage entry",
     "frame": "scratch/matricula/225_folio43_1779.jpg",
-    "region": [
-      1620,
-      610,
-      900,
-      340
-    ],
-    "scale": 4,
+    "region": [1460, 560, 1400, 425],
+    "pad": 0,
+    "region_note": "14 Sep, re-aimed from PAGE XML (scratch/tk_results/225_folio43_1779.page.xml) BEFORE any reader was spent. The previous region [1620,610,900,340] was wrong on BOTH axes and would have handed both families a truncated entry: (a) HORIZONTAL - the entry's lines run to x2840, but region+pad ended at x2544, cutting ~300px off the RIGHT of every single line, pure loss with no upside; (b) VERTICAL - it began at y610 and clipped the groom's line 'Caspar Glueckart honestus Adolphus et honesti Joannis' (y572-691). New band x1460-2860, y560-985 holds EIGHT lines whole: Hamprecht (the place column, x1476-1720), the day number xxvj, and the six entry lines from 'Caspar Glueckart...' through 'et Joannes Georgius Krezer' (y868-971).",
+    "residual_note": "As on step 1, no rectangle is clean here - the lines interleave. Unavoidably clipped: 'Andreas Leueffart hujus: astitit Parochas' (y533-638, the tail of the entry ABOVE) at the top edge, and the marginal date '21. April 1754' (y907-1002) at the bottom right. Both are fragments, neither is a whole line, and readers are told to name clipped neighbours rather than fold them in.",
+    "scale": 3,
     "script": "a 1779 Latin marriage entry in German parish handwriting",
     "questions": [
       "Transcribe the groom's entry exactly - name, parents, origin.",
