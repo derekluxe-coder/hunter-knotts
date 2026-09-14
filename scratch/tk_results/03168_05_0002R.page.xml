@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_03:36</Creator>
+        <Created>2026-09-14T03:36:10.628+02:00</Created>
+        <LastChange>2026-09-14T03:36:30.037+02:00</LastChange>
+        <TranskribusMetadata docId="18848575" pageId="127342514" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=XEBKXQLEYBHMCFWHJJDAFIFW" imageId="108567135"/>
+    </Metadata>
+    <Page imageFilename="03168_05_0002R.jpg" imageWidth="1737" imageHeight="2982">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="134,842 134,992 216,992 216,842"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="129,970 144,969 167,947 198,978 214,973 214,901 204,906 180,904 170,911 158,907 153,912 139,898 129,898"/>
+                <Baseline points="134,942 161,942 188,942 216,942"/>
+                <TextEquiv>
+                    <Unicode>.</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="288,460 288,912 888,912 888,460"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="683,530 705,519 715,527 750,523 771,536 793,523 823,539 855,524 887,537 887,418 835,443 801,429 762,442 748,435 732,449 683,444"/>
+                <Baseline points="688,492 713,492 738,492 763,492 788,491 813,490 838,492 863,492 888,492"/>
+                <TextEquiv>
+                    <Unicode>Novr 45</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="283,656 378,658 393,673 419,660 479,693 533,664 617,675 642,665 641,604 616,611 598,595 529,587 448,610 364,571 321,605 282,603"/>
+                <Baseline points="288,646 313,648 338,648 364,648 389,648 415,648 440,648 466,650 491,650 516,650 542,651 567,651 593,650 618,650 644,648"/>
+                <TextEquiv>
+                    <Unicode>Kaspar Gerhard</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="321,730 348,736 366,754 416,733 484,753 507,735 558,735 587,719 588,687 514,667 483,693 441,680 415,693 381,672 322,691"/>
+                <Baseline points="326,718 352,720 378,718 405,718 431,718 458,718 484,718 510,717 537,716 563,714 590,712"/>
+                <TextEquiv>
+                    <Unicode>Anna Koch</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="331,869 367,842 407,853 446,838 502,839 549,877 601,834 664,854 711,823 712,779 676,755 618,756 576,784 500,744 469,774 417,770 332,800"/>
+                <Baseline points="336,836 361,835 386,834 411,836 436,834 461,833 486,832 511,832 536,832 561,832 586,830 611,830 636,830 661,830 686,830 712,828"/>
+                <TextEquiv>
+                    <Unicode>Matthaeus Gerhard</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="301,906 385,927 435,913 485,922 512,903 730,914 724,846 690,864 600,834 540,880 487,878 430,843 301,844"/>
+                <Baseline points="306,892 331,895 356,896 381,897 406,898 431,898 456,898 481,898 506,898 531,897 556,896 581,896 606,894 631,894 656,894 681,894 706,893 732,892"/>
+                <TextEquiv>
+                    <Unicode>Katharina Hochreiz</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="874,628 874,729 1284,729 1284,628"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="930,697 958,674 999,687 1039,671 1080,682 1186,668 1237,678 1248,672 1247,618 1189,615 1170,627 1131,600 1088,607 1064,590 1007,601 993,589 928,610"/>
+                <Baseline points="934,654 960,656 986,656 1013,657 1039,658 1065,658 1092,659 1118,660 1144,660 1171,660 1197,660 1223,660 1250,660"/>
+                <TextEquiv>
+                    <Unicode>Georg Hochrein</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="870,730 892,721 921,741 979,736 1083,761 1197,726 1253,739 1282,727 1281,678 1186,668 1108,687 1071,674 999,687 967,672 918,700 869,666"/>
+                <Baseline points="874,706 899,709 925,711 950,713 976,715 1002,716 1027,716 1053,716 1079,716 1104,716 1130,716 1155,716 1181,716 1207,716 1232,714 1258,714 1284,716"/>
+                <TextEquiv>
+                    <Unicode>Barbara Horn</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="1368,132 1368,290 1482,290 1482,132"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1363,239 1390,239 1402,248 1411,244 1438,259 1449,255 1456,262 1465,254 1481,254 1477,186 1466,191 1437,188 1419,193 1406,183 1391,183 1386,189 1360,179"/>
+                <Baseline points="1368,232 1396,236 1425,238 1453,238 1482,240"/>
+                <TextEquiv>
+                    <Unicode>198</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

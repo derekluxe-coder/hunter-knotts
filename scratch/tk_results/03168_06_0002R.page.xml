@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=14_09_2026_03:36</Creator>
+        <Created>2026-09-14T03:36:17.766+02:00</Created>
+        <LastChange>2026-09-14T03:36:40.623+02:00</LastChange>
+        <TranskribusMetadata docId="18848595" pageId="127342573" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=KGKWHXIQHVRERCZHXJLHOGKO" imageId="108567194"/>
+    </Metadata>
+    <Page imageFilename="03168_06_0002R.jpg" imageWidth="1742" imageHeight="2972">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="294,376 294,883 808,883 808,376"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="623,437 637,440 722,416 745,430 767,433 788,421 804,429 812,335 796,337 786,325 749,334 743,328 695,352 629,358"/>
+                <Baseline points="630,416 655,418 680,418 706,414 731,411 757,409 782,408 808,406"/>
+                <TextEquiv>
+                    <Unicode>Nov. 62.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="289,745 442,765 488,744 542,754 592,733 643,755 747,730 751,634 622,659 533,646 489,618 363,628 295,607"/>
+                <Baseline points="294,742 319,741 344,739 370,738 395,738 420,736 446,734 471,733 496,731 522,730 547,730 572,730 598,728 623,726 648,726 674,725 699,724 724,724 750,724"/>
+                <TextEquiv>
+                    <Unicode>Johannes Hemmerich</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="295,810 501,815 603,795 653,822 714,798 802,797 804,723 643,756 592,733 519,769 465,750 427,778 362,752 296,766"/>
+                <Baseline points="300,808 325,806 350,806 375,805 400,804 426,803 451,802 476,800 501,798 526,797 552,796 577,795 602,794 627,794 652,792 678,792 703,792 728,791 753,790 778,789 804,786"/>
+                <TextEquiv>
+                    <Unicode>Anna Doroth. Heidenreich</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="302,897 337,881 390,898 431,873 481,882 513,866 568,888 626,881 663,908 718,874 753,882 756,818 689,805 652,822 602,795 535,830 507,811 305,823"/>
+                <Baseline points="308,868 334,868 360,868 387,868 413,867 439,865 466,864 492,864 518,862 545,860 571,858 597,858 624,857 650,856 676,856 703,856 729,854 756,852"/>
+                <TextEquiv>
+                    <Unicode>Anna Maria Kretzer</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="926,694 926,811 1320,811 1320,694"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="921,725 982,733 1028,770 1049,755 1111,770 1148,740 1193,734 1241,772 1286,741 1319,746 1318,682 1221,653 1116,681 920,657"/>
+                <Baseline points="926,724 952,727 978,728 1004,728 1031,728 1057,728 1083,728 1109,730 1136,730 1162,730 1188,731 1214,732 1241,732 1267,731 1293,730 1320,732"/>
+                <TextEquiv>
+                    <Unicode>Joh. Georg Kretzer</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="931,812 986,835 1015,825 1108,847 1181,814 1234,821 1263,803 1295,805 1294,756 1242,772 1135,747 1108,771 1070,758 1026,771 930,721"/>
+                <Baseline points="936,788 961,790 987,790 1013,790 1038,791 1064,793 1090,794 1116,794 1141,796 1167,796 1193,795 1218,795 1244,796 1270,795 1296,792"/>
+                <TextEquiv>
+                    <Unicode>Doroth Glückert</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1318,166 1318,324 1408,324 1408,166"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1311,302 1316,303 1369,274 1387,276 1396,270 1406,271 1410,220 1368,207 1357,212 1353,208 1337,214 1318,213"/>
+                <Baseline points="1318,274 1348,270 1378,266 1408,268"/>
+                <TextEquiv>
+                    <Unicode>32</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
