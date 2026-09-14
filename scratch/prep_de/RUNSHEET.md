@@ -154,7 +154,10 @@ and no vote was spent. What follows is measured, not judged.
 own-ink extent plus 46 px of clamped headroom: **129 px tall against the 66 px
 staged** (`scratch/prep_de/_tokcand_14sep_00.jpg`). The token is unchanged — a
 minim run with one terminal loop. Contamination is not the problem either:
-0.00% foreign ink over the token's own columns, and the only intruder anywhere
+**1.16% foreign ink over the staged box** (the cutter's own manifest figure —
+the "1.2%" 22.14(1) quotes) and **0.00% over the token's own columns** (this
+session's polygon-masked measure). Two boxes, two honest numbers, one
+conclusion — do not read them as a contradiction. The only intruder anywhere
 near it is the 4 px sliver of the `1776` marginal annotation (PAGE XML puts
 that annotation at x620-740 y210-281; the card is x736-937 y163-228). So
 22.14(1)'s "not a card defect" is **CONFIRMED by a second, independent
