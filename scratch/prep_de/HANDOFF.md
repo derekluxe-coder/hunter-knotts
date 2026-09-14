@@ -1037,3 +1037,22 @@ sweep restores them - so worst case ~4 cr, well inside the ~170 remaining (Oct 1
 on this plan); Derek checked the Transkribus web UI. Authorization given for
 thread-critical reads while the Opus session certifies. Policy stays
 certify-first; breadth only after the thread-critical pile shrinks.
+
+## 10. MATRICULA FETCH METHOD — OWED DOCUMENTATION (13 Sep ~21:50)
+
+The 8 missing vol-03 tail frames (03168_03_0028-0035, full pages + R halves)
+cannot be fetched because the URL pattern the original fetcher used was not
+recorded. What is known:
+- Source: matricula-online.eu (free, no login)
+- Register: Bamberg diocese / Humprechtshausen St. Jakobus / 03168-03
+- The register PAGE (https://matricula-online.eu/D/Bamberg/humprechtshausen-st-jakobus/03168-03/)
+  is an HTML page with a JavaScript viewer — image URLs are constructed at
+  runtime, NOT embedded in the raw HTML.
+- Direct URL guesses under data.matricula-online.eu returned 404.
+- TO SOLVE: open the register page in the RESEARCH BROWSER, let the viewer
+  load, and capture the network requests (or inspect the JavaScript source
+  for the image URL construction pattern). The frames are free once the
+  pattern is known.
+- These frames are BREADTH (BR-block continuation tables pp.130-137), not
+  thread-critical. Thread-critical reads for the W-households and vol-04
+  left pages are ALREADY DONE.
