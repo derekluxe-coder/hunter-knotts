@@ -1,13 +1,10 @@
 {
   "1": {
-    "name": "the 1777 Kaspar entry (single entry, re-staged 13 Sep evening)",
+    "name": "the 1777 Kaspar entry (single entry, pad-fixed 13 Sep night)",
     "frame": "scratch/matricula/216_folio97_1777.jpg",
-    "region": [
-      1840,
-      995,
-      980,
-      285
-    ],
+    "region": [1840, 1005, 980, 195],
+    "pad": 20,
+    "region_note": "tightened to the 6-Feb entry's own lines (y1005-1200 per the session's PAGE-XML measurement) and pad capped at 20: the 13 Sep PM attempts rendered 980x285 as 1178x483 because the engine default pad (35% of short side = 99px/side) doubled the band and dragged in 6 neighbour lines - the session's root-cause finding. With pad 20 the rendered band is ~1035x235.",
     "region_note": "right page only, the four lines of the Anna Dorothea entry (y 1015-1260 per PAGE XML: date/child line, Kaspar line, filia legitima line, godparent line). The 13 Sep PM first attempt used [1567,1010,1448,330] - three entries across both pages - and both readers transcribed three baptisms; the session diagnosed the framing and the infra lane re-staged it.",
     "scale": 4,
     "script": "an 1777 Latin baptism entry in German parish handwriting",

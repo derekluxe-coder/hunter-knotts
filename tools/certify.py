@@ -135,6 +135,13 @@ def cmd_ask(n, qnum=1):
                "--image", s["frame"],
                "--region", ",".join(str(v) for v in s["region"]),
                "--scale", str(s["scale"]),
+               # 13 Sep, the session's diagnosis: the engine's default pad is
+               # 35% of the SHORT side -- on a ~285px band that is 99px/side,
+               # which DOUBLED the target height and dragged in 6 neighbour
+               # lines (both readers read three entries; the run-sheet's
+               # regions are hand-aimed and want tight framing). Per-step pad,
+               # default 24 -- override in certify_steps.json via "pad".
+               "--pad", str(s.get("pad", 24)),
                "--question", q,
                "--script", s["script"]]
     for c in controls:
