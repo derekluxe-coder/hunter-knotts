@@ -1,11 +1,11 @@
 {
   "1": {
-    "name": "the 1777 Kaspar entry (single entry, pad-fixed 13 Sep night)",
+    "name": "the 1777 Kaspar entry (single entry, band measured against PAGE XML)",
     "frame": "scratch/matricula/216_folio97_1777.jpg",
-    "region": [1840, 1005, 980, 195],
-    "pad": 20,
-    "region_note": "tightened to the 6-Feb entry's own lines (y1005-1200 per the session's PAGE-XML measurement) and pad capped at 20: the 13 Sep PM attempts rendered 980x285 as 1178x483 because the engine default pad (35% of short side = 99px/side) doubled the band and dragged in 6 neighbour lines - the session's root-cause finding. With pad 20 the rendered band is ~1035x235.",
-    "region_note": "right page only, the four lines of the Anna Dorothea entry (y 1015-1260 per PAGE XML: date/child line, Kaspar line, filia legitima line, godparent line). The 13 Sep PM first attempt used [1567,1010,1448,330] - three entries across both pages - and both readers transcribed three baptisms; the session diagnosed the framing and the infra lane re-staged it.",
+    "region": [1840, 1015, 980, 245],
+    "pad": 0,
+    "region_note": "right page only, the five TextLines of the Anna Dorothea entry, y1015-1260 exactly as PAGE XML bounds them (scratch/tk_results/216_folio97_1777.page.xml): 1015-1161 date/child, 1019-1111 baptizata, 1082-1175 Kaspar, 1128-1218 filia legitima, 1161-1260 godparent. All five polygons lie WHOLLY inside the band, ascenders and descenders included, so pad 0 clips nothing - and pad 0 is the only value that does not import a neighbour, because this frame's TextLines INTERLEAVE vertically: 'Kaspars Gerhard comminitatis futuro' (y957-1050) from the entry ABOVE overlaps any band that starts before 1050.",
+    "pad_note": "13 Sep night, MEASURED, superseding the earlier 'pad capped at 20' note (which was a duplicate JSON key, silently shadowed, and its predicted ~1035x235 band was never measured): --pad never took effect at all. reading_engine.fetch_crop passed it as pad_region's MINIMUM while frac stayed 0.35, so max(20, 35% of short side) = 68px/side. Rendered t1.jpg proved it: r0480 980x285 -> 4720x1940 at scale 4 = 100px/side (35% of 285); r0482 980x195 -> 4464x1324 = 68px/side (35% of 195). Never 20. That 68px band ran y937-1268 and swallowed the COMPLETE 'Kaspars Gerhard...' line above - a second Kaspar, inside the question that asks which Kaspar the entry names (C035 two-Kaspars). Engine fixed so an explicit --pad N means exactly N (selftest: 'pad: explicit pad smaller than 35% is honoured'); this step uses 0 and the band is now the XML extent itself.",
     "scale": 4,
     "script": "an 1777 Latin baptism entry in German parish handwriting",
     "questions": [
