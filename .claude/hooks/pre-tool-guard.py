@@ -69,6 +69,7 @@ UNIX_DELETION_PATTERNS = [
 # First word of a segment assembled from splice/substitution glue (`r$(...)m`,
 # `` r`echo m` ``, `r$'m'`) followed by a recursive flag: the command word is
 # being built dynamically, which no literal pattern can see through.
+QUOTED_LITERAL_CMD = re.compile(r"""^\s*(["'])[^"'$`]+\1(?:\s|$)""")
 SPLICED_CMD_RECURSIVE = re.compile(
     r"^\s*[\w.\\/:-]*[`'\"$][^|;&]*\s-{1,2}[a-zA-Z]*r[a-zA-Z]*\b", re.IGNORECASE)
 
@@ -555,7 +556,13 @@ def command_is_dangerous(command: str, segments):
                 return "deletion command smuggled through a variable assignment"
             if VAR_CMD_RECURSIVE.search(segment):
                 return "variable-indirected command with recursive flags"
-            if SPLICED_CMD_RECURSIVE.search(segment):
+            # 14 Sep: a command word that is one complete quoted LITERAL
+            # ("C:/Program Files/x.exe" ..., no $ ` inside) is a path, not a
+            # splice; SPLICED_CMD_RECURSIVE otherwise denied every quoted
+            # interpreter path followed by a flag containing 'r' (--version,
+            # --porcelain, -r) whenever another suspect word shared the line.
+            if (not QUOTED_LITERAL_CMD.match(segment)
+                    and SPLICED_CMD_RECURSIVE.search(segment)):
                 return "spliced/substituted command word with recursive flags"
 
     # `echo rm -rf x | bash` (and | ssh host bash, or a herestring feeding

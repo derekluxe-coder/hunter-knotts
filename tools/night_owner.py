@@ -101,6 +101,19 @@ def main():
     if newest is not None and now - newest <= window:
         signs.append(f"record/ data file touched {int((now-newest).total_seconds()//60)} min ago "
                      f"(newest: {max(os.listdir(rec), key=lambda x: os.path.getmtime(os.path.join(rec, x)) if os.path.isfile(os.path.join(rec, x)) else 0)})")
+    # 14 Sep: a headless night shift that has not yet touched record/ is
+    # invisible to every signal above, so a second scheduler firing at the
+    # same minute could pass QUIET beside it. night_run.bat writes this marker
+    # at start and removes it at exit; the shift's own processes inherit
+    # HK_NIGHT_SHIFT=1 and skip the marker (it is theirs).
+    marker = os.path.join(ROOT, "out", "night_running.marker")
+    if os.path.isfile(marker) and not os.environ.get("HK_NIGHT_SHIFT"):
+        try:
+            age = now - dt.datetime.fromtimestamp(os.path.getmtime(marker))
+            if age <= dt.timedelta(hours=8):
+                signs.append(f"night shift running (out/night_running.marker, {int(age.total_seconds()//60)} min old)")
+        except OSError:
+            pass
     if signs:
         print(f"NIGHT OWNER: ACTIVE — another session appears to be working the record (window {a.minutes} min):")
         for s in signs[:8]:

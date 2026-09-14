@@ -189,9 +189,6 @@ def cmd_submit(argv):
               f"(TK_CREDIT_CAP={CREDIT_CAP}). Reconcile what exists first."); return 2
 
     title = a.title or img.stem
-    print(f"uploading {img.name} (model {a.model}) ...")
-    # register the doc WITHOUT waiting for recognition: uploads/s3 starts the
-    # job server-side; we capture the docId and return immediately.
     import urllib.parse
     import uuid
     from PIL import Image
@@ -205,6 +202,9 @@ def cmd_submit(argv):
     if not ok:
         print(f"REFUSED: {img.name} {why}"); return 2
     print(f"ink profile {img.name}: {why}")
+    print(f"uploading {img.name} (model {a.model}) ...")
+    # register the doc WITHOUT waiting for recognition: uploads/s3 starts the
+    # job server-side; we capture the docId and return immediately.
     name = img.name
     key = "578865-" + str(int(time.time() * 1000)) + "/" + name
     q = urllib.parse.urlencode({"filename": key, "type": "image/jpeg",

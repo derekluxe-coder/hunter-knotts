@@ -64,6 +64,12 @@ if errorlevel 1 (
     goto :commit_and_exit
 )
 
+rem 14 Sep: announce the shift to night_owner.py (scheduler-collision fix);
+rem our own children inherit HK_NIGHT_SHIFT=1 and ignore this marker.
+if not exist "%REPO%\out" mkdir "%REPO%\out"
+echo %DATE% %TIME% night shift pid-less marker > "%REPO%\out\night_running.marker"
+set HK_NIGHT_SHIFT=1
+
 rem THE PERMISSION ALLOWLIST FOR THE HEADLESS SHIFT. Without it the run is a
 rem no-op: -p --permission-mode acceptEdits auto-DENIES every Bash call (edits
 rem are the only tool that works), so on 12 Sep every "python tools\*.py" came
@@ -139,6 +145,7 @@ git -C "%REPO%" diff --cached --quiet HEAD
 if errorlevel 1 git -C "%REPO%" commit -m "night run WIP checkpoint (record, harness, night artifacts)" >> "%LOG%" 2>&1
 git -C "%REPO%" push origin main >> "%LOG%" 2>&1
 
+if exist "%REPO%\out\night_running.marker" del /q "%REPO%\out\night_running.marker"
 powercfg /requestsoverride PROCESS cmd.exe >> "%LOG%" 2>&1
 echo [%TIME%] night_run end >> "%LOG%"
 endlocal

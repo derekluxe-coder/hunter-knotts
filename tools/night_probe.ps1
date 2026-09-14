@@ -26,13 +26,39 @@ $prompt = 'Run this one command and reply with its first line only: python tools
 Remove-Item -LiteralPath $ProbeLog -ErrorAction SilentlyContinue
 $probeErr = "$ProbeLog.err"
 
+# 14 Sep: 'claude' on PATH resolves to the extensionless npm sh shim, which
+# CreateProcess cannot run (rc 125 every night). Resolve the real launcher:
+# claude.cmd wraps node_modules/@anthropic-ai/claude-code/bin/claude.exe.
+$cmdShim = Get-Command 'claude.cmd' -ErrorAction SilentlyContinue
+$exe = $null
+if ($cmdShim) {
+    $cand = Join-Path (Split-Path -Parent $cmdShim.Source) 'node_modules/@anthropic-ai/claude-code/bin/claude.exe'
+    if (Test-Path -LiteralPath $cand) { $exe = $cand }
+}
+if (-not $exe) {
+    $exeCmd = Get-Command 'claude.exe' -ErrorAction SilentlyContinue
+    if ($exeCmd) { $exe = $exeCmd.Source }
+}
+if (-not $exe) {
+    "LAUNCH FAILED: no claude.exe found (claude.cmd shim or PATH)" | Out-File -LiteralPath $ProbeLog -Encoding utf8
+    exit 125
+}
+
+# Windows PowerShell 5.1 joins -ArgumentList with spaces and never quotes, so
+# every element that contains whitespace or quotes must be pre-quoted.
+function Q([string] $s) {
+    if ($s -match '[\s"]') { return '"' + ($s -replace '"', '\"') + '"' }
+    return $s
+}
+$argv = @('-p', (Q $prompt),
+          '--model', 'opus',
+          '--max-turns', '4',
+          '--permission-mode', 'acceptEdits',
+          '--allowed-tools', (Q $AllowTools))
+
 try {
-    $p = Start-Process -FilePath 'claude' `
-        -ArgumentList @('-p', $prompt,
-                        '--model', 'opus',
-                        '--max-turns', '4',
-                        '--permission-mode', 'acceptEdits',
-                        '--allowed-tools', $AllowTools) `
+    $p = Start-Process -FilePath $exe `
+        -ArgumentList $argv `
         -RedirectStandardOutput $ProbeLog `
         -RedirectStandardError $probeErr `
         -WindowStyle Hidden -PassThru
