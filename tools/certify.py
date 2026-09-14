@@ -364,7 +364,15 @@ def main():
     if a[0] == "eye" and len(a) >= 3:
         return cmd_eye(a[1], a[2:])
     if a[0] == "ask" and len(a) >= 2:
-        return cmd_ask(a[1], int(a[2]) if len(a) > 2 else 1)
+        ne = None
+        if "--new-evidence" in a:
+            i = a.index("--new-evidence")
+            if i + 1 >= len(a):
+                print("--new-evidence needs the reason in the next argument")
+                return 2
+            ne = a[i + 1]
+            a = a[:i] + a[i + 2:]
+        return cmd_ask(a[1], int(a[2]) if len(a) > 2 else 1, new_evidence=ne)
     if a[0] == "collect" and len(a) >= 2:
         return cmd_collect(a[1])
     if a[0] == "register" and len(a) >= 2:
