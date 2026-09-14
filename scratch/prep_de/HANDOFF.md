@@ -1030,3 +1030,10 @@ sweep restores them - so worst case ~4 cr, well inside the ~170 remaining (Oct 1
   same second OVERWRITE each other (bit this session: 0009R's first wide run
   was clobbered by 0019L; re-cut after). Manifest keeps both base_ids - newest
   timestamp per base_id wins.
+
+## 9. CREDIT BALANCE CONFIRMED (13 Sep ~21:30 ET, from Derek directly)
+
+**223 credits.** API cannot show the balance (verified: all endpoints 401/404
+on this plan); Derek checked the Transkribus web UI. Authorization given for
+thread-critical reads while the Opus session certifies. Policy stays
+certify-first; breadth only after the thread-critical pile shrinks.
