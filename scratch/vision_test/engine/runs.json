@@ -16027,5 +16027,93 @@
   },
   "answer": "Ibidem 24 Jan: nat[us] [cut] / Kasparus Jacob: Butheller et Evae / conjugū natae(?) Hoch[minims unresolved]in levante / Kasparo Gerhard cōmunitatis fabro / baptisante ut supra. / Ibidem 6 Feb: nata est Anna Dorothea / Kaspari Grünner(?B) et Annae natae / Heinleinin conjugū filia legitima / levante Anna End[re]ssin solutā / Bpt:zante ut supra / Kleinsteinbach 28 Februarij nata est Maria / Kunegunda honesti viri Bernardi Jacob / [cut] natae Hö[?]erin conjugū fili[a] [cut]",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0482_20260913_215925",
+  "target_id": "s1q1",
+  "reader": "cowork-opus",
+  "ts": "20260913_215925",
+  "new_evidence": "MEASURED, not a re-roll: the band both prior fable votes were cut from never matched the run sheet. reading_engine passed --pad as pad_region MINIMUM against a 0.35 fraction, so any pad below 35 percent of the short side was silently discarded. From the ledger: r0479 cut at [1452,895,1678,560], r0480 at [1740,895,1180,485] - y-bands of 560px and 485px spanning the entry above and the two below, which is why both readers transcribed three baptisms. The entry itself is y1015-1260 per PAGE XML = 245px. Engine now fixed so an explicit --pad N means exactly N (pinned by reading_engine selftest); step 1 re-cut to [1840,1015,980,245] pad 0, the XML extent itself, verified by render at 980x245. The pad that swallowed a COMPLETE neighbouring line from the entry above is gone.",
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1840,
+    1015,
+    980,
+    245
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_194702_03.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "control_readings": {
+   "c1": "Ibidem",
+   "c2": "unresolved"
+  },
+  "answer": "Ibidem 6. Febr: nata est Anna Dorothea / Kaspari B⟨r⟩ünner et Agnetis natae / ⟨H⟩einleinin ⟨…⟩ fabri lapicid⟨ae⟩ / Levante Anna ⟨…⟩ ⟨uxore?⟩ Kaspari Schlicht⟨er⟩ — top two lines (\"…Stephano Gerhard…\", \"…testificante obstetrice.\") and the bottom stroke-tips are clipped neighbouring entries, excluded",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0483_20260913_215925",
+  "target_id": "s1q1",
+  "reader": "cowork-fable",
+  "ts": "20260913_215925",
+  "new_evidence": "MEASURED, not a re-roll: the band both prior fable votes were cut from never matched the run sheet. reading_engine passed --pad as pad_region MINIMUM against a 0.35 fraction, so any pad below 35 percent of the short side was silently discarded. From the ledger: r0479 cut at [1452,895,1678,560], r0480 at [1740,895,1180,485] - y-bands of 560px and 485px spanning the entry above and the two below, which is why both readers transcribed three baptisms. The entry itself is y1015-1260 per PAGE XML = 245px. Engine now fixed so an explicit --pad N means exactly N (pinned by reading_engine selftest); step 1 re-cut to [1840,1015,980,245] pad 0, the XML extent itself, verified by render at 980x245. The pad that swallowed a COMPLETE neighbouring line from the entry above is gone.",
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1840,
+    1015,
+    980,
+    245
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_194702_03.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Ibidem",
+   "c2": "parocho"
+  },
+  "answer": "Ibidem 6. Febr: nata est Anna Dorothea Kaspari Grünner et Annae natae Heinleinin conjugum filia legitima, levante Anna Endressin soluta",
+  "confidence": "medium"
  }
 ]

@@ -1,0 +1,28 @@
+{
+ "run_id": "r0484_20260914_015758",
+ "target_id": "s2q1",
+ "reader": "cowork-fable",
+ "ts": "20260914_015758",
+ "new_evidence": null,
+ "target_spec": {
+  "image": "scratch/matricula/225_folio43_1779.jpg",
+  "base": null,
+  "region": [
+   1460,
+   560,
+   1400,
+   425
+  ],
+  "scale": 3,
+  "padded": false
+ },
+ "control_specs": [
+  {
+   "image": "scratch/mcp_crops/ctrl_20260913_220934_11.jpg",
+   "base": null,
+   "region": null,
+   "scale": 1,
+   "padded": false
+  }
+ ]
+}
