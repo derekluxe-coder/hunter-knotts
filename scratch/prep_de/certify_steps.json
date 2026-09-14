@@ -59,38 +59,28 @@
     ],
     "controls": [
       {
-        "card": "ctrl_20260911_185419_00",
-        "expect": "nata"
-      },
-      {
-        "card": "ctrl_20260911_185419_01",
-        "expect": "Joannes"
-      },
-      {
-        "card": "ctrl_20260911_185419_02",
-        "expect": "Georgius"
-      },
-      {
-        "card": "ctrl_20260911_185419_03",
-        "expect": "conjugum"
-      },
-      {
-        "card": "ctrl_20260913_220934_00",
-        "expect": "Hamprecht"
-      },
-      {
-        "card": "ctrl_20260913_220934_03",
-        "expect": "Krezer"
-      },
-      {
-        "card": "ctrl_20260913_220934_05",
-        "expect": "henried"
-      },
-      {
         "card": "ctrl_20260913_220934_11",
         "expect": "Hamprect"
       }
     ],
+    "controls_blocked": "STEP 2 CANNOT BE ASKED YET: it has ONE valid control and the chain requires TWO. Seven of the eight staged cards were voided by the 14 Sep eye-and-geometry pass (below). A second card must be cut from CLEAN ink OUTSIDE the target band x1460-2860 y560-985 before any reader is spent on this step.",
+    "controls_void_14sep": {
+      "circular_inside_target_band": {
+        "cards": ["ctrl_20260911_185419_01", "ctrl_20260911_185419_02",
+                  "ctrl_20260913_220934_00", "ctrl_20260913_220934_03"],
+        "reason": "Cut from INSIDE the step-2 target band (Joannes [1784,807], Georgius [2013,807], Hamprecht [1476,552], Krezer [2198,807]; band x1460-2860 y560-985). A control cut from the target is circular: the reader calibrates on ink it then meets again inside the target, which both destroys the control's independence and hands over part of the answer - Krezer and Joannes/Georgius ARE the two witnesses the step's third question asks for. Step 1's own manifest set the standard explicitly ('clear of the step-1 target region'); these breach it. NOTE: ctrl_20260913_220934_03 (Krezer) is a clean, well-cut single word by eye - it is voided for GEOMETRY, not for quality, and would be a good control for any step whose target is elsewhere on this frame."
+      },
+      "pre_fix_batch_mispaired": {
+        "cards": ["ctrl_20260911_185419_00", "ctrl_20260911_185419_01",
+                  "ctrl_20260911_185419_02", "ctrl_20260911_185419_03"],
+        "reason": "THE WHOLE 185419_* BATCH IS DEFECTIVE, same class as the already-voided 185418_* set. Eyed 14 Sep: each is a THREE-LINE BAND, and the expect string does not appear in the card at all - 185419_00 'nata' shows 'Cum pauc- / incolat in / Levissima', and 185419_03 'conjugum' shows '-a Virgine / Kerbfeld / filia :'. This is the pre-fix cutter's zip(want,segs) mispairing. The prior note's claim that 'nata + Joannes were machine-verified single words on 11 Sep' does NOT survive the eye; nothing from this batch is usable."
+      },
+      "fragment_expect": {
+        "cards": ["ctrl_20260913_220934_05"],
+        "reason": "expect 'henried' is a FRAGMENT of a longer place-name, not a word; the card carries two tokens plus the dark page gutter at its left edge. A control's expect must be one complete word bound to the ink by eye."
+      },
+      "eye_by": "night run 2026-09-14, Anthropic routing"
+    },
     "controls_note": "14 Sep staging widened this pool (make_control now auto-excludes already-carded words, so every added card is NEW ink; global pixel-md5 dedup clean - scratch/prep_de/ctrl_grades_14sep_widen.json). The four 185419_* cards are the PRE-FIX 11 Sep batch: nata + Joannes were machine-verified single words on 11 Sep, Georgius + conjugum never were - eye every one before use (22.11a: nothing from that batch is safe by default). The four 220934_* cards are NEW INK graded CLEAN at staging (Hamprecht twice in two spellings, Krezer, henried - a machine garble of a Heinrich-shape; the eye binds expect to ink). Post-fix re-cuts of the old words (220632_00..03) graded VOID (intruding lines) and are NOT candidates.",
     "feeds": "C035 route (b); the Brünner-Bäumlein generation"
   },
