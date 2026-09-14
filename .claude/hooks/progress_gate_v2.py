@@ -141,6 +141,23 @@ def main() -> int:
     sid = payload.get("session_id")
     sid = re.sub(r"[^A-Za-z0-9_-]", "_", sid)[:64] if isinstance(sid, str) else ""
 
+    # SCOPE FIRST (14 Sep fix). stop_hook_active is set by the engine when ANY
+    # Stop hook blocked the previous attempt (corrections-gate, stop-gate),
+    # not only this one. Evaluating v2.1 before scope trapped infra sessions
+    # that never touched record/ into BREAK_GLASS or a fake report. The
+    # contract in the docstring ("a session that never touched record/ is out
+    # of scope") is enforced before anything else; fail-closed cases (no
+    # baseline AND record/ changed) still block below.
+    baseline = None
+    if sid:
+        try:
+            p = STATE_DIR / f"{sid}.json"
+            baseline = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            baseline = None
+    if not session_record_changes(baseline or {"porcelain": "", "head": ""}):
+        return allow("this session changed nothing under record/ (out of scope)")
+
     if payload.get("stop_hook_active"):
         # v2.1: a forced continuation is NOT a free pass anymore. After one
         # block, stopping still requires proof: a fresh BREAK_GLASS or a
@@ -170,25 +187,13 @@ def main() -> int:
     except OSError:
         pass
 
-    baseline = None
-    if sid:
-        try:
-            p = STATE_DIR / f"{sid}.json"
-            baseline = json.loads(p.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            baseline = None
-
     if baseline is None:
-        # fail closed, but scope first: no record changes in the tree, no gate
-        if not session_record_changes({"porcelain": "", "head": ""}):
-            return allow("no baseline and no record/ changes in the tree")
+        # record/ changed (scope check above) and there is no baseline to
+        # attribute it: fail closed
         block("progress_gate_v2: no baseline snapshot but record/ changed — "
               "refusing to stop (fail closed). Close a slot via "
               "tools/queue_ledger.py, file a session report, or write "
               ".claude/BREAK_GLASS with a reason.")
-
-    if not session_record_changes(baseline):
-        return allow("this session changed nothing under record/")
 
     if sid and (REPORT_DIR / f"{sid}.txt").exists():
         return allow("session report filed")
