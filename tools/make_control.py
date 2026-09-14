@@ -135,9 +135,9 @@ def _ink_word_boxes(im, ln, scale_hint=3):
     return [(x0 + s, wd) for s, wd in merged if 12 <= wd <= ln["w"]]
 
 
-def candidates(im, lines, min_freq):
+def candidates(im, lines, min_freq, exclude=None, only=None):
     # token regex is UNICODE-aware: the old [A-Za-z]{3,} split words at
-    # umlauts ('Klöffel' -> 'Kl'+'ffel', 'Bränner' -> 'Br'+'nner'), which is
+    # umlauts ('Klöoffel' -> 'Kl'+'ffel', 'Bränner' -> 'Br'+'nner'), which is
     # where the fragment-token control cards of 12 Sep came from.
     tok_re = r"[^\W\d_]{3,}"
     freq = {}
@@ -146,6 +146,16 @@ def candidates(im, lines, min_freq):
             freq[tok.lower()] = freq.get(tok.lower(), 0) + 1
     good = {w for w, n in freq.items() if n >= min_freq} | \
            {w for w in FORMULA if freq.get(w, 0) >= 1}
+    # 14 Sep, the duplicate-card lesson (NEXT_SESSION 22.12b): a wider pool
+    # must mean NEW INK, not new filenames. candidates() keeps one pick per
+    # word, so re-running a stem re-cuts the same words under new timestamps
+    # and the pool count lies. exclude= drops words already carded for the
+    # stem (main() fills it from the manifest); only= restricts to an
+    # explicit ask. Both match lowercase.
+    if exclude:
+        good -= {w.lower() for w in exclude}
+    if only:
+        good &= {w.lower() for w in only}
     picks = []
     import statistics
     med_h = statistics.median(ln["h"] for ln in lines) if lines else 100
