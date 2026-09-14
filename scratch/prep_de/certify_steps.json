@@ -75,8 +75,25 @@
       {
         "card": "ctrl_20260911_185419_03",
         "expect": "conjugum"
+      },
+      {
+        "card": "ctrl_20260913_220934_00",
+        "expect": "Hamprecht"
+      },
+      {
+        "card": "ctrl_20260913_220934_03",
+        "expect": "Krezer"
+      },
+      {
+        "card": "ctrl_20260913_220934_05",
+        "expect": "henried"
+      },
+      {
+        "card": "ctrl_20260913_220934_11",
+        "expect": "Hamprect"
       }
     ],
+    "controls_note": "14 Sep staging widened this pool (make_control now auto-excludes already-carded words, so every added card is NEW ink; global pixel-md5 dedup clean - scratch/prep_de/ctrl_grades_14sep_widen.json). The four 185419_* cards are the PRE-FIX 11 Sep batch: nata + Joannes were machine-verified single words on 11 Sep, Georgius + conjugum never were - eye every one before use (22.11a: nothing from that batch is safe by default). The four 220934_* cards are NEW INK graded CLEAN at staging (Hamprecht twice in two spellings, Krezer, henried - a machine garble of a Heinrich-shape; the eye binds expect to ink). Post-fix re-cuts of the old words (220632_00..03) graded VOID (intruding lines) and are NOT candidates.",
     "feeds": "C035 route (b); the Brünner-Bäumlein generation"
   },
   "3": {
@@ -106,9 +123,18 @@
       },
       {
         "card": "ctrl_20260912_153106_02",
-        "expect": "Klöffel"
+        "expect": "Klöffer"
+      },
+      {
+        "card": "ctrl_20260913_220936_05",
+        "expect": "Kaspar"
+      },
+      {
+        "card": "ctrl_20260913_220936_03",
+        "expect": "Barbara"
       }
     ],
+    "controls_note": "14 Sep staging: +2 new-ink cards. 220936_05 'Kaspar' CLEAN; 220936_03 'Barbara' CLEAN-with-flag (one stray descender top-left). CAUTION on old 153106_02 'Klöffer': its pixels are IDENTICAL to the 12 Sep first-pass 'ffel' fragment card (pixel-md5 150ae23984) - it is a re-labelled fragment, not a re-cut; suspect until the eye passes it. New VOIDs this pass (do not re-cut these words on this frame without new evidence): Heinrich(clipped)/Böhm/Korb/Scheuring/Baurlein(clipped)/Nov(abbrev).",
     "feeds": "C035 couple (Kaspar Brünner x Anna Bäurlein)"
   },
   "4": {
@@ -143,8 +169,25 @@
       {
         "card": "ctrl_20260912_153108_07",
         "expect": "Mohr"
+      },
+      {
+        "card": "ctrl_20260913_220944_01",
+        "expect": "Lorenz"
+      },
+      {
+        "card": "ctrl_20260913_220944_06",
+        "expect": "Bäuslein"
+      },
+      {
+        "card": "ctrl_20260913_220944_04",
+        "expect": "Margaretha"
+      },
+      {
+        "card": "ctrl_20260913_220944_02",
+        "expect": "Bränner"
       }
     ],
+    "controls_note": "14 Sep staging: +4 new-ink cards. Lorenz and Bäuslein CLEAN (the two names the Anna/Kunigunde question turns on); Margaretha CLEAN-with-flag (faint speck upper-left); Bränner CLEAN-with-flag (umlaut dots unclear in the crop - do NOT use it on a read whose question turns on the Bränner/Brunner spelling). Kath/Marg (220944_12/13) are pixel-identical abbreviations, voided. Other new VOIDs: Kanz/pastorium/obige/Rosina/Susanna/Arnold/Kappark/Barbara.",
     "feeds": "slots 332/333 (Jacob Brünner's parents); the Anna/Kunigunde question"
   },
   "5": {
@@ -166,8 +209,13 @@
       {
         "card": "ctrl_20260912_153359_00",
         "expect": "hilsmandel"
+      },
+      {
+        "card": "ctrl_20260913_221008_09",
+        "expect": "Gehlingen"
       }
     ],
+    "controls_note": "14 Sep staging: +1 new-ink card (Gehlingen, CLEAN, confirmed at full size - the only survivor of 14 candidates on this death-index frame; G-block surname, same page and hand, control-grade ink). Geiling and Michel looked clean on the contact sheet but full-size checks found neighbour-line intrusions top-of-card - VOID. The rest of the widen batch (Bemerkungen/haupt/merz/Ich/Maf/gner/Gülinge/Gütig/Gemeind/Nikolaus/Negorius) VOID (fragments, merged lines, printed headers).",
     "extra_frames": [
       {
         "frame": "scratch/matricula/03168_01_0013.jpg",
