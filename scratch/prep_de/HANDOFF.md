@@ -1038,21 +1038,36 @@ on this plan); Derek checked the Transkribus web UI. Authorization given for
 thread-critical reads while the Opus session certifies. Policy stays
 certify-first; breadth only after the thread-critical pile shrinks.
 
-## 10. MATRICULA FETCH METHOD — OWED DOCUMENTATION (13 Sep ~21:50)
+## 10. MATRICULA FETCH METHOD — SOLVED (14 Sep infra session; supersedes the
+##     13 Sep "owed documentation" note)
 
-The 8 missing vol-03 tail frames (03168_03_0028-0035, full pages + R halves)
-cannot be fetched because the URL pattern the original fetcher used was not
-recorded. What is known:
-- Source: matricula-online.eu (free, no login)
-- Register: Bamberg diocese / Humprechtshausen St. Jakobus / 03168-03
-- The register PAGE (https://matricula-online.eu/D/Bamberg/humprechtshausen-st-jakobus/03168-03/)
-  is an HTML page with a JavaScript viewer — image URLs are constructed at
-  runtime, NOT embedded in the raw HTML.
-- Direct URL guesses under data.matricula-online.eu returned 404.
-- TO SOLVE: open the register page in the RESEARCH BROWSER, let the viewer
-  load, and capture the network requests (or inspect the JavaScript source
-  for the image URL construction pattern). The frames are free once the
-  pattern is known.
+THE 8 MISSING VOL-03 TAIL FRAMES ARE ON DISK. No browser, no JS reverse-
+engineering was ever needed: the URL pattern was already recorded, just not
+where the 13 Sep session looked.
+
+THE METHOD (the standing recipe, now written down):
+- The register's browse page is JS, yes — but the ORIGINAL FETCHER never used
+  it. It used per-frame maps at record/archives/matricula_<vol>_frames.json
+  (vols 03158/03159/03160/03161/03168; 416 keys for 03168), each value a
+  base64url-encoded direct image URL. Decode + fetch with
+  scratch/bg_matricula_fetch.py <volume> <frame> ... (human-paced 2.5 s,
+  appends scratch/matricula/fetch_log.jsonl).
+- THE PATTERN ITSELF (for frames not in any map):
+  http://hosted-images.matricula-online.eu/images/matricula/DE-ABW/images/
+  03168_Mechenried/DAW_Amtsbuecher-aus-Pfarreien_<vol>_<fiche>_<NNNN>.jpg
+  — host hosted-images.matricula-online.eu (NOT data.; that is why the 13 Sep
+  guesses 404'd), DE-ABW = Staatsarchiv Bamberg holding, series
+  "DAW_Amtsbuecher-aus-Pfarreien". No login, no token, Mozilla UA.
+- R/L halves: local crops at native scale, x = W//2 to W (R) / 0 to W//2 (L),
+  JPEG q90. Verified against the existing 0027 pair (crop origin W/2).
+
+DELIVERED 14 Sep ~00:00 ET (fetch_log.jsonl has the receipts):
+- 03168_03_0028..0035 full frames (0.5-1.1 MB each, real content).
+- 03168_03_0028R..0035R right halves cut per convention.
+- Ink profiles (6j protocol: interior cols, y450-2300, <170, pct dark) in
+  scratch/matricula/vol03_tail_profile.json: 0028/0030/0032/0034 right-page-
+  live (L 2.1-4.0%); 0029/0031/0033/0035 live BOTH pages (L 9.9-14.1%) —
+  profile again before paying for a read; some "both-live" may be shadow.
 - These frames are BREADTH (BR-block continuation tables pp.130-137), not
   thread-critical. Thread-critical reads for the W-households and vol-04
   left pages are ALREADY DONE.
