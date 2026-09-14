@@ -347,6 +347,7 @@ def main():
 def _selftest():
     results = []
     ok = lambda n, c: results.append((n, bool(c)))
+    _before = json.dumps(load_prog(), sort_keys=True)
     ok("norm strips punctuation keeps digits",
        norm("42 | David Hunter, Ohio") == "42davidhunterohio")
     ok("status runs", cmd_status() == 0)
@@ -354,9 +355,8 @@ def _selftest():
     ok("ask refuses without eye-confirm", cmd_ask("99") == 2)
     ok("collect refuses without asks", cmd_collect("99") == 2)
     ok("register refuses without agreement", cmd_register("99") == 2)
-    prog = load_prog()
-    ok("refusals left no progress pollution", "99" not in prog and "1" not in prog
-       or not prog.get("1", {}).get("asks"))
+    ok("refusals changed no progress state",
+       json.dumps(load_prog(), sort_keys=True) == _before)
     fails = [n for n, c in results if not c]
     for n, c in results:
         print(("PASS" if c else "FAIL"), "|", n)
