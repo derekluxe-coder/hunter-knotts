@@ -561,6 +561,124 @@ fol.10 hunt) until the backlog is worked.
     [M?]ü[n]ner) — the exact cell C035 turns on, and the reason a clean
     single-entry re-ask matters more than another reader roll.
 
+22.13 (13 Sep night, the third conveyor run under Anthropic routing)
+
+    DEREK'S STANDING DIRECTIVE, verbatim, and it is now the rule for every
+    halt: "The refusals are the chain working - if a halt repeats, the
+    diagnosis is the work owed, not another reader roll." WEIGHED: this does
+    not conflict with any gate; it is the gates' own logic stated as a duty.
+    A second identical refusal is EVIDENCE ABOUT THE RIG, not bad luck.
+    Acting on it this session is what found 22.13(1). Obey it before
+    spending any reader vote.
+
+    (1) HIS PREMISE WAS WRONG AND THE MEASUREMENT SAID SO. The session opened
+        "the pad defect is fixed and step 1's region is tight". Neither was
+        true. reading_engine.fetch_crop passed --pad as pad_region's MINIMUM
+        while frac stayed 0.35, so max(pad, 35% of short side) discarded every
+        value anyone would ever pass - the flag could only make the band
+        BIGGER. Commit 98cd545 wired certify.py -> engine and called it
+        "pad passthrough fixed"; the engine end was never touched and nobody
+        measured the output. PROOF from the ledger's own rendered crops:
+        r0480 980x285 -> 4720x1940 @scale4 = 100px/side; r0482 980x195 ->
+        4464x1324 = 68px/side. Never 20. WEIGHED against the standing rules:
+        this is precisely "verify the quality knob actually works" - a
+        setting was changed, a commit claimed victory, the artifact was never
+        measured. FIXED: explicit --pad N now means exactly N (two new
+        reading_engine selftests pin it, and they FAIL against the old
+        wiring). NEVER let a "fixed" claim into a commit subject without the
+        rendered artifact measured first.
+    (2) SECOND DEFECT UNDER THE FIRST: step 1's region y1005-1200 did not
+        cover the entry at all. PAGE XML bounds it y1015-1260, so the
+        run sheet CLIPPED the godparent line and only the unintended 68px pad
+        was accidentally restoring it - fixing the pad alone would have made
+        the read worse. THIRD DEFECT: "region_note" was a DUPLICATE JSON key;
+        the shadowed copy asserted a "~1035x235" band nobody ever rendered.
+        Region is now [1840,1015,980,245] pad 0 = the XML extent itself,
+        verified by render (980x245) and by eye (scratch/prep_de/_bandcheck.jpg).
+        The band is NOT clean and the run sheet says so in "residual_note":
+        these TextLines INTERLEAVE, so ~35px of the entry above and ~33px of
+        the one below are unavoidable in any rectangle. At the 68px pad that
+        was really in force, the neighbouring "Kaspars Gerhard..." line was
+        COMPLETE - a whole second Kaspar inside the two-Kaspars question
+        (C035) the step exists to answer. That is how a rig defect becomes a
+        wrong answer. Say "minimum achievable contamination", never "clean".
+    (3) CONCURRENCY - HIS CLEARANCE IS EVIDENCE, NOT A KEY TO THE GATE.
+        night_owner said ACTIVE; asked, Derek answered "Proceed - that's my
+        other window" (tk_broker submissions 21:36-21:39 and a credit-balance
+        commit 21:34 were his). CONFLICT RECORDED, GATES WIN: never-list rule
+        5 says ACTIVE means stop, and a human saying "it's me" does not
+        unlock it. What actually happened: nothing was written to record/
+        while ACTIVE - work was confined to scratch/ and tools/ - and the
+        record path was re-gated at 22:01 when night_owner itself returned
+        QUIET. DO IT THIS WAY AGAIN: his word explains the signal, the tool
+        still has to clear it.
+    (4) night_owner's OWN defects, found while diagnosing (3), both open:
+        its ACTIVE message names the wrong file - the print recomputes
+        max(mtime) over ALL of record/ WITHOUT the DERIVED exclusion the
+        trigger uses, so it accused .tool_hashes.json when the real trigger
+        was deploy_manifest.json. It sent this session looking at the wrong
+        evidence. Also the `dirty` list - the "uncommitted record/ changes"
+        signal 22.7(1) asked for - is built and then NEVER USED. Dead code;
+        the mtime half is doing the whole job alone and over-fires on a clean
+        handoff. FIX BOTH before trusting another ACTIVE.
+    (5) FABLE'S THIRD VOTE: authorised by Derek ("Spend it - dispatch both
+        readers"). WEIGHED: authorisation alone is NOT sufficient and must
+        never be treated as sufficient - rule 26c let it through only because
+        a --new-evidence reason was logged AND was measurably true (the band
+        fable's two prior OK votes were cut from, [1452,895,1678,560] and
+        [1740,895,1180,485], is 560px and 485px against the entry's real
+        245px - which is why both readers transcribed three baptisms). A
+        re-ask whose "new evidence" is not measured is a re-roll wearing a
+        reason.
+    (6) certify.py ask was NOT ATOMIC and could not re-ask at all. On the
+        fable refusal it returned before save_prog, leaving opus's staged run
+        on disk, unrecorded, invisible to collect, and duplicated by the next
+        ask; and it had no --new-evidence path, so a reader that had voted
+        could never be re-asked through the tool. FIXED: per-reader staging
+        written to disk as it happens, an un-answered run is REUSED, and a
+        run cut from a re-aimed band is marked "superseded" and never reused
+        (reusing it would hand a reader pixels the record no longer stands
+        behind). --new-evidence now passes through.
+    (7) THE BLIND READER PATH HAS BEEN DEAD SINCE 11 SEP - both halves added
+        the same day, neither aware of the other. tools/reader_isolation.py
+        spawns readers from a temp dir ON PURPOSE (no repo = no CLAUDE.md, no
+        commit-subject injection); ~/.claude/hooks/launch-guard.py denies
+        EVERY tool when cwd is outside the project. Measured: a blind opus
+        reader returned "unresolvable" on every control because Read was
+        refused in its own folder. Derek chose the narrow fix: Read ONLY,
+        from hk_blind_* ONLY - staged at tools/launch_guard.patched.py with
+        tools/launch_guard_selftest.py (11 cases, every must-still-deny case
+        triggered deliberately; staged 11/11, installed copy fails exactly
+        the one case it should). INSTALL IS OWED - the project guard rightly
+        refuses writes outside the project, so Derek must copy it in, and
+        this session did NOT route around that denial with another tool.
+        Do not either.
+    (8) A FAILED READER WRITES A POISONED TRANSCRIPT. Both dispatches failed
+        on infrastructure, and reader_isolation saved the FAILURE TEXT as
+        transcript.txt - opus's ending in a parseable
+        "FINAL CONTROLS: c1=unresolvable c2=unresolvable | TARGET:
+        unresolvable | CONFIDENCE: low". collect would have ingested that as
+        a control failure and scarred opus in reliability.json for a reason
+        that has NOTHING to do with its reading. Both were deleted; both runs
+        stay PENDING and consumed no vote. OWED: reader_isolation must refuse
+        to write transcript.txt on a non-zero reader exit or on a reply that
+        never read an image. Until it does, EYE EVERY TRANSCRIPT BEFORE
+        collect.
+    (9) Fable's dispatch died on a transient model error ("may not exist or
+        you may not have access"); --model fable and claude-fable-5 both
+        verified working immediately afterwards from both the project and a
+        temp dir. Per the standing rule the real target gets retried, not
+        substituted with another family - two families means THESE two.
+
+    SESSION OUTPUT: ZERO slots closed; record/ took nothing at all (no
+    events, no negatives, no identities) - the "no slot movement" warning
+    stands and is owed. What moved is the RIG: three defects in the step-1
+    read path measured and fixed, two tools made honest, one global guard
+    narrowed and selftested, one two-day-old structural breakage found.
+    close_print deliberately NOT run: it commits, publishes and deploys
+    record/, so running it beside a registration risks shipping a torn
+    record - it belongs AFTER the slot closes, never in parallel with it.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
