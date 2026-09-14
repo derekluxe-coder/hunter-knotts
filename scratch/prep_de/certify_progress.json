@@ -2,11 +2,11 @@
  "1": {
   "eye_confirmed": [
    "ctrl_20260913_175857_01",
-   "ctrl_20260913_194702_03"
+   "ctrl_20260914_194511_00"
   ],
-  "eye_at": "2026-09-13T21:35:39",
+  "eye_at": "2026-09-14T19:45:31",
   "restage_note": "13 Sep evening: region reframed to the single entry [1840,995,980,285] after both readers transcribed three baptisms in the old band; control pool widened to the 191516 batch. The VOID of r0478/r0479 stands in runs.json as evidence; the fable transcript is banked as lead.",
-  "eye_note": "eye-confirms reset by the 13 Sep evening eye pass; the pool changed under them.",
+  "eye_note": "14 Sep: the voided parocho card's eye-confirmation is REMOVED, not left dangling - a stale eye-confirmed name is what let a run stage half its calibration on 13 Sep (22.14(9)). The replacement is eye-confirmed separately via certify.py eye.",
   "pad_fix_note": "13 Sep night: certify.py now passes --pad (per-step, default 24; step 1 set to 20) - the session-diagnosed defect that doubled the reading band. Region tightened to y1005-1200. All prior VOIDs stand in runs.json as evidence.",
   "asks": {
    "1": {
