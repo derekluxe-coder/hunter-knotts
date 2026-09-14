@@ -815,6 +815,29 @@ fol.10 hunt) until the backlog is worked.
         counts the controls it will really send and refuses with the stale
         names and the valid pool listed. Selftest green.
 
+14 Sep 2026, 02:43 onward (Fable 5.1, anthropic-direct) - INFRA AUDIT SESSION,
+not a record session: night_owner was ACTIVE at start, record/ was not written.
+  DEREK'S ONE INSTRUCTION (the opening prompt; no mid-session corrections): a
+  full audit and remediation of C:/Users/derek/hunter-knotts, C:/Users/derek/.zcode
+  and C:/Users/derek/.claude/projects for AI slop, broken dependencies and
+  duplicated implementations; RECOVERY_STATE_TRACKER.md at the repo root is
+  that audit's swap disk (dependency map, findings, plan, execution log);
+  targeted edits only; every fix verified by linter/selftest.
+  WEIGHED AGAINST THE GATES: infra lane only (tools/, .claude/hooks/, root
+  scripts, scratch/, docs). record/ untouched (one-writer rule). The never-list
+  stands. Explicit-path commits only.
+  GATE DEFECT CAUGHT (corrections-gate; a recurrence of the 12 Sep defect):
+  the gate blocked this session's first turn end on "5 human messages" - four
+  were harness injections (the /effort command echo, its stdout, the skill
+  loader line and the skill body, all isMeta=true) and one was Derek.
+  NOISE_MARKERS lacked <command-name>, <command-message>, <local-command- and
+  "Stop hook feedback:", and isMeta was not honoured. Fixed in
+  .claude/hooks/corrections-gate.py; proven by replaying this session's
+  transcript through the hook (exit 2 before, exit 0 after, count 5 -> 1).
+  STRUCTURE-RULE NOTE: this file is 852 lines against its own ~400 line rule;
+  the audit's remediation plan addresses that (sweeps move to
+  NEXT_SESSION_ARCHIVE/, never deleted).
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,

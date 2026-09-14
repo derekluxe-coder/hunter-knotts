@@ -50,6 +50,11 @@ def find_transcript(session_id, hinted):
 NOISE_MARKERS = (
     "[Request interrupted", "task-notification", "system-reminder",
     "<system-", "[Attached", "Media omitted",
+    # 14 Sep recurrence: slash-command echoes, their stdout, skill loads and
+    # hook feedback are user-role entries too (4 of the 5 "human messages"
+    # that blocked the infra audit session were these)
+    "<command-name>", "<command-message>", "<local-command-",
+    "Stop hook feedback:", "[CONSTRAINT PIN",
 )
 
 
@@ -72,6 +77,8 @@ def human_messages(path):
                 msg = d.get("message") or {}
                 if msg.get("role") != "user":
                     continue
+                if d.get("isMeta"):
+                    continue  # harness-injected turn (skill body, caveat)
                 c = msg.get("content")
                 if isinstance(c, list) and any(
                         isinstance(b, dict) and b.get("type") == "tool_result"
