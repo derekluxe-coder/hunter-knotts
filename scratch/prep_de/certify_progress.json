@@ -15,7 +15,9 @@
      "cowork-fable": "r0480_20260913_194947"
     },
     "asked_at": "2026-09-13T19:49:47",
-    "note": "opus leg staged by certify.py ask; fable leg staged by scratch/prep_de/ask_fable_13sep.py with --new-evidence (rule 26c re-ask after the region reframe and control rebuild)."
+    "note": "opus leg staged by certify.py ask; fable leg staged by scratch/prep_de/ask_fable_13sep.py with --new-evidence (rule 26c re-ask after the region reframe and control rebuild).",
+    "verdict": "VOID",
+    "void_reason": "control failure: {'c1': True, 'c2': False}"
    }
   }
  }
