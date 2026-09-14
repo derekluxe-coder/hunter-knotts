@@ -14,9 +14,17 @@ v2 contract:
       (b) a filed session report (.claude/session-reports/<sid>.txt), or
       (c) the visible, auditable BREAK_GLASS file with a written reason.
   * unparsable stdin, unreadable ledger, or ANY internal error BLOCKS
-    (fail closed). stop_hook_active still allows (engine loop guard; the
-    eight-block override cap exists regardless).
-  * a session that never touched record/ is out of scope (allowed).
+    (fail closed - main() wraps decide() since 14 Sep).
+  * stop_hook_active is NOT a free pass and NOT a special case (14 Sep):
+    the engine sets it when ANY Stop hook blocked the previous attempt, so
+    the ordinary proof (report / ledger movement / BREAK_GLASS) applies on
+    the retry exactly as on the first attempt.
+  * BREAK_GLASS use is logged here and the note is CONSUMED by
+    pin_reinject.py at the next SessionStart/UserPromptSubmit (a new prompt
+    proves the granted stop happened); consuming it at Stop let a sibling
+    hook's veto burn the note before the retry (one note bought zero stops).
+  * a session that never touched record/ is out of scope (allowed) - this is
+    decided FIRST.
 
 REVERT: repoint the Stop hook in .claude/settings.json to progress-gate.py.
 
@@ -66,10 +74,11 @@ def allow(why: str) -> int:
 
 
 def audit_breakglass(payload: dict) -> None:
-    """BREAK_GLASS use is logged AND CONSUMED — one note buys one stop.
-    (12 Sep defect, measured: a 3.8-hour-old note from an earlier session
-    let a later session stop without writing its own reason. Single-use
-    closes that ride-along.)"""
+    """BREAK_GLASS use is LOGGED here; the note is consumed (unlinked) by
+    pin_reinject.py at the next SessionStart/UserPromptSubmit. (12 Sep: a
+    3.8-hour-old note let a later session ride along - single-use closes
+    that; 14 Sep: consuming at Stop let a sibling hook's veto burn the note
+    before the retry, so consumption moved to the next prompt.)"""
     try:
         log = STATE_DIR / "breakglass_log.jsonl"
         log.parent.mkdir(parents=True, exist_ok=True)
@@ -79,11 +88,10 @@ def audit_breakglass(payload: dict) -> None:
                 "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
                 "session": payload.get("session_id", "?"),
                 "reason": reason or "(none written)",
-                "consumed": True,
+                "used": True,
             }) + "\n")
-        BREAK.unlink()
-        print("[progress-gate-v2] BREAK_GLASS consumed (single-use); a new "
-              "stop needs a new reason written", file=sys.stderr)
+        print("[progress-gate-v2] BREAK_GLASS used (logged); it is consumed at "
+              "the next prompt/session start", file=sys.stderr)
     except OSError:
         pass
 
@@ -127,69 +135,34 @@ def movements_since(epoch: float):
             if float(m.get("ts_epoch", 0)) >= epoch]
 
 
-def main() -> int:
-    if "--selftest" in sys.argv:
-        return selftest()
-    try:
-        raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
-        payload = json.loads(raw) if raw.strip() else {}
-        if not isinstance(payload, dict):
-            raise ValueError("non-object payload")
-    except ValueError:
-        block("progress_gate_v2: unparsable stdin — refusing to stop (fail closed)")
-
+def decide(payload: dict) -> int:
     sid = payload.get("session_id")
     sid = re.sub(r"[^A-Za-z0-9_-]", "_", sid)[:64] if isinstance(sid, str) else ""
 
-    # SCOPE FIRST (14 Sep fix). stop_hook_active is set by the engine when ANY
-    # Stop hook blocked the previous attempt (corrections-gate, stop-gate),
-    # not only this one. Evaluating v2.1 before scope trapped infra sessions
-    # that never touched record/ into BREAK_GLASS or a fake report. The
-    # contract in the docstring ("a session that never touched record/ is out
-    # of scope") is enforced before anything else; fail-closed cases (no
-    # baseline AND record/ changed) still block below.
+    # SCOPE FIRST: a session that changed nothing under record/ is allowed,
+    # whatever stop_hook_active says (the engine sets that flag when ANY
+    # Stop hook blocked the previous attempt - corrections-gate, stop-gate).
     baseline = None
     if sid:
         try:
-            p = STATE_DIR / f"{sid}.json"
-            baseline = json.loads(p.read_text(encoding="utf-8"))
+            baseline = json.loads((STATE_DIR / f"{sid}.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             baseline = None
     if not session_record_changes(baseline or {"porcelain": "", "head": ""}):
         return allow("this session changed nothing under record/ (out of scope)")
 
-    if payload.get("stop_hook_active"):
-        # v2.1: a forced continuation is NOT a free pass anymore. After one
-        # block, stopping still requires proof: a fresh BREAK_GLASS or a
-        # filed report. The engine's block cap (raised via
-        # CLAUDE_CODE_STOP_HOOK_BLOCK_CAP=24) remains the final relief for a
-        # genuinely wedged session.
-        if breakglass_fresh():
-            audit_breakglass(payload)
-            return allow("stop_hook_active with fresh BREAK_GLASS (logged)")
-        if sid and (REPORT_DIR / f"{sid}.txt").exists():
-            return allow("stop_hook_active with a filed session report")
-        block("Progress gate v2.1: this session was already forced to continue "
-              "once and still wants to stop without proof of progress or a "
-              "documented stall. Either close a slot via tools/queue_ledger.py, "
-              "file the session report, or write a reason into "
-              ".claude/BREAK_GLASS (a legitimate, LOGGED stop).")
-
+    forced = bool(payload.get("stop_hook_active"))  # informational only
     if breakglass_fresh():
         audit_breakglass(payload)
-        return allow("BREAK_GLASS present and fresh (use is logged)")
-
+        return allow("BREAK_GLASS present and fresh (use logged; consumed at the next prompt)")
     try:
         if BREAK.exists():
-            warn = ("[progress-gate-v2] BREAK_GLASS is stale (>12h) and is "
-                    "being ignored; write a fresh one with a reason")
-            print(warn, file=sys.stderr)
+            print("[progress-gate-v2] BREAK_GLASS is stale (>12h) and is being "
+                  "ignored; write a fresh one with a reason", file=sys.stderr)
     except OSError:
         pass
 
     if baseline is None:
-        # record/ changed (scope check above) and there is no baseline to
-        # attribute it: fail closed
         block("progress_gate_v2: no baseline snapshot but record/ changed — "
               "refusing to stop (fail closed). Close a slot via "
               "tools/queue_ledger.py, file a session report, or write "
@@ -213,7 +186,9 @@ def main() -> int:
                                  for m in moved[-3:]))
 
     block(
-        "Progress gate v2: this session changed record/ but closed no slot in "
+        ("Progress gate v2.1 (already forced to continue once): " if forced else
+         "Progress gate v2: ") +
+        "this session changed record/ but closed no slot in "
         "the queue ledger and filed no report. Completion is a durable "
         "artifact, not a narration. Close a slot with a registered id:\n"
         "  python tools/queue_ledger.py close --slot N --via E03xx  (filled)\n"
@@ -222,6 +197,26 @@ def main() -> int:
         "or file python tools/night_report.py > .claude/session-reports/"
         f"{sid}.txt, or (legitimate stop) write a reason into "
         ".claude/BREAK_GLASS — its use is logged and shown on the dashboard.")
+    return 2  # unreachable: block() exits
+
+
+def main() -> int:
+    if "--selftest" in sys.argv:
+        return selftest()
+    try:
+        try:
+            raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
+            payload = json.loads(raw) if raw.strip() else {}
+            if not isinstance(payload, dict):
+                raise ValueError("non-object payload")
+        except ValueError:
+            block("progress_gate_v2: unparsable stdin — refusing to stop (fail closed)")
+        return decide(payload)
+    except SystemExit:
+        raise
+    except Exception as e:  # ANY internal error: fail closed, as the contract says
+        block(f"progress_gate_v2 internal error {e!r} — refusing to stop (fail closed)")
+        return 2
 
 
 def selftest() -> int:

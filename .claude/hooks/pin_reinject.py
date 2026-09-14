@@ -11,7 +11,8 @@ pinned block as fresh context — the official recipe.
 This hook serves BOTH re-injection points:
   * SessionStart (matcher "compact" — also fires for startup/clear/resume,
     where a pin is harmless and useful): print PIN.md to stdout (plain text
-    stdout is added to context). Also DELETES a stale BREAK_GLASS (>12h).
+    stdout is added to context). Also CONSUMES any BREAK_GLASS (logged;
+    one note buys one stop) and logs a stale one (>12h) as expired.
   * UserPromptSubmit: if the last pin is older than REPIN_EVERY_SEC, re-inject
     (belt and suspenders for missed compaction events); otherwise silent.
 
@@ -51,22 +52,26 @@ def write_state(st):
 
 
 def sweep_stale_breakglass():
-    """A BREAK_GLASS older than the TTL is debris that would silently disable
-    the progress gate for every later session — remove it, loudly."""
+    """CONSUME any BREAK_GLASS at SessionStart/UserPromptSubmit (14 Sep): a
+    new prompt or session proves the stop the note granted has happened, so
+    one note buys exactly one stop. progress_gate_v2 only LOGS the use at
+    Stop; consuming it there let a sibling hook's veto burn the note before
+    the retry. A note older than the TTL is debris and is logged as such."""
     try:
+        if not BREAK.exists():
+            return
         age = time.time() - BREAK.stat().st_mtime
-        if age > BREAK_GLASS_TTL:
-            reason = BREAK.read_text(encoding="utf-8", errors="replace").strip()[:200]
-            BREAK.unlink()
-            log = STATE.parent / "breakglass_log.jsonl"
-            with log.open("a", encoding="utf-8") as f:
-                f.write(json.dumps({
-                    "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
-                    "event": "EXPIRED-AND-REMOVED",
-                    "age_h": round(age / 3600, 1),
-                    "reason": reason}) + "\n")
-            print(f"[pin] BREAK_GLASS expired ({age/3600:.1f}h old) and removed",
-                  file=sys.stderr)
+        reason = BREAK.read_text(encoding="utf-8", errors="replace").strip()[:200]
+        BREAK.unlink()
+        log = STATE.parent / "breakglass_log.jsonl"
+        with log.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({
+                "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                "event": "EXPIRED-AND-REMOVED" if age > BREAK_GLASS_TTL else "CONSUMED",
+                "age_h": round(age / 3600, 1),
+                "reason": reason}) + "\n")
+        print(f"[pin] BREAK_GLASS {'expired' if age > BREAK_GLASS_TTL else 'consumed'} "
+              f"({age/3600:.1f}h old) and removed", file=sys.stderr)
     except OSError:
         pass
 
@@ -165,7 +170,10 @@ def selftest() -> int:
     results.append(("stale breakglass removed", not BREAK.exists()))
     BREAK.write_text("fresh reason", encoding="utf-8")
     main_wrapped({"hook_event_name": "SessionStart", "matcher": "compact"})
-    results.append(("fresh breakglass kept", BREAK.exists()))
+    results.append(("fresh breakglass consumed (one note, one stop)", not BREAK.exists()))
+    logp = STATE.parent / "breakglass_log.jsonl"
+    results.append(("consumption logged",
+                    logp.exists() and '"CONSUMED"' in logp.read_text(encoding="utf-8")))
 
     fails = sum(1 for _, ok in results if not ok)
     for name, ok in results:
