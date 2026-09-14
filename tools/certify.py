@@ -129,6 +129,24 @@ def cmd_ask(n, qnum=1, new_evidence=None):
     if not q:
         return refuse(f"step {n} has {len(s['questions'])} question(s); #{qnum} does not exist")
     controls = [c for c in s["controls"] if c["card"] in confirmed][:2]
+    # 14 Sep: the >=2 test above counts EYE-CONFIRMED NAMES, not controls that
+    # actually attach to the run. eye_confirmed is a historical list and cards
+    # get voided out of s["controls"] underneath it, so a step could show
+    # "eye 2/1" and still stage a blind read carrying ONE control -- half the
+    # calibration, silently. Caught by triggering it on step 2, whose pool was
+    # cut from 8 cards to 1 the same night. Count what will really be sent.
+    if len(controls) < 2:
+        stale = [c for c in confirmed
+                 if c not in {x["card"] for x in s["controls"]}]
+        return refuse(
+            f"step {n} would stage only {len(controls)} control(s); two are "
+            f"required and the count must be of controls that ATTACH, not of "
+            f"eye-confirmed names."
+            + (f" Eye-confirmed but no longer in the pool (voided since): "
+               f"{stale}." if stale else "")
+            + f" Valid pool is now {[x['card'] for x in s['controls']]} — cut a"
+              f" new control from clean ink OUTSIDE the target band, eye it,"
+              f" then re-run.")
     target_id = f"s{n}q{qnum}"
     pad = s.get("pad", 24)
     ask_cmd = [PY, os.path.join(ROOT, "tools", "reading_engine.py"), "ask",
