@@ -887,6 +887,14 @@ for root, _, files in os.walk(f"{DEPLOY}/main"):
         # holding that site's id. Everything else must match byte for byte.
         if rel == "index.html" or rel.startswith(".netlify/"):
             continue
+        # 15 Sep: __pycache__ aborted a whole publish. The 12 build scripts are
+        # copied into BOTH deploy trees, so running one from inside a tree
+        # leaves bytecode there - and .pyc embeds the absolute source path and
+        # mtime, so the two copies can NEVER be byte-identical. It is generated,
+        # untracked, and is not shipped content; comparing it tests the Python
+        # interpreter, not the record. Excluded, not deleted-by-hand each time.
+        if "__pycache__" in rel.replace("\\", "/").split("/") or rel.endswith(".pyc"):
+            continue
         a, b = f"{DEPLOY}/main/{rel}", f"{DEPLOY}/share/{rel}"
         if not os.path.exists(b):
             diffs.append(f"absent from share: {rel}")

@@ -16115,5 +16115,49 @@
   },
   "answer": "Ibidem 6. Febr: nata est Anna Dorothea Kaspari Grünner et Annae natae Heinleinin conjugum filia legitima, levante Anna Endressin soluta",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0484_20260914_194609",
+  "target_id": "s1q1",
+  "reader": "cowork-opus",
+  "ts": "20260914_194609",
+  "new_evidence": "MEASURED, not a re-roll: the CONTROL POOL changed, not the reader. c2 (parocho) was VOIDED by the 14 Sep eye pass on measurement - re-cut at its full own-ink extent plus 46px clamped headroom it renders 129px tall against the 66px staged and is the identical minim run, so the card was never the fault; the word simply is not identifiable from its own ink, which is the condition a control is read under. Its expect had come from the frame's Transkribus transcript, i.e. a lead-grade machine reading of the same ink. The replacement c2 is cut from a different frame in the same register series and the same scribal hand, is a capitalised eight-letter name-shaped token with 27 percent ascender/descender content, carries no own ink on any card edge and 21px of foreign ink in a single speck, and its expect was assigned from the ink alone - that frame has no local transcript or PAGE XML, so no machine reading of it exists anywhere. The target band, question, pad and scale are unchanged.",
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1840,
+    1015,
+    980,
+    245
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/mcp_crops/ctrl_20260913_175857_01.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   },
+   {
+    "image": "scratch/mcp_crops/ctrl_20260914_194511_00.jpg",
+    "base": null,
+    "region": null,
+    "scale": 1,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Domini",
+   "c2": "Ibidem"
+  },
+  "answer": "Ibidem 6 Febr. nata est Anna Dorothea, Kaspari Brünner et Agnetis natae Heinleinin conjugum filia legitima, levante Anna [surname unresolvable]",
+  "confidence": "medium"
  }
 ]
