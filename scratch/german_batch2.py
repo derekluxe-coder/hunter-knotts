@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+import sys as _sys
+_sys.exit("RETIRED 14 Sep 2026: this script used the synchronous Transkribus path (no ink-profile check, no journal, no credit cap) - never-rule 8. Use: python tools/tk_broker.py submit <image> [--model N]; results collect via tk_broker.py collect.")
 """Batch 2: deep volumes (03158/03159, 1641-1746) structure probes + the 1703 marriage."""
 import base64
 import json

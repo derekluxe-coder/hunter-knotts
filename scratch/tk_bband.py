@@ -1,3 +1,5 @@
+import sys as _sys
+_sys.exit("RETIRED 14 Sep 2026: this script used the synchronous Transkribus path (no ink-profile check, no journal, no credit cap) - never-rule 8. Use: python tools/tk_broker.py submit <image> [--model N]; results collect via tk_broker.py collect.")
 import sys, json, time, re
 sys.path.insert(0, 'scratch'); sys.path.insert(0, 'tools')
 import tk_pipeline as tk

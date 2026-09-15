@@ -213,8 +213,7 @@ def read_image(path, title=None, col_id=COLID, model=MODEL):
 
 
 if __name__ == '__main__':
-    out = sys.argv[2] if len(sys.argv) > 2 else os.path.splitext(sys.argv[1])[0] + '.tk.txt'
-    xml, lines = read_image(sys.argv[1])
-    open(out, 'w', encoding='utf-8').write('\n'.join(lines))
-    open(os.path.splitext(out)[0] + '.page.xml', 'w', encoding='utf-8').write(xml)
-    print('WROTE', out, len(lines), 'lines')
+    # RETIRED 14 Sep 2026: the CLI was the synchronous credit-spending path
+    # (never-rule 8). The library functions above stay: tools/tk_broker.py
+    # imports the upload/auth machinery and adds the ink check, journal and cap.
+    sys.exit('RETIRED: use python tools/tk_broker.py submit <image> [--model N]')
