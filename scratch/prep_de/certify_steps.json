@@ -86,14 +86,18 @@
   ],
   "controls": [
    {
-    "card": "ctrl_20260913_220934_11",
-    "expect": "Hamprecht"
-   },
-   {
     "card": "ctrl_20260915_013810_00",
     "expect": "Mechenried"
    }
   ],
+  "controls_blocked": "STEP 2 STILL NEEDS ONE MORE CONTROL. ctrl_20260915_013810_00 'Mechenried' is valid and stays. ctrl_20260913_220934_11 was VOIDED 15 Sep after a live read proved it leaks an answer (see controls_void_15sep). A replacement must satisfy ALL of: (1) one complete isolated word, zero ink on any card edge; (2) cut from OUTSIDE the target band x1460-2860 y560-985 (22.14(8)); (3) expect named by EYE FROM INK with the transcript and PAGE XML text closed (22.15a); (4) NAME-SHAPED (22.15b); and (5) NEW - it must not be a word that ANSWERS any of this step's three questions, in the prose OR in the left-hand column. Candidates inspected and rejected 15 Sep: 'Anickermueller' (carries the previous word's trailing s, the start of the next word, and an archival strike-through); 'Hochreinin' (it is the groom's mother's maiden name = an answer to q1).",
+  "controls_void_15sep": {
+   "cards": ["ctrl_20260913_220934_11"],
+   "expect_was": "Hamprecht",
+   "reason": "VOIDED BY A LIVE READ, not by inspection. The card is a clean, well-cut isolated word - it is voided because of WHAT THE WORD IS. It is the left-hand PLACE column, and question 1 asks for the groom's 'name, parents, origin'. The entry carries no 'ex ...' origin phrase in its prose, so the origin is carried SOLELY by that column - meaning c2 was the answer. The reader proved it: after calibrating on c2 it reported 'origin per left-hand column: Humprecht', the same word it had just been handed. Run r0485_20260915_013913 is SUPERSEDED for this reason and is a LEAD, not a vote. THE GENERAL RULE THIS ESTABLISHES: a control must not be a word that answers any of the step's questions - step 1's Dominico card already stated this ('Not an answer to any step-1 question'); step 2 had never been checked against it.",
+   "vowel_unsettled": "Worth carrying forward: the reader read this word 'Humprecht' (u) letter by letter; the 14 Sep eye pass had recorded 'Hamprecht' (a); make_control's machine stamp was 'Hamprect'. Three readings, three vowels. If this word is ever used again - as a control elsewhere or as evidence of the groom's origin - the vowel must be settled FROM INK by two families, and explicitly NOT by matching it to a place name already known elsewhere in the record, which would be assigning expect from context (22.15a).",
+   "eye_by": "night run 2026-09-15"
+  },
   "controls_unblocked": "15 Sep: step 2 now has TWO valid controls and the control blocker is CLEARED (the reader blocker is not - see below). (1) NEW CARD ctrl_20260915_013810_00 'Mechenried', cut from the left-hand place column of a LOWER entry at native [1483,1261,206,89], trivially outside the target band y560-985. Expect assigned FROM INK ONLY per 22.15(a): named by eye at 6x with the frame transcript and PAGE XML text closed (the XML was used for band geometry only). Measured ZERO ink on all four edges, so nothing is clipped and no column rule, neighbouring token or gutter is present. Name-shaped per 22.15(b), and not an answer to any step-2 question. It SUPERSEDES ctrl_20260913_220934_05, whose expect 'henried' was a FRAGMENT of this very word. (2) c1's expect was CORRECTED from 'Hamprect' to 'Hamprecht'. 'Hamprect' was the machine's garble stamped in by make_control - exactly the transcript-derived expect 22.15(a) forbids. The ink reads Hamprecht (eyed 14 Sep, recorded at 22.14(4)); the comparator's prefix tolerance would have masked the discrepancy rather than caught it, which is how a machine reading survives inside a gate meant to test readers against ink.",
   "controls_void_14sep": {
    "circular_inside_target_band": {
