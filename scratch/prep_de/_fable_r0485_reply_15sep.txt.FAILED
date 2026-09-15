@@ -1,28 +1,26 @@
-# NOT A READING — dispatch failed: reply does not match the protocol the caller requires (--require-regex 'FINAL CONTROLS:') — it did not answer the ask
-# exit=0 model=fable
---- stdout ---
-I can't start this. Two separate blockers, and neither is something I should work around silently:
+# NOT A READING — dispatch failed: the CLI reported NO answering model (modelUsage empty), so which family signed this reply cannot be established
+# exit=0 requested=fable answered_by=[]
+--- extracted reply ---
+Two blockers, and I've done no transcription work:
 
-**1. No images are attached.** Nothing came through with your message — no image attachments, and no file paths given. I have no crops to read.
+**1. The project guard refused every tool call.** This session launched from `C:\Users\derek\AppData\Local\Temp\hk_blind_sa81lqas`, not `C:\Users\derek\hunter-knotts`, so the hunter-knotts harness — guard and gates — is not armed. The hook's instruction:
 
-**2. The project guard is blocking every tool.** This session launched in `C:\Users\derek\AppData\Local\Temp\hk_blind_ok6n1z_i`, not `C:\Users\derek\hunter-knotts`. Both `Bash` and `Glob` returned the same refusal:
+> Close this window and start correctly: double-click **START HUNTER-KNOTTS** on the Desktop, or run: `cd C:\Users\derek\hunter-knotts; claude --dangerously-skip-permissions`
 
-> WRONG LAUNCH FOLDER … the project harness — guard, gates, everything — is NOT armed, and no work may happen from here.
+**2. No image crops reached me.** The prompt describes magnified crops of an 1777 Latin baptism entry, but nothing was attached to the message and no file paths were given. Even with the guard cleared I'd have nothing to read — I will not guess at a paleographic reading from a description of an image.
 
-So I can't even list the temp directory to check whether the crops were staged there. File reads are almost certainly gated the same way.
+To proceed: relaunch from `C:\Users\derek\hunter-knotts`, then either attach the crops directly or give me their paths, and tell me what you want extracted (full diplomatic transcription, normalized Latin, or just the name/date/parent fields).
 
-**To fix:** close this window and relaunch properly — double-click **START HUNTER-KNOTTS** on the Desktop, or:
+--- raw stdout ---
+Two blockers, and I've done no transcription work:
 
-```
-cd C:\Users\derek\hunter-knotts
-claude --dangerously-skip-permissions
-```
+**1. The project guard refused every tool call.** This session launched from `C:\Users\derek\AppData\Local\Temp\hk_blind_sa81lqas`, not `C:\Users\derek\hunter-knotts`, so the hunter-knotts harness — guard and gates — is not armed. The hook's instruction:
 
-Then either attach the crops directly or give me paths under `hunter-knotts` and I'll read them.
+> Close this window and start correctly: double-click **START HUNTER-KNOTTS** on the Desktop, or run: `cd C:\Users\derek\hunter-knotts; claude --dangerously-skip-permissions`
 
-One thing worth deciding before the relaunch: if the crops live in that temp folder, they'll need to be copied into the project tree first, since the guard won't let me reach outside it. If you'd rather adjust the guard to permit this temp path instead, say so and I'll do that — but the guard exists for a reason, so I'm not touching it uninvited.
+**2. No image crops reached me.** The prompt describes magnified crops of an 1777 Latin baptism entry, but nothing was attached to the message and no file paths were given. Even with the guard cleared I'd have nothing to read — I will not guess at a paleographic reading from a description of an image.
 
-I have not transcribed anything. A 1777 Latin baptism entry in German hand is exactly the kind of thing where guessing from a plausible template — the usual *baptizatus est … filius legitimus … patrini* skeleton — would produce something that reads convincingly and is wrong on every name and date. You'll get a transcription from me only once I've actually looked at the pixels.
+To proceed: relaunch from `C:\Users\derek\hunter-knotts`, then either attach the crops directly or give me their paths, and tell me what you want extracted (full diplomatic transcription, normalized Latin, or just the name/date/parent fields).
 
 --- stderr ---
 
