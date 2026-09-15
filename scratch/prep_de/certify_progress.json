@@ -23,13 +23,21 @@
      "scale": 4
     },
     "new_evidence": "MEASURED, not a re-roll: the CONTROL POOL changed, not the reader. c2 (parocho) was VOIDED by the 14 Sep eye pass on measurement - re-cut at its full own-ink extent plus 46px clamped headroom it renders 129px tall against the 66px staged and is the identical minim run, so the card was never the fault; the word simply is not identifiable from its own ink, which is the condition a control is read under. Its expect had come from the frame's Transkribus transcript, i.e. a lead-grade machine reading of the same ink. The replacement c2 is cut from a different frame in the same register series and the same scribal hand, is a capitalised eight-letter name-shaped token with 27 percent ascender/descender content, carries no own ink on any card edge and 21px of foreign ink in a single speck, and its expect was assigned from the ink alone - that frame has no local transcript or PAGE XML, so no machine reading of it exists anywhere. The target band, question, pad and scale are unchanged.",
-    "asked_at": "2026-09-13T21:59:25",
+    "asked_at": "2026-09-14T19:46:09",
     "runs": {
      "cowork-opus": "r0484_20260914_194609",
      "cowork-fable": "r0485_20260914_194609"
     },
-    "verdict": "VOID",
-    "void_reason": "control failure: {'c1': True, 'c2': False}"
+    "superseded_verdicts": [
+     {
+      "verdict": "VOID",
+      "void_reason": "control failure: {'c1': True, 'c2': False}",
+      "answers": null,
+      "run_ids": null,
+      "asked_at": "2026-09-13T21:59:25"
+     }
+    ],
+    "stale_verdict_note": "14 Sep: the 13 Sep VOID had survived into this re-ask. certify.py ask now archives a stale verdict (tools/certify.py _supersede_verdict, 7 selftests); this entry is the one-time repair of state written before that fix. The VOID is preserved in superseded_verdicts as evidence, not erased."
    }
   }
  },

@@ -200,14 +200,7 @@ def cmd_ask(n, qnum=1, new_evidence=None):
     # never erased -- and asked_at is now assigned, not setdefault'ed, because
     # a re-ask that reports the first ask's timestamp is lying about when the
     # reader was asked.
-    if entry.get("verdict"):
-        entry.setdefault("superseded_verdicts", []).append({
-            "verdict": entry.pop("verdict"),
-            "void_reason": entry.pop("void_reason", None),
-            "answers": entry.pop("answers", None),
-            "run_ids": entry.pop("run_ids", None),
-            "asked_at": entry.get("asked_at"),
-        })
+    _supersede_verdict(entry)
     entry["asked_at"] = dt.datetime.now().isoformat(timespec="seconds")
     runs = entry.setdefault("runs", {})
     for reader in ("cowork-opus", "cowork-fable"):
@@ -238,6 +231,29 @@ def cmd_ask(n, qnum=1, new_evidence=None):
     for reader, run in runs.items():
         print(f"  {reader}: {os.path.join(ENG, run)}")
     return 0
+
+
+def _supersede_verdict(entry):
+    """Archive a stale verdict so a re-ask's reads are actually scored.
+
+    cmd_collect skips any question that already carries a verdict. So a verdict
+    left over from a previous attempt makes collect a NO-OP over freshly staged
+    runs: the new transcripts are never read, nothing reaches runs.json, and the
+    step reports the OLD failure as though it had just occurred. A verdict is
+    evidence, so it is moved to superseded_verdicts, never deleted.
+
+    Returns True if something was archived.
+    """
+    if not entry.get("verdict"):
+        return False
+    entry.setdefault("superseded_verdicts", []).append({
+        "verdict": entry.pop("verdict"),
+        "void_reason": entry.pop("void_reason", None),
+        "answers": entry.pop("answers", None),
+        "run_ids": entry.pop("run_ids", None),
+        "asked_at": entry.get("asked_at"),
+    })
+    return True
 
 
 def _run_entry(run_id):
@@ -434,6 +450,22 @@ def _selftest():
     ok("register refuses without agreement", cmd_register("99") == 2)
     ok("refusals changed no progress state",
        json.dumps(load_prog(), sort_keys=True) == _before)
+    # 14 Sep: the stale-verdict hole. A re-ask over an entry that still carries
+    # a verdict must ARCHIVE it, or collect skips the question and the new
+    # reads are silently discarded. These fail against the pre-fix code.
+    _e = {"verdict": "VOID", "void_reason": "control failure",
+          "answers": {"cowork-opus": "x"}, "run_ids": {"cowork-opus": "rOLD"},
+          "asked_at": "2026-09-13T21:59:25"}
+    ok("stale verdict is archived on re-ask", _supersede_verdict(_e) is True)
+    ok("re-ask clears the live verdict", "verdict" not in _e)
+    ok("re-ask clears the live void_reason", "void_reason" not in _e)
+    ok("re-ask clears stale answers/run_ids",
+       "answers" not in _e and "run_ids" not in _e)
+    ok("superseded verdict is kept as evidence",
+       _e["superseded_verdicts"][0]["verdict"] == "VOID"
+       and _e["superseded_verdicts"][0]["run_ids"] == {"cowork-opus": "rOLD"})
+    ok("collect would no longer skip the question", not _e.get("verdict"))
+    ok("archiving a clean entry is a no-op", _supersede_verdict({"runs": {}}) is False)
     fails = [n for n, c in results if not c]
     for n, c in results:
         print(("PASS" if c else "FAIL"), "|", n)
