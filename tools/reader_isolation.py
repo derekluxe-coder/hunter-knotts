@@ -48,6 +48,60 @@ def neutral_name(src: Path) -> str:
     return "item" + ext.lower()
 
 
+def claude_exe() -> str | None:
+    """Resolve the CLI to a real file BEFORE spawning it.
+
+    15 Sep 2026: every dispatch through this script died on Windows with
+    "[WinError 2] The system cannot find the file specified". The reader was
+    never asked and no reply was ever possible, yet the failure looked
+    nothing like a reader problem. CAUSE: the npm shim on this machine is
+    claude.CMD (plus an extensionless shell script), and CreateProcess --
+    unlike a shell -- does NOT apply PATHEXT, so argv[0]="claude" resolves to
+    nothing. shutil.which DOES apply PATHEXT and finds claude.CMD.
+    Diagnosed while dispatching the step-1 second reader; without this the
+    credit-blocked Fable lane and a broken spawn path are indistinguishable.
+    """
+    return shutil.which("claude")
+
+
+# Reply bodies that prove the reader never read anything. A transcript
+# carrying one of these is a dispatch failure wearing a reading's clothes --
+# collect would score it as a control failure and scar the reader in
+# reliability.json for a reason that has nothing to do with its eyes
+# (the 13 Sep incident recorded as 22.13(8)).
+FAILURE_SIGNATURES = (
+    "out of usage credits",
+    "rate_limit",
+    "may not exist or you may not have access",
+    "not logged in",
+    "invalid api key",
+    "authentication_error",
+    "credit balance is too low",
+)
+
+
+def reply_is_unusable(reply: str, returncode: int, require: str | None):
+    """Return a refusal reason, or None if the reply may be saved.
+
+    22.13(8) left this OWED: reader_isolation must refuse to write
+    transcript.txt on a non-zero reader exit or on a reply that never read an
+    image. Until it did, the standing mitigation was "EYE EVERY TRANSCRIPT
+    BEFORE collect" -- a human step that only works while a human is looking.
+    """
+    if returncode != 0:
+        return f"reader exited {returncode}"
+    if not reply.strip():
+        return "reader returned an empty reply"
+    low = reply.lower()
+    for sig in FAILURE_SIGNATURES:
+        if sig in low:
+            return f"reply is an error body, not a reading ({sig!r})"
+    if require and not re.search(require, reply):
+        return (f"reply does not match the protocol the caller requires "
+                f"(--require-regex {require!r}) — it did not answer the ask")
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("question", nargs="?", default=None)
