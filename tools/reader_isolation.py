@@ -391,10 +391,17 @@ def main() -> int:
             print(f"REFUSE: not saving a reply — {bad}.")
             if a.out:
                 fail = Path(str(a.out) + ".FAILED")
+                # RAW stdout, not the extracted reply: diagnosing a dispatch
+                # failure needs the envelope (modelUsage, is_error, exit) and
+                # storing only the prose is what made the first attempt
+                # ambiguous about which model answered.
                 fail.write_text(
                     f"# NOT A READING — dispatch failed: {bad}\n"
-                    f"# exit={p.returncode} model={a.model or '(default)'}\n"
-                    f"--- stdout ---\n{reply}\n--- stderr ---\n{p.stderr}\n",
+                    f"# exit={p.returncode} requested={a.model or '(default)'} "
+                    f"answered_by={got_models}\n"
+                    f"--- extracted reply ---\n{reply}\n"
+                    f"--- raw stdout ---\n{p.stdout}\n"
+                    f"--- stderr ---\n{p.stderr}\n",
                     encoding="utf-8")
                 print(f"failure evidence saved to {fail} (NOT {a.out})")
             else:
