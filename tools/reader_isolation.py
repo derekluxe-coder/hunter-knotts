@@ -339,12 +339,20 @@ def main() -> int:
             "intentional. If after actually reading the pixels a word will "
             "not resolve, say so for that word — an honest 'unresolvable' is "
             "a valid answer, but a refusal to look is not.")
+        # ORDER MATTERS, measured 15 Sep: with the briefing appended AFTER the
+        # engine prompt the reader still refused, reporting "no file paths were
+        # given" while the paths sat in its own prompt (proved with --dry-run).
+        # It reaches for a tool early, meets the guard denial, and stops before
+        # the tail of the prompt changes its mind. The briefing therefore goes
+        # FIRST -- and the engine's text stays LAST so that its closing "End
+        # with exactly this line" really is the last instruction, which
+        # appending had also quietly broken.
         if a.prompt_file:
             # verbatim: the engine wrote this prompt and parses the reply it asks for
-            prompt = f"{question}\n\n{sandbox}"
+            prompt = f"{sandbox}\n\n{question}"
         else:
             prompt = (
-                f"{question}\n\n{sandbox}\n\nTranscribe exactly what is "
+                f"{sandbox}\n\n{question}\n\nTranscribe exactly what is "
                 f"written. If a word is uncertain, mark it [?] — never guess.")
         # NOTE: no --bare — on claude 2.1.221 --bare skips credential loading
         # entirely ("Not logged in", measured). The temp-dir cwd alone removes
