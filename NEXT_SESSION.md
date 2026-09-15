@@ -1092,6 +1092,29 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         Note the mixed signal that made waiting reasonable at all: the body
         says "credits" (a balance) but the error TYPE is rate_limit (a
         window). The two disagree; do not report either as settled.
+        OUTCOME — THE WAIT WAS RUN AND IT FAILED. Five attempts, byte-identical
+        prompt, spanning 1h43m of VERIFIED wall-clock (sleep timers read back
+        from disk, exit 0, stamped 20:34:11 and 21:34:42 — not assumed):
+          1  ~19:51  req_011Cf4B4kdU2mcDwMEvQXh4M
+          2  ~19:52  req_011Cf4B5wAzjxsAVxVueWhaA
+          3  ~20:04  req_011Cf4FEnBEBt2y763S5nQdZ
+          4  ~20:34  req_011Cf4HZuhBFC6HMapDD5gjV
+          5  ~21:34  req_011Cf4NC7us3EVZg5PGffPsj
+        Every one: HTTP 429, type rate_limit, body byte-identical, "model sent
+        to the API: claude-fable-5-1". Routing re-verified anthropic-direct on
+        BOTH env and file immediately before attempt 5, so no attempt was a
+        disguised GLM. CONCLUSION, stated at its true strength: the evidence
+        strongly favours an EXHAUSTED PURCHASED BALANCE — a rolling window
+        that never loosens across 1h43m is not behaving like a window. It does
+        NOT strictly rule one out, because a 5-hour boundary could fall later.
+        Not proven; strongly favoured. DO NOT RE-RUN THIS EXPERIMENT: the next
+        session that wants Fable should run /usage-credits, not another wait.
+        THE LOOP WAS STOPPED at the promised threshold rather than continued
+        past the point the evidence supported it.
+        WHAT THIS COST THE RECORD: nothing. The question Derek sent to Fable
+        (e) remains UNANSWERED by a second family, so the open item at 22.15's
+        close is still open on exactly the terms it had before — no opinion was
+        fabricated, no Opus answer was logged in Fable's place.
     (g) OWED, UNTOUCHED, CARRIED FORWARD: the launch_guard.patched.py INSTALL
         still owed to Derek by hand (item 7) — until it lands, blind readers
         cannot Read in their own folders and the "unresolvable" pathology in
