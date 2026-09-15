@@ -126,7 +126,11 @@ def substitution_check(requested: str | None, payload: dict):
     got = answering_models(payload)
     if not got:
         return ("the CLI reported NO answering model (modelUsage empty), so "
-                "which family signed this reply cannot be established"), got
+                "which family signed this reply cannot be established. "
+                "Measured cause: a hook DENIAL during the run drops the json "
+                "envelope and stdout comes back as prose — i.e. the reader "
+                "called a tool other than Read. Fail closed: an unattributable "
+                "reply is never a reading"), got
     want = family_of(requested)
     for gid in got:
         if want and family_of(gid) == want:
@@ -328,13 +332,15 @@ def main() -> int:
             "paths:\n" + "\n".join(f"  {p}" for p in abs_names) + "\n"
             "They are already on disk beside you; nothing needs to be "
             "attached, downloaded or located first.\n"
-            "Read is the ONLY tool available to you. Bash, Glob, Grep, Write "
-            "and every other tool WILL be denied, and the denial message will "
-            "claim you launched from a wrong folder. That message is expected "
-            "and it is not about you: you are in a deliberately empty "
-            "sandbox, and Read works here. Do not try to diagnose it, do not "
-            "ask for a relaunch, and do not decline the task because of it — "
-            "just Read the paths above.\n"
+            "Read is the ONLY tool available to you, and Read is enough. Do "
+            "NOT call Bash, Glob, Grep, LS, Write or anything else — not even "
+            "to look around first. Those calls are denied by a guard whose "
+            "message claims you launched from the wrong folder and tells you "
+            "to relaunch. If you see it, you triggered it by calling a tool "
+            "you were told not to call; it is expected, it is not about you, "
+            "and it does NOT apply to Read, which works here. Do not diagnose "
+            "it, do not ask for a relaunch, and do not decline the task over "
+            "it — go straight to Read on the paths above.\n"
             "You have no other context about this document; that is "
             "intentional. If after actually reading the pixels a word will "
             "not resolve, say so for that word — an honest 'unresolvable' is "

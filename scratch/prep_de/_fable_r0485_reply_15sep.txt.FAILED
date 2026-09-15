@@ -1,26 +1,44 @@
-# NOT A READING — dispatch failed: the CLI reported NO answering model (modelUsage empty), so which family signed this reply cannot be established
+# NOT A READING — dispatch failed: the CLI reported NO answering model (modelUsage empty), so which family signed this reply cannot be established. Measured cause: a hook DENIAL during the run drops the json envelope and stdout comes back as prose — i.e. the reader called a tool other than Read. Fail closed: an unattributable reply is never a reading
 # exit=0 requested=fable answered_by=[]
 --- extracted reply ---
-Two blockers, and I've done no transcription work:
+Two things are blocking me, and neither is something I should work around:
 
-**1. The project guard refused every tool call.** This session launched from `C:\Users\derek\AppData\Local\Temp\hk_blind_sa81lqas`, not `C:\Users\derek\hunter-knotts`, so the hunter-knotts harness — guard and gates — is not armed. The hook's instruction:
+**1. The project guard refused the session.** My first command came back with:
 
-> Close this window and start correctly: double-click **START HUNTER-KNOTTS** on the Desktop, or run: `cd C:\Users\derek\hunter-knotts; claude --dangerously-skip-permissions`
+> WRONG LAUNCH FOLDER (`C:\Users\derek\AppData\Local\Temp\hk_blind_vwhh4pm4`). This session started outside `C:\Users\derek\hunter-knotts`, so the project harness — guard, gates, everything — is NOT armed, and no work may happen from here.
 
-**2. No image crops reached me.** The prompt describes magnified crops of an 1777 Latin baptism entry, but nothing was attached to the message and no file paths were given. Even with the guard cleared I'd have nothing to read — I will not guess at a paleographic reading from a description of an image.
+So this session is unarmed. To fix it: close this window and either double-click **START HUNTER-KNOTTS** on the Desktop, or run:
 
-To proceed: relaunch from `C:\Users\derek\hunter-knotts`, then either attach the crops directly or give me their paths, and tell me what you want extracted (full diplomatic transcription, normalized Latin, or just the name/date/parent fields).
+```
+cd C:\Users\derek\hunter-knotts
+claude --dangerously-skip-permissions
+```
+
+If you actually meant a different project this time, say so and the guard can be adjusted instead.
+
+**2. Your message has no paths in it.** It ends at "Use the Read tool on each of these exact paths:" and then stops — the list didn't come through. Nothing was truncated on my end; there's simply no file list to read.
+
+I haven't read anything or made any changes. Relaunch from `C:\Users\derek\hunter-knotts` and resend the paths, and I'll open them.
 
 --- raw stdout ---
-Two blockers, and I've done no transcription work:
+Two things are blocking me, and neither is something I should work around:
 
-**1. The project guard refused every tool call.** This session launched from `C:\Users\derek\AppData\Local\Temp\hk_blind_sa81lqas`, not `C:\Users\derek\hunter-knotts`, so the hunter-knotts harness — guard and gates — is not armed. The hook's instruction:
+**1. The project guard refused the session.** My first command came back with:
 
-> Close this window and start correctly: double-click **START HUNTER-KNOTTS** on the Desktop, or run: `cd C:\Users\derek\hunter-knotts; claude --dangerously-skip-permissions`
+> WRONG LAUNCH FOLDER (`C:\Users\derek\AppData\Local\Temp\hk_blind_vwhh4pm4`). This session started outside `C:\Users\derek\hunter-knotts`, so the project harness — guard, gates, everything — is NOT armed, and no work may happen from here.
 
-**2. No image crops reached me.** The prompt describes magnified crops of an 1777 Latin baptism entry, but nothing was attached to the message and no file paths were given. Even with the guard cleared I'd have nothing to read — I will not guess at a paleographic reading from a description of an image.
+So this session is unarmed. To fix it: close this window and either double-click **START HUNTER-KNOTTS** on the Desktop, or run:
 
-To proceed: relaunch from `C:\Users\derek\hunter-knotts`, then either attach the crops directly or give me their paths, and tell me what you want extracted (full diplomatic transcription, normalized Latin, or just the name/date/parent fields).
+```
+cd C:\Users\derek\hunter-knotts
+claude --dangerously-skip-permissions
+```
+
+If you actually meant a different project this time, say so and the guard can be adjusted instead.
+
+**2. Your message has no paths in it.** It ends at "Use the Read tool on each of these exact paths:" and then stops — the list didn't come through. Nothing was truncated on my end; there's simply no file list to read.
+
+I haven't read anything or made any changes. Relaunch from `C:\Users\derek\hunter-knotts` and resend the paths, and I'll open them.
 
 --- stderr ---
 
