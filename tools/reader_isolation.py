@@ -351,6 +351,14 @@ def main() -> int:
         # the repo context (no .git, no CLAUDE.md, no project hooks/settings).
         # --allowedTools Read: without it the reader cannot open the crops it
         # was spawned to read (reading_engine's own spawn path passes the same).
+        if a.dry_run:
+            print("=== staged temp dir ===")
+            for f in sorted(os.listdir(d)):
+                print(f"  {f}  ({os.path.getsize(os.path.join(d, f))} bytes)")
+            print("=== EXACT PROMPT SENT ===")
+            print(prompt)
+            print("=== end prompt ===")
+            return 0
         exe = claude_exe()
         if not exe:
             print("REFUSE: no 'claude' executable on PATH — the reader cannot "
