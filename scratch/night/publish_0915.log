@@ -193,3 +193,24 @@ RULES GATE PASSED — every rule stamped; every fixture-proven check fires and p
           … and 12 more
   ok    sweep: no impossible records (181 flags for review, none fatal)
   ok    all 186 recorded readings regenerate from their stored coordinates
+  ok    OCR cross-check: 17 machine-readable sources agree with their transcriptions (the rest are hand-written and cannot be checked this way)
+  ok    arithmetic: 22 readings verified against a second number in their own source; 96 have no second number and cannot be checked this way
+      TWO-READ COMPARISON — 0 crops
+        NOTHING has been read twice through this tool (record/tworead.json does not exist)
+        reading engine: 303 targets with a passing controlled read, 70 with two or more independent passing readers
+  ok    main: no broken image references
+  ok    share: no broken image references
+  FAIL  tree parity: differs: record\__pycache__\audit.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\bootstrap.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\build.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\completion.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\generate.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\harvest.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\integrity.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\netlify.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\no_guess_audit.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\publish.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\verify.cpython-310.pyc
+  FAIL  tree parity: differs: record\__pycache__\view.cpython-310.pyc
+
+ABORTING BEFORE DEPLOY — 12 completeness failures
