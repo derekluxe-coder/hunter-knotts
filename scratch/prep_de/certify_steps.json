@@ -87,10 +87,14 @@
   "controls": [
    {
     "card": "ctrl_20260913_220934_11",
-    "expect": "Hamprect"
+    "expect": "Hamprecht"
+   },
+   {
+    "card": "ctrl_20260915_013810_00",
+    "expect": "Mechenried"
    }
   ],
-  "controls_blocked": "STEP 2 CANNOT BE ASKED YET: it has ONE valid control and the chain requires TWO. Seven of the eight staged cards were voided by the 14 Sep eye-and-geometry pass (below). A second card must be cut from CLEAN ink OUTSIDE the target band x1460-2860 y560-985 before any reader is spent on this step.",
+  "controls_unblocked": "15 Sep: step 2 now has TWO valid controls and the control blocker is CLEARED (the reader blocker is not - see below). (1) NEW CARD ctrl_20260915_013810_00 'Mechenried', cut from the left-hand place column of a LOWER entry at native [1483,1261,206,89], trivially outside the target band y560-985. Expect assigned FROM INK ONLY per 22.15(a): named by eye at 6x with the frame transcript and PAGE XML text closed (the XML was used for band geometry only). Measured ZERO ink on all four edges, so nothing is clipped and no column rule, neighbouring token or gutter is present. Name-shaped per 22.15(b), and not an answer to any step-2 question. It SUPERSEDES ctrl_20260913_220934_05, whose expect 'henried' was a FRAGMENT of this very word. (2) c1's expect was CORRECTED from 'Hamprect' to 'Hamprecht'. 'Hamprect' was the machine's garble stamped in by make_control - exactly the transcript-derived expect 22.15(a) forbids. The ink reads Hamprecht (eyed 14 Sep, recorded at 22.14(4)); the comparator's prefix tolerance would have masked the discrepancy rather than caught it, which is how a machine reading survives inside a gate meant to test readers against ink.",
   "controls_void_14sep": {
    "circular_inside_target_band": {
     "cards": [
