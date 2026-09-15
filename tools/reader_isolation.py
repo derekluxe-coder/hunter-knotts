@@ -255,6 +255,10 @@ def main() -> int:
                          "passes its FINAL CONTROLS line)")
     ap.add_argument("--selftest", action="store_true",
                     help="prove the spawn-path and refusal guards, spend nothing")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="stage the temp dir and print the EXACT prompt and "
+                         "argv, spawn nothing (what the reader really gets is "
+                         "not always what the caller thinks it built)")
     a = ap.parse_args()
 
     if a.selftest:
