@@ -80,6 +80,63 @@ FAILURE_SIGNATURES = (
 )
 
 
+FAMILIES = ("fable", "opus", "sonnet", "haiku")
+
+
+def family_of(alias: str):
+    """The family word inside a --model alias or a full model id."""
+    low = (alias or "").casefold()
+    for f in FAMILIES:
+        if f in low:
+            return f
+    return None
+
+
+def answering_models(payload: dict):
+    """Every model id that actually produced tokens, per the CLI itself."""
+    ids = set()
+    mu = payload.get("modelUsage")
+    if isinstance(mu, dict):
+        for key, val in mu.items():
+            ids.add(str(key))
+            if isinstance(val, dict) and val.get("canonicalModel"):
+                ids.add(str(val["canonicalModel"]))
+    return sorted(ids)
+
+
+def substitution_check(requested: str | None, payload: dict):
+    """Refuse a reply that a DIFFERENT MODEL FAMILY produced.
+
+    15 Sep 2026: this is the never-list #1 hole, found by measurement. A
+    dispatch of --model fable returned exit 0 and a fluent reply; minutes
+    later the byte-same flag set returned "You're out of usage credits" from
+    every path tried. Whether that first reply was a last sliver of credit or
+    a silent fallback to another family CANNOT be established after the fact,
+    because nothing in the old capture recorded WHICH MODEL ANSWERED -- the
+    script asked for a family and then trusted that it got one. An undisclosed
+    family swap written into transcript.txt is fake independence with a
+    signature on it: two reader families would be one model, which is exactly
+    what the blind-pair design exists to prevent.
+
+    The CLI reports the truth in modelUsage, so the truth is now checked and
+    recorded rather than assumed.
+    """
+    if not requested:
+        return None, []
+    got = answering_models(payload)
+    if not got:
+        return ("the CLI reported NO answering model (modelUsage empty), so "
+                "which family signed this reply cannot be established"), got
+    want = family_of(requested)
+    for gid in got:
+        if want and family_of(gid) == want:
+            return None, got
+        if not want and requested.casefold() in gid.casefold():
+            return None, got
+    return (f"SILENT FAMILY SUBSTITUTION: asked for {requested!r} "
+            f"(family {want or requested!r}) but {got} answered"), got
+
+
 def reply_is_unusable(reply: str, returncode: int, require: str | None):
     """Return a refusal reason, or None if the reply may be saved.
 
