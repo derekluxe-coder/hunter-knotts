@@ -946,10 +946,76 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         never hand a reader the cell the chart turns on. LEAD ONLY, not acted
         on, must not move the chart.
 
+    (h) THE DIAGNOSIS IS CONFIRMED, BY THE STRONGEST TEST AVAILABLE. Change
+        ONLY the control card and nothing else, and cowork-opus - which VOIDed
+        this exact step THREE times - PASSED. The fault was never the reader.
+        New c2 ctrl_20260914_194511_00 (expect Dominico) from 03160_08_0027,
+        27% ascender/descender content, ink-only expect. Detail in
+        scratch/prep_de/RUNSHEET.md STEP 1, "14 Sep (attended, later)".
+    (i) NEW GATE HOLE, FOUND BY DISPATCHING A REAL READER, NOW FIXED: A
+        PREVIOUS VERDICT SURVIVED A RE-ASK AND SILENTLY SWALLOWED THE NEW
+        READS. cmd_collect skips any question that already carries a verdict;
+        cmd_ask never cleared one (and kept the old asked_at via setdefault).
+        So over two freshly staged runs, collect was a NO-OP: a completed
+        transcript was never scored, nothing reached runs.json, and the tool
+        reprinted the OLD failure reason as if it had just happened. I was one
+        step from reporting it as a fourth halt. FIXED in tools/certify.py
+        (_supersede_verdict archives the stale verdict - never erases it, a
+        verdict is evidence; asked_at now assigned). SEVEN new selftests.
+        GENERAL LESSON, third instance this week: STALE STATE SURVIVING A
+        RE-RUN is this rig's recurring failure shape (eye_confirmed names
+        surviving a voided pool, 22.14(9); superseded bands; now verdicts).
+        When a tool reports the same failure twice, check whether it is
+        REPORTING the old one rather than producing a new one.
+    (j) MY OWN EYE-CONFIRMATION WAS OVERCONFIDENT AND THE BLIND READER WAS THE
+        BETTER READER - written down because it indicts my judgement, not a
+        tool. I assigned expect 'Dominico' and told Derek two i-dots
+        "corroborated" it. Blind, cowork-opus read 'Domini': it set aside its
+        OWN first impression of Dominico, counted seven baseline minims, called
+        the mark above a detached i-dot, and found no closed letter after the
+        final minim. My hole sweep across five thresholds then found enclosed
+        letters at 12% and 17% across the word and NONE past 80% - supporting
+        the reader. The control passed only on the matcher's 4-character prefix
+        rule. THE EXPECT WAS NOT CHANGED AFTER THE ANSWER WAS SEEN; that is
+        shopping, and it is the one thing that must never happen.
+        STANDING CONSEQUENCE: "the eye assigns the expect" (22.15(a)) is only
+        safe with STROKE-COUNTING discipline. I rejected parocho for being
+        readable only by gestalt and then assigned an expect by gestalt myself.
+        AN EXPECT NEEDS A COUNTED JUSTIFICATION WRITTEN INTO THE MANIFEST AT
+        CUT TIME - minim count, ascenders, closed letters - or it is the same
+        defect wearing the orchestrator's handwriting.
+        Also twice this session a METRIC OF MINE DISAGREED WITH THE PICTURE AND
+        THE PICTURE WAS RIGHT (a foreign-ink score that called a visible
+        intruding stroke 0.00%; a hole count taken on a fragment of the word).
+        Suspect a freshly written metric before suspecting your eyes.
+    (k) HALTED ON AN EXTERNAL BLOCKER: cowork-fable is OUT OF USAGE CREDITS
+        (HTTP 429). Dispatched, failed, RETRIED the real target, failed
+        identically. NOT substituted with another family (22.13(9): two
+        families means THESE two). Single family -> register REFUSED ("the
+        record accepts narration from nobody") -> record/ untouched, chart
+        unmoved. Needs /usage-credits from Derek.
+        RESUME WITHOUT A RE-ASK: r0484 (opus) is ANSWERED and OK; r0485
+        (fable) is still PENDING on the SAME staged images. Dispatch that one
+        folder, save the reply verbatim as transcript.txt, collect 1 (it
+        reuses opus's OK run and does not re-spend it), then register 1.
+        LEAD ONLY, MUST NOT MOVE THE CHART: opus reads the 6 Feb entry as Anna
+        Dorothea, legitimate daughter of Kaspar Brünner and Agnes née
+        Heinlein. It reads the father's capital as B and the mother as a born
+        Heinlein - but 22.14(3) records fable reading that same capital as G,
+        so the C035 cell remains exactly as disputed as it was.
+        CONTAMINATION NOTE: the orchestrator has now SEEN the target's content
+        (it arrives with the reader's reply, which is the normal flow). That is
+        fine for collect/register, but it means THIS orchestrator must not
+        design a re-framed re-ask of this entry - route that to a fresh
+        session.
+
     STILL DEREK'S CALL, carried forward unchanged from 22.14(1)(a): an
     "unresolved" control is scored identically to a WRONG one, so the gate
     VOIDs a principled refusal and passes a reader willing to guess. Untouched
-    again this session, deliberately.
+    again this session, deliberately. NOTE 22.15(j) SHARPENS IT: the same
+    matcher that would have punished opus's refusal is what let my imprecise
+    expect through on a prefix. Leniency and severity are both mis-aimed in the
+    same component, and they should be settled together.
 
     STRUCTURE-RULE NOTE: this file is now ~950 lines against its own ~400-line
     rule. The 22.x block is standing clarification and belongs here; section
