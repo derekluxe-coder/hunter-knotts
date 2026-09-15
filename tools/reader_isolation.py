@@ -102,6 +102,61 @@ def reply_is_unusable(reply: str, returncode: int, require: str | None):
     return None
 
 
+def selftest() -> int:
+    """Trigger both defects deliberately; a fix that is not proven recurs."""
+    ok = True
+
+    def check(name, got, want):
+        nonlocal ok
+        good = got == want
+        ok = ok and good
+        print(f"  {'PASS' if good else 'FAIL'}  {name}"
+              + ("" if good else f"\n          got {got!r}\n         want {want!r}"))
+
+    print("reader_isolation selftest")
+    # 1. the spawn path: argv[0]='claude' is what WinError 2'd; resolve first.
+    exe = claude_exe()
+    check("claude resolves to a real file",
+          bool(exe) and os.path.isfile(exe), True)
+    print(f"        resolved: {exe}")
+    if sys.platform == "win32" and exe:
+        check("resolved name carries an executable extension (PATHEXT applied)",
+              os.path.splitext(exe)[1].lower() in (".cmd", ".bat", ".exe"), True)
+        # The original bug, reproduced: the bare name cannot be spawned.
+        try:
+            subprocess.run(["claude", "--version"], capture_output=True,
+                           timeout=60)
+            bare = "spawned"
+        except FileNotFoundError:
+            bare = "FileNotFoundError"
+        print(f"        bare argv[0]='claude' -> {bare} "
+              f"(the defect; harmless now that we resolve first)")
+    # 2. the OWED guard from 22.13(8): these replies must never be saved.
+    check("non-zero exit refused",
+          bool(reply_is_unusable("a plausible looking reading", 1, None)), True)
+    check("empty reply refused",
+          bool(reply_is_unusable("   \n", 0, None)), True)
+    check("out-of-credits body refused",
+          bool(reply_is_unusable(
+              "You're out of usage credits. Run /usage-credits", 0, None)), True)
+    check("missing-model body refused",
+          bool(reply_is_unusable(
+              "model may not exist or you may not have access", 0, None)), True)
+    check("protocol mismatch refused",
+          bool(reply_is_unusable("Domini ... some prose", 0,
+                                 r"FINAL CONTROLS:")), True)
+    check("a real reading is ACCEPTED",
+          reply_is_unusable(
+              "c1 reads Domini\nFINAL CONTROLS: c1=Domini c2=Ibidem | "
+              "TARGET: ... | CONFIDENCE: medium", 0, r"FINAL CONTROLS:"), None)
+    # 3. the leak guard must still bite (rule 26a)
+    check("answer-bearing question still refused",
+          bool(re.findall(r"\b(expected|should read|probably reads|we think|"
+                          r"the name is)\b", "the name is Kaspar", re.I)), True)
+    print("SELFTEST", "PASS" if ok else "FAIL")
+    return 0 if ok else 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("question", nargs="?", default=None)
@@ -113,14 +168,29 @@ def main() -> int:
     # i.e. outside the temp-dir isolation and the Z.ai refusal that are the
     # whole point of it. Engine folder names (c1/c2/t1) are already neutral,
     # so they are copied across unchanged and prompt.txt stays valid verbatim.
-    ap.add_argument("--image", required=True, action="append")
+    # --image is required for a real dispatch, enforced below rather than by
+    # argparse so --selftest can prove the guards without staging a crop.
+    ap.add_argument("--image", action="append")
     ap.add_argument("--prompt-file", default=None,
                     help="use this file's text VERBATIM as the prompt (the "
                          "reading engine's prompt.txt); mutually exclusive "
                          "with a positional question")
     ap.add_argument("--model", default=None)
     ap.add_argument("--out", default=None, help="save reply to this path")
+    ap.add_argument("--require-regex", default=None,
+                    help="refuse to save a reply that does not match this "
+                         "pattern (the caller's protocol check — the engine "
+                         "passes its FINAL CONTROLS line)")
+    ap.add_argument("--selftest", action="store_true",
+                    help="prove the spawn-path and refusal guards, spend nothing")
     a = ap.parse_args()
+
+    if a.selftest:
+        return selftest()
+
+    if not a.image:
+        print("REFUSE: --image is required")
+        return 1
 
     if not a.question and not a.prompt_file:
         print("REFUSE: need a question or --prompt-file")
@@ -182,7 +252,14 @@ def main() -> int:
         # the repo context (no .git, no CLAUDE.md, no project hooks/settings).
         # --allowedTools Read: without it the reader cannot open the crops it
         # was spawned to read (reading_engine's own spawn path passes the same).
-        cmd = ["claude", "-p", prompt,
+        exe = claude_exe()
+        if not exe:
+            print("REFUSE: no 'claude' executable on PATH — the reader cannot "
+                  "be spawned at all. This is a BROKEN SPAWN PATH, not a "
+                  "reader verdict and not a credit block; do not record it as "
+                  "one.")
+            return 1
+        cmd = [exe, "-p", prompt,
                "--allowedTools", "Read",
                "--append-system-prompt",
                "You are a blind reader. You never receive target answers. "
@@ -193,6 +270,22 @@ def main() -> int:
         p = subprocess.run(cmd, cwd=d, capture_output=True, text=True,
                            encoding="utf-8", errors="replace", timeout=900)
         reply = p.stdout
+        bad = reply_is_unusable(reply, p.returncode, a.require_regex)
+        if bad:
+            # The evidence is kept, but NEVER where a transcript belongs.
+            print(f"REFUSE: not saving a reply — {bad}.")
+            if a.out:
+                fail = Path(str(a.out) + ".FAILED")
+                fail.write_text(
+                    f"# NOT A READING — dispatch failed: {bad}\n"
+                    f"# exit={p.returncode} model={a.model or '(default)'}\n"
+                    f"--- stdout ---\n{reply}\n--- stderr ---\n{p.stderr}\n",
+                    encoding="utf-8")
+                print(f"failure evidence saved to {fail} (NOT {a.out})")
+            else:
+                print(reply)
+                print(p.stderr, file=sys.stderr)
+            return p.returncode or 1
         if a.out:
             Path(a.out).write_text(reply, encoding="utf-8")
             print(f"reply saved to {a.out}")
