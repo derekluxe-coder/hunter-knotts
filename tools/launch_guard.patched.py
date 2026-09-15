@@ -99,6 +99,31 @@ def main():
         return 0
     if is_blind_reader_dir(cwd, payload.get("tool_name")):
         return 0
+    # 15 Sep 2026 — SAME DECISION, DIFFERENT WORDS, AND THE WORDS WERE THE BUG.
+    # A blind reader typically reaches for Bash or Glob before Read. It then
+    # met the message below: "the project harness is NOT armed, and no work may
+    # happen from here. Close this window and start correctly." A careful
+    # reader obeys that - it concluded it was in the wrong place, reported "no
+    # images reached me" and "no file paths were given" (while three absolute
+    # paths sat in its own prompt) and declined the reading entirely. Proved by
+    # controlled comparison: the identical briefing with this guard inactive
+    # (cwd inside the project) completes the read and transcribes both
+    # controls. Briefing the reader harder did NOT fix it; the denial text
+    # outranks the prompt. So the blind sandbox gets told the truth about
+    # itself instead. NOTHING IS PERMITTED HERE THAT WAS NOT PERMITTED BEFORE:
+    # Read is still the only allowed tool, still only in an hk_blind_* temp
+    # dir, and launch_guard_selftest.py pins every DENY case unchanged.
+    if in_blind_temp_dir(cwd):
+        return deny(
+            "You are in a BLIND-READER SANDBOX and this is expected, not a "
+            "misconfiguration. Read is the ONLY tool available here, and it "
+            "WORKS - the files you were asked to read are already on disk in "
+            "this directory. Use Read on them and answer the question you were "
+            "given. Do NOT relaunch, do NOT change directory, do NOT try to "
+            "diagnose this, and do NOT decline the task: the empty surroundings "
+            "and this denial are deliberate, so that your reading is not "
+            "influenced by any other context. Only '{}' was refused.".format(
+                payload.get("tool_name") or "that tool"))
     return deny(
         "WRONG LAUNCH FOLDER ({}). This session started outside "
         "C:\\Users\\derek\\hunter-knotts, so the project harness - guard, "
