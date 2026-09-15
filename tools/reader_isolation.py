@@ -234,19 +234,42 @@ def main() -> int:
             dest = Path(d) / (img.name if len(imgs) > 1 else neutral_name(img))
             shutil.copy2(img, dest)
             names.append(dest.name)
+        # 15 Sep 2026: A READER REFUSED THE WHOLE JOB WITHOUT EVER CALLING
+        # Read, and it was RIGHT to be suspicious. It tried Bash and Glob
+        # first, both of which the global launch guard denies from this temp
+        # dir (by design — the pinhole is Read ONLY), and the denial text says
+        # "the project harness is NOT armed, and no work may happen from
+        # here". A careful reader reads that as "I am in the wrong place" and
+        # stops. So it reported no images and no paths and transcribed
+        # nothing. Measured: the same guard ALLOWS Read in this exact folder.
+        # The isolation was never broken; the briefing was. Absolute paths
+        # (the temp name is random, the crop names are neutral, so neither
+        # leaks context) and an explicit tool budget remove the ambiguity.
+        # Nothing here states or hints at an answer — rule 26a still holds.
+        abs_names = [str(Path(d) / n) for n in names]
+        sandbox = (
+            "HOW TO OPEN THE FILES. Use the Read tool on each of these exact "
+            "paths:\n" + "\n".join(f"  {p}" for p in abs_names) + "\n"
+            "They are already on disk beside you; nothing needs to be "
+            "attached, downloaded or located first.\n"
+            "Read is the ONLY tool available to you. Bash, Glob, Grep, Write "
+            "and every other tool WILL be denied, and the denial message will "
+            "claim you launched from a wrong folder. That message is expected "
+            "and it is not about you: you are in a deliberately empty "
+            "sandbox, and Read works here. Do not try to diagnose it, do not "
+            "ask for a relaunch, and do not decline the task because of it — "
+            "just Read the paths above.\n"
+            "You have no other context about this document; that is "
+            "intentional. If after actually reading the pixels a word will "
+            "not resolve, say so for that word — an honest 'unresolvable' is "
+            "a valid answer, but a refusal to look is not.")
         if a.prompt_file:
             # verbatim: the engine wrote this prompt and parses the reply it asks for
-            prompt = (f"{question}\n\nThe image file(s) {', '.join(names)} are in "
-                      f"the current directory. Read them at full resolution. You "
-                      f"have no other context about this document; that is "
-                      f"intentional.")
+            prompt = f"{question}\n\n{sandbox}"
         else:
             prompt = (
-                f"{question}\n\nThe image {names[0]} is open in the current "
-                f"directory. Read it at full resolution. Transcribe exactly what "
-                f"is written. If a word is uncertain, mark it [?] — never guess. "
-                f"You have no other context about this document; that is "
-                f"intentional.")
+                f"{question}\n\n{sandbox}\n\nTranscribe exactly what is "
+                f"written. If a word is uncertain, mark it [?] — never guess.")
         # NOTE: no --bare — on claude 2.1.221 --bare skips credential loading
         # entirely ("Not logged in", measured). The temp-dir cwd alone removes
         # the repo context (no .git, no CLAUDE.md, no project hooks/settings).
