@@ -1285,13 +1285,28 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         Briefing the reader harder was tried and is NOT sufficient (paths
         moved to the FRONT of the prompt, explicit "do not call any other
         tool", "the denial is expected and does not apply to Read") - it still
-        declined. THE REAL FIX IS THE MESSAGE: launch-guard should deny a
-        hk_blind_* temp dir with "you are in a blind-reader sandbox, only Read
-        is available, use it on the files beside you", never with relaunch
-        instructions. That file lives OUTSIDE the project root, where the
-        pre-tool guard correctly refuses writes, so it needs Derek's hands or
-        his explicit go-ahead. NOTHING CAN BE READ BLIND UNTIL THIS IS DONE -
-        it now blocks the harness as hard as the credits do.
+        declined. THE REAL FIX IS THE MESSAGE, AND IT IS WRITTEN AND
+        SELFTESTED BUT NOT INSTALLED. tools/launch_guard.patched.py now denies
+        a hk_blind_* temp dir with "You are in a BLIND-READER SANDBOX ... Read
+        is the ONLY tool available here, and it WORKS ... do NOT decline the
+        task", naming the one tool actually refused, instead of telling the
+        reader to relaunch. NOT ONE DECISION CHANGED - launch_guard_selftest.py
+        passes all 11 cases (Read allowed in hk_blind_* only; Bash/Write/Edit/
+        Glob still denied there; Read still denied from the temp root, the home
+        folder, and a look-alike folder name). Both messages were rendered side
+        by side to confirm the swap. WHAT IS OWED IS ONE COPY, and only Derek
+        can do it, because the destination is outside the project root where
+        the pre-tool guard correctly refuses writes:
+          copy tools\launch_guard.patched.py C:\Users\derek\.claude\hooks\launch-guard.py
+          python tools\launch_guard_selftest.py C:\Users\derek\.claude\hooks\launch-guard.py
+        HONEST LIMIT: the new message is proven to RENDER and proven not to
+        widen the guard; it is NOT yet proven to stop a live reader from
+        declining. That needs a real dispatch after the copy - and since Fable
+        is credit-blocked, that first test cannot be the Fable vote anyway, so
+        test it with the opus lane on the CONTROL cards only (never the target,
+        which would muddy whose reading is whose).
+        NOTHING CAN BE READ BLIND UNTIL THE COPY IS DONE: this blocks the
+        harness as hard as the credits do, and independently of them.
     (6) 22.17(9) IS STALE AND THE DEBT IS ALREADY PAID. tools/
         launch_guard.patched.py and C:\Users\derek\.claude\hooks\
         launch-guard.py are BYTE-IDENTICAL, and the Read-only pinhole was
