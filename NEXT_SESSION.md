@@ -1214,6 +1214,115 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     (9) STILL OWED, UNTOUCHED: the launch_guard.patched.py install (22.13(7) /
         22.16(g)), now three sessions old.
 
+22.18 (15 Sep, attended; Opus 5 [1m], anthropic-direct, night_owner QUIET)
+
+    TASK, Derek: morning pre-flight, then dispatch cowork-fable on step 1's
+    corrected band (opus r0484_20260914_194609 already OK), collect both
+    votes, register and close the slot if the families agree; "if fable hits
+    credit limits, report that and stop - don't substitute."
+
+    OUTCOME: ZERO slots closed. record/ NOT WRITTEN AT ALL (no events, no
+    negatives, no identities, not even a derived ledger). Fable is still
+    credit-blocked, so there is no second vote and nothing may register.
+    What moved is the READER HARNESS: it was silently incapable of
+    dispatching anybody, and that is now fixed and selftested.
+
+    (1) FABLE IS OUT OF USAGE CREDITS - CONFIRMED AT REQUEST LEVEL, NOT
+        INFERRED. `--model fable` returns exit 1, is_error true, body "You're
+        out of usage credits" from the reader's exact flag set (-p,
+        --allowedTools Read, --append-system-prompt, --output-format json),
+        from the project dir AND from a blind temp dir, on a real Read of a
+        real crop. Routing verified anthropic-direct on env and file FIRST,
+        so this is BILLING, not routing, and nothing came back as GLM wearing
+        Fable's name. The default model on the byte-same call answers
+        normally and is attributed claude-opus-5[1m], so the machinery is
+        fine and only Fable's credits are gone. 22.17(1) stands unchanged.
+        ONLY DEREK CAN FIX THIS: /usage-credits. NO SUBSTITUTE WAS USED.
+    (2) NEVER-LIST #1 HAD A HOLE WIDE ENOUGH TO DRIVE A FAKE VOTE THROUGH,
+        AND IT IS NOW CLOSED. reader_isolation asked for a family and then
+        TRUSTED that it got one: nothing recorded which model answered. This
+        matters because `--model fable` does NOT always fail loudly - on the
+        multi-image engine prompt it returned exit 0 and a fluent 2000-char
+        reply while the short-prompt probe minutes either side returned "out
+        of usage credits". Fable cannot read at all right now, so that reply
+        was NOT Fable; something else answered in its place. Under the old
+        code a well-formed reply of that kind would have been written into
+        transcript.txt and collected as FABLE'S VOTE - two families would
+        have been one model, with a signature on it. reader_isolation now
+        runs with --output-format json, reads the answering model id out of
+        modelUsage, and REFUSES to save a reply whose family is not the one
+        requested or cannot be established at all. It also writes a
+        <out>.provenance.json beside every saved reply, because which family
+        signed a reading is part of the reading's evidence.
+    (3) THE SCRIPT COULD NEVER HAVE SPAWNED A READER ON THIS MACHINE. Every
+        dispatch died instantly with "[WinError 2] The system cannot find the
+        file specified" - the reader was never asked, so a broken spawn path
+        and a credit block were indistinguishable. CAUSE: the npm shim here is
+        claude.CMD and CreateProcess, unlike a shell, does not apply PATHEXT,
+        so argv[0]="claude" resolved to nothing. shutil.which does apply it.
+        Fixed, and the selftest reproduces the original failure deliberately
+        before asserting the fix.
+    (4) THE OWED GUARD FROM 22.13(8) IS BUILT. reader_isolation now refuses to
+        write a transcript on a non-zero exit, an empty reply, a known error
+        body (credits/rate-limit/no-access/not-logged-in), a family mismatch,
+        or a reply that fails a caller-supplied --require-regex; certify's
+        callers should pass --require-regex "FINAL CONTROLS:". Failure
+        evidence goes to <out>.FAILED carrying the RAW envelope, never to
+        transcript.txt. "EYE EVERY TRANSCRIPT BEFORE collect" is no longer
+        the only thing standing between a dispatch error and a scarred
+        reader. 9 of the 16 selftests cover exactly this.
+    (5) THE REMAINING BLOCKER IS THE GUARD'S OWN WORDING, AND IT IS PROVEN BY
+        CONTROLLED COMPARISON - NOT YET FIXED. A blind reader reaches for Bash
+        or Glob before Read, meets launch-guard's denial ("the project harness
+        is NOT armed, and no work may happen from here. Close this window and
+        start correctly"), reads that as "I am in the wrong place", and
+        declines the whole task - reporting "no images reached me" and "no
+        file paths were given" while three absolute paths sat in its own
+        prompt (proved with the new --dry-run). SAME briefing, guard inactive
+        (cwd inside the project): the reader completes the read and
+        transcribes both controls. So the isolation was never broken and the
+        pixels were always there; the DENIAL TEXT is what stops readers.
+        Briefing the reader harder was tried and is NOT sufficient (paths
+        moved to the FRONT of the prompt, explicit "do not call any other
+        tool", "the denial is expected and does not apply to Read") - it still
+        declined. THE REAL FIX IS THE MESSAGE: launch-guard should deny a
+        hk_blind_* temp dir with "you are in a blind-reader sandbox, only Read
+        is available, use it on the files beside you", never with relaunch
+        instructions. That file lives OUTSIDE the project root, where the
+        pre-tool guard correctly refuses writes, so it needs Derek's hands or
+        his explicit go-ahead. NOTHING CAN BE READ BLIND UNTIL THIS IS DONE -
+        it now blocks the harness as hard as the credits do.
+    (6) 22.17(9) IS STALE AND THE DEBT IS ALREADY PAID. tools/
+        launch_guard.patched.py and C:\Users\derek\.claude\hooks\
+        launch-guard.py are BYTE-IDENTICAL, and the Read-only pinhole was
+        measured live: Read in a hk_blind_* temp dir is ALLOWED, Bash and Glob
+        there are DENIED, Read from C:\Users\derek is DENIED. The install was
+        done; three sessions of "STILL OWED, UNTOUCHED" were recording a
+        debt that no longer existed. Check the machine, not the note.
+    (7) A CLI QUIRK THAT IS NOT YET EXPLAINED, AND THE GUARD FAILS CLOSED ON
+        IT. --output-format json is sometimes ignored and stdout comes back as
+        prose, with no modelUsage and therefore no attribution. Ruled OUT by
+        measurement: cmd.exe metacharacters (<, >, | pass through fine),
+        prompt length (JSON survives 8000 chars), non-ASCII (em dash, curly
+        quote, accents all fine), and hook denials (a denial-free in-project
+        run also came back prose). Reads that DID return JSON were
+        single-Read; the prose ones were multi-image. Consequence today: an
+        unattributable reply is refused, which is the safe direction but will
+        also refuse LEGITIMATE reads - so once credits return, expect the
+        first real dispatch to be blocked by (2) and pin this quirk first.
+        Candidate next step: --output-format stream-json for per-message
+        model ids.
+    (8) NO RE-ASK, NO RE-ROLL, NO VOTE SPENT. r0485 is still PENDING on the
+        SAME staged images and the same band; the four failed dispatches
+        produced no reading (one said so itself: "I have not transcribed
+        anything") and the new guards kept all four out of transcript.txt.
+        opus r0484 was not re-run and was not touched. Step 1's state is
+        exactly where 22.17 left it, minus the tooling that could not have
+        worked.
+    CONTAMINATION NOTE, carried forward from 22.15: this orchestrator has
+    seen the step-1 target's content, so it must not design a re-framed
+    re-ask of that entry - route that to a fresh session.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
