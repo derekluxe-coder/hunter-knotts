@@ -282,6 +282,17 @@ def cmd_collect(n):
         for reader, run_id in a["runs"].items():
             rd = os.path.join(ENG, run_id)
             tp = os.path.join(rd, "transcript.txt")
+            # 15 Sep: a run retired for a NON-geometry reason stayed reusable and
+            # collectable. Step 2's asks still pointed at the two one-control
+            # runs superseded on 14 Sep by the eye-confirmed-names bug; the band
+            # had not moved, so the geometry check in ask() waved them through
+            # and collect would have ingested HALF-CALIBRATED reads as votes.
+            # The marker on disk is now authoritative wherever a run is reused.
+            if os.path.exists(os.path.join(rd, "SUPERSEDED.txt")):
+                print(f"  SKIPPED: {reader} run {run_id} is marked SUPERSEDED "
+                      f"— it is not a vote. Re-stage with certify.py ask {n}.")
+                a.setdefault("superseded_skipped", []).append(run_id)
+                continue
             if not os.path.exists(tp):
                 print(f"  waiting: {reader} run {run_id} has no transcript.txt yet")
                 continue
