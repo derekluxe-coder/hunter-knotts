@@ -50,10 +50,8 @@ def _temp_roots():
     return roots
 
 
-def is_blind_reader_dir(cwd, tool_name):
-    """True only for the Read tool inside a reader_isolation temp folder."""
-    if tool_name not in BLIND_TOOLS:
-        return False
+def in_blind_temp_dir(cwd):
+    """True for a reader_isolation temp folder, whatever the tool."""
     try:
         full = os.path.abspath(cwd)
     except (OSError, ValueError):
@@ -62,6 +60,13 @@ def is_blind_reader_dir(cwd, tool_name):
         return False
     low = full.casefold()
     return any(low.startswith(r + os.sep) for r in _temp_roots())
+
+
+def is_blind_reader_dir(cwd, tool_name):
+    """True only for the Read tool inside a reader_isolation temp folder."""
+    if tool_name not in BLIND_TOOLS:
+        return False
+    return in_blind_temp_dir(cwd)
 
 
 def deny(reason):
