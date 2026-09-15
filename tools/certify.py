@@ -190,7 +190,25 @@ def cmd_ask(n, qnum=1, new_evidence=None):
     entry["geometry"] = geom
     if new_evidence:
         entry["new_evidence"] = new_evidence
-    entry.setdefault("asked_at", dt.datetime.now().isoformat(timespec="seconds"))
+    # 14 Sep: A PREVIOUS VERDICT SURVIVED A RE-ASK AND SILENTLY SWALLOWED THE
+    # NEW READS. cmd_collect skips any question that already carries a verdict,
+    # so once ask had staged two fresh runs, the stale VOID from the prior
+    # attempt made collect a NO-OP: the new transcripts were never scored, no
+    # run reached runs.json, and the step printed the old failure reason as if
+    # it had just happened. Caught by dispatching a real reader and finding its
+    # transcript ignored. The verdict is EVIDENCE, so it is ARCHIVED here,
+    # never erased -- and asked_at is now assigned, not setdefault'ed, because
+    # a re-ask that reports the first ask's timestamp is lying about when the
+    # reader was asked.
+    if entry.get("verdict"):
+        entry.setdefault("superseded_verdicts", []).append({
+            "verdict": entry.pop("verdict"),
+            "void_reason": entry.pop("void_reason", None),
+            "answers": entry.pop("answers", None),
+            "run_ids": entry.pop("run_ids", None),
+            "asked_at": entry.get("asked_at"),
+        })
+    entry["asked_at"] = dt.datetime.now().isoformat(timespec="seconds")
     runs = entry.setdefault("runs", {})
     for reader in ("cowork-opus", "cowork-fable"):
         staged = runs.get(reader)
