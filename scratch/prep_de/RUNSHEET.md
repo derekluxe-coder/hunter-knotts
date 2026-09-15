@@ -223,6 +223,65 @@ transcript consulted for its expect. That supplies steps 1-10, not just step 1.
 principled refusal and passes a reader willing to guess. Nothing in this
 session changed that, deliberately.
 
+### 14 Sep (attended, later) — CONTROL REPLACED; opus PASSES; halted on fable credits
+
+**THE DIAGNOSIS IS CONFIRMED BY THE STRONGEST AVAILABLE TEST.** Change only the
+control card and nothing else, and `cowork-opus` — which VOIDed this exact step
+THREE times on the parocho card — **PASSED the controls**. Controls read:
+c1 `Domini` (expect `Dominico`), c2 `Ibidem` (exact). The fault was never the
+reader.
+
+New c2: `ctrl_20260914_194511_00`, expect `Dominico`, cut from
+`03160_08_0027` native `[2229,887,166,58]`, 6x LANCZOS. Same register series,
+1777, same hand by eye. No own ink on any card edge, 21 px foreign in one
+speck, **27% ascender/descender content**. That frame has NO local transcript
+or PAGE XML, so no machine reading of it exists to leak into the expect —
+22.15(a) satisfied at source rather than patched. Cutter:
+`word_controls_14sep.py` (drop the scan border, dilate horizontally until a
+word's letters touch, take the blob's UNDILATED ink).
+REJECTED ON CONTAMINATION: a clean, legible `Heim:`/`Heinr:` on `0025` — the
+`Hein-` shape is step 5's question and the target's own mother-cell. Same rule
+rejected every Brünner/Grünner/Schmitt-shaped candidate.
+
+**NOT CERTIFIED, AND THE REFUSAL IS CORRECT.** `cowork-fable` is OUT OF USAGE
+CREDITS (HTTP 429), dispatched and retried, **not substituted with another
+family** (22.13(9): two families means THESE two). So the run is single-family
+and `register` REFUSED. record/ untouched. **LEAD ONLY — MUST NOT MOVE THE
+CHART**: opus reads the 6 Feb entry as Anna Dorothea, legitimate daughter of
+Kaspar Brünner and Agnes née Heinlein, sponsor Anna (surname unresolvable).
+Note it reads the father's capital as **B**, and independently reads the
+mother as a born **Heinlein** — but one passing family is a hard gate, and
+22.14(3) already records fable reading that capital as **G**.
+
+**NEW GATE HOLE, FOUND BY DISPATCHING A REAL READER, NOW FIXED.** A PREVIOUS
+VERDICT SURVIVED A RE-ASK AND SILENTLY SWALLOWED THE NEW READS. `cmd_collect`
+skips any question that already carries a verdict, and `cmd_ask` never cleared
+one (it even kept the old `asked_at` via `setdefault`). So after ask staged two
+fresh runs, the stale 13 Sep VOID made collect a **no-op** — opus's completed
+transcript was never scored, nothing reached `runs.json`, and the tool printed
+the OLD failure reason as though it had just happened. It was one step from
+being reported as a fourth halt. FIXED: `certify.py _supersede_verdict()`
+archives a stale verdict (never erases it — a verdict is evidence) and
+`asked_at` is now assigned. **Seven new selftests**, CERTIFY SELFTEST PASS.
+
+**MY EYE-CONFIRMATION WAS OVERCONFIDENT AND THE BLIND READER WAS BETTER.** I
+assigned `Dominico`; opus blind-read `Domini`, having explicitly set aside its
+own first impression of *Dominico*, counted seven baseline minims, identified
+the mark above as a detached i-dot, and found no closed letter after the final
+minim. A hole sweep across five thresholds then found enclosed letters at 12%
+and 17% across the word and **none past 80%** — supporting the reader. The
+control passed only on the matcher's 4-character prefix rule. **The expect was
+NOT changed after the answer was seen** — that is shopping. LESSON: "the eye
+assigns the expect" is only safe with STROKE-COUNTING discipline. I rejected
+parocho for being readable only by gestalt and then assigned an expect by
+gestalt. An expect needs a counted justification recorded at cut time.
+
+**RESUME (no re-ask needed):** r0484 (opus) is ANSWERED and OK. r0485 (fable)
+is still PENDING on the SAME staged images. When credits return, dispatch that
+one folder, save the reply verbatim as `transcript.txt`, run
+`certify.py collect 1` — it reuses opus's OK run without re-spending it — then
+`register 1`.
+
 ## STEP 2 — the 1779 marriage entry
 
 - Frame: `225_folio43_1779` — image `scratch/matricula/225_folio43_1779.jpg`,
