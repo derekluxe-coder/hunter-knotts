@@ -1,0 +1,28 @@
+# NOT A READING — dispatch failed: reply does not match the protocol the caller requires (--require-regex 'FINAL CONTROLS:') — it did not answer the ask
+# exit=0 model=fable
+--- stdout ---
+I can't start this. Two separate blockers, and neither is something I should work around silently:
+
+**1. No images are attached.** Nothing came through with your message — no image attachments, and no file paths given. I have no crops to read.
+
+**2. The project guard is blocking every tool.** This session launched in `C:\Users\derek\AppData\Local\Temp\hk_blind_ok6n1z_i`, not `C:\Users\derek\hunter-knotts`. Both `Bash` and `Glob` returned the same refusal:
+
+> WRONG LAUNCH FOLDER … the project harness — guard, gates, everything — is NOT armed, and no work may happen from here.
+
+So I can't even list the temp directory to check whether the crops were staged there. File reads are almost certainly gated the same way.
+
+**To fix:** close this window and relaunch properly — double-click **START HUNTER-KNOTTS** on the Desktop, or:
+
+```
+cd C:\Users\derek\hunter-knotts
+claude --dangerously-skip-permissions
+```
+
+Then either attach the crops directly or give me paths under `hunter-knotts` and I'll read them.
+
+One thing worth deciding before the relaunch: if the crops live in that temp folder, they'll need to be copied into the project tree first, since the guard won't let me reach outside it. If you'd rather adjust the guard to permit this temp path instead, say so and I'll do that — but the guard exists for a reason, so I'm not touching it uninvited.
+
+I have not transcribed anything. A 1777 Latin baptism entry in German hand is exactly the kind of thing where guessing from a plausible template — the usual *baptizatus est … filius legitimus … patrini* skeleton — would produce something that reads convincingly and is wrong on every name and date. You'll get a transcription from me only once I've actually looked at the pixels.
+
+--- stderr ---
+
