@@ -194,3 +194,26 @@ RULES GATE PASSED — every rule stamped; every fixture-proven check fires and p
           … and 12 more
   ok    sweep: no impossible records (181 flags for review, none fatal)
   ok    all 186 recorded readings regenerate from their stored coordinates
+  ok    OCR cross-check: 17 machine-readable sources agree with their transcriptions (the rest are hand-written and cannot be checked this way)
+  ok    arithmetic: 22 readings verified against a second number in their own source; 96 have no second number and cannot be checked this way
+      TWO-READ COMPARISON — 0 crops
+        NOTHING has been read twice through this tool (record/tworead.json does not exist)
+        reading engine: 303 targets with a passing controlled read, 70 with two or more independent passing readers
+  ok    main: no broken image references
+  ok    share: no broken image references
+  ok    both deploy trees byte-identical apart from their own front pages
+
+[5] SCORECARD
+     people       162  (unchanged)
+     events       331  (unchanged)
+     documents    256  (unchanged)
+     conflicts     67  (unchanged)
+     negatives     45  (unchanged)
+     verification: single-witness events 251 · multi-source 80 · readings recorded 186 · links verified 8/122 chart persons
+  ok    RESUME.md scorecard block regenerated from the record
+  ok    RESUME.md targets block already current
+  ok    RESUME.md copied into both trees after regeneration
+  ok    deploy manifest rebuilt and copied into both trees before deploy
+
+[6] READY. Both trees complete and consistent.
+    (dry run — pass --deploy to publish; deploy now verifies live automatically)
