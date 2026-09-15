@@ -205,6 +205,9 @@ def cmd_ask(n, qnum=1, new_evidence=None):
     runs = entry.setdefault("runs", {})
     for reader in ("cowork-opus", "cowork-fable"):
         staged = runs.get(reader)
+        if staged and os.path.exists(os.path.join(ENG, staged, "SUPERSEDED.txt")):
+            print(f"  {reader}: staged run {staged} is SUPERSEDED — re-staging")
+            staged = None
         if staged and os.path.exists(os.path.join(ENG, staged, "pending.json")) \
                 and not os.path.exists(os.path.join(ENG, staged, "transcript.txt")):
             print(f"  {reader}: reusing staged run {staged} (same band, not yet answered)")
