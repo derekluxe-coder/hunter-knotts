@@ -1124,6 +1124,96 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         (dashboard: "NO Windows task; in-app cron open-window only, last
         fired 18h ago"). No slot was opened, closed or touched.
 
+22.17 (15 Sep, the unattended night run; anthropic-direct, night_owner QUIET)
+
+    OUTCOME: ZERO slots closed; record/ took nothing but its own derived build
+    outputs. Certification is blocked on BILLING, not on evidence or tooling.
+
+    (1) 22.16(d) IS NOW SETTLED - AND IT SETTLES THE WRONG WAY. That item
+        correctly refused to assert whether cowork-fable draws on the same
+        credit pool as the API model id. It does. TWO INDEPENDENT DISPATCH
+        PATHS, tested tonight, both fail identically with "You're out of usage
+        credits": the CLI (claude -p --model fable) and the in-harness
+        subagent (Agent tool, model fable, Explore type). Routing verified
+        anthropic-direct on both env and file first, so neither was a
+        disguised GLM. CONSEQUENCE, at its true strength: the second reader
+        family cannot read AT ALL tonight, therefore NOTHING can be registered
+        from any step, because check Q requires two families. Per 22.16(f) the
+        wait experiment was NOT re-run - one probe established it and the loop
+        was not restarted. NO SUBSTITUTE WAS USED: never-list #1 forbids it,
+        and policy.json makes zcode a COURIER-only third vote, "never a
+        required reader", so it cannot stand in for Fable even in principle.
+        WHAT UNBLOCKS THIS IS /usage-credits, AND ONLY DEREK CAN RUN IT.
+    (2) THE CONTROL DIAGNOSIS IS VINDICATED BY A PASSING RUN. With the new
+        ink-derived 'Dominico' card, cowork-opus run r0484_20260914_194609
+        came back status OK, controls_ok TRUE. opus had failed the old parocho
+        control on two separate cuts; given a properly built control it passes.
+        22.14(1) and 22.15 are confirmed from the other direction: the CARD was
+        the defect, the reader was behaving correctly, and the gate had been
+        punishing the scrupulous one. Step 1 now has ONE passing family banked
+        and waits only on Fable. Its two passing reads agree on the entry's
+        structure ("conjugum filia legitima") and both read Heinlein + the
+        feminine -in; they still differ on the surname CAPITAL (opus B, fable
+        G) and the mother's forename (Agnetis vs Annae). LEAD ONLY - one
+        passing family is SINGLE and never extends the chart.
+    (3) A NEW FAILURE CLASS, CAUGHT BY A LIVE READ RATHER THAN BY INSPECTION:
+        A CONTROL THAT ANSWERS THE QUESTION. Step 2's c2 was the left-hand
+        PLACE column. Question 1 asks for the groom's "name, parents, origin",
+        and the entry carries no "ex ..." phrase in its prose - so the origin
+        is carried SOLELY by that column, i.e. c2 WAS the answer. The reader
+        proved it: after calibrating on c2 it reported "origin per left-hand
+        column: Humprecht", the same word it had just been handed. The card is
+        voided and run r0485_20260915_013913 is SUPERSEDED - it is a LEAD, not
+        a vote, even though the reading itself is good.
+        NEW STANDING RULE, the FIFTH control criterion: a control must not be
+        a word that ANSWERS any of the step's questions, in the prose OR in a
+        marginal/left-hand column. Step 1's Dominico card already met this
+        ("not an answer to any step-1 question"); step 2 had never been
+        checked against it. Check every step's controls against every one of
+        its questions before staging.
+    (4) THE MACHINE'S READING WAS STILL SITTING INSIDE THE GATE. Step 2's c1
+        carried expect "Hamprect" - make_control's garble, precisely the
+        transcript-derived expect 22.15(a) forbids. It was corrected to the
+        eye reading and then the card was voided anyway under (3). Note what
+        would have happened otherwise: the comparator's prefix tolerance would
+        have PASSED a reader against the machine's garble and never reported
+        the discrepancy - a machine guess grading a human-grade read, silently.
+        THE VOWEL IS UNSETTLED THREE WAYS: machine "Hamprect", eye "Hamprecht",
+        reader "Humprecht". If this word is used again - as a control or as
+        evidence of the groom's origin - settle it FROM INK with two families,
+        and explicitly NOT by matching a place name known elsewhere in the
+        record, which is assigning expect from context.
+    (5) STEP 2'S CONTROL SUPPLY, PART-FIXED: cut ctrl_20260915_013810_00
+        'Mechenried' to the full standard - isolated word, ZERO ink on all four
+        edges (measured), outside the target band, name-shaped, expect named by
+        eye from ink with the transcript closed. The blind reader independently
+        read it 'Mechenried', which is the first end-to-end confirmation that
+        the ink-only expect procedure produces a card a reader can actually
+        calibrate on. Step 2 still needs ONE more card; the five criteria and
+        the candidates already rejected are written into certify_steps.json so
+        the next session does not re-walk them.
+    (6) ANOTHER TOOL HOLE FIXED. A run retired for a NON-geometry reason stayed
+        both reusable and collectable: step 2's asks still pointed at the two
+        one-control runs superseded on 14 Sep, and because the band had not
+        moved, ask()'s geometry check waved them through and collect would have
+        ingested HALF-CALIBRATED reads as votes. SUPERSEDED.txt on disk is now
+        authoritative in both places - ask re-stages, collect skips and says so.
+        Verified by triggering it.
+    (7) PUBLISH ABORTED, AND IT WAS RIGHT TO. "12 completeness failures - tree
+        parity" on record/__pycache__/*.pyc. The 12 build scripts are copied
+        into BOTH deploy trees, so running one from inside a tree leaves
+        bytecode there, and .pyc embeds the absolute source path - so the two
+        copies can NEVER be byte-identical. Generated, untracked, not shipped
+        content. Fixed durably in publish.py (parity skips __pycache__/.pyc)
+        rather than by deleting the files by hand every time. NOTE: the
+        pre-tool guard refused an `rm -rf` of those directories and was right
+        to; the exclusion made the deletion unnecessary anyway.
+    (8) STANDING DIG SLOT 128 - NOT ATTEMPTED, blocker unchanged from 22.14(7):
+        all four routes are FamilySearch image sets (Lane A, Derek's logins at
+        human pace, rule 6). An unattended run cannot move the American queue.
+    (9) STILL OWED, UNTOUCHED: the launch_guard.patched.py install (22.13(7) /
+        22.16(g)), now three sessions old.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
