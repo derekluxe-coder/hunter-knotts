@@ -206,7 +206,22 @@ def selftest() -> int:
           reply_is_unusable(
               "c1 reads Domini\nFINAL CONTROLS: c1=Domini c2=Ibidem | "
               "TARGET: ... | CONFIDENCE: medium", 0, r"FINAL CONTROLS:"), None)
-    # 3. the leak guard must still bite (rule 26a)
+    # 3. never-list #1: a reply from the wrong family must never be saved.
+    fable_ok = {"modelUsage": {"claude-fable-5-1": {"canonicalModel": "claude-fable-5-1"}}}
+    opus_ans = {"modelUsage": {"claude-opus-5[1m]": {"canonicalModel": "claude-opus-5"}}}
+    check("fable asked, fable answered -> ACCEPTED",
+          substitution_check("fable", fable_ok)[0], None)
+    check("fable asked, OPUS answered -> REFUSED (silent swap)",
+          bool(substitution_check("fable", opus_ans)[0]), True)
+    check("full id asked, same family answered -> ACCEPTED",
+          substitution_check("claude-fable-5-1", fable_ok)[0], None)
+    check("no answering model reported -> REFUSED",
+          bool(substitution_check("fable", {"modelUsage": {}})[0]), True)
+    check("no model requested -> nothing to check",
+          substitution_check(None, opus_ans)[0], None)
+    check("family_of reads the alias", family_of("fable"), "fable")
+    check("family_of reads a full id", family_of("claude-opus-5[1m]"), "opus")
+    # 4. the leak guard must still bite (rule 26a)
     check("answer-bearing question still refused",
           bool(re.findall(r"\b(expected|should read|probably reads|we think|"
                           r"the name is)\b", "the name is Kaspar", re.I)), True)
@@ -345,12 +360,32 @@ def main() -> int:
                "You are a blind reader. You never receive target answers. "
                "Transcribe only what is visibly written; mark uncertainty "
                "as [?]. Do not speculate about names or dates."]
+        # --output-format json is not cosmetic: modelUsage is the only place
+        # the CLI states which model actually answered, and without it a
+        # family substitution is unprovable either way (see
+        # substitution_check). The reply text is the json 'result' field and
+        # is still saved verbatim.
+        cmd += ["--output-format", "json"]
         if a.model:
             cmd += ["--model", a.model]
         p = subprocess.run(cmd, cwd=d, capture_output=True, text=True,
                            encoding="utf-8", errors="replace", timeout=900)
-        reply = p.stdout
-        bad = reply_is_unusable(reply, p.returncode, a.require_regex)
+        payload, reply = {}, p.stdout
+        try:
+            parsed = json.loads(p.stdout)
+            if isinstance(parsed, dict):
+                payload = parsed
+                reply = parsed.get("result") or ""
+        except ValueError:
+            pass  # keep raw stdout; the guards below still judge it
+
+        swap, got_models = substitution_check(a.model, payload)
+        print(f"  requested model : {a.model or '(session default)'}")
+        print(f"  answered by     : {', '.join(got_models) or '(none reported)'}")
+        if payload.get("is_error"):
+            print("  CLI reports is_error=true")
+
+        bad = swap or reply_is_unusable(reply, p.returncode, a.require_regex)
         if bad:
             # The evidence is kept, but NEVER where a transcript belongs.
             print(f"REFUSE: not saving a reply — {bad}.")
@@ -368,6 +403,15 @@ def main() -> int:
             return p.returncode or 1
         if a.out:
             Path(a.out).write_text(reply, encoding="utf-8")
+            # Which family signed a reading is part of the reading's evidence,
+            # so it is written down beside it, not merely printed once.
+            Path(str(a.out) + ".provenance.json").write_text(
+                json.dumps({"requested_model": a.model,
+                            "answered_by": got_models,
+                            "exit": p.returncode,
+                            "images": [str(i) for i in imgs],
+                            "prompt_file": a.prompt_file}, indent=1),
+                encoding="utf-8")
             print(f"reply saved to {a.out}")
         else:
             print(reply)
