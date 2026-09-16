@@ -480,3 +480,6 @@
 {"ts": "2026-09-16T18:02:16", "agent_type": "workflow-subagent", "agent_id": "a1527e45359fa2575", "stop_hook_active": false, "final_head": ""}
 {"ts": "2026-09-16T18:02:20", "agent_type": "workflow-subagent", "agent_id": "a253a1626ce85c62d", "stop_hook_active": false, "final_head": ""}
 {"ts": "2026-09-16T18:02:31", "agent_type": "workflow-subagent", "agent_id": "aa09fdb93b2bed62c", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-16T18:02:37", "agent_type": "workflow-subagent", "agent_id": "a1ca559c4e6b68eb0", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-16T18:03:31", "agent_type": "workflow-subagent", "agent_id": "a0672a1651ea98fe0", "stop_hook_active": false, "final_head": "Verified empirically and against the project's own rules. The defect stands.\n\n**What I confirmed by running the code** (`C:\\users\\derek\\hunter-knotts\\tools\\ow_reader.py`):\n\n`build_request(PROMPT_WORD, ['scratch/ancestry_may_mehling_1974.jpg'])` produces, in order: `{'type':'text','text':'ancestry_ma"}
+{"ts": "2026-09-16T18:03:44", "agent_type": "workflow-subagent", "agent_id": "a0672a1651ea98fe0", "stop_hook_active": true, "final_head": ""}
