@@ -1271,7 +1271,13 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         transcript.txt. "EYE EVERY TRANSCRIPT BEFORE collect" is no longer
         the only thing standing between a dispatch error and a scarred
         reader. 9 of the 16 selftests cover exactly this.
-    (5) THE REMAINING BLOCKER IS THE GUARD'S OWN WORDING, AND IT IS PROVEN BY
+    (5) *** SUPERSEDED BY 22.19(1) - THIS DIAGNOSIS WAS WRONG. The guard's
+        wording was a symptom, not the cause: the prompt was being TRUNCATED AT
+        ITS FIRST NEWLINE before it ever reached the reader, so the briefing
+        below was never delivered and the reader's "no file paths were given"
+        was TRUE. The guard install is NOT required. Kept in full as evidence
+        of how a plausible cause survived a controlled comparison. ***
+        THE REMAINING BLOCKER IS THE GUARD'S OWN WORDING, AND IT IS PROVEN BY
         CONTROLLED COMPARISON - NOT YET FIXED. A blind reader reaches for Bash
         or Glob before Read, meets launch-guard's denial ("the project harness
         is NOT armed, and no work may happen from here. Close this window and
