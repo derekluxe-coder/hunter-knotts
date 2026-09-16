@@ -1645,6 +1645,72 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         reading_engine.parse_final read them straight out. Synthetic on
         purpose - the gate was still closed and a plumbing question must never
         be answered with record pixels.
+    (6a) *** I BUILT THE HOLE MY OWN TOOL EXISTS TO PREVENT, AND AN ADVERSARIAL
+        REVIEW FOUND IT. *** Written down at length because it is the most
+        instructive failure of the session and it is mine. A 6-lens / 129-agent
+        review of ow_reader.py (each finding then put to three skeptics told to
+        default to REFUTED) returned 15 confirmed defects out of 41 raised. The
+        worst was this: ow_reader wrote the model's reply to --out with the lane
+        identity ONLY in a sibling .provenance.json - and NOTHING IN THIS REPO
+        READS A PROVENANCE SIDECAR (grep: written in two places, read in none).
+        Meanwhile certify.py collect POLLS every staged run and, the moment
+        <run>/transcript.txt merely EXISTS, shells out to reading_engine answer
+        --run <id>, which attributes the text to pend["reader"]. So writing a
+        Qwen reply into r0485's folder would have banked it as COWORK-FABLE'S
+        VOTE - family "claude", check Q satisfied, two families that are one
+        model with a signature on it - and the engine's one-vote rule would then
+        have LOCKED OUT the genuine fable read without --new-evidence. My own
+        docstring's usage example advertised exactly that path
+        (--out run/transcript.txt). The tool built to stop a silent substitute
+        shipped the most convenient route to one.
+        FIXED: an in-band "SEEN BY: <model> via DeepInfra (OPEN-WEIGHTS LANE ...
+        NOT A CERTIFIER)" line now leads every saved reply - the engine already
+        parses and ledgers seen_by for any reader, so the identity now travels
+        in the ONE channel the engine actually reads; --out inside
+        scratch/vision_test/engine/ is refused outright; any --out named
+        transcript.txt is refused even elsewhere; the docstring example is
+        corrected and carries the reason.
+        THE GENERAL LESSON, and it is not about this tool: OUT-OF-BAND
+        PROVENANCE IS NOT PROVENANCE. It is only evidence if some consumer reads
+        it, and the way to find out is to grep for a reader, not to reason about
+        what a file "records". The engine already knew this - needs_seen_by
+        exists for zcode-glm for precisely this reason - and I reimplemented the
+        mistake it was built to fix. Also: A USAGE EXAMPLE IS EXECUTABLE
+        DOCUMENTATION; an unsafe one is a defect, not a typo.
+    (6b) FOUR MORE CONFIRMED DEFECTS OF MINE, each fixed and selftested:
+        (i) THE ABSOLUTE FENCE WAS DRAWN AROUND A LABEL. fenced_yard_check
+        scanned only --script, a free-text string the caller types, and never
+        the prompt or image paths actually transmitted - so a Kurrent band
+        relabelled "American census print" bought a second-vote seat. It now
+        scans the resolved prompt AND the image paths, accent-folded (the ASCII
+        list denied 'Sutterlin' while 'Sütterlin' sailed through), and a seat
+        now also requires a POSITIVE match against the easy material the order
+        names, because a deny-list grants a seat to everything nobody thought to
+        forbid.
+        (ii) DEBT 23 REINTRODUCED. To make c1/c2/t1 bind over an API with no
+        filenames I labelled each image with its file stem - which speaks the
+        caller's filename to a blind reader, exactly what reader_isolation's
+        neutral_name() exists to prevent (a folder named rt23-line72-elmer leaks
+        a given name). Now only the engine's own neutral stems pass; anything
+        else becomes "image N", and rule 26a is applied to the labels too.
+        (iii) THE REFUSAL SET WOULD HAVE DISCARDED GENUINE READINGS. "billing",
+        "unauthorized", "forbidden", "does not exist" were matched as bare
+        substrings against the TRANSCRIPTION - and they occur in the American
+        records this lane is meant to read. 22.13(8) running backwards: throwing
+        away evidence instead of banking noise. Split into ALWAYS_FATAL and
+        ERROR_CONTEXT, the latter only counting inside a real error envelope.
+        (iv) SPEND COULD GO UNCOUNTED. The journal row was written after every
+        guard evaluated, so an exception between the paid call and the ledger
+        (e.g. a malformed --require-regex, never compiled before the money was
+        spent) would have lost the spend record and under-counted the cap. The
+        regex is now validated up front and the row is written in a finally.
+        Also: two of my selftest checks were tautological and four more silently
+        SKIPPED on any machine lacking an untracked fixture while still printing
+        PASS; and the probe normalised only one side of its own known-answer
+        comparison, then failed a correct reply because the prompt asked for
+        "the single word" while the fixture rendered two. A check that can fail
+        for a reason other than the thing it measures trains you to ignore it.
+        63 selftests now, every guard triggered deliberately, 0 skips.
     (7) reader_isolation's UNATTRIBUTABLE-REPLY MESSAGE WAS ASSERTING A CAUSE
         IT HAD NOT MEASURED, and the fable probe caught it: it said "Measured
         cause: a hook DENIAL ... stdout comes back as prose" while the
