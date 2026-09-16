@@ -408,19 +408,19 @@ def fenced_yard_check(purpose: str, script: str | None):
                 "drawn around the HAND, so the hand has to be named")
     for bad in KURRENT_DENY:
         if bad in hay:
-            return (f"REFUSED by the fenced-yard rule: --script names {bad!r}. "
+            return (f"the fenced-yard rule bars this -- --script names {bad!r}. "
                     f"Derek's order of 16 Sep is absolute -- hard German "
                     f"Kurrent certification requires cowork-fable, ALWAYS. "
                     f"This lane may draft that material, never certify it")
     if not policy_sanctions_vote():
-        return ("REFUSED: record/policy.json does not name this lane as a "
+        return ("record/policy.json does not name this lane as a "
                 "permitted reader, so it has no reading seat to sit in. Order "
                 "part 5: the tryout is evidence, not the trust gate -- a "
                 "certify.py calibration comes first, then Derek's policy edit. "
                 "Until then the standing instruction stands: if fable hits "
                 "credit limits, report and stop, do not substitute")
     if routing_is_zai():
-        return ("REFUSED: model routing is Z.ai, and never-list #1 forbids "
+        return ("model routing is Z.ai, and never-list #1 forbids "
                 "registering a reading from such a session")
     return None
 
@@ -435,10 +435,26 @@ def _mime(p: Path) -> str:
 def build_request(prompt: str, images: list) -> dict:
     """OpenAI-compatible multimodal chat body. Images are inlined as data URLs,
     in the order given -- controls first, exactly as the engine's protocol
-    requires, because the reader is told to calibrate before it reads."""
+    requires, because the reader is told to calibrate before it reads.
+
+    EACH IMAGE IS LABELLED WITH ITS FILE STEM IN A TEXT PART IMMEDIATELY BEFORE
+    IT, and that is not cosmetic -- it is what makes the engine's protocol
+    possible over this API at all. reading_engine's prompt says "read the
+    CONTROL images (c1, c2)" and demands the reply end
+    "FINAL CONTROLS: c1=<word> c2=<word> | TARGET: ...", and parse_final reads
+    those labels straight back out. A Claude reader in a blind folder learns
+    the mapping from the FILENAMES it passes to Read. Over an HTTP API there
+    are no filenames: the model would receive three anonymous images and would
+    have to GUESS which was c1. Its labels would then be assigned by luck and
+    the control check would be scoring a coin flip -- the exact "reader
+    identity coin flip" failure 22.14(1)(b) warns about, but silent.
+    The stems (c1/c2/t1) are already neutral by the engine's own design, so
+    naming them leaks nothing.
+    """
     content = []
     for p in images:
         raw = Path(p).read_bytes()
+        content.append({"type": "text", "text": f"{Path(p).stem}:"})
         content.append({
             "type": "image_url",
             "image_url": {"url": f"data:{_mime(Path(p))};base64,"
