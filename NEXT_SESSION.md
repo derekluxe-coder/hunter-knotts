@@ -1526,6 +1526,136 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     already OK, no re-ask needed; (b) step 2's second control, per (4); (c)
     the American queue needs Derek at the browser.
 
+22.21 (16 Sep, attended third run; Opus 5 [1m], anthropic-direct, night_owner
+    QUIET, /effort ultracode re-set again - the sixth consecutive confirmation
+    that it is per-session and never assumed)
+
+    TASK, Derek, written to a file because a terminal paste mangles long blocks
+    (scratch/prep_de/QWEN_LANE_ORDER_16SEP.md): first dispatch the pending
+    step-1 fable run if fable has credits; then build and calibrate a cheap
+    open-weights reader lane (Qwen3-VL via DeepInfra), five numbered parts.
+
+    OUTCOME: ZERO slots closed. record/ took ONE deliberate write -
+    policy.json readers.offsite_upload_ok, on Derek's explicit in-session
+    answer - and nothing else: no event, no negative, no identity, no reading.
+    Step 1 is exactly where 22.20 left it. What moved is a new lane, built,
+    fenced, and then REFUSED BY ITS OWN CALIBRATION.
+
+    (1) FABLE IS STILL CREDIT-BLOCKED - re-measured, not assumed, on the
+        reader's exact flag set through reader_isolation.py: exit 1,
+        api_error_status 429, "You're out of usage credits", modelUsage {}.
+        Routing verified anthropic-direct on env and file first. So r0485 was
+        NOT dispatched, step 1 has one passing family and cannot register, and
+        no slot could close on that path. NO SUBSTITUTE WAS USED - which is
+        the whole point of what follows.
+    (2) THE LANE IS BUILT AND IT IS A FENCED YARD IN CODE, NOT IN PROSE.
+        tools/ow_reader.py: pinned model id, hardcoded prompt constants,
+        controls-first protocol, provenance json beside every saved reply,
+        model-substitution guard, billing/API error bodies in the refusal set,
+        append-only journal (scratch/ow_jobs.jsonl) carrying the answering
+        model id and the API's own estimated_cost, and a rolling-24h USD cap
+        (OW_DAILY_USD_CAP, default $1/day). 46 selftests, every guard
+        triggered deliberately. Derek's part-3 rule is enforced by
+        fenced_yard_check: a Kurrent second-vote seat is refused EVEN IF
+        policy.json later grants the lane a seat, and a seat of any kind is
+        refused while policy.json does not name the lane.
+    (3) *** THE CALIBRATION REFUSED THE LANE, AND THAT IS THE SESSION'S REAL
+        RESULT. *** tools/ow_calibrate.py ran 12 control cards through the
+        project's OWN comparator (reading_engine._agrees) against the expects
+        in certify_steps.json - not a re-implementation of it, which is what
+        the tryout used. Result: exact 4/12, engine-agree 7/12, $0.00109.
+        THE TRYOUT'S NUMBERS DID NOT REPRODUCE (it claimed 7/12 exact, 8/12
+        agree on the same B set). Detail in scratch/prep_de/
+        OW_CALIBRATION_16SEP.md. Three of the seven agreements are COMPARATOR
+        ARTIFACTS, not readings: 'Domicco' for Dominico and 'Mechanised' for
+        Mechenried both passed on the 4-char prefix rule, 'Griling' for
+        Gehlingen on the 2-letter tolerance. 'Mechanised' is the worst result
+        in the set and it scored as a PASS - a familiar ENGLISH word forced
+        onto Kurrent ink, exactly what the blind prompt forbids. On the only
+        two cards whose expects meet 22.15(a)'s ink-only standard the model
+        was 0/2 EXACT and agreed purely by prefix.
+        AND THE FAILURES ARE THE DANGEROUS KIND - confident, fluent, wrong
+        names: Barbara->'Nicolaus', Margaretha->'Johannes', Baeuslein->
+        'Frau[?]', and BRAENNER->'GRUENER'. That last one is C035's exact
+        disputed capital, the letter the chart turns on. A cheap reader that
+        will emit it confidently, on a control card, is precisely what must
+        never go near that question. DEREK'S FENCE IS VINDICATED BY
+        MEASUREMENT, NOT BY ARGUMENT, and the policy.json READER edit MUST NOT
+        LAND. The standing instruction stands: if fable hits credit limits,
+        report and stop, do not substitute.
+        NOT MEASURED, AND SO NOT CLAIMED EITHER WAY: this set is hard German
+        Kurrent, so it says NOTHING about American print or censuses. A
+        second-vote seat on easy material would need its own calibration on
+        that material. It has not been run.
+    (4) A REAL GATE HOLE, FOUND AND CLOSED. record/policy.json readers.
+        offsite_upload_ok has governed offsite uploads since 5 Sep and its own
+        comment reserves the decision to Derek. The check lived INSIDE
+        reading_engine.py, so it guarded reading_engine's readers and nothing
+        else - and the 16 Sep Qwen tryout sent 50 crops of record images to a
+        third-party API while the flag was FALSE. Not by evading the gate: by
+        being a new tool that did not know it existed. That is the recurring
+        shape here - a rule enforced at ONE CALL SITE rather than in one
+        PLACE, so the next tool is born non-compliant. Now tools/
+        offsite_gate.py is the single check; ow_reader, ow_calibrate and
+        reading_engine all call it; its selftest asserts each caller really
+        does, and it fails closed on a missing key AND on a truthy non-boolean
+        (the string "false" would otherwise have opened it).
+    (5) I ASKED DEREK A QUESTION, AND 22.16(c)'s NARROW READING SAYS THAT WAS
+        RIGHT. 22.1 forbids asking; 22.16(c) permits it only where the
+        procedure holds no answer and proceeding would be a record-integrity
+        fault. Here the procedure held the OPPOSITE answer - the flag said
+        false - and proceeding would have been an irreversible outward-facing
+        act (uploading his record images to a third party) against a decision
+        the file explicitly reserves to him. EVERYTHING NOT DEPENDING ON THE
+        ANSWER WAS FINISHED FIRST, so the ask blocked nothing. He was offered
+        a narrower control-cards-only flag and CHOSE the existing full-scope
+        one, having been told the side effect first: the same flag also
+        un-gates the zcode-glm COURIER reader, which is now buildable. Roles.
+        zcode is unchanged - still courier-only, still "never a required
+        reader". BINDING NEXT TIME: ask when a gate's own text reserves the
+        decision to Derek AND the act is irreversible/outward-facing.
+        Otherwise 22.1 stands - report, do not ask.
+    (6) THE CONTROLS-FIRST PROTOCOL SURVIVES AN HTTP LANE, BUT ONLY BECAUSE IT
+        WAS TESTED. A Claude reader learns c1/c2/t1 from the FILENAMES it
+        passes to Read; over an HTTP API there are no filenames, so the model
+        would have received three anonymous images and GUESSED which was c1 -
+        its control answers assigned by luck while certify printed a confident
+        PASS. Fixed by labelling each image with its stem in a text part
+        immediately before it, and PROVEN end to end
+        (scratch/prep_de/_ow_protocol_proof.py) with SYNTHETIC images of known
+        words: both controls came back on the right image and
+        reading_engine.parse_final read them straight out. Synthetic on
+        purpose - the gate was still closed and a plumbing question must never
+        be answered with record pixels.
+    (7) reader_isolation's UNATTRIBUTABLE-REPLY MESSAGE WAS ASSERTING A CAUSE
+        IT HAD NOT MEASURED, and the fable probe caught it: it said "Measured
+        cause: a hook DENIAL ... stdout comes back as prose" while the
+        envelope was perfectly good JSON carrying HTTP 429 and "out of usage
+        credits". The refusal was right; its stated cause would have sent the
+        next session hunting hooks. Same shape as night_owner naming the wrong
+        file (22.13(4), 22.20(1)). The cause is now READ OFF THE ENVELOPE.
+    (8) THE COMPARATOR IS TOO LENIENT FOR A LANE THAT PRODUCES FLUENT WRONG
+        WORDS, and this is STILL DEREK'S CALL. _agrees passed 'Mechanised' for
+        Mechenried and 'Griling' for Gehlingen. Its tolerance is aimed at a
+        careful reader's near-miss on a hard hand; against a model that
+        confabulates it inflates every number. 22.15(j) flagged the same
+        component from the other side ("the control passed only on the
+        matcher's 4-character prefix rule"). Leniency and severity are still
+        mis-aimed together in one function and should be settled together,
+        alongside the unresolved-vs-wrong question carried since 22.14(1)(a).
+        UNTOUCHED THIS SESSION, deliberately - it is a gate.
+    (9) SESSION-ID VERIFIED THE 22.13(10) WAY, not by "newest file": the
+        baseline .claude/session-state/<sid>.json mtime and the workflow
+        transcript directory both carry the same id. Two independent sources
+        agreeing is the check; the newest-file shortcut is what once filed a
+        report into Derek's other window.
+    STILL OWED, UNCHANGED: (a) /usage-credits, then the single pending step-1
+    fable dispatch r0485_20260914_194609 decides step 1 - opus r0484 is already
+    OK, no re-ask needed; (b) step 2's second control, per 22.20(4); (c) the
+    American queue needs Derek at the browser.
+    CONTAMINATION NOTE, still standing: this orchestrator has seen step 1's
+    target content - it must not design a re-framed re-ask of that entry.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
