@@ -87,7 +87,7 @@ house book. Every other volume in the parish says *Ja*.
 <!--SCORECARD-START-->
 162 people · 331 sourced events · 256 imaged documents · 67 conflicts · 45 logged negative searches. Chart carries ahn 1321. 22 image-pending debts.
 
-Computed 2026-09-15 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
+Computed 2026-09-16 by publish.py. These lines are regenerated at every publish and must never be typed by hand: on 1 Sep 2026 this section said 118 people while the record held 138 — the anti-amnesia anchor was itself a stale snapshot.
 <!--SCORECARD-END-->
 
 <!--TARGETS-START-->
