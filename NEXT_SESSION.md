@@ -1344,6 +1344,104 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     seen the step-1 target's content, so it must not design a re-framed
     re-ask of that entry - route that to a fresh session.
 
+22.19 (16 Sep, the nightly run; Opus 5 [1m], anthropic-direct, night_owner
+    QUIET, publish READY before any work)
+
+    OUTCOME: ZERO slots closed and record/ was NOT written - registration is
+    impossible while one reader family has no credits. But the BLIND READER
+    HARNESS NOW WORKS END TO END FOR THE FIRST TIME ON THIS MACHINE, and the
+    reason it never did is not what 22.18 concluded.
+
+    (1) THE PROMPT WAS TRUNCATED AT ITS FIRST NEWLINE. EVERY BLIND READ EVER
+        DISPATCHED THROUGH reader_isolation GOT LINE 1 AND NOTHING ELSE.
+        Passing the prompt as an argv string routes it through the claude.CMD
+        batch shim, which does not carry embedded newlines. MEASURED, not
+        reasoned: the reader was asked to echo its own instructions back - via
+        argv it returned "LINE1" only, from a blind temp dir AND from the
+        project root; via stdin it returned all six lines byte-for-byte. Fixed
+        by sending the prompt on STDIN. `reader_isolation.py --delivery-test`
+        now reproduces the defect and proves the fix in one command, so this
+        cannot regress silently.
+        WHAT IT EXPLAINS, ALL OF IT: readers reporting "no image reached me"
+        and "no file paths were given" were TELLING THE TRUTH - the paths sat
+        on lines 2-4. The engine prompt's controls-first protocol and its
+        "End with exactly this line" never arrived either, which is why no
+        reply ever carried a FINAL CONTROLS line. Moving the briefing to the
+        FRONT of the prompt "did not help" because only its first line was
+        ever delivered. And 22.18(7)'s unexplained json quirk is the same bug:
+        a reader handed one orphan line flails at tools and returns prose with
+        no modelUsage; on stdin the envelope is json with an attribution every
+        time.
+    (2) 22.18(5) WAS A WRONG DIAGNOSIS THAT PASSED A CONTROLLED COMPARISON.
+        It blamed launch-guard's "no work may happen from here" wording, and
+        the comparison that "proved" it (guard inactive -> reader completes the
+        read) was real but MISREAD: in the project folder the reader recovered
+        by finding c1.jpg/c2.jpg in its own working directory listing, not
+        because the message changed. Both arms of that comparison had a
+        truncated prompt; only one arm could route around it. LESSON, and it
+        is the sharp one: A CONTROLLED COMPARISON ONLY ISOLATES THE VARIABLE
+        YOU VARIED - it cannot tell you that a DIFFERENT variable was broken in
+        both arms. The check that would have caught it on day one was asking
+        the reader what it actually received, which costs one cheap dispatch.
+        VERIFY THE INPUT ARRIVED, NOT JUST THAT THE OUTPUT LOOKS WRONG.
+    (3) THE GUARD INSTALL IS NO LONGER OWED, AND NOTHING SHOULD BE INSTALLED.
+        reader_isolation now passes --disallowedTools for Bash/Glob/Grep/Write/
+        Edit/MultiEdit/NotebookEdit/WebFetch/WebSearch/Task/TodoWrite, so a
+        blind reader cannot call the tools that trip the guard and can never be
+        told to relaunch. Read stays allowed and is all a reader needs. The
+        reworded staged guard in tools/launch_guard.patched.py is therefore
+        SURPLUS - it is harmless and selftests clean, but do NOT copy it over
+        the live hook to "fix" reading; that would be treating the symptom this
+        session just disproved. 22.18(5)'s copy instructions are withdrawn.
+    (4) PROVEN END TO END, ON CONTROL CARDS ONLY. A blind opus reader in a
+        hk_blind_* temp dir received the whole prompt, used Read inside the
+        sandbox without a single denial, transcribed both control words letter
+        by letter, dissented honestly on one capital ("unresolvable between H
+        and G ... I cannot settle it from these pixels") and closed with the
+        required FINAL CONTROLS line. Family verified: requested opus,
+        answered claude-opus-5. Saved to scratch/prep_de/_harness_proof_16sep
+        .txt - deliberately NOT a transcript.txt, so it is evidence and not a
+        vote. THE TARGET WAS NOT READ: proving the harness must not spend a
+        vote or put a second opus reading of a live target into circulation.
+    (5) STILL HARD-BLOCKED, UNCHANGED AND NOT WORKED AROUND: cowork-fable is
+        out of usage credits (re-probed tonight: exit 1, is_error, "You're out
+        of usage credits"). Check Q needs TWO families, zcode is courier-only
+        and "never a required reader", so NOTHING may register from any step,
+        and no slot can close on a document tonight. NO SUBSTITUTE WAS USED.
+        /usage-credits is Derek's and only Derek's.
+    (6) THE AMERICAN QUEUE COULD NOT MOVE EITHER, AND THE REASON IS RULE 6, NOT
+        A MISSING TOOL. Slot 128's four routes and every priority-line slot in
+        the round-robin are FamilySearch image sets (Lane A). The research
+        browser IS alive (CDP 9333, Chrome 152) but the runner has been dead
+        since 8 Sep, and never-list #6 forbids automating FamilySearch beyond
+        human-paced reading - which is exactly what an unattended night run
+        would be. 22.17(8) said this; it is still true and was not tested
+        against Derek's logins. No ledger movement was invented to paper over
+        it: queue_ledger's `block` needs a validated identity id, and there is
+        no honest one to give, so nothing was written.
+    (7) STEP 2 WAS DELIBERATELY NOT RE-ASKED. Its opus run carries
+        SUPERSEDED.txt because the control set was defective - c2 was the
+        left-column PLACE and question 1 asks for the groom's ORIGIN, so the
+        control handed the reader part of the answer. A re-ask needs a NEW c2
+        cut from ink that answers none of the step's questions, eye-confirmed
+        with the COUNTED justification 22.15(j) requires. That is attended
+        work, it would bank nothing while fable is down, and hasty gestalt
+        expects have already cost this project two VOIDs. Left for an attended
+        session, on purpose.
+    (8) NO OTHER OPUS VOTE WAS BANKABLE. The remaining unread opus runs
+        (de1777-baptism-parents__cowork-opus__20260912_015441, r0482, the two
+        r0484_0157xx) are all cut from the OLD step-1 band or already carry
+        DISCARDED/SUPERSEDED markers, and a superseded band is never reused.
+        So there was no pending read that could legitimately be dispatched.
+    NEXT SESSION, IN ORDER: (a) /usage-credits, then dispatch the step-1 fable
+    run r0485_20260914_194609 - it is STILL PENDING on the same band and same
+    images, needs no re-ask, and opus's r0484 is already OK, so that one
+    dispatch plus `certify.py collect 1` decides step 1; (b) cut and eye a new
+    c2 for step 2; (c) the American queue needs Derek at the browser.
+    CONTAMINATION NOTE, still standing: this orchestrator has seen step 1's
+    target content and now step 2's superseded-control note - it must not
+    design a re-framed re-ask of either entry; route that to a fresh session.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
