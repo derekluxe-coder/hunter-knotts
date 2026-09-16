@@ -149,30 +149,47 @@ SYSTEM_PROMPT = (
 # The first block is reader_isolation's set; the rest are this lane's own
 # billing/auth/capacity wording, which is the part Derek's order calls out --
 # "a dry or erroring lane must REFUSE AND REPORT".
-FAILURE_SIGNATURES = (
+# TWO SETS, and the split is a correctness fix, not tidiness. The first pass of
+# this list mixed unambiguous API wording with ordinary English -- "billing",
+# "unauthorized", "forbidden", "does not exist", "try again later" -- and
+# matched them as bare substrings against the TRANSCRIPTION. On the American
+# print and censuses this lane is meant to read, those words occur in the
+# records themselves: a deed reciting an "unauthorized" conveyance, a pension
+# file saying a claim "does not exist", any page mentioning billing. A genuine
+# reading would have been thrown away and reported as a dispatch failure -- the
+# 22.13(8) error running backwards, discarding evidence instead of banking
+# noise. So:
+#   ALWAYS_FATAL  -- phrases no transcription of a 19th-century record can
+#                    contain; safe to match anywhere in the reply.
+#   ERROR_CONTEXT -- real API wording that is also ordinary English; matched
+#                    ONLY when the envelope already looks like an error
+#                    (non-200, or a JSON `error` object in the payload).
+ALWAYS_FATAL = (
     "out of usage credits",
     "rate_limit",
-    "rate limit",
+    "rate limit exceeded",
     "may not exist or you may not have access",
     "not logged in",
     "invalid api key",
     "authentication_error",
     "credit balance is too low",
-    # DeepInfra / OpenAI-compatible billing and capacity bodies
     "insufficient balance",
     "insufficient_quota",
     "insufficient credits",
-    "payment required",
     "quota exceeded",
-    "billing",
-    "unauthorized",
-    "forbidden",
     "model not found",
-    "does not exist",
-    "service unavailable",
     "server_error",
     "internal server error",
     "bad gateway",
+    "service unavailable",
+)
+
+ERROR_CONTEXT = (
+    "payment required",
+    "billing",
+    "unauthorized",
+    "forbidden",
+    "does not exist",
     "overloaded",
     "try again later",
 )
