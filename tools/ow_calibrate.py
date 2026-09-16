@@ -129,7 +129,8 @@ def main() -> int:
         reply, usage, finish = ow_reader.extract(payload or {})
         cost, src = ow_reader.cost_of(usage)
         swap, answered = ow_reader.model_check(payload or {})
-        bad = swap or ow_reader.reply_is_unusable(reply, status, None, finish)
+        bad = swap or ow_reader.reply_is_unusable(reply, status, None, finish,
+                                                  payload)
         ow_reader.append_journal({
             "ts": ow_reader._now(), "tool": "ow_calibrate",
             "purpose": "calibration", "card": c["card"], "step": c["step"],
