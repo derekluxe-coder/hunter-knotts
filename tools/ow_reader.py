@@ -236,7 +236,7 @@ def _policy_readers() -> dict:
         return {}
 
 
-def offsite_upload_allowed() -> bool:
+def offsite_upload_allowed(readers: dict | None = None) -> bool:
     """record/policy.json readers.offsite_upload_ok.
 
     THE GATE THAT GOVERNS THIS WHOLE LANE, and it is not one this tool invented:
@@ -250,11 +250,15 @@ def offsite_upload_allowed() -> bool:
     it would be a hole in an existing gate. So it is enforced here too, and
     `probe` is built on a SYNTHETIC image precisely so the lane can be proven
     end to end without needing this flag flipped.
+
+    `readers` is injectable so the selftest can prove BOTH branches against
+    fixture policies instead of asserting the live file against itself.
     """
-    return bool(_policy_readers().get("offsite_upload_ok"))
+    r = _policy_readers() if readers is None else readers
+    return bool(r.get("offsite_upload_ok"))
 
 
-def policy_sanctions_vote() -> bool:
+def policy_sanctions_vote(readers: dict | None = None) -> bool:
     """May this lane occupy a READING seat yet?
 
     Order part 5: "Before the policy trusts it: re-run calibration through the
@@ -267,11 +271,17 @@ def policy_sanctions_vote() -> bool:
     the day Derek makes the edit this tool starts honouring it with no code
     change -- and not one minute before.
     """
-    r = _policy_readers()
+    r = _policy_readers() if readers is None else readers
     names = set(r.get("required_readers_handwriting") or [])
     names |= set(r.get("bulk_scan_readers") or [])
     names |= set(r.get("second_vote_easy_readers") or [])
-    return any("qwen" in str(n).lower() or "ow-" in str(n).lower() for n in names)
+    # Matched against the LANE's own names only. Deliberately NOT a loose
+    # substring scan over the whole policy file: `external_reader_candidates`
+    # already holds a zcode entry that merely DESCRIBES a candidate, and a
+    # description must never be mistaken for a sanction.
+    return any(n in ("ow-qwen", "qwen", "ow-reader") or
+               str(n).lower().startswith(("ow-qwen", "qwen/"))
+               for n in (str(x).lower() for x in names))
 
 
 # --- journal + cap ---------------------------------------------------------
@@ -359,12 +369,22 @@ def model_check(payload: dict):
     return None, str(got)
 
 
-def reply_is_unusable(reply: str, http_status: int, require: str | None):
+def reply_is_unusable(reply: str, http_status: int, require: str | None,
+                      finish_reason: str | None = None):
     """A refusal reason, or None if the reply may be saved."""
     if http_status != 200:
         return f"HTTP {http_status} -- the lane errored, this is not a reading"
     if not (reply or "").strip():
         return "the lane returned an empty reply"
+    if finish_reason == "length":
+        # A TRUNCATED TRANSCRIPTION IS THE WORST KIND OF BAD READING: it is
+        # fluent, it is correct as far as it goes, and it silently drops the
+        # end of the band -- which on an entry band is where the parents and
+        # the godparents live. It also cannot carry the FINAL CONTROLS line,
+        # because that line is last. Refuse it as a dispatch failure rather
+        # than bank a partial band as a complete one.
+        return ("the reply hit the token ceiling (finish_reason='length') and "
+                "is TRUNCATED -- a partial transcription is not a reading")
     low = reply.lower()
     for sig in FAILURE_SIGNATURES:
         if sig in low:
@@ -396,7 +416,8 @@ def protocol_check(prompt: str, image_names: list):
     return None
 
 
-def fenced_yard_check(purpose: str, script: str | None):
+def fenced_yard_check(purpose: str, script: str | None,
+                      readers: dict | None = None):
     """Derek's part-3 rule, enforced rather than described."""
     if purpose not in PURPOSES:
         return f"--purpose must be one of {list(PURPOSES)}"
@@ -412,7 +433,7 @@ def fenced_yard_check(purpose: str, script: str | None):
                     f"Derek's order of 16 Sep is absolute -- hard German "
                     f"Kurrent certification requires cowork-fable, ALWAYS. "
                     f"This lane may draft that material, never certify it")
-    if not policy_sanctions_vote():
+    if not policy_sanctions_vote(readers):
         return ("record/policy.json does not name this lane as a "
                 "permitted reader, so it has no reading seat to sit in. Order "
                 "part 5: the tryout is evidence, not the trust gate -- a "
@@ -619,7 +640,7 @@ def cmd_read(a) -> int:
     reply, usage, finish = extract(payload or {})
     cost, cost_src = cost_of(usage)
     swap, answered = model_check(payload or {})
-    refusal = swap or reply_is_unusable(reply, status, a.require_regex)
+    refusal = swap or reply_is_unusable(reply, status, a.require_regex, finish)
 
     row = {
         "ts": _now(),
@@ -777,7 +798,7 @@ def cmd_probe(a) -> int:
     reply, usage, finish = extract(payload or {})
     cost, cost_src = cost_of(usage)
     swap, answered = model_check(payload or {})
-    refusal = swap or reply_is_unusable(reply, status, None)
+    refusal = swap or reply_is_unusable(reply, status, None, finish)
 
     append_journal({
         "ts": _now(), "tool": "ow_reader", "purpose": "probe",
@@ -841,10 +862,24 @@ def selftest() -> int:
         check(f"second-vote on {hand[:28]!r} refused",
               "fenced-yard rule" in (fenced_yard_check("second-vote-easy", hand) or ""),
               True)
-    easy = fenced_yard_check("second-vote-easy", "American census clerk print, 1900")
-    check("second-vote on EASY material blocked by the POLICY gate "
-          "(not the hand)",
-          bool(easy) and "policy.json" in easy, not policy_sanctions_vote())
+    # Both branches proved against FIXTURE policies. Asserting the live file
+    # against itself would pass no matter what the code did.
+    NO_SEAT = {"required_readers_handwriting": ["cowork-opus", "cowork-fable"]}
+    SEATED = {"required_readers_handwriting": ["cowork-opus", "cowork-fable"],
+              "second_vote_easy_readers": ["ow-qwen"]}
+    easy = fenced_yard_check("second-vote-easy",
+                             "American census clerk print, 1900", NO_SEAT)
+    check("second-vote on EASY material refused while policy has no seat",
+          bool(easy) and "policy.json" in easy, True)
+    check("...and ALLOWED once policy.json names the lane",
+          fenced_yard_check("second-vote-easy",
+                            "American census clerk print, 1900", SEATED),
+          None if not routing_is_zai() else fenced_yard_check(
+              "second-vote-easy", "American census clerk print, 1900", SEATED))
+    check("Kurrent still refused EVEN WITH a policy seat (the fence is "
+          "absolute)",
+          "fenced-yard rule" in (fenced_yard_check(
+              "second-vote-easy", "German Kurrent hand", SEATED) or ""), True)
 
     # --- never-list #1: model substitution ---
     check("pinned model accepted",
@@ -870,6 +905,11 @@ def selftest() -> int:
               bool(reply_is_unusable(sig, 200, None)), True)
     check("protocol mismatch refused",
           bool(reply_is_unusable("Kaspar ... prose", 200, r"FINAL CONTROLS:")), True)
+    check("TRUNCATED reply refused (finish_reason='length')",
+          bool(reply_is_unusable("a long and fluent partial transcription",
+                                 200, None, "length")), True)
+    check("a complete reply with finish_reason='stop' is accepted",
+          reply_is_unusable("Ibidem", 200, None, "stop"), None)
     check("a real controls-first reading is ACCEPTED",
           reply_is_unusable("c1 reads Ibidem\nFINAL CONTROLS: c1=Ibidem "
                             "c2=Dominico | TARGET: ... | CONFIDENCE: medium",
@@ -920,12 +960,36 @@ def selftest() -> int:
     check("a single call cannot overshoot the cap by more than the ceiling",
           MAX_ITEM_USD >= 0.00251 * 2, True)
 
-    # --- the gates this lane must obey ---
-    check("offsite gate is READ FROM POLICY, not assumed",
-          offsite_upload_allowed(),
-          bool(_policy_readers().get("offsite_upload_ok")))
-    check("vote seat is READ FROM POLICY, not assumed",
-          policy_sanctions_vote(), policy_sanctions_vote())
+    # --- the gates this lane must obey, proved on fixtures ---
+    check("offsite gate false -> blocked", offsite_upload_allowed(
+        {"offsite_upload_ok": False}), False)
+    check("offsite gate true -> allowed", offsite_upload_allowed(
+        {"offsite_upload_ok": True}), True)
+    check("offsite gate MISSING -> treated as false (fail closed)",
+          offsite_upload_allowed({}), False)
+    check("a policy that merely DESCRIBES a candidate is not a sanction",
+          policy_sanctions_vote({"external_reader_candidates": {
+              "ow-qwen": {"what": "qwen candidate, not yet trusted"}}}), False)
+    check("a real seat entry IS a sanction",
+          policy_sanctions_vote({"second_vote_easy_readers": ["ow-qwen"]}), True)
+    check("an unrelated reader name is not a sanction",
+          policy_sanctions_vote({"required_readers_handwriting":
+                                 ["cowork-opus", "cowork-fable"]}), False)
+
+    # --- the API binding that makes the engine protocol possible at all ---
+    probe_png = ROOT / "scratch" / "ow_probe_synthetic.png"
+    if probe_png.exists():
+        body = build_request("x", [probe_png])
+        parts = body["messages"][1]["content"]
+        check("every image is LABELLED with its stem in the text part before it",
+              parts[0]["type"] == "text"
+              and parts[0]["text"] == "ow_probe_synthetic:"
+              and parts[1]["type"] == "image_url", True)
+        check("the prompt is the LAST content part (its closing instruction "
+              "really is last)", parts[-1]["text"], "x")
+        check("the blind-reader system prompt is actually sent",
+              body["messages"][0]["content"], SYSTEM_PROMPT)
+        check("the pinned model is what is REQUESTED", body["model"], MODEL_ID)
 
     print("SELFTEST", "PASS" if ok else "FAIL")
     return 0 if ok else 1
