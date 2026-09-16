@@ -1587,6 +1587,24 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         Kurrent, so it says NOTHING about American print or censuses. A
         second-vote seat on easy material would need its own calibration on
         that material. It has not been run.
+    (3a) THE CALIBRATION WAS REPEATED, AND THE REPEAT IS THE STRONGEST FINDING
+        OF THE SESSION. The first writeup listed "one run, not repeated" as a
+        limit, so the same 12 cards were run again. FIVE OF TWELVE RETURNED
+        DIFFERENT TEXT ON IDENTICAL PIXELS AT TEMPERATURE 0, and one FLIPPED
+        its pass/fail verdict (Mechenried: 'Mechanised' AGREE -> 'Mehanried'
+        DISAGREE). Run 2 scored 4/12 exact, 6/12 agree; the ink-only pool fell
+        from 2/2 to 1/2. THREE CONSEQUENCES: (i) a single calibration figure is
+        not a property of this lane, it is one draw - including the tryout's;
+        (ii) A RE-READ IS NOT A RE-READ, so rule 26(c)'s "a re-ask requires NEW
+        EVIDENCE" cannot mean anything here - re-running this lane IS shopping
+        for agreement even when nobody intends it, which disqualifies it from a
+        certification seat independently of its accuracy; (iii) the instability
+        sits exactly where the difficulty is - all four cards it read EXACTLY
+        were byte-identical across both runs, every card that differed was one
+        it could not read. Stable where right, unstable where wrong: the worst
+        profile for a certifier, an acceptable one for a drafter. AND
+        BRAENNER->'GRUENER' IN BOTH RUNS - stable, confident, wrong, on C035's
+        exact capital.
     (4) A REAL GATE HOLE, FOUND AND CLOSED. record/policy.json readers.
         offsite_upload_ok has governed offsite uploads since 5 Sep and its own
         comment reserves the decision to Derek. The check lived INSIDE
