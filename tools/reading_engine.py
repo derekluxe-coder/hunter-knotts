@@ -376,10 +376,14 @@ def cmd_ask(a):
         question_leaks(a.script, controls, what="the --script line")
     if leak:
         print(f"REFUSED (rule 26a): {leak}. Rephrase without the answer."); sys.exit(2)
-    if READERS[a.reader].get("images_leave_machine") and not _policy_readers().get("offsite_upload_ok"):
-        print(f"REFUSED: reader {a.reader} can only see an image by uploading it to a third-party server "
-              f"(z.ai CDN), and record/policy.json readers.offsite_upload_ok is not true. That is Derek's "
-              f"decision, made in policy.json (on the tool ledger), not here. No folder was built."); sys.exit(2)
+    if READERS[a.reader].get("images_leave_machine"):
+        # 16 Sep 2026: the gate moved to tools/offsite_gate.py so that EVERY
+        # image-sending tool shares one check. This call site is unchanged in
+        # behaviour; what changed is that it is no longer the only one.
+        from offsite_gate import require as _offsite_require
+        _ok, _why = _offsite_require(f"reader {a.reader} seeing an image")
+        if not _ok:
+            print("REFUSED: " + _why + " No folder was built."); sys.exit(2)
     entries = build_blind_folder(run_dir, target, controls)
     prompt = make_prompt(entries, a.question, a.script)
     open(os.path.join(run_dir, "prompt.txt"), "w", encoding="utf-8").write(prompt)
