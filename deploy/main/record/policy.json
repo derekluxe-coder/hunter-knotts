@@ -104,8 +104,9 @@
     ]
    }
   },
-  "offsite_upload_ok": false,
+  "offsite_upload_ok": true,
   "_offsite_upload_ok": "Derek's decision, not a session's: may a crop of a record image be uploaded to a third-party server so a reader there can see it? ZCode's vision path (below) does exactly that. false = reading_engine.py refuses to build a zcode-glm run. Set true only on Derek's word, in this file (the tool ledger reports the change).",
+  "_offsite_upload_ok_set_true_2026-09-16": "Set TRUE on Derek's word, 16 Sep 2026, asked and answered explicitly in session. Reason: his 16 Sep lane order stands up an open-weights reader lane (Qwen3-VL via DeepInfra, tools/ow_reader.py) whose every read is by definition an offsite upload, and part 5 of that order requires a calibration over control-card crops before the policy may trust the lane. He was offered a narrower control-cards-only flag and chose the existing full-scope flag instead. NOTE THE SIDE EFFECT, which he was told before choosing: this same flag also un-gates the zcode-glm COURIER reader in reading_engine.py, so that path is now buildable too - it remains courier-only and 'never a required reader' under roles.zcode, which is unchanged. ALSO RECORDED: the 16 Sep Qwen tryout had already uploaded 50 record crops while this flag was false. reading_engine.py enforces the gate; the tryout script ran outside it, so the gate existed and only one tool honoured it. Closed the same session - tools/offsite_gate.py is now the single shared check every image-sending tool calls.",
   "banned_readers": [
    "claude-sonnet",
    "cowork-sonnet"
