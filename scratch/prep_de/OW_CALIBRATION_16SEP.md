@@ -89,6 +89,46 @@ inflate any future calibration the same way. This is the same component
 matcher's 4-character prefix rule"). Leniency and severity in that one
 comparator remain mis-aimed together, and it is still Derek's call.
 
+## THE RUN WAS REPEATED, AND THAT IS THE STRONGEST FINDING HERE
+
+The first writeup listed "one run, temperature 0, not repeated" as a limit, so
+the same 12 cards were run again (`ow_calibration_20260916_182351.json`).
+
+**5 of the 12 cards returned DIFFERENT TEXT on identical pixels at temperature 0,
+and one of them FLIPPED its pass/fail verdict.**
+
+| card | expect | run 1 | run 2 | |
+|---|---|---|---|---|
+| step 2 | `Mechenried` | `Mechanised` (AGREE) | `Mehanried` (DISAGREE) | **verdict flipped** |
+| step 1 | `Dominico` | `Domicco` | `Domico` | differs |
+| step 1 | `Ibidem` | `Shi[?]en` | `Shi?en` | differs |
+| step 4 | `Bäuslein` | `Frau[?]` | `J?au??` | differs |
+| step 5 | `Gehlingen` | `Griling` | `Gailing` | differs |
+
+Totals: run 1 = 4/12 exact, 7/12 agree. Run 2 = 4/12 exact, **6/12** agree.
+Ink-only pool: 2/2 agree → **1/2 agree**.
+
+Three consequences, and they matter more than the headline number:
+
+1. **A single calibration figure is not a property of this lane.** It is one
+   draw. Any number quoted from one run — including the tryout's — is a sample
+   with unstated variance.
+2. **A re-read is not a re-read.** Rule 26(c) and the engine's one-vote rule rest
+   on a reader being stable given identical input: that is what makes "a re-ask
+   requires NEW EVIDENCE" meaningful rather than a licence to roll until you
+   like the answer. This lane is not stable, so re-running it *is* shopping for
+   agreement even when nobody intends it to be. That alone disqualifies it from
+   a certification seat independently of its accuracy.
+3. **The instability is concentrated exactly where the difficulty is.** All four
+   cards it read exactly (`Kaspar`, `Alter`, `Mohr`, `Lorenz`) were
+   byte-identical across both runs. Every card that differed was one it could
+   not read. So the lane is stable where it is right and unstable where it is
+   wrong — the worst possible profile for a certifier, and a perfectly
+   acceptable one for a drafter.
+
+And the one that settles C035: **`Bränner` → `Grüner` in BOTH runs.** Stable,
+confident, and wrong on the exact capital the chart turns on.
+
 ## Honest limits
 
 - n=12 overall and n=2 on the only cards whose expects meet the ink-only
@@ -96,4 +136,6 @@ comparator remain mis-aimed together, and it is still Derek's call.
 - 10 of 12 expects were stamped in by `make_control` from a Transkribus
   reading — a LEAD (22.4), not a reading. Scoring a model against those measures
   agreement with another machine's guess about the same ink.
-- One run, temperature 0. Not repeated.
+- Two runs now, not one — enough to establish that variance EXISTS, nowhere near
+  enough to quantify it.
+- This set is hard German Kurrent only. It says nothing about American print.
