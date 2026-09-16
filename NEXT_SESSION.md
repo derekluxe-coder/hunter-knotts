@@ -1444,6 +1444,88 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     target content and now step 2's superseded-control note - it must not
     design a re-framed re-ask of either entry; route that to a fresh session.
 
+22.20 (16 Sep, attended second run; Opus 5 [1m], anthropic-direct,
+    night_owner QUIET after a measured false ACTIVE, publish READY first)
+
+    OUTCOME: ZERO slots closed; record/ took nothing but its own derived build
+    outputs. Both hard blockers are unchanged and were re-measured, not
+    assumed. The work done was the one owed item that does not need either of
+    them: the step-2 control survey.
+
+    (1) night_owner SAID ACTIVE AND IT WAS MY OWN FOOTPRINT - RESOLVED BY
+        WAITING, NOT BY OVERRIDING. The trigger was record/deploy_manifest
+        .json at 02:01:34, written by THIS session's own earlier publish,
+        inside the 45-minute window. Established read-only before touching
+        anything: one claude process, one recently-modified transcript (this
+        session's own id), no runner job, no executing .cmd, and the file's
+        mtime matching this session's own commit to the second. The window
+        expired at 02:46:34 and the very next check said QUIET, so nothing was
+        overridden and never-list #5 was never bent.
+        WORTH FIXING, NOT FIXED: the ACTIVE message names ".tool_hashes.json"
+        as the newest file, but that file is in the DERIVED exclusion set and
+        is NOT what tripped the check - the message prints the newest file in
+        record/ including derived ones, while the test runs on non-derived
+        files only. The printed cause and the real cause can therefore differ,
+        which is what made this look like another session at first glance.
+        Also: publish.py writes record/deploy_manifest.json, so ANY session
+        that publishes marks itself ACTIVE for the next 45 minutes. Consider
+        adding deploy_manifest.json to DERIVED.
+    (2) BOTH BLOCKERS RE-MEASURED, BOTH STILL HARD. cowork-fable: exit 1,
+        is_error, "You're out of usage credits" on the reader's exact flag
+        set. The American queue: every slot in the round-robin, and all four
+        of slot 128's routes, are FamilySearch image sets - Lane A, rule 6,
+        Derek at the browser. NO SUBSTITUTE WAS USED anywhere.
+    (3) I RE-TESTED MY OWN "NOTHING IS CLOSEABLE" CLAIM FROM A SECOND
+        DIRECTION INSTEAD OF REPEATING IT. tools/negative.py open-routes says
+        every negative on file - including the five LEGACY OVERCLAIMS the
+        growth queue flags - owes "a strong read" by a strong reader, i.e. the
+        two-family controlled procedure. So the negatives route to closure is
+        blocked by the same missing family, and no slot could be closed by
+        that path either. Checked, not assumed.
+    (4) STEP 2's SECOND CONTROL: FOUR CANDIDATES CUT, ALL FOUR REJECTED ON
+        MEASUREMENT, NO CARD STAMPED. Full detail is written into
+        certify_steps.json step 2 as controls_candidates_16sep so it is never
+        re-cut. In short: the left column's other place name is TWO TOKENS
+        with a 5px gap (multi-word = VOID, one token = the 'henried' fragment
+        defect); the next one is the parish's own place word again, which is
+        the very word class that voided the old c2 for answering q1's
+        "origin", and it carries a month token and the column rule; a third
+        cut holds two stacked lines with the upper one clipped; the fourth has
+        the column rule intruding at every padding width. The right-hand
+        PROSE column is not the easy alternative: its lines interleave, and
+        four tokens tested at pad 16 carried top/bottom edge ink of 315/264,
+        120/207, 362/237 and 0/227.
+        WHAT THE NEXT SESSION SHOULD DO: step 1's proven pattern - cut the
+        second control from a DIFFERENT FRAME in the same register series and
+        the same hand (step 1's came from 03160_08_0027). A different folio
+        cannot answer THIS entry's questions at all, which satisfies criterion
+        (5) structurally rather than by argument, and a frame with no local
+        transcript or PAGE XML forces the expect to come from ink alone.
+        DELIBERATELY NOT STAMPED: an expect needs 22.15(j)'s counted
+        justification, and with fable down no card cut tonight could be spent.
+        A card stamped in a hurry is how this step lost two runs already.
+    (5) A METRIC DISAGREED WITH THE PICTURE AND THE PICTURE WON, AGAIN. The
+        first edge-ink test called every candidate dirty, including cards that
+        are visibly clean: on a mostly-blank card a mean-minus-std threshold
+        reads parchment texture as ink, and the page's own histogram mode is
+        near black because the scan sits on a dark background. Rebuilt the
+        test against each CARD's own parchment tone and then looked at every
+        card before believing any number. This is the third time 22.15(j)'s
+        warning has paid out; treat a freshly written image metric as a
+        suspect until a picture agrees with it.
+    (6) THE PROJECT GUARD FALSE-POSITIVED ON PYTHON, AND THE GUARD WAS NOT
+        ROUTED AROUND. A heredoc containing `if v > 0:` was denied as a write
+        to a file named "0:" - the guard parses a heredoc body as shell. The
+        fix was to stop passing Python through heredocs and write real script
+        files under scratch/prep_de/ instead, which is better practice anyway.
+        Recorded, not patched: the guard erring toward denial is the correct
+        direction, and narrowing it is a change to a safety component that
+        should be made deliberately, not in passing at 3 AM.
+    UNCHANGED AND STILL OWED: (a) /usage-credits, then the single pending
+    step-1 fable dispatch r0485_20260914_194609 decides step 1 - opus r0484 is
+    already OK, no re-ask needed; (b) step 2's second control, per (4); (c)
+    the American queue needs Derek at the browser.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
