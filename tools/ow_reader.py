@@ -199,7 +199,21 @@ ERROR_CONTEXT = (
 # file that a later session could edit without re-reading the order.
 KURRENT_DENY = (
     "kurrent", "german", "deutsch", "sutterlin", "suetterlin", "fraktur",
-    "parish register", "kirchenbuch", "matricula", "latin baptis",
+    "parish register", "kirchenbuch", "matricula", "latin baptis", "taufen",
+    "sterbefalle", "ehen", "mechenried", "humprechtshausen", "folio",
+)
+
+# The order does not say "anything that is not Kurrent" -- it names the material
+# positively: "American print, censuses, certificates, clear hands". A deny-list
+# alone is the wrong shape for that: it grants a seat to everything nobody
+# thought to forbid, so the fence leaks by default and the leak is invisible.
+# A second-vote seat therefore needs a POSITIVE match here as well as a clean
+# deny scan. Unrecognised material gets no seat and says so, which is the
+# fail-closed direction.
+EASY_ALLOW = (
+    "american", "census", "certificate", "print", "printed", "typed",
+    "typescript", "english cursive", "clear hand", "clerk", "obituary",
+    "newspaper", "index card", "ledger", "register of deeds",
 )
 
 PURPOSES = ("draft", "second-vote-easy", "calibration")
@@ -397,7 +411,8 @@ def model_check(payload: dict):
 
 
 def reply_is_unusable(reply: str, http_status: int, require: str | None,
-                      finish_reason: str | None = None):
+                      finish_reason: str | None = None,
+                      payload: dict | None = None):
     """A refusal reason, or None if the reply may be saved."""
     if http_status != 200:
         return f"HTTP {http_status} -- the lane errored, this is not a reading"
@@ -413,9 +428,19 @@ def reply_is_unusable(reply: str, http_status: int, require: str | None,
         return ("the reply hit the token ceiling (finish_reason='length') and "
                 "is TRUNCATED -- a partial transcription is not a reading")
     low = reply.lower()
-    for sig in FAILURE_SIGNATURES:
+    for sig in ALWAYS_FATAL:
         if sig in low:
             return f"reply is an error body, not a reading ({sig!r})"
+    # The ambiguous ones only count when the envelope already looks wrong --
+    # otherwise an American deed reciting an "unauthorized" conveyance would be
+    # discarded as a billing error.
+    envelope_bad = bool(http_status != 200
+                        or (isinstance(payload, dict) and payload.get("error")))
+    if envelope_bad:
+        for sig in ERROR_CONTEXT:
+            if sig in low:
+                return (f"reply is an error body, not a reading ({sig!r}, in an "
+                        f"error envelope)")
     if require and not re.search(require, reply):
         return (f"reply does not match the protocol the caller requires "
                 f"(--require-regex {require!r}) -- it did not answer the ask")
@@ -443,23 +468,52 @@ def protocol_check(prompt: str, image_names: list):
     return None
 
 
+def _fold(s: str) -> str:
+    """Accent-folded, lowercased. Without this 'Sutterlin' is denied and
+    'Sütterlin' sails straight through the fence -- the deny list is ASCII and
+    the real spelling is not."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", (s or "").lower())
+                   if not unicodedata.combining(c))
+
+
 def fenced_yard_check(purpose: str, script: str | None,
-                      readers: dict | None = None):
-    """Derek's part-3 rule, enforced rather than described."""
+                      readers: dict | None = None, material: str = "",
+                      zai: bool | None = None):
+    """Derek's part-3 rule, enforced rather than described.
+
+    16 Sep 2026, after review: the first version drew this fence around
+    --script ALONE -- a free-text label the caller types -- and never looked at
+    the prompt or the image paths actually transmitted. So the one rule Derek
+    made absolute ("hard German Kurrent certification requires cowork-fable,
+    ALWAYS") was enforced against a LABEL rather than against the material, and
+    calling the hand "old script" would have bought a Kurrent second-vote seat.
+    `material` now carries the resolved prompt text and image paths, and the
+    scan is accent-folded. A fence you can walk around by renaming the thing
+    outside it is not a fence.
+    """
     if purpose not in PURPOSES:
         return f"--purpose must be one of {list(PURPOSES)}"
     if purpose != "second-vote-easy":
         return None
-    hay = (script or "").lower()
-    if not hay.strip():
+    if not (script or "").strip():
         return ("--script is required for a second-vote seat: the fence is "
                 "drawn around the HAND, so the hand has to be named")
+    # Everything that will actually reach the model, not just the label.
+    hay = _fold(f"{script} {material}")
     for bad in KURRENT_DENY:
         if bad in hay:
-            return (f"the fenced-yard rule bars this -- --script names {bad!r}. "
-                    f"Derek's order of 16 Sep is absolute -- hard German "
-                    f"Kurrent certification requires cowork-fable, ALWAYS. "
-                    f"This lane may draft that material, never certify it")
+            return (f"the fenced-yard rule bars this -- the material names "
+                    f"{bad!r}. Derek's order of 16 Sep is absolute -- hard "
+                    f"German Kurrent certification requires cowork-fable, "
+                    f"ALWAYS. This lane may draft that material, never "
+                    f"certify it")
+    if not any(good in _fold(script) for good in EASY_ALLOW):
+        return (f"--script {script!r} does not positively match the EASY "
+                f"material the order sanctions for a second-vote seat "
+                f"(American print, censuses, certificates, clear hands). "
+                f"Unrecognised material gets no seat: the fence fails closed "
+                f"rather than granting everything nobody thought to forbid")
     if not policy_sanctions_vote(readers):
         return ("record/policy.json does not name this lane as a "
                 "permitted reader, so it has no reading seat to sit in. Order "
@@ -467,13 +521,31 @@ def fenced_yard_check(purpose: str, script: str | None,
                 "certify.py calibration comes first, then Derek's policy edit. "
                 "Until then the standing instruction stands: if fable hits "
                 "credit limits, report and stop, do not substitute")
-    if routing_is_zai():
+    if routing_is_zai() if zai is None else zai:
         return ("model routing is Z.ai, and never-list #1 forbids "
                 "registering a reading from such a session")
     return None
 
 
 # --- the call --------------------------------------------------------------
+NEUTRAL_STEM = re.compile(r"^(c\d+|t\d+|item\d*)$", re.I)
+
+
+def image_label(p, index: int) -> str:
+    """The label spoken to the reader before an image.
+
+    16 Sep 2026, after review: the first version sent `Path(p).stem` for EVERY
+    image. That is engineering debt 23 reintroduced -- reader_isolation renames
+    crops to a neutral `item.jpg` precisely because a filename is injected
+    context, and a folder named rt23-line72-elmer leaks a given name straight
+    into a blind read. The engine's own stems (c1/c2/t1) are neutral by design
+    and are the only case the labelling argument actually needs, so those pass
+    through and everything else becomes positional.
+    """
+    stem = Path(p).stem
+    return stem if NEUTRAL_STEM.match(stem) else f"image {index}"
+
+
 def _mime(p: Path) -> str:
     return {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
             ".webp": "image/webp", ".gif": "image/gif"}.get(
@@ -485,7 +557,7 @@ def build_request(prompt: str, images: list) -> dict:
     in the order given -- controls first, exactly as the engine's protocol
     requires, because the reader is told to calibrate before it reads.
 
-    EACH IMAGE IS LABELLED WITH ITS FILE STEM IN A TEXT PART IMMEDIATELY BEFORE
+    EACH IMAGE IS LABELLED IN A TEXT PART IMMEDIATELY BEFORE
     IT, and that is not cosmetic -- it is what makes the engine's protocol
     possible over this API at all. reading_engine's prompt says "read the
     CONTROL images (c1, c2)" and demands the reply end
@@ -497,12 +569,13 @@ def build_request(prompt: str, images: list) -> dict:
     the control check would be scoring a coin flip -- the exact "reader
     identity coin flip" failure 22.14(1)(b) warns about, but silent.
     The stems (c1/c2/t1) are already neutral by the engine's own design, so
-    naming them leaks nothing.
+    naming THOSE leaks nothing -- see image_label, which refuses to speak any
+    other filename to the reader.
     """
     content = []
-    for p in images:
+    for i, p in enumerate(images, 1):
         raw = Path(p).read_bytes()
-        content.append({"type": "text", "text": f"{Path(p).stem}:"})
+        content.append({"type": "text", "text": image_label(p, i) + ":"})
         content.append({
             "type": "image_url",
             "image_url": {"url": f"data:{_mime(Path(p))};base64,"
@@ -584,13 +657,58 @@ def cmd_read(a) -> int:
             print(f"REFUSE: no image at {p}")
             return 2
 
-    # 1. the fence, before anything is read off disk or sent anywhere
-    bad = fenced_yard_check(a.purpose, a.script)
-    if bad:
-        print("REFUSE: " + bad)
-        return 2
+    # 1. the destination, BEFORE anything is spent. THIS IS THE GUARD THAT
+    #    STOPS THIS LANE BECOMING A SILENT SUBSTITUTE, and it was missing from
+    #    the first version of this file -- which is exactly the hole Derek's
+    #    order part 3 exists to prevent, built by the tool meant to prevent it.
+    #    An adversarial review found it: certify.py collect POLLS each staged
+    #    run and, whenever <run>/transcript.txt merely EXISTS, shells out to
+    #    reading_engine.py answer --run <id>; answer attributes the text to
+    #    pend["reader"], i.e. to whoever the run was staged for. So writing a
+    #    Qwen reply to r0485's transcript.txt would have banked it as
+    #    COWORK-FABLE'S vote -- family "claude", two families that are one
+    #    model, with a signature on it. The provenance sidecar does not save us:
+    #    NOTHING in the repo reads it (grep: written in two places, read in
+    #    none). And the engine's one-vote rule would then have locked out the
+    #    REAL fable read without --new-evidence.
+    if a.out:
+        out_res = Path(a.out).resolve()
+        eng_dir = (ROOT / "scratch" / "vision_test" / "engine").resolve()
+        in_engine = eng_dir in out_res.parents
+        if in_engine and not (a.purpose == "calibration"
+                             and policy_sanctions_vote()):
+            print("REFUSE: --out points inside the engine's run tree\n"
+                  f"  ({out_res})\n"
+                  "  A file there is INGESTED AS THE STAGED READER'S VOTE: "
+                  "certify.py collect polls for transcript.txt and "
+                  "reading_engine answer attributes it to whichever reader the "
+                  "run was staged for. Writing this lane's reply there would "
+                  "make it a silent substitute for that reader -- the one thing "
+                  "Derek's order of 16 Sep forbids outright, and never-list #1 "
+                  "besides.\n"
+                  "  Nothing was sent. Write the reply somewhere else "
+                  "(scratch/), read it yourself, and never let this lane hand a "
+                  "vote to a seat it has not earned.")
+            return 2
+        if out_res.name == "transcript.txt":
+            print("REFUSE: --out is named transcript.txt, which is the engine's "
+                  "reserved vote filename. Even outside the run tree that name "
+                  "invites a later session to move it into one. Pick another "
+                  "name. Nothing was sent.")
+            return 2
 
-    # 2. the prompt
+    # 2. a bad --require-regex must be caught BEFORE the money is spent, not
+    #    raised after it (re.error between call_api and append_journal would
+    #    lose the spend record entirely).
+    if a.require_regex:
+        try:
+            re.compile(a.require_regex)
+        except re.error as e:
+            print(f"REFUSE: --require-regex is not a valid pattern ({e}). "
+                  "Nothing was sent.")
+            return 2
+
+    # 3. the prompt
     if a.prompt_file:
         pf = Path(a.prompt_file)
         if not pf.exists():
