@@ -380,8 +380,31 @@ def main() -> int:
                   "reader verdict and not a credit block; do not record it as "
                   "one.")
             return 1
-        cmd = [exe, "-p", prompt,
+        # 16 Sep 2026 — THE PROMPT WAS BEING TRUNCATED AT ITS FIRST NEWLINE,
+        # AND THAT IS WHY EVERY BLIND READ HAS FAILED ON THIS MACHINE.
+        # Passing the prompt as an argv string goes through the claude.CMD
+        # batch shim, which does not carry embedded newlines: the reader
+        # received line 1 and nothing else. Measured with an echo test
+        # (ask the reader to repeat its own instructions verbatim): via argv
+        # it echoed only "LINE1", from a temp dir AND from the project root;
+        # via stdin it echoed all six lines byte-for-byte.
+        # EVERYTHING THIS EXPLAINS: readers reporting "no file paths were
+        # given" were telling the TRUTH - the paths sat on lines 2-4 and never
+        # arrived, and 22.18(5) wrongly blamed the guard's wording for a
+        # briefing the reader never saw. Moving the briefing to the front of
+        # the prompt "did not help" because only its first line was delivered.
+        # It also explains the 22.18(7) json quirk: the truncated prompt left
+        # the reader with nothing to do but flail at tools, and those runs came
+        # back as prose with no modelUsage. Via stdin the envelope is json with
+        # a modelUsage attribution every time.
+        # --disallowedTools: with the paths finally delivered, Read is the only
+        # tool a reader needs; removing the others means it cannot trip the
+        # launch guard and be told to relaunch. Read stays allowed.
+        cmd = [exe, "-p",
                "--allowedTools", "Read",
+               "--disallowedTools", "Bash", "Glob", "Grep", "Write", "Edit",
+               "MultiEdit", "NotebookEdit", "WebFetch", "WebSearch", "Task",
+               "TodoWrite",
                "--append-system-prompt",
                "You are a blind reader. You never receive target answers. "
                "Transcribe only what is visibly written; mark uncertainty "
