@@ -920,7 +920,10 @@ def cmd_status(_a) -> int:
         return 0
     spent = spend_last_24h(rows)
     ok = sum(1 for r in rows if r.get("ok"))
-    print(f"  journal      : {len(rows)} call(s), {ok} saved, {len(rows)-ok} refused")
+    # "ok", not "saved": a calibration row has out=None and was never written
+    # to a file, and a DISAGREE on a control card is a successful read, not a
+    # refusal. Counting those as "saved" would overstate what is on disk.
+    print(f"  journal      : {len(rows)} call(s), {ok} ok, {len(rows)-ok} refused")
     print(f"  24h spend    : ${spent:.4f} / ${DAILY_USD_CAP:.2f} "
           f"(OW_DAILY_USD_CAP)")
     known = [r["cost_usd"] for r in rows if isinstance(r.get("cost_usd"), (int, float))]
