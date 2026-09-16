@@ -253,9 +253,19 @@ def offsite_upload_allowed(readers: dict | None = None) -> bool:
 
     `readers` is injectable so the selftest can prove BOTH branches against
     fixture policies instead of asserting the live file against itself.
+
+    16 Sep 2026: the check itself now lives in tools/offsite_gate.py, because a
+    gate implemented per-tool is how the 16 Sep tryout uploaded 50 crops while
+    the flag was false -- it was a new tool and simply did not know the gate
+    existed. One place, every caller.
     """
-    r = _policy_readers() if readers is None else readers
-    return bool(r.get("offsite_upload_ok"))
+    try:
+        from offsite_gate import allowed as _allowed
+    except ImportError:          # keep the lane fail-closed, never fail-open
+        r = _policy_readers() if readers is None else readers
+        return r.get("offsite_upload_ok") is True
+    return _allowed(readers if readers is not None
+                    else (_policy_readers() or {}))
 
 
 def policy_sanctions_vote(readers: dict | None = None) -> bool:
