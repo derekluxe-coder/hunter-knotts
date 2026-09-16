@@ -67,7 +67,18 @@ usage:
         --image crop.jpg --out reply.txt
     python tools/ow_reader.py read --purpose calibration \\
         --prompt-file run/prompt.txt --image run/c1.jpg --image run/c2.jpg \\
-        --require-regex "FINAL CONTROLS:" --out run/transcript.txt
+        --require-regex "FINAL CONTROLS:" --out scratch/ow_reply.txt
+
+NOTE THE --out PATH IN THAT LAST EXAMPLE, and do not "improve" it. An earlier
+draft of this docstring wrote the reply to `run/transcript.txt`, and an
+adversarial review showed what that costs: certify.py collect POLLS each staged
+run and, the moment transcript.txt exists, shells out to `reading_engine answer
+--run <id>`, which attributes the text to whichever reader the run was staged
+for. A Qwen reply written there becomes COWORK-FABLE'S VOTE -- two families that
+are one model, with a signature on it, and the genuine Fable read then locked
+out by the one-vote rule. cmd_read now REFUSES such a path outright. The lesson
+generalises: a usage example is executable documentation, and an unsafe one is
+a defect, not a typo.
 """
 
 import argparse
@@ -725,10 +736,13 @@ def cmd_read(a) -> int:
         print("REFUSE: need --prompt-file, --mode word|text, or a question")
         return 2
 
-    leak = question_leaks(prompt)
+    # Rule 26a over EVERYTHING the reader will be told, prompt and image labels
+    # alike. The labels were unchecked in the first version.
+    labels = " ".join(image_label(p, i) for i, p in enumerate(images, 1))
+    leak = question_leaks(prompt) or question_leaks(labels)
     if leak:
-        print(f"REFUSE (rule 26a): the prompt pre-states an answer ({leak[0]!r}). "
-              "Blind means blind.")
+        print(f"REFUSE (rule 26a): the prompt or an image label pre-states an "
+              f"answer ({leak[0]!r}). Blind means blind.")
         return 2
 
     bad = protocol_check(prompt, [p.name for p in images])
@@ -736,7 +750,15 @@ def cmd_read(a) -> int:
         print("REFUSE: " + bad)
         return 2
 
-    # 3. the offsite-upload gate -- Derek's decision, in policy.json
+    # 4. THE FENCE, now judged on the material actually sent -- the resolved
+    #    prompt and the image paths -- not on the caller's --script label alone.
+    bad = fenced_yard_check(a.purpose, a.script,
+                            material=prompt + " " + " ".join(str(p) for p in images))
+    if bad:
+        print("REFUSE: " + bad)
+        return 2
+
+    # 5. the offsite-upload gate -- Derek's decision, in policy.json
     if not offsite_upload_allowed():
         print("REFUSE: record/policy.json readers.offsite_upload_ok is false, "
               "and this lane can only read a crop by UPLOADING IT to a "
@@ -781,34 +803,37 @@ def cmd_read(a) -> int:
         print("=== end prompt ===")
         return 0
 
+    # THE MONEY IS SPENT ON THIS LINE. Everything after it runs inside a
+    # try/finally so the ledger row is written no matter what raises: a crash
+    # between the call and the journal would leave real spend uncounted, and
+    # spend_last_24h is what enforces the cap.
     status, payload, raw = call_api(body, key)
-    reply, usage, finish = extract(payload or {})
-    cost, cost_src = cost_of(usage)
-    swap, answered = model_check(payload or {})
-    refusal = swap or reply_is_unusable(reply, status, a.require_regex, finish)
-
-    row = {
-        "ts": _now(),
-        "tool": "ow_reader",
-        "purpose": a.purpose,
-        "script": a.script,
-        "requested_model": MODEL_ID,
-        "answered_by": answered,
-        "endpoint": BASE_URL,
-        "images": img_meta,
-        "prompt_sha1": prompt_sha1,
-        "http_status": status,
-        "finish_reason": finish,
-        "tokens": {"prompt": usage.get("prompt_tokens"),
-                   "completion": usage.get("completion_tokens"),
-                   "total": usage.get("total_tokens")},
-        "cost_usd": cost,
-        "cost_source": cost_src,
-        "ok": refusal is None,
-        "refusal": refusal,
-        "out": str(a.out) if a.out else None,
-    }
-    append_journal(row)
+    row = {"ts": _now(), "tool": "ow_reader", "purpose": a.purpose,
+           "script": a.script, "requested_model": MODEL_ID, "answered_by": None,
+           "endpoint": BASE_URL, "images": img_meta, "prompt_sha1": prompt_sha1,
+           "http_status": status, "finish_reason": None,
+           "tokens": {}, "cost_usd": None, "cost_source": "not yet parsed",
+           "ok": False, "refusal": "journalled before the verdict was reached",
+           "out": str(a.out) if a.out else None}
+    journalled = False
+    try:
+        reply, usage, finish = extract(payload or {})
+        cost, cost_src = cost_of(usage)
+        swap, answered = model_check(payload or {})
+        refusal = swap or reply_is_unusable(reply, status, a.require_regex,
+                                            finish, payload)
+        row.update({
+            "answered_by": answered, "finish_reason": finish,
+            "tokens": {"prompt": usage.get("prompt_tokens"),
+                       "completion": usage.get("completion_tokens"),
+                       "total": usage.get("total_tokens")},
+            "cost_usd": cost, "cost_source": cost_src,
+            "ok": refusal is None, "refusal": refusal,
+        })
+    finally:
+        if not journalled:
+            append_journal(row)
+            journalled = True
 
     print(f"  requested model : {MODEL_ID}")
     print(f"  answered by     : {answered or '(none reported)'}")
@@ -821,6 +846,7 @@ def cmd_read(a) -> int:
         print(f"REFUSE: not saving a reply -- {refusal}.")
         if a.out:
             fail = Path(str(a.out) + ".FAILED")
+            fail.parent.mkdir(parents=True, exist_ok=True)
             fail.write_text(
                 f"# NOT A READING -- dispatch failed: {refusal}\n"
                 f"# http={status} requested={MODEL_ID} answered_by={answered}\n"
@@ -833,7 +859,20 @@ def cmd_read(a) -> int:
         return 1
 
     if a.out:
-        Path(a.out).write_text(reply, encoding="utf-8")
+        # THE LANE GOES IN THE ARTIFACT, NOT ONLY BESIDE IT. A sidecar file is
+        # the right place for detail, but nothing in this repo reads a sidecar,
+        # whereas reading_engine.parse_seen_by already parses a "SEEN BY:" line
+        # out of a transcript and _finish_run ledgers it for ANY reader. So the
+        # identity travels IN the text: if this reply is ever moved somewhere it
+        # does not belong, the first line says whose it is, in the one channel
+        # the engine actually looks at. parse_final/_agrees search rather than
+        # anchor, so a leading line costs the protocol nothing.
+        stamped = (f"SEEN BY: {MODEL_ID} via DeepInfra (OPEN-WEIGHTS LANE, "
+                   f"purpose={a.purpose}); CORE: same. NOT A CERTIFIER - this "
+                   f"lane is never a required reader and never a second family "
+                   f"for check Q.\n{reply}")
+        Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.out).write_text(stamped, encoding="utf-8")
         Path(str(a.out) + ".provenance.json").write_text(
             json.dumps({
                 "requested_model": MODEL_ID,
@@ -972,7 +1011,13 @@ def cmd_probe(a) -> int:
     if refusal:
         print(f"PROBE REFUSED: {refusal}")
         return 1
-    hit = known.lower() in re.sub(r"[^A-Za-z0-9]", "", reply).lower()
+    # BOTH sides normalised with the same function. The first version stripped
+    # punctuation from the reply only, so any --word with a space or an accent
+    # could never match and a perfect read was reported FAIL -- a control that
+    # cries wolf gets ignored, which is worse than no control.
+    def _n(s):
+        return re.sub(r"[^a-z0-9]", "", _fold(s))
+    hit = _n(known) in _n(reply)
     print(f"  known-answer control: {'PASS' if hit else 'FAIL'}")
     if not hit:
         print("PROBE FAIL -- the lane answered but could not return a word it "
@@ -1012,19 +1057,43 @@ def selftest() -> int:
     NO_SEAT = {"required_readers_handwriting": ["cowork-opus", "cowork-fable"]}
     SEATED = {"required_readers_handwriting": ["cowork-opus", "cowork-fable"],
               "second_vote_easy_readers": ["ow-qwen"]}
-    easy = fenced_yard_check("second-vote-easy",
-                             "American census clerk print, 1900", NO_SEAT)
+    EASY = "American census clerk print, 1900"
+    easy = fenced_yard_check("second-vote-easy", EASY, NO_SEAT, zai=False)
     check("second-vote on EASY material refused while policy has no seat",
           bool(easy) and "policy.json" in easy, True)
-    check("...and ALLOWED once policy.json names the lane",
-          fenced_yard_check("second-vote-easy",
-                            "American census clerk print, 1900", SEATED),
-          None if not routing_is_zai() else fenced_yard_check(
-              "second-vote-easy", "American census clerk print, 1900", SEATED))
+    # Routing is INJECTED on both sides. The first version wrote the 'want' as
+    # the same call as the 'got', which is an identity that can never fail --
+    # the only never-list-#1 assertion in the file proved nothing.
+    check("...and ALLOWED once policy.json names the lane (routing clean)",
+          fenced_yard_check("second-vote-easy", EASY, SEATED, zai=False), None)
+    check("...but REFUSED under Z.ai routing even with a seat (never-list #1)",
+          "Z.ai" in (fenced_yard_check("second-vote-easy", EASY, SEATED,
+                                       zai=True) or ""), True)
     check("Kurrent still refused EVEN WITH a policy seat (the fence is "
           "absolute)",
           "fenced-yard rule" in (fenced_yard_check(
-              "second-vote-easy", "German Kurrent hand", SEATED) or ""), True)
+              "second-vote-easy", "German Kurrent hand", SEATED,
+              zai=False) or ""), True)
+    # THE FENCE MUST JUDGE THE MATERIAL, NOT THE LABEL. Review finding: the
+    # first version scanned --script only, so a Kurrent band relabelled
+    # "old script" bought a seat.
+    check("a Kurrent PROMPT is caught even when --script lies about the hand",
+          "fenced-yard rule" in (fenced_yard_check(
+              "second-vote-easy", EASY, SEATED,
+              material="You are reading magnified crops of 18th-century "
+                       "German Kurrent handwriting.", zai=False) or ""), True)
+    check("a Kurrent IMAGE PATH is caught too",
+          "fenced-yard rule" in (fenced_yard_check(
+              "second-vote-easy", EASY, SEATED,
+              material="scratch/de/216_folio97_1777.jpg", zai=False) or ""), True)
+    check("accent-folded: 'Sutterlin' with an umlaut is still denied",
+          "fenced-yard rule" in (fenced_yard_check(
+              "second-vote-easy", "Sütterlin hand", SEATED,
+              zai=False) or ""), True)
+    check("unrecognised material gets NO seat (allow-list, fails closed)",
+          "does not positively match" in (fenced_yard_check(
+              "second-vote-easy", "some old script", SEATED,
+              zai=False) or ""), True)
 
     # --- never-list #1: model substitution ---
     check("pinned model accepted",
@@ -1042,12 +1111,26 @@ def selftest() -> int:
     check("non-200 refused", bool(reply_is_unusable("a plausible word", 402, None)), True)
     check("empty reply refused", bool(reply_is_unusable("  \n", 200, None)), True)
     for sig in ("Insufficient balance to make the request",
-                "402 Payment Required",
                 "Rate limit exceeded, try again later",
                 "Invalid API key provided",
                 "model not found"):
-        check(f"error body refused: {sig[:34]!r}",
+        check(f"error body refused anywhere: {sig[:32]!r}",
               bool(reply_is_unusable(sig, 200, None)), True)
+    # THE OTHER HALF OF THAT FIX, and it is the one that protects evidence:
+    # ambiguous wording counts ONLY inside an error envelope. These phrases
+    # occur in the American records this lane is sanctioned to read, and the
+    # first version discarded any reading containing one.
+    for ok_text in ("an unauthorized conveyance of the west half",
+                    "the said tract does not exist of record",
+                    "paid to the county for billing of costs",
+                    "Forbidden to remarry within the year"):
+        check(f"genuine record text KEPT at http 200: {ok_text[:30]!r}",
+              reply_is_unusable(ok_text, 200, None), None)
+    check("the same wording IS refused when the envelope is an error",
+          bool(reply_is_unusable("payment required", 402, None)), True)
+    check("...and when the payload carries an error object",
+          bool(reply_is_unusable("unauthorized", 200, None, "stop",
+                                 {"error": {"message": "x"}})), True)
     check("protocol mismatch refused",
           bool(reply_is_unusable("Kaspar ... prose", 200, r"FINAL CONTROLS:")), True)
     check("TRUNCATED reply refused (finish_reason='length')",
@@ -1122,19 +1205,37 @@ def selftest() -> int:
                                  ["cowork-opus", "cowork-fable"]}), False)
 
     # --- the API binding that makes the engine protocol possible at all ---
-    probe_png = ROOT / "scratch" / "ow_probe_synthetic.png"
-    if probe_png.exists():
-        body = build_request("x", [probe_png])
+    # These four were previously wrapped in `if probe_png.exists()` and the
+    # fixture is untracked, so on a fresh clone they SILENTLY SKIPPED and the
+    # selftest still printed PASS. A check that can vanish is not a check.
+    # A 1x1 PNG written from bytes needs no PIL and always exists.
+    import tempfile
+    _PNG1 = base64.b64decode(
+        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8"
+        "AAAwAB/AF+8n8AAAAASUVORK5CYII=")
+    with tempfile.TemporaryDirectory() as _td:
+        c1 = Path(_td) / "c1.png"
+        c1.write_bytes(_PNG1)
+        leaky = Path(_td) / "rt23-line72-elmer.png"
+        leaky.write_bytes(_PNG1)
+        body = build_request("x", [c1])
         parts = body["messages"][1]["content"]
-        check("every image is LABELLED with its stem in the text part before it",
-              parts[0]["type"] == "text"
-              and parts[0]["text"] == "ow_probe_synthetic:"
+        check("a NEUTRAL engine stem is spoken to the reader (c1 must bind)",
+              parts[0]["type"] == "text" and parts[0]["text"] == "c1:"
               and parts[1]["type"] == "image_url", True)
         check("the prompt is the LAST content part (its closing instruction "
               "really is last)", parts[-1]["text"], "x")
         check("the blind-reader system prompt is actually sent",
               body["messages"][0]["content"], SYSTEM_PROMPT)
         check("the pinned model is what is REQUESTED", body["model"], MODEL_ID)
+        # engineering debt 23: a descriptive filename is injected context.
+        check("a DESCRIPTIVE filename is NOT spoken to the reader (debt 23)",
+              build_request("x", [leaky])["messages"][1]["content"][0]["text"],
+              "image 1:")
+        check("image_label keeps engine stems, neutralises everything else",
+              (image_label("a/c2.jpg", 2), image_label("a/t1.jpg", 3),
+               image_label("a/elmer-1900-birth.jpg", 4)),
+              ("c2", "t1", "image 4"))
 
     print("SELFTEST", "PASS" if ok else "FAIL")
     return 0 if ok else 1
