@@ -1347,8 +1347,10 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
 22.19 (16 Sep, the nightly run; Opus 5 [1m], anthropic-direct, night_owner
     QUIET, publish READY before any work)
 
-    OUTCOME: ZERO slots closed and record/ was NOT written - registration is
-    impossible while one reader family has no credits. But the BLIND READER
+    OUTCOME: ZERO slots closed; record/ took nothing but its own derived build
+    outputs (deploy_manifest.json from publish) - no event, no negative, no
+    identity, no reading. Registration is impossible while one reader family
+    has no credits. But the BLIND READER
     HARNESS NOW WORKS END TO END FOR THE FIRST TIME ON THIS MACHINE, and the
     reason it never did is not what 22.18 concluded.
 
