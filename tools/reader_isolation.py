@@ -125,12 +125,29 @@ def substitution_check(requested: str | None, payload: dict):
         return None, []
     got = answering_models(payload)
     if not got:
-        return ("the CLI reported NO answering model (modelUsage empty), so "
-                "which family signed this reply cannot be established. "
-                "Measured cause: a hook DENIAL during the run drops the json "
-                "envelope and stdout comes back as prose — i.e. the reader "
-                "called a tool other than Read. Fail closed: an unattributable "
-                "reply is never a reading"), got
+        # 16 Sep 2026: this message used to assert ONE cause — "a hook DENIAL
+        # ... stdout comes back as prose" — as if it had been measured for this
+        # run. It had not. On a credit-blocked dispatch the envelope is perfectly
+        # good JSON carrying api_error_status 429 and "You're out of usage
+        # credits", and modelUsage is empty for the obvious reason that the API
+        # never ran a model at all. The refusal was right; its stated cause sent
+        # the reader of the message looking at hooks. That is the same failure
+        # shape as night_owner naming the wrong file (22.13(4), 22.20(1)) and it
+        # costs a session its first twenty minutes every time. So the cause is
+        # now READ OFF THE ENVELOPE instead of assumed.
+        why = ("the CLI reported NO answering model (modelUsage empty), so "
+               "which family signed this reply cannot be established")
+        status = payload.get("api_error_status")
+        if payload.get("is_error") or status:
+            why += (f". The envelope says the API REFUSED the call"
+                    + (f" (HTTP {status})" if status else "")
+                    + ": no model ran, so there is nothing to attribute — this "
+                      "is a dispatch/billing failure, not a hook denial")
+        elif not payload:
+            why += (". The envelope was not JSON at all, which is what a hook "
+                    "DENIAL during the run produces — i.e. the reader called a "
+                    "tool other than Read")
+        return why + ". Fail closed: an unattributable reply is never a reading", got
     want = family_of(requested)
     for gid in got:
         if want and family_of(gid) == want:
