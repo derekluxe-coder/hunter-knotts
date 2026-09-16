@@ -975,8 +975,16 @@ def cmd_probe(a) -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out)
 
-    prompt = ("Transcribe the single word in this image exactly as written. "
-              "Reply with the word only, no commentary.")
+    # The prompt has to match the fixture. Asking for "the single word" while
+    # rendering two made the probe report FAIL on a perfectly good reply that
+    # returned the first word only -- the model obeyed, the test did not. A
+    # known-answer control that can fail for a reason other than the thing it
+    # measures is worse than none, because it trains you to ignore it.
+    multi = len(known.split()) > 1
+    prompt = (("Transcribe the text in this image exactly as written. "
+               "Reply with the text only, no commentary.") if multi else
+              ("Transcribe the single word in this image exactly as written. "
+               "Reply with the word only, no commentary."))
     body = build_request(prompt, [out])
     status, payload, raw = call_api(body, key)
     reply, usage, finish = extract(payload or {})
