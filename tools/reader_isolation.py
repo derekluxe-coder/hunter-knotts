@@ -233,6 +233,48 @@ def selftest() -> int:
     return 0 if ok else 1
 
 
+def delivery_test() -> int:
+    """Prove a multi-line prompt ARRIVES WHOLE. Costs one tiny dispatch.
+
+    The failure this pins was invisible for days: the reader answered, so the
+    channel looked fine, and nobody asked whether the thing it answered was
+    the thing that was sent. It was not — argv delivery through claude.CMD cut
+    every prompt at its first newline. The reader is therefore asked to echo
+    its own instructions back, and the echo is checked for a marker that sits
+    on the LAST line.
+    """
+    exe = claude_exe()
+    if not exe:
+        print("REFUSE: no 'claude' on PATH")
+        return 1
+    probe = ("LINE1 alpha\n"
+             "LINE2 beta\n"
+             "LINE3 gamma\n"
+             "LASTLINE omega-marker\n"
+             "Repeat back the FULL text of this message verbatim, nothing else.")
+    with tempfile.TemporaryDirectory(prefix="hk_blind_") as d:
+        ok = True
+        for label, use_stdin in (("argv (the defect)", False), ("stdin (the fix)", True)):
+            cmd = [exe, "-p", "--output-format", "json", "--disallowedTools",
+                   "Bash", "Glob", "Grep", "Read", "Write", "Edit"]
+            if not use_stdin:
+                cmd.insert(2, probe)
+            p = subprocess.run(cmd, cwd=d, input=probe if use_stdin else None,
+                               capture_output=True, text=True, encoding="utf-8",
+                               errors="replace", timeout=300)
+            try:
+                res = json.loads(p.stdout).get("result") or ""
+            except ValueError:
+                res = p.stdout
+            whole = "omega-marker" in res
+            print(f"  {label:20} last line arrived: {whole}")
+            if use_stdin and not whole:
+                ok = False
+        print("DELIVERY TEST", "PASS — stdin carries the whole prompt"
+              if ok else "FAIL — the reader is NOT receiving what is sent")
+        return 0 if ok else 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("question", nargs="?", default=None)
@@ -259,6 +301,9 @@ def main() -> int:
                          "passes its FINAL CONTROLS line)")
     ap.add_argument("--selftest", action="store_true",
                     help="prove the spawn-path and refusal guards, spend nothing")
+    ap.add_argument("--delivery-test", action="store_true",
+                    help="prove a multi-line prompt reaches the reader whole "
+                         "(one tiny dispatch; pins the argv-truncation defect)")
     ap.add_argument("--dry-run", action="store_true",
                     help="stage the temp dir and print the EXACT prompt and "
                          "argv, spawn nothing (what the reader really gets is "
@@ -267,6 +312,9 @@ def main() -> int:
 
     if a.selftest:
         return selftest()
+
+    if a.delivery_test:
+        return delivery_test()
 
     if not a.image:
         print("REFUSE: --image is required")
@@ -417,8 +465,10 @@ def main() -> int:
         cmd += ["--output-format", "json"]
         if a.model:
             cmd += ["--model", a.model]
-        p = subprocess.run(cmd, cwd=d, capture_output=True, text=True,
-                           encoding="utf-8", errors="replace", timeout=900)
+        # The prompt goes on STDIN, never argv — see the note above.
+        p = subprocess.run(cmd, cwd=d, input=prompt, capture_output=True,
+                           text=True, encoding="utf-8", errors="replace",
+                           timeout=900)
         payload, reply = {}, p.stdout
         try:
             parsed = json.loads(p.stdout)
