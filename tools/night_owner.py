@@ -102,6 +102,7 @@ def main():
                "idmap.json", "VALIDATION.txt", "hunter-knotts.ged"}
     rec = os.path.join(ROOT, "record")
     newest = None
+    newest_file = None          # THE FILE THAT ACTUALLY TRIPPED THE TEST
     dirty = []
     for f in os.listdir(rec):
         p = os.path.join(rec, f)
@@ -113,11 +114,22 @@ def main():
             continue
         if newest is None or mtime > newest:
             newest = mtime
+            newest_file = f
         if f.endswith((".json", ".jsonl")):
             dirty.append(f)
     if newest is not None and now - newest <= window:
+        # 17 Sep 2026: this line used to recompute max(mtime) over ALL of
+        # record/ INCLUDING the derived files the test had just excluded, so the
+        # name it printed was frequently NOT the file that tripped the check.
+        # It sent 22.13's session hunting .tool_hashes.json when the real
+        # trigger was deploy_manifest.json, and it sent THIS session hunting
+        # completion.json when the real trigger was sources.json. A check whose
+        # stated cause differs from its real one is worse than a silent one:
+        # it spends the next session's first twenty minutes on the wrong
+        # evidence. Both 22.13(4) and 22.20(1) recorded it as "worth fixing,
+        # not fixed"; it is fixed now, and it reports the file the TEST chose.
         signs.append(f"record/ data file touched {int((now-newest).total_seconds()//60)} min ago "
-                     f"(newest: {max(os.listdir(rec), key=lambda x: os.path.getmtime(os.path.join(rec, x)) if os.path.isfile(os.path.join(rec, x)) else 0)})")
+                     f"(newest non-derived: {newest_file})")
     # 14 Sep: a headless night shift that has not yet touched record/ is
     # invisible to every signal above, so a second scheduler firing at the
     # same minute could pass QUIET beside it. night_run.bat writes this marker
