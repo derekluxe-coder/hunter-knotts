@@ -1740,6 +1740,102 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     CONTAMINATION NOTE, still standing: this orchestrator has seen step 1's
     target content - it must not design a re-framed re-ask of that entry.
 
+22.22 (17 Sep, the nightly run; Opus 5 [1m], anthropic-direct, night_owner
+    QUIET at start, publish READY before any record work and READY after)
+
+    OUTCOME: ZERO slots closed. record/ took ONE document registration
+    (sources.json 287 -> 288, media 382) plus route RT0033 and its own derived
+    build outputs. No event, no identity, no negative, no reading, no
+    queue-ledger movement. Scorecard: people 162->162, events 331->331,
+    documents 256->257, conflicts 67->67, negatives 45->45.
+    BUT THE STANDING DIG AND THE ROUND-ROBIN WERE BLOCKED BY A LOGIN, AND
+    THAT IS THE FINDING THE NEXT SESSION NEEDS MOST.
+
+    (1) *** FAMILYSEARCH IS LOGGED OUT IN THE RESEARCH BROWSER. *** PROVEN,
+        not inferred: a record-search URL redirects to
+        ident.familysearch.org/en/identity/login and the page returns the
+        sign-in form (screenshot scratch/browser_shots/fs_auth_probe_17sep.png).
+        THIS BLOCKS THE WHOLE AMERICAN QUEUE: slot 128's four routes and every
+        priority-line slot in the round-robin are FamilySearch image sets. A
+        session cannot fix it - it is Derek's credential, and automating a
+        login is out of bounds. ONE ACT BY DEREK UNBLOCKS THE STANDING DIG:
+        sign in to FamilySearch in the research browser (the Chrome on CDP
+        9333, profile tools/browser-profile).
+        MY OWN CHECK WAS WRONG FIRST AND THE PAGE CORRECTED IT: my initial
+        probe printed "appears SIGNED IN" for a page whose own nav bar read
+        "SIGN UP / SIGN IN", because the test looked for the word 'password'
+        rather than for the capability. Re-derived by asking for the thing
+        Lane A actually needs - a record search - which is the only question
+        whose answer cannot be faked by a marketing page.
+    (2) ANCESTRY IS SIGNED IN, and that is what made the night productive at
+        all. The research browser is alive (Chrome 152, CDP 9333) and
+        scratch/anc_capture.py still works: 56/56 tiles, 3991x3271, in one
+        pass. The runner is still dead (last job 8 Sep), so everything was run
+        directly with tools\venv\Scripts\python.exe - browser_worker needs the
+        venv (the system python has no `websocket` module).
+    (3) A DETERMINATE DOCUMENT FOR SLOTS 98/99 IS NOW ON DISK AND REGISTERED,
+        AND NOTHING IS CLAIMED FROM IT. Route RT0033 -> Indiana State Board of
+        Health certificate of death, Randolph Co., Nettle Creek Twp, reg. no.
+        104, 1917, for the wife of ahn 48. Indiana certificates since 1899
+        carry PRINTED father and mother fields, so one names both parents FOR
+        THE PERSON THEMSELVES - what a census or an index never does.
+        EVERY ENTRY ON IT IS CURSIVE; only the form labels are printed. Check
+        Q needs two families, fable is credit-blocked, so the handwriting is
+        UNREAD: the source carries hand="mixed", a printed-text-only
+        transcription cross-checked against tesseract, a
+        transcription_omitted_reason naming the 429, and an EMPTY people list -
+        because the identification of the decedent itself rests on those same
+        unread fields. Staging, target band, and the finish-in-one-session
+        recipe: scratch/RT0033_STAGING.md.
+    (4) IT BEARS DIRECTLY ON C067 AND THAT IS WHY IT WAS WORTH CAPTURING
+        UNREAD. C067 turns on whether the 1880 Union Twp, Rush Co. household
+        (image 381) is this family: that sheet gives the wife as 28 in June
+        1880 (b. ~1851-52) while the 1900 Monroe Twp sheet (image 351) was read
+        as April 1842. The certificate's birth-date field speaks straight to
+        that. LEAD ONLY, MUST NOT MOVE THE CHART until two families read it.
+    (5) NO CONTROL CARD WAS STAMPED, ON PURPOSE, AND THE REASON IS A GOOD ONE.
+        Four candidates cut from the informant block (structurally outside the
+        target band and answering none of its questions). All four rejected on
+        measurement AND by eye; boxes recorded in RT0033_STAGING.md so they are
+        never re-cut. THE INSTRUCTIVE ONE: v2_modoc measured the CLEANEST of
+        the four (right edge 0.2%, top 3.8%) and the picture shows a mutilated
+        fragment with its ascenders and baseline sliced off - the 6px sample
+        bands had landed in the gaps between strokes. FOURTH TIME a freshly
+        written image metric has disagreed with the picture and the picture
+        won (22.15(j), 22.20(5)). This hand is too tightly spaced for a
+        rectangle to isolate a word; cut from INK next time
+        (seg_controls_13sep.py's approach). 22.20(4)'s precedent followed: with
+        fable down no card cut tonight could be spent, and a card stamped in a
+        hurry is how this project has already lost runs.
+    (6) MY OWN PROCESS ERROR, NAMED. I bundled `night_owner.py` into the SAME
+        command as the sources.json write, so I did not see its verdict before
+        writing. It reported ACTIVE - on record/routes_log.jsonl, 7 minutes
+        old, which was MY OWN route.py write from this session. Established
+        read-only afterwards: one session, one recently-modified transcript,
+        and the last routes_log entry is RT0033 at 01:44:04, i.e. mine. The
+        record was never at risk of two writers. THE RULE IS STILL THE RULE:
+        never bundle a gate with the action it gates - run the check, read it,
+        then act. NOTE THE SAME DEFECT CLASS AS 22.20(1): any session that
+        writes a route marks ITSELF ACTIVE for 45 minutes, exactly as publish
+        does via deploy_manifest.json. routes_log.jsonl is a session's own
+        bookkeeping and is a candidate for the DERIVED exclusion set.
+    (7) THE GERMAN PREP WAS NOT INGESTED, AND THE BLOCKER IS THE SAME ONE. The
+        conveyor still reads step 1 asked(1), step 2 asked(1), steps 3-5 NOT
+        STARTED. Every target in scratch/prep_de/ is 18th-century Kurrent, i.e.
+        handwriting, i.e. two families, i.e. fable. Nothing there could be
+        ingested tonight and nothing was attempted, rather than half-attempted.
+    (8) FABLE RE-MEASURED AT 01:36, STILL DOWN: exit 1, api_error_status 429,
+        "You're out of usage credits", modelUsage {}, on the reader's exact
+        flag set, routing verified anthropic-direct on env and file first. NO
+        SUBSTITUTE WAS USED anywhere, including the open-weights lane built
+        yesterday, which its own fence refuses to let near a certification seat.
+    NEXT SESSION, IN ORDER: (a) Derek signs in to FamilySearch in the research
+    browser - that alone reopens slot 128 and the whole round-robin;
+    (b) /usage-credits, then the single pending step-1 fable dispatch
+    r0485_20260914_194609 decides step 1, and RT0033 closes slots 98/99 with
+    one two-reader pass (scratch/RT0033_STAGING.md has the band and the
+    rejected control boxes); (c) step 2's second control.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
