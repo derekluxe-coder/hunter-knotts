@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=17_09_2026_09:27</Creator>
+        <Created>2026-09-17T09:27:27.608+02:00</Created>
+        <LastChange>2026-09-17T09:27:55.073+02:00</LastChange>
+        <TranskribusMetadata docId="18929017" pageId="127571745" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=EIOTYMQYRBUNVEXNUBZFTXHB" imageId="108787030"/>
+    </Metadata>
+    <Page imageFilename="ctrl_20260913_220944_04.jpg" imageWidth="840" imageHeight="567">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="86,0 86,148 193,148 193,0"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="81,115 96,108 128,122 136,116 153,118 158,112 191,116 190,46 178,47 161,34 153,35 138,49 124,36 111,40 95,36 80,42"/>
+                <Baseline points="86,98 112,93 139,95 166,97 193,96"/>
+                <TextEquiv>
+                    <Unicode>Votre</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="233,0 233,346 508,346 508,0"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="228,105 285,128 310,112 332,126 354,113 407,114 449,132 507,123 508,41 457,47 444,36 341,34 323,52 306,35 267,47 245,32 229,39"/>
+                <Baseline points="233,96 258,100 283,100 308,99 333,98 358,99 383,98 408,96 433,97 458,95 483,95 508,95"/>
+                <TextEquiv>
+                    <Unicode>anne</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="238,319 243,319 250,312 257,317 273,303 279,303 279,237 251,241 247,245 238,245"/>
+                <Baseline points="243,295 281,295"/>
+                <TextEquiv>
+                    <Unicode>a</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="294,324 302,323 314,311 330,319 348,303 363,302 359,204 331,202 327,207 322,202 314,204 307,200 289,204"/>
+                <Baseline points="298,296 331,298 365,298"/>
+                <TextEquiv>
+                    <Unicode>ri</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="522,0 522,342 593,342 593,0"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="518,118 528,122 549,113 575,116 588,112 603,5 588,12 578,4 566,14 557,1 553,4 533,2"/>
+                <Baseline points="526,95 559,93 593,86"/>
+                <TextEquiv>
+                    <Unicode>25</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="518,305 523,304 535,310 540,305 544,307 548,304 554,309 563,307 553,203 531,204 518,197 508,197"/>
+                <Baseline points="522,288 562,292"/>
+                <TextEquiv>
+                    <Unicode>d</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="639,181 639,337 750,337 750,181"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="633,307 654,303 675,310 689,308 701,298 725,315 747,306 755,202 740,199 723,180 708,180 701,174 642,183"/>
+                <Baseline points="639,287 666,287 694,285 722,282 750,281"/>
+                <TextEquiv>
+                    <Unicode>the</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
