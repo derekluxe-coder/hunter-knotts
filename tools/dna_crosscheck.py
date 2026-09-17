@@ -247,10 +247,15 @@ def build_chart_index():
             canon = fold(sn)
             if not canon:
                 continue
-            e = idx.setdefault(canon, {"display": sn, "keys": set(), "ahns": [], "persons": []})
+            e = idx.setdefault(canon, {"display": sn, "keys": set(), "ahns": [],
+                                       "persons": [], "n_records": 0})
             e["keys"] |= ks
             e["ahns"] += ahns
             e["persons"].append(name)
+            # Record COUNT, not unique-name count: persons.json holds two distinct people both
+            # written 'Joannes Brünner, shepherd of Humprechtshausen', and de-duplicating by name
+            # silently loses one of them.
+            e["n_records"] += 1
             # Prefer the spelling the record actually writes (the accented one, which sorts longer
             # only by luck) - use the one carrying non-ascii if there is one.
             if any(ord(c) > 127 for c in sn) or len(sn) > len(e["display"]):
@@ -265,22 +270,25 @@ def build_chart_index():
         present = [c for c in canons if c in idx]
         if not present:
             continue
-        keys, ahns, ppl, disp = set(), [], [], []
+        keys, ahns, ppl, disp, nrec = set(), [], [], [], 0
         for mem in members:
             keys |= keys_of(mem)
         for c in present:
             keys |= idx[c]["keys"]
             ahns += idx[c]["ahns"]
             ppl += idx[c]["persons"]
+            nrec += idx[c]["n_records"]
             disp.append(idx[c]["display"])
             used.add(c)
         classes[cname] = {"display": "/".join(sorted(set(disp))), "keys": sorted(keys),
-                          "ahns": sorted(set(ahns)), "persons": sorted(set(ppl)), "cite": cite}
+                          "ahns": sorted(set(ahns)), "persons": sorted(set(ppl)),
+                          "n_records": nrec, "cite": cite}
     for canon, e in idx.items():
         if canon in used:
             continue
         classes[canon] = {"display": e["display"], "keys": sorted(e["keys"]), "ahns": e["ahns"],
-                          "persons": e["persons"], "cite": "single spelling on the chart"}
+                          "persons": e["persons"], "n_records": e["n_records"],
+                          "cite": "single spelling on the chart"}
     return classes, by_ahn, persons
 
 
@@ -653,7 +661,7 @@ def build():
         join_rows.append({
             "surname": e["display"], "class": cname, "keys": sorted(ks),
             "chart_ahns": e["ahns"][:12], "chart_persons": e["persons"][:6],
-            "n_chart_persons": len(e["persons"]),
+            "n_chart_persons": e.get("n_records", len(e["persons"])),
             "matches_any_field": len(hits), "matches_as_lastName": len(ln),
             "share_of_file_pct": round(100.0 * len(hits) / len(rows), 2),
             # A surname carried by a large share of 8,919 random-ish American testers tells you
@@ -742,10 +750,11 @@ def build():
                   for sp in ("Brünner", "Bruenner", "Breuner", "Brunner")}
     C("X-DNA-05",
       "A SURNAME JOIN SPELLED THE WAY THE CHART SPELLS IT RETURNS ZERO",
-      f"The chart spells the family 'Brünner' with an umlaut - {len(bruen.get('persons', []))} chart "
+      f"The chart spells the family 'Brünner' with an umlaut - {bruen.get('n_records', 0)} chart "
       "persons carry it. conflicts.json C019/C020 spell the same family 'Bruenner'. C049 quotes the "
       "register 'BREUNER'.",
-      f"record/persons.json ({len(bruen.get('persons', []))} persons), record/conflicts.json "
+      f"record/persons.json ({bruen.get('n_records', 0)} person records; two of them share the "
+      "identical name 'Joannes Brünner, shepherd of Humprechtshausen'), record/conflicts.json "
       "C019, C020, C031, C040, C041, C044, C049",
       "Naive exact-string join, each spelling measured against all 8,919 rows: "
       + ", ".join(f"'{k}' -> {v} hits" for k, v in raw_counts.items())
