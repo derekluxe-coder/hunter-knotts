@@ -752,10 +752,16 @@ def build():
       "\"Corroborated by the 400 cM [surname] match math. Open: the Porter mystery.\" "
       "(the surname stands in record/persons.json; it is masked here because this report pins it "
       "to the file's single strongest row, which the note does not)",
-      ", ".join(where_400) + " - ahn 11, May Philomena Stephens (notes[0])",
+      (", ".join(where_400) if where_400 else
+       "NOT LOCATED - the '400 cM ... match' note was not found in persons.json, "
+       "persons_joined.json or prose.json; treat this conflict's location as unverified")
+      + " - ahn 11, May Philomena Stephens (notes[0])",
       f"The single strongest row in the file is {top[0]['cM']} cM, longest block {top[0]['longestBlock']}, "
-      f"range \"{top[0]['relationshipRange']}\", and its lastName IS the surname that note names. "
-      "NO row in the file is 400 cM. "
+      f"range \"{top[0]['relationshipRange']}\", and its lastName "
+      + ("IS the surname that note names. " if note_names_top else
+         "is NOT the surname that note names - the note points at some other row, "
+         "so the 24 cM gap below is not the whole discrepancy. ")
+      + "NO row in the file is 400 cM. "
       f"Only {facts['cM_ge_100']} row(s) exceed 100 cM; the second strongest is {facts['second_cM']} cM.",
       f"24 cM, {100*(424-400)/400:.0f}% understated. Small as a number, load-bearing as provenance: the "
       "record publishes a cM figure that cannot be found in the file it was drawn from, and the "

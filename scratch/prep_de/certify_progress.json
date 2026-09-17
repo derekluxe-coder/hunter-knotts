@@ -37,7 +37,16 @@
       "asked_at": "2026-09-13T21:59:25"
      }
     ],
-    "stale_verdict_note": "14 Sep: the 13 Sep VOID had survived into this re-ask. certify.py ask now archives a stale verdict (tools/certify.py _supersede_verdict, 7 selftests); this entry is the one-time repair of state written before that fix. The VOID is preserved in superseded_verdicts as evidence, not erased."
+    "stale_verdict_note": "14 Sep: the 13 Sep VOID had survived into this re-ask. certify.py ask now archives a stale verdict (tools/certify.py _supersede_verdict, 7 selftests); this entry is the one-time repair of state written before that fix. The VOID is preserved in superseded_verdicts as evidence, not erased.",
+    "verdict": "DISAGREE",
+    "answers": {
+     "cowork-opus": "Ibidem 6 Febr. nata est Anna Dorothea, Kaspari Brünner et Agnetis natae Heinleinin conjugum filia legitima, levante Anna [surname unresolvable]",
+     "cowork-fable": "[?]Kaspar Gerhard ... / b[?]aptisante ut supra[?]. / Ibidem 6 Febr: nata est Anna Dorothea / Kaspari Grünner[?] et Annae natae / Heinleinin[?] cōjugum filiā legitima / Levante Anna Endressin[?] Solutā[?] / [partial: ... Anna ...]"
+    },
+    "run_ids": {
+     "cowork-opus": "r0484_20260914_194609",
+     "cowork-fable": "r0485_20260914_194609"
+    }
    }
   }
  },
