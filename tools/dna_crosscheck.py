@@ -742,9 +742,11 @@ def build():
                   for sp in ("Brünner", "Bruenner", "Breuner", "Brunner")}
     C("X-DNA-05",
       "A SURNAME JOIN SPELLED THE WAY THE CHART SPELLS IT RETURNS ZERO",
-      "The chart spells the family 'Brünner' with an umlaut - 18 chart persons carry it. "
-      "conflicts.json C019/C020 spell the same family 'Bruenner'. C049 quotes the register 'BREUNER'.",
-      "record/persons.json (18 persons), record/conflicts.json C019, C020, C031, C040, C041, C044, C049",
+      f"The chart spells the family 'Brünner' with an umlaut - {len(bruen.get('persons', []))} chart "
+      "persons carry it. conflicts.json C019/C020 spell the same family 'Bruenner'. C049 quotes the "
+      "register 'BREUNER'.",
+      f"record/persons.json ({len(bruen.get('persons', []))} persons), record/conflicts.json "
+      "C019, C020, C031, C040, C041, C044, C049",
       "Naive exact-string join, each spelling measured against all 8,919 rows: "
       + ", ".join(f"'{k}' -> {v} hits" for k, v in raw_counts.items())
       + f". Under the fold+expand rule of this tool the class resolves to "
