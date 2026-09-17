@@ -424,6 +424,59 @@ def open_conflicts():
     return out
 
 
+TWENTY3 = os.path.join(ROOT, "dna", "23andme")
+# ISOGG positions and ancestral->derived alleles, taken from dna/23andme/yhaplo_isogg_variants.txt
+# (the same table 23andMe's own yhaplo uses), and the rCRS diagnostic positions E0171 names.
+Y_ANCHORS = {"M167/SRY2627 (Derek's terminal branch)": (2658271, "G", "A", "derived expected"),
+             "U106/M405 (excluded by E0204)": (8796078, "C", "T", "ancestral expected"),
+             "U152/PF6570 (excluded by E0204)": (15333149, "C", "T", "ancestral expected"),
+             "L21/M529 (excluded by E0204)": (15654428, "C", "G", "ancestral expected")}
+MT_ANCHORS = {"mt 7028 (haplogroup H)": (7028, "C"), "mt 2706 (H)": (2706, "A"),
+              "mt 14766 (H)": (14766, "C"), "mt 13680 (H13)": (13680, "T"),
+              "mt 14872 (H13)": (14872, "T"), "mt 2259 (H13a1)": (2259, "T"),
+              "mt 4745 (H13a1a)": (4745, "G")}
+
+
+def _calls(path):
+    d = {}
+    if not os.path.exists(path):
+        return d
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        for ln in fh:
+            f = ln.rstrip("\n").split("\t")
+            if len(f) >= 3 and f[1].isdigit():
+                d[int(f[1])] = f[2].strip()
+    return d
+
+
+def verify_own_haplogroups():
+    """Re-derive E0204's and E0171's assignments for DEREK from his own raw genotype calls.
+
+    Leads #1 and #2 are only worth anything if Derek really is on the branches the record says he
+    is on. Reading that out of the record would make this crosscheck rest on an unchecked premise -
+    exactly the failure CONFIDENCE_POLICY.md warns about ('a check may encode an INVARIANT, never
+    a CONCLUSION'). This is not a check that defends a conclusion; it re-opens the data."""
+    y = _calls(os.path.join(TWENTY3, "y_calls.txt"))
+    mt = _calls(os.path.join(TWENTY3, "mt_calls.txt"))
+    if not y and not mt:
+        return []
+    out = []
+    for marker, (pos, anc, der, expect) in Y_ANCHORS.items():
+        c = y.get(pos)
+        verdict = ("DERIVED(+)" if c == der else "ANCESTRAL(-)" if c == anc
+                   else f"neither ({c!r})")
+        agrees = (expect == "derived expected" and c == der) or \
+                 (expect == "ancestral expected" and c == anc)
+        out.append({"marker": marker, "position": pos, "call": c, "verdict": verdict,
+                    "record_expects": expect, "agrees_with_record": bool(agrees)})
+    for marker, (pos, exp) in MT_ANCHORS.items():
+        c = mt.get(pos)
+        out.append({"marker": marker, "position": pos, "call": c,
+                    "verdict": "MATCHES rCRS-diagnostic allele" if c == exp else f"does NOT match ({c!r})",
+                    "record_expects": exp, "agrees_with_record": c == exp})
+    return out
+
+
 def empty_slots(by_ahn):
     """Every parent slot beside a chart person that has nobody in it."""
     slots = {}
