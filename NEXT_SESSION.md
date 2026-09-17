@@ -2046,6 +2046,56 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         deploy once with the override. The middle one looks best and is one
         line.
 
+    (11) *** MY OWN HOUSEKEEPING WAS PUT THROUGH AN ADVERSARIAL REVIEW AND IT
+        FOUND THREE REAL DEFECTS, ALL MINE. *** 3 reviewers x 2 skeptics each,
+        37 agents; a finding survived only if BOTH skeptics failed to refute it.
+        41 raised, 3 confirmed. All three are now fixed, and the fixes verified.
+        (a) STEP 4's FULL FRAME WAS ALREADY ON DISK. I wrote a residual_note
+            saying the truncated columns "cannot be recovered by re-aiming -
+            only by re-fetching the full two-page frame". scratch/matricula/
+            03168_03_0019.jpg (3545x2962 = 1772 + 1773, same height) was
+            sitting in the same directory, and the L half is pixel-equivalent
+            to its left portion (mean abs diff 0.158/255). What the x1772 cut
+            was removing is the ENTIRE "Verhaeltnisse der Kinder" block -
+            children's names, birth dates, the Tod column, and their own
+            Copulation "wann? / mit wem?" columns - i.e. exactly the evidence
+            slots 332/333 and the Anna/Kunigunde question need. Step 4 now uses
+            the full spread. I had told the next session its evidence was
+            unreachable when it was one already-downloaded file away; that is
+            the worst kind of note to leave.
+        (b) STEP 5's BAND WAS NEVER AIMED AT ALL, and I said it was "verified".
+            What I actually verified was that the inherited region FITS INSIDE
+            the new frame - arithmetic that cannot fail on aim. On the real
+            image the band began ~440px below the register's column header, so
+            a reader asked for "every trailing number" would have had no header
+            binding the Zeit columns to the Folio column; the first H-block
+            rows were outside it; the right edge split the table's border rule;
+            and the last ~80px lay in black scan surround. Re-aimed to
+            x1530-2950, y360-2540 and verified by RENDER AND EYE. Steps 3 and 4
+            got that treatment the same afternoon; step 5 did not, purely
+            because its arithmetic happened to pass. THE LESSON IS THE PROJECT'S
+            OWN AND I STILL WALKED INTO IT: "fits" is not "aims", and a check
+            that cannot fail is not a check.
+        (c) THE NEW CONTROL'S STATED EVIDENCE WAS WRONG IN ITS REASON, though
+            right in its conclusion. I wrote that 03160_08_0029 has no
+            transcript "(only 0023 and 0024 do)". In fact 0025-0028 ALL have
+            .txt and .page.xml, filed under the alternate stem
+            08_00NN_foliosNN-NN, which a listing for "03160_08_*" does not
+            match. 0029 genuinely has nothing, so the Kürschner expect really
+            was ink-only - but the reason as written would license a future
+            "ink-only" cut from 0025-0028, which are machine-readable. A
+            correction is appended to the manifest (append-only, never
+            rewritten). AND IT PROPAGATES BACKWARDS: the 14 Sep step-1 card
+            ctrl_20260914_194511_00 makes the identical claim about
+            03160_08_0027, which DOES have a transcript
+            (08_0027_folios48-49) - so 'Dominico' was never protected by the
+            absence of a machine reading and rests on the eye alone. Worth
+            re-checking before that card is leaned on again.
+        Step 3 was re-checked against its own full frame in the same pass and
+        needs no change: the facing page p.102 is blank, so 03168_03_0009R
+        truncates nothing. All five steps plus step 5's two extra_frames now
+        name a file that exists with a region that fits - checked as a set.
+
     STILL OWED, in the order that will move the chart fastest: (a) THE AMERICAN
     QUEUE, now that FamilySearch is open — standing dig slot 128 first;
     (b) step 1's DISAGREE needs a re-ask framed by a session that has NOT seen
