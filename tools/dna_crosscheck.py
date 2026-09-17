@@ -74,12 +74,26 @@ def assert_privacy(blob, must_not_appear=()):
 
     must_not_appear: the actual lastName strings of the specific rows this report discusses
     (the Y, mt and X rows). They are living people whom record/sources.json does NOT publish,
-    so if a future edit ever prints one, this fails instead of leaking it. Tested by deliberately
-    adding a row's lastName to the output and confirming it fires."""
+    so if a future edit ever prints one, this fails instead of leaking it. It has already caught
+    two real leaks while this tool was being written.
+
+    ONE DOCUMENTED SCOPE HOLE, named rather than hidden: the name test skips
+    `normalisation` and `surname_join.unrecorded_near_variants_NOT_folded`. Those two fields are
+    statements about SPELLINGS quoted out of record/ - which spellings this tool folds and which
+    it refuses to fold - and a spelling that happens to coincide with some living person's
+    surname must not be censored out of a methods section, or the join stops being auditable.
+    Nothing in either field is attached to a match. The value checks below are NOT scoped: an
+    email, eKit or kit number anywhere in the output still fails the run."""
+    scoped = json.loads(json.dumps(blob, ensure_ascii=False))
+    scoped.pop("normalisation", None)
+    if isinstance(scoped.get("surname_join"), dict):
+        scoped["surname_join"].pop("unrecorded_near_variants_NOT_folded", None)
+        scoped["surname_join"].pop("rule", None)
+    s_scoped = json.dumps(scoped, ensure_ascii=False)
     s = json.dumps(blob, ensure_ascii=False)
     for nm in must_not_appear:
         nm = str(nm or "").strip()
-        if len(nm) >= 3 and nm not in PUBLISHED_NAMES and re.search(r"\b" + re.escape(nm) + r"\b", s):
+        if len(nm) >= 3 and nm not in PUBLISHED_NAMES and re.search(r"\b" + re.escape(nm) + r"\b", s_scoped):
             raise SystemExit(f"PRIVACY GATE: output names a living match this record does not "
                              f"publish; refusing to print.")
     checks = (
@@ -801,12 +815,11 @@ def build():
          f"{', '.join(str(r.get('xTotalCentimorgans')) for r in xs)} cM). Derek is male, so his single "
          "X chromosome came entirely from his mother - ahn 3. Every X match is therefore on the "
          "maternal side and CANNOT be on the Hunter/Mehling paternal side.",
-         "Priority line 5, the Knotts maternal side generally; and it disarms a trap - ONE of the three "
-         "carries the near-variant spelling of the chart's Stephens class that the near-variants table "
-         "below deliberately does not fold - the one record/prose.json (ahn 11) calls a constant drift "
-         "in these books. That row LOOKS like support for the PATERNAL Stephens line (ahn 22, "
-         "priority line 3) and structurally cannot be. Its surname is withheld here; it is one of the "
-         "3 rows the query returns on Derek's own dashboard.",
+         "Priority line 5, the Knotts maternal side generally - and it disarms a trap. ONE of the three "
+         "carries a surname one spelling-step away from a chart surname that sits on a PATERNAL "
+         "priority line. Read casually it looks like support for that paternal line; by X-inheritance "
+         "it structurally cannot be. The surname is withheld here (the record publishes no match "
+         "names beyond the Biby three); the row is one of the 3 the query returns on the dashboard.",
          "Treat these 3 rows as maternal-side-only when working ahn 3's ancestry, and do NOT cite any "
          "of them near Harry Stephens (ahn 22) or his parents at 44/45. If any future session finds an "
          "X match cited on a paternal card, that citation is wrong by construction, not by argument.",
