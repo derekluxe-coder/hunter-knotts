@@ -635,3 +635,11 @@
 {"ts": "2026-09-17T03:22:24", "agent_type": "workflow-subagent", "agent_id": "af81636bb8acad5ba", "stop_hook_active": false, "final_head": ""}
 {"ts": "2026-09-17T03:22:29", "agent_type": "workflow-subagent", "agent_id": "a72aafd247f0e668a", "stop_hook_active": false, "final_head": ""}
 {"ts": "2026-09-17T03:22:50", "agent_type": "workflow-subagent", "agent_id": "a5b003aad96b46664", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-17T03:23:12", "agent_type": "workflow-subagent", "agent_id": "a563e090b86db0ed2", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-17T03:23:15", "agent_type": "workflow-subagent", "agent_id": "a259b2b3070f19ba0", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-17T03:23:19", "agent_type": "workflow-subagent", "agent_id": "ab2021f7b40f9cee4", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-17T03:23:45", "agent_type": "workflow-subagent", "agent_id": "aa5e06da4cc20eb57", "stop_hook_active": false, "final_head": "**REFUTED.**\n\nThe claim's central assertion is contradicted by the code three lines below the comparison it cites. `scratch/tk_audition/run_audition.py` (the real location is line 588, not 450 — 450 is a `continue` inside `wait()`):\n\n```python\n588   same = a[0][\"read_all\"] == b[0][\"read_all\"]\n589   "}
+{"ts": "2026-09-17T03:23:55", "agent_type": "workflow-subagent", "agent_id": "aa5e06da4cc20eb57", "stop_hook_active": true, "final_head": ""}
+{"ts": "2026-09-17T03:24:20", "agent_type": "workflow-subagent", "agent_id": "ac503cee95a9cf70a", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-17T03:24:38", "agent_type": "workflow-subagent", "agent_id": "a23585feb973e77bc", "stop_hook_active": false, "final_head": ""}
+{"ts": "2026-09-17T03:24:41", "agent_type": "workflow-subagent", "agent_id": "aa3c3291770366798", "stop_hook_active": false, "final_head": ""}
