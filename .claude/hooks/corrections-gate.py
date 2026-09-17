@@ -57,6 +57,42 @@ NOISE_MARKERS = (
     "Stop hook feedback:", "[CONSTRAINT PIN",
 )
 
+# 17 Sep 2026 — A QUESTION IS NOT A CATCH.
+# This gate keyed on the COUNT of real human messages, so ANY second message
+# fired it: a clarifying question, an acknowledgement, even a one-word "Go."
+# Recorded false fires: 22.9, 22.10, 22.12 — and three more in a single session
+# on 17 Sep, one of which blocked the hand-back while the session was standing
+# by for the very permission it had asked for. That is the gate defeating its
+# own purpose, which is "his catches must never need catching twice."
+#
+# A message is treated as NON-corrective only when it is SHORT and is plainly a
+# question or an acknowledgement/authorisation. Everything else — anything of
+# substance, at or above the length threshold — still counts as a correction,
+# so the gate fails toward recording. Checked against this session's own
+# transcript: it skips "Go.", "...correct? Just making sure...", and "what can
+# I expect to happen...", and still fires on the bloat/audit message.
+SHORT_MSG_CHARS = 300
+ACK_OR_AUTH = {
+    "go", "go ahead", "yes", "yep", "yeah", "y", "ok", "okay", "k", "sure",
+    "proceed", "continue", "do it", "make it so", "confirmed", "correct",
+    "thanks", "thank you", "ty", "great", "good", "nice", "perfect",
+    "sounds good", "agreed", "approved", "no", "nope", "stop", "wait",
+}
+
+
+def is_corrective(text):
+    """True when a human message plausibly carries a correction to absorb.
+
+    Fails SAFE: unknown shapes count as corrective.
+    """
+    t = " ".join(text.split())
+    bare = t.strip().strip(".!,").lower()
+    if bare in ACK_OR_AUTH:
+        return False
+    if len(t) < SHORT_MSG_CHARS and "?" in t:
+        return False  # a short question asks; it does not correct
+    return True
+
 
 def human_messages(path):
     """(count, last_epoch_or_None) of REAL human messages in the transcript:
