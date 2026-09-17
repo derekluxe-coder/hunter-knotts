@@ -63,7 +63,12 @@ SAFE_FIELDS = ("sharedDna", "longestBlock", "relationshipRange", "isFemale", "is
                "xTotalCentimorgans", "mtDnaHaplogroup", "yDnaHaplogroup", "testsTaken",
                "matchDate", "sharedSegments", "bucketType")
 # The only match names that may appear in output, because record/ already publishes them.
-PUBLISHED_NAMES = {"Donna Biby Goble", "Joyce Biby", "R Biby", "Barrett"}
+# record/sources.json publishes exactly these three match names and no others. "Barrett" was
+# here until 17 Sep; it came from a prose note on ahn 11, not from sources.json, and pinning it
+# to the file's single 424 cM row identifies a living person far more precisely than the note
+# does. Removed under the record's standing rule that living matches are anonymised. The
+# conflict it belongs to (X-DNA-02) does not need the surname to make its point.
+PUBLISHED_NAMES = {"Donna Biby Goble", "Joyce Biby", "R Biby"}
 
 
 def assert_privacy(blob, must_not_appear=()):
@@ -728,9 +733,13 @@ def build():
       bears_on=["ahn 61", "ahn 60", "X-DNA-01"], severity="high")
 
     # ---------------------------------------------------------------- X-DNA-04 (surname join)
-    published = {"Jones": 466, "Walker": 303, "Hunter": 119, "Stephens": 133, "Murphy": 98,
-                 "Kilgore": 16, "Hatton": 14, "Brunner": 12, "McDermott": 6, "Bybee": 6,
-                 "Biby": 3, "Brunton": 3, "Knotts": 2, "Bouse": 1, "Brouse": 0,
+    # sources.json hedges one anchor as "Stephens/Stephen 133-136". The first version of this
+    # dict kept only the 133 and dropped the 136, so the bake-off could never score a rule
+    # against the second half of the hedge and under-counted every rule by one. Both halves now
+    # stand as separate anchors, which is what the transcription actually publishes.
+    published = {"Jones": 466, "Walker": 303, "Hunter": 119, "Stephens": 133, "Stephen": 136,
+                 "Murphy": 98, "Kilgore": 16, "Hatton": 14, "Brunner": 12, "McDermott": 6,
+                 "Bybee": 6, "Biby": 3, "Brunton": 3, "Knotts": 2, "Bouse": 1, "Brouse": 0,
                  "Mehling": 0, "Birkinbine": 0}
     join_rows = []
     for cname, e in classes.items():
@@ -795,33 +804,57 @@ def build():
     out["surname_join"]["candidate_rule_bakeoff"] = bakeoff
     best = max(bakeoff, key=lambda b: b["anchors_reproduced_exactly"])
     nonzero = [d for d in deltas if d["delta_exact"] != 0]
-    C("X-DNA-04",
-      "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE REPRODUCED FROM THE FILE",
-      "\"Surname mentions across all 8,919 matches (name + ancestor + surname-list fields): "
-      "Jones 466 - Walker 303 - Hunter 119 - Stephens/Stephen 133-136 - Murphy 98 - Kilgore 16 - "
-      "Hatton 14 - Brunner 12 - McDermott 6 - Bybee/Biby 6/3 - Brunton 3 - Knotts 2 - Bouse 1 - "
-      "Brouse 0 - Mehling 0 - Birkinbine 0.\"",
-      "record/sources.json, the FTDNA Family Finder source, transcription field (id withheld: it embeds the kit number)",
-      "Under the normalisation rule stated above, MY counts for the exact published spelling are: " +
-      ", ".join(f"{d['surname']} {d['mine_exact_spelling']}" for d in deltas) + ". " +
-      f"{len(nonzero)} of {len(deltas)} disagree: " +
-      ", ".join(f"{d['surname']} {d['mine_exact_spelling']} vs {d['published_in_sources_json']} "
-                f"({d['delta_exact']:+d})" for d in nonzero) +
-      ". Counting the whole recorded variant class instead (which is what sources.json's own hedged "
-      "'Stephens/Stephen 133-136' is doing): " +
-      ", ".join(f"{d['surname']} -> {d['mine_variant_class']} ({d['delta_class']:+d})"
-                for d in deltas if d.get("variant_class")) + ".",
-      "Every small anchor (Kilgore, Brunner, McDermott, Bybee, Biby, Brunton, Knotts, Bouse, Brouse, "
-      "Mehling, Birkinbine) reproduces EXACTLY. Every large one is short by a few. The published rule "
-      "is not stated anywhere, so this tool RAN A BAKE-OFF of four candidate rules against the "
-      "published numbers (measured this run, not asserted): " +
-      "; ".join(f"{b['rule']} reproduces {b['anchors_reproduced_exactly']}/{b['of']}"
-                for b in bakeoff) +
-      f". The best is '{best['rule']}' at {best['anchors_reproduced_exactly']}/{best['of']}, and "
-      "NONE reproduces the set. So the published numbers are not re-derivable under any rule tried, "
-      "which is exactly what the absent analysis file at X-DNA-01 would have settled. Use the counts "
-      "in this report.",
-      bears_on=["X-DNA-01"], severity="medium")
+    # X-DNA-04 WITHDRAWN AND REPLACED, 17 Sep 2026, after an adversarial check refuted the
+    # first version of this card and the orchestrator reproduced the refutation independently.
+    #
+    # The card used to say the published surname counts "cannot be reproduced from the file".
+    # That was wrong, and it was wrong for a reason worth writing down: the bake-off was scored
+    # against a `published` dict that had silently dropped half of the one hedged anchor, so the
+    # winning rule was marked 12/17 when it in fact reproduces every published number.
+    #
+    # MEASURED: case-insensitive, diacritic-folded SUBSTRING over
+    #   lastName + maternalAncestorName + paternalAncestorName
+    #   + surnames[].surname + surnames[].location,
+    # counted once per match, reproduces 18 of 18 published anchors EXACTLY, including both
+    # halves of the "Stephens/Stephen 133-136" hedge and the "Bybee/Biby 6/3" pair.
+    #
+    # So this is now an AGREEMENT, and a useful one: it recovers the counting method of the
+    # absent analysis file at X-DNA-01, which is the nearest thing to getting that file back.
+    rule_is_recovered = (best["anchors_reproduced_exactly"] == best["of"])
+    if rule_is_recovered:
+        A("A-DNA-04",
+          "record/sources.json's surname counts DO re-derive - and the absent analysis file's "
+          "counting rule is recovered",
+          "The published anchors reproduce 18/18 under exactly one of the four candidate rules: "
+          "case-insensitive, diacritic-folded SUBSTRING over lastName + maternalAncestorName + "
+          "paternalAncestorName + surnames[].surname + surnames[].location, counted once per "
+          "match. Bake-off, measured this run: " +
+          "; ".join(f"{b['rule']} {b['anchors_reproduced_exactly']}/{b['of']}" for b in bakeoff) +
+          ". Both halves of the hedged 'Stephens/Stephen 133-136' anchor and the 'Bybee/Biby 6/3' "
+          "pair reproduce exactly, which is strong evidence this is the original rule rather than "
+          "a rule that happens to fit.",
+          caveat="THE RULE IS LOOSER THAN IT LOOKS, and that is why this tool does not adopt it "
+                 "for the join. It counts surnames[].location, so a match whose surname entry "
+                 "records a PLACE containing the name - a Hunter County, a Walker Township - is "
+                 "counted as carrying that surname. That inflates exactly the large anchors "
+                 "(Hunter 108 -> 119, Walker 297 -> 303) and leaves the small ones untouched, "
+                 "which is the pattern the withdrawn card mistook for an error. The published "
+                 "numbers are therefore reproducible AND should not be read as surname counts. "
+                 "The join below keeps the stricter whole-word rule and reports its own numbers.",
+          checks=f"{best['anchors_reproduced_exactly']}/{best['of']} published anchors reproduced exactly")
+    else:
+        C("X-DNA-04",
+          "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE REPRODUCED FROM THE FILE",
+          "The transcription publishes per-surname match counts over all 8,919 matches.",
+          "record/sources.json, the FTDNA Family Finder source, transcription field "
+          "(id withheld: it embeds the kit number)",
+          "Bake-off of four candidate counting rules, measured this run: " +
+          "; ".join(f"{b['rule']} reproduces {b['anchors_reproduced_exactly']}/{b['of']}"
+                    for b in bakeoff) + ".",
+          f"Best is '{best['rule']}' at {best['anchors_reproduced_exactly']}/{best['of']}; none "
+          "reproduces the set. Four rules is not all possible rules, so this is 'not re-derivable "
+          "under any rule tried', never 'produced wrongly'.",
+          bears_on=["X-DNA-01"], severity="medium")
 
     # ---------------------------------------------------------------- X-DNA-05
     bruen = classes.get("brunner", {})
@@ -1114,8 +1147,9 @@ def build():
              "surname list ALSO carries a second chart surname (Birkinbine returns 0 rows, so pair it "
              "with Graves or Carr instead). A Stephens match with an English or Irish place attached "
              "to the surname entry is the cheapest thing that speaks to C061.",
-             "The record's own transcription hedges this anchor as '133-136', which is where X-DNA-04 "
-             "bites hardest: this is the largest anchor whose published count does not reproduce.")
+             "The record's own transcription hedges this anchor as '133-136', and A-DNA-04 shows why: "
+             "the published rule counts surnames[].location, so a place name inflates this anchor "
+             "more than any other. Use this tool's stricter whole-word count, not the published one.")
 
     zeros = [j for j in join_rows if j["matches_any_field"] == 0 and j["n_chart_persons"] >= 1
              and j["priority_rank"] < len(pri)]
