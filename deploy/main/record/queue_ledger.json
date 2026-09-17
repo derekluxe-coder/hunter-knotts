@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-17T10:35:14",
+ "generated": "2026-09-17T11:30:55",
  "open_slots": [
   {
    "slot": 128,
@@ -14,7 +14,12 @@
    ],
    "child_has_events": true,
    "route_hint": "American (FamilySearch/NARA/county)",
-   "negatives_logged": [],
+   "negatives_logged": [
+    "N044[STRONG]",
+    "N045[STRONG]",
+    "N046[STRONG]",
+    "N047[STRONG]"
+   ],
    "child_open_conflicts": [],
    "priority_rank": 0,
    "priority_line": true,
