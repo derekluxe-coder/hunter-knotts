@@ -299,6 +299,12 @@ def load_matches():
         words = set()
         raw = [x.get("lastName"), x.get("name"), x.get("maternalAncestorName"), x.get("paternalAncestorName")]
         raw += [s.get("surname") for s in (x.get("surnames") or []) if isinstance(s, dict)]
+        # Two extra text views, used ONLY by rules_bakeoff() to test candidate counting rules
+        # against the numbers record/sources.json publishes. Kept here so that claim is a
+        # measurement the tool makes, not an assertion about work done elsewhere.
+        flat = _flatten(raw)
+        flat_loc = _flatten(raw + [s.get("location") for s in (x.get("surnames") or [])
+                                   if isinstance(s, dict)])
         for f in raw:
             for w in re.split(r"[^A-Za-zÀ-ɏ]+", str(f or "")):
                 if len(w) >= 3:
