@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=17_09_2026_11:34</Creator>
+        <Created>2026-09-17T11:33:30.008+02:00</Created>
+        <LastChange>2026-09-17T11:34:09.061+02:00</LastChange>
+        <TranskribusMetadata docId="18933535" pageId="127619526" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=REIRCDTCOSVHFXSLRVXGATNQ" imageId="108833175"/>
+    </Metadata>
+    <Page imageFilename="BND4.jpg" imageWidth="1700" imageHeight="460">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="500,152 500,306 592,306 592,152"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="494,264 567,266 577,258 590,258 593,196 585,197 563,216 537,189 530,189 514,203 498,203"/>
+                <Baseline points="500,256 530,256 561,254 592,252"/>
+                <TextEquiv>
+                    <Unicode>Nach</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="726,178 726,332 774,332 774,178"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="720,298 728,298 733,293 744,306 756,314 769,315 776,237 758,235 737,252 724,248"/>
+                <Baseline points="726,282 774,278"/>
+                <TextEquiv>
+                    <Unicode>seby</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="808,200 808,327 1292,327 1292,200"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="807,226 842,241 959,232 974,223 994,233 1031,230 1033,161 1015,163 969,197 937,192 920,203 901,202 866,172 854,177 833,163 809,172"/>
+                <Baseline points="812,228 839,232 867,231 894,230 922,229 949,228 977,226 1004,224 1032,222"/>
+                <TextEquiv>
+                    <Unicode>Joannes Am</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="803,282 855,298 1059,268 1210,320 1288,315 1292,224 988,258 865,234 804,268"/>
+                <Baseline points="808,278 833,278 858,279 884,278 909,276 935,274 960,272 986,270 1011,269 1037,267 1062,265 1088,264 1113,264 1139,264 1164,264 1190,264 1215,264 1241,264 1266,264 1292,262"/>
+                <TextEquiv>
+                    <Unicode>matrimonium cum Elisabe</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="1135,326 1143,327 1149,322 1162,330 1172,331 1180,323 1192,322 1192,303 1185,305 1181,302 1174,303 1166,296 1158,304 1152,305 1147,300 1135,297"/>
+                <Baseline points="1140,312 1167,312 1194,312"/>
+                <TextEquiv>
+                    <Unicode>.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="1001,324 1006,325 1016,318 1027,323 1036,316 1051,327 1066,315 1071,317 1079,313 1086,319 1095,317 1096,294 1091,294 1062,270 1024,288 1002,291"/>
+                <Baseline points="1006,316 1036,314 1067,314 1098,310"/>
+                <TextEquiv>
+                    <Unicode>sein</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

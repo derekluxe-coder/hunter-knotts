@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=17_09_2026_11:33</Creator>
+        <Created>2026-09-17T11:33:24.767+02:00</Created>
+        <LastChange>2026-09-17T11:33:54.278+02:00</LastChange>
+        <TranskribusMetadata docId="18933417" pageId="127619771" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=SANGSMRQBYSJYVCTUZCOTINE" imageId="108833117"/>
+    </Metadata>
+    <Page imageFilename="BND3.jpg" imageWidth="1544" imageHeight="460">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="274,142 274,253 882,253 882,142"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="783,187 794,186 796,189 809,190 827,176 835,180 845,179 849,133 843,132 836,123 824,121 809,107 790,103"/>
+                <Baseline points="790,172 819,172 848,168"/>
+                <TextEquiv>
+                    <Unicode>Der</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="619,215 643,206 658,193 671,194 678,187 695,187 718,176 739,195 753,195 756,155 728,149 706,166 683,151 675,156 669,151 662,157 650,143 624,143"/>
+                <Baseline points="626,186 652,183 678,182 704,180 730,178 756,176"/>
+                <TextEquiv>
+                    <Unicode>sine in</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:3;}">
+                <Coords points="268,218 338,216 372,187 396,182 407,192 421,181 434,181 435,137 394,138 374,156 332,159 298,124 271,117"/>
+                <Baseline points="274,186 300,185 327,182 354,181 380,182 407,180 434,182"/>
+                <TextEquiv>
+                    <Unicode>lidmer</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:4;}">
+                <Coords points="491,193 502,195 516,187 524,189 531,186 550,202 558,202 558,125 536,122 513,139 491,139"/>
+                <Baseline points="496,184 528,186 560,184"/>
+                <TextEquiv>
+                    <Unicode>7</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:5;}">
+                <Coords points="341,250 386,246 422,274 666,275 728,254 750,274 880,274 881,189 851,176 741,194 706,178 559,224 498,192 342,194"/>
+                <Baseline points="346,232 372,230 399,232 426,232 453,233 480,235 506,237 533,239 560,241 587,240 614,240 640,242 667,240 694,239 721,238 748,237 774,234 801,231 828,230 855,228 882,228"/>
+                <TextEquiv>
+                    <Unicode>Nichlaus Schüsler Adams</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="944,68 944,218 1004,218 1004,68"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="939,178 948,182 955,179 963,180 977,167 992,178 1003,178 1003,125 997,124 992,128 987,126 980,130 939,130"/>
+                <Baseline points="944,168 974,168 1004,168"/>
+                <TextEquiv>
+                    <Unicode>it</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="1076,130 1076,284 1140,284 1140,130"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1071,234 1092,233 1105,243 1138,240 1134,188 1128,189 1112,201 1106,201 1090,187 1074,198 1069,198"/>
+                <Baseline points="1076,230 1108,234 1140,234"/>
+                <TextEquiv>
+                    <Unicode>: 6</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
