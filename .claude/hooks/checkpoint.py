@@ -113,8 +113,34 @@ def changed_paths(payload: dict):
     return paths
 
 
+# 17 Sep 2026 — THE HOOK WAS EATING THE REASONING.
+# These files are ALWAYS committed deliberately, with an explanation of why
+# they changed. The hook banked them instantly under the subject
+# "checkpoint: NEXT_SESSION.md", so the orchestrator's own commit found nothing
+# staged and its written reasoning was discarded. That is the mechanism behind
+# "596 of 735 commits are checkpoints and only 32 ever touched record data":
+# the durability layer won the race and the explanation was thrown away.
+# Durability is NOT given up — it is DELAYED. If the orchestrator commits these
+# with a real message first, nothing is lost; if the session dies, the hook
+# still banks them on the next tick after the grace period.
+REASONED = ("NEXT_SESSION.md", "CLAUDE.md", ".claude/PIN.md")
+REASONED_GRACE_SEC = 900.0  # 15 min; worst-case exposure if a session dies
+
+
 def durable(paths):
     return {p for p in paths if any(p.startswith(d) for d in DURABLE)}
+
+
+def reasoned_hold(rel: str) -> bool:
+    """True when a narrative/constitution file is still inside its grace
+    period and should be left for the orchestrator to commit with a reason."""
+    if not any(rel == r or rel.startswith(r) for r in REASONED):
+        return False
+    try:
+        age = time.time() - os.path.getmtime(rel)
+    except OSError:
+        return False
+    return age < REASONED_GRACE_SEC
 
 
 def debounce_ok(rel: str) -> bool:
