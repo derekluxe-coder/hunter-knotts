@@ -131,25 +131,81 @@ def safe_stem(title):
     return s.strip("_") or "untitled"
 
 
+TERMINAL_MIN = float(os.environ.get("TK_TERMINAL_MIN", "12"))
+
+
 def doc_state(doc_id):
-    """(state, transcript_url) for page 1 of a doc, or (None, None)."""
+    """(state, transcript_url) for page 1 of a doc, or (None, None).
+
+    Kept for callers that only want the coarse pair; collect_doc now uses
+    doc_transcript() instead, which can tell RUNNING from EMPTY."""
+    ts = doc_transcript(doc_id)
+    return ts.get("status"), ts.get("url")
+
+
+def doc_transcript(doc_id, model=None):
+    """The HTR transcript row for page 1: status, url, nrOfLines, toolName.
+
+    17 Sep 2026, MEASURED, and this is the fix for a silent data-loss bug:
+    Transkribus leaves `status` at IN_PROGRESS even on a FINISHED job (the
+    docstring at the top of this file already knew that). The field that
+    actually moves is nrOfLines - 0 while the job runs, >0 the moment it
+    finishes. A freshly registered doc also carries a second, older
+    transcript with status NEW and no toolName, and taking transcripts[0]
+    blindly could pick either one.
+
+    So: prefer the transcript whose toolName names the HTR model, else the
+    newest by timestamp."""
     st, b = tk_pipeline._req(
         "GET", f"{tk_pipeline.API}/collections/{COLID}/{doc_id}/fulldoc",
         {**tk_pipeline.auth_headers(), "Accept": "application/json"})
     fd = json.loads(b)
     page = fd["pageList"]["pages"][0]
-    ts = (page.get("tsList", {}).get("transcripts") or [{}])[0]
-    return ts.get("state"), ts.get("url")
+    rows = list(page.get("tsList", {}).get("transcripts") or [])
+    if not rows:
+        return {}
+    htr = [t for t in rows if (t.get("toolName") or "")]
+    if model:
+        named = [t for t in htr if f"Model: {model}" in (t.get("toolName") or "")]
+        if named:
+            htr = named
+    pick = max(htr or rows, key=lambda t: t.get("timestamp") or 0)
+    return pick
 
 
 def collect_doc(row):
-    """Pull the transcript for a journaled job. Returns (ok, note)."""
-    state, url = doc_state(row["docId"])
+    """Pull the transcript for a journaled job. Returns (ok, note).
+
+    ok=True means the row is DONE and may be closed. ok=False means LEAVE IT
+    OPEN - it is still running. Returning True on a job that had not finished
+    is what silently closed 13 paid jobs on 17 Sep 2026: the transcript XML of
+    an unfinished job has no <TextLine>, which the old code read as 'blank
+    page'. Paid-for text that arrived two minutes later could never be
+    collected, because the journal already said collected."""
+    ts = doc_transcript(row["docId"], row.get("model"))
+    url, status = ts.get("url"), ts.get("status")
+    nlines = ts.get("nrOfLines")
+    age_min = (time.time() - row.get("submitted_ts", 0)) / 60 \
+        if row.get("submitted_ts") else 1e9
     if not url:
-        return False, f"state={state} no transcript url yet"
+        return False, f"status={status} no transcript url yet"
+    if not nlines:
+        # nrOfLines == 0: either still recognizing, or a genuinely blank page.
+        # Time is the only thing that separates them, so NEVER close on the
+        # first look. Reconcile passes rows with no submitted_ts (age=inf), so
+        # a true orphan sweep still terminates.
+        if age_min < TERMINAL_MIN:
+            return False, (f"still running (nrOfLines=0, {age_min:.1f}m old, "
+                           f"terminal at {TERMINAL_MIN:.0f}m) - NOT closed")
+        return (True, f"terminal-empty (nrOfLines=0 after {age_min:.0f}m - "
+                      f"blank page, do not re-pay)")
     st, xml = tk_pipeline._req("GET", url, tk_pipeline.auth_headers())
     if b"<TextLine" not in xml:
+        if age_min < TERMINAL_MIN:
+            return False, (f"still running (nrOfLines={nlines} but XML has no "
+                           f"TextLine yet, {age_min:.1f}m old) - NOT closed")
         return (True, "terminal-empty (blank page — do not re-pay)")
+    state = status
     root = ET.fromstring(xml)
     fixed = []
     for tl in root.iter():
