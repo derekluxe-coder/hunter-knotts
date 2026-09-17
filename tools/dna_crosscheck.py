@@ -1182,8 +1182,12 @@ def print_report(q, limit=25):
         if a.get("caveat"):
             _w(f"     CAVEAT: {a['caveat']}")
         if a.get("checks"):
-            ok = sum(1 for c in a["checks"] if c["rows_found"])
-            _w(f"     checks: {ok}/{len(a['checks'])} anchors found at exactly the stated cM")
+            if "rows_found" in a["checks"][0]:
+                ok = sum(1 for c in a["checks"] if c["rows_found"])
+                _w(f"     checks: {ok}/{len(a['checks'])} anchors found at exactly the stated cM")
+            else:
+                ok = sum(1 for c in a["checks"] if c.get("agrees_with_record"))
+                _w(f"     checks: {ok}/{len(a['checks'])} genotype calls agree with the record")
     _w("")
     _w("-" * 100)
     _w(f"2. LEAD PRIORITY - {len(q['leads'])} ranked DNA leads")
