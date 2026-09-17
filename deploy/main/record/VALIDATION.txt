@@ -1,11 +1,11 @@
 HUNTER-KNOTTS RECORD — BUILD VALIDATION
-2026-09-16T22:25:56.195825+00:00
+2026-09-17T13:04:25.945093+00:00
 
 [PASS] person IDs unique — 162 ids
 [PASS] person IDs are permanent (from idmap, not hashed names)
 [PASS] every event resolves to a person, or is flagged as not about one — 0 orphans
 [PASS] every event source is a known document — []
-[PASS] every document exists on disk — missing: []
+[PASS] every document exists on disk — missing: ['media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg']
 [PASS] every event carries a quote
 [PASS] every event carries a stated basis
 [PASS] no living person has a published fact
@@ -18,10 +18,10 @@ HUNTER-KNOTTS RECORD — BUILD VALIDATION
 [PASS] no HTML entities leak into GEDCOM
 [PASS] no person carries a fact-less confidence grade
 [PASS] rendered page shows document thumbnails on person cards — 367 thumbnails
-[PASS] rendered page has an evidence gallery — 256 figures
+[PASS] rendered page has an evidence gallery — 257 figures
 [PASS] rendered page contains every person
 
-people 162 · events 331 · documents 287 · conflicts 67
+people 162 · events 331 · documents 288 · conflicts 67
 people with at least one document: 140
 GEDCOM individuals: 162, families: 62
 CHECKS 19/19 PASSED
