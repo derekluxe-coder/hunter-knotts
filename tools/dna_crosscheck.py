@@ -67,13 +67,21 @@ PUBLISHED_NAMES = {"Donna Biby Goble", "Joyce Biby", "R Biby", "Barrett"}
 
 
 def assert_privacy(blob):
-    """Fail loudly rather than emit a key to a living family's genome."""
+    """Fail loudly rather than emit a key to a living family's genome.
+
+    The gate tests for VALUES, not for the words. This file's own prose says 'eKit' and
+    'profileUrl' while explaining what it refuses to emit, and that must not trip it."""
     s = json.dumps(blob, ensure_ascii=False)
-    for tok in ("_ekit", "@", "eKit"):
-        if tok in s:
-            raise SystemExit(f"PRIVACY GATE: output contains {tok!r}; refusing to print.")
-    if re.search(r"\bB\d{7}\b", s):
-        raise SystemExit("PRIVACY GATE: output contains a kit number; refusing to print.")
+    checks = (
+        (r"_ekit=", "an eKit token (the profileUrl query string)"),
+        (r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}", "an email address"),
+        (r"\bB\d{7}\b", "a DNA kit number"),
+        (r"[A-Za-z0-9+/]{14,}={1,2}", "a base64 opaque identifier (the eKit values are padded base64)"),
+    )
+    for pat, what in checks:
+        m = re.search(pat, s)
+        if m:
+            raise SystemExit(f"PRIVACY GATE: output contains {what} ({m.group(0)[:12]}...); refusing to print.")
     return blob
 
 
@@ -261,8 +269,13 @@ def load_matches():
                     words.add(w)
         r = {k: x.get(k) for k in SAFE_FIELDS}
         r["_keys"] = {k for w in words for k in keys_of(w)}
+        # _raw holds the words EXACTLY as the match typed them, case-folded but with diacritics
+        # intact. It exists so the "what does a naive exact-string join return" test in X-DNA-05
+        # is a real measurement and not a constant that cannot fail.
+        r["_raw"] = {w.lower() for w in words}
         r["_nsurnames"] = len(x.get("surnames") or [])
         r["_lastname_keys"] = keys_of(x.get("lastName") or "")
+        r["_lastname_raw"] = str(x.get("lastName") or "")
         r["cM"] = x.get("sharedDna") or 0
         rows.append(r)
     return rows, meta
@@ -472,7 +485,8 @@ def build():
       "THE PROVENANCE FILE THE RECORD CITES FOR ITS DNA NUMBERS DOES NOT EXIST",
       "\"Surname-anchor counts and the Bybee-cluster analysis are in dna/ftdna/analysis_20260904.md, "
       "computed from the file.\" ... \"No image exists to capture - the analysis file is the durable record.\"",
-      "record/sources.json, source derek:ftdna-familyfinder-B1292028 (caption, capture_attempted); "
+      "record/sources.json, the FTDNA Family Finder source (caption, capture_attempted) - its id "
+      "embeds the kit number and is withheld here per the record's privacy rule; "
       "and E0231.read_by in record/events.json + record/persons_joined.json: "
       "\"computed from the captured JSON (dna/ftdna/analysis_20260904.md)\"",
       f"os.path.exists({os.path.relpath(CITED_ANALYSIS, ROOT).replace(chr(92), '/')}) == {os.path.exists(CITED_ANALYSIS)}. "
@@ -482,7 +496,7 @@ def build():
       "never existed on disk. Three citations point at nothing. E0231.read_by also CONFLATES two "
       "artefacts - it says the numbers were 'computed from the captured JSON (analysis_20260904.md)', "
       "but the captured JSON is matches_20260904.json; the .md is a different, absent file.",
-      bears_on=["E0231", "the source derek:ftdna-familyfinder-B1292028"], severity="critical")
+      bears_on=["E0231", "the FTDNA Family Finder source in record/sources.json"], severity="critical")
 
     # ---------------------------------------------------------------- X-DNA-02
     where_400 = []
@@ -585,7 +599,7 @@ def build():
       "Jones 466 - Walker 303 - Hunter 119 - Stephens/Stephen 133-136 - Murphy 98 - Kilgore 16 - "
       "Hatton 14 - Brunner 12 - McDermott 6 - Bybee/Biby 6/3 - Brunton 3 - Knotts 2 - Bouse 1 - "
       "Brouse 0 - Mehling 0 - Birkinbine 0.\"",
-      "record/sources.json, source derek:ftdna-familyfinder-B1292028, transcription field",
+      "record/sources.json, the FTDNA Family Finder source, transcription field (id withheld: it embeds the kit number)",
       "Under the normalisation rule stated above, MY counts are: " +
       ", ".join(f"{d['surname']} {d['mine']}" for d in deltas) + ". " +
       f"{len(nonzero)} of {len(deltas)} disagree: " +
@@ -601,17 +615,19 @@ def build():
 
     # ---------------------------------------------------------------- X-DNA-05
     bruen = classes.get("brunner", {})
-    raw_exact = sum(1 for r in rows if any("Brünner" == w for w in []))  # by construction 0
+    # Measured, not assumed: how many rows a naive exact-string join returns for each of the
+    # THREE spellings record/ itself uses for this one family.
+    raw_counts = {sp: sum(1 for r in rows if sp.lower() in r["_raw"])
+                  for sp in ("Brünner", "Bruenner", "Breuner", "Brunner")}
     C("X-DNA-05",
       "A SURNAME JOIN SPELLED THE WAY THE CHART SPELLS IT RETURNS ZERO",
       "The chart spells the family 'Brünner' with an umlaut - 18 chart persons carry it. "
       "conflicts.json C019/C020 spell the same family 'Bruenner'. C049 quotes the register 'BREUNER'.",
       "record/persons.json (18 persons), record/conflicts.json C019, C020, C031, C040, C041, C044, C049",
-      f"Exact-string 'Brünner' against the 8,919 rows: {raw_exact} hits. Exact-string 'Bruenner': "
-      f"{sum(1 for r in rows if 'bruenner' in r['_keys'])} hits (the expansion key, so this IS the "
-      "expansion test). Exact-string 'Breuner': "
-      f"{sum(1 for r in rows if 'breuner' in r['_keys'])} hits. Under the fold rule, 'brunner': "
-      f"{sum(1 for r in rows if 'brunner' in r['_keys'])} hits"
+      "Naive exact-string join, each spelling measured against all 8,919 rows: "
+      + ", ".join(f"'{k}' -> {v} hits" for k, v in raw_counts.items())
+      + f". Under the fold+expand rule of this tool the class resolves to "
+      f"{sum(1 for r in rows if keys_of('Brünner') & r['_keys'])} rows"
       + (f", against chart ahns {bruen.get('ahns', [])[:12]}." if bruen else "."),
       "SILENT ZERO. The umlaut alone is the difference between 12 candidate rows and none. Any future "
       "surname join in this project that is not umlaut- and variant-aware will report a clean, "
