@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=17_09_2026_10:33</Creator>
+        <Created>2026-09-17T10:33:40.924+02:00</Created>
+        <LastChange>2026-09-17T10:33:53.518+02:00</LastChange>
+        <TranskribusMetadata docId="18931656" pageId="127593148" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=IODMSPNGZGYODWTVDQDWLTYA" imageId="108808051"/>
+    </Metadata>
+    <Page imageFilename="expA_sheet_cardscale.jpg" imageWidth="920" imageHeight="3167">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="73,2990 73,3143 111,3143 111,2990"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="69,3102 81,3100 87,3106 93,3106 95,3108 110,3107 107,3062 99,3066 90,3060 75,3077 67,3077"/>
+                <Baseline points="73,3090 111,3093"/>
+                <TextEquiv>
+                    <Unicode>2</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="257,2804 257,2957 378,2957 378,2804"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="252,2922 376,2921 376,2875 367,2878 358,2873 342,2887 327,2874 301,2897 290,2887 269,2887 262,2880 252,2886"/>
+                <Baseline points="257,2904 287,2906 317,2906 347,2906 378,2907"/>
+                <TextEquiv>
+                    <Unicode>the</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="489,2860 489,3014 553,3014 553,2860"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="509,2920 525,2920 533,2923 549,2920 559,2828 551,2827 541,2831 528,2816 520,2816"/>
+                <Baseline points="516,2907 553,2903"/>
+                <TextEquiv>
+                    <Unicode>de</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_3_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="484,3006 504,3007 514,3002 528,3001 528,2921 519,2922 498,2942 484,2942"/>
+                <Baseline points="489,2992 529,2993"/>
+                <TextEquiv>
+                    <Unicode>o</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="587,2890 587,3040 625,3040 625,2890"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="582,2995 587,2995 595,3000 603,3000 608,2995 623,2994 623,2939 617,2939 611,2935 605,2936 601,2932 597,2934 588,2926 582,2926"/>
+                <Baseline points="587,2990 625,2990"/>
+                <TextEquiv>
+                    <Unicode>S</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=17_09_2026_10:34</Creator>
+        <Created>2026-09-17T10:33:48.692+02:00</Created>
+        <LastChange>2026-09-17T10:34:01.298+02:00</LastChange>
+        <TranskribusMetadata docId="18931518" pageId="127593255" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=VCAXXLGZALMOAHXWPZVYTDFE" imageId="108808175"/>
+    </Metadata>
+    <Page imageFilename="expC_branner_x2.jpg" imageWidth="1296" imageHeight="840">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="482,296 482,450 542,450 542,296"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="476,429 491,426 500,426 504,430 515,427 528,427 532,431 540,429 543,338 533,341 530,337 525,338 506,348 490,345 478,348"/>
+                <Baseline points="482,400 512,396 542,398"/>
+                <TextEquiv>
+                    <Unicode>t</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="778,296 778,454 856,454 856,296"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="773,399 788,391 799,392 822,416 852,413 867,268 843,278 830,274 826,278 816,268 797,273 787,269"/>
+                <Baseline points="778,402 804,404 830,399 856,396"/>
+                <TextEquiv>
+                    <Unicode>7</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="882,292 882,448 978,448 978,292"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="876,427 901,423 912,413 949,410 963,403 976,410 976,346 971,346 945,372 924,372 918,378 898,358 887,368 877,368"/>
+                <Baseline points="882,392 914,398 946,397 978,392"/>
+                <TextEquiv>
+                    <Unicode>—</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="1172,466 1172,622 1236,622 1236,466"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1168,577 1182,577 1192,585 1219,587 1235,583 1227,501 1214,502 1213,505 1183,505 1171,521 1163,521"/>
+                <Baseline points="1172,566 1204,568 1236,572"/>
+                <TextEquiv>
+                    <Unicode>et</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
