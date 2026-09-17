@@ -749,7 +749,9 @@ def build():
       "the exact instrument E0171's own note calls for. Her 17 published surnames join nothing on the "
       f"chart. 'H13a1a1' appears in {len(h13_in_rec)} record file(s), but never in connection with a match.",
       "THE RECORD HAS NEVER LOOKED. Derek's matriline on the chart runs 1 > 3 > 7 > 15 > 31 > 63 > 127 "
-      "> 255 and stops: slot 511 is empty and has no logged negative. An exact-terminal-branch mt "
+      "> 255 and stops: slot 511 is empty and carries no logged negative (computed from "
+      "record/negatives.json, which logs negatives on ahns 8, 16, 23, 25, 47, 64, 254, 255). "
+      "An exact-terminal-branch mt "
       "match who has already paid for a full sequence is a live correspondent sitting on that line.",
       bears_on=["E0171", "E0172", "slot 511", "ahn 255"], severity="high")
 
@@ -838,8 +840,8 @@ def build():
          f"E0171/E0172 - at {mt_cm} cM, longest block 22, '3rd Cousin - 5th Cousin', testsTaken "
          f"includes 'mtFull Sequence'. Plus {facts['mt_H13_star']} rows under H13 generally.",
          "Empty slot 511 (the mother of Bathsheba Cartwright, ahn 255) - the end of the matriline, "
-         "which runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops there with no logged negative. "
-         "Priority line 5 ('the whole maternal side').",
+         "which runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops there. Logged negatives on slot "
+         f"511: {neg511 if neg511 else 'NONE'}. Priority line 5 ('the whole maternal side').",
          "Filter the dashboard by mtDNA haplogroup H13a1a1 (1 result) and ask for her direct "
          "maternal line: mother, grandmother, great-grandmother, with places. Compare against "
          "Bathsheba Cartwright and Matilda Cartwright. She has already paid for the mtFull Sequence, "
