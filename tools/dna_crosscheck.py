@@ -477,6 +477,34 @@ def verify_own_haplogroups():
     return out
 
 
+def x_path(by_ahn, generations=14):
+    """The ahnentafel slots Derek's single X chromosome can possibly have come from.
+
+    Derek is male, so his one X is his mother's entire contribution: it starts at ahn 3 and
+    nothing on ahn 2's side can ever be on it. From there the rule is sex-determined, and in
+    ahnentafel sex is free: every EVEN ahn is a man, every ODD ahn above 1 is a woman.
+      * a woman (odd ahn) passes an X recombined from BOTH her parents -> 2a and 2a+1;
+      * a man (even ahn) passes the single X he got from his MOTHER -> 2a+1 only.
+    This is arithmetic, not genealogy: it says which slots an X match COULD sit on, never which
+    one it does. It is worth computing because it is the only place in this whole crosscheck
+    where DNA excludes rather than suggests - and because the exclusion is surprising. Ahn 48
+    (Joseph Knott(s), the subject of C066/C067) is on the maternal side and is NOT on the X path,
+    so an X match cannot speak to those conflicts however maternal it looks."""
+    front, path = {3}, set()
+    for _ in range(generations):
+        nxt = set()
+        for a in front:
+            path.add(a)
+            nxt |= ({2 * a, 2 * a + 1} if a % 2 == 1 else {2 * a + 1})
+        front = nxt
+    on_chart = sorted(a for a in path if a in by_ahn)
+    empties = sorted(a for a in path if a not in by_ahn and (a // 2) in by_ahn)
+    return {"path_size": len(path), "on_chart": on_chart,
+            "on_chart_named": [(a, by_ahn[a]) for a in on_chart],
+            "empty_slots_on_path": empties,
+            "empty_slots_named": [(a, by_ahn[a // 2]) for a in empties]}
+
+
 def empty_slots(by_ahn):
     """Every parent slot beside a chart person that has nobody in it."""
     slots = {}
