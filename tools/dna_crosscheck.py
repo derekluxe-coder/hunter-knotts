@@ -728,13 +728,25 @@ def build():
       bears_on=["E0231", "the FTDNA Family Finder source in record/sources.json"], severity="critical")
 
     # ---------------------------------------------------------------- X-DNA-02
-    where_400 = []
+    # 17 Sep 2026: the surname in that note is a LIVING DNA match's, and it is
+    # no longer written into this tool. Hardcoding it made the source file
+    # itself a copy of the thing the report takes care to mask, and every
+    # artifact this tool has ever emitted inherited it. The note is located by
+    # SHAPE - "400 cM <token> match" - and the token never leaves memory: it is
+    # compared to the file's own top row so the claim below stays checked
+    # rather than assumed, and only the boolean is carried forward.
+    note_pat = re.compile(r"400\s*cM\s+([A-Za-z][A-Za-z'\-]+)\s+match")
+    where_400, note_names_top = [], False
+    top_keys = keys_of(top[0].get("lastName") or "")
     for fn in ("persons.json", "persons_joined.json", "prose.json"):
         p = os.path.join(REC, fn)
         if os.path.exists(p):
             with open(p, encoding="utf-8", errors="replace") as fh:
-                if "400 cM Barrett" in fh.read():
-                    where_400.append("record/" + fn)
+                m = note_pat.search(fh.read())
+            if m:
+                where_400.append("record/" + fn)
+                if top_keys & keys_of(m.group(1)):
+                    note_names_top = True
     C("X-DNA-02",
       "THE TOP-MATCH cM FIGURE ON ahn 11 IS NOT 400 cM. IT IS 424 cM.",
       "\"Corroborated by the 400 cM [surname] match math. Open: the Porter mystery.\" "
