@@ -183,12 +183,12 @@
  },
  "4": {
   "name": "the Lorenz household table p.118",
-  "frame": "scratch/matricula/03168_03_0019L.jpg",
+  "frame": "scratch/matricula/03168_03_0019.jpg",
   "region": [
-   107,
-   140,
-   1660,
-   2010
+   150,
+   130,
+   3230,
+   2000
   ],
   "scale": 2,
   "script": "an 18th-century German family-book household table in Kurrent",
@@ -234,17 +234,17 @@
   "controls_note": "14 Sep staging: +4 new-ink cards. Lorenz and Bäuslein CLEAN (the two names the Anna/Kunigunde question turns on); Margaretha CLEAN-with-flag (faint speck upper-left); Bränner CLEAN-with-flag (umlaut dots unclear in the crop - do NOT use it on a read whose question turns on the Bränner/Brunner spelling). Kath/Marg (220944_12/13) are pixel-identical abbreviations, voided. Other new VOIDs: Kanz/pastorium/obige/Rosina/Susanna/Arnold/Kappark/Barbara.",
   "feeds": "slots 332/333 (Jacob Brünner's parents); the Anna/Kunigunde question",
   "pad": 0,
-  "region_note": "17 Sep, RE-AIMED BEFORE ANY READER WAS SPENT. The old region [300,300,2400,2000] ran to x2700 on a frame 1772 px wide - 928 px past the right edge - for the same reason as step 3 (full-frame coordinates on a half-page crop). New band x107-1767, y140-2150 (native 1660x2010, 3320x4020 at scale 2) verified by render and by eye (scratch/_reaim/step4_check.png): page number 118, the full two-row column header, and all three household blocks with their Eltern lines, the Copulation date column, and the Hausmutter column.",
-  "residual_note": "TRUNCATION THAT IS NOT THE BAND'S FAULT, stated so no one re-aims it again: the HALF-PAGE CROP ITSELF cuts the table's right-hand 'Alter' sub-columns at the frame edge (x1772). The band already reaches that edge, so those digits cannot be recovered by re-aiming - only by re-fetching the full two-page frame. Question 1 asks for 'every date beside' the head, and part of that column is simply not on this file. Readers must be allowed to report it as cut off rather than invent it."
+  "region_note": "17 Sep, SECOND PASS after adversarial review. The first pass re-aimed this step onto the HALF-PAGE crop 03168_03_0019L and told the next session the table's right-hand columns were unrecoverable. That was WRONG: the full two-page frame 03168_03_0019.jpg (3545x2962 = 1772 + 1773) was already on disk at identical resolution, and the half-page cut at x1772 was severing the whole 'Verhaeltnisse der Kinder' block - the children's given names with birth dates, the Tod column, and their own Copulation 'wann? / mit wem?' columns - which is precisely what slots 332/333 and the Anna/Kunigunde question turn on. Now aimed at the FULL SPREAD: x150-3380, y130-2130, verified by render and by eye (scratch/_reaim/step4_full_seam.png shows what the old crop removed). Supersedes the earlier [107,140,1660,2010] on the L half, which itself superseded [300,300,2400,2000] (a full-frame region pointed at a half-page crop, overrunning the right edge by 928px).",
+  "residual_note": "WITHDRAWN AND CORRECTED: the previous residual_note said the right-hand Alter sub-columns 'cannot be recovered by re-aiming - only by re-fetching the full two-page frame'. Nothing needed re-fetching; the full frame was already present and is now the step's frame. No known truncation remains. SIZE CAUTION, flagged rather than silently decided: the band is 3230x2000 native, so at scale 2 it renders 6460x4000, and NEXT_SESSION section 2 warns the CLI reader downsizes large crops. This step is a natural candidate for TWO asks - the left page (householder, wife, their Eltern) and the right page (the children's block) - rather than one very wide crop. That is a redesign of the step's questions, so it is named here for a session that owns the step, not changed in passing."
  },
  "5": {
   "name": "the Heinlein/Heinisch surname cells",
   "frame": "scratch/calibration/03161_03_0018.jpg",
   "region": [
-   1500,
-   800,
-   1400,
-   1900
+   1530,
+   360,
+   1420,
+   2180
   ],
   "scale": 3,
   "script": "an 18th-century German surname index in Kurrent",
@@ -286,6 +286,8 @@
    }
   ],
   "feeds": "the Heinlein question (Heinisch coexistence)",
-  "frame_note": "17 Sep: repointed from scratch/matricula/03161_03_0018.jpg, which does not exist on disk, to scratch/calibration/03161_03_0018.jpg (3096x2748), which does. The region [1500,800,1400,1900] was NOT changed: it fits this file (x1500-2900 of 3096, y800-2700 of 2748), verified by size check. The two extra_frames (03168_01_0013 at 3362x2717 and 03168_01_0017 at 3433x2717) were checked in the same pass and their regions fit; they are present in both scratch/matricula/ and scratch/calibration/ and were left alone."
+  "frame_note": "17 Sep: repointed from scratch/matricula/03161_03_0018.jpg, which does not exist on disk, to scratch/calibration/03161_03_0018.jpg (3096x2748), which does. The region [1500,800,1400,1900] was NOT changed: it fits this file (x1500-2900 of 3096, y800-2700 of 2748), verified by size check. The two extra_frames (03168_01_0013 at 3362x2717 and 03168_01_0017 at 3433x2717) were checked in the same pass and their regions fit; they are present in both scratch/matricula/ and scratch/calibration/ and were left alone. SECOND PASS 17 Sep: the repoint itself stands (the old matricula path does not exist; this file does), but the region it inherited did not, and has been re-aimed - see region_note.",
+  "pad": 0,
+  "region_note": "17 Sep, SECOND PASS after adversarial review. The first pass repointed the frame (the old path did not exist) and checked ONLY that the inherited region [1500, 800, 1400, 1900] fitted inside the new file. THAT IS A CHECK THAT CANNOT FAIL ON AIM, and the aim was wrong: on the real image the band started ~440px below the register's column-header row, so a reader asked for 'every trailing number' in a cell would have had NO header binding the Zeit (Tag/Monat/Jahr) columns to the Folio column; the first data rows of the H block were outside the band; the right edge split the table's double border rule; and the bottom ~80px lay in the black scan surround, off the page entirely. Re-aimed to x1530-2950, y360-2540 and VERIFIED BY RENDER AND BY EYE (scratch/_reaim/step5_check.png): the full header row (Familien-Namen | Tauf-Namen | Zeit [Tag Monat Jahr] | Folio | Bemerkungen) and every data row of the right-hand page, whole, with both column rules inside and no scan surround."
  }
 }
