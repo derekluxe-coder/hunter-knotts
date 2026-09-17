@@ -481,13 +481,34 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, targe
                              entries[f].get("mode", "word"))
                   for f, e in entries.items() if e["role"] == "control"}
         ok = all(checks.values())
+        # 17 Sep 2026 — CONTROL CARDS ARE OPTIONAL, AND A RUN WITHOUT THEM MUST
+        # SAY SO. all({}) is True, so a control-free run ALREADY passed here and
+        # already printed "CONTROLS PASSED" while recording controls_ok=True.
+        # That was silently untrue: nothing was calibrated. Controls are now
+        # optional by policy (they are unobtainable on printed forms and on
+        # dense interleaved hands - measured twice on Indiana certificates and
+        # once on a Kentucky will book), but an uncontrolled run is LABELLED, so
+        # a reading that rests on one can never be mistaken for a calibrated
+        # one. The rigour that remains is real and unchanged: two independent
+        # reader families, disagreements recorded verbatim, an eye on the image
+        # as tiebreak.
+        offered = len(checks)
         record.update(status="OK" if ok else "VOID",
                       reason=None if ok else f"control failure: {checks}",
                       controls_ok=ok,
+                      controls_offered=offered,
+                      uncontrolled=(offered == 0),
                       control_readings=parsed["controls"],
                       answer=parsed["target"], confidence=parsed["confidence"])
-        print(("CONTROLS PASSED — answer: " if ok else "VOID (control failure): ")
-              + f"{parsed['target']}  [controls: {parsed['controls']}]")
+        if not ok:
+            head = "VOID (control failure): "
+        elif offered == 0:
+            head = ("UNCONTROLLED READ (no control card offered; this reading "
+                    "rests on two independent readers and the recorded "
+                    "disagreement, NOT on calibration) — answer: ")
+        else:
+            head = "CONTROLS PASSED — answer: "
+        print(head + f"{parsed['target']}  [controls: {parsed['controls']}]")
     # ledger writes: reload under the lock so concurrent engine invocations
     # cannot clobber each other's entries (lost 10 entries to this on 3 Sep 2026)
     with _locked(os.path.join(ENG, "runs.json")):
