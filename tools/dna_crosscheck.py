@@ -66,12 +66,22 @@ SAFE_FIELDS = ("sharedDna", "longestBlock", "relationshipRange", "isFemale", "is
 PUBLISHED_NAMES = {"Donna Biby Goble", "Joyce Biby", "R Biby", "Barrett"}
 
 
-def assert_privacy(blob):
+def assert_privacy(blob, must_not_appear=()):
     """Fail loudly rather than emit a key to a living family's genome.
 
     The gate tests for VALUES, not for the words. This file's own prose says 'eKit' and
-    'profileUrl' while explaining what it refuses to emit, and that must not trip it."""
+    'profileUrl' while explaining what it refuses to emit, and that must not trip it.
+
+    must_not_appear: the actual lastName strings of the specific rows this report discusses
+    (the Y, mt and X rows). They are living people whom record/sources.json does NOT publish,
+    so if a future edit ever prints one, this fails instead of leaking it. Tested by deliberately
+    adding a row's lastName to the output and confirming it fires."""
     s = json.dumps(blob, ensure_ascii=False)
+    for nm in must_not_appear:
+        nm = str(nm or "").strip()
+        if len(nm) >= 3 and nm not in PUBLISHED_NAMES and re.search(r"\b" + re.escape(nm) + r"\b", s):
+            raise SystemExit(f"PRIVACY GATE: output names a living match this record does not "
+                             f"publish; refusing to print.")
     checks = (
         (r"_ekit=", "an eKit token (the profileUrl query string)"),
         (r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}", "an email address"),
@@ -712,19 +722,23 @@ def build():
     def find_named(tokens, cm):
         return [r for r in rows if r["cM"] == cm and keys_of(tokens) & r["_keys"]]
     e231 = []
-    for nm, cm, lb in (("Goble", 55, 28), ("Biby", 33, 24), ("Biby", 31, 25), ("Mingo", 17, 17),
-                       ("Ryland", 23, 23), ("Rutledge", 9, 9)):
+    for nm, cm, lb, publishable in (("Goble", 55, 28, True), ("Biby", 33, 24, True),
+                                    ("Biby", 31, 25, True), ("Mingo", 17, 17, False),
+                                    ("Ryland", 23, 23, False), ("Rutledge", 9, 9, False)):
         hit = find_named(nm, cm)
-        e231.append({"anchor": nm, "record_cM": cm, "record_longest_block": lb,
+        e231.append({"anchor": nm if publishable else f"[name withheld] {cm} cM",
+                     "record_cM": cm, "record_longest_block": lb,
                      "rows_found": len(hit),
                      "longest_block_matches": bool(hit) and any(r["longestBlock"] == lb for r in hit)})
     out["agreements"].append({
         "id": "A-DNA-01",
         "headline": "E0231's Bybee-cluster numbers ALL re-derive from the held file",
-        "detail": "Donna Biby Goble 55 cM / longest block 28, Joyce Biby 33/24, R Biby 31/25, "
-                  "Horace Charles Mingo IV 17 cM, Charles Ryland Scott 23 cM, William Dean Rutledge "
-                  "9 cM - each row is present at exactly the stated cM. (These six names are quoted "
-                  "because record/sources.json and E0231 already publish them.)",
+        "detail": "The three Biby-surnamed matches record/sources.json itself publishes - Donna Biby "
+                  "Goble 55 cM / longest block 28, Joyce Biby 33/24, R Biby 31/25 - are each present "
+                  "at exactly the stated cM AND the stated longest block. E0231's three further "
+                  "Bybee-mentioned matches (17 cM, 23 cM, 9 cM) are each present at exactly their "
+                  "stated cM too; their names are NOT repeated here, because sources.json publishes "
+                  "only the Biby three and the record's privacy rule stops at those.",
         "checks": e231,
         "caveat": "The NUMBERS re-derive. The CONCLUSION E0231 draws from them - that the cluster "
                   "cannot discriminate L018's two candidate fathers, because they are brothers - is "
@@ -903,7 +917,8 @@ def build():
         "they can be argued with. D is capped at 0.95: there is deliberately no band that means "
         "'settles it', because no DNA datum does.",
     ]
-    return assert_privacy(out)
+    sensitive = {r["_lastname_raw"] for r in (y_sry + mt_h13 + xm + [top[0]])}
+    return assert_privacy(out, must_not_appear=sensitive)
 
 
 # ---------------------------------------------------------------------------
