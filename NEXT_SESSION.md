@@ -2005,6 +2005,47 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
         search tool instead. Recorded, not patched: the guard erring toward
         denial is the correct direction.
 
+    (10) *** THE LIVE SITES ARE STALE, THE DEPLOY GATE BLOCKS THE FIX, AND THE
+        OBVIOUS WAY TO UNBLOCK IT WOULD UNDO TODAY'S PRIVACY WORK. DEREK'S
+        CALL. *** Three facts, each measured:
+        (a) Image 382 is NOT on the live site: both
+            dmhtree.netlify.app/media/382_...jpg and /mediacat/382_t.jpg return
+            HTTP 404. sources.json has carried that document since last night,
+            so the live record currently cites an image the public cannot see -
+            exactly the failure class publish.py was built to prevent. publish
+            still reports "no broken image references" because it checks the
+            DEPLOY TREES, not the live pages; the trees are correct and the
+            sites are simply behind.
+        (b) publish.py --deploy ABORTED on its own cleanliness gate: "150
+            uncommitted INPUT change(s)". The deploy PAYLOAD is fully committed
+            - the count comes from the gate's pathspec
+            `git status --porcelain -- record deploy tools "*.py"`, and a git
+            pathspec of `*.py` matches RECURSIVELY, so all 146 untracked
+            scratch and out_tmp python files count as "root scripts". That is
+            almost certainly broader than intended; the comment above it says
+            the target is "record data, tools, scripts".
+        (c) THE TRAP: the natural fix is to commit the untracked scratch so the
+            tree is clean. DO NOT. A scan of every untracked path found the
+            living match's surname in ~30 of them - the whole
+            scratch/_c20_skeptic/hist/*.py set (old copies of dna_crosscheck.py
+            that still carry the hardcoded string), scratch/_sk_c17/*,
+            scratch/_refute_xdna02/*, and the review agents' out_tmp copies of
+            record/persons.json. Committing them would write that surname into
+            permanent git history, which is the exact opposite of what 22.23(7)
+            was asked to achieve, and unlike a working-tree file it could not
+            simply be deleted afterwards.
+        NOT OVERRIDDEN, deliberately. `--i-know-the-tree-is-dirty` exists and
+        the payload is committed, so it would probably be materially safe - but
+        never-list #3 says never deploy from an uncommitted tree, the flag's own
+        text reserves the choice to a human ("override consciously"), and a
+        deploy is irreversible and outward-facing, which is exactly the
+        condition 22.21(5) says to put to Derek. THE THREE OPTIONS: narrow the
+        gate's pathspec to root-level scripts only (`:(glob)*.py`) and deploy
+        clean; or add scratch/ and out_tmp/ to .gitignore, which fixes this
+        class permanently AND keeps the surname out of history; or run the
+        deploy once with the override. The middle one looks best and is one
+        line.
+
     STILL OWED, in the order that will move the chart fastest: (a) THE AMERICAN
     QUEUE, now that FamilySearch is open — standing dig slot 128 first;
     (b) step 1's DISAGREE needs a re-ask framed by a session that has NOT seen
