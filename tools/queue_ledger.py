@@ -68,14 +68,39 @@ def seed():
 
 def _id_exists(kind, ident):
     name = {"event": "events.json", "negative": "negatives.json",
-            "identity": "identities.json"}[kind]
+            "identity": "identities.json",
+            "conclusion": "conclusions.json"}[kind]
     try:
         data = json.loads((REC / name).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return False, f"record/{name} unreadable"
     key = {"event": "event_id", "negative": "negative_id",
-           "identity": "identity_id"}[kind]
-    return any(str(x.get(key, "")) == ident for x in data), None
+           "identity": "identity_id",
+           "conclusion": "conclusion_id"}[kind]
+    row = next((x for x in data if str(x.get(key, "")) == ident), None)
+    if row is None:
+        return False, None
+    # 17 Sep 2026: a GRADED CONCLUSION is the fourth way to close a slot, and
+    # existing is not enough for it - it must still be WELL-FORMED at the
+    # moment of closing (>= 2 registered documents, an alternative excluded
+    # with a reason, a substantive argument, a falsifier). tools/conclude.py
+    # owns that definition; the ledger refuses to close on a malformed one so a
+    # conclusion cannot be weakened after the slot has shut.
+    if kind == "conclusion":
+        if row.get("withdrawn"):
+            return False, f"{ident} has been withdrawn"
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import conclude
+            known = {x.get("image") for x in json.loads(
+                (REC / "sources.json").read_text(encoding="utf-8"))
+                if isinstance(x, dict)}
+            problems = conclude.validate_one(row, known)
+            if problems:
+                return False, problems[0]
+        except Exception as e:  # never let a helper import block a real close
+            return False, f"{ident} could not be validated ({e})"
+    return True, None
 
 
 def _chain_next(prev: str, movement: dict) -> str:
@@ -109,9 +134,12 @@ def close(action, slot, via, session=None, since=None):
         kind = "negative"
     elif via.startswith("ID"):
         kind = "identity"
+    elif via.startswith("GC") and via[2:].isdigit():
+        kind = "conclusion"
     else:
-        print(f"REFUSED: --via must be an event id (E....), negative id (N...) "
-              f"or identity id (ID...) — got {via!r}"); return 2
+        print(f"REFUSED: --via must be an event id (E....), negative id (N...), "
+              f"identity id (ID...) or graded-conclusion id (GC...) — "
+              f"got {via!r}"); return 2
     ok, err = _id_exists(kind, via)
     if not ok:
         why = err or f"{via} does not exist in the record"
@@ -122,7 +150,8 @@ def close(action, slot, via, session=None, since=None):
         # been touched THIS session (mtime after the baseline). An id minted
         # days ago cannot close tonight's slot without new work.
         name = {"event": "events.json", "negative": "negatives.json",
-                "identity": "identities.json"}[kind]
+                "identity": "identities.json",
+                "conclusion": "conclusions.json"}[kind]
         try:
             mtime = (REC / name).stat().st_mtime
         except OSError:
@@ -132,7 +161,8 @@ def close(action, slot, via, session=None, since=None):
                   f"unchanged since before the baseline). Close a slot with "
                   f"work THIS session produced, not an old id."); return 2
     if action == "close":
-        action_word = "CLOSED" if kind == "negative" else "FILLED"
+        action_word = {"negative": "CLOSED", "conclusion": "CONCLUDED"}.get(
+            kind, "FILLED")
     else:
         action_word = "BLOCKED"
     movement = {"slot": slot, "action": action_word, "via": via, "kind": kind,
