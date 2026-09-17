@@ -131,6 +131,8 @@ def human_messages(path):
                     continue
                 if any(m in text for m in NOISE_MARKERS):
                     continue  # harness noise, not Derek
+                if not is_corrective(text):
+                    continue  # a question/ack/authorisation is not a catch
                 count += 1
                 ts = d.get("timestamp")
                 if ts:
