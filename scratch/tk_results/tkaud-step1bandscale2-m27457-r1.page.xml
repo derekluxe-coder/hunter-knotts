@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=PyLaia@TranskribusPlatform:version=2.51.0:model_id=27457:lm=none:date=17_09_2026_09:10</Creator>
+        <Created>2026-09-17T09:09:24.932+02:00</Created>
+        <LastChange>2026-09-17T09:10:34.936+02:00</LastChange>
+        <TranskribusMetadata docId="18928139" pageId="127570556" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=OTRJKBONLYZFTXCDLGMMLEPP" imageId="108786557"/>
+    </Metadata>
+    <Page imageFilename="step1_band_scale2.jpg" imageWidth="1960" imageHeight="490">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="312,122 312,274 450,274 450,122"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="307,247 323,238 350,244 407,214 436,236 448,235 450,153 422,160 382,186 365,179 343,192 331,182 308,184"/>
+                <Baseline points="312,224 339,224 367,224 394,222 422,222 450,222"/>
+                <TextEquiv>
+                    <Unicode>i</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="498,188 498,342 598,342 598,188"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="492,315 506,317 513,310 525,316 531,311 549,311 571,294 597,298 599,237 585,237 576,229 572,233 560,231 551,239 542,233 531,236 512,252 500,241 494,242"/>
+                <Baseline points="498,292 523,290 548,288 573,288 598,288"/>
+                <TextEquiv>
+                    <Unicode>son</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_3">
+            <Coords points="628,184 628,334 716,334 716,184"/>
+            <TextLine id="tr_3_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="623,300 646,307 675,287 688,286 704,299 714,300 714,226 702,232 681,217 673,224 651,222 623,235"/>
+                <Baseline points="628,284 657,284 686,284 716,284"/>
+                <TextEquiv>
+                    <Unicode></Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_4">
+            <Coords points="758,172 758,330 842,330 842,172"/>
+            <TextLine id="tr_4_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="752,299 766,298 779,290 791,296 817,279 840,277 845,219 836,216 832,220 823,219 812,213 791,225 786,219 776,220 759,212"/>
+                <Baseline points="758,280 786,278 814,276 842,272"/>
+                <TextEquiv>
+                    <Unicode>zu</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_5">
+            <Coords points="862,160 862,322 954,322 954,160"/>
+            <TextLine id="tr_5_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="857,274 881,273 895,264 900,270 911,271 934,268 940,263 944,269 952,269 958,221 935,226 930,223 907,235 902,232 891,241 874,233 868,238 862,235"/>
+                <Baseline points="862,272 892,266 923,264 954,260"/>
+                <TextEquiv>
+                    <Unicode>n</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_6">
+            <Coords points="1366,204 1366,362 1496,362 1496,204"/>
+            <TextLine id="tr_6_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="1359,340 1374,343 1425,309 1449,326 1464,327 1482,313 1493,319 1499,229 1468,235 1450,246 1443,242 1432,252 1426,246 1414,251 1393,244 1364,263"/>
+                <Baseline points="1366,312 1392,311 1418,309 1444,307 1470,306 1496,304"/>
+                <TextEquiv>
+                    <Unicode>a a</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
+</PcGts>

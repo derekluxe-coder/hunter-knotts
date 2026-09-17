@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=PyLaia@TranskribusPlatform:version=2.51.0:model_id=27457:lm=none:date=17_09_2026_09:10</Creator>
+        <Created>2026-09-17T09:08:59.730+02:00</Created>
+        <LastChange>2026-09-17T09:10:01.920+02:00</LastChange>
+        <TranskribusMetadata docId="18928357" pageId="127570801" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=XFFUNFLDNWHUGSGEHIJAFVHM" imageId="108786632"/>
+    </Metadata>
+    <Page imageFilename="ctrl_20260913_220944_01.jpg" imageWidth="594" imageHeight="612">
+        <TextRegion id="tr_1">
+            <Coords points="302,304 330,304 330,365 302,365"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="297,359 304,359 309,356 312,359 314,357 321,364 328,363 328,346 317,345 312,340 309,341 304,336 302,338 297,338"/>
+                <Baseline points="302,355 316,354 330,355"/>
+                <TextEquiv>
+                    <Unicode></Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
+</PcGts>
