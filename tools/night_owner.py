@@ -81,8 +81,25 @@ def main():
     # Two CLI-native signals close that hole: uncommitted record/ changes, and
     # a fresh mtime on any record/ DATA file (derived ledgers excluded — any
     # lane regenerates those).
+    # 17 Sep 2026: the publish/build OUTPUTS are now excluded too, which 22.20(1)
+    # asked for and which this session needed twice in one night. publish.py
+    # regenerates every one of these on EVERY run in EVERY lane, so a fresh
+    # mtime on them says nothing whatever about another session editing record
+    # DATA -- it only says somebody ran the pipeline, which is the thing every
+    # session is told to do. Left unexcluded, any session that publishes marks
+    # ITSELF ACTIVE for the next 45 minutes and then cannot make its own next
+    # record write; that is a false positive that has now cost three sessions.
+    # NOTHING THAT CARRIES A CLAIM IS EXCLUDED: persons, events, sources,
+    # conflicts, identities, readings, negatives, reviews, policy, veins,
+    # priorities and routes_log.jsonl all stay watched, so a second session
+    # editing the record still trips this check immediately. routes_log.jsonl in
+    # particular is deliberately NOT excluded -- a fresh route IS another
+    # session working, and it correctly caught this one.
     DERIVED = {"verification_ledger.json", "work_ledger.json",
-               "queue_ledger.json", ".last_scorecard.json", ".tool_hashes.json"}
+               "queue_ledger.json", ".last_scorecard.json", ".tool_hashes.json",
+               # publish.py / build.py regenerated artifacts:
+               "completion.json", "deploy_manifest.json", "persons_joined.json",
+               "idmap.json", "VALIDATION.txt", "hunter-knotts.ged"}
     rec = os.path.join(ROOT, "record")
     newest = None
     dirty = []
