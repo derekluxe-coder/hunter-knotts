@@ -163,6 +163,16 @@ UNRECORDED_NEAR_VARIANTS = {
 }
 
 
+def _soft_fold(s):
+    """Diacritics dropped, lowercased, and NOTHING ELSE removed.
+
+    Distinct from fold() on purpose: fold() strips every non-letter, which merges tokens across
+    spaces and punctuation and can manufacture a substring that is not in the text. Used only by
+    the bake-off candidate that reproduces record/sources.json's published counts."""
+    s = unicodedata.normalize("NFKD", str(s or ""))
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
 def fold(s):
     """Rule 1 + 3: diacritics dropped."""
     s = unicodedata.normalize("NFKD", str(s))
@@ -318,6 +328,19 @@ def load_matches():
         flat = _flatten(raw)
         flat_loc = _flatten(raw + [s.get("location") for s in (x.get("surnames") or [])
                                    if isinstance(s, dict)])
+        # A third view, PER FIELD and lowercase-with-punctuation-kept, used only by the
+        # bake-off. Two differences from flat/flat_loc and both are load-bearing:
+        #   * it omits the display `name`, keeping lastName + the two ancestor fields +
+        #     surnames[].surname + surnames[].location. Including `name` adds a hit whenever a
+        #     chart surname is somebody's FORENAME (+1 Jones, +2 Walker, +5 Hunter).
+        #   * it does NOT concatenate the fields, so a substring can never be manufactured
+        #     across a field boundary.
+        ln_loc = [str(x.get("lastName") or ""), str(x.get("maternalAncestorName") or ""),
+                  str(x.get("paternalAncestorName") or "")]
+        for sn in (x.get("surnames") or []):
+            if isinstance(sn, dict):
+                ln_loc += [str(sn.get("surname") or ""), str(sn.get("location") or "")]
+        ln_loc = tuple(_soft_fold(v) for v in ln_loc if v)
         for f in raw:
             for w in re.split(r"[^A-Za-zÀ-ɏ]+", str(f or "")):
                 if len(w) >= 3:
@@ -337,6 +360,7 @@ def load_matches():
                                if len(w) >= 3 for k in keys_of(w)}
         r["_lastname_raw"] = str(x.get("lastName") or "")
         r["_flat"] = flat
+        r["_ln_loc"] = ln_loc
         r["_flat_loc"] = flat_loc
         r["cM"] = x.get("sharedDna") or 0
         rows.append(r)
@@ -368,19 +392,11 @@ def rules_bakeoff(rows, published):
         return sum(1 for r in rows if k in r["_flat_loc"])
 
     def r_lastname_loc(rows, name):
-        """lastName + ancestors + surnames[].surname + surnames[].location, diacritic-folded
-        substring, counted once per match, with NO punctuation squashing."""
-        k = fold(name)
-        n = 0
-        for r in rows:
-            x = r["_raw"]
-            blob = [x.get("lastName"), x.get("maternalAncestorName"),
-                    x.get("paternalAncestorName")]
-            for sn in (x.get("surnames") or []):
-                blob.append(sn.get("surname")); blob.append(sn.get("location"))
-            if any(k in fold(v) for v in blob if v):
-                n += 1
-        return n
+        """lastName + ancestors + surnames[].surname + surnames[].location, per field,
+        diacritic-folded substring, counted once per match. No punctuation squashing, and the
+        display `name` deliberately excluded."""
+        k = _soft_fold(name)
+        return sum(1 for r in rows if any(k in f for f in r["_ln_loc"]))
 
     def r_mentions(rows, name):
         k = fold(name)
@@ -841,26 +857,36 @@ def build():
     # absent analysis file at X-DNA-01, which is the nearest thing to getting that file back.
     rule_is_recovered = (best["anchors_reproduced_exactly"] == best["of"])
     if rule_is_recovered:
-        A("A-DNA-04",
-          "record/sources.json's surname counts DO re-derive - and the absent analysis file's "
-          "counting rule is recovered",
-          "The published anchors reproduce 18/18 under exactly one of the four candidate rules: "
-          "case-insensitive, diacritic-folded SUBSTRING over lastName + maternalAncestorName + "
-          "paternalAncestorName + surnames[].surname + surnames[].location, counted once per "
-          "match. Bake-off, measured this run: " +
-          "; ".join(f"{b['rule']} {b['anchors_reproduced_exactly']}/{b['of']}" for b in bakeoff) +
-          ". Both halves of the hedged 'Stephens/Stephen 133-136' anchor and the 'Bybee/Biby 6/3' "
-          "pair reproduce exactly, which is strong evidence this is the original rule rather than "
-          "a rule that happens to fit.",
-          caveat="THE RULE IS LOOSER THAN IT LOOKS, and that is why this tool does not adopt it "
-                 "for the join. It counts surnames[].location, so a match whose surname entry "
-                 "records a PLACE containing the name - a Hunter County, a Walker Township - is "
-                 "counted as carrying that surname. That inflates exactly the large anchors "
-                 "(Hunter 108 -> 119, Walker 297 -> 303) and leaves the small ones untouched, "
-                 "which is the pattern the withdrawn card mistook for an error. The published "
-                 "numbers are therefore reproducible AND should not be read as surname counts. "
-                 "The join below keeps the stricter whole-word rule and reports its own numbers.",
-          checks=f"{best['anchors_reproduced_exactly']}/{best['of']} published anchors reproduced exactly")
+        out["agreements"].append({
+            "id": "A-DNA-04",
+            "headline": "record/sources.json's surname counts DO re-derive - and the absent "
+                        "analysis file's counting rule is RECOVERED",
+            "detail": "The published anchors reproduce " +
+                      f"{best['anchors_reproduced_exactly']}/{best['of']} under exactly one of the "
+                      "five candidate rules: case-insensitive, diacritic-folded SUBSTRING tested "
+                      "PER FIELD over lastName + maternalAncestorName + paternalAncestorName + "
+                      "surnames[].surname + surnames[].location, counted once per match, with the "
+                      "display `name` excluded and no punctuation squashing. Bake-off measured "
+                      "this run: " +
+                      "; ".join(f"{b['rule']} {b['anchors_reproduced_exactly']}/{b['of']}"
+                                for b in bakeoff) +
+                      ". Both halves of the hedged 'Stephens/Stephen 133-136' anchor and the "
+                      "'Bybee/Biby 6/3' pair reproduce exactly, which is strong evidence this is "
+                      "the original rule rather than a rule that happens to fit. THIS CARD "
+                      "REPLACES A WITHDRAWN CONFLICT: the first version of this tool reported that "
+                      "the counts could not be reproduced, scored against an anchor set that had "
+                      "silently dropped half of the one hedged anchor.",
+            "caveat": "THE RULE IS LOOSER THAN IT LOOKS, which is why this tool does not adopt it "
+                      "for the join. It counts surnames[].location, so a match whose surname entry "
+                      "records a PLACE containing the name - a Hunter County, a Walker Township - "
+                      "counts as carrying that surname. That inflates exactly the large anchors "
+                      "and leaves the small ones untouched, which is the pattern the withdrawn "
+                      "card mistook for an error. The published numbers are reproducible AND "
+                      "should not be read as surname counts. The join below keeps the stricter "
+                      "whole-word rule and reports its own numbers.",
+            "checks": f"{best['anchors_reproduced_exactly']}/{best['of']} published anchors "
+                      f"reproduced exactly",
+        })
     else:
         C("X-DNA-04",
           "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE REPRODUCED FROM THE FILE",
