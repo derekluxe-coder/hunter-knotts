@@ -8,12 +8,12 @@
   "reason": "These files are written after the manifest is built, so a manifest can never record their final hash. Excluded by construction, not overlooked."
  },
  "database.html": {
-  "bytes": 673648,
-  "sha256": "01bf9114a1676e5c83dd28c24e6bbd8b78a33eb23a9be775aad1caed2c9ffee2"
+  "bytes": 678676,
+  "sha256": "74d98d25ebc7b8c7cd8e93ab03a3974402047d4da3bc48c68ed685e3cec608c6"
  },
  "index.html": {
-  "bytes": 1208158,
-  "sha256": "d0753030e31ebb6afa3ae22ad6ced147d84885c945f2d1a471cf4c76a5918a85"
+  "bytes": 1208900,
+  "sha256": "ba8c331f139dfca2b8ba52e4bc5330c5c60c2e3343a74e195592eded5307b628"
  },
  "media/009_Thomas_Reynolds_Catherine_Willis_Marriage_Bond.jpeg": {
   "bytes": 611790,
@@ -1039,6 +1039,10 @@
   "bytes": 4498070,
   "sha256": "78955d9a2fd42c7dccee994e35dfd498d7553ce73f6fe1fd77113d9b7134015e"
  },
+ "media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg": {
+  "bytes": 1236494,
+  "sha256": "aa0fec08e566efbb2fcca42dce23a3035a65700cf214fcc0899cf949524cc033"
+ },
  "mediacat/009_t.jpg": {
   "bytes": 21328,
   "sha256": "02be018fe101d749768106b26f306cc9cdbb8161defb01463272bec3cb27bae0"
@@ -1899,6 +1903,10 @@
   "bytes": 42096,
   "sha256": "ab31c898a3cb3ccdb9a3738700d68048fa0b1701eeee5cb09ef82c1dc67cedf3"
  },
+ "mediacat/384_t.jpg": {
+  "bytes": 54704,
+  "sha256": "f21ac07bc1371d28266c96fbe2f8b030d1228db928c8a7dff0a6f41a91941d0b"
+ },
  "record/.tool_hashes.json": {
   "bytes": 1882,
   "sha256": "dad1c377b68954d789b9d00befe2a95340134c07f50396a56e111b3ad6d439b4"
@@ -1909,7 +1917,7 @@
  },
  "record/RESUME.md": {
   "bytes": 36557,
-  "sha256": "47a8716b2f3545f2bfca4ce4a38f6f05e2bc32bae090d6db932b07733c1a6c20"
+  "sha256": "193f9d508c4796bf2c78988b644aa089521fd2a15125ac87953ddd325f944d12"
  },
  "record/__pycache__/audit.cpython-310.pyc": {
   "bytes": 8883,
@@ -2024,8 +2032,8 @@
   "sha256": "c0c339f78078fc2d21a15fe11a3abee938a06996f60e03f92e7f0b9bbad37447"
  },
  "record/hunter-knotts.ged": {
-  "bytes": 105458,
-  "sha256": "e65f0c0b35d95f2e139d12d9d47c5752e0debd0c97414968fb6a4c991b1637da"
+  "bytes": 105769,
+  "sha256": "c4834a48a23111b96880423aa3f81698b20f3f7cdecc3bd6253eb631fe059465"
  },
  "record/identities.json": {
   "bytes": 31673,
@@ -2100,16 +2108,16 @@
   "sha256": "f6e99260b00e258c577a2ca0f2481aa8a0d5b264d8428c3df61f2fc05d10b7e3"
  },
  "record/routes_log.jsonl": {
-  "bytes": 37266,
-  "sha256": "0879ea30818c66e1f7c692b5971227877dd46011b6f764372e0bc24f34b65391"
+  "bytes": 39314,
+  "sha256": "38a8af240923b13498e11371eab8b0a1da5d332c4863cce9178fb754b8505b5c"
  },
  "record/rules.json": {
   "bytes": 78958,
   "sha256": "82f09a4fee3d80b8a5efe2d3448064b60d5004a54d3366eb1c48e71dacdd9625"
  },
  "record/sources.json": {
-  "bytes": 534497,
-  "sha256": "00e6b81f51ca14ecf77b7a8c00521f00b5c3acb82d12d8aed6952cee58a34661"
+  "bytes": 541112,
+  "sha256": "71fb5ba22aedf6499e90565f215e2433407437a2f657f1da876b8d23b3e07827"
  },
  "record/veins.json": {
   "bytes": 462,
