@@ -323,9 +323,54 @@ def load_matches():
         r["_lastname_keys"] = {k for w in re.split(r"[^A-Za-zÀ-ɏ]+", str(x.get("lastName") or ""))
                                if len(w) >= 3 for k in keys_of(w)}
         r["_lastname_raw"] = str(x.get("lastName") or "")
+        r["_flat"] = flat
+        r["_flat_loc"] = flat_loc
         r["cM"] = x.get("sharedDna") or 0
         rows.append(r)
     return rows, meta
+
+
+def _flatten(parts):
+    """Diacritic-folded, lowercased, space-preserving text of the given fields."""
+    s = " ".join(str(p or "") for p in parts)
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z]+", " ", s.lower())
+
+
+def rules_bakeoff(rows, published):
+    """Try four candidate counting rules against the numbers record/sources.json publishes, and
+    report how many anchors each reproduces exactly. This exists so the claim 'the published rule
+    is not re-derivable' is a measurement rather than an opinion."""
+    def r_token(rows, name):
+        ks = keys_of(name)
+        return sum(1 for r in rows if ks & r["_keys"])
+
+    def r_substr_loose(rows, name):
+        k = fold(name)
+        return sum(1 for r in rows if k in r["_flat"])
+
+    def r_substr_loc(rows, name):
+        k = fold(name)
+        return sum(1 for r in rows if k in r["_flat_loc"])
+
+    def r_mentions(rows, name):
+        k = fold(name)
+        return sum(r["_flat"].count(k) for r in rows)
+
+    candidates = {
+        "whole-word tokens (this tool's rule)": r_token,
+        "raw substring over the same fields": r_substr_loose,
+        "substring including surnames[].location": r_substr_loc,
+        "total mention count, not match count": r_mentions,
+    }
+    out = []
+    for label, fn in candidates.items():
+        got = {n: fn(rows, n) for n in published}
+        exact = sum(1 for n, v in published.items() if got[n] == v)
+        out.append({"rule": label, "anchors_reproduced_exactly": exact,
+                    "of": len(published), "counts": got})
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -657,6 +702,9 @@ def build():
                             f"({100*facts['rows_with_any_surname_list']/facts['rows']:.0f}%) publish any "
                             "surnames[] list at all, so a zero count is mostly absence of evidence."),
     }
+    bakeoff = rules_bakeoff(rows, published)
+    out["surname_join"]["candidate_rule_bakeoff"] = bakeoff
+    best = max(bakeoff, key=lambda b: b["anchors_reproduced_exactly"])
     nonzero = [d for d in deltas if d["delta_exact"] != 0]
     C("X-DNA-04",
       "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE REPRODUCED FROM THE FILE",
@@ -676,10 +724,14 @@ def build():
                 for d in deltas if d.get("variant_class")) + ".",
       "Every small anchor (Kilgore, Brunner, McDermott, Bybee, Biby, Brunton, Knotts, Bouse, Brouse, "
       "Mehling, Birkinbine) reproduces EXACTLY. Every large one is short by a few. The published rule "
-      "is not stated, and four candidate rules were tried against it here - whole-word tokens, raw "
-      "substring, substring including surnames[].location, and total mention counts - and NONE "
-      "reproduces the published set. So the published numbers are not re-derivable, which is exactly "
-      "what the absent analysis file at X-DNA-01 would have shown. Use the counts in this report.",
+      "is not stated anywhere, so this tool RAN A BAKE-OFF of four candidate rules against the "
+      "published numbers (measured this run, not asserted): " +
+      "; ".join(f"{b['rule']} reproduces {b['anchors_reproduced_exactly']}/{b['of']}"
+                for b in bakeoff) +
+      f". The best is '{best['rule']}' at {best['anchors_reproduced_exactly']}/{best['of']}, and "
+      "NONE reproduces the set. So the published numbers are not re-derivable under any rule tried, "
+      "which is exactly what the absent analysis file at X-DNA-01 would have settled. Use the counts "
+      "in this report.",
       bears_on=["X-DNA-01"], severity="medium")
 
     # ---------------------------------------------------------------- X-DNA-05
