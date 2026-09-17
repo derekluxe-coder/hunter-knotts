@@ -870,6 +870,31 @@ def build():
                   "through the shared grandparents is equally likely under either hypothesis. L018 "
                   "stays a documents question.",
     })
+    # A-DNA-03: the two top leads rest entirely on E0204/E0171 having assigned Derek's own
+    # uniparental branches correctly. Taking that on trust would make this whole crosscheck rest
+    # on an unchecked premise, so it is re-derived here from Derek's raw 23andMe calls.
+    anchors = verify_own_haplogroups()
+    if anchors:
+        out["agreements"].append({
+            "id": "A-DNA-03",
+            "headline": "Derek's OWN Y and mt anchors re-derive from his raw 23andMe calls - the "
+                        "premise leads #1 and #2 stand on is checked, not assumed",
+            "detail": "E0204 claims M167/SRY2627 positive with U106, U152 and L21 explicitly "
+                      "negative; E0171 claims the H > H13 > H13a1 > H13a1a ladder. Each call was "
+                      "read from dna/23andme/y_calls.txt and mt_calls.txt at the ISOGG position "
+                      "and compared to the ancestral/derived allele. " +
+                      "; ".join(f"{a['marker']} pos {a['position']} call {a['call']} -> {a['verdict']}"
+                                for a in anchors),
+            "checks": anchors,
+            "caveat": "ONE RUNG IS NOT RE-DERIVABLE AND THE RECORD SAYS SO ITSELF. persons.json "
+                      "(ahn 1) states the chip carries the matriline explicitly only as far as "
+                      "H13a1a, and that 'the final terminal digit (H13a1a1) rests on the fuller "
+                      "external analysis previously filed'. So Derek's own H13a1a1 label - the "
+                      "thing lead #2's exact-match compares against - is itself one step beyond "
+                      "what the raw file proves. Lead #2 is a lead at H13a1a certainty, not at "
+                      "H13a1a1 certainty, and the match's own mtFull Sequence is the instrument "
+                      "that would settle which.",
+        })
     out["agreements"].append({
         "id": "A-DNA-02",
         "headline": "The file's own header is internally consistent",
