@@ -298,7 +298,12 @@ def load_matches():
         # is a real measurement and not a constant that cannot fail.
         r["_raw"] = {w.lower() for w in words}
         r["_nsurnames"] = len(x.get("surnames") or [])
-        r["_lastname_keys"] = keys_of(x.get("lastName") or "")
+        # lastName is TOKENISED, not folded whole: FTDNA lastName fields carry things like
+        # 'Brewer Stephens' and 'Goble(JoyceBiby-Contact)'. Folding the whole string would have
+        # scored 'Brewer Stephens' as brewerstephens and missed it - measured: 4 rows found that
+        # way against 6 found by tokenising.
+        r["_lastname_keys"] = {k for w in re.split(r"[^A-Za-zÀ-ɏ]+", str(x.get("lastName") or ""))
+                               if len(w) >= 3 for k in keys_of(w)}
         r["_lastname_raw"] = str(x.get("lastName") or "")
         r["cM"] = x.get("sharedDna") or 0
         rows.append(r)
