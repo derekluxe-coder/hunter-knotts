@@ -913,6 +913,54 @@ def build():
           "under any rule tried', never 'produced wrongly'.",
           bears_on=["X-DNA-01"], severity="medium")
 
+    def occurs_in_record(needle):
+        hits = []
+        for fn in sorted(os.listdir(REC)):
+            p = os.path.join(REC, fn)
+            if not os.path.isfile(p):
+                continue
+            try:
+                with open(p, encoding="utf-8", errors="replace") as fh:
+                    if needle in fh.read():
+                        hits.append("record/" + fn)
+            except OSError:
+                pass
+        return hits
+
+    # ---------------------------------------------------------------- X-DNA-09
+    # Found 17 Sep 2026 by an adversarial check on this tool's OWN first output, which had
+    # re-committed the very error the record retracted. The fix surfaced the live contradiction.
+    ladder_pub = occurs_in_record("13680 = T and 14872 = T")
+    ladder_corr = occurs_in_record("shifted by roughly one level")
+    if ladder_pub:
+        C("X-DNA-09",
+          "THE RECORD PUBLISHES A MITOCHONDRIAL LADDER IT HAS ALREADY RETRACTED - THE TWO "
+          "STATEMENTS ARE BOTH LIVE",
+          "\"then 13680 = T and 14872 = T (the two coding-region mutations that define H13); "
+          "then 2259 = T (H13a1); then 4745 = G (H13a1a) ... The chip carries Derek's matriline "
+          "explicitly up the ladder H -> H13 -> H13a1 -> H13a1a; the final terminal digit "
+          "(H13a1a1) rests on the fuller external analysis previously filed.\"",
+          "record/persons.json (ahn 1, the maternal-ladder note) - and the same rung labelling in "
+          "record/events.json E0171",
+          "record/log.md carries a CORRECTION dated 13 Aug 2026, repeated on "
+          f"{len(ladder_corr)} record file(s): the earlier assignments were 'misattributed - "
+          "shifted by roughly one level'. The corrected ladder is 14872 = H13, 2259 = H13a, "
+          "4745 = H13a1, 13680 = H13a1a, 7337 = H13a1a1, 13326 = H13a1a1a. Under the CORRECTED "
+          "labelling this tool re-read all six rungs plus the three H-motif positions straight "
+          "out of dna/23andme/mt_calls.txt and every one is present, each on two independent "
+          "probes.",
+          "TWO LIVE AND CONTRADICTORY STATEMENTS. log.md retracts a rung labelling that "
+          "persons.json and E0171 still publish, so the chart currently asserts both. A reader "
+          "cannot tell which is in force, and the retracted version is the one on the person "
+          "cards. SECOND-ORDER CONSEQUENCE, flagged not claimed: persons.json says the chip "
+          "reaches only H13a1a and that H13a1a1 'rests on the fuller external analysis'. Under "
+          "the corrected labelling, 7337 (H13a1a1) IS on the chip with call A and 13326 "
+          "(H13a1a1a) with call C. Whether those are the DERIVED alleles needs the rCRS "
+          "reference read from a source rather than recalled, which this tool does not do - so "
+          "this is a testable flag, not a finding. If it holds, the caveat on Derek's own "
+          "terminal label can be dropped and lead #2 strengthens from H13a1a to H13a1a1.",
+          bears_on=["E0171", "E0172", "ahn 1", "ahn 31", "lead #2"], severity="high")
+
     # ---------------------------------------------------------------- X-DNA-05
     bruen = classes.get("brunner", {})
     # Measured, not assumed: how many rows a naive exact-string join returns for each of the
@@ -939,19 +987,7 @@ def build():
       bears_on=["C019", "C020", "C031", "C044", "C049"], severity="high")
 
     # ---------------------------------------------------------------- X-DNA-06 / 07
-    def occurs_in_record(needle):
-        hits = []
-        for fn in sorted(os.listdir(REC)):
-            p = os.path.join(REC, fn)
-            if not os.path.isfile(p):
-                continue
-            try:
-                with open(p, encoding="utf-8", errors="replace") as fh:
-                    if needle in fh.read():
-                        hits.append("record/" + fn)
-            except OSError:
-                pass
-        return hits
+
     sry_in_rec = occurs_in_record("R-SRY2627")
     C("X-DNA-06",
       "TWO MATCHES SIT ON DEREK'S OWN Y TERMINAL BRANCH AND THE RECORD HAS NEVER NOTICED THEM",
