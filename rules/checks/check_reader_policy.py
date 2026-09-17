@@ -81,7 +81,23 @@ def evaluate(readings, runs, policy):
             if missing:
                 errors.append(f"{rid}: engine target {t} lacks a passing run by {missing} (has {sorted(got) or 'none'})")
             else:
-                oks.append((rid, hand, f"{t}: {', '.join(sorted(got))}"))
+                # 17 Sep 2026: control cards became OPTIONAL by policy, because
+                # they are unobtainable on printed forms and on dense
+                # interleaved hands (measured on two Indiana certificates and
+                # one Kentucky will book). all({}) was already True, so
+                # control-free runs had ALWAYS satisfied this check silently.
+                # They are now surfaced: still accepted, never invisible. The
+                # two-reader requirement above is untouched and is what this
+                # check exists to enforce.
+                unc = sorted({x.get("reader") for x in (runs or [])
+                              if x.get("target_id") == t and x.get("uncontrolled")
+                              and x.get("status") == "OK"})
+                note = f"{t}: {', '.join(sorted(got))}"
+                if unc:
+                    note += (f"  [UNCONTROLLED: no control card was offered to "
+                             f"{', '.join(unc)}; rests on two independent "
+                             f"readers and the recorded disagreement]")
+                oks.append((rid, hand, note))
     return errors, oks
 
 

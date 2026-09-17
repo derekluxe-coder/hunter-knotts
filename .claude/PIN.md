@@ -1,13 +1,38 @@
-PIN v1 — re-injected after every compaction (the core that must never be
-summarized away)
+PIN v2 (17 Sep 2026) - re-injected after every compaction. The core that must
+never be summarized away, plus the live state, because v1 carried only rules and
+a session could not tell what had changed.
 
-1. Routing Z.ai = no record writes (fake independence). 2. git add -A banned;
-explicit paths only. 3. Slots close only via queue_ledger with a validated id
-— narration closes nothing. 4. No names/dates in commit subjects. 5. One
-record writer: night_owner QUIET first. 6. Transkribus only via tk_broker
-(ink-profile first, credit cap). 7. BREAK_GLASS = logged stop with a reason,
-12h TTL, SINGLE-USE (consumed by the stop it grants). 8. GLM writes only
-tools/, scratch/, NEXT_SESSION.md (when the corrections gate orders it),
-and the two derived ledgers.
-9. Full rules: CLAUDE.md (survives compaction) and NEXT_SESSION.md. The
-record wins over both.
+THE NEVER LIST (five, absolute)
+1. No record/ writes while routing is Z.ai (every subagent would be the same
+   model - fake independence).
+2. Never `git add -A` or `git add .` - explicit paths only.
+3. Never deploy from an uncommitted tree; never push main-history-local.
+4. One record writer: `night_owner.py` QUIET first.
+5. Narration closes nothing. A slot closes ONLY through
+   `tools/queue_ledger.py` with a validated id. Never a member tree, never a
+   plausible name. No commit subject carries a person name, a date or a year.
+   Never automate Ancestry/FamilySearch beyond human-paced reading.
+
+LIVE STATE - CHANGED 17 SEP ON DEREK'S WORD, do not act on the old rules
+* FOUR ways a slot closes: FILLED (document, E...), CLOSED (enumerated
+  negative, N...), BLOCKED (ID...), and CONCLUDED - a GRADED CONCLUSION
+  (`tools/conclude.py`, GC...): >=2 registered documents, >=1 excluded
+  alternative with its reason, and what would overturn it. PROBABLE, never
+  CONFIRMED. PROBABLE may extend the chart ONLY when a valid GC backs it.
+* CONTROL CARDS ARE OPTIONAL. Unobtainable on printed forms and dense
+  interleaved hands (measured). Two reader families, blind folders, verbatim
+  disagreements and an eye tiebreak are UNCHANGED. A control-free run is
+  recorded `uncontrolled=true` and prints UNCONTROLLED READ - accepted, never
+  invisible.
+* Run `integrity.py` (seconds) during the work; `publish.py` (8-14 min) ONCE at
+  close-out.
+* The standing dig's county is WRONG in priorities.json: the bond it hunts is
+  already held and says MADISON. priorities.json says "Edit only on Derek's
+  word" - ask him, do not edit it.
+
+WHY THIS MATTERS: the chart gained no person after 10 Sep and no event after
+11 Sep, with ZERO queue-ledger movements ever, because "done" had been defined
+out of reach. The fix is to make a right answer REACHABLE, not to lower care.
+
+Full rules: CLAUDE.md (survives compaction) and NEXT_SESSION.md (~200 lines; the
+2,329-line version is in NEXT_SESSION_ARCHIVE/). The record wins over both.

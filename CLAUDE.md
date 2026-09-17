@@ -8,8 +8,32 @@ always wins over both.
 ## The standing order
 Complete the chart: every empty ahn slot FILLED from a captured registered
 document naming the relationship, CLOSED by a logged negative enumerating
-every unit, or BLOCKED with the blocker named. Never a member tree, a
-compiled genealogy, or a plausible name.
+every unit, CONCLUDED by a graded conclusion (below), or BLOCKED with the
+blocker named. Never a member tree, a compiled genealogy, or a plausible name.
+
+Derek, 17 Sep 2026: **"The only thing that matters is completing the project."**
+
+## What changed 17 Sep 2026, on Derek's word — do not act on the old rules
+Measured first: the chart gained no person after 10 Sep and no event after
+11 Sep, with ZERO queue-ledger movements in the project's life, because "done"
+had been defined out of reach. The fix makes a right answer REACHABLE; it does
+not lower care.
+
+1. THE FOURTH CLOSURE: a GRADED CONCLUSION (`tools\conclude.py`, id GC...) — a
+   written argument citing >= 2 registered documents, naming >= 1 excluded
+   alternative with its reason, and stating what would overturn it. Graded
+   PROBABLE, never CONFIRMED; withdrawable; re-validated by queue_ledger at the
+   moment of closing. PROBABLE may extend the chart ONLY when a valid GC backs
+   it — an ungrounded PROBABLE still extends nothing.
+2. CONTROL CARDS ARE OPTIONAL (unobtainable on printed forms and dense
+   interleaved hands — measured). UNCHANGED: two required reader families, blind
+   folders, one vote per reader, disagreements recorded verbatim and never
+   averaged, an eye as tiebreak. A control-free run records `uncontrolled=true`
+   and prints UNCONTROLLED READ — accepted, never invisible.
+3. Use `python integrity.py` (seconds) during the work; run `publish.py`
+   (8-14 min) ONCE at close-out.
+4. NEXT_SESSION.md was cut from 2,329 lines to ~200. The full old file and every
+   22.x note are preserved verbatim in NEXT_SESSION_ARCHIVE/.
 
 ## The never list (absolute)
 1. NEVER register a reading or edit record data while model routing is Z.ai
@@ -22,7 +46,8 @@ compiled genealogy, or a plausible name.
    first; ACTIVE means stop, touch nothing.
 6. NEVER automate Ancestry/FamilySearch beyond human-paced reading (ToS).
 7. NEVER treat narration as completion — slots close ONLY through
-   tools\queue_ledger.py with a validated event/negative/identity id.
+   tools\queue_ledger.py with a validated event / negative / identity /
+   graded-conclusion id.
 8. NEVER spend a Transkribus credit without the ink-profile check; use
    tools\tk_broker.py (async, journaled, credit-capped), never the sync path.
 
@@ -50,4 +75,5 @@ re-injects the pin automatically; if you notice it did not, say so.
 2. python tools\session_start.py
 3. read record/RESUME.md + NEXT_SESSION.md
 4. python tools\night_owner.py — QUIET before touching record/
-5. gate before close-out: python publish.py
+5. during the work: python integrity.py (seconds). At close-out, ONCE:
+   python publish.py --deploy --verify-live
