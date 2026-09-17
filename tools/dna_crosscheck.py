@@ -228,8 +228,14 @@ def chart_surnames_of(name):
 
 
 def build_chart_index():
+    """One entry per chart SURNAME, not one per normalisation key.
+
+    Bug this shape exists to prevent (found and fixed 17 Sep 2026 by reading the printed table):
+    'Schäffer' produces TWO keys - schaffer by the fold rule and schaeffer by the expansion rule -
+    and an index keyed on the key emitted Schäffer twice, with two different and both-wrong counts.
+    A surname is ONE class holding ALL of its keys."""
     persons = _load("persons.json", []) or []
-    idx = {}          # normalisation key -> {"display":..., "ahns":[...], "persons":[...]}
+    idx = {}          # canonical fold key -> one entry carrying every key for that surname
     by_ahn = {}
     for p in persons:
         name = p.get("name")
@@ -237,38 +243,44 @@ def build_chart_index():
         for a in ahns:
             by_ahn[a] = name
         for sn in chart_surnames_of(name):
-            for k in keys_of(sn):
-                e = idx.setdefault(k, {"display": sn, "ahns": [], "persons": []})
-                e["ahns"] += ahns
-                e["persons"].append(name)
-                if len(sn) >= len(e["display"]):
-                    e["display"] = sn
+            ks = keys_of(sn)
+            canon = fold(sn)
+            if not canon:
+                continue
+            e = idx.setdefault(canon, {"display": sn, "keys": set(), "ahns": [], "persons": []})
+            e["keys"] |= ks
+            e["ahns"] += ahns
+            e["persons"].append(name)
+            # Prefer the spelling the record actually writes (the accented one, which sorts longer
+            # only by luck) - use the one carrying non-ascii if there is one.
+            if any(ord(c) > 127 for c in sn) or len(sn) > len(e["display"]):
+                e["display"] = sn
     for e in idx.values():
         e["ahns"] = sorted(set(e["ahns"]))
         e["persons"] = sorted(set(e["persons"]))
-    # Fold the recorded variant classes into one bucket each.
-    classes = {}
-    used = set()
+    # Fold the RECORDED variant classes into one bucket each.
+    classes, used = {}, set()
     for cname, (members, cite) in VARIANTS.items():
-        keys = set()
-        for mem in members:
-            keys |= keys_of(mem)
-        present = [k for k in keys if k in idx]
+        canons = {fold(mem) for mem in members}
+        present = [c for c in canons if c in idx]
         if not present:
             continue
-        ahns, ppl, disp = [], [], []
-        for k in present:
-            ahns += idx[k]["ahns"]
-            ppl += idx[k]["persons"]
-            disp.append(idx[k]["display"])
-            used.add(k)
+        keys, ahns, ppl, disp = set(), [], [], []
+        for mem in members:
+            keys |= keys_of(mem)
+        for c in present:
+            keys |= idx[c]["keys"]
+            ahns += idx[c]["ahns"]
+            ppl += idx[c]["persons"]
+            disp.append(idx[c]["display"])
+            used.add(c)
         classes[cname] = {"display": "/".join(sorted(set(disp))), "keys": sorted(keys),
                           "ahns": sorted(set(ahns)), "persons": sorted(set(ppl)), "cite": cite}
-    for k, e in idx.items():
-        if k in used:
+    for canon, e in idx.items():
+        if canon in used:
             continue
-        classes.setdefault(k, {"display": e["display"], "keys": [k], "ahns": e["ahns"],
-                               "persons": e["persons"], "cite": "single spelling on the chart"})
+        classes[canon] = {"display": e["display"], "keys": sorted(e["keys"]), "ahns": e["ahns"],
+                          "persons": e["persons"], "cite": "single spelling on the chart"}
     return classes, by_ahn, persons
 
 
@@ -819,6 +831,8 @@ def build():
          "paternal ancestor at unknown depth; that is a bound, never a CONFIRMED link.")
 
     mt_cm = (facts["mt_H13a1a1_cM"] or [0])[0]
+    # Computed, not asserted: does the end-of-matriline slot carry a logged negative search?
+    neg511 = [n.get("negative_id") for n in (_load("negatives.json", []) or []) if n.get("ahn") == 511]
     lead("uniparental_terminal_on_point", 255, mt_cm,
          f"The 1 row where mtDnaHaplogroup == 'H13a1a1' exactly - Derek's own terminal label per "
          f"E0171/E0172 - at {mt_cm} cM, longest block 22, '3rd Cousin - 5th Cousin', testsTaken "
