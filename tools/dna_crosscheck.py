@@ -801,13 +801,15 @@ def build():
          f"{', '.join(str(r.get('xTotalCentimorgans')) for r in xs)} cM). Derek is male, so his single "
          "X chromosome came entirely from his mother - ahn 3. Every X match is therefore on the "
          "maternal side and CANNOT be on the Hunter/Mehling paternal side.",
-         "Priority line 5, the Knotts maternal side generally; and it disarms a trap - one of the "
-         "three carries the surname Stevens, and prose.json ahn 11 records that 'the Stephens/Stevens "
-         "drift is constant in these books'. That row looks like support for the PATERNAL Stephens "
-         "line (ahn 22, priority line 3) and structurally cannot be.",
-         "Treat these 3 rows as maternal-side-only when working ahn 3's ancestry, and do NOT cite the "
-         "Stevens X-match anywhere near Harry Stephens (ahn 22) or his parents at 44/45. If any future "
-         "session finds an X match cited on a paternal card, that citation is wrong by construction.",
+         "Priority line 5, the Knotts maternal side generally; and it disarms a trap - ONE of the three "
+         "carries the near-variant spelling of the chart's Stephens class that the near-variants table "
+         "below deliberately does not fold - the one record/prose.json (ahn 11) calls a constant drift "
+         "in these books. That row LOOKS like support for the PATERNAL Stephens line (ahn 22, "
+         "priority line 3) and structurally cannot be. Its surname is withheld here; it is one of the "
+         "3 rows the query returns on Derek's own dashboard.",
+         "Treat these 3 rows as maternal-side-only when working ahn 3's ancestry, and do NOT cite any "
+         "of them near Harry Stephens (ahn 22) or his parents at 44/45. If any future session finds an "
+         "X match cited on a paternal card, that citation is wrong by construction, not by argument.",
          "This is the one place in the file where DNA gives a hard EXCLUSION rather than a suggestion, "
          "which is why it scores above much larger autosomal matches.")
 
