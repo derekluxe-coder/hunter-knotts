@@ -1140,9 +1140,15 @@ if "--i-know-the-tree-is-dirty" not in sys.argv:
     _DERIVED = {"deploy_manifest.json", ".tool_hashes.json", "VALIDATION.txt",
                 ".last_scorecard.json", "RESUME.md", "completion.json",
                 "persons_joined.json", "hunter-knotts.ged"}
+    # 17 Sep: the pathspec said "*.py" meaning the ROOT scripts, but a git
+    # pathspec wildcard matches across "/", so every untracked scratch/ and
+    # out_tmp/ experiment counted as an input change (150 of them) and the
+    # gate aborted a deploy whose payload was fully committed. ":(glob)" makes
+    # "*" stop at a path separator, so this now measures exactly what the
+    # comment above always claimed: record data, tools, and the root scripts.
     _dirty = subprocess.run(
         ["git", "-C", BUILD, "status", "--porcelain", "--",
-         "record", "deploy", "tools", "*.py"],
+         "record", "deploy", "tools", ":(glob)*.py"],
         capture_output=True, text=True, encoding="utf-8", errors="replace").stdout or ""
     _dirty = [l for l in _dirty.splitlines()
               if l.strip() and os.path.basename(l[3:].strip().strip('"')) not in _DERIVED]
