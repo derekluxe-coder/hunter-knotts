@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=17_09_2026_08:50</Creator>
+        <Created>2026-09-17T08:50:11.843+02:00</Created>
+        <LastChange>2026-09-17T08:50:24.509+02:00</LastChange>
+        <TranskribusMetadata docId="18927805" pageId="127570437" pageNr="1" userId="578865" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=YJIBEEFOWDLCTDNGZWYZQZOI" imageId="108786418"/>
+    </Metadata>
+    <Page imageFilename="probe_padded_ctrl_20260913_220944_02.jpg" imageWidth="906" imageHeight="756">
+        <TextRegion orientation="0.0" id="tr_1">
+            <Coords points="134,284 134,608 310,608 310,284"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="180,407 189,405 197,397 205,398 214,407 235,406 230,308 223,308 193,339 177,349"/>
+                <Baseline points="184,372 210,374 236,374"/>
+                <TextEquiv>
+                    <Unicode>1</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:2;}">
+                <Coords points="127,590 252,590 271,574 307,574 312,495 264,490 248,477 231,491 213,483 205,489 192,476 174,473 132,504"/>
+                <Baseline points="134,564 157,555 182,554 208,552 233,552 259,550 284,549 310,547"/>
+                <TextEquiv>
+                    <Unicode>ha</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+        <TextRegion orientation="0.0" id="tr_2">
+            <Coords points="421,357 421,507 460,507 460,357"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:1;}">
+                <Coords points="416,479 425,477 434,483 443,478 453,488 458,488 458,402 445,403 442,400 439,402 433,396 429,400 416,399"/>
+                <Baseline points="421,457 460,457"/>
+                <TextEquiv>
+                    <Unicode>74</Unicode>
+                </TextEquiv>
+            </TextLine>
+        </TextRegion>
+    </Page>
+</PcGts>
