@@ -916,14 +916,15 @@ def build():
          f"{', '.join(str(r.get('xTotalCentimorgans')) for r in xs)} cM). Derek is male, so his single "
          "X chromosome came entirely from his mother - ahn 3. Every X match is therefore on the "
          "maternal side and CANNOT be on the Hunter/Mehling paternal side.",
-         "Priority line 5, the Knotts maternal side generally - and it disarms a trap. ONE of the three "
-         "carries a surname one spelling-step away from a chart surname that sits on a PATERNAL "
-         "priority line. Read casually it looks like support for that paternal line; by X-inheritance "
-         "it structurally cannot be. The surname is withheld here (the record publishes no match "
-         "names beyond the Biby three); the row is one of the 3 the query returns on the dashboard.",
-         "Treat these 3 rows as maternal-side-only when working ahn 3's ancestry, and do NOT cite any "
-         "of them near Harry Stephens (ahn 22) or his parents at 44/45. If any future session finds an "
-         "X match cited on a paternal card, that citation is wrong by construction, not by argument.",
+         "Priority line 5, the Knotts maternal side generally - and it disarms a trap. At least one of "
+         "the three carries a surname close enough to a chart surname that a future session could "
+         "read it as support for a PATERNAL line; by X-inheritance no X match can be on any paternal "
+         "line at all. Which row and which surname are not printed here - the record publishes no "
+         "match names beyond the Biby three - and they do not need to be, because the exclusion is "
+         "categorical rather than case-by-case.",
+         "Treat all 3 rows as maternal-side-only when working ahn 3's ancestry. If any future session "
+         "ever finds an X match cited on a PATERNAL card anywhere in this record, that citation is "
+         "wrong by construction, not by argument, and can be struck without re-reading anything.",
          "This is the one place in the file where DNA gives a hard EXCLUSION rather than a suggestion, "
          "which is why it scores above much larger autosomal matches.")
 
