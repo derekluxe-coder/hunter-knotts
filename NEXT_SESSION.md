@@ -1836,6 +1836,182 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
     one two-reader pass (scratch/RT0033_STAGING.md has the band and the
     rejected control boxes); (c) step 2's second control.
 
+22.23 (17 Sep, attended; Opus 5 [1m], anthropic-direct, night_owner QUIET,
+    /effort ultracode re-set again — the seventh consecutive confirmation that
+    it is per-session and never assumed)
+
+    TASK, Derek, four items in order: commit the RT0033 deploy media pair then
+    dispatch/collect/register the pending step-1 fable run; the RT0033
+    two-reader pass to close slots 98/99; three no-credit housekeeping fixes;
+    and a privacy pass. "Fable is for certifying votes ONLY."
+
+    OUTCOME: ZERO slots closed. record/ took nothing but its own derived build
+    outputs — no event, no negative, no identity, no queue-ledger movement.
+    BUT THE TWO HARD BLOCKERS OF THE LAST FOUR SESSIONS ARE BOTH GONE, and
+    what replaced them are two DIFFERENT, precisely located obstacles.
+
+    (1) *** FABLE'S CREDITS ARE BACK — MEASURED, NOT TAKEN ON TRUST. *** A real
+        dispatch through reader_isolation.py returned a full reading; the CLI's
+        own modelUsage names claude-fable-5-1 as the answering model. Four
+        sessions of "out of usage credits" (22.20(2), 22.21(1), 22.22(8)) are
+        over.
+    (2) *** FAMILYSEARCH IS SIGNED IN. THE WHOLE AMERICAN QUEUE IS REOPEN. ***
+        22.22(1) named one act by Derek as the unblock and he has done it.
+        Verified the way 22.22(1) said to verify it — by the CAPABILITY, not by
+        a proxy: a real record search returned 74,649 results with parents and
+        events rendered, and the nav bar carries the account name. No redirect
+        to ident.familysearch.org. SLOT 128 AND EVERY PRIORITY LINE ARE
+        WORKABLE AGAIN; the next attended session should spend its time there,
+        because that is where the empty slots are. Not started this session
+        only because the tasking said "nothing else".
+    (3) STEP 1 IS COLLECTED, AND FOR THE FIRST TIME BOTH FAMILIES PASSED THEIR
+        CONTROLS. r0485 (cowork-fable) joined r0484 (cowork-opus): fable
+        c1=Domino c2=Ibidem, controls PASSED. Three previous attempts died as a
+        VOID on opus's control (22.12, 22.14(1)). THE HALT HAS MOVED FROM A RIG
+        FAULT TO A REAL EVIDENTIARY DISPUTE — certify refused to register on
+        DISAGREE, which is the chain working exactly as designed. NOTHING WAS
+        REGISTERED. The two families differ at TWO cells, and a dispute is a
+        finding, never something to average:
+          - the father's surname capital: opus "Bruenner", fable "Gruenner(?)",
+            each stating the other cannot be excluded. That is C035's exact
+            letter, now confirmed as the sticking point by a THIRD independent
+            pairing.
+          - the mother's given name: opus "Agnetis", fable "Annae". This is NEW
+            — previous rounds disagreed about the second half of the entry but
+            not about this name.
+        Both families again read the mother's maiden name as Heinlein + the
+        feminine -in, independently, which bears on step 5.
+        NO RE-ASK WAS DESIGNED, deliberately: 22.21's contamination note stands
+        — this orchestrator has seen step 1's target content and must not frame
+        a re-ask of that entry. Route it to a fresh session.
+    (4) RT0033 DOES NOT CLOSE SLOTS 98/99, AND THE REASON IS NOW MEASURED
+        RATHER THAN ASSERTED. Full detail and every rejected box is in
+        scratch/RT0033_STAGING.md so no session re-cuts this ground. In short:
+        the certificate cannot supply a control-grade single word. A clearance
+        search over the registrar's whole column — clearance counting PRINTED
+        form ink as an intruder, not just other handwriting — found 13
+        word-shaped candidates and EXACTLY ONE with non-zero minimum clearance,
+        and that one was a fragment. 'Maynard' and 'Modoc' measured ZERO
+        clearance on all four sides, confirming the staging note by number. The
+        two best by eye both failed: 'widowed' is a perfect, countable word
+        whose minimal rectangle unavoidably also holds the printed OR DIVORCED
+        line (the printed label for the answer sits 30px away, and no
+        horizontal cut separates them because the word's baseline slopes past
+        the printed line's top edge); the occupation word is geometrically the
+        best card on the page but its last letters will not resolve, and
+        "None" is the reading CONTEXT invites — assigning it would be the
+        22.10(6) wrong-word card, which voids good runs.
+        THE 22.20(4) FALLBACK WAS TRIED AND IT FAILS HERE FOR A STRUCTURAL
+        REASON WORTH KEEPING: sheet 214 was captured (44494_350761-01502, 56/56
+        tiles, scratch/rt33_ctrl_01502.jpg) and is a different township in a
+        visibly different, much lighter hand — because THIS FILM IS ORDERED
+        ALPHABETICALLY BY SURNAME (213 Knotts, 214 Knox), not by township or
+        registrar. The German pattern of one scribe per register volume does
+        NOT transfer to a statewide certificate film. Do not spend another
+        capture on a neighbour.
+        ONE WORD FROM DEREK UNBLOCKS IT: eye scratch/_rt33_ink/_occ_x10.png and
+        name it. Otherwise it needs a targeted search for another 1917 Randolph
+        Co./Nettle Creek Twp certificate in the same registrar's hand.
+    (5) A NEW AND GENERAL DEFECT IN HOW THIS PROJECT MEASURES CONTROL CARDS.
+        Edge-ink fractions measure THE CROP, NOT THE SEGMENTATION. A card cut
+        today measured 0.0000 on all four edges and was a mutilated fragment
+        with its capital letter dropped — the clipping had happened when the
+        component heuristic chose the word, which no edge metric can see. That
+        is the SIXTH time a freshly written image metric has disagreed with the
+        picture and the picture has won (22.15(j), 22.20(5), 22.22(5)). THE
+        REPLACEMENT MEASURE IS CLEARANCE: the distance from the word's own ink
+        box to the nearest FOREIGN ink on each side, with printed form ink
+        counted as foreign. It catches both failure modes — importing a
+        neighbour and clipping the word — and it is what the new tools use
+        (scratch/_rt33_search.py, scratch/_ctrl_search_kurrent.py).
+        A second trap logged with it: a threshold taken from an 80px
+        neighbourhood of a bright card read parchment texture as ink and
+        reported a 6.5% dirty edge on a card that is clean at the FRAME's own
+        threshold. Derive the ink threshold from the whole page, never from the
+        card's own neighbourhood.
+    (6) THE THREE HOUSEKEEPING FIXES ARE DONE AND VERIFIED, no credits spent.
+        (a) step 5's frame pointed at scratch/matricula/03161_03_0018.jpg,
+        WHICH DOES NOT EXIST; repointed to scratch/calibration/03161_03_0018.jpg
+        (3096x2748). Its region fits that file unchanged, and the two
+        extra_frames were checked in the same pass and also fit.
+        (b) steps 3 and 4 carried FULL-FRAME coordinates on HALF-PAGE crops:
+        step 3 ran 1263px past the right edge of a 1737px frame and, worse,
+        STARTED past the last entry, so its crop would have held almost no
+        writing; step 4 ran 928px past the edge of a 1772px frame. A region
+        that overruns does not fail loudly — it silently renders a narrower
+        crop than the run sheet claims. Re-aimed from ink geometry (not by
+        reading the pages), then verified BY RENDER AND BY EYE: step 3
+        [200,150,1310,1200] holds all six couple entries in both columns whole;
+        step 4 [107,140,1660,2010] holds the header and all three household
+        blocks. RESIDUAL recorded on step 4: the half-page crop ITSELF cuts the
+        table's right-hand Alter sub-columns at the frame edge, so those digits
+        are not recoverable by re-aiming — only by re-fetching the full frame.
+        Readers must be allowed to report them as cut off.
+        (c) step 2's missing second control is CUT AND REGISTERED:
+        ctrl_20260917_085000_00 'Kürschner', from 03160_08_0029 — a different
+        frame in the same series and hand, with no transcript or PAGE XML of its
+        own, so the expect could only come from ink. Zero ink on all four card
+        edges, 0.29% foreign ink (4 px), clearance 48/18/22/20. Expect counted
+        at 6x (the u-body's two minims SHARE a bottom curve and carry two
+        supralinear dots, so it is u-umlaut and not 'ii'; the h is the word's
+        only looped ascender). Criterion 5 checked ONLY AFTER the expect was
+        fixed: 'kursch' occurs ZERO times in the 74,911 chars of step 2's page
+        text. Rejected in the same pass and recorded so they are not re-cut:
+        'Matth[ae]i' (final syllable unresolvable, would lean on the
+        comparator's prefix rule — 22.21(8)'s exact complaint) and 'Kaufmann'
+        (trailing minims unresolvable; 'kauf' does occur 3x on the step-2 page).
+        Of 379 word-shaped candidates measured across frames 0026/0028/0029,
+        every other high-clearance one was a numeral, a Latin formula word, or
+        'ibidem' — and 'ibidem' would ANSWER q1's origin.
+    (7) THE PRIVACY PASS, AND IT FOUND MORE THAN IT WAS SENT FOR.
+        Done as asked: scratch/dna/_run.txt and _run.json deleted (both were
+        untracked and NEVER committed — verified against git history, so the
+        deletion is complete and not merely a working-tree change), and the
+        hardcoded living-match surname removed from tools/dna_crosscheck.py.
+        The tool now locates that note by SHAPE — a regex over
+        "400 cM <token> match" — and compares the captured token to the file's
+        own top row IN MEMORY, so only a boolean travels. A fresh
+        `--all` run prints ZERO occurrences of the surname.
+        MY OWN BUG, CAUGHT BEFORE IT SHIPPED: the first version re-derived the
+        comparison key with keys_of(row["lastName"]), but the row dict is built
+        from SAFE_FIELDS and carries no plain "lastName" — so the key set was
+        always empty and the report flipped to asserting the OPPOSITE of the
+        truth. Fixed to use the tool's own _lastname_keys, and break-tested:
+        the real token matches, decoys do not, both branches reachable. A
+        conditional that can only answer one way is not a check.
+        *** THE THING DEREK DID NOT ASK ABOUT, AND SHOULD DECIDE. *** That same
+        living match's surname is PUBLISHED. It is in record/persons.json,
+        persons_joined.json and prose.json (ahn 11, notes[0], "the 400 cM
+        [surname] match math") and it is rendered into index.html on BOTH
+        deploy trees, i.e. it is on the live sites now. The tool's privacy gate
+        already treats that surname as one that must never be printed, so the
+        record and the report currently disagree with each other. Removing it
+        changes published content and needs a deploy, so it was NOT done
+        unilaterally — it is Derek's call. The note would lose nothing by
+        reading "the 424 cM top match" instead, which would also fix the
+        separate error that the figure published is 400 cM when the file's
+        strongest row is 424.
+    (8) A SMALL ISOLATION LEAK IN THE BLIND READER PATH, recorded not fixed.
+        fable's reply ended with an unprompted line about Microsoft 365, Otto
+        Travel and Stripe connectors being unauthenticated. reader_isolation's
+        docstring still claims "--bare (no hooks, no CLAUDE.md, no MCP
+        discovery)", but --bare was removed on purpose (it breaks credential
+        loading) and MCP discovery therefore still happens from the temp dir.
+        It leaked nothing about the record and did not touch the reading, but
+        the docstring now overstates the isolation. Worth a line of truth.
+    (9) THE GUARD FALSE-POSITIVED ON sed, AND WAS NOT ROUTED AROUND. A
+        `sed 's/x/y/g'` was denied as a write to a file named "/g". Same class
+        as 22.20(6)'s heredoc denial. The work was done with the dedicated
+        search tool instead. Recorded, not patched: the guard erring toward
+        denial is the correct direction.
+
+    STILL OWED, in the order that will move the chart fastest: (a) THE AMERICAN
+    QUEUE, now that FamilySearch is open — standing dig slot 128 first;
+    (b) step 1's DISAGREE needs a re-ask framed by a session that has NOT seen
+    the entry; (c) RT0033 needs one word eyed or one more same-hand capture;
+    (d) steps 2-5 of the conveyor are now geometrically sound and step 2 has
+    its two controls — they can run as soon as a session has the window.
+
 ## 6. Debts and ledgers
 
 - The reliability build's full report (14 artifacts, every break test,
