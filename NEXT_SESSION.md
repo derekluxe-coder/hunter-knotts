@@ -1856,6 +1856,18 @@ not a record session: night_owner was ACTIVE at start, record/ was not written.
   project's real stall, and the ledger now makes it impossible to not see.
 - The queue ledger (record/queue_ledger.json): 123 open slots, the
   definition of done for every record session.
+- THE DNA CROSS-CHECK (tools/dna_crosscheck.py): reads the captured FTDNA file
+  against record/, READ-ONLY, and reports where the two disagree.
+  **`python tools\dna_crosscheck.py --all` prints the full report with NO
+  truncation of the long lists** — without `--all` every long list is cut at 25
+  entries and the tail is silently invisible, which is how a conflict can sit
+  unread in a report that looks complete. It carries its own privacy gate
+  (assert_privacy): the run ABORTS rather than print a living match's surname,
+  kit number, eKit token or email. Do not add a match's name to the source to
+  make a search easier — that is what had to be removed on 17 Sep; locate a note
+  by SHAPE (a regex over "400 cM <token> match") and compare the token to the
+  file's own top row in memory.
+
 - N046 re-read owed (22.6). opus re-asks owed: sh1848-will-son,
   sh1848-will-date, bc1908-mother-bplace; rt21 re-asks (neutral-commit
   window); m1871-officiant re-cut; Carolyn day/place of death;
