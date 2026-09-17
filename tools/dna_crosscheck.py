@@ -592,18 +592,36 @@ def build():
             "chart_ahns": e["ahns"][:12], "chart_persons": e["persons"][:6],
             "n_chart_persons": len(e["persons"]),
             "matches_any_field": len(hits), "matches_as_lastName": len(ln),
+            "share_of_file_pct": round(100.0 * len(hits) / len(rows), 2),
+            # A surname carried by a large share of 8,919 random-ish American testers tells you
+            # almost nothing about a specific line. Flagged, not dropped - the reader judges.
+            "common_surname_low_information": len(hits) > 0.015 * len(rows),
             "best_cM": cms[0] if cms else 0, "cM_ge_20": sum(1 for c in cms if c >= 20),
             "variant_cite": e.get("cite"),
             "priority_rank": rank,
             "priority_line": pri[rank][1] if rank < len(pri) else None,
         })
     join_rows.sort(key=lambda r: (-r["matches_any_field"], r["surname"]))
+    # Two numbers per published anchor, because sources.json hedges one of them ("Stephens/Stephen
+    # 133-136") and comparing a single spelling against a two-spelling figure would manufacture a
+    # 52-row disagreement that is an artefact of my own rule, not a fault in the record.
+    class_of_key = {}
+    for cname, e in classes.items():
+        for k in e["keys"]:
+            class_of_key[k] = cname
     deltas = []
     for pubname, pubn in sorted(published.items()):
         ks = keys_of(pubname)
         mine = sum(1 for r in rows if ks & r["_keys"])
-        deltas.append({"surname": pubname, "published_in_sources_json": pubn, "mine": mine,
-                       "delta": mine - pubn})
+        cname = next((class_of_key[k] for k in ks if k in class_of_key), None)
+        cls = classes.get(cname) if cname else None
+        cls_keys = set(cls["keys"]) if cls else set()
+        mine_cls = sum(1 for r in rows if cls_keys & r["_keys"]) if cls_keys != ks else mine
+        deltas.append({"surname": pubname, "published_in_sources_json": pubn,
+                       "mine_exact_spelling": mine, "delta_exact": mine - pubn,
+                       "mine_variant_class": mine_cls,
+                       "variant_class": cls["display"] if cls and cls_keys != ks else None,
+                       "delta_class": mine_cls - pubn})
     unrec = []
     for spell, (cls, why) in sorted(UNRECORDED_NEAR_VARIANTS.items()):
         ks = keys_of(spell)
@@ -621,7 +639,7 @@ def build():
                             f"({100*facts['rows_with_any_surname_list']/facts['rows']:.0f}%) publish any "
                             "surnames[] list at all, so a zero count is mostly absence of evidence."),
     }
-    nonzero = [d for d in deltas if d["delta"] != 0]
+    nonzero = [d for d in deltas if d["delta_exact"] != 0]
     C("X-DNA-04",
       "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE REPRODUCED FROM THE FILE",
       "\"Surname mentions across all 8,919 matches (name + ancestor + surname-list fields): "
@@ -629,11 +647,15 @@ def build():
       "Hatton 14 - Brunner 12 - McDermott 6 - Bybee/Biby 6/3 - Brunton 3 - Knotts 2 - Bouse 1 - "
       "Brouse 0 - Mehling 0 - Birkinbine 0.\"",
       "record/sources.json, the FTDNA Family Finder source, transcription field (id withheld: it embeds the kit number)",
-      "Under the normalisation rule stated above, MY counts are: " +
-      ", ".join(f"{d['surname']} {d['mine']}" for d in deltas) + ". " +
+      "Under the normalisation rule stated above, MY counts for the exact published spelling are: " +
+      ", ".join(f"{d['surname']} {d['mine_exact_spelling']}" for d in deltas) + ". " +
       f"{len(nonzero)} of {len(deltas)} disagree: " +
-      ", ".join(f"{d['surname']} {d['mine']} vs {d['published_in_sources_json']} ({d['delta']:+d})"
-                for d in nonzero) + ".",
+      ", ".join(f"{d['surname']} {d['mine_exact_spelling']} vs {d['published_in_sources_json']} "
+                f"({d['delta_exact']:+d})" for d in nonzero) +
+      ". Counting the whole recorded variant class instead (which is what sources.json's own hedged "
+      "'Stephens/Stephen 133-136' is doing): " +
+      ", ".join(f"{d['surname']} -> {d['mine_variant_class']} ({d['delta_class']:+d})"
+                for d in deltas if d.get("variant_class")) + ".",
       "Every small anchor (Kilgore, Brunner, McDermott, Bybee, Biby, Brunton, Knotts, Bouse, Brouse, "
       "Mehling, Birkinbine) reproduces EXACTLY. Every large one is short by a few. The published rule "
       "is not stated, and four candidate rules were tried against it here - whole-word tokens, raw "
@@ -1018,20 +1040,25 @@ def print_report(q, limit=25):
        f"{sj['chart_surname_classes']} surname classes.")
     _w(f"   COVERAGE: {sj['coverage_caveat']}")
     _w("")
-    _w("   surname                    chart ahns                       matches  as-lastName  best cM  >=20cM  priority line")
+    _w("   ! = surname carried by >1.5% of the 8,919 rows: too common to point at one line on its own")
+    _w("     surname                  chart ahns                       matches  as-lastName  best cM  >=20cM  priority line")
     shown = [r for r in sj["rows"] if r["matches_any_field"] or r["n_chart_persons"]]
     for r in shown[:limit]:
-        _w(f"   {r['surname'][:24]:24s}  {str(r['chart_ahns'])[:30]:30s}  {r['matches_any_field']:7d}  "
+        _w(f"   {'!' if r['common_surname_low_information'] else ' '} "
+           f"{r['surname'][:24]:24s}  {str(r['chart_ahns'])[:30]:30s}  {r['matches_any_field']:7d}  "
            f"{r['matches_as_lastName']:11d}  {r['best_cM']:7d}  {r['cM_ge_20']:6d}  "
            f"{(r['priority_line'] or '')[:28]}")
     if len(shown) > limit:
         _w(f"   ... {len(shown) - limit} more classes (--all)")
     _w("")
     _w("   MY COUNTS vs THE COUNTS record/sources.json PUBLISHES (I inherit none of them):")
-    _w("   surname          published   mine   delta")
+    _w("   surname          published   exact  delta   variant class          class n  delta")
     for d in sj["published_vs_mine"]:
-        flag = "" if d["delta"] == 0 else "   <-- DISAGREES"
-        _w(f"   {d['surname'][:15]:15s}  {d['published_in_sources_json']:9d}  {d['mine']:5d}  {d['delta']:+6d}{flag}")
+        flag = "" if d["delta_exact"] == 0 else "  <-- DISAGREES"
+        cls = d.get("variant_class") or ""
+        cn = f"{d['mine_variant_class']:7d}  {d['delta_class']:+5d}" if cls else " " * 14
+        _w(f"   {d['surname'][:15]:15s}  {d['published_in_sources_json']:9d}  {d['mine_exact_spelling']:5d}  "
+           f"{d['delta_exact']:+5d}   {cls[:20]:20s}  {cn}{flag}")
     _w("")
     _w("   NEAR-VARIANTS DELIBERATELY NOT FOLDED (no spelling in record/ supports them):")
     for u in sj["unrecorded_near_variants_NOT_folded"]:
