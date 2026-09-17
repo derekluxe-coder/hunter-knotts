@@ -762,9 +762,17 @@ def build():
       + " - ahn 11, May Philomena Stephens (notes[0])",
       f"The single strongest row in the file is {top[0]['cM']} cM, longest block {top[0]['longestBlock']}, "
       f"range \"{top[0]['relationshipRange']}\", and its lastName "
+      # THREE outcomes, not two. If the note was never located the comparison
+      # was never made, and saying "is NOT the surname that note names" would
+      # turn a MISS into an affirmative finding - the same defect this block
+      # was rewritten to remove. A check that cannot say "I do not know" will
+      # eventually say something false.
       + ("IS the surname that note names. " if note_names_top else
-         "is NOT the surname that note names - the note points at some other row, "
-         "so the 24 cM gap below is not the whole discrepancy. ")
+         "could NOT be compared to the note's surname, because the note itself "
+         "was not located - treat this line as unverified, not as a mismatch. "
+         if not where_400 else
+         "is NOT the surname that note names - the note points at some other "
+         "row, so the 24 cM gap below is not the whole discrepancy. ")
       + "NO row in the file is 400 cM. "
       f"Only {facts['cM_ge_100']} row(s) exceed 100 cM; the second strongest is {facts['second_cM']} cM.",
       f"24 cM, {100*(424-400)/400:.0f}% understated. Small as a number, load-bearing as provenance: the "
