@@ -1028,20 +1028,27 @@ def build():
          "they do not have to be. Together they bound; alone neither does; neither confirms.")
 
     xs = sorted(xm, key=lambda r: -(r.get("xTotalCentimorgans") or 0))
+    xp = x_path(by_ahn)
+    out["x_inheritance_path"] = xp
     lead("structural_exclusion", 3, max([r["cM"] for r in xs] or [0]),
          f"The {facts['x_matches']} rows where isXMatch is true (X totals "
          f"{', '.join(str(r.get('xTotalCentimorgans')) for r in xs)} cM). Derek is male, so his single "
          "X chromosome came entirely from his mother - ahn 3. Every X match is therefore on the "
          "maternal side and CANNOT be on the Hunter/Mehling paternal side.",
-         "Priority line 5, the Knotts maternal side generally - and it disarms a trap. At least one of "
-         "the three carries a surname close enough to a chart surname that a future session could "
-         "read it as support for a PATERNAL line; by X-inheritance no X match can be on any paternal "
-         "line at all. Which row and which surname are not printed here - the record publishes no "
-         "match names beyond the Biby three - and they do not need to be, because the exclusion is "
-         "categorical rather than case-by-case.",
-         "Treat all 3 rows as maternal-side-only when working ahn 3's ancestry. If any future session "
-         "ever finds an X match cited on a PATERNAL card anywhere in this record, that citation is "
-         "wrong by construction, not by argument, and can be struck without re-reading anything.",
+         "EXACTLY these empty slots, computed from the X-inheritance rule and nothing else - "
+         + ", ".join(f"{a} (beside {n})" for a, n in xp["empty_slots_named"]) +
+         " - and no others anywhere on the chart. Slot 511 is on this list, which is the same slot "
+         "lead #2 points at from the mt side. Priority line 5. NOTE WHAT IS *NOT* ON THE LIST: ahn "
+         "48/49, the subjects of C066 and C067, are on the maternal side but NOT on the X path "
+         "(ahn 48 reaches Derek through ahn 12, a man's father, who transmits no X). An X match "
+         "cannot speak to C066 or C067, however maternal it looks.",
+         "When working any slot in the list above, these 3 rows are admissible evidence; everywhere "
+         "else on the chart they are not, and that is arithmetic rather than judgement. Concretely: "
+         "if a future session ever cites an X match on a paternal card, or on ahn 48/49, that "
+         "citation is wrong by construction and can be struck without re-reading anything. At least "
+         "one of the three carries a surname close enough to a chart surname to invite exactly that "
+         "mistake; which row and which surname are not printed here, because the record publishes no "
+         "match names beyond the Biby three and the exclusion is categorical anyway.",
          "This is the one place in the file where DNA gives a hard EXCLUSION rather than a suggestion, "
          "which is why it scores above much larger autosomal matches.")
 
@@ -1049,18 +1056,23 @@ def build():
     # (ahn 4-15, where a 1C-2C match's common ancestor must sit) carry no sourced event at all.
     _ev_ahns = {e.get("person_ahn") for e in (_load("events.json", []) or [])}
     undoc_near = sorted(a for a in range(4, 16) if a in by_ahn and a not in _ev_ahns)
+    band_filled = sorted(a for a in range(4, 16) if a in by_ahn)
+    band_empty_above = sorted(a for a in range(8, 32) if a not in by_ahn and (a // 2) in by_ahn)
     lead("autosomal_close_enough_to_place", 11, top[0]["cM"],
          f"The single 424 cM row, longest block {top[0]['longestBlock']}, range "
          f"\"{top[0]['relationshipRange']}\". It is {top[0]['cM'] / facts['second_cM']:.1f}x the second "
          f"strongest row in the file and the only row above 100 cM. Its surname is Barrett - a name "
          "record/persons.json already publishes on ahn 11's card, and a name that appears NOWHERE "
          "among the chart's own surnames.",
-         "X-DNA-02 directly. Structurally it bears on the nearest generations: on FTDNA's own "
-         "relationship range the common ancestor sits among Derek's grandparents or "
-         "great-grandparents (ahn 4-15) - and in exactly that band, ahn "
+         "OPEN CONFLICT X-DNA-02 (raised above) directly - the record publishes a cM figure for this "
+         "very match that is not in the file. Beyond that the target is NOT an empty slot, and saying "
+         "so precisely is the point: on FTDNA's own relationship range the common ancestor sits among "
+         f"Derek's grandparents or great-grandparents, ahn 4-15, and that band is FULLY POPULATED "
+         f"({len(band_filled)}/12 slots filled: {band_filled}); the empty parent slots directly above "
+         f"it number {len(band_empty_above)}. So this match cannot fill anything - it can only TEST "
+         "what is already there. And exactly one person in that band, ahn "
          + (", ".join(f"{a} ({by_ahn[a]})" for a in undoc_near) if undoc_near else "(none)")
-         + " carr" + ("y" if len(undoc_near) != 1 else "ies")
-         + " NO sourced event in record/events.json at all.",
+         + ", carries NO sourced event in record/events.json at all.",
          "Two steps, in order. (a) Correct or withdraw the '400 cM' figure on ahn 11. (b) Pull this "
          "match's In-Common-With list from FTDNA - a SECOND capture, because the held file has no ICW "
          "data at all (X-DNA-08). Whichever known cousins appear in that ICW list place the match on a "
