@@ -927,15 +927,22 @@ def build():
          "This is the one place in the file where DNA gives a hard EXCLUSION rather than a suggestion, "
          "which is why it scores above much larger autosomal matches.")
 
+    # Computed, not asserted: which chart persons in the grandparent/great-grandparent band
+    # (ahn 4-15, where a 1C-2C match's common ancestor must sit) carry no sourced event at all.
+    _ev_ahns = {e.get("person_ahn") for e in (_load("events.json", []) or [])}
+    undoc_near = sorted(a for a in range(4, 16) if a in by_ahn and a not in _ev_ahns)
     lead("autosomal_close_enough_to_place", 11, top[0]["cM"],
          f"The single 424 cM row, longest block {top[0]['longestBlock']}, range "
          f"\"{top[0]['relationshipRange']}\". It is {top[0]['cM'] / facts['second_cM']:.1f}x the second "
          f"strongest row in the file and the only row above 100 cM. Its surname is Barrett - a name "
          "record/persons.json already publishes on ahn 11's card, and a name that appears NOWHERE "
          "among the chart's own surnames.",
-         "X-DNA-02 directly. Structurally it bears on the nearest generations: at this strength the "
-         "common ancestor sits among Derek's grandparents or great-grandparents (ahn 4-15) - the same "
-         "band where growth_queue lists ahn 5, 18, 19, 20 as chart persons with NO sourced event at all.",
+         "X-DNA-02 directly. Structurally it bears on the nearest generations: on FTDNA's own "
+         "relationship range the common ancestor sits among Derek's grandparents or "
+         "great-grandparents (ahn 4-15) - and in exactly that band, ahn "
+         + (", ".join(f"{a} ({by_ahn[a]})" for a in undoc_near) if undoc_near else "(none)")
+         + " carr" + ("y" if len(undoc_near) != 1 else "ies")
+         + " NO sourced event in record/events.json at all.",
          "Two steps, in order. (a) Correct or withdraw the '400 cM' figure on ahn 11. (b) Pull this "
          "match's In-Common-With list from FTDNA - a SECOND capture, because the held file has no ICW "
          "data at all (X-DNA-08). Whichever known cousins appear in that ICW list place the match on a "
