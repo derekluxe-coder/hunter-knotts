@@ -469,9 +469,20 @@ Y_ANCHORS = {"M167/SRY2627 (Derek's terminal branch)": (2658271, "G", "A", "deri
              "U152/PF6570 (excluded by E0204)": (15333149, "C", "T", "ancestral expected"),
              "L21/M529 (excluded by E0204)": (15654428, "C", "G", "ancestral expected")}
 MT_ANCHORS = {"mt 7028 (haplogroup H)": (7028, "C"), "mt 2706 (H)": (2706, "A"),
-              "mt 14766 (H)": (14766, "C"), "mt 13680 (H13)": (13680, "T"),
-              "mt 14872 (H13)": (14872, "T"), "mt 2259 (H13a1)": (2259, "T"),
-              "mt 4745 (H13a1a)": (4745, "G")}
+              "mt 14766 (H)": (14766, "C"),
+              # RUNG LABELS CORRECTED 17 Sep 2026 after an adversarial check. The first version
+              # of this table used 13680+14872 = H13, 2259 = H13a1, 4745 = H13a1a - which is the
+              # labelling record/log.md's own 13 Aug 2026 correction RETRACTED as "shifted by
+              # roughly one level". The corrected ladder, which log.md carries on six maternal
+              # cards, is: 14872 = H13, 2259 = H13a, 4745 = H13a1, 13680 = H13a1a,
+              # 7337 = H13a1a1, 13326 = H13a1a1a. Re-committing the retracted version inside a
+              # tool whose job is to catch exactly this would have been the worst possible place
+              # for it.
+              "mt 14872 (H13)": (14872, "T"), "mt 2259 (H13a)": (2259, "T"),
+              "mt 4745 (H13a1)": (4745, "G"), "mt 13680 (H13a1a)": (13680, "T"),
+              # The two rungs that carry the ladder to Derek's PUBLISHED terminal label. Neither
+              # was checked before today. Both are on the chip, each on two independent probes.
+              "mt 7337 (H13a1a1)": (7337, "A"), "mt 13326 (H13a1a1a)": (13326, "C")}
 
 
 def _calls(path):
@@ -884,8 +895,9 @@ def build():
                       "card mistook for an error. The published numbers are reproducible AND "
                       "should not be read as surname counts. The join below keeps the stricter "
                       "whole-word rule and reports its own numbers.",
-            "checks": f"{best['anchors_reproduced_exactly']}/{best['of']} published anchors "
-                      f"reproduced exactly",
+            # NOTE: no "checks" key. The printer expects that field to be a LIST of per-check
+            # dicts (see A-DNA-01/03); a bare string here crashed print_report. The count lives
+            # in the detail line above.
         })
     else:
         C("X-DNA-04",
@@ -1039,7 +1051,8 @@ def build():
             "headline": "Derek's OWN Y and mt anchors re-derive from his raw 23andMe calls - the "
                         "premise leads #1 and #2 stand on is checked, not assumed",
             "detail": "E0204 claims M167/SRY2627 positive with U106, U152 and L21 explicitly "
-                      "negative; E0171 claims the H > H13 > H13a1 > H13a1a ladder. Each call was "
+                      "negative; record/persons.json (ahn 1) publishes a mutation-by-mutation "
+                      "maternal ladder. Each call was "
                       "read from dna/23andme/y_calls.txt and mt_calls.txt at the ISOGG position "
                       "and compared to the ancestral/derived allele. " +
                       "; ".join(f"{a['marker']} pos {a['position']} call {a['call']} -> {a['verdict']}"
@@ -1048,7 +1061,12 @@ def build():
             "caveat": "ONE RUNG IS NOT RE-DERIVABLE AND THE RECORD SAYS SO ITSELF. persons.json "
                       "(ahn 1) states the chip carries the matriline explicitly only as far as "
                       "H13a1a, and that 'the final terminal digit (H13a1a1) rests on the fuller "
-                      "external analysis previously filed'. So Derek's own H13a1a1 label - the "
+                      "external analysis previously filed'. THAT CAVEAT MAY BE UNNECESSARY: under "
+                      "the CORRECTED rung labelling, position 7337 (H13a1a1) is present on the "
+                      "chip with call A and 13326 (H13a1a1a) with call C, each read twice on "
+                      "independent probes. This tool does NOT assert those are the derived "
+                      "alleles - that needs the rCRS reference read from a source, not recalled - "
+                      "so it is logged as a testable flag, not a finding. So Derek's own H13a1a1 label - the "
                       "thing lead #2's exact-match compares against - is itself one step beyond "
                       "what the raw file proves. Lead #2 is a lead at H13a1a certainty, not at "
                       "H13a1a1 certainty, and the match's own mtFull Sequence is the instrument "
