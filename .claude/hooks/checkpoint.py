@@ -218,7 +218,7 @@ def main() -> int:
         try:
             if not debounce_ok("<bash-scan>"):
                 return 0
-            paths = bash_scan_paths()
+            paths = {p for p in bash_scan_paths() if not reasoned_hold(p)}
             if not paths:
                 return 0
             h = bank(paths)
@@ -234,7 +234,10 @@ def main() -> int:
         paths = durable(changed_paths(payload))
         if not paths:
             return 0
-        due = {p for p in paths if debounce_ok(p)}
+        held = {p for p in paths if reasoned_hold(p)}
+        if held:
+            log("holding for a reasoned commit: " + ", ".join(sorted(held)))
+        due = {p for p in paths - held if debounce_ok(p)}
         if not due:
             return 0
         h = bank(due)
