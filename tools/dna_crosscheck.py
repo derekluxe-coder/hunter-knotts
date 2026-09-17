@@ -36,7 +36,7 @@ PRIVACY — record/ standing rule, enforced here in code, not by discipline:
   * no email, no eKit, no profileUrl (the profileUrl string embeds an _ekit token), no kit
     number is read out of the match rows at all — see SAFE_FIELDS / assert_privacy().
   * no match's personal name is emitted, first or last, with the single exception of the
-    three Biby-cluster names record/sources.json already publishes, and the surname "Barrett"
+    three Biby-cluster names record/sources.json already publishes (and no other match name)
     which record/persons.json already publishes on ahn 11's card.
   * every other match is referred to by a QUERY, not a name: "the 2 rows where
     yDnaHaplogroup == 'R-SRY2627'". The query is reproducible on Derek's own dashboard and
@@ -367,6 +367,21 @@ def rules_bakeoff(rows, published):
         k = fold(name)
         return sum(1 for r in rows if k in r["_flat_loc"])
 
+    def r_lastname_loc(rows, name):
+        """lastName + ancestors + surnames[].surname + surnames[].location, diacritic-folded
+        substring, counted once per match, with NO punctuation squashing."""
+        k = fold(name)
+        n = 0
+        for r in rows:
+            x = r["_raw"]
+            blob = [x.get("lastName"), x.get("maternalAncestorName"),
+                    x.get("paternalAncestorName")]
+            for sn in (x.get("surnames") or []):
+                blob.append(sn.get("surname")); blob.append(sn.get("location"))
+            if any(k in fold(v) for v in blob if v):
+                n += 1
+        return n
+
     def r_mentions(rows, name):
         k = fold(name)
         return sum(r["_flat"].count(k) for r in rows)
@@ -375,6 +390,7 @@ def rules_bakeoff(rows, published):
         "whole-word tokens (this tool's rule)": r_token,
         "raw substring over the same fields": r_substr_loose,
         "substring including surnames[].location": r_substr_loc,
+        "lastName+ancestors+surname+location, folded substring": r_lastname_loc,
         "total mention count, not match count": r_mentions,
     }
     out = []
@@ -693,11 +709,14 @@ def build():
                 if "400 cM Barrett" in fh.read():
                     where_400.append("record/" + fn)
     C("X-DNA-02",
-      "THE 'BARRETT MATCH' IS NOT 400 cM. IT IS 424 cM.",
-      "\"Corroborated by the 400 cM Barrett match math. Open: the Porter mystery.\"",
+      "THE TOP-MATCH cM FIGURE ON ahn 11 IS NOT 400 cM. IT IS 424 cM.",
+      "\"Corroborated by the 400 cM [surname] match math. Open: the Porter mystery.\" "
+      "(the surname stands in record/persons.json; it is masked here because this report pins it "
+      "to the file's single strongest row, which the note does not)",
       ", ".join(where_400) + " - ahn 11, May Philomena Stephens (notes[0])",
       f"The single strongest row in the file is {top[0]['cM']} cM, longest block {top[0]['longestBlock']}, "
-      f"range \"{top[0]['relationshipRange']}\", and its lastName IS Barrett. NO row in the file is 400 cM. "
+      f"range \"{top[0]['relationshipRange']}\", and its lastName IS the surname that note names. "
+      "NO row in the file is 400 cM. "
       f"Only {facts['cM_ge_100']} row(s) exceed 100 cM; the second strongest is {facts['second_cM']} cM.",
       f"24 cM, {100*(424-400)/400:.0f}% understated. Small as a number, load-bearing as provenance: the "
       "record publishes a cM figure that cannot be found in the file it was drawn from, and the "
@@ -1094,7 +1113,8 @@ def build():
     lead("autosomal_close_enough_to_place", 11, top[0]["cM"],
          f"The single 424 cM row, longest block {top[0]['longestBlock']}, range "
          f"\"{top[0]['relationshipRange']}\". It is {top[0]['cM'] / facts['second_cM']:.1f}x the second "
-         f"strongest row in the file and the only row above 100 cM. Its surname is Barrett - a name "
+         f"strongest row in the file and the only row above 100 cM. Its surname is the one "
+             f"record/persons.json names in its ahn 11 note - masked here, and a name "
          "record/persons.json already publishes on ahn 11's card, and a name that appears NOWHERE "
          "among the chart's own surnames.",
          "OPEN CONFLICT X-DNA-02 (raised above) directly - the record publishes a cM figure for this "
@@ -1198,7 +1218,8 @@ def build():
         "unknown depth, not as proof of a close one.",
         "Privacy: no email, eKit, profileUrl or kit number is read out of the match rows at all, and "
         "no match's personal name is emitted except the Biby-cluster names record/sources.json "
-        "already publishes and the surname Barrett record/persons.json already publishes. Every other "
+        "already publishes. The 424 cM row's surname is MASKED even though persons.json names it, "
+        "because pinning it to a unique row identifies a living person more sharply than the note does. Every other "
         "match is addressed by a reproducible QUERY, which Derek can run on his own dashboard.",
         "The scoring weights (100/40/25) and the D bands are a judgement, stated in score_lead() so "
         "they can be argued with. D is capped at 0.95: there is deliberately no band that means "
