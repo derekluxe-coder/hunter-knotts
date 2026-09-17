@@ -737,7 +737,11 @@ def build():
     # rather than assumed, and only the boolean is carried forward.
     note_pat = re.compile(r"400\s*cM\s+([A-Za-z][A-Za-z'\-]+)\s+match")
     where_400, note_names_top = [], False
-    top_keys = keys_of(top[0].get("lastName") or "")
+    # _lastname_keys, NOT a fresh keys_of(row["lastName"]): the row dict is
+    # built from SAFE_FIELDS and does not carry a plain "lastName", so
+    # re-deriving it here silently yields an empty set and the comparison
+    # below can then only ever answer "no" - a check that cannot fail.
+    top_keys = top[0].get("_lastname_keys") or set()
     for fn in ("persons.json", "persons_joined.json", "prose.json"):
         p = os.path.join(REC, fn)
         if os.path.exists(p):
