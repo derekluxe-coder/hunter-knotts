@@ -72,25 +72,53 @@ NOISE_MARKERS = (
 # transcript: it skips "Go.", "...correct? Just making sure...", and "what can
 # I expect to happen...", and still fires on the bloat/audit message.
 SHORT_MSG_CHARS = 300
+
+# 17 Sep, second pass — TWO HOLES IN THE FIRST VERSION, BOTH FOUND BY ASKING
+# WHAT IT WOULD WRONGLY SKIP RATHER THAN WHAT IT WOULD CATCH.
+#
+# (1) "no", "nope", "stop" and "wait" were in this set. A bare "No." can be the
+#     most load-bearing thing Derek ever says - it is a veto, not an
+#     acknowledgement - and skipping it is precisely the failure this gate
+#     exists to prevent. They are removed. An affirmation is safe to skip
+#     because it adds no instruction; a refusal is not.
+# (2) a SHORT QUESTION was skipped wholesale, but a challenge is usually phrased
+#     as one: "Why are you still using the wrong county?" is a correction
+#     wearing a question mark. So a short question is only skipped when it
+#     carries no challenge marker.
 ACK_OR_AUTH = {
     "go", "go ahead", "yes", "yep", "yeah", "y", "ok", "okay", "k", "sure",
     "proceed", "continue", "do it", "make it so", "confirmed", "correct",
     "thanks", "thank you", "ty", "great", "good", "nice", "perfect",
-    "sounds good", "agreed", "approved", "no", "nope", "stop", "wait",
+    "sounds good", "agreed", "approved",
 }
+
+# a short question containing any of these is a CHALLENGE, and challenges are
+# corrections however politely they are punctuated
+CHALLENGE = (
+    "why are you", "why did you", "why is", "why isn't", "why aren't",
+    "why would you", "why not", "aren't you", "arent you", "shouldn't you",
+    "shouldnt you", "didn't you", "didnt you", "don't you", "dont you",
+    "are you sure", "is that right", "really?", "what happened to",
+    "instead of", "thought you", "said you", "i asked", "again?",
+    "still ", "wrong", "mistake", "no doubt", "respect",
+)
 
 
 def is_corrective(text):
     """True when a human message plausibly carries a correction to absorb.
 
-    Fails SAFE: unknown shapes count as corrective.
+    Fails SAFE in three ways: an unknown shape counts; anything at or above the
+    length threshold counts; and a short question counts if it challenges.
     """
     t = " ".join(text.split())
+    low = t.lower()
     bare = t.strip().strip(".!,").lower()
     if bare in ACK_OR_AUTH:
         return False
+    if any(c in low for c in CHALLENGE):
+        return True  # a challenge is a correction, question mark or not
     if len(t) < SHORT_MSG_CHARS and "?" in t:
-        return False  # a short question asks; it does not correct
+        return False  # a short question that asks rather than challenges
     return True
 
 
