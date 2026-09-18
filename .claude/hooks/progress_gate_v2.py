@@ -253,6 +253,25 @@ def selftest() -> int:
     LEDGER = tmp / "queue_ledger.json"
     results.append(("movements since 150", [m["via"] for m in movements_since(150.0)] == ["N047"]))
     results.append(("no movements since 300", movements_since(300.0) == []))
+
+    # 18 Sep 2026: an undo must never buy a clean stop.
+    led_r = {"movements": [
+        {"slot": 98, "action": "FILLED", "via": "E0332", "ts_epoch": 100.0},
+        {"slot": 98, "action": "REOPENED", "via": "E0332", "ts_epoch": 200.0}]}
+    (tmp / "reopen.json").write_text(json.dumps(led_r), encoding="utf-8")
+    LEDGER = tmp / "reopen.json"
+    results.append(("a REOPENED movement is NOT progress",
+                    movements_since(150.0) == []))
+    results.append(("a closure in the same window still IS progress",
+                    [m["action"] for m in movements_since(50.0)] == ["FILLED"]))
+    results.append(("progress_only=False still sees the whole history",
+                    len(movements_since(50.0, progress_only=False)) == 2))
+    led_u = {"movements": [
+        {"slot": 7, "action": "SOMETHING_NEW", "via": "X", "ts_epoch": 200.0}]}
+    (tmp / "unknown.json").write_text(json.dumps(led_u), encoding="utf-8")
+    LEDGER = tmp / "unknown.json"
+    results.append(("an unrecognised action fails safe (not counted)",
+                    movements_since(150.0) == []))
     (tmp / "bad.json").write_text("{not json", encoding="utf-8")
     LEDGER = tmp / "bad.json"
     try:
