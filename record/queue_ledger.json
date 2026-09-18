@@ -754,36 +754,6 @@
    "round": 23
   },
   {
-   "slot": 120,
-   "generation": 7,
-   "side": "father",
-   "child_ahn": 60,
-   "child": "Eli Hatton",
-   "child_events": [],
-   "child_has_events": false,
-   "route_hint": "American (FamilySearch/NARA/county)",
-   "negatives_logged": [],
-   "child_open_conflicts": [],
-   "priority_rank": 4,
-   "priority_line": true,
-   "round": 24
-  },
-  {
-   "slot": 121,
-   "generation": 7,
-   "side": "mother",
-   "child_ahn": 60,
-   "child": "Eli Hatton",
-   "child_events": [],
-   "child_has_events": false,
-   "route_hint": "American (FamilySearch/NARA/county)",
-   "negatives_logged": [],
-   "child_open_conflicts": [],
-   "priority_rank": 4,
-   "priority_line": true,
-   "round": 25
-  },
-  {
    "slot": 122,
    "generation": 7,
    "side": "father",
@@ -2062,11 +2032,31 @@
    "ts_epoch": 1789695145.449234,
    "session": "1b020009-29a5-45b8-b008-6a120d162634",
    "chain": "738636e4bc76e3c526697044bbad8da2fb70d8914ccb28df8063b9ddf9c5dd89"
+  },
+  {
+   "slot": 120,
+   "action": "FILLED",
+   "via": "E0344",
+   "kind": "event",
+   "ts": "2026-09-18T18:05:18",
+   "ts_epoch": 1789769118.802244,
+   "chain": "9fe0449699f9c72c0bb4eec7e4fe6b16628c0ad84d17fe5a3eecbcdcb74f069b"
+  },
+  {
+   "slot": 121,
+   "action": "FILLED",
+   "via": "E0344",
+   "kind": "event",
+   "ts": "2026-09-18T18:05:19",
+   "ts_epoch": 1789769119.137449,
+   "chain": "8229ef566363ad26550ac94ada95bd9f468e7bf0d94814782493ee36dbbd25e8"
   }
  ],
  "closed_slots": [
   98,
-  99
+  99,
+  120,
+  121
  ],
  "summary_note": "a slot closes only via a registered event id or a logged negative id, validated against record/ at close time (progress-gate v2 reads movements)"
 }
