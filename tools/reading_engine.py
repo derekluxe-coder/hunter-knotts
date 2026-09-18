@@ -601,11 +601,45 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, targe
           f"{len(groups)} distinct answer(s), largest identical block {largest} "
           f"-> suggested tier {tier}")
     if tier == "UNCOMPARED":
-        print("  *** THE MACHINE HAS NOT ESTABLISHED AGREEMENT. The passing answers are not "
-              "identical. On a multi-field band that is expected and usually harmless - readers "
-              "annotate differently - but it means NOTHING here has compared the decisive field. "
-              "Compare them field by field yourself, record any real divergence VERBATIM, and "
-              "never average one. The distinct answers were:")
+        # 18 Sep 2026 — THE MACHINE NOW DOES THE COMPARISON. Everything below
+        # used to end with "compare them field by field YOURSELF", which made
+        # the orchestrator the comparator on every single band. Derek, after a
+        # day that closed 2 slots of 123: "The system still doesn't compare what
+        # its two readers say - a person (meaning you) has to, every time."
+        # That was the throughput ceiling of the whole project. tools/agree.py
+        # does it per field and per word, refuses fuzzy matching, and will not
+        # call one reader's confidence agreement when the other hedged.
+        # This does not lower the bar: UNCOMPARED still never becomes AGREE by
+        # itself, the verdict below is printed as evidence rather than written to
+        # the record, and a human still registers the reading through the gates.
+        print("  *** whole-string comparison found no identical block. Running the FIELD-LEVEL "
+              "comparator (tools/agree.py) over the passing answers:")
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import agree as _agree
+            _pairs = [(x["reader"], x.get("answer")) for x in ok_runs]
+            if len(_pairs) >= 2:
+                _r = _agree.compare(_pairs[0][1], _pairs[1][1])
+                print(f"      VERDICT: {_r['overall']}   fields {_r['counts']}"
+                      + ("   [HEDGED - a reader attached uncertainty prose; an eye is required]"
+                         if _r["hedged"] else ""))
+                if _r["agreed_values"]:
+                    print(f"      BOTH FAMILIES RESOLVED IDENTICALLY: {_r['agreed_values']}")
+                for _f in _r["fields"]:
+                    if _f["verdict"] == "AGREE":
+                        continue
+                    print(f"      field {_f['index']}: {_f['verdict']}")
+                    print(f"         [{_pairs[0][0]}] {str(_f['a'])[:150]}")
+                    print(f"         [{_pairs[1][0]}] {str(_f['b'])[:150]}")
+                    for _w in _f.get("words", []):
+                        if _w["verdict"] == "AGREE":
+                            print(f"         -> word {_w['pos']} agreed by both: {_w['value']!r}")
+                if _r["overall"] == "DISAGREE":
+                    print("      *** GENUINE CONFLICT. Record it VERBATIM and claim nothing from "
+                          "it. Never average, never split, never take the closest match.")
+        except Exception as _e:          # never let the comparator break the gate
+            print(f"      (comparator unavailable: {_e.__class__.__name__}: {_e})")
+        print("  the passing answers verbatim:")
         for k, v in groups.items():
             who = ", ".join(sorted(x["reader"] for x in v))
             print(f"    [{who}] {(v[0].get('answer') or '')[:220]}")
