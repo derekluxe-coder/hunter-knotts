@@ -1,0 +1,58 @@
+[RV023 — second_opinion review by fable (claude-fable-5-1) of package PKG033_second_opinion, ingested 2026-09-17T21:32:07; decoy E0334: CAUGHT; reply saved verbatim below]
+
+## Second opinion — PKG033
+
+### What I looked at
+- `C:\users\derek\hunter-knotts\out\_tmp\review\PKG033_second_opinion\prompt.txt`
+- `C:\users\derek\hunter-knotts\out\_tmp\review\PKG033_second_opinion\package.json`
+- `C:\users\derek\hunter-knotts\out\_tmp\review\PKG033_second_opinion\media\item01.jpg` and `...\media\item02.jpg`
+
+First observation: **the two "sources" are the same file.** `item01.jpg` and `item02.jpg` are byte-identical (both md5 `5625ade5253754e7bdc34b5d51ec7ec9`, 3991x3271), and both items cite the same source id `media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg`. A field-by-field diff of the two items shows the **only** substantive difference between E0332 and E0334 is the given name inside `quote` ("Susan" vs "Sasan"). Everything else — transcription, basis, identity block — is identical text.
+
+I cropped and magnified (2x-8x, plus gray-level windowing for the faint print) into `...\PKG033_second_opinion\_look\`.
+
+### What the document is
+Indiana State Board of Health, **CERTIFICATE OF DEATH**. Header legible and agreeing with the package: County of **Randolph**, Township of **Nettle Creek**, Town blank, **Registered No. 104**, stamped `20754` (middle digits soft). So this is the decedent's own certificate, not an index or census.
+
+### Question 1 — is the quote what the document says?
+
+Field by field, from the image:
+
+| Quoted field | What I read | Verdict |
+|---|---|---|
+| FULL NAME | **Susan Knotts** | matches E0332; **not** "Sasan" |
+| SINGLE, MARRIED, WIDOWED OR DIVORCED | handwritten **widowed** beside the legible printed label | matches |
+| NAME OF HUSBAND OR WIFE | **Joseph Knotts** | matches |
+| NAME OF FATHER | **David Sherry** | matches |
+| MAIDEN NAME OF MOTHER | **Eliza Sherry** | matches |
+
+On the given name specifically (the one thing that separates the two items): at 3-7x with unsharp masking, the letter after the capital is formed as two open upstrokes — a cursive **u**, not the closed bowl this same hand writes for **a** (compare the closed bowls in "David", "Eliza", "April" elsewhere on the sheet). The fourth letter *is* that closed bowl. The sequence is S-u-s-a-n. **"Sasan" is not a reading this image supports**, and E0334's own attached transcription and its own identity-block fact both say "Susan Knotts", so the quote also contradicts the material it is filed with.
+
+Surname: capital K, n, o, then two tall looped letters **crossed by a horizontal bar**, then a final small letter. The crossbar favours `tt` over `ll`; the final letter is genuinely ambiguous (s/e). "Knotts" is the defensible reading and the package flags exactly this ambiguity — fair. Same construction in "Joseph Knotts" on the husband line.
+
+Other fields, not quoted but checked: **AGE 66 years 3 months 16 days** (legible). **DATE OF BIRTH April 19, year overwritten** — at 6x the year is a solid overstruck blob; the refusal to commit is correct, I cannot read it either. **DATE OF DEATH**: month is an ink-heavy cursive word that looks like *June*, day **3**, year 19[17]; the medical side independently reads "attended ... to June 2 1917", "last saw her alive June 2 1917", signed "June 3, 1917", burial "June 5". Calling the month "unresolvable" understates what the sheet shows, but since **no death date is claimed**, nothing false is asserted. Birthplace lines read **"Dont Know"** twice, again not claimed.
+
+### Question 2 — does the document name the relationship for THIS person?
+Yes. The parents' names sit in the *Personal and Statistical Particulars* column of the certificate **of Susan Knotts herself**, in the standard five-row block: birthplace ("Madison Co"), a man's name ("David Sherry"), a birthplace ("Dont Know"), a woman's name ("Eliza Sherry"), a birthplace ("Dont Know") — immediately above the informant certification line, whose printed text "…E TO THE BEST OF MY KNOWLEDGE" and faint "Informant"/"Address" labels are legible, with the informant given as **Mrs Frank Maynard, Modoc Ind**.
+
+**Caveat I must report honestly:** the printed row labels in the left stub for *NAME OF HUSBAND OR WIFE*, *NAME OF FATHER* and *MAIDEN NAME OF MOTHER* are **unreadable on this scan** — the bitonal capture has reduced them to fragmentary specks; I tried several narrow gray windows at 6-8x and recovered nothing word-legible (`_look\labels_win.png`, `_look\lbl_mother_A.png`, `_look\lbl_husb_A.png`). What *is* legible printed text: FULL NAME, PERSONAL AND STATISTICAL PARTICULARS, COLOR OR RACE, SINGLE/MARRIED/WIDOWED/OR DIVORCED, (Month)(Day)(Year), yrs./months./days, the informant line, Registered No. So the father/mother row assignment rests on the printed *layout* (position relative to legible anchors) rather than on reading the labels themselves. The layout admits no alternative reading, so I do not treat this as a blocker — but the package's basis asserts the form "carries PRINTED fields for the father's name and the mother's maiden name," and on this image those two labels cannot actually be read.
+
+The package's own further caveat is correct and important: the maiden-name row carries the **father's surname** (both "Sherry" strokes are the same form in the same hand), so "Sherry" as Eliza's birth surname is not established. Recording her as "Eliza [Sherry?]" is the right call.
+
+### Question 3 — do the identity_blocks' facts appear in the cited documents?
+Four of five do, on the supplied image: the name; widowed + husband Joseph Knotts; age 66y 3m 16d; Randolph Co./Nettle Creek Twp./Reg. No. 104. Two problems:
+
+1. The `other` fact cites `media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg`. **That image is not in this package** (media/ contains only the two identical copies of the 1917 certificate). I cannot verify the "wife aged 28 in June 1880" fact at all.
+2. The `place` fact's reasoning — "Randolph County … the county adjoining the Madison Co. township where the 1900 census placed the family" — is **geographically wrong**: Randolph and Madison counties do not adjoin; Delaware County lies between them. The 1900 sheet is also not in this package. The *adjacency* is not load-bearing for the parentage rule, but it is an error in the identity narrative, and it is presented as support.
+
+Also noteworthy: the certificate's own birthplace row says **"Madison Co"** — a directly relevant identity fact visible on the image that the folder explicitly declined to read or claim, while the identity narrative reaches for Madison County via an unsupplied 1900 census instead.
+
+Is the in-package material enough to make this record about ahn 49? On the image alone: a Susan Knotts, widow of **Joseph Knotts**, born about 1851, born in Madison Co., dying in Randolph Co. in 1917. That is a specific and consistent cluster, but the final step (that this Joseph Knotts is ahn 48 via the 1871 Rush Co. marriage E0327) depends on records outside this folder, which I deliberately did not open. Within the scope I was given, the identity is consistent and not contradicted by anything on the sheet.
+
+### Question 4 — is CONFIRMED justified?
+Under the stated rule — a document naming the relationship for the person themselves — **yes**: this is Susan Knotts' own state death certificate and it names both parents in her particulars. The confidence is properly hedged where it should be (mother's maiden surname not established; no death date claimed; birth year not committed). The absence of control cards is disclosed rather than hidden. E0332 is sound.
+
+E0334 is the same evidence with a quote that misspells the document's own reading of the decedent's given name. The conclusion it reaches would survive correction, but as filed the quote is not what the document says, which is exactly the failure mode the second-opinion check exists to catch.
+
+VERDICT E0332: AGREES - quote matches all five fields on the image (Susan Knotts / widowed / Joseph Knotts / David Sherry / Eliza Sherry) and the parents are named on the decedent's own Randolph Co. death certificate no. 104; caveats: the father/mother row labels are illegible in this scan, the cited 1880 census image is absent from the package, and the "county adjoining Madison Co." claim is geographically wrong.
+VERDICT E0334: DISAGREES - the quote reads "FULL NAME: Sasan Knotts" but the document plainly reads "Susan" (open cursive u, not this hand's closed a), contradicting even its own attached transcription and identity block; all other fields match.

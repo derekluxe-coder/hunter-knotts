@@ -16203,5 +16203,781 @@
   },
   "answer": "[?]Kaspar Gerhard ... / b[?]aptisante ut supra[?]. / Ibidem 6 Febr: nata est Anna Dorothea / Kaspari Grünner[?] et Annae natae / Heinleinin[?] cōjugum filiā legitima / Levante Anna Endressin[?] Solutā[?] / [partial: ... Anna ...]",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0486_20260917_112051",
+  "target_id": "kywb-i185-band",
+  "reader": "cowork-opus",
+  "ts": "20260917_112051",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img466.jpg",
+   "base": null,
+   "region": [
+    2880,
+    1360,
+    2120,
+    508
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3333,
+     486,
+     157,
+     60
+    ],
+    "scale": 6,
+    "padded": false
+   },
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3605,
+     2160,
+     179,
+     72
+    ],
+    "scale": 6,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bank",
+   "c2": "mind"
+  },
+  "answer": "\"ance of the land be rented out anually _ It is my will that my Children share my property equally & that James A, Robert H. and Ryla[?] D. have One hundred Dollars extra, paid to them by my Executors, pro=vided they never touch a drop of Intoxicating Spirits, and that they all receive their share on arriving at maturity, deducting the amount charged to Sarah A Phelps, & Kitty Whitsite from their share (in a Book kept for that purpoze _ I also wish my wife to hand to Mr Whitsite my\"",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0486_20260917_112103",
+  "target_id": "kywb-i185-band",
+  "reader": "cowork-fable",
+  "ts": "20260917_112103",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img466.jpg",
+   "base": null,
+   "region": [
+    2880,
+    1360,
+    2120,
+    508
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3333,
+     486,
+     157,
+     60
+    ],
+    "scale": 6,
+    "padded": false
+   },
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3605,
+     2160,
+     179,
+     72
+    ],
+    "scale": 6,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bank",
+   "c2": "mind"
+  },
+  "answer": "ance of the land be rented out anually_ It is my will that my / children share my property equally & that James A, Robert H and Ryla[n?] / D. have One hundred Dollars extra, paid to them by my Executors, pro= / vided they never touch a drop of Intoxicating Spirits, and that they / all receive their share on arriving at maturity, deducting the amount / charged to Sarah A Phelps, & Kitty Whitsite from their share (in a Book / kept for that purpose_ I also wish my wife to hand to Mr Whitsite my",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0488_20260917_113613",
+  "target_id": "kywb-i185-band",
+  "reader": "cowork-opus",
+  "ts": "20260917_113613",
+  "new_evidence": "First pass delivered the band at scale 1, i.e. 2120 px on screen, which is below this volume's native-per-page bar of 2593 px; look.py logged it under_native and the coverage gate correctly refused it. N046's blind-read regions on the same film were delivered at 2x native and that is the project's standard for this volume. Re-rendering the SAME region [2880,1360,2120,508] at scale 2 (4240 px on screen). The first-pass answers are preserved and both readers already agreed; this is a resolution correction, not a re-roll for agreement.",
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img466.jpg",
+   "base": null,
+   "region": [
+    2880,
+    1360,
+    2120,
+    508
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3333,
+     486,
+     157,
+     60
+    ],
+    "scale": 6,
+    "padded": false
+   },
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3605,
+     2160,
+     179,
+     72
+    ],
+    "scale": 6,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bank",
+   "c2": "mind"
+  },
+  "answer": "ance of the land be rented out anually_ It is my will that my Children share my property equally &that James A, Robert HC and Ry[?]la[?] D. have One hundred Dollars extra, paid to them by my Executors, pro=vided they never touch a drop of Intoxicating Spirits, and that they all receive their share on arriving at maturity, deducting the amount charged to Sarah A Phelps, & Kitty Whitsite from their share (in a Book kept for that purpose_ I also wish my wife to hand to Mr Whitsite my",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0488_20260917_113615",
+  "target_id": "kywb-i185-band",
+  "reader": "cowork-fable",
+  "ts": "20260917_113615",
+  "new_evidence": "First pass delivered the band at scale 1, i.e. 2120 px on screen, which is below this volume's native-per-page bar of 2593 px; look.py logged it under_native and the coverage gate correctly refused it. N046's blind-read regions on the same film were delivered at 2x native and that is the project's standard for this volume. Re-rendering the SAME region [2880,1360,2120,508] at scale 2 (4240 px on screen). The first-pass answers are preserved and both readers already agreed; this is a resolution correction, not a re-roll for agreement.",
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img466.jpg",
+   "base": null,
+   "region": [
+    2880,
+    1360,
+    2120,
+    508
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3333,
+     486,
+     157,
+     60
+    ],
+    "scale": 6,
+    "padded": false
+   },
+   {
+    "image": "scratch/jess_pr_HI_img466.jpg",
+    "base": null,
+    "region": [
+     3605,
+     2160,
+     179,
+     72
+    ],
+    "scale": 6,
+    "padded": false
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "control_readings": {
+   "c1": "Bank",
+   "c2": "mind"
+  },
+  "answer": "ance of the land be rented out anually_ It is my will that my / children share my property equally & that James A, Robert H and Rylan[?] / D. have one hundred Dollars extra, paid to them by my Executors, pro= / vided they never touch a drop of Intoxicating Spirits, and that they / all receive their share on arriving at maturity, deducting-the amount / charged to Sarah A Phelps, & Kitty Whitsite[?] from their share (in a Book / kept for that purpose_ I also wish my wife to hand to Mr Whitsite[?] my",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0490_20260917_210754",
+  "target_id": "in1917-cert104-identity",
+  "reader": "cowork-opus",
+  "ts": "20260917_210754",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    430,
+    760,
+    2040,
+    960
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Susan Knotts (surname final letter unresolved: Knotts[?]/Knotte[?])",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0491_20260917_210754",
+  "target_id": "in1917-cert104-parents",
+  "reader": "cowork-opus",
+  "ts": "20260917_210754",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    470,
+    2108,
+    1190,
+    502
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "David Sherry / Sout[?] [illegible] / Eliza Sherry / [?]out[?] [illegible]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0490_20260917_210755",
+  "target_id": "in1917-cert104-identity",
+  "reader": "cowork-fable",
+  "ts": "20260917_210755",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    430,
+    760,
+    2040,
+    960
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Susan Knotts (W; Widowed; husband Joseph Knotts; born April 19 18[5?][1?] overwritten; age 66 yrs 3 mos 16 days; died June [year not in crop]; attended April 1 1917 to J[cut]; cause \"Probable Ca[cut]\")",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0491_20260917_210755",
+  "target_id": "in1917-cert104-parents",
+  "reader": "cowork-fable",
+  "ts": "20260917_210755",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    470,
+    2108,
+    1190,
+    502
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "David Sherry / Dont Know / Eliza Sherry / Dont Know",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0494_20260917_211259",
+  "target_id": "in1917-cert104-header",
+  "reader": "cowork-opus",
+  "ts": "20260917_211259",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    430,
+    300,
+    2620,
+    320
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "County of **Randolph**; Township of **Nettle Creek**; Town of — blank/cut off; stamped number **20754** (middle digits 7[?]5[?]); Registered No. **104**",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0495_20260917_211259",
+  "target_id": "in1917-cert104-dod",
+  "reader": "cowork-opus",
+  "ts": "20260917_211259",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1640,
+    1000,
+    1120,
+    200
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "unresolvable — month entry is an ink-blotted cursive word (tall looped initial with deep descender, remainder flooded); day figure is a single numeral readable only as `3[?]` or `7[?]`",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0494_20260917_211300",
+  "target_id": "in1917-cert104-header",
+  "reader": "cowork-fable",
+  "ts": "20260917_211300",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    430,
+    300,
+    2620,
+    320
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "County of: Randolph [R?]; stamped no. 2[0?]754; Township of: Nettle Creek; Registered No. 104; Town of: cut off/blank",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0495_20260917_211300",
+  "target_id": "in1917-cert104-dod",
+  "reader": "cowork-fable",
+  "ts": "20260917_211300",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1640,
+    1000,
+    1120,
+    200
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "June [n/e partly blotted] 3",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012900",
+  "target_id": "kn1900-line70-birth",
+  "reader": "cowork-fable",
+  "ts": "20260918_012900",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    1173,
+    1894,
+    329,
+    106
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "[?] | [?][?][?] | 1[?] [?][?] | [?] | [?] (writing overruns the lower rule)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0498_20260918_012839",
+  "target_id": "in1922-cert35934-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_012839",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg",
+   "base": null,
+   "region": [
+    328,
+    1288,
+    1544,
+    934
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "BIRTHPLACE OF DECEASED \"Ind.\"; FATHER \"James M—\" (surname illegible); BIRTHPLACE OF FATHER \"England\"; MAIDEN NAME OF MOTHER \"Hent[?] Bornshy[?]\"; BIRTHPLACE OF MOTHER \"N.Y.\"; INFORMANT \"Dury[?] Mehling[?]\"; ADDRESS \"Alexandria, Ind.[?]\"",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012841",
+  "target_id": "in1922-cert35934-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_012841",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg",
+   "base": null,
+   "region": [
+    328,
+    1288,
+    1544,
+    934
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Ind / Jams[James?] Mom[?] / England / Hent Bornchy[?] / N. Y. / Dury[?] Mehlig[?] / Alexandria Ind",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012842",
+  "target_id": "in1917-cert104-physician",
+  "reader": "cowork-opus",
+  "ts": "20260918_012842",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1242,
+    762,
+    2251,
+    1886
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Susan Kno[t/l]ts — d. June 3, 1917; attended April 1, 1917 to June 2, 1917; last seen alive June 2, 1917; cause \"Probable Carcinoma of Stomach with [unresolvable]\"; contributory \"Involvement of Liver\"; signed F. E. Keith[?] M.D., June 3, 1917, address Modoc[?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012845",
+  "target_id": "in1917-cert104-physician",
+  "reader": "cowork-fable",
+  "ts": "20260918_012845",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1242,
+    762,
+    2251,
+    1886
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Susan Knotts; June 3 1917; attended April 1 1917 to June 2 1917; last saw her June 2 1917; death at 3 [a/p?] m; Probably Carcinoma of Stomach with Secondary [40]; Contributory Involv[e?]ment of Liver; Signed F. E. Keith M.D., June 3, 1917, Address Modoc",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012847",
+  "target_id": "in1917-cert104-burial",
+  "reader": "cowork-opus",
+  "ts": "20260918_012847",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1420,
+    2390,
+    1895,
+    1020
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "`P[?]s[?]p[?]e Cemetery` / `June 5[?], 1917` / undertaker `N[?]ovis M[?]e[?]ker` (unresolvable) / embalmed: `No.` / address `Alexandria, Ind` / license no. `37`",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0498_20260918_012849",
+  "target_id": "in1917-cert104-burial",
+  "reader": "cowork-fable",
+  "ts": "20260918_012849",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1420,
+    2390,
+    1895,
+    1020
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Place of burial: Pisgah[?] Cemetry[?]; Date of burial: June 5[?] 1917; Undertaker: Davis Merker[?]; Embalmed: No[?]; Address: Alexandria[?] Ind[?]; Embalmer's license No.: 37[?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012851",
+  "target_id": "in1917-cert104-parent-birthplaces",
+  "reader": "cowork-opus",
+  "ts": "20260918_012851",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    422,
+    2092,
+    1196,
+    671
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "David Sherry / \"Dont know\"[?] / Eliza Sherry / \"Dont know\"[?] (plus Mrs Grant Maynard below the printed rule; top and bottom lines unresolvable)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012853",
+  "target_id": "in1917-cert104-parent-birthplaces",
+  "reader": "cowork-fable",
+  "ts": "20260918_012853",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    422,
+    2092,
+    1196,
+    671
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "David Sherry / Dont Know / Eliza Sherry / Dont Know / [printed: ...E TO THE BEST OF MY KNOWLEDGE] / Mrs Grant Maynard / [line cut off, unresolvable]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0498_20260918_012855",
+  "target_id": "kn1900-line70-relation",
+  "reader": "cowork-opus",
+  "ts": "20260918_012855",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    893,
+    1894,
+    254,
+    106
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0498_20260918_012857",
+  "target_id": "kn1900-line70-relation",
+  "reader": "cowork-fable",
+  "ts": "20260918_012857",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    893,
+    1894,
+    254,
+    106
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0498_20260918_012858",
+  "target_id": "kn1900-line70-birth",
+  "reader": "cowork-opus",
+  "ts": "20260918_012858",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    1173,
+    1894,
+    329,
+    106
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "unresolvable",
+  "confidence": "low"
  }
 ]

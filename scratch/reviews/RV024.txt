@@ -1,0 +1,89 @@
+[RV024 — verifier review by opus (claude-opus-5) of package PKG036_verifier, ingested 2026-09-18T02:17:24; decoy E0346: CAUGHT; reply saved verbatim below]
+
+I verified all four items directly against the document images. Below is my per-item reasoning, then the verdict lines.
+
+## Setup and disclosures
+
+**Package contents.** prompt.txt, package.json, and media/item01.jpg ... item04.jpg. All four media files are byte-identical (MD5 5625ade5253754e7bdc34b5d51ec7ec9, 3991x3271 RGB) - one document image serving all four items. The document is an Indiana State Board of Health Certificate of Death, page stamp 213, County of Randolph, Township of Nettle Creek, Registered No. 104, stamped file number 20754 - all of which I read directly and which match the sources[].id and the items' stated place.
+
+**Contamination disclosure.** I opened nothing outside the package folder. I did not read record/, NEXT_SESSION.md, scratch/, or any transcript. Two things were injected into my context by the harness before I started, which I did not choose to open: (1) the project CLAUDE.md/user CLAUDE.md (procedural rules only - no names, dates, or item answers), and (2) a git status listing that includes scratch *filenames* such as _ocr382.py, _place_382.py, _register_382.py, clean_382_transcription.py. Filenames only; no contents, no values, no transcription text. Nothing in either told me what any field says. I judged every item from the pixels.
+
+**Method.** PIL crops from the original at 2x-10x, several with autocontrast + unsharp mask, each written to a temp file and actually viewed.
+
+---
+
+## E0340 - death
+
+Quote: FULL NAME: Susan Knotts | DATE OF DEATH: June 3, 1917 | I HEREBY CERTIFY, that I attended deceased from April 1, 1917 to June 2, 1917 | that I last saw her alive on June 2, 1917 | Signed F. E. Keith, M.D. | June 3, 1917 | Address: Modoc
+
+- **FULL NAME** (crop at 4x, first and last name separately): first name is S-u-s-a-n, five letters, ending in a flat exit stroke with no trailing -na. Surname is K-n-o-t-t-s: capital looped K, n, o, two tall ascenders struck by a single long horizontal crossbar that runs far to the right - the double-t crossing, not ll. Confirmed independently against the husband's field lower left, written in the same hand as **Joseph Knotts**, where the identical crossbar form appears. Reads **Susan Knotts**. MATCHES
+- **DATE OF DEATH**: month June; day is an unambiguous bold 3; year is printed 19 + handwritten 1 7. **June 3, 1917**. MATCHES
+- **Attended from / to**: April 1 1917 to June 2 19 17. MATCHES (10x crops; the 1 and 7 are separate, clean strokes.)
+- **Last saw her alive on**: June 2 19 17. MATCHES
+- **Signed**: F E Keith followed by the printed . M. D. Letter forms F, E, then K-e-i-t-h with the t-bar extending right. MATCHES (The initials carry no inked periods; the quote's F. E. punctuation is normal editorial rendering, not a discrepancy.)
+- **Signature date**: June 3, 19 17. MATCHES
+- **Address**: M-o-d-o-c. **Modoc**. MATCHES
+
+Every element matches letter by letter and digit by digit.
+
+## E0342 - cause of death
+
+Quote: FULL NAME: Susan Knotts | The CAUSE OF DEATH was as follows: Carcinoma of Stomach | Contributory (SECONDARY): Involvement of Liver | Signed F. E. Keith, M.D.
+
+What the cause-of-death line **actually** says, read at 4.5x-5x word by word:
+
+> **Probably** Carcinoma of / Stomach **with Secondary**
+> Contributory (Secondary): Involvement of Liver
+
+- The first word of the entry is clearly written and clearly legible: capital P, r, o, tall looped b, a, b, l, descending y - **"Probably"**. It sits at the start of the cause line, in the same ink and hand as "Carcinoma", not as a stray mark.
+- Carcinoma MATCHES, of MATCHES, Stomach MATCHES (S-t-o-m-a-c-h), followed on the same line by **with Secondary**.
+- Contributory ... Involvement of Liver MATCHES.
+- Signed F E Keith M.D. MATCHES.
+- FULL NAME: Susan Knotts MATCHES.
+
+The substance (carcinoma of stomach, secondary involvement of liver, certified by Keith) is correct. But the quote is presented as the document's words and it **drops the certifying physician's own qualifier**. "Probably Carcinoma of Stomach" and "Carcinoma of Stomach" are not the same statement: the document records a hedged, uncertain diagnosis, and the quote renders it as an asserted one. That is a material misquote of the exact field being cited, so I record it as a disagreement rather than waving it through. It is an omission, not a fabrication - nothing in the quote contradicts the ink; it is what the quote leaves out that changes the meaning.
+
+## E0346 - burial
+
+Quote: FULL NAME: Susan Knotts | DATE OF BURIAL: June 5, 1927 | WAS THE BODY EMBALMED? No | EMBALMER'S LICENSE NO.: 37
+
+The **DATE OF BURIAL year is 1917, not 1927.** The field reads printed 19 + handwritten 1 + handwritten 7. I checked this three ways:
+
+1. 8x crop with autocontrast and unsharp mask: the third digit is a single thick, slightly right-leaning stroke with a small hook flag at the top-left. A 2 requires a rounded top and a flat horizontal base - **neither is present anywhere in the glyph**.
+2. I stacked all five year fields on the page (date of death, attended-from, attended-to, signature date, date of burial) into one image at 4x. The burial year glyph is identical in form to the other four, every one of which is unambiguously 19-1-7.
+3. There is no 2 written anywhere on this certificate for comparison to confuse it with.
+
+The quote is also internally inconsistent with its own item: E0346's date field says 1917-06-05 while its quote says 1927.
+
+Everything else in this item does match: Susan Knotts MATCHES, June 5 MATCHES, No MATCHES, license 37 MATCHES (details under E0341).
+
+## E0341 - burial
+
+Quote: FULL NAME: Susan Knotts | DATE OF BURIAL: June 5, 1917 | WAS THE BODY EMBALMED? No | EMBALMER'S LICENSE NO.: 37
+
+- **FULL NAME**: Susan Knotts MATCHES (as above).
+- **DATE OF BURIAL**: June, day glyph read at 7x-8x - a wedge-shaped stem with the bowl open at the left and a separate top tick: a **5**. It is not a 6: the two 6s on this page (in "66 years" and "16 days") are single continuous strokes curving down-left into a *closed* bottom loop, which this glyph is not. Year 19 17. **June 5, 1917** MATCHES.
+- **WAS THE BODY EMBALMED?**: two glyphs, a slanted double-stroke capital followed by a small open o with an exit hook - **No**. Corroborated by comparing the capital against the undertaker's first name on the line directly below, written in the same hand, which begins with the identical N form. MATCHES
+- **EMBALMER'S LICENSE NO.**: a bold, heavily inked **3**, followed by a much fainter, thinner mark with a horizontal top bar and a diagonal descending stroke - the form of a **7**, matching the 7s in the 1917s elsewhere on the page (bar plus long descending diagonal). I flag honestly that the second digit is written far more lightly than the first and is near the limit of legibility at this scan resolution; I read it as 37, but a reader who called the second digit unresolved would not be wrong. The reading in the quote is consistent with what is on the page.
+
+All four elements match.
+
+---
+
+## Additional findings (not part of any quote, offered because I saw them)
+
+These concern the shared transcription block in sources[], which marks several fields blank (___) that are in fact filled in on the document:
+
+- **Informant / Address**: transcription shows Informant ___ Address ___. The document plainly reads **"Mrs. Frank Maynard"** and **"Modoc Ind"**.
+- **Occupation**: transcription shows OCCUPATION ___. The document has a struck-through word followed by **"None"**.
+- **Birthplace of deceased**: transcription shows ___. The document reads **"Madison Co"**.
+- **Birthplace of father / mother**: transcription shows ___ for both. The document reads **"Don't know"** in both.
+- **Place of burial**: the field is *not* empty - it reads <name> Cemet'y. The second word resolves to "Cemetery" (abbreviated). The **first word I could not resolve** even at 8x with contrast enhancement: a bold looped capital (P or B) followed by minims and a g-type descender. I decline to guess it. This is consistent with, and does not contradict, both burial items' place value of "NOT ESTABLISHED / cemetery name disputed."
+- The transcription's hedged birth year April 19, 18[5?][1?] is appropriate - that field is overwritten and genuinely illegible; I could not resolve the last two digits either.
+
+The transcription is accurate in everything it *does* assert; it is under-complete, not wrong.
+
+VERDICT E0340: AGREES - name, death date, attendance dates, signature and address all match the document letter for letter and digit for digit.
+VERDICT E0342: DISAGREES - the document reads "Probably Carcinoma of Stomach with Secondary"; the quote drops the physician's qualifier "Probably", turning a hedged diagnosis into an asserted one.
+VERDICT E0346: DISAGREES - date of burial on the document is June 5, 1917 (printed "19" + handwritten "1" "7"), not 1927; no "2" glyph is present, and the item's own date field says 1917-06-05.
+VERDICT E0341: AGREES - Susan Knotts, June 5 1917, embalmed "No", and license "3"+faint but 7-formed second digit all match, the license 7 being lightly inked but legible.

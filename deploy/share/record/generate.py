@@ -129,7 +129,18 @@ def tier(p):
 def life_span(p):
     """Dates under the name. A deliberate word like 'candidate' is kept."""
     was = (p.get("page") or {}).get("yr")
-    if was and (any(c.isdigit() for c in was) or was.strip()):
+    # 18 Sep 2026: the second test used to be `or was.strip()`, so ANY non-empty
+    # legacy string won - including the pure placeholder "? - ?". That placeholder
+    # then beat a birth or death year derived from a registered event, which is
+    # rule 15(a)'s exact failure: a card saying nothing is known while a document
+    # giving the date sits underneath it. Found when a death date was registered
+    # for a person whose card would still have printed "? - ?".
+    # A DELIBERATE WORD IS STILL KEPT - that is what the docstring above promises
+    # and six cards rely on it ("candidate", "two candidates"). The distinction is
+    # information, not emptiness: a value with no digit AND no letter says nothing
+    # and must not outrank a fact. Measured before changing: 7 cards have a
+    # digit-free page.yr, 6 are deliberate words, 1 was hiding a real date.
+    if was and (any(c.isdigit() for c in was) or any(c.isalpha() for c in was)):
         return was
     def y(f):
         m = re.match(r"(\d{4})", str((f or {}).get("date") or ""))

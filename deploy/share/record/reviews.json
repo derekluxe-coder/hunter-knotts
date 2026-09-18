@@ -571,5 +571,50 @@
    "E0334": "DISAGREES"
   },
   "date": "2026-09-17T21:32:07"
+ },
+ {
+  "review_id": "RV024",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG036_verifier",
+  "transcript": "scratch/reviews/RV024.txt",
+  "decoy_id": "E0346",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1917 -> 1927",
+  "covered": [
+   "E0340",
+   "E0341"
+  ],
+  "flagged": [
+   "E0342"
+  ],
+  "verdicts": {
+   "E0340": "AGREES",
+   "E0342": "DISAGREES",
+   "E0346": "DISAGREES",
+   "E0341": "AGREES"
+  },
+  "date": "2026-09-18T02:17:24"
+ },
+ {
+  "review_id": "RV025",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG037_verifier",
+  "transcript": "scratch/reviews/RV025.txt",
+  "decoy_id": "E0346",
+  "decoy_caught": true,
+  "decoy_alteration": "name Susan -> Sasan",
+  "covered": [
+   "E0342"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0342": "AGREES",
+   "E0346": "DISAGREES"
+  },
+  "date": "2026-09-18T02:38:20"
  }
 ]

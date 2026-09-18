@@ -1,0 +1,32 @@
+[RV025 — verifier review by opus (claude-opus-5) of package PKG037_verifier, ingested 2026-09-18T02:38:20; decoy E0346: CAUGHT; reply saved verbatim below]
+
+I worked only from C:\users\derek\hunter-knotts\out\_tmp\review\PKG037_verifier - its prompt.txt, package.json, and the two images in media/. I did not open record/, NEXT_SESSION.md, RESUME.md, scratch/, or any transcript.
+
+**Contamination disclosure (minor, unavoidable):** my session was auto-injected with the project CLAUDE.md/global CLAUDE.md text and a git status snapshot before I received the task. That material contains project rules and a list of untracked *filenames* (some of which mention "382"), but no transcriptions, names, dates, or answers about this certificate. I did not open any of those files. Nothing in it informed my reading below.
+
+**Setup.** media/item01.jpg and media/item02.jpg are byte-identical (same md5, 3991x3271). So both items cite the same page: an Indiana State Board of Health Certificate of Death, County of Randolph, Township of Nettle Creek, Registered No. 104, page-stamp 213. I worked from PIL crops magnified 3x-14x with autocontrast.
+
+**What the document says, in the fields both items cite**
+
+- FULL NAME line: the surname is clearly Knotts (K-n-o-t-t-s, double t, terminal s). The given name is five letters after the capital S-form.
+- DATE OF DEATH: June / 3 / 19 17 - consistent with the items' 1917-06-03.
+- CAUSE OF DEATH, line 1: Probabl_ Carcinoma of; line 2: Stomach with Secondary. A large 40 is written above the line - a coding/classification number, not part of the text, and correctly excluded from both quotes.
+- Contributory (Secondary): Involvement of Liver. Nothing else is written in that field - no omitted qualifier.
+- Signed: F E Keith, with the printed M. D. following; address Modoc. Matches Signed F. E. Keith, M.D.
+
+**The given name - the decisive point.** I cropped letter 2 and letter 4 of the given name and put them side by side at 10x (full-res x 1245-1375 and x 1455-1585, y 820-960). They are plainly different letter-forms:
+- Letter 2 is an open cup - a descending stroke into a rounded trough and back up, with no closed counter at the top. That is a u.
+- Letter 4 is a closed, pointed loop with the counter fully enclosed and the characteristic joint at the top right. That is an a.
+
+For a control on this hand's a, I looked at David (father's name) and Frank Maynard (informant) elsewhere on the same certificate: every a there is a closed round loop, matching letter 4 and not matching letter 2. If the name were "Sasan", letters 2 and 4 would be the same form. They are not. The name reads **Susan**.
+
+**The [e/y] bracket in Probabl[e/y].** I pushed on this at 14x (full-res x 2010-2130, y 1660-1820). After the b and l ascenders the pen drops to the line-1 baseline, makes a short bowl, and throws a heavy stroke up-right; a long stroke also runs down-left through the interline space. The complication is that the h of Stomach on line 2 sits directly beneath (its ascender occupies full-res x ~2030-2090, y 1750-1830) and its ascender is geometrically indistinguishable from a y descender at this resolution and ink density. I could not separate the two strokes, so I cannot resolve the terminal letter. The bracket is an **honest** uncertainty, not an over-hedge - I would have written it the same way.
+
+**Findings**
+
+1. **E0346 misquotes the FULL NAME field.** The quote reads FULL NAME: Sasan Knotts. The document reads Susan Knotts. The second letter is a u, not an a, on the letter-form comparison above. Note also that E0346's own attached transcription block says FULL NAME: Susan Knotts - the quote contradicts the transcription sitting beside it in the same item.
+2. **E0342 matches** the document in every field it cites: name, cause-of-death wording, contributory wording, and the signing physician. Nothing in those fields is omitted.
+3. Observation, applying to both items and not a basis for either verdict: the items' person_name is Susanna Knott(s), but the certificate itself writes only Susan Knotts. That is an identity label rather than a quotation, so I do not treat it as a misquote - but no part of this document supports the form "Susanna".
+
+VERDICT E0342: AGREES - name reads Susan Knotts, cause/contributory/signature wording all match, and the [e/y] hedge is honest because Stomach's h-ascender overlies the terminal letter
+VERDICT E0346: DISAGREES - quote gives "Sasan Knotts" but letter 2 is an open u-cup, unlike the closed a of letter 4 and of David/Maynard in the same hand; document reads Susan Knotts

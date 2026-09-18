@@ -1,0 +1,28 @@
+[RV022 — verifier review by opus (claude-opus-5) of package PKG032_verifier, ingested 2026-09-17T21:27:07; decoy E0337: CAUGHT; reply saved verbatim below]
+
+## Independent verification — PKG032_verifier
+
+**Document examined:** `C:\users\derek\hunter-knotts\out\_tmp\review\PKG032_verifier\media\item01.jpg` and `...\media\item02.jpg`. These two files are byte-identical (md5 `5625ade5253754e7bdc34b5d51ec7ec9`, 3991x3271 both) — the two items are quoting the same single scan: Indiana State Board of Health Certificate of Death, stamped page 213.
+
+**Crops I looked at** (written under `...\PKG032_verifier\_look\`): full-page overview, header, FULL NAME line (whole line, given name at 5x/9x, surname at 5x, double-letter and terminal at 7x), COLOR/marital band, NAME OF HUSBAND line, DATE OF BIRTH + AGE line, DATE OF DEATH box, and the parents band.
+
+### What the document actually says
+
+- Header: "County of **Randolph** | Township of **Nettle Creek** | Registered No. **104**", stamped file number partly smudged (reads like 20754, middle digits not certain). Town-of line blank. This supports the items' `place` = Nettle Creek Township, Randolph County, Indiana.
+- FULL NAME: **Susan Knotts**. Letter by letter on the given name: capital script S, then two joined minims with rounded bottoms (**u**), then a pointed looped **s**, then a closed bowl **a**, then **n** with a terminal flourish. The second character is unambiguously a u-form, not a closed bowl; the only closed bowl in the word is the fourth letter. Nothing follows the final n (checked the tail crop at 6x — just the flourish, then the K of the surname).
+- Surname on the FULL NAME line: **Knotts** — K, n, o, two looped ascenders with a single long horizontal crossbar running through both loops and continuing as the terminal flourish (i.e. a **tt** crossing, not ll), then a small terminal **s**. The same hand writes the husband's surname with a plainly crossed tt as well. The reader families' flagged tt/ll ambiguity is visible, but the crossbar resolves in favour of Knotts.
+- SINGLE/MARRIED/WIDOWED OR DIVORCED: **widowed** (w-i-d-o-w-e-d, lowercase in the original; the quotes' capital W is ordinary normalisation).
+- NAME OF HUSBAND OR WIFE: **Joseph Knotts**.
+- DATE OF BIRTH: **April 19, 18[..]** — the year figure is overwritten/struck and I will not commit to it. AGE: **66** years **3** months **16** days.
+- NAME OF FATHER: **David Sherry** (dot over the i visible). Birthplace of father line: reads "Dont Know". MAIDEN NAME OF MOTHER: **Eliza Sherry** (E-l-i-z-a, z with descender loop). Birthplace of mother line: same "Dont Know".
+
+### Findings on the items
+
+1. **E0337's quote is wrong on the decedent's given name.** It quotes "FULL NAME: **Sasan** Knotts". The document reads **Susan**. This is not a marginal call: the second letter is a two-minim u, and it is visibly different in form from the a later in the same word.
+2. **E0332's quote matches the document field for field** — Susan Knotts / Widowed / Joseph Knotts / David Sherry / Eliza Sherry. No letter-level disagreement.
+3. `readings` is an empty array on both items, so there were no text_read/box pairs to check.
+4. Side observations on the shared source transcription (they do not change either verdict, since neither item claims a death date): the DATE OF DEATH box shows a blotted cursive month beginning with J and a clean script **3** as the day, with 19**17** in the year slot; the physician's own lines directly beneath read "attended deceased from April 1 1917 to June 2 1917", "last saw her alive June 2 1917", and the signature is dated "June 3, 1917". The transcription's statement that the day "is readable only as 3[?] or 7[?]" is more pessimistic than what the image shows; the day figure is a legible 3. Separately, the arithmetic caution in the transcription is sound — 66y 3m 16d counted back from 3 June 1917 lands in mid-February 1851, not 19 April 1851, so the certificate is internally inconsistent regardless of which field one trusts.
+5. Both items carry `person_name` "Susanna Knott(s)" while the document itself writes "Susan Knotts". That is a record-level name normalisation rather than a quoted string, so I have not treated it as a quote error, but the document does not contain the form "Susanna".
+
+VERDICT E0337: DISAGREES - Document's FULL NAME reads "Susan Knotts"; the quoted "Sasan" is wrong, the second letter is a clear two-minim u, not a bowl.
+VERDICT E0332: AGREES - "Susan Knotts | Widowed | Joseph Knotts | David Sherry | Eliza Sherry" matches the certificate letter for letter.

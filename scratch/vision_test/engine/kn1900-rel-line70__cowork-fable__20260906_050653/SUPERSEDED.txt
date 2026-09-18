@@ -1,0 +1,41 @@
+SUPERSEDED 18 Sep 2026 — DO NOT ANSWER THIS RUN.
+
+Answering it would file a reading of the WRONG PERSON under a line-70 label,
+and it would count toward agreement.
+
+Two independent defects, both measured, not argued:
+
+1. IT IS AIMED AT THE WRONG CENSUS LINE.
+   This run's target is region [854, 1985, 285, 42] on
+   media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg.
+   Measured from the form's own printed ink (scratch/_s20/measure_rows.py):
+     - the printed horizontal row rules in this column fall at
+       y = 1869, 1921, 1973, 2025, 2077
+     - the printed line NUMERALS have centres at
+       y = 1843 (68), 1895 (69), 1946 (70), 1999 (71), 2051 (72), 2103 (73)
+   So the cell whose printed number is 70 is y 1923-1971. This run's band,
+   y 1985-2027, sits in the cell numbered 71 — a different person — and
+   crosses the rule at y 2025 into the cell numbered 72.
+   The companion run kn1900-name-line70 ([455,1985,400,42]) has the same fault.
+
+2. EVERY CROP IN THE SET IS BISECTED BY ITS OWN BOUNDARY.
+   The cowork-opus half of this pair
+   (kn1900-rel-line70__cowork-opus__20260906_050652) was recorded VOID on
+   control failure, and its transcript says why: all three controls are cut by
+   the crop edge — two lose everything below the stroke tops, one everything
+   above the baseline. The bands were derived from row pitch instead of being
+   aimed at rendered ink.
+
+WHAT REPLACES IT. The same line was re-aimed by rendering the page and looking
+at it, with a margin of printed rule above and below so a reader can see the
+writing is wholly contained, and read blind by BOTH required families:
+    kn1900-line70-relation   region [893, 1894, 254, 106] scale 8
+    kn1900-line70-birth      region [1173, 1894, 329, 106] scale 8
+Both came back AGREE_UNRESOLVED: cowork-opus and cowork-fable independently
+report that the ink of this line does not survive in this capture. Registered
+as reading KN351-line70, together with the open route — a native re-capture of
+this sheet from Ancestry, as media/384 was re-captured from media/321.
+
+WHY IT MATTERS MORE THAN THE ORIGINAL STAGING SUGGESTED: line 70 is the WIFE
+of the head of this household, so her birth-month and birth-year cells are
+direct evidence on conflict C067. The staged crop pointed one line below her.
