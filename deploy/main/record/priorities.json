@@ -1,51 +1,58 @@
 {
- "_comment": "Derek's stated line priorities (5 Sep 2026, 03:05 ET: 'I want Thomas Hunter to go farther. Everything after Martha Moore, Harry Stephens, Rebecca Birkinbine has just stopped.'; 5 Sep ~3 PM ET: 'the Knotts side of the family is being neglected, as is my direct paternal line, being stuck at Thomas Hunter'). tools/growth_queue.py works these lines ROUND-ROBIN (the top open slot of each line in turn) before the rest of the chart; a line is a person and every ancestor above them. 'standing' digs get a fixed slice of every run first (record/policy.json -> schedule). Edit only on Derek's word.",
- "lines": [
-  {
-   "ahn": 64,
-   "name": "Thomas Hunter",
-   "stated": "2026-09-05",
-   "note": "go farther: parents at 128/129"
-  },
-  {
-   "ahn": 21,
-   "name": "Martha 'Mattie' Moore",
-   "stated": "2026-09-05",
-   "note": "undocumented herself; parents 42/43 undocumented; their parents 84-87 empty"
-  },
-  {
-   "ahn": 22,
-   "name": "Harry Stephens",
-   "stated": "2026-09-05",
-   "note": "parents 44/45 on chart but undocumented; their parents 88-91 empty"
-  },
-  {
-   "ahn": 23,
-   "name": "Rebecca Birkinbine",
-   "stated": "2026-09-05",
-   "note": "parents 46/47 documented by one census; their parents 92-95 empty; Margaret's maiden name unknown"
-  },
-  {
-   "ahn": 3,
-   "name": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)",
-   "stated": "2026-09-05",
-   "note": "Derek, 5 Sep PM: 'the Knotts side of the family is being neglected' - taken as her whole side, equal weight with the Hunter line"
-  }
- ],
- "standing": [
-  {
-   "slot": 128,
-   "child_ahn": 64,
-   "name": "Thomas Hunter's parents - the Jessamine County dig",
-   "minutes": 60,
-   "stated": "2026-09-05",
-   "routes": [
-    "Hunter x Rentfroe marriage bond, Jessamine Co. KY c. 1815-1830 (FamilySearch 'Kentucky, County Marriages, 1797-1954', images)",
-    "Hunter estates / wills, Jessamine Co. 1800-1850 naming a son Thomas (FamilySearch 'Kentucky Probate Records, 1727-1990')",
-    "1810 / 1820 census Hunter households, Jessamine Co. (tallies; candidate fathers only)",
-    "deeds and guardianships, Jessamine Co. deed books"
-   ],
-   "note": "the first hour of every run until his parents are found or the county's record series are enumerated as exhausted (negatives with coverage objects)"
-  }
- ]
+  "_comment": "Derek's stated line priorities (5 Sep 2026, 03:05 ET: 'I want Thomas Hunter to go farther. Everything after Martha Moore, Harry Stephens, Rebecca Birkinbine has just stopped.'; 5 Sep ~3 PM ET: 'the Knotts side of the family is being neglected, as is my direct paternal line, being stuck at Thomas Hunter'). tools/growth_queue.py works these lines ROUND-ROBIN (the top open slot of each line in turn) before the rest of the chart; a line is a person and every ancestor above them. 'standing' digs get a fixed slice of every run first (record/policy.json -> schedule). Edit only on Derek's word. | 17 Sep 2026: standing[0] re-aimed from Jessamine to Madison on Derek's explicit word ('I'll take all of your recommendations'). The 'Edit only on Derek's word' rule was honoured - it was left unchanged all session and put to him twice first. His stated LINES (the five below) are untouched.",
+  "lines": [
+    {
+      "ahn": 64,
+      "name": "Thomas Hunter",
+      "stated": "2026-09-05",
+      "note": "go farther: parents at 128/129"
+    },
+    {
+      "ahn": 21,
+      "name": "Martha 'Mattie' Moore",
+      "stated": "2026-09-05",
+      "note": "undocumented herself; parents 42/43 undocumented; their parents 84-87 empty"
+    },
+    {
+      "ahn": 22,
+      "name": "Harry Stephens",
+      "stated": "2026-09-05",
+      "note": "parents 44/45 on chart but undocumented; their parents 88-91 empty"
+    },
+    {
+      "ahn": 23,
+      "name": "Rebecca Birkinbine",
+      "stated": "2026-09-05",
+      "note": "parents 46/47 documented by one census; their parents 92-95 empty; Margaret's maiden name unknown"
+    },
+    {
+      "ahn": 3,
+      "name": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)",
+      "stated": "2026-09-05",
+      "note": "Derek, 5 Sep PM: 'the Knotts side of the family is being neglected' - taken as her whole side, equal weight with the Hunter line"
+    }
+  ],
+  "standing": [
+    {
+      "slot": 128,
+      "child_ahn": 64,
+      "name": "Thomas Hunter's parents - the MADISON COUNTY dig (re-aimed 17 Sep 2026)",
+      "minutes": 60,
+      "stated": "2026-09-05",
+      "routes": [
+        "Madison Co. KY county court index 1787-1852 (FamilySearch DGS 7857240 / film 1534019), letter H, then Order Books c.1805-1821: a GUARDIAN APPOINTMENT for a minor Thomas Hunter. This is the one record class that names the child AND the deceased parent in words, and it is the most discriminating item on the list.",
+        "Madison Co. KY loose probate and estate papers 1800-1835, and the post-1813 order books - Madison Will Book A (1787-1813) contains NO HUNTER OF ANY KIND (testator index read verbatim, re-confirmed by a fresh capture), so if a document naming his children exists it is in these series.",
+        "Jessamine Co. KY 'INDEX TO ESTATES, 1799--' (1940 WPA inventory entry 243) - the General Index to Wills indexes ONLY the Will Book series, so an intestate man leaves no line there but does leave an Estates packet. Never pulled.",
+        "Jessamine Co. KY: the two remaining unopened Hunter units - Henry Hunter's will/appraisement/sale bill (Will Book A 304/347/345, 1810-11; the original has never been captured, only a typewritten abstract) and the guardians' settlement indexed as 'Hunter, Henry's Children' (H 422).",
+        "1810 / 1820 census Hunter households, Madison and Garrard Cos. (tallies; candidate fathers only, never determinate)."
+      ],
+      "note": "the first hour of every run until his parents are found or the county's record series are enumerated as exhausted (negatives with coverage objects). RE-AIMED 17 Sep 2026 ON DEREK'S WORD, from Jessamine to MADISON. Why, all of it already in the record: the marriage bond this dig used to hunt in Jessamine is ALREADY HELD as media/113 and reads 'both of Madison Cty', 10 Apr 1822; Madison Will Book A admits no Hunter; four STRONG Jessamine negatives (N044-N047) say no; and routes_log.jsonl held not one Madison order-book route. The retired route 1 ('Hunter x Rentfroe marriage bond, Jessamine Co. KY c. 1815-1830') is STRUCTURALLY DEAD, not merely unworked: the bond has exactly two obligors, 'Tho.s [his mark] Hunter' and 'Peter Rentfroe', and no consent clause for a groom of about 22, so it cannot name his parents at any resolution.",
+      "routes_retired_17sep": [
+        "Hunter x Rentfroe marriage bond, Jessamine Co. KY c. 1815-1830 (FamilySearch 'Kentucky, County Marriages, 1797-1954', images)",
+        "Hunter estates / wills, Jessamine Co. 1800-1850 naming a son Thomas (FamilySearch 'Kentucky Probate Records, 1727-1990')",
+        "1810 / 1820 census Hunter households, Jessamine Co. (tallies; candidate fathers only)",
+        "deeds and guardianships, Jessamine Co. deed books"
+      ]
+    }
+  ]
 }
