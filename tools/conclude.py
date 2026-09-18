@@ -82,9 +82,45 @@ def _load(path, default):
         return default
 
 
+# Where a registered media path actually resolves. There is NO media/ directory
+# at the repo root; every path in sources.json is relative to one of these.
+_MEDIA_BASES = ("deploy/main", "snap/main")
+
+
+def _on_disk(rel):
+    rel = str(rel or "").replace("\\", "/")
+    return any((ROOT / b / rel).exists() for b in _MEDIA_BASES)
+
+
 def _sources():
+    """Registered documents that ALSO EXIST ON DISK.
+
+    18 Sep 2026 — THIS GATE ACCEPTED A DOCUMENT THAT DOES NOT EXIST, and it was
+    found by an adversarial check of a survey rather than by the gate itself.
+    It compared a citation against sources.json membership only. But
+    record/sources.json registers `media/census_1950_ed3442_sh24.jpg`, which is
+    present under NEITHER deploy/main/media NOR snap/main/media - so a graded
+    conclusion could cite a file nobody holds, validate clean, and close an
+    ancestor slot on it.
+
+    This is the same defect the orchestrator was caught on 17 Sep, when it
+    invented a filename in a conflict citation and the gate passed it because
+    nothing validated that citations resolve. That hole was closed in
+    publish.py for conflicts; it was still open here, in the tool that performs
+    the NEWEST and least-tested kind of closure. A gate that checks a name
+    against a list, and never against the world, is checking spelling.
+
+    A missing file is reported as a separate refusal from an unregistered one,
+    because the two mean different things and need different fixes: one is a
+    citation error, the other is a lost or never-captured image.
+    """
     return {s.get("image") for s in _load(REC / "sources.json", [])
-            if isinstance(s, dict)}
+            if isinstance(s, dict) and _on_disk(s.get("image"))}
+
+
+def _registered_but_absent():
+    return {s.get("image") for s in _load(REC / "sources.json", [])
+            if isinstance(s, dict) and s.get("image") and not _on_disk(s.get("image"))}
 
 
 def _conclusions():
