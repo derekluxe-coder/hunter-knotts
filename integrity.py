@@ -72,6 +72,8 @@ persons = json.load(open(f"{REC}/persons.json"))
 conflicts = json.load(open(f"{REC}/conflicts.json"))
 negatives = json.load(open(f"{REC}/negatives.json"))
 sources = {s["id"]: s for s in json.load(open(f"{REC}/sources.json"))}
+# every registered source id, for citation checks that must resolve
+_SOURCE_IDS = set(sources)
 
 # 4 Sep 2026: this set used to hold EVERY ahn that ever had a conflict, resolved
 # or not, so check A stayed silent for a person for ever after their first
@@ -225,6 +227,22 @@ for c in conflicts:
     elif "OPEN" in st or "NARROWED" in st:
         if not (c.get("resolves_if") or c.get("next") or c.get("candidate_explanations")):
             err("E", f"{cid}: open with no resolves_if — a dead end with no route out")
+    # 17 Sep 2026 — THE EVIDENCE LIST WAS NEVER CHECKED AGAINST THE RECORD.
+    # The branches above demand that a resolved or narrowed conflict CITE
+    # evidence, and nothing ever checked that the cited ids exist. A plausible
+    # media filename written from memory - "media/351_1900_census_Monroe_Twp_
+    # Madison_Co_Indiana.jpg" against the real "media/351_1900_census_Monroe_
+    # Twp_Madison_IN_sheet8B_Knotts_hh160.jpg" - passed this gate cleanly and
+    # was caught by hand afterwards. A citation that resolves to nothing is
+    # decoration, and this is the one check that makes it impossible.
+    for _ev in (c.get("evidence") or []):
+        _evs = str(_ev)
+        if not _evs.startswith("media/"):
+            continue  # prose or an event/negative id, checked elsewhere
+        if _evs not in _SOURCE_IDS:
+            err("E", f"{cid}: cites evidence {_evs}, which is not a registered "
+                     f"source in record/sources.json. A citation that resolves "
+                     f"to nothing is decoration.")
 
 # --------------------------------------------------------- F. ORPHAN QUOTE
 for e in events:
