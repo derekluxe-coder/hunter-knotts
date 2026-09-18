@@ -133,11 +133,21 @@ def durable(paths):
 
 def reasoned_hold(rel: str) -> bool:
     """True when a narrative/constitution file is still inside its grace
-    period and should be left for the orchestrator to commit with a reason."""
-    if not any(rel == r or rel.startswith(r) for r in REASONED):
+    period and should be left for the orchestrator to commit with a reason.
+
+    Two hardenings over the first version, both cheap:
+      * the mtime is read through an ABSOLUTE path. The first version passed the
+        repo-relative path straight to os.path.getmtime, which only works when
+        the hook happens to run with the project root as its working directory.
+        Off-root it raised OSError, the except returned False, and the file was
+        banked instantly - i.e. it failed SAFE but the fix silently did nothing.
+      * the REASONED match is exact rather than a prefix, so "CLAUDE.md.bak" or
+        "NEXT_SESSION.md.orig" are not swept into the hold.
+    """
+    if rel not in REASONED:
         return False
     try:
-        age = time.time() - os.path.getmtime(rel)
+        age = time.time() - os.path.getmtime(os.path.join(PROJECT_ROOT, rel))
     except OSError:
         return False
     return age < REASONED_GRACE_SEC
