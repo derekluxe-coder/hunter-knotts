@@ -18043,5 +18043,573 @@
   "control_readings": {},
   "answer": "R1 W[?] M Feb[?] 18?? 57[?] M 28; R2 ? F ? 18?? ? M[?] ?; R3 ? F Dec[?] 188? 2? S -; R4 W[?] M Jan[?] 18?? ? ? -; R5 ? F[?] Dec[?] 18?? 8[?] S -; R6 W M J?n 18?? 36 M 1[?]",
   "confidence": "low"
+ },
+ {
+  "run_id": "r0548_20260918_173805",
+  "target_id": "HAT385-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_173805",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg",
+   "base": null,
+   "region": [
+    1310,
+    1810,
+    1460,
+    640
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "ROW1 LABEL=…ich employed (or employer) ENTRY=BLANK; ROW2 LABEL=IRTHPLACE / F DECEASED / (State or country) ENTRY=Indiana; ROW3 LABEL=¹⁸NAME OF / FATHER ENTRY=Ja[c?e?]ob Hatto[n?]; ROW4 LABEL=¹¹BIRTHPLACE / OF FATHER / (State or country) ENTRY=Ind.; ROW5 LABEL=¹⁸MAIDEN NAME / OF MOTHER ENTRY=Jan[e?] Stanley; ROW6 LABEL=¹⁹BIRTHPLACE / OF MOTHER / (State or country) ENTRY=Ind.; ROW7 TEXT=HE ABOVE IS TRUE TO THE BEST OF MY KNOWLEDGE ENTRY=BLANK",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0548_20260918_173806",
+  "target_id": "HAT385-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_173806",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg",
+   "base": null,
+   "region": [
+    1310,
+    1810,
+    1460,
+    640
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "BIRTHPLACE OF DECEASED=Indiana; NAME OF FATHER=Jacob Hatto[n?]; BIRTHPLACE OF FATHER=Ind.; MAIDEN NAME OF MOTHER=Jane Stanley; BIRTHPLACE OF MOTHER=Ind.; top row (...employed (or employer)) BLANK; bottom certification line cut off",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0549_20260918_173806",
+  "target_id": "HUT386-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_173806",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "base": null,
+    "region": [
+     960,
+     770,
+     360,
+     180
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "<none"
+  },
+  "answer": "Place of Death=H[u?ū?a?]ron Tp [D?A?H?]el C[y?o?] / Name of Father=Joh[n?u?] [W?K?F?]a[t?]s[o?]n / Birthplace of Father=[O?] / Maiden Name of Mother=An[n?u?][e?a?] [C?L?T?]o[r?w?][r?w?]a[d?] / Birthplace of Mother=[O?]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0548_20260918_173807",
+  "target_id": "HUT386-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_173807",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "base": null,
+    "region": [
+     960,
+     770,
+     360,
+     180
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "not"
+  },
+  "answer": "Place of Death=H[u?e?]ron [T?F?]p Del C[y?o?]; Name of Father=John [H?F?]utson; Birthplace of Father=[6?O?]; Maiden Name of Mother=A[n?u?]n[e?] Con[r?]ad; Birthplace of Mother=[6?O?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0548_20260918_173808",
+  "target_id": "GAR387-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_173808",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "base": null,
+    "region": [
+     940,
+     750,
+     660,
+     205
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "NOT"
+  },
+  "answer": "Place of Death=`H[o?]w[e?][s?] [J?I?].P. D[e?]l[C?]o`; Name of Father=`V[i?]u[a?e?][n?] Gome[s?z?]`; Birthplace of Father=`[J?I?Z?]n[d?cl?].`; Maiden Name of Mother=`J[e?u?]stin[e?] A G[o?a?]m[e?][s?z?]`; Birthplace of Mother=`Ky`",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0549_20260918_173808",
+  "target_id": "GAR387-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_173808",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "base": null,
+    "region": [
+     940,
+     750,
+     660,
+     205
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "not"
+  },
+  "answer": "Place of Death=[H?L?]o[i?]nis T.P. Del C[o?a?]; Name of Father=Vin[c?u?]e[n?]t Gome[r?s?]; Birthplace of Father=[I?]nd.; Maiden Name of Mother=J[e?u?]s[t?l?]u[e?] A. Gome[r?s?]; Birthplace of Mother=Ky",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0548_20260918_173809",
+  "target_id": "MCD388-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_173809",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\388_1926_death_certificate_Marion_Co_Indianapolis_reg24395.jpg",
+   "base": null,
+   "region": [
+    240,
+    1550,
+    1220,
+    440
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "NAME OF FATHER=U[n?]k[n?]o[w?]n; BIRTHPLACE OF FATHER (State or country)=U[n?]k[n?][e?/o?]do[w?]n; MAIDEN NAME OF MOTHER=U[n?]k[n?]o[w?]n; BIRTHPLACE OF MOTHER (State or country)=U[n?]k[n?][u?]o[w?][n?],",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0548_20260918_173810",
+  "target_id": "MCD388-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_173810",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\388_1926_death_certificate_Marion_Co_Indianapolis_reg24395.jpg",
+   "base": null,
+   "region": [
+    240,
+    1550,
+    1220,
+    440
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "NAME OF FATHER=Unknown; BIRTHPLACE OF FATHER (State or country)=Unknown; MAIDEN NAME OF MOTHER=Unknown; BIRTHPLACE OF MOTHER (State or country)=Unknown[,?]; top partial row and bottom signature row cut off and unresolvable",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0549_20260918_173848",
+  "target_id": "HUT386-ident",
+  "reader": "cowork-opus",
+  "ts": "20260918_173848",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "base": null,
+    "region": [
+     960,
+     770,
+     360,
+     180
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "NOT"
+  },
+  "answer": "Full Name `E[n]o[s?]` `H[u]t[t?]son`; Sex Male; Color White; Wife `M[e]l[i?v?]n[u?d?]a` `H[u]t[s?]n`; Age 65 years 5[?] months 24 days; Occupation `F[a]r[m?]e[r?]`; Date of Death `march the 16`, 190–(cut), Month 3, Day 24; attended `November th 19`05 to `march the 15` 190–(cut); last saw alive `march th[e?] 1[5?] 1906`; death at `6` o'clock; Chief Cause `P h [t?] h [i?1?][z?s?][i?1?][z?s?]  P u [l?] m o n a [l?][i?1?][z?s?]`; Duration `[F?5?][e?o?][v?w?] y[e?][a?u?]rs`; Immediate Cause `Pneumonia`",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0548_20260918_173849",
+  "target_id": "HUT386-ident",
+  "reader": "cowork-fable",
+  "ts": "20260918_173849",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "base": null,
+    "region": [
+     960,
+     770,
+     360,
+     180
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "not"
+  },
+  "answer": "Full Name Eno[s?] Hu[tt/lt?]son; Sex Male; Color White; Married; spouse Mel[v?]i[n?]a Hut[s?]o[n?]; Date of Birth BLANK; Age 65 years 5 months 24 days; Occupation Farmer; Date of Death March the 16 190[?]; attended November th[e?] 19 1905 to March the 15 190[?]; last saw him alive March the 15 1906; 6 o'clock; Chief Cause Phthi[s/z?]i[s/z?] Pulmonali[s/z?]; Duration [T/F?]wo years; Immediate Cause Pneumonia",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0548_20260918_173850",
+  "target_id": "GAR387-ident",
+  "reader": "cowork-opus",
+  "ts": "20260918_173850",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "base": null,
+    "region": [
+     940,
+     750,
+     660,
+     205
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "<no"
+  },
+  "answer": "Full Name = `Melvina [H?K?][u?n?][l?t?]tson` (surname unresolvable); Sex Female, Color W, Widow; Husband `E[?][?]s H[u?]t[s?]on`; Date of Death `march th[e?] 19`, year cut off; Age 54 years; Chief Cause `Pneumonia`, Duration `Twelve d…` (cut); Immediate Cause `Heart [P?]roduced[?]` (cut)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0549_20260918_173850",
+  "target_id": "GAR387-ident",
+  "reader": "cowork-fable",
+  "ts": "20260918_173850",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "base": null,
+    "region": [
+     940,
+     750,
+     660,
+     205
+    ],
+    "scale": 2,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "not"
+  },
+  "answer": "Full Name: Melvina Hut[t?]son; Sex: Female; Color: W; Marital: Widow; Husband: Enos Hut[s?]on; Date of Birth: dashes, Year \"1—\"; Age: 54 years; Occupation: dash (clipped); Date of Death: March the 19 [year cut, \"6\" visible]; attended March the 8 1906 to March the 1[8?] 1..[cut]; last saw her alive March the 11 1906; 12 o'clock; Chief Cause: Pneumonia; Duration: Twelve d..[cut]; Immediate Cause: Heart P[r?]od[u?]ced ..[cut]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0560_20260918_174624",
+  "target_id": "HUT386-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_174624",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Place of Death = H[u?]ron [T?J?]p [K?D?]el C[y?o?]; Name of Father = John [W?H?N?]ats[o?]n; Birthplace of Father = O; Maiden Name of Mother = Ann[e?] C[o?][n?w?][r?]o[d?]; Birthplace of Mother = O",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0560_20260918_174625",
+  "target_id": "HUT386-ident",
+  "reader": "cowork-opus",
+  "ts": "20260918_174625",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "No t1.jpg was present; from item.jpg — Full Name = `Eno[s?c?e?] Hu[tt?t?]son`; Sex `Male`, Color `White`, Name of Husband or Wife `M[e?]l[vn?][in?]n[a?] Hu[t?]s[o?]n`, Date of Birth BLANK, Age `65` years `[5?1?]` months `24` days, Occupation `F[a?]rm[er?]` (cut), Date of Death `March th[e?] 16` / Month `3` / Day `24`, attended from `November th 19 1905` to `March th[e?] 15`, last saw alive `March th[e?] 15 1906`, death at `6` o'clock, Chief Cause `Phth[i?]z[i?][z?s?] Pulmonal[i?][z?s?]`, Duration unresolvable, Immediate Cause `Pneumonia`",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0560_20260918_174626",
+  "target_id": "GAR387-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_174626",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Place of Death=[H?L?]o[m?n?]e[r?s?] J.P. Del C[a?o?q?]; Name of Father=V[i?]c[e?]n[t?]e[?] Gome[z?s?]; Birthplace of Father=M[e?]x.; Maiden Name of Mother=J[e?u?]st[i?]n[e?a?] A Gome[z?s?]; Birthplace of Mother=unresolvable ([K?M?][y?e?] + descender)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0561_20260918_174627",
+  "target_id": "GAR387-ident",
+  "reader": "cowork-opus",
+  "ts": "20260918_174627",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Melvina H[u?]t[t?]son — Female, W, Widow; husband E[n?]os H[u?]tson; Age 54 years; died March th[e?] 19 [year cut]; attended March th[e?] 8 1906 to March th[e?] 1[9?]; death at 12 o'clock; Chief Cause Pneumon[i?]a, Duration Twelve d…; Immediate Cause Heart Produced[?] (right and bottom edges cut)",
+  "confidence": "medium"
  }
 ]
