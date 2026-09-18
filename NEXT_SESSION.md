@@ -129,9 +129,61 @@ which is the whole point, since the alternative was telling him to sit out
 
 ## 3. THE WORK QUEUE — in order, most decisive first
 
-### WHAT 18 Sep (SECOND SESSION) MEASURED — READ BEFORE PLANNING A DIG
+### WHAT 18 Sep (THIRD SESSION) DID — READ THIS FIRST, IT CHANGES THE PLAN
 
-**NO SLOT CLOSED. Four consecutive days.** Derek's objection stands unretracted.
+**TWO SLOTS CLOSED: 120 and 121, via E0344.** The ledger is the proof, not this
+sentence: `python tools/queue_ledger.py show` reads 119 open | 4 closed. They are
+the first closures since 17 Sep and **the first ever filled from a document that
+was found, captured, registered and read inside one session.** The four-day
+no-closure run is broken; the SHAPE of the objection behind it is not retired,
+because one document does not make a rate.
+
+**THE PATTERN THAT PRODUCED IT, AND IT IS REPEATABLE — THIS IS THE MOST USEFUL
+THING IN THIS FILE.** The 18 Sep measurement said the frontier is capture-bound
+and that to move a generation you need the person's OWN death, marriage or birth
+record. Turned around, that is a search key: **which people already on the chart,
+with BOTH parent slots empty, died in Indiana AFTER 1899?** An Indiana death
+certificate from 1899 on carries PRINTED `NAME OF FATHER` and `MAIDEN NAME OF
+MOTHER` rows, so ONE certificate fills TWO slots. Five such people were found in
+minutes by reading `life_string` off the chart. Four certificates were pulled the
+same evening. **Nobody had ever asked the chart that question.** Ask it again for
+Kentucky (certificates from 1911), Ohio (1908) and West Virginia (1917), and for
+Indiana MARRIAGE records after 1882, which name both sets of parents.
+
+**WHAT THE FOUR DOCUMENTS ARE, and what each did:**
+- `media/385` — a 1919 Madison Co. certificate, **TYPEWRITTEN**, which is why it
+  moved fast. Named both parents of a chart person. **Closed slots 120/121.**
+- `media/386` and `media/387` — two 1906 Delaware Co. certificates, **consecutive
+  record numbers**, husband and wife dead three days apart in one township, both
+  cursive. Both name parents. **NEITHER CLOSED A SLOT — see the disagreement below.**
+- `media/388` — a 1926 Marion Co. certificate whose four parent rows are filled in
+  with the word **Unknown**. Registered as **N048, strength STRONG**. It closes the
+  ROUTE, not the slots; `closes_slot` is null and four other roads are listed.
+
+**THE TWO THAT DID NOT CLOSE, AND WHY — DO NOT RE-ROLL THE READERS.**
+On `media/386` the two families disagree on the father's SURNAME: cowork-fable
+reads `John [H?F?]utson`, cowork-opus reads `Joh[n?u?] [W?K?F?]a[t?]s[o?]n`. They
+agree only on the given name. The mother's surname is worse — `Con[r?]ad`,
+`Ewood` and `Co[rw][rw]ad` across reads. On `media/387` all four reads agree the
+father's surname stem is **`Gome[r/s/z]`, which is NOT the `Garner` the chart
+carries for that person from a contributor-built memorial site** — that is a real
+finding about the chart and it is unresolved, not settled. Both families also
+agree, unhedged, that the mother's birthplace is `Ky`.
+**THE NEW EVIDENCE A RE-ASK NEEDS IS AVAILABLE AND WAS NOT USED:** cut the single
+name cells at 5x instead of the whole band at 2x, and cut the SAME-HAND EXEMPLARS
+from the same page — the decedent's own surname on the Full Name line and the
+spouse's surname — so a reader can compare letterforms it has already resolved.
+That is legitimate new evidence under rule 26c. Disappointment is not.
+
+**AND A WARNING ABOUT `media/387` THAT COSTS NOTHING TO HEED:** its mother's
+maiden-name row appears to end in the father's surname, the same informant error
+that forced ahn 99 to stand as `Eliza [Sherry?]`. Even a clean read of that row
+establishes what is WRITTEN, not her birth name.
+
+### WHAT 18 Sep (SECOND SESSION) MEASURED — still true where not overtaken
+
+**NO SLOT CLOSED. Four consecutive days.** *(Overtaken 18 Sep evening: see above.
+The diagnosis below is what made the closures findable, so it is kept.)*
 What follows is why, measured rather than guessed.
 
 **THE STANDING DIG'S FIRST ROUTE IS BLOCKED AT THIS MACHINE, AND NOBODY KNEW.**
@@ -339,6 +391,18 @@ Absence from a partial image is not absence. Refill the tile first.
   `tools\venv\Scripts\python.exe scratch\anc_capture.py <name>`. Needs the venv
   (system python has no `websocket`). The tile descriptor reports the image's own
   dimensions — that is the holder's ceiling; do not chase more.
+- **`chroniclingamerica.loc.gov` IS DEAD — measured 18 Sep, it returns 404.** That
+  host is named as a route in several places in this file and in the growth
+  queue's own printed route list. The live endpoint is
+  `https://www.loc.gov/collections/chronicling-america/?q=TERMS&fo=json`.
+  Hoosier State Chronicles (`newspapers.library.in.gov`), the NARA catalog API
+  (`catalog.archives.gov/api/v2/records/search`) and West Virginia's free image
+  server (`images.wvculture.org`) were all verified live the same day; the WV
+  affidavit the queue names downloads at 4476x4262 and decodes clean, with no
+  login. Re-test a named endpoint before planning a session around it.
+- **Verify a paid-site login by QUERYING, never by looking at a tab.** See the
+  debt entry in section 7: a tab showing a signed-in header was a cached render of
+  a session that had already expired, and twelve queries were wasted on a wall.
 - **FamilySearch full-text search works and is the best tool on the project.**
   `/search/full-text/results?q.text=...`. Quoted phrases are ANDed strictly (two
   phrases usually returns 0). County-court wording like `"held for Madison"`
@@ -386,6 +450,72 @@ A refusal is the chain working. **A repeated refusal is evidence about the rig:
 the work owed is the diagnosis, not another roll of the readers.**
 
 ## 7. DEBTS
+
+- ### THE RIG DEFECT THAT COST THE MOST TODAY — FIX IT FIRST, IT IS SMALL
+  **A CONTROL CARD CANNOT REACH A READER, SO EVERY CONTROLLED RUN VOIDS.**
+  `tools/reader_isolation.py` takes a single `--image`. The reading engine stages
+  a blind folder holding `c1.jpg` (the control) AND `t1.jpg` (the target), but the
+  dispatcher can only hand over one file, so the reader receives the target alone,
+  cannot report the control word, and the engine correctly voids the run for
+  "control failure". **The readers did not fail a control; they were never shown
+  one** — every reader said so unprompted ("no control paths were supplied"),
+  which is what makes this certain rather than likely.
+  **MEASURED 18 Sep: 8 of 20 runs voided this way in a single session.** This was
+  already known in the abstract — this file records `sh1848-will-relword` carrying
+  four control cards with "the dispatch path for a controlled multi-image run does
+  not exist yet" — but it had never been costed. It is the reason
+  `sh1848-will-relword` has sat unanswered since 7 Sep.
+  **THE WORKAROUND USED, so the work was not lost:** re-staged uncontrolled, which
+  policy has permitted since 17 Sep and which the engine stamps `uncontrolled=true`.
+  **THE FIX:** let `reader_isolation.py` accept `--image` repeatedly and copy each
+  file into the temp folder under the neutral name the engine's prompt already
+  uses. Small, and it unblocks every controlled read the project will ever do.
+
+- ### `agree.py` PAIRS THE TWO READERS' FIELDS **BY INDEX** — NEW, FOUND 18 Sep
+  It returned **overall DISAGREE** on a band where the two families agree on every
+  row. The cause is not the document: cowork-opus wrote its answer as
+  `ROW1 LABEL=... ENTRY=...` while cowork-fable wrote `BIRTHPLACE OF
+  DECEASED=Indiana`, so field 0 of one was compared against field 0 of the other
+  although they are **different rows of the page**.
+  **THIS IS THE SAME DEFECT FAMILY THE PROJECT ALREADY FIXED ONE LEVEL DOWN.** On
+  18 Sep word POSITIONS were found inventing a conflict, and the fix was to let
+  word comparison only ever RECOVER agreement. Field positions can do the same
+  thing — and worse, in principle they can manufacture a false AGREE if two
+  different rows happen to match.
+  **UNTIL IT IS FIXED, COMPARE BY LABEL, NOT BY POSITION**, and never quote
+  `overall` from this tool without checking the rows line up. The 18 Sep entry
+  below already says to read `fields[].value` rather than the word list; this adds
+  that the FIELDS THEMSELVES may not be the same fields.
+
+- ### THE PAID-SITE LOGINS ARE NOT SELF-HEALING, AND ONE WAS ALREADY DEAD
+  **The FamilySearch session had expired and nothing noticed.** A tab was still
+  rendering results with `DerekMHunter` in the header — a stale cached render.
+  Twelve queries of the standing Madison County dig were fired into a sign-in wall
+  before this was caught, and **none of them is a negative search; they achieved
+  zero coverage.** Ancestry was live and was verified by running a real search,
+  not by loading a page.
+  **WHY IT CANNOT HEAL ITSELF:** `tools/vault.py list` holds only `ftdna` and
+  `gedmatch`. `vault.py get familysearch` returns `NOT STORED`, so the login
+  recipes have no credential to use. `tools/LOGIN_ONCE.md` documents the fix and
+  it is Derek's to run, in his own terminal, once per site:
+  `tools\venv\Scripts\python.exe tools\vault.py set familysearch` (and `ancestry`).
+  **THE RULE THAT FOLLOWS: verify a paid-site session by performing a real query
+  and reading the result, at the START of any session that plans to use it.** A
+  rendered page proves nothing; this is the same "verify the artifact, not the
+  request" law the file already carries, applied to logins.
+
+- ### FABLE HAS A MONTHLY SPEND CAP AND IT WAS HIT MID-SESSION
+  `cowork-fable` answered normally at 17:38 and returned **HTTP 429 "You've hit
+  your monthly spend limit"** by 17:46. Retried to confirm it was not transient.
+  Derek raised the cap on request and the second-opinion review completed.
+  **WHY IT MATTERS BEYOND TODAY:** fable is the ONLY second reader family and the
+  policy's ONLY second-opinion reviewer (`record/policy.json` → `review` →
+  `second_opinion_model`). When it is capped, **no CONFIRMED link can be
+  registered at all** — not the reading, not the review. Note the trap:
+  `check_review.py` falls back to `reviewer_models_allowed = ["opus","fable"]`, so
+  the GATE would accept an opus second opinion even though the POLICY names fable.
+  That would be two reviews from one family wearing the clothes of two. **Do not
+  do it silently.** Ask Derek, as was done today.
 
 - ### THE BIGGEST ACCURACY DEBT ON THE BOARD — MEASURED 18 Sep. READ THIS FIRST.
   **32 events graded CONFIRMED cite an engine read that does not meet the
