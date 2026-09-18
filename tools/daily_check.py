@@ -93,13 +93,31 @@ def main():
     rc, out = sh(["git", "log", "origin/main..HEAD", "--oneline"])
     unpushed = len([l for l in out.splitlines() if l.strip()])
     pend = 0
+    inert = 0
     eng = os.path.join(ROOT, "scratch", "vision_test", "engine")
     for d in os.listdir(eng) if os.path.isdir(eng) else []:
         if os.path.isfile(os.path.join(eng, d, "pending.json")):
+            # 17 Sep 2026: A FOLDER MARKED DISCARDED/SUPERSEDED IS DEAD, AND THE
+            # MARKER WAS WRITTEN FOR THIS COUNT. r0482's own note says so in
+            # words: "The DISCARDED marker exists so daily_check stops counting
+            # this folder as a stale pending run." It was never wired up, so the
+            # warning read "10 engine run(s) pending >4h - transcripts owed"
+            # when 8 were deliberately abandoned evidence ("never dispatched,
+            # never answered, consumed no vote") and 1 was a re-ask whose
+            # original reading is already registered. Exactly ONE was real.
+            # A warning that is 90% false is a warning nobody reads, and this
+            # one would have cost the next session its first twenty minutes
+            # chasing inert folders - the same cost pattern as the night-owner
+            # check naming the wrong file. Counted and shown, never silent.
+            if any(os.path.isfile(os.path.join(eng, d, m))
+                   for m in ("DISCARDED.txt", "SUPERSEDED.txt")):
+                inert += 1
+                continue
             if time.time() - os.path.getmtime(os.path.join(eng, d)) > 4 * 3600:
                 pend += 1
     lines.append(f"stranded work        : {uncommitted} uncommitted, "
-                 f"{unpushed} unpushed, {pend} stale pending runs")
+                 f"{unpushed} unpushed, {pend} stale pending runs"
+                 + (f" ({inert} inert, marked discarded/superseded)" if inert else ""))
     if unpushed > 5:
         fails.append(f"{unpushed} unpushed commits — saved is not backed up")
     if pend:
