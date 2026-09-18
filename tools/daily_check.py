@@ -38,16 +38,45 @@ def main():
     fails, warns, lines = [], [], []
 
     # 1. certified readings today (queue ledger movements + engine OK runs)
-    rc, out = sh([PY, os.path.join(ROOT, "tools", "queue_ledger.py"), "show"])
-    moved = 0
+    #
+    # 18 Sep 2026, two fixes in one place.
+    # (a) A `queue_ledger.py show` subprocess used to run here and its rc/out
+    #     were discarded — both names were reassigned further down before
+    #     either was read. It was dead work, and RECOVERY_STATE_TRACKER.md:814
+    #     already said "Delete line 41". Deleted.
+    # (b) Deleting it alone would have thrown away the one thing it printed
+    #     that nothing else checks: the hash-chain verdict. Measured: neither
+    #     rules_gate.py nor integrity.py mentions the chain, and the only other
+    #     verify_chain caller in the project is post_session_audit.py, which is
+    #     not in the session-start order. So a FORGED OR REWRITTEN LEDGER would
+    #     have passed every morning check silently. It is now a FAIL, computed
+    #     in-process from the ledger this function already loads.
+    # (c) A REOPENED movement is the undoing of a closure and is NOT counted as
+    #     movement today — otherwise retracting a slot would clear the "no slot
+    #     movement today" warning that exists to notice a day with no progress.
+    PROGRESS_ACTIONS = ("FILLED", "CLOSED", "CONCLUDED", "BLOCKED")
+    moved = reopened = 0
     try:
         led = json.load(open(os.path.join(ROOT, "record", "queue_ledger.json"),
                              encoding="utf-8"))
-        moved = sum(1 for m in led.get("movements", [])
-                    if str(m.get("ts", "")).startswith(today()))
-    except (OSError, ValueError):
-        pass
-    lines.append(f"queue movement today : {moved}")
+        todays = [m for m in led.get("movements", [])
+                  if str(m.get("ts", "")).startswith(today())]
+        moved = sum(1 for m in todays if m.get("action") in PROGRESS_ACTIONS)
+        reopened = sum(1 for m in todays if m.get("action") == "REOPENED")
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        from queue_ledger import verify_chain  # noqa: E402
+        verdict = verify_chain(led)
+        if "CHAIN BREAK" in verdict:
+            fails.append("queue ledger chain: " + verdict)
+    except (OSError, ValueError) as e:
+        warns.append(f"queue ledger unreadable ({e}) — the definition-of-done "
+                     f"ledger could not be checked at all")
+    except ImportError as e:
+        warns.append(f"could not import verify_chain ({e}) — the queue "
+                     f"ledger's hash chain went UNCHECKED this run")
+    lines.append(f"queue movement today : {moved}"
+                 + (f"  (+{reopened} reopened, not counted as progress)"
+                    if reopened else ""))
     if moved == 0:
         warns.append("no slot movement today (certification or a filed "
                      "NOT-ATTEMPTED is owed)")
