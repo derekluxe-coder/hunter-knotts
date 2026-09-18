@@ -195,8 +195,67 @@ def compare_words(a, b):
         x = wa[i] if i < len(wa) else None
         y = wb[i] if i < len(wb) else None
         v, d = compare_value(x, y)
+        # A WORD POSITION CANNOT DECLARE A CONFLICT, ONLY FAIL TO RECOVER ONE.
+        # This was a real false alarm: on a census line one family wrote the age
+        # field as '26' and the other as 'age 2[0?]', so position 0 pitted '26'
+        # against the label word 'age' and the band came back DISAGREE - a
+        # conflict that exists nowhere on the document, manufactured purely by
+        # the two readers laying the field out differently. Word positions are
+        # an artifact of how each reader chose to WRITE the field; they are not
+        # a claim about the ink. So a mismatch here is UNALIGNED (inconclusive),
+        # and a genuine conflict is only ever declared at FIELD level, where
+        # both readers were demonstrably answering the same question.
+        if v == "DISAGREE":
+            v = "UNALIGNED"
         rows.append({"pos": i, "verdict": v, "a": x, "b": y, "value": d.get("value")})
     return rows
+
+
+def atomic_unresolved(bare):
+    """True when the reader's WHOLE value is just a statement of inability.
+
+    This distinction is load-bearing. 'Dont Know' and '[unresolvable]' are
+    atomic: there is no content inside them to recover, so comparing them word
+    by word would pit the word 'Dont' against the word 'unresolvable' and
+    manufacture a ONE_SIDED out of two readers who plainly agreed the field is
+    unreadable. By contrast 'June [blotted] 3' is NOT atomic - it contains two
+    real tokens - so it must be taken apart.
+    """
+    t = normalize(bare)
+    if not t:
+        return True
+    for w in _UNRES_WORDS:
+        t = t.replace(normalize(w), " ")
+    return not t.strip()
+
+
+def roll_up(verdicts):
+    """Combine field (or word) verdicts into one. CONSERVATIVE BY CONSTRUCTION.
+
+    * any DISAGREE  -> DISAGREE. A band with one conflicting field is not
+      "mostly agreed"; the disputed field must never ride along on its
+      neighbours' agreement.
+    * some established, some not -> PARTIAL. This is the verdict that makes the
+      tool useful: it is how 'given name agreed, surname unreadable' gets
+      recorded as the real, usable, honest result it is.
+    * everything established -> AGREE.
+    * nothing established but both readers said so -> AGREE_UNRESOLVED, which is
+      evidence for a NEGATIVE and never for a name.
+    """
+    c = collections.Counter(verdicts)
+    if c["DISAGREE"]:
+        return "DISAGREE"
+    if c["PARTIAL"]:
+        return "PARTIAL"
+    if c["AGREE"] and (c["ONE_SIDED"] or c["AGREE_UNRESOLVED"]):
+        return "PARTIAL"
+    if c["ONE_SIDED"]:
+        return "PARTIAL"
+    if c["AGREE"]:
+        return "AGREE"
+    if c["AGREE_UNRESOLVED"]:
+        return "AGREE_UNRESOLVED"
+    return "EMPTY"
 
 
 def compare(answer_a, answer_b):
@@ -209,27 +268,20 @@ def compare(answer_a, answer_b):
         b = fb[i] if i < len(fb) else None
         v, d = compare_value(a, b)
         entry = {"index": i, "verdict": v, **d}
-        # Only bother with word detail where the field-level answer was not a
-        # clean AGREE and both readers actually wrote something - that is where
-        # a partial result can be recovered.
-        if v in ("DISAGREE", "ONE_SIDED") and a and b:
+        # WORD-LEVEL REFINEMENT - the step that recovers partial readings.
+        # Run it whenever BOTH readers wrote real content, INCLUDING when the
+        # field as a whole looked unresolved: 'David B[a/u]..' vs
+        # 'David [surname unresolvable]' is unresolved as a field and yet both
+        # families plainly read DAVID. Skipped when either side is atomically
+        # unresolved, because there is nothing inside to recover and taking it
+        # apart would invent a disagreement.
+        if (v != "AGREE" and a and b
+                and not atomic_unresolved(d["a"]) and not atomic_unresolved(d["b"])):
             entry["words"] = compare_words(a, b)
+            entry["verdict"] = roll_up(w["verdict"] for w in entry["words"])
         fields.append(entry)
     counts = collections.Counter(f["verdict"] for f in fields)
-    # ---- overall verdict. Conservative by construction:
-    # any DISAGREE anywhere -> DISAGREE for the whole answer. A band with one
-    # conflicting field is not "mostly agreed"; it is a band under dispute, and
-    # the disputed field must not ride along on its neighbours' agreement.
-    if counts["DISAGREE"]:
-        overall = "DISAGREE"
-    elif counts["ONE_SIDED"]:
-        overall = "PARTIAL"
-    elif counts["AGREE"]:
-        overall = "AGREE"
-    elif counts["AGREE_UNRESOLVED"]:
-        overall = "AGREE_UNRESOLVED"
-    else:
-        overall = "EMPTY"
+    overall = roll_up(f["verdict"] for f in fields)
     # words that BOTH families resolved identically, recoverable even from a
     # PARTIAL or DISAGREE band
     agreed_words = []
