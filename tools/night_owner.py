@@ -37,9 +37,62 @@ waits. The scheduling half (do not create a second night trigger) lives in the r
 text and NEXT_SESSION section 0 and cannot be checked from the repo; that is recorded as
 UNENFORCED in record/rules.json.
 """
-import argparse, datetime as dt, os, re, sys
+import argparse, datetime as dt, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MARKER = os.path.join(ROOT, "out", "session_closed.marker")
+
+
+def close_session(now):
+    """Declare the hand-off — but only if the session really is finished.
+
+    THE MARKER HAS TO MEAN SOMETHING OR IT IS WORSE THAN NOTHING. Writing it
+    over a record/ tree with uncommitted changes is a false statement: it tells
+    the next session "my touches are history, go ahead" while unbanked edits sit
+    in the working tree, which is the same shape as the never-list rule against
+    deploying from an uncommitted tree. So --close refuses on a dirty record/
+    and names the files.
+
+    If git itself cannot be consulted, it writes anyway and SAYS it could not
+    check. Refusing on a git hiccup would strand the owner in exactly the
+    confusion this flag exists to remove, and the next session re-runs
+    integrity.py and publish.py over the tree regardless.
+    """
+    dirty = None
+    try:
+        r = subprocess.run(["git", "status", "--porcelain", "--", "record"],
+                           cwd=ROOT, capture_output=True, text=True, timeout=60)
+        if r.returncode == 0:
+            dirty = (r.stdout or "").strip()
+    except (OSError, subprocess.SubprocessError):
+        dirty = None
+    if dirty:
+        print("NIGHT OWNER --close: REFUSED — record/ has uncommitted changes, so this "
+              "session is not finished:")
+        for line in dirty.splitlines()[:8]:
+            print("   " + line)
+        print("   -> commit with explicit paths (never `git add -A`), gate with publish.py, "
+              "then run --close again.")
+        return 1
+    stamp = now.isoformat(timespec="seconds")
+    try:
+        os.makedirs(os.path.dirname(MARKER), exist_ok=True)
+        with open(MARKER, "w", encoding="utf-8") as fh:
+            fh.write(
+                f"session closed cleanly at {stamp}\n"
+                "record/ committed; written as the session's LAST act.\n"
+                "If any record/ file is newer than this marker, that session did NOT\n"
+                "hand off cleanly and night_owner.py will correctly report ACTIVE.\n")
+    except OSError as e:
+        print(f"NIGHT OWNER --close: could not write {MARKER}: {e}")
+        return 1
+    if dirty is None:
+        print("NIGHT OWNER --close: WARNING — could not run git, so the record/ tree was "
+              "NOT verified clean. Marker written anyway; check the tree by hand.")
+    print(f"NIGHT OWNER: CLOSED — {os.path.relpath(MARKER, ROOT)} written at {stamp}. "
+          "The next session will read this session's record/ touches as a hand-off and "
+          "start immediately, with no 45-minute wait.")
+    return 0
 
 
 def main():
@@ -47,8 +100,14 @@ def main():
     ap.add_argument("--minutes", type=int, default=45)
     ap.add_argument("--ignore", default="", help="comma-separated names that are THIS session's own: runner job names and engine target ids "
                                                  "(e.g. job_068_probe,m157-age-days); they do not count as another session. Naming them is the audit trail.")
+    ap.add_argument("--close", action="store_true",
+                    help="LAST act of a session: write out/session_closed.marker so the next session "
+                         "reads this session's record/ touches as a hand-off instead of a collision. "
+                         "See the module docstring for why this cannot hide a real second writer.")
     a = ap.parse_args()
     now = dt.datetime.now()
+    if a.close:
+        return close_session(now)
     window = dt.timedelta(minutes=a.minutes)
     signs = []
     # When this runs INSIDE a runner job, that job is us, not another session: out/runner.ps1
@@ -164,11 +223,14 @@ def main():
         # ACTIVE; and if a session wrote the marker and then kept editing, its
         # new record/ touch would be newer than the marker and the gate would
         # fire again. The check is self-correcting.
-        closed = os.path.join(ROOT, "out", "session_closed.marker")
+        # ONE constant, read here and written by --close/close_session(). These
+        # were two separate string literals for about ten minutes; if they ever
+        # drift the reader silently stops finding the writer's file and the gate
+        # goes back to blocking every hand-off with no visible cause.
         handed_off = False
         try:
-            if os.path.isfile(closed):
-                cm = dt.datetime.fromtimestamp(os.path.getmtime(closed))
+            if os.path.isfile(MARKER):
+                cm = dt.datetime.fromtimestamp(os.path.getmtime(MARKER))
                 handed_off = cm >= newest
         except OSError:
             handed_off = False
