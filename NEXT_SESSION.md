@@ -109,14 +109,24 @@ which is the whole point, since the alternative was telling him to sit out
 
 ## 3. THE WORK QUEUE — in order, most decisive first
 
-**BEFORE THIS LIST, two cheap items found on 17 Sep that are already on disk and
-need no login, no credit and no capture — both written up in full in section 7:**
+**BEFORE THIS LIST, three cheap items already on disk needing no login, no
+credit and no capture — all written up in full in section 7:**
 **(i)** read the **physician's certification band on `media/382`** blind; it
 plausibly settles a date of death that is currently registered as DISPUTED and
 therefore blank. **(ii)** answer the one genuinely owed engine run,
 **`kn1900-rel-line70`** — a Madison County census relationship column, staged
-6 Sep, valid key, never answered. Both were hidden behind a stale-run warning
-that was counting eight deliberately-abandoned folders as owed work.
+6 Sep, valid key, never answered. **(iii)** re-read the two PARENTAL BIRTHPLACE boxes on
+`media/382` blind — **the best new lead of 18 Sep and it is cheap.** One family
+read a word beginning **"Sout"** in the father's box and `[?]out[?]` in the
+mother's — both consistent with **SOUTH CAROLINA** — while the other family read
+the informant's handwritten "Dont Know". Nothing is claimed from either yet. If a
+third blind read says South Carolina, that is POSITIVE evidence on David Sherry's
+origin (ahn 98) and bears directly on slots 196/197, his own parents. The 17 Sep
+record wrongly asserted "either way the certificate records ignorance"; that
+claim is withdrawn in six places (see the correction on
+`readings.json` E0332-parents).
+(i) and (ii) were hidden behind a stale-run warning that was counting eight
+deliberately-abandoned folders as owed work.
 
 **1. CERTIFY THE GENERAL INDEX HUNTER BLOCK (`media/346`–`350`). No login, no
 credit, already on disk at ~21 Mpx.** All five carry `transcription: null` and
@@ -166,8 +176,24 @@ Stephens birth-register images for Ohio Co. 1853–1868 carry **parent columns**
 Cheapest genuinely new evidence on the chart. Bears on the open JONES-vs-JOHNSON
 question and C059/C060.
 
-**6. THE GERMAN CONVEYOR IS UNBLOCKED** — 397 prepped items, 0 certified, held
-six days by the control-card rule. `scratch/prep_de/RUNSHEET.md` steps 1–10.
+**6. THE GERMAN PILE IS THINNER THAN THIS ENTRY USED TO CLAIM — MEASURED
+18 Sep.** The original wording ("397 prepped items ... UNBLOCKED") is kept below
+because the unblocking is real, but it implied a conveyor ready to run and that
+is false. Of the 351 machine transcripts, **roughly EIGHT carry a parentage
+statement**; the rest are household or status lists with no relationship words.
+An agent first reported 80 and its own working files contradicted it. The
+transcripts are also FRAGMENTARY (sample lines: "Ilam", "Nro", "Bergrhunted").
+Where parentage IS present it is in LATIN, not German — "Laurentii Brünner et
+… nata Bäuleinin **legitima Filia**" — so a search for German relationship words
+finds nothing and wrongly writes the lane off. The slots it could reach are very
+deep (660s, 1320s), i.e. NOT the reachable frontier in section 11.
+**A proposed German closure was refused on 18 Sep by an adversarial check**
+which found it would have closed two genuinely-open slots while putting nobody on
+the chart, and that the identity it rested on is already an OPEN HIGH-severity
+conflict (C049) stating that no document read so far says in words that the 1718
+groom is the shepherd. Do not re-run that closure without reading C049 first.
+*Original entry, still true as far as it goes:* 397 prepped items, 0 certified,
+held six days by the control-card rule. `scratch/prep_de/RUNSHEET.md` steps 1–10.
 C035 still waits for Derek's eye; do not spend his attention elsewhere.
 
 **7. N047's OWN REOPEN CONDITIONS** — page 192 of Jessamine Will Book I
@@ -265,6 +291,19 @@ the work owed is the diagnosis, not another roll of the readers.**
   (`read_by`, `basis`, `note`). Any audit that walks structured pointers only is
   blind to seven events in eight. That is the same dangling-pointer family as
   the 17 Sep fix, and it is much larger than one event.
+
+- **A PHANTOM DOCUMENT IS REGISTERED: `media/census_1950_ed3442_sh24.jpg`.** It
+  is in `record/sources.json` and exists under NEITHER `deploy/main/media` NOR
+  `snap/main/media`. `tools/conclude.py` now REFUSES to rest a graded conclusion
+  on it (fixed 18 Sep — it had been checking citations against the source list
+  and never against the filesystem, so a closure could have rested on a file
+  nobody holds). The registration itself is untouched, because deleting a
+  source entry is a record edit that needs a decision: either capture the image
+  or withdraw the entry, and say which. Find it with
+  `python -c "..."` over sources.json, or just re-read this line.
+  **The general lesson is worth more than the one file:** a gate that checks a
+  name against a list and never against the world is checking spelling. Audit
+  the other citation gates for the same shape.
 
 - **`tools/queue_ledger.py` HAS NO REOPEN OR UNCLOSE, so a closure is
   IRREVERSIBLE.** Found 18 Sep by the verifier that stopped a proposed German
