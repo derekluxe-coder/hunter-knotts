@@ -3651,7 +3651,12 @@
       0.5808621216753287,
       0.38586820345778,
       0.6695200244573525
-    ]
+    ],
+    "exhausted": {
+      "same_hand_search": "DONE, on this sheet. The informant's block is one hand and the two families hedged DIFFERENT letters of the same word, so the search is for exemplars of each. The terminal letter cowork-fable hedged recurs in the same hand two lines below, twice, in the words both readers of the parents' birthplace boxes transcribe there; the interior letters cowork-opus would not push recur in 'David Sherry' on the line immediately beneath. THE DECISIVE POINT IS THAT THE TWO HEDGES DO NOT OVERLAP: between the two families every letter of the word is resolved by at least one family and no letter is resolved by neither, and both families independently produced the same whole word. The head of the form - county, township, town, registered number and the full name - is a DIFFERENT and much more flowing hand and is no exemplar for this one.",
+      "second_instance": "SEARCHED AND THERE IS NONE. The word appears ONCE on the document. The head of the form was magnified and names a different county and township; the foot, the undertaker's block, was read on 18 Sep as giving the address 'Alexandria, Ind' - a town that lies IN a Madison County but which does not write the county's name, is a different hand, and is the undertaker's own address rather than a statement about the decedent. It must not be offered as a second instance.",
+      "independent_route": "NAMED AND NOT YET WORKED, and the two that look easiest are disqualified. media/381 and media/351 both give her birthplace as INDIANA - a state, not a county - and both are the very pages C067 disputes, so neither is independent of the open identity question and neither can corroborate this. The genuinely independent routes: her 1871 marriage record (media/379, ALREADY HELD) has never been read for a residence or birthplace statement; and the 1860 Jackson Township, Rush County SHERRY household, named in the queue and never captured, would place her father's family in a county and so test whether the county written here is the Indiana one."
+    }
   },
   {
     "reading_id": "E0165-hh160-relations",
@@ -3675,7 +3680,12 @@
     ],
     "uncontrolled": true,
     "hand": "handwritten",
-    "machine_agreement": "tools/agree.py per field; the cells both families resolve and the cells neither resolves are listed separately in the note"
+    "machine_agreement": "tools/agree.py per field; the cells both families resolve and the cells neither resolves are listed separately in the note",
+    "exhausted": {
+      "same_hand_search": "DONE, and it is the strongest same-hand search available anywhere on this project: the relationship column is one enumerator's hand and the SAME FOUR WORDS recur down all fifty lines of the sheet. A strip of that column above and below this household was magnified and holds only Head, Wife, Son and Daughter. The comparison did NOT resolve either disputed value, and the reason is worth stating - it is not that no exemplar exists, it is that the ink of these particular lines is too faint to compare, which is the same failure that has now defeated three independent reads of this scan.",
+      "second_instance": "NONE ON THIS PAGE. A census names each person once and states each relationship once, so neither the disputed given name on row 5 nor the unresolved relationship cell on row 3 has a second instance to appeal to. NOTE WHAT DOES NOT DEPEND ON EITHER: the finding this reading carries is that NO cell in the household reads 'Mother', and that holds whatever row 5's given name is and whatever row 3's relationship turns out to be - both families read row 3's NAME as a given name, and neither read the word Mother anywhere.",
+      "independent_route": "TWO, both named and neither worked. (1) A NATIVE RE-CAPTURE of this sheet from the holder - the same move that turned media/321 into media/384 - which is already this record's open route for the birth-year cell and would serve both. (2) The children's own Indiana death certificates: a search of Ancestry collection 60716 on 18 Sep found several naming this couple as parents, indexed with the children Lelia, Cora Fanny, Margaret and Grover C. None has been captured. Each names a child of this household from a different document in a different hand."
+    }
   },
   {
     "reading_id": "E0165-hh160-personal",
