@@ -32,6 +32,24 @@ wrong, and the error cannot travel. Thomas Hunter's "about 1800" cannot mislead
 a future search; it can only be refined.
 
 **PROBABLE LINKS do NOT extend the chart.**
+
+> **AMENDED 17 Sep 2026, on Derek's explicit word.** This rule stands as written for an
+> UNGROUNDED probable link, and that is still the common case: inference alone, a member
+> tree, or a plausible name extends nothing, ever. ONE EXCEPTION was added, because this
+> rule as an absolute is what stopped the chart: a PROBABLE link MAY extend the chart when
+> it is backed by a registered **GRADED CONCLUSION** (`tools/conclude.py`, id `GC...`) - a
+> written argument citing at least two registered documents, naming at least one excluded
+> alternative WITH its reason, and stating what would overturn it. It is graded PROBABLE,
+> never CONFIRMED, renders in ochre against confirmed's green with its own legend entry,
+> and is withdrawable in one command. `tools/queue_ledger.py` re-validates the conclusion at
+> the moment of closing, so it cannot be weakened after the slot has shut.
+> WHY: measured on 17 Sep, the chart had gained no person since 10 Sep and no event since
+> 11 Sep, with zero slot closures in the project's life. For American records before 1850
+> the single-document bar is reachable perhaps one time in five; the other four times the
+> correct genealogical answer is a reasoned conclusion across several documents, which this
+> rule forbade outright. The fix makes a RIGHT answer reachable; it does not lower care.
+> See `record/policy.json` -> `closures`. Full reasoning: `NEXT_SESSION.md` section 1.
+
 A link creates a new person and a new branch. If it turns out wrong, every
 ancestor found beyond it inherits the error, and the mistake compounds with each
 generation added. These are flagged on the card and named in `conflicts.json`,

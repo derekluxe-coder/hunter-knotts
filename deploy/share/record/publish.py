@@ -271,6 +271,33 @@ else:
              + ". Register a reading (rule 22) or add a second source before confirming.")
     else:
         ok("verification: no unbacked new CONFIRMED single-source events")
+
+    # 17 Sep 2026 — A READING POINTER MUST RESOLVE, NOT MERELY BE NON-EMPTY.
+    # The check above is satisfied by ANY truthy reading_id, so an event could
+    # name a reading that does not exist and pass. Found by an adversarial
+    # self-audit: E0332 - the first slot-closing event in the project's life -
+    # carried reading_id "in1917-cert104-parents", which appears nowhere in
+    # record/readings.json. It was the only one of 332 events whose pointer led
+    # nowhere, and the consequence was not a faked reading (the raw runs are on
+    # disk and both families are in them) but that check Q, the ONLY gate that
+    # proves two reader families read a document, never examined the most
+    # important document in the project. A dangling pointer routes an event
+    # around the reader policy entirely.
+    _rd_full = set()
+    if os.path.exists(_rd_path):
+        _rd_full = {str(r.get("reading_id") or "")
+                    for r in json.load(open(_rd_path, encoding="utf-8"))}
+    _dangling = [(e.get("event_id"), e.get("reading_id")) for e in events
+                 if e.get("reading_id") and str(e["reading_id"]) not in _rd_full
+                 and str(e["reading_id"]).split("-")[0] not in _rd_ids]
+    if _dangling:
+        fail(f"verification gate: {len(_dangling)} event(s) name a reading_id that does "
+             f"not exist in record/readings.json, e.g. {_dangling[:4]}. A dangling "
+             f"reading pointer routes the event around check Q, which is the only gate "
+             f"that proves two reader families read the document. Register the reading "
+             f"or clear the field.")
+    else:
+        ok("verification: every event's reading pointer resolves to a real reading")
 lines = r.stdout.splitlines()
 try:
     hi = next(i for i, l in enumerate(lines) if "hard errors" in l)
