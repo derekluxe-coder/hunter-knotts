@@ -529,15 +529,54 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, targe
     _b = _banned()
     ok_runs = [x for x in runs if x["target_id"] == a_id and x.get("controls_ok") and x.get("reader") not in _b]
     fams = {READERS.get(x["reader"], {}).get("family", "?") for x in ok_runs}
-    if len(ok_runs) >= 3 and len(fams) >= 2:
+
+    # 17 Sep 2026 — THE TIER COUNTED VOTES AND NEVER COMPARED THE ANSWERS.
+    # This block's own docstring (top of file) defines TIER B as "exactly 2
+    # passing readers AGREE", and nothing here has ever tested agreement. With
+    # control cards now optional, controls_ok is vacuously True on a
+    # control-free run (all({}) is True), so _agrees — the engine's only
+    # comparator — was never called on such a run at all. An adversarial audit
+    # reproduced the consequence: opus answering "David Sherry" and fable
+    # answering "Daniel Sherry" both record status OK and the engine printed
+    # "2 passing vote(s) ... suggested tier B". A DISPUTE was silently
+    # registrable as agreement. 22.11 had already warned that the tier line
+    # counts PASSING and not AGREEING votes; this makes the line tell the truth
+    # instead of relying on everyone remembering that.
+    def _answer_key(x):
+        return _norm(str(x.get("answer") or ""))
+
+    groups = {}
+    for x in ok_runs:
+        groups.setdefault(_answer_key(x), []).append(x)
+    largest = max((len(v) for v in groups.values()), default=0)
+    agreeing = max(groups.items(), key=lambda kv: len(kv[1]))[1] if groups else []
+    agree_fams = {READERS.get(x["reader"], {}).get("family", "?") for x in agreeing}
+
+    if len(ok_runs) >= 2 and len(groups) > 1:
+        tier = "DISPUTED"
+    elif largest >= 3 and len(agree_fams) >= 2:
         tier = "A"
-    elif len(ok_runs) == 2:
+    elif largest == 2:
         tier = "B"
-    elif len(ok_runs) == 1:
+    elif largest == 1:
         tier = "SINGLE"
     else:
         tier = "NONE"
-    print(f"target {a_id}: {len(ok_runs)} passing vote(s) from {len(fams)} family(ies) -> suggested tier {tier}")
+
+    print(f"target {a_id}: {len(ok_runs)} passing vote(s) from {len(fams)} family(ies); "
+          f"{len(groups)} distinct answer(s), largest agreeing block {largest} "
+          f"-> suggested tier {tier}")
+    if tier == "DISPUTED":
+        print("  *** THE PASSING READERS DO NOT AGREE. A dispute is a finding, never something "
+              "to average. Register nothing from the differing part; record both readings "
+              "verbatim. The distinct answers were:")
+        for k, v in groups.items():
+            who = ", ".join(sorted(x["reader"] for x in v))
+            print(f"    [{who}] {(v[0].get('answer') or '')[:150]}")
+    if any(x.get("uncontrolled") for x in ok_runs):
+        print("  note: at least one passing run was UNCONTROLLED (no control card offered), so "
+              "nothing mechanically proved the reader could read this hand. Agreement above is "
+              "a string comparison, not a calibration.")
     print("(engine never writes record/readings.json — register a proposed reading through the house gates)")
 
 
