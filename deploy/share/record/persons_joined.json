@@ -5159,14 +5159,23 @@
     "date_precision": "year",
     "place": "Monroe Township, Madison County, Indiana",
     "source_ids": [
+     "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
      "prose:card-narrative"
     ],
     "confidence": "PROBABLE",
     "single_source_reason": "One census enumeration; the link to Grover rests on a compiled tree pending a certificate.",
     "basis": "1900 census, Monroe Township, Madison County, Indiana.",
-    "quote": "head, age 59 (b. ~1841), born Indiana, wife Susanna, his own mother (P. Knotts) in the household, children incl. Grover and Flossie",
-    "note": "HIS OWN MOTHER IS IN THE HOUSEHOLD — 'P. Knotts' — a generation above, unnamed beyond an initial. Identity rides on a linkage to Grover C. Knotts that awaits the 1967 death certificate, so the grade is held at PROBABLE until that paper is read.",
+    "quote": "head, age 59 (b. ~1841), born Indiana, wife Susanna, [WITHDRAWN 18 Sep 2026: 'his own mother (P. Knotts) in the household' - see the note; the row in question reads the given name Pearl to both reader families], children incl. Grover and Flossie",
+    "note": "HIS OWN MOTHER IS IN THE HOUSEHOLD — 'P. Knotts' — a generation above, unnamed beyond an initial. Identity rides on a linkage to Grover C. Knotts that awaits the 1967 death certificate, so the grade is held at PROBABLE until that paper is read. *** CORRECTED 18 Sep 2026. THE CLAIM THAT HIS OWN MOTHER IS IN THIS HOUSEHOLD IS WITHDRAWN. It was never read from a document - this event's own source_ids field says `prose:card-narrative` and its own read_by says the document was never captured. THE DOCUMENT IS HELD: media/351 is this household, and both required reader families have now read its five relationship cells blind (reading E0165-hh160-relations). NEITHER FAMILY READ THE WORD 'MOTHER' ANYWHERE. What they read is Head, Wife, an unresolved cell that one family reads 'Daughter[?]', Son, and Daughter. AND THE 'P.' IS A GIVEN NAME: both families read row 3's name as PEARL (one 'Pearl N', the other 'Pearl M'), and a daughter Pearl aged 3 is already on this couple's 1880 household, E0329. The card narrative turned a daughter into a grandmother. WHY THIS MATTERED ENOUGH TO CHASE: the withdrawn sentence is a claim about SLOT 97, the mother of this man, and it named her. A session hunting a cheap closure would have found a woman of the right surname in the right household with the relationship apparently stated, and put a person on the chart who is not there. WHAT IS NOT CLAIMED: this does not close slot 97 and is not registered as a negative. One of the five relationship cells did not resolve for one family, and a negative here is computed from units every strong reader provably covered. ALSO NOT CONFIRMED BY THAT READ: the child GROVER, whose given name neither family could resolve, and the head's stated AGE OF 59, which the personal-description band would not deliver to either family (reading E0165-hh160-personal). The township, county, year, the head's name and the word Wife are what tie this event to this image.",
     "read_by": "read out of this record's own card narrative, 31 Aug 2026 — NO MAGNIFICATION POSSIBLE: this fact rests on a card narrative, an index entry or a data file, not on an image held here. The document it names has not been captured, so there is nothing to magnify. That is the debt, and it is why this fact cannot be checked the way the imaged ones can.",
+    "reading_ids": [
+     "E0165-hh160-relations",
+     "E0165-hh160-personal"
+    ],
+    "engine_targets": [
+     "kn1900-hh160-relations",
+     "kn1900-hh160-personal"
+    ],
     "person_id": "P0044"
    }
   ],
@@ -5219,6 +5228,41 @@
    "src": "1900 census, Ancestry 7602/13597443"
   },
   "events": [
+   {
+    "event_id": "E0343",
+    "type": "birth",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1851",
+    "date_precision": "year",
+    "place": "Madison Co. [as written; the document names no state]",
+    "source_ids": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "identity_id": "ID014",
+    "reading_id": "E0332-identity",
+    "reading_ids": [
+     "E0332-identity",
+     "E0332-physician",
+     "E0343-birthplace"
+    ],
+    "engine_targets": [
+     "in1917-cert104-identity",
+     "in1917-cert104-physician",
+     "in1917-cert104-birthplace-decedent"
+    ],
+    "quote": "FULL NAME: Susan Knotts | DATE OF BIRTH: April 19, 18[5?][1?] | AGE: 66 years 3 months 16 days | BIRTHPLACE OF DECEASED: Madison Co | DATE OF DEATH: June 3, 1917",
+    "basis": "THE BIRTH EVENT ahn 49 HAS NEVER HAD. Her card has read '? - ?' for her whole time on the chart, and until 18 Sep 2026 this could not be fixed from the document the record already held, for a reason worth stating: her death certificate gives her AGE at death (66 years 3 months 16 days) and an age is not a date until you know the day it was counted back from. The record held no date of death at all. E0340 now carries 3 June 1917, so the age is finally checkable. THREE ROADS, ALL LANDING IN 1851. (a) 66 years 3 months 16 days before 3 June 1917 is 15 February 1851. (b) 66 COMPLETED YEARS at 3 June 1917 means she was born after 3 June 1850 and on or before 3 June 1851; the birth month and day stated on the same certificate, 19 April, fall inside that window only in 1851. (c) the date-of-birth field's own year figure was read '18[5?][1?]' by cowork-fable, which is 1851 if the bracketed digits are what they appear to be, and which is recorded as NOT committed to. Two further documents agree with the year without being part of the calculation: media/381, the 1880 Union Township sheet, gives Joseph's wife as 28 at her last birthday on 1 June 1880 (born about 1851-52), and E0327 has ahn 49 marrying in Rush County in 1871, which fits a woman born about 1851 and fits a woman born 1842 far less well. 1850 AND 1852 ARE NOW EXCLUDED, and that exclusion is the thing today's death date bought: 19 April 1850 would have made her 67 at death, not 66, and 19 April 1852 would have made her 65. Before 18 Sep the age excluded nothing because there was no day to count back from. THE YEAR ONLY IS REGISTERED, AND THE MONTH AND DAY ARE NOT. The certificate contradicts itself: road (a) lands on 15 February 1851 and road (b) on 19 April 1851, two months and one day apart. Both blind reviewers of E0332 confirmed that discrepancy independently. It is the YEAR the two fields agree on and the year is what is claimed here. The quote below carries 'April 19' because that is what the document says; the registered date does not, because one field stating it while another field on the same sheet contradicts it is not an established day. WHY PROBABLE AND NOT CONFIRMED, stated so no later session has to guess. (1) ONE SOURCE: there is exactly one Indiana State Board of Health certificate per death, and both statements this rests on - the age and the date-of-birth field - are on that one sheet. media/381 and E0327 agree with the year but neither states a birth date, so neither is a second document OF THIS FACT. (2) IT CANNOT BE GRADED ABOVE WHAT IT RESTS ON: the whole calculation counts back from E0340, the date of death, which is itself PROBABLE and whose own earlier narrow-crop dispute (E0332-dod-disputed) still stands unwithdrawn. A conclusion drawn from a PROBABLE date cannot be CONFIRMED. If the month of death were wrong the year computed here would move: 66y 3m 16d before 3 APRIL 1917 would land in December 1850. (3) THE TWO STATEMENTS CONTRADICT EACH OTHER on the month and day, so the sheet is demonstrably not internally reliable about this person's birth, and that has to count against the year as well as against the day. WHAT WOULD RAISE THIS TO CONFIRMED, or overturn it: a third independent age or date. Her 1871 Rush County marriage record (E0327, media/379) may carry the bride's age and has not been read for it. The 1860 and 1870 censuses of the Sherry household would each give one, and the 1860 Jackson Township, Rush County SHERRY household is already named in the queue and has never been captured. A cemetery or memorial record would give a birth year directly. *** REWORKED 18 Sep 2026 AFTER ITS VERIFIER REVIEW DISAGREED, which is what the house rule requires - a DISAGREES is reworked, not argued with. RV026 caught its decoy, confirmed this event's quote letter for letter and confirmed that reading E0332-identity's box really contains what it claims, and then found that the record's transcription of this certificate showed two filled fields as blank. Both are corrected on the source. One of them, BIRTHPLACE OF DECEASED, is new evidence about this very person and is now read and registered.",
+    "note": "THIS EVENT ADDS NO PERSON AND FILLS NO SLOT. ahn 49 is already on the chart; this puts a year on a card that has read '? - ?'. IT DOES NOT CLOSE C067, and must not be read as doing so. C067 is an IDENTITY question with five named hypotheses - including that Joseph married twice and the woman in the 1880 Rush County household is not ahn 49 at all - and a birth year does not decide between them. What it does is narrow the date leg of that conflict by excluding 1850 and 1852. THE MONTH AND DAY ARE NOT REGISTERED and 19 April must not be copied out of the quote into the chart by a later session. If a third document gives a birth date, read this event's basis before reconciling anything: the two candidate days already on the table are 19 April (stated) and 15 February (computed from the stated age), and a third document agreeing with either one is a real result. THE BIRTHPLACE WAS ADDED AFTER THIS EVENT WAS FIRST REGISTERED, AND THE STORY OF HOW IS THE POINT. This event was registered saying the certificate carries no birthplace for her. The blind verifier review that check O demanded (RV026) caught its planted decoy and then said the sheet's BIRTHPLACE OF DECEASED line is not blank at all. It was right. The line was put to both required reader families on its own crop and both read 'Madison Co' (reading E0343-birthplace). A REVIEW IS NOT A VOTE and was not treated as one - it pointed at a band and the band was read. WHAT IS NOT CLAIMED: THE STATE. The document writes a county and stops. Madison County exists in Indiana, Kentucky, Ohio, Illinois, New York and elsewhere. INDIANA IS THE OBVIOUS CANDIDATE and is deliberately NOT registered, because the reason it looks obvious is the 1900 census household in Monroe Township, MADISON COUNTY, INDIANA - which is the very document C067 disputes. Using the disputed page to read the undisputed one is how a circle gets closed and called a corroboration.",
+    "read_by": "No new pixels were read for this event. It rests on two readings already registered and already read blind by both required reader families, one vote each, uncontrolled: E0332-identity (the decedent's own particulars, carrying DATE OF BIRTH April 19, 18[5?][1?] and AGE 66 years 3 months 16 days; cowork-opus r0490_20260917_210754 and cowork-fable r0490_20260917_210755) and E0332-physician (the date of death, read by both families on 18 Sep and registered as E0340). What is new here is ARITHMETIC over those two readings, not a reading, and it is labelled as such rather than dressed as a third witness.",
+    "single_source_reason": "Both statements the year is computed from - the age at death and the date-of-birth field - are on one sheet, her own Indiana death certificate, and only one such certificate exists per death. The two documents that agree with the year, media/381 (wife aged 28 in June 1880) and E0327 (a Rush County marriage in 1871), corroborate the DECADE and neither states a birth date, so neither is a second source of this fact and neither is presented as one. The grade is PROBABLE rather than CONFIRMED for that reason among the three given in the basis.",
+    "derived_from": [
+     "E0340",
+     "E0332"
+    ],
+    "person_id": "P0045"
+   },
    {
     "event_id": "E0327",
     "type": "marriage",
@@ -5414,7 +5458,16 @@
     "person_id": "P0045"
    }
   ],
-  "birth": null,
+  "birth": {
+   "date": "1851",
+   "precision": "year",
+   "place": "Madison Co. [as written; the document names no state]",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+   ],
+   "event_id": "E0343"
+  },
   "death": {
    "date": "1917-06-03",
    "precision": "day",

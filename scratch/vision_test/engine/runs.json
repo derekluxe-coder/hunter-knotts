@@ -16979,5 +16979,1069 @@
   "control_readings": {},
   "answer": "unresolvable",
   "confidence": "low"
+ },
+ {
+  "run_id": "r0510_20260918_054004",
+  "target_id": "gi349-rows-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054004",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    680,
+    1230,
+    1560,
+    920
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Ten-row index band, names (top to bottom) Hunter, Nath'l / Horine, Henry / Hunter, Mary E. / Hunter, Henry's Children / Harris, Rice / Horine, Easter / Hampton, Andrew / Hoover, David S. / Hunter, Athy / Hagar, Wm., with book/page pairs as transcribed above",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054005",
+  "target_id": "gi349-rows-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054005",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    680,
+    1230,
+    1560,
+    920
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Hunter, Nath'l [-,-|\",380|\",382|I/H]; Horine, Henry [-,-|\",417|\",404|\"]; Hunter, Mary E. [all blank]; Hunter, Henry's Children [all blank]; Harris, Rice [-,-|\",568|smear,smear|I]; Horine, Easter [-,-|\",598|H,599|\"]; Hampton, Andrew [I/H,18/637|I,74|I,78|\"]; Hoover, David S. [H,639|\",191|-,-|-]; Hunter, Athy [-,-|\",31|\",37|\"]; Hagar, Wm. [-,-|\",114|\",192|\"]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054006",
+  "target_id": "gi349-rows-b",
+  "reader": "cowork-opus",
+  "ts": "20260918_054006",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    680,
+    2080,
+    1560,
+    980
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "12-row index band, Hagar, Wm. / Hoover, Sam'l / Hunter, Moses / Hiter, Nathan / Hawkins, Thos. / Harris, Mary / Hill, Jas. D. / Haydon, Thos. C / Hunter, Mary / Haydon, David W. / Hunter, Jos. / Hughes, Jno. B, with book letters I, K, L and ditto marks and the page figures listed above",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054006",
+  "target_id": "gi349-rows-b",
+  "reader": "cowork-fable",
+  "ts": "20260918_054006",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    680,
+    2080,
+    1560,
+    980
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Hagar, Wm. [-,-; \",114; \",192; \"] / Hoover, Sam'l [-,-; \",176; -,-; \"] / Hunter, Moses [I,192/185; \",205; \",409/210; K] / Hiter, Nathan [all blank] / Hawkins, Thos. [-,-; L/I,119/327; L/I,53/329; I/\"] / Harris, Mary [-,-; \",374; \",391; \"] / Hill, Jas. D. [-,-; \",387; \",390; \"] / Haydon, Thos. C [\",441; \",681; -,-; \"] / Hunter, Mary [\",469; rest blank] / Haydon, David W. [-,-; -,-; \",495; \"] / Hunter, Jos. [-,-; \",511; \",510; \"] / Hughes, Jno. B [\", rest cut off]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054007",
+  "target_id": "gi349-right-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054007",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    1930,
+    1230,
+    990,
+    920
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "name column absent from crop; rows read as — (1) \"/382, I over H/237 over 575; (2) \"/404, \"/576, I/194-432; (3) blank; (4) blank; (5) —, I/238, J/102; (6) H/599, \"/195-432, I/783; (7) I/78, \"/350, k over J/435 over 239; (8) blank; (9) —/37, \"/534, \"/236; (10) [unresolvable]/192, \"/535",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054008",
+  "target_id": "gi349-right-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054008",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    1930,
+    1230,
+    990,
+    920
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "name column not in crop; rows as listed above (382; 404; blank; blank; I 238 J 102; H 599 \" 195-432 I 783; I 78 \" 350 k/J 435/239; blank; 37 \" 534 \" 236; 192 \" 535)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054009",
+  "target_id": "gi349-right-b",
+  "reader": "cowork-opus",
+  "ts": "20260918_054009",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    1930,
+    2080,
+    990,
+    980
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "13 ruled rows, no name column present in the crop — A-page/book/page values as listed above (192 · \"535; \"181-4, K549/I378; 409/210, K77-145/538, L102-223/J20-233; I237; 53/329, \"546-84, L186; blank; 391 \"666; 390 \"724, L15-18/J236; \"785, K422; blank; blank; 495 \"507; 510 \"753)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054010",
+  "target_id": "gi349-right-b",
+  "reader": "cowork-fable",
+  "ts": "20260918_054010",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    1930,
+    2080,
+    990,
+    980
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "name column absent from crop; rows (page | book page | book page): 192 | \" 535 | – ; – | \" 181-4 | K/I 549/378 ; 409/210 | K 538/77-145 | L/J 102-223/20-233 ; – | I 237 | – ; 53/329 | \" 546-84 | L 186 ; 391 | \" 666 | – ; 390 | \" 724 | L/J 15-18/236 ; – | \" 785 | K 422 ; empty row ; 495 | \" 507 | – ; 510 | \" 753 | –",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0511_20260918_054010",
+  "target_id": "gi349-chain-1",
+  "reader": "cowork-opus",
+  "ts": "20260918_054010",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    2860,
+    760,
+    360,
+    1040
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "BOOK=H(upper)/PAGE=172; BOOK=DITTO/PAGE=263; BOOK=DITTO/PAGE=347; BOOK=DITTO/PAGE=347; BOOK=DITTO/PAGE=353; BOOK=DITTO/PAGE=413; BOOK=DITTO/PAGE=422, with interleaved blank rows as tabled above",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054011",
+  "target_id": "gi349-chain-1",
+  "reader": "cowork-fable",
+  "ts": "20260918_054011",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    2860,
+    760,
+    360,
+    1040
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "H/172; blank; \"/263; \"/347; \"/347; \"/353; blank; blank; \"/413; \"/422; blank",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0511_20260918_054011",
+  "target_id": "gi349-chain-2",
+  "reader": "cowork-opus",
+  "ts": "20260918_054011",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    3780,
+    1130,
+    380,
+    1040
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "BOOK/PAGE column pair — blank, blank, H/410, blank, blank, blank, I/614, blank, ditto/47, blank, ditto/95",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054012",
+  "target_id": "gi349-chain-2",
+  "reader": "cowork-fable",
+  "ts": "20260918_054012",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\349_Jessamine_KY_General_Index_Wills_H_p4_frame041_Hunter_Nathl_Moses.jpg",
+   "base": null,
+   "region": [
+    3780,
+    1130,
+    380,
+    1040
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "BLANK/BLANK; BLANK/BLANK; H(upper)/410; BLANK/BLANK; BLANK/BLANK; BLANK/BLANK; I(upper)/614; BLANK/BLANK; DITTO/47; BLANK/BLANK; DITTO/95; BLANK/BLANK",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054013",
+  "target_id": "gi346-rows-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054013",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\346_Jessamine_KY_General_Index_Wills_H_p1_frame038_Hunter_Henry.jpg",
+   "base": null,
+   "region": [
+    620,
+    680,
+    1460,
+    860
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Heydon[?], John / Howard, Spencer / Hulse, Daniel / Higbee, Elizabeth / Higbee, Elishua / Hockersmith, Edward / Hampton, John / Hunter, Henry / Hamby, Rich'd — with book/page pairs as listed above",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054014",
+  "target_id": "gi346-rows-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054014",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\346_Jessamine_KY_General_Index_Wills_H_p1_frame038_Hunter_Henry.jpg",
+   "base": null,
+   "region": [
+    620,
+    680,
+    1460,
+    860
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Haydon[a/e?], John A 13 | B 256 / A 20 | –; Howard, Spencer – | \" 39 | –; Hulse, Daniel \" 80 | \" 212 / \" 83 | –; Higbee, Elizabeth – | \" 213 | A 217; Higbee, Elishua – | \" 228 | –; Hockersmith, Edward \" 241 | \" 277 | –; Hampton, John – | \" 256 | B 17; Hunter, Henry A 304 | \" 347 | A 345; Hamby, Rich'd – | \" 377 | –",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054015",
+  "target_id": "gi346-right-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054015",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\346_Jessamine_KY_General_Index_Wills_H_p1_frame038_Hunter_Henry.jpg",
+   "base": null,
+   "region": [
+    1880,
+    680,
+    940,
+    860
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "right-hand portion of a ruled index band, name column not in frame — rows: (1) BOOK=B/A stacked, PAGE=338/379 stacked; (2) blank; (3) BOOK=DITTO, PAGE=343; (4) left numeric col=217; (5) blank; (6) BOOK=B, PAGE=237; (7) left numeric col=17, BOOK=B, PAGE=14; (8) left numeric col=345; (9) blank — name unresolvable (not present in the pixels)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054015",
+  "target_id": "gi346-right-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054015",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\346_Jessamine_KY_General_Index_Wills_H_p1_frame038_Hunter_Henry.jpg",
+   "base": null,
+   "region": [
+    1880,
+    680,
+    940,
+    860
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "row1 B/A 338/379 (stacked); row2 blank; row3 DITTO 343; row4 217 in left page column; row5 blank; row6 B 237; row7 17 | B 14; row8 345 in left page column; row9 blank; no name column visible",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054016",
+  "target_id": "gi347-rows-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054016",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\347_Jessamine_KY_General_Index_Wills_H_p2_frame039_Hunter_John_F.jpg",
+   "base": null,
+   "region": [
+    700,
+    2880,
+    1500,
+    1040
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "13 rows — Howard, Mildred [top cut] / ″ 247; Hawkins, Geo. / F 24, ″ 331; Hearne, Minor / E 368; Hockensmith, H. / —; Hoover, Elizabeth / ″ 396; Higbee, Elisha / ″ 398; Hughes, Mary H / —; Hogan, Chas. / —; Hickman, Jacob (col) / F 87; Hunter, John / F 115, F 116; Haydon, Wm. / ″ 128, ″ 195, ″ 226; Hughes, Jno. B. / —; blank row",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0511_20260918_054016",
+  "target_id": "gi347-rows-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054016",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\347_Jessamine_KY_General_Index_Wills_H_p2_frame039_Hunter_John_F.jpg",
+   "base": null,
+   "region": [
+    700,
+    2880,
+    1500,
+    1040
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Howard, Mildred [?] (cut) BLANK/BLANK, DITTO/247, BLANK/BLANK; Hawkins, Geo. BLANK/BLANK, F/24, DITTO/331; Hearne, Minor E/368, BLANK/BLANK, BLANK/BLANK; Hockensmith, H. all BLANK; Hoover, Elizabeth BLANK/BLANK, BLANK/BLANK, DITTO/396; Higbee, Elisha DITTO/398, BLANK/BLANK, BLANK/BLANK; Hughes, Mary H all BLANK; Hogan, Chas. all BLANK; Hickman, Jacob (col) F/8[?]7, BLANK/BLANK, BLANK/BLANK; Hunter, John BLANK/BLANK, F/115, F/116; Haydon, Wm. DITTO/128, DITTO/195, DITTO/226; Hughes, Jno. B. all BLANK",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054017",
+  "target_id": "gi347-right-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054017",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\347_Jessamine_KY_General_Index_Wills_H_p2_frame039_Hunter_John_F.jpg",
+   "base": null,
+   "region": [
+    1930,
+    2880,
+    990,
+    1040
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "right-hand portion of an index band, name column not in frame; rows read — [\"=331, F=166-551] / [blank] / [\"=396] / [blank] / [F(?)=116, \"=290] / [\"=226, \"=262, H=33] / [G=43-276]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054017",
+  "target_id": "gi347-right-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054017",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\347_Jessamine_KY_General_Index_Wills_H_p2_frame039_Hunter_John_F.jpg",
+   "base": null,
+   "region": [
+    1930,
+    2880,
+    990,
+    1040
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "name column not in frame; rows: [ditto] 331 | F 166-551 ; blank ; blank ; [ditto] 396 ; blank ; blank ; blank ; [?] 116 | \" 290 ; [ditto] 226 | \" 262 | H 33 ; blank | G 43-276 ; blank",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0512_20260918_054017",
+  "target_id": "gi348-rows-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054017",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\348_Jessamine_KY_General_Index_Wills_H_p3_frame040_Hunter_Jno_Saml.jpg",
+   "base": null,
+   "region": [
+    660,
+    2030,
+    1520,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "15-row index band, names Hines, Martha / Hines, Alex'd[?] / Harris, W / Hopkins, N (col) / Hughes, Jos. M / Hawkins, Jas / Hunter, Jno. / Harbaugh, Jno / Hiter, Jas / Harbaugh, Henry / Hawkins, Jno / Hicks, Mary / Hughes, Jos. T / Hunter, Sam'l / Hopkins, Theodore (col), with book/page pairs as listed above",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054018",
+  "target_id": "gi348-rows-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054018",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\348_Jessamine_KY_General_Index_Wills_H_p3_frame040_Hunter_Jno_Saml.jpg",
+   "base": null,
+   "region": [
+    660,
+    2030,
+    1520,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Hines, Martha [-,-|G,24|G,25]; Hines, Alex'd [-,-|\",23|-,-]; Harris, W [G,31|G,154|\",156]; Hopkins, N (col) [all blank]; Hughes, Jos. M [all blank]; Hawkins, Jas [G,55|\",98|\",96]; Hunter, Jno. [-,-|\",98|-,-]; Harbaugh, Jno [-,-|\",103|\",105]; Hiter, Jas [\",310|\",350|\",383]; Harbaugh, Henry [\",274|\",298|\",301]; Hawkins, Jno [\",273|\",267/271|-,-]; Hicks, Mary [\",375|\",428|\",433]; Hughes, Jos. T [all blank]; Hunter, Sam'l [\",526|\",529|\",544]; Hopkins, Theodore (col) [-,-|H,2|H,39]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0511_20260918_054018",
+  "target_id": "gi348-right-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054018",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\348_Jessamine_KY_General_Index_Wills_H_p3_frame040_Hunter_Jno_Saml.jpg",
+   "base": null,
+   "region": [
+    1930,
+    2030,
+    990,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "15 ruled rows transcribed as above; name column absent from the crop so no name readable; book letters G/I/J/H and dittos with pages 25, 213, 25, 393, 26, 156, 169, 39, 96, 415-529, 217, 105, 383, 236, 44, 301, 6, 512, 579-583, 571, 443, 368, 433, 81, 544, 108-328, 39, 623",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054019",
+  "target_id": "gi348-right-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054019",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\348_Jessamine_KY_General_Index_Wills_H_p3_frame040_Hunter_Jno_Saml.jpg",
+   "base": null,
+   "region": [
+    1930,
+    2030,
+    990,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "rows as listed above, name column not present in crop; 8s in 383/583/81/328 flagged [?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054019",
+  "target_id": "gi350-rows-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054019",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    660,
+    600,
+    1520,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Hunter, Henry / Hunter, Squire / Huggins, Wm. H. / Hoover, Rich'd W. / Hunter, Jacob M. / Hunter, Chas. / Holbert, Lucy / Hoover, Jonas / Hemphill, Andrew / Harris, Jno / Hunter, G. B. / Horine, Catharine / Hunter, Jno. P / Headley, Margaret — with book/page pairs as itemized above",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0512_20260918_054019",
+  "target_id": "gi350-rows-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054019",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    660,
+    600,
+    1520,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "14 rows as listed above (Hunter, Henry J140/J142/K-over-J 70-over-143; Hunter, Squire \"190; Huggins, Wm. H. \"220; Hoover, Rich'd W. \"277/\"342; Hunter, Jacob M. \"430/\"431; Hunter, Chas. \"479/\"508; Holbert, Lucy \"491/\"493; Hoover, Jonas blank; Hemphill, Andrew \"682/\"684; Harris, Jno \"744/\"746; Hunter, G. B. \"793/\"794; Horine, Catharine K55/K56/K59; Hunter, Jno. P H179/K338; Headley, Margaret blank)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054020",
+  "target_id": "gi350-right-a",
+  "reader": "cowork-opus",
+  "ts": "20260918_054020",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    1930,
+    600,
+    990,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "ruled index band, NAME column absent from crop; 15 rows as listed above — row1 K/J 70/143, J 349, K 131; row2 \" 538, \" 268; row3 empty; row4 \" 342, \" 755; row5 \" 431, \" 654; row6 K 262; row7 \" 493, J 751, L/K 117/307; row8 \" 537; row9 \" 684, K 324; row10 \" 272; row11 \" 746; row12 \" 794, \" 443; row13 K 59; row14 K 338, K 387, L 35; row15 empty",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054020",
+  "target_id": "gi350-right-a",
+  "reader": "cowork-fable",
+  "ts": "20260918_054020",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    1930,
+    600,
+    990,
+    1340
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "name column not in crop; 4 book/page pairs, rows as listed above (K/J 70/143, J 349, K 131; \" 538, \" 268; \" 342 \" 755; \" 431 \" 654; K 262; \" 493 J 751 L/K 117/307; \" 684 \" 537; K 324; \" 746 \" 272; \" 794 \" 443; K 59; K 338 K 387 L 35)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0510_20260918_054021",
+  "target_id": "gi350-rows-c",
+  "reader": "cowork-opus",
+  "ts": "20260918_054021",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    660,
+    3180,
+    1520,
+    600
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Horine[?], Susan & Betsy Trs. (all blank) / Hoover, Peter — L 229, \" 247 / Hawkins, Jerry — \" 330 / Headley, C. W. Trustee — \" 337, \" 369 / Hutchison, Achilles — \" 349 / Hunter, Jas. — \" 504 / Hoover, Thos & others (all blank)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054021",
+  "target_id": "gi350-rows-c",
+  "reader": "cowork-fable",
+  "ts": "20260918_054021",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    660,
+    3180,
+    1520,
+    600
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Horine[?], Susan & Betsy Trs. (all blank); Hoover, Peter L 229 \" 247; Hawkins, Jerry \" 330; Headley, C. W. Trustee \" 337 \" 369; Hutchison, Achilles \" 349; Hunter, Jas. \" 504; Hoover, Thos & others (all blank)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0510_20260918_054022",
+  "target_id": "gi350-right-c",
+  "reader": "cowork-opus",
+  "ts": "20260918_054022",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    1930,
+    3180,
+    990,
+    600
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "row1: C2=\" C3=228; row2: C2=\" C3=446; row3: blank; row4: C1=369; rows 5-8: blank — name column not in frame, so book/page roles cannot be assigned",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0511_20260918_054022",
+  "target_id": "gi350-right-c",
+  "reader": "cowork-fable",
+  "ts": "20260918_054022",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\350_Jessamine_KY_General_Index_Wills_H_p5_frame042_Hunter_JtoL.jpg",
+   "base": null,
+   "region": [
+    1930,
+    3180,
+    990,
+    600
+   ],
+   "scale": 1,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Row1 name=not visible, A BOOK=BLANK PAGE=BLANK, B BOOK=DITTO PAGE=228, C/D BLANK; Row2 A BLANK, B BOOK=DITTO PAGE=446, C/D BLANK; Row3 all BLANK; Row4 A BOOK=BLANK(edge cut) PAGE=369, B/C/D BLANK; Rows5-8 all BLANK",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0542_20260918_060202",
+  "target_id": "in1917-cert104-birthplace-decedent",
+  "reader": "cowork-opus",
+  "ts": "20260918_060202",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    520,
+    1900,
+    1020,
+    290
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Madison Co",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0542_20260918_060203",
+  "target_id": "in1917-cert104-birthplace-decedent",
+  "reader": "cowork-fable",
+  "ts": "20260918_060203",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    520,
+    1900,
+    1020,
+    290
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Madison Co",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0544_20260918_061311",
+  "target_id": "kn1900-hh160-relations",
+  "reader": "cowork-opus",
+  "ts": "20260918_061311",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    410,
+    1860,
+    790,
+    330
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Row1 Knott Joseph / Head; Row2 [unresolvable given name] / Wife; Row3 Pearl N / [unresolvable]; Row4 [unresolvable given name] / Son; Row5 Hazel / Daughter[?]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0544_20260918_061312",
+  "target_id": "kn1900-hh160-personal",
+  "reader": "cowork-opus",
+  "ts": "20260918_061312",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    1080,
+    1860,
+    510,
+    330
+   ],
+   "scale": 5,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "partially readable — row 1: W / M / F-b[?] / 18-- / UNREADABLE / M / 2[?]; row 2: UNREADABLE / F / UNREADABLE / 1--- / UNREADABLE / UNREADABLE / UNREADABLE; row 3: UNREADABLE / F[?] / UNREADABLE / 1873[?] / 25[?] / UNREADABLE / UNREADABLE; row 4: W / M / UNREADABLE / UNREADABLE / UNREADABLE / UNREADABLE / UNREADABLE; row 5: all UNREADABLE; row 6: W[?] / M / UNREADABLE / 1865[?] / 26[?] / M[?] / UNREADABLE",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0545_20260918_061312",
+  "target_id": "kn1900-hh160-relations",
+  "reader": "cowork-fable",
+  "ts": "20260918_061312",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    410,
+    1860,
+    790,
+    330
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "1 Knotts Joseph / Head; 2 Susanna / Wife; 3 Pearl M / Daughter[?]; 4 [too faint, Amos or Emma] / Son; 5 Flossie / Daughter[?]; (6 partial: Marble Thomas / Head)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0544_20260918_061313",
+  "target_id": "kn1900-hh160-personal",
+  "reader": "cowork-fable",
+  "ts": "20260918_061313",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    1080,
+    1860,
+    510,
+    330
+   ],
+   "scale": 5,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "R1 W[?] M Feb[?] 18?? 57[?] M 28; R2 ? F ? 18?? ? M[?] ?; R3 ? F Dec[?] 188? 2? S -; R4 W[?] M Jan[?] 18?? ? ? -; R5 ? F[?] Dec[?] 18?? 8[?] S -; R6 W M J?n 18?? 36 M 1[?]",
+  "confidence": "low"
  }
 ]
