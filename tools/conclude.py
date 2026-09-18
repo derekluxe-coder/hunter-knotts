@@ -154,8 +154,15 @@ def validate_one(row, known_docs):
     if len(docs) < MIN_DOCS:
         bad.append(f"{cid}: cites {len(docs)} document(s); a conclusion needs "
                    f"at least {MIN_DOCS} registered documents")
+    _absent = _registered_but_absent()
     for d in docs:
-        if d not in known_docs:
+        if d in _absent:
+            bad.append(f"{cid}: cites {d}, which IS registered in "
+                       f"record/sources.json but DOES NOT EXIST under "
+                       f"deploy/main/ or snap/main/. A conclusion may not rest "
+                       f"on an image nobody holds - capture it, or withdraw the "
+                       f"citation. (Registration is not possession.)")
+        elif d not in known_docs:
             bad.append(f"{cid}: cites {d}, which is not registered in "
                        f"record/sources.json - a conclusion may only rest on "
                        f"documents the record actually holds")
