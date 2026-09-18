@@ -80,6 +80,22 @@ answers the same content questions in **seconds** and cleared two real gate
 failures that way. Then one `publish.py --deploy --verify-live` at the end.
 
 **(f) CLOSE OUT IN THIS ORDER, AND MAKE THE LAST STEP THE LAST STEP.**
+**CHANGED 18 Sep — RUN PUBLISH AS *TWO* COMMANDS, NOT ONE, AND HERE IS WHY.**
+`publish.py --deploy --verify-live` → `python publish.py --deploy` **then**
+`python publish.py --verify-live`. The combined form silently stops updating the
+record's own front-page counts: `publish.py` skips regenerating the RESUME.md
+scorecard whenever `--verify-live` appears on the command line, because a
+verify-only run must not rewrite a tree it is about to compare against the live
+sites (a real failure, recorded across midnight on 4/5 Sep). The flag check
+cannot tell "verify only" from "deploy AND THEN verify", so the close-out
+procedure this file mandated was the one path that never refreshed the anchor.
+**Measured 18 Sep: both live sites were publishing 331 events while the record
+held 336, dated two days stale, after three publishes that day.** Splitting the
+command fixes it with tested code and no edit to a gate. The durable fix is one
+line in `publish.py` — regenerate when `--deploy` is present and skip only when
+the run is verify-ONLY — and it is deliberately left for a session with room,
+because editing a gate at close-out is how a gate was silenced by a SyntaxError
+on 17 Sep. *(Old order, for reference:)*
 `publish.py --deploy --verify-live` → commit record/ with **explicit paths**
 (never `git add -A`) → push → `python tools/alignment_check.py` → and finally
 `python tools/night_owner.py --close`. That last command is a statement about
