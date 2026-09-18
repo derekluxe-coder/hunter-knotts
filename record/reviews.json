@@ -676,5 +676,25 @@
    "E0344": "AGREES"
   },
   "date": "2026-09-18T17:57:07"
+ },
+ {
+  "review_id": "RV029",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG041_second_opinion",
+  "transcript": "scratch/reviews/RV029.txt",
+  "decoy_id": "E0347",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1855 -> 1854",
+  "covered": [
+   "E0344"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0344": "AGREES",
+   "E0347": "DISAGREES"
+  },
+  "date": "2026-09-18T18:04:58"
  }
 ]
