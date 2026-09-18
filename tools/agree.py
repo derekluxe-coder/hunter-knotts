@@ -170,6 +170,23 @@ def compare_value(a, b):
     if va == vb and va:
         return "AGREE", {"hedged": hedged, "value": va,
                          "a": ba, "b": bb, "notes": (na, nb)}
+    # ONE READER WROTE MORE, AND NOTHING THEY BOTH WROTE CONTRADICTS.
+    # Real case: '27th September 1871' vs '27th day of September 1871'. Those
+    # readers agree completely; only one spelled out 'day of'. Whole-string
+    # equality called that a DISAGREEMENT, which is crying wolf on a date that
+    # is not in dispute - and a check that fires on agreement is a check that
+    # gets ignored, the exact failure this tool was built to end.
+    # So: when one token sequence is a SUBSEQUENCE of the other, no token
+    # contradicts, and the verdict is CONTAINED (rolls up to PARTIAL) with the
+    # shorter sequence recorded as what both families wrote. This can only ever
+    # DOWNGRADE a DISAGREE - it can never manufacture an AGREE - so it cannot
+    # put a name in the tree. 'Gilbert Kilgore' vs 'Hilbert Kilgore' and
+    # 'Samuel Hunten' vs 'Samuel Hunter' are NOT subsequences and stay DISAGREE.
+    ta, tb = va.split(), vb.split()
+    if ta and tb and (_subseq(ta, tb) or _subseq(tb, ta)):
+        shorter = " ".join(ta if len(ta) <= len(tb) else tb)
+        return "CONTAINED", {"hedged": hedged, "value": shorter,
+                             "a": ba, "b": bb, "notes": (na, nb)}
     # Both readers resolved something, and the somethings differ. This is a real
     # conflict. It is recorded verbatim and NOTHING is claimed from it - never
     # averaged, never split, never "closest match".
