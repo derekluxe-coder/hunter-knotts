@@ -245,7 +245,7 @@ def roll_up(verdicts):
     c = collections.Counter(verdicts)
     if c["DISAGREE"]:
         return "DISAGREE"
-    if c["PARTIAL"]:
+    if c["PARTIAL"] or c["UNALIGNED"]:
         return "PARTIAL"
     if c["AGREE"] and (c["ONE_SIDED"] or c["AGREE_UNRESOLVED"]):
         return "PARTIAL"
@@ -275,7 +275,14 @@ def compare(answer_a, answer_b):
         # families plainly read DAVID. Skipped when either side is atomically
         # unresolved, because there is nothing inside to recover and taking it
         # apart would invent a disagreement.
-        if (v != "AGREE" and a and b
+        # A FIELD-LEVEL DISAGREE IS AUTHORITATIVE AND IS NEVER REFINED AWAY.
+        # Both readers answered the same field and resolved it differently; that
+        # is a conflict about the document. Refinement exists only to RECOVER
+        # value from fields that failed as a whole (ONE_SIDED / AGREE_UNRESOLVED),
+        # never to soften a conflict into a partial. Without this guard,
+        # 'a|b|c' vs 'a|b|z' would refine down to PARTIAL and a real
+        # contradiction would be reported as a near-miss.
+        if (v in ("ONE_SIDED", "AGREE_UNRESOLVED") and a and b
                 and not atomic_unresolved(d["a"]) and not atomic_unresolved(d["b"])):
             entry["words"] = compare_words(a, b)
             entry["verdict"] = roll_up(w["verdict"] for w in entry["words"])
