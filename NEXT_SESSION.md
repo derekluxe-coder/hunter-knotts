@@ -344,12 +344,43 @@ at `[800,1570,850,430]`); `media/382`'s band is in
 `scratch/RT0033_STAGING.md`. Two families, no control, disagreements verbatim.
 These are the shortest path to a filled slot on lines 2 and 5.
 
-**5. SLOTS 90/91 — FREE, VERIFIED RETRIEVABLE, ZERO LOGIN.**
-`http://images.wvculture.org/863796/00444.jpg` (HTTP 200, 4476×4262) is the
-7 Apr 1855 Ohio Co. WV age affidavit, index id 12407157 — and **eighteen** free
-Stephens birth-register images for Ohio Co. 1853–1868 carry **parent columns**.
-Cheapest genuinely new evidence on the chart. Bears on the open JONES-vs-JOHNSON
-question and C059/C060.
+**5. SLOTS 90/91 — THE WEST VIRGINIA ROUTE, CORRECTED 18 Sep. IT IS WEAKER THAN
+THIS ENTRY USED TO SAY, AND ONE CLAIM IN IT WAS SIMPLY WRONG.**
+*Original entry, still true as far as it goes:* `http://images.wvculture.org/863796/00444.jpg`
+(HTTP 200, 4476×4262, decodes clean, no login) is the 7 Apr 1855 Ohio Co. WV age
+affidavit, index id 12407157, and free Stephens birth-register images for Ohio
+Co. carry parent columns. **All of that was re-verified 18 Sep by an independent
+agent that re-downloaded the image and got a byte-identical file.** Its text is
+confirmed word for word:
+> "I do Solemnly Swear that Filinda Jones who is now about to intermarry with
+> William H. Stephens is at this time of the age of twenty one years. Sworn to
+> and subscribed before me ) John J. Whitehead ) this 7th April 1855
+> John McColloch Clk )"
+
+**WHAT AN ADVERSARIAL CHECK THEN KNOCKED DOWN — read this before spending a
+sitting on it:**
+- **IT NAMES NO PARENT, AND THAT ABSENCE IS EVIDENCE RATHER THAN SILENCE.** The
+  same book, two entries away, writes *"I do solemnly Swear that I Know Philip
+  Sutton **the father of** Elizabeth A Sutton who is about to intermarry with..."*
+  So this clerk DID name a father when one was involved. Ours does not. The
+  "age of twenty one years" wording is a legal formula, not a fact about a family
+  — the very next entry uses it verbatim for a different couple.
+- **THE "OHIO COUNTY EXPLAINS THE OHIO BIRTHPLACE" ARGUMENT IS FALSE.** A census
+  birthplace column records STATES AND COUNTRIES, never counties. "Filinda, 47,
+  b. Ohio" on the 1880 New Albany sheet means the STATE of Ohio; Ohio County,
+  Virginia would have been entered as Virginia or West Virginia. That inference
+  should not be repeated.
+- **THE IDENTIFICATION IS UNPROVEN AND ITS SHARPEST TEST WAS NEVER RUN.** Our
+  William H. Stephens was **born in England** on his own 1910 death certificate
+  (`media/338`). Nobody has checked the Ohio County man against that. And a grep
+  of the whole record for "Ohio County" and "Wheeling" returns **zero hits** — the
+  only thing placing our family there is this very index row.
+- So JONES-vs-JOHNSON is **NOT settled** by this document, and slots 90/91 gain
+  nothing from it yet. It is a good free lead with a live URL, not new evidence.
+**THE NEXT ACTION ON THIS ROUTE:** the 1850 census of Ohio County, Virginia
+(Wheeling / South Wheiling wards) for a JONES household with a daughter
+Filinda/Felinda aged about 17 — and, separately, test the Ohio County man against
+the England birthplace. Either would settle whether this family is ours at all.
 
 **6. THE GERMAN PILE IS THINNER THAN THIS ENTRY USED TO CLAIM — MEASURED
 18 Sep.** The original wording ("397 prepped items ... UNBLOCKED") is kept below
@@ -381,6 +412,50 @@ child gets named.
 pure-black 512×512 tile void at x1024–1535, y0–511, above a will's opening line.
 Absence from a partial image is not absence. Refill the tile first.
 
+**8. WHAT A 40-AGENT FREE-ARCHIVE SWEEP FOUND, 18 Sep — AND ITS HEADLINE IS A
+NEGATIVE.** Eight routes searched every free no-login archive the project names,
+and every candidate was then attacked by an independent agent told to refute it.
+**NOT ONE PARENT SLOT WAS FILLED, and every route said so in its own words.** That
+is the capture-bound diagnosis confirmed from a second direction: the free
+archives hold finding aids, not the documents. Half the candidates were refuted,
+several for reasoning errors rather than bad retrieval — which is the point.
+**The leads that SURVIVED verification, in value order:**
+- **THE FLOYD COUNTY LIBRARY'S INDEX HAS A CARD FOR EXACTLY THE OBITUARY THE
+  RECORD WANTS, AND THE LIBRARY WILL LOOK IT UP FREE.** `nafclibrary.historyit.com`
+  carries *"Obituaries — Stephens, Mrs W. H. — New Albany Ledger, 16 January 1888,
+  p. 4 col. 3"* (ahn 45, dead 15/16 Jan 1888) and *"MOORE, James — New Albany
+  Ledger Standard, 5 Feb 1875, p. 4"* and *"MOORE, Mrs. Harriet — 22 July 1889"*
+  (ahn 42 and 43). **The cards have NO images and no summary — they point at
+  microfilm.** The library runs a free *Newspaper Look-Up Request* service. That is
+  a request Derek can send, and it is the cheapest route to three sets of parents
+  on the board. **No New Albany paper of 1875, 1888 or 1889 is freely readable
+  online anywhere the sweep could reach.**
+- **THREE WAR OF 1812 PENSION FILES, FREE AT NARA, VERIFIED AS OUR PEOPLE:** Adam
+  Bouse (ahn 72), Enoch Garner (ahn 220), Archibald Montgomery (ahn 78). None names
+  a parent — but Enoch Garner's file yields two facts the record did not hold:
+  he married **Betsy Ratliff, 1 March 1813, Highland County, OHIO**, and he died in
+  **Delaware County, INDIANA**. That last is a new county and it points at a
+  Delaware Co. estate file or guardianship naming his heirs — an untried route.
+  **Do not pay Fold3 for these; they are the same scans, free.**
+- **A NEWSPAPER ITEM ABOUT THE 1906 COUPLE, VERIFIED OUR_PERSON:** the Richmond
+  Palladium reports a damages suit over a delayed death telegram and calls Enos and
+  Melvina Hutson the **"foster parents"** of Willis McLaughlin. It runs the wrong
+  way for the chart, but it proves the telegram was filed at **MUNCIE** — so the
+  **Muncie / Delaware County papers of 17–25 March 1906** are the top untried
+  newspaper lead, for two deaths three days apart that were plainly newsworthy.
+- **The WPA *Index to Death Records 1882-1920* for Floyd County is free on
+  archive.org** and independently attests book CH-15 p. 90 — the register entry
+  C060 turns on. The register PAGE itself is not free anywhere.
+- **Jessamine:** the WPA inventory pages were retrieved and read by eye, and the
+  project's second-hand summary HOLDS — entry 243 *INDEX TO ESTATES* exists.
+  Henry Hunter's will abstract is on archive.org
+  (`jessaminecountyk17991826slsn`), but it is still an abstract, not the register.
+- **Madison Co. KY, for the standing dig:** EKU Special Collections (Richmond, KY)
+  holds *Madison County, Kentucky Court Records 2018A007, Box 65, Series 7, Folder
+  3 — "Guardianship and Apprenticeship"*. A physical folder, not online. That is the
+  record class the dig wants, and the dig has never contacted the repository that
+  holds it.
+
 ## 4. OPERATIONAL FACTS WORTH KEEPING (each cost a session to learn)
 
 - **Media does not live at `media/`.** Every `media/NNN` id resolves under
@@ -391,6 +466,13 @@ Absence from a partial image is not absence. Refill the tile first.
   `tools\venv\Scripts\python.exe scratch\anc_capture.py <name>`. Needs the venv
   (system python has no `websocket`). The tile descriptor reports the image's own
   dimensions — that is the holder's ceiling; do not chase more.
+- **ExploreUK blocks every scripted client.** `exploreuk.uky.edu` sits behind an
+  Anubis proof-of-work wall — `/catalog`, the search paths and even the OAI
+  endpoint all refuse curl. Its pages CAN be read in the research browser, and
+  were on 18 Sep. Budget browser time for it; do not plan a script around it.
+- **`loc.gov` returns 403 to non-browser clients on `/resource/...` page views**
+  (Cloudflare interstitial) even though its JSON search API answers fine. Use the
+  API for finding and the browser for reading.
 - **`chroniclingamerica.loc.gov` IS DEAD — measured 18 Sep, it returns 404.** That
   host is named as a route in several places in this file and in the growth
   queue's own printed route list. The live endpoint is
