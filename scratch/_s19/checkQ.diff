@@ -1,0 +1,131 @@
+--- a/rules/checks/check_reader_policy.py
++++ b/rules/checks/check_reader_policy.py
+@@ -22,7 +22,11 @@
+      magnification and the OCR cross-check in publish.py is its second reader.
+ 
+ Usage: python check_reader_policy.py <readings.json> <runs.json> <policy.json>
+-Exit 0 = clean. Exit 1 = a handwritten reading lacks its two proven readers.
++                                    [--preview-legacy]
++Exit 0 = every IN-SCOPE reading clean. Exit 1 = a handwritten reading lacks its
++two proven readers. SCOPE IS NOT SILENT: readings outside the id filter print as
++UNJUDGED, by id, with a count, and exit 0 says so in words. --preview-legacy
++judges them too and prints WOULD-REFUSE lines WITHOUT touching the exit code.
+ """
+ import json, re, sys
+ 
+@@ -33,6 +37,43 @@
+     return bool(m1 and m2 and int(m1.group(1)) > int(m2.group(1)))
+ 
+ 
++def in_scope(rd, cutoff):
++    """Can this reading FAIL the gate? The id filter, named once and reused."""
++    return _after(str((rd or {}).get("reading_id", "?")).split("-")[0], cutoff)
++
++
++def unjudged(readings, policy):
++    """Every reading the id filter puts OUT OF THE GATE'S REACH — measured, 18 Sep 2026.
++
++    Check Q judged 20 of 190 readings and said NOTHING about the other 170:
++    not passed, not failed, no output line. Every id shaped RT..., SH...,
++    N..., NH..., JH..., audit..., and every E-numbered reading at or below the
++    cutoff, fell through `continue` in silence — so the backbone rule of the
++    method (two independent reader families on any handwriting) was enforced on
++    one reading in ten and the report looked clean.
++
++    LEGACY readings still cannot FAIL the gate: they were registered before the
++    gate existed and are grandfathered debt, exactly like the other cutoffs in
++    record/policy.json. What changes is that they can no longer be INVISIBLE —
++    every one is printed by id, with a count, on every run.
++
++    Returns [(reading_id, why_it_matters)] in file order.
++    """
++    cut = (policy or {}).get("cutoffs", {}).get("event_id_after", "E0000")
++    out = []
++    for rd in readings or []:
++        if in_scope(rd, cut):
++            continue
++        rd = rd or {}
++        if "hand" not in rd:
++            why = "no 'hand' field - the gate cannot even tell handwriting from type"
++        else:
++            n = len(rd.get("engine_targets") or [])
++            why = f"hand={rd.get('hand')}, {n} engine target(s) named"
++        out.append((str(rd.get("reading_id", "?")), why))
++    return out
++
++
+ def passing_readers(runs):
+     ok = {}
+     for r in runs or []:
+@@ -41,7 +82,7 @@
+     return ok
+ 
+ 
+-def evaluate(readings, runs, policy):
++def evaluate(readings, runs, policy, scope="cutoff"):
+     pol = (policy or {}).get("readers") or {}
+     cut = (policy or {}).get("cutoffs", {}).get("event_id_after", "E0000")
+     required = list(pol.get("required_readers_handwriting") or ["cowork-opus", "cowork-fable"])
+@@ -62,8 +103,8 @@
+                           + (" and was run AFTER the ban" if iso and iso > banned_on else "") + " - it counts for nothing and may not be cited")
+     for rd in readings or []:
+         rid = rd.get("reading_id", "?")
+-        if not _after(rid.split("-")[0], cut):
+-            continue
++        if scope != "all" and not in_scope(rd, cut):
++            continue   # LEGACY - never fails the gate; listed by unjudged()
+         hand = rd.get("hand")
+         if hand not in hands:
+             errors.append(f"{rid}: no legal 'hand' field (one of {sorted(hands)}) - the gate cannot tell handwriting from type")
+@@ -101,24 +142,47 @@
+     return errors, oks
+ 
+ 
+-def main(rd_path, runs_path, pol_path):
++def main(rd_path, runs_path, pol_path, preview=False):
+     readings = json.load(open(rd_path, encoding="utf-8"))
+     try:
+         runs = json.load(open(runs_path, encoding="utf-8"))
+     except FileNotFoundError:
+         runs = []
+     policy = json.load(open(pol_path, encoding="utf-8"))
++    cut = (policy.get("cutoffs") or {}).get("event_id_after", "E0000")
+     errors, oks = evaluate(readings, runs, policy)
++    scoped = sum(1 for rd in readings or [] if in_scope(rd, cut))
++    print("IN SCOPE (can FAIL this gate): %d of %d reading(s) - id after %s"
++          % (scoped, len(readings or []), cut))
+     for rid, hand, how in oks:
+         print("OK      %s  %s  (%s)" % (rid, hand, how))
+     for x in errors:
+         print("REFUSED " + x)
++    legacy = unjudged(readings, policy)
++    if legacy:
++        print()
++        print("LEGACY - UNJUDGED BY CHECK Q: %d of %d reading(s) carry an id this gate's "
++              "filter cannot reach. NOT passed, NOT failed - NO JUDGEMENT WAS MADE:"
++              % (len(legacy), len(readings or [])))
++        for rid, why in legacy:
++            print("UNJUDGED %s  (%s)" % (rid, why))
++    if preview:
++        p_errors, p_oks = evaluate(readings, runs, policy, scope="all")
++        print()
++        print("PREVIEW --preview-legacy (scope=all; CANNOT change this gate's exit code): "
++              "%d reading(s) would pass, %d line(s) would REFUSE" % (len(p_oks), len(p_errors)))
++        for x in p_errors:
++            print("WOULD-REFUSE " + x)
+     if errors:
+-        print("RESULT: %d reading(s) violate the reader policy - publish refuses" % len(errors))
++        print("RESULT: %d reading(s) violate the reader policy - publish refuses "
++              "(%d in scope; %d legacy reading(s) UNJUDGED)" % (len(errors), scoped, len(legacy)))
+         return 1
+-    print("RESULT: %d reading(s) after the cutoff satisfy the reader policy" % len(oks))
++    print("RESULT: %d reading(s) after the cutoff satisfy the reader policy; "
++          "%d legacy reading(s) UNJUDGED - no two-reader judgement was made on them"
++          % (len(oks), len(legacy)))
+     return 0
+ 
+ 
+ if __name__ == "__main__":
+-    sys.exit(main(*sys.argv[1:4]))
++    _paths = [a for a in sys.argv[1:] if not a.startswith("-")]
++    sys.exit(main(*_paths[:3], preview="--preview-legacy" in sys.argv))
