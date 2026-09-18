@@ -109,24 +109,57 @@ which is the whole point, since the alternative was telling him to sit out
 
 ## 3. THE WORK QUEUE — in order, most decisive first
 
-**BEFORE THIS LIST, three cheap items already on disk needing no login, no
-credit and no capture — all written up in full in section 7:**
-**(i)** read the **physician's certification band on `media/382`** blind; it
-plausibly settles a date of death that is currently registered as DISPUTED and
-therefore blank. **(ii)** answer the one genuinely owed engine run,
-**`kn1900-rel-line70`** — a Madison County census relationship column, staged
-6 Sep, valid key, never answered. **(iii)** re-read the two PARENTAL BIRTHPLACE boxes on
-`media/382` blind — **the best new lead of 18 Sep and it is cheap.** One family
-read a word beginning **"Sout"** in the father's box and `[?]out[?]` in the
-mother's — both consistent with **SOUTH CAROLINA** — while the other family read
-the informant's handwritten "Dont Know". Nothing is claimed from either yet. If a
-third blind read says South Carolina, that is POSITIVE evidence on David Sherry's
-origin (ahn 98) and bears directly on slots 196/197, his own parents. The 17 Sep
-record wrongly asserted "either way the certificate records ignorance"; that
-claim is withdrawn in six places (see the correction on
-`readings.json` E0332-parents).
-(i) and (ii) were hidden behind a stale-run warning that was counting eight
-deliberately-abandoned folders as owed work.
+**THOSE THREE CHEAP ITEMS ARE DONE — 18 Sep. Do not re-run them.** All three
+were read blind by both required families through the normal rig, twelve runs,
+all uncontrolled. Outcomes:
+
+**(i) THE PHYSICIAN'S CERTIFICATION BAND IS READ AND THE BLANK IS FILLED.**
+Both families resolved **Month June, Day 3, Year 1917 with no hedge at all**,
+plus attended-to 2 June, last-saw-alive 2 June, signed 3 June, and (separate
+band, separate crop) burial 5 June. That person had **no death event of any
+kind** before today — only a marriage, an attribute, a household and a
+parentage. Now E0340 (death), E0341 (burial), E0342 (cause), all PROBABLE, all
+covered by a decoy-catching verifier review. Reading `E0332-physician`.
+**`E0332-dod-disputed` is NOT withdrawn and NOT re-graded**: it is still true of
+its own narrow crop, which lies wholly *inside* today's crop. Nothing optical
+changed for those pixels — what changed is the context the reader could see.
+That is legitimate and it is written on the event.
+
+**(ii) `kn1900-rel-line70` IS ANSWERED, AND THE STAGED RUN WAS AIMED AT THE
+WRONG PERSON.** Measured from the form's own printed ink: the row rules fall at
+y 1869/1921/1973/2025/2077 and the printed line numerals are centred at
+y 1843/1895/1946/1999/2051/2103 for lines 68–73. **The cell numbered 70 is
+y 1923–1971; the staged crop at y 1985–2027 is the cell numbered 71** and runs
+into 72. Line 70 is the **wife**, so her birth-month and birth-year cells are
+direct C067 evidence and the staged band pointed one line below her. The folder
+now carries `SUPERSEDED.txt` and `answer --run` refuses it. Re-aimed and read by
+both families: **AGREE_UNRESOLVED** — the ink of that line did not survive this
+capture (only ~10% of pixels below 235). Reading `KN351-line70`. **Open route: a
+native re-capture of `media/351` from Ancestry**, exactly as `media/384` was
+re-captured from `media/321`. That has not been tried.
+
+**(iii) THE SOUTH CAROLINA LEAD IS REFUTED. Stop hunting it.** The refutation is
+**word 2, not word 1**: cowork-opus reads it `k[?] n[?] o[?] w` — four letters
+ending in an unhedged w — and cowork-fable resolves it `Know`. "Carolina" is
+eight letters and ends in a. Neither box names a place, so slots 196/197 gain
+nothing here. **WORD 1 IS STILL UNRESOLVED and opus has NOT withdrawn "Sout"**:
+at scale 4 it offers the same capital (D-or-S) and the same third letter
+(n-or-u) as at scale 2 — n-versus-u being exactly the letter separating "Dont"
+from "Sout". The magnification settled word 2 only. The outcome is now appended
+in all four places that still said the read was owed. **The only live route to
+either parent's origin is the 1860 Jackson Twp, Rush Co. SHERRY household,
+still never captured.**
+
+**ALSO DONE: `media/384`'s parents block (queue item 4).** Both families agree,
+unhedged, on **BIRTHPLACE OF FATHER: England** and **BIRTHPLACE OF MOTHER:
+N.Y.** — the first origin facts the record holds from a certified read, and the
+search constraint slots 84–87 were missing. E0253 and E0254 rested on
+`media/321`, a 1.09 MP screenshot never read by the two families; they now also
+cite the 7.53 MP native capture. That is **a better reading of the same
+document, not a second document**, so both stay PROBABLE. **BOTH PARENT NAMES
+ARE STILL UNRESOLVED at 7.53 MP** — Ancestry's ceiling for that image — and
+nothing here either confirms or contradicts the chart's "Harriet Barnaby": both
+families hedge that word and both allow letters compatible with it.
 
 **1. CERTIFY THE GENERAL INDEX HUNTER BLOCK (`media/346`–`350`). No login, no
 credit, already on disk at ~21 Mpx.** All five carry `transcription: null` and
@@ -305,15 +338,29 @@ the work owed is the diagnosis, not another roll of the readers.**
   name against a list and never against the world is checking spelling. Audit
   the other citation gates for the same shape.
 
-- **`tools/queue_ledger.py` HAS NO REOPEN OR UNCLOSE, so a closure is
-  IRREVERSIBLE.** Found 18 Sep by the verifier that stopped a proposed German
-  closure: `seed()` rebuilds the open-slot list as the empty slots minus every
-  slot with a movement, and no subcommand anywhere in `tools/` reverses a
-  movement. A wrong closure would therefore remove a genuinely open ancestor
-  slot from the work queue permanently and silently, while putting nobody on
-  the chart. **Treat every closure as one-way until this is fixed**, and fix it
-  before any batch closing. The hash chain means a reopen must be a new
-  compensating movement, never a deletion.
+- ### FIXED 18 Sep — `tools/queue_ledger.py reopen` EXISTS. A closure is no longer irreversible.
+  `reopen --slot N --reason "..."` appends a **compensating REOPENED movement**
+  — history is never deleted, because the chain must stay verifiable — and both
+  `seed()` and `close()` now derive open/closed from each slot's **LATEST**
+  movement via one shared `shut_slots()`, so they cannot drift apart. It refuses
+  a slot with no movement, refuses an already-reopened slot, and refuses a
+  reason under 12 characters. 19 selftest cases, including tamper-evidence *on*
+  a reopen movement.
+  **THE PART THAT MATTERS MORE THAN THE SUBCOMMAND:** reopening the ledger does
+  **not** remove anyone from the chart. If a person still occupies the slot,
+  `growth_queue.py` will not list it as empty and `seed` cannot return it to the
+  queue — so `reopen` checks and prints a WARNING naming that exact
+  disagreement. Undoing a chart extension is a separate record edit.
+  **TWO COMPANION CHANGES LANDED IN THE SAME COMMIT, and had to.** An
+  adversarial audit found the Stop gate counted *any* movement as progress —
+  correctly judging it unreachable while only closures existed. Adding `reopen`
+  is precisely what makes it reachable, so `progress_gate_v2.py` now counts only
+  FILLED/CLOSED/CONCLUDED/BLOCKED, and an **unrecognised** action counts for
+  nothing (fails safe). And `daily_check.py` now **FAILs on a broken hash
+  chain**: it was shelling out to `queue_ledger.py show` and discarding the
+  result, and *nothing* in the session-start order checked the chain at all — a
+  forged ledger passed every morning check silently. Break-tested by forging the
+  real ledger and restoring it byte-for-byte.
 
 - **CHECK Q's BLIND SPOT IS NOW VISIBLE (fixed 18 Sep) — the entry below is kept
   for its reasoning, but step (a) is DONE.** `rules/checks/check_reader_policy.py`
@@ -342,22 +389,70 @@ the work owed is the diagnosis, not another roll of the readers.**
   check prints reassurance; (b) then decide the id policy deliberately. Note the
   connection: `SH1848-relword`, the one outstanding re-ask below, is an `SH` id
   and so check Q cannot police it either way.
-- **READ THE PHYSICIAN'S CERTIFICATION BAND ON `media/382`. Cheap, and it settles
-  a blank field.** Four blind bands were read on that 1917 Randolph County
-  certificate; the date-of-death band came back DISPUTED (one family "June
-  [blotted] 3", the other refusing the month), so **no date of death is
-  registered from it.** Lower on the same sheet the attending physician writes
-  four of his own dated statements — attended to 2 June, last saw alive 2 June,
-  signed 3 June, burial 5 June. **That band was never read blind.** Two reviewers
-  noticed it while checking the work, but a review is not a reading and must not
-  become a vote. The document is already captured and on disk; this is one crop
-  and two readers.
-- **ONE GENUINELY OWED ENGINE RUN: `kn1900-rel-line70`** (`cowork-fable`, staged
-  6 Sep, unanswered 12 days, valid key on file, no registered reading). It is the
-  relationship column of a 1900 census sheet — Monroe Township, **Madison
-  County**, the Knotts household — i.e. squarely in the American lane and in the
-  county that is now the standing dig. It was invisible because the stale-run
-  warning was counting eight dead folders alongside it. Answer it.
+- **DONE 18 Sep — the physician's certification band is read.** See section 3
+  item (i). The date of death is registered (E0340, PROBABLE).
+
+- ### WHAT 18 Sep LEFT UNTOUCHED, NAMED SO IT IS NOT DISCOVERED LATE
+  **NO SLOT CLOSED. That is three consecutive days.** Derek's objection —
+  *"justified once; it must not become the pattern"* — STANDS UNRETRACTED. What
+  today produced is evidence and repairs, not a closure, and none of the
+  documents read could have closed a slot: none names the parent of an empty one.
+  - **Queue item 1, `media/346`–`350`, was NOT touched** and is still the single
+    most decisive cheap item: all five carry `transcription: null` and no blind
+    read, at ~21 Mpx, no login — and every book-and-page target in the standing
+    Hunter dig derives from that uncertified read, one of whose cites is already
+    proven wrong. The rig was warm twelve times today and this was skipped.
+  - **`record/negatives.json` was not written at all.** Today produced two
+    AGREE_UNRESOLVED bands and a refuted lead — exactly the material the house
+    rule calls evidence for a negative — and none was logged.
+  - **A BIRTH event for ahn 49 is still missing** and her card still reads
+    `? – ?`. `E0332-identity` already holds `DATE OF BIRTH April 19, 18[5?][1?]`
+    and `AGE 66 years 3 months 16 days`; today's day-precise death date is what
+    finally makes that age checkable, and the year is the whole substance of
+    **C067**. C067 was not edited.
+  - **The accuracy debt at the top of this section is untouched**: 32 CONFIRMED
+    events citing a read that fails the two-reader rule.
+  - **`sh1848-will-relword`** (both families, staged 7 Sep) is still unanswered.
+    It carries FOUR control cards, and `reader_isolation.py` takes a single
+    `--image`, so the dispatch path for a controlled multi-image run does not
+    exist yet. That is why it was left, not because it was forgotten.
+  - The **phantom source** `media/census_1950_ed3442_sh24.jpg` still needs its
+    capture-or-withdraw decision, and `media/382` is still absent from
+    `snap/main/media`.
+- **DONE 18 Sep — `kn1900-rel-line70` is answered and superseded.** See section 3
+  item (ii): it was aimed at the cell numbered **71**, not 70, and every crop in
+  the set was bisected by its own boundary. Re-aimed, both families return
+  AGREE_UNRESOLVED. The open route is a native re-capture of `media/351`.
+
+- ### THE METHOD FINDING OF 18 Sep, AND IT IS THE ONE WORTH CARRYING
+  **Five readings were registered. An adversarial pass found the SAME fault in
+  all five, and it is the fault the whole method exists to prevent:** a value
+  that only ONE of the two families resolved was written into `text_read` as
+  settled, and the other family's hedge was dropped from the note. Not one of
+  those readings was *wrong* about its headline; every one of them **overstated
+  how well it was known**. All five are corrected, with every hedge now verbatim.
+  Three claims had no support in the transcripts at all and are withdrawn: that
+  corroborating dates were "in the same pen" (neither reader mentions pen, ink or
+  hand anywhere), that a second look at the same ink by the same two families was
+  "independent corroboration", and that a reader had been "superseded" when it had
+  in fact repeated its original alternatives verbatim.
+  **AND A TRAP IN READING `agree.py`'s OWN OUTPUT, which caused two false claims:**
+  its text mode prints `BOTH FAMILIES AGREE ON: [...]`, and on the burial band
+  that list was `['undertaker','embalmed','address']` — **the printed LABEL
+  words**, which both readers happened to type out beside their answers. Every
+  field's `value` was `null`: the machine established **nothing** on that band.
+  **A label is not a value.** Run `agree.py --target X --json` and read
+  `fields[].value`, never the word list, before writing "both families agree".
+  (`scratch/_s20/agree_facts.py` prints the distinction for any target.)
+
+- **A READING MAY CITE PIXELS NO READER SAW — fixed 18 Sep.** The engine pads
+  every crop by `max(14, 35% of the short side)` and records the padded region,
+  but it did not CLAMP that record to the image, while `local_crop` clamped the
+  crop itself. On a band near the foot of a page the ledger overstated the region
+  by 139 rows. `local_crop` now returns the region actually read and `fetch_crop`
+  writes it back; break-tested both ways (clamps at the edge, leaves interior
+  bands untouched). **Any reading registered before today whose padded region ran
+  off any edge carries the same overstatement** — unaudited.
 - **ONE OUTSTANDING RE-ASK: `sh1848-will-relword`** (both families,
   `new_evidence=true`, staged 7 Sep). Lower priority than the above: the original
   reading `SH1848-relword` **is** registered, so the record is not missing an
