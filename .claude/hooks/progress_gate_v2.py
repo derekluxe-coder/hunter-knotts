@@ -126,13 +126,29 @@ def session_record_changes(baseline: dict) -> bool:
                and Path(n).name not in DERIVED_RECORD_FILES for n in changed)
 
 
-def movements_since(epoch: float):
+# 18 Sep 2026: a REOPENED movement is the UNDOING of a closure, so it must
+# never satisfy this gate. tools/queue_ledger.py gained a `reopen` subcommand
+# today; before that the only producible actions were the four closures, and an
+# adversarial check correctly found this filter unreachable-and-therefore-moot.
+# Adding reopen is exactly what makes it reachable: without this line a session
+# could change record/, close nothing, reopen a slot, and stop clean — with the
+# gate reporting the retraction as "1 ledger movement(s) this session". The
+# filter lands in the same change as the subcommand that makes it necessary.
+PROGRESS_ACTIONS = ("FILLED", "CLOSED", "CONCLUDED", "BLOCKED")
+
+
+def movements_since(epoch: float, progress_only: bool = True):
     try:
         led = json.loads(LEDGER.read_text(encoding="utf-8"))
     except (OSError, ValueError) as e:
         raise RuntimeError(f"queue ledger unreadable: {e}")
-    return [m for m in led.get("movements", [])
-            if float(m.get("ts_epoch", 0)) >= epoch]
+    out = [m for m in led.get("movements", [])
+           if float(m.get("ts_epoch", 0)) >= epoch]
+    if progress_only:
+        # An unrecognised action is NOT counted: a future action word has to be
+        # added here deliberately before it can buy a clean stop. Fails safe.
+        out = [m for m in out if m.get("action") in PROGRESS_ACTIONS]
+    return out
 
 
 def decide(payload: dict) -> int:
