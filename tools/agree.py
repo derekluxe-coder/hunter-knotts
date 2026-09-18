@@ -31,8 +31,15 @@ project. So:
     requires EXACT equality after normalization. "Mom" and "Moss" will never
     agree here, and that is deliberate.
   * A value either reader marked as uncertain is UNRESOLVED, full stop. Bracket
-    alternations ([a/u]), question marks, [***], dashes-only, and the words
-    unresolvable/unreadable/illegible/don't know/blank all mean UNRESOLVED.
+    alternations ([a/u]), question marks, [***], dashes-only, and the reader's
+    own refusal vocabulary (unresolvable / unreadable / illegible / cut off /
+    minims) all mean UNRESOLVED.
+  * BUT A REFUSAL IS THE READER TALKING ABOUT ITSELF, NOT THE DOCUMENT. Words a
+    clerk or informant could have written ON THE FORM - "Dont Know", "unknown" -
+    are INK, and ink is a VALUE. Scoring them as refusals inverts the meaning;
+    it is how the 17 Sep record came to claim "either way the certificate
+    records ignorance" when one of its two readers had in fact attempted a place
+    name. See _UNRES_WORDS.
   * ONE READER RESOLVED, THE OTHER DID NOT, IS NOT AGREEMENT. It is one witness.
     It reports ONE_SIDED and claims nothing. This is the single most important
     rule in the file: it is what stops a confident reader from dragging a
@@ -520,7 +527,20 @@ CASES = [
     # --- the 17 Sep closure, which I compared by hand and must reproduce
     ("David Sherry", "David Sherry", "AGREE", "the parentage that filled ahn 98"),
     ("Eliza Sherry", "Eliza Sherry", "AGREE", "ahn 99 as written on the certificate"),
-    ("Dont Know", "[unresolvable]", "AGREE_UNRESOLVED", "certificate records ignorance of birthplace"),
+    # CORRECTED 18 Sep. THIS CASE ASSERTED THE WRONG ANSWER FOR A DAY.
+    # It read AGREE_UNRESOLVED / "certificate records ignorance of birthplace",
+    # which is the claim the 17 Sep record made. An independent hand-labelling
+    # of 83 pairs disagreed, and it was right: "Dont Know" is the INFORMANT'S
+    # WRITING transcribed off the form, so that reader RESOLVED the ink, while
+    # the other family read 'Sout[?] [illegible]' - an attempted PLACE NAME. One
+    # witness each way is ONE_SIDED, not agreement about unreadability.
+    # Kept as a case precisely because a test built from its author's own prior
+    # judgement can only prove the code agrees with its author.
+    ("Dont Know", "[unresolvable]", "PARTIAL",
+     "ink that says 'Dont Know' is a VALUE the reader resolved, not a refusal"),
+    ("David Sherry / Sout[?] [illegible] / Eliza Sherry / [?]out[?] [illegible]",
+     "David Sherry / Dont Know / Eliza Sherry / Dont Know",
+     "PARTIAL", "the real 17 Sep parents band: names agree, birthplaces one-sided"),
     ("June [blotted] 3", "unresolvable - month is an ink-blotted cursive word",
      "PARTIAL", "the DISPUTED date of death; nothing may be claimed"),
     # --- safety cases: these MUST NOT come back AGREE
