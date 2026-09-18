@@ -309,7 +309,12 @@ def compare(answer_a, answer_b):
         # never to soften a conflict into a partial. Without this guard,
         # 'a|b|c' vs 'a|b|z' would refine down to PARTIAL and a real
         # contradiction would be reported as a near-miss.
-        if (v in ("ONE_SIDED", "AGREE_UNRESOLVED", "CONTAINED") and a and b
+        # CONTAINED is NOT refined either: containment already establishes the
+        # whole shorter sequence ('27th september 1871'), and taking it apart by
+        # word position throws that away and keeps only '27th', because the
+        # other reader's extra 'day of' shifts every later position. The
+        # coarser answer is the better one here.
+        if (v in ("ONE_SIDED", "AGREE_UNRESOLVED") and a and b
                 and not atomic_unresolved(d["a"]) and not atomic_unresolved(d["b"])):
             entry["words"] = compare_words(a, b)
             entry["verdict"] = roll_up(w["verdict"] for w in entry["words"])
@@ -356,19 +361,45 @@ def render(target, pairs, res, verbose=True):
     return "\n".join(lines)
 
 
+def load_policy():
+    """The required reader pair and the banned list come from the RECORD, not
+    from a constant in this file. The record wins over the tools."""
+    p = os.path.join(ROOT, "record", "policy.json")
+    try:
+        pol = (json.load(open(p, encoding="utf-8")).get("readers") or {})
+    except (OSError, ValueError):
+        pol = {}
+    required = list(pol.get("required_readers_handwriting") or ["cowork-opus", "cowork-fable"])
+    banned = set(pol.get("banned_readers") or []) | set(pol.get("forbidden_readers_decisive") or [])
+    return required, banned
+
+
 def load_multi():
+    """Targets answered by BOTH required readers, banned readers excluded.
+
+    18 Sep 2026 — THIS FILE'S FIRST VERSION COUNTED A BANNED READER AS A
+    SECOND FAMILY, and that is exactly the kind of defect that puts a wrong
+    ancestor in a tree. It keyed families off a hardcoded map in which anything
+    unrecognised became its own family, so `m332-birkinbine-lines92-93` -
+    answered by cowork-opus and **claude-sonnet** - was presented as a
+    two-family read. Derek removed Sonnet on 5 Sep 2026 and `record/policy.json`
+    lists it in BOTH `banned_readers` and `forbidden_readers_decisive`; its
+    votes count for nothing. A tool that silently re-admits a banned reader is
+    worse than no tool, because its output looks like corroboration.
+    The requirement is now read from the record: BOTH readers named in
+    `required_readers_handwriting` must have an OK run, and any reader on the
+    banned list is dropped before counting.
+    """
+    required, banned = load_policy()
     R = json.load(open(RUNS, encoding="utf-8"))
-    ok = [x for x in R if x.get("status") == "OK"]
-    by = collections.defaultdict(list)
+    ok = [x for x in R if x.get("status") == "OK" and x.get("reader") not in banned]
+    by = collections.defaultdict(dict)
     for x in ok:
-        by[x.get("target_id")].append(x)
+        by[x.get("target_id")].setdefault(x.get("reader"), x)
     out = {}
-    for t, v in by.items():
-        fams = {}
-        for x in v:
-            fams.setdefault(FAMILY.get(x.get("reader"), x.get("reader")), x)
-        if len(fams) >= 2:
-            out[t] = fams
+    for t, readers in by.items():
+        if all(r in readers for r in required):
+            out[t] = {r: readers[r] for r in required}
     return out
 
 
