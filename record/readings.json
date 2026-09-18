@@ -3628,5 +3628,29 @@
     "uncontrolled": true,
     "hand": "typewritten",
     "machine_agreement": "cell-by-cell agreement established by the orchestrator against both full transcripts; tools/agree.py's whole-string verdict on a band of this shape is not a cell comparison and is not used as one"
+  },
+  {
+    "reading_id": "E0343-birthplace",
+    "image": "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+    "scale": 4,
+    "text_read": "Madison Co",
+    "note": "THE DECEDENT'S OWN BIRTHPLACE LINE, which this record did not know the document carried. AGREED by cowork-opus (r0542_20260918_060202) and cowork-fable (r0542_20260918_060203), read blind and independently on 18 Sep 2026, one vote each, and compared by tools/agree.py, which returns AGREE on the whole string - not a word list, the value. BOTH HEDGES RECORDED VERBATIM, AND THEY ARE DIFFERENT HEDGES: cowork-opus resolves the word but will not push the middle - 'the i/s strokes are compressed into a near-continuous wave, so -iso- is inferred partly from the letter count and the single dot above. I will not push it further than that.' cowork-fable resolves the middle cleanly and hedges the end instead - 'the final strokes form a hump then a long decorative descender loop... I read this as n with a flourish tail... I mark this final letter as the one uncertain point.' Neither hedge is on the same letters as the other's, so between them every letter of the word is resolved by at least one family and no letter is resolved by neither. NO STATE IS WRITTEN. The line reads two words and stops. WHICH FIELD THIS IS RESTS ON LAYOUT, NOT ON READING THE LABEL - the printed row labels in this block are illegible on this bitonal scan, as was established for the father and mother rows on 17 Sep and recorded on E0332. The line sits immediately below the struck-through occupation entry and immediately above the line reading David Sherry, which is the NAME OF FATHER row; on this form the row between occupation and the father's name is BIRTHPLACE OF DECEASED. Both readers independently describe the clipped line below as a capital-D word followed by a capital-S word, which is that same David Sherry line and confirms the position. NO CONTROL CARD was offered (uncontrolled=true, engine printed UNCONTROLLED READ); this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word.",
+    "engine_targets": [
+      "in1917-cert104-birthplace-decedent"
+    ],
+    "readers": [
+      "cowork-opus",
+      "cowork-fable"
+    ],
+    "uncontrolled": true,
+    "hand": "cursive",
+    "machine_agreement": "AGREE on the value 'Madison Co' (tools/agree.py, whole-string)",
+    "image_sha256": "dba49b1e468f346e",
+    "box_fractional": [
+      0.13029315960912052,
+      0.5808621216753287,
+      0.38586820345778,
+      0.6695200244573525
+    ]
   }
 ]
