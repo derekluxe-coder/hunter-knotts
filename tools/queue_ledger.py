@@ -44,6 +44,32 @@ def load_ledger():
                 "closed_slots": []}
 
 
+CLOSING_ACTIONS = ("FILLED", "CLOSED", "CONCLUDED", "BLOCKED")
+REOPEN_ACTION = "REOPENED"
+
+
+def shut_slots(movements):
+    """The slots that are currently SHUT, from each slot's LATEST movement.
+
+    18 Sep 2026. This used to be `{m["slot"] for m in movements}` — "any
+    movement at all means shut" — which is why the ledger had no reopen and a
+    wrong closure was permanent: a compensating movement could only ever make
+    the slot look MORE closed. The hash chain forbids deleting history, so an
+    undo has to be a new movement, and that only works if the LAST movement for
+    a slot is what counts. Both seed() and close() read this one function, so
+    they can never drift apart — a reopened slot reappearing in the work queue
+    and then silently vanishing at the next seed was the specific failure this
+    is written to prevent.
+    """
+    latest = {}
+    for m in movements or []:
+        slot = m.get("slot")
+        if slot is not None:
+            latest[slot] = m          # movements are append-only and in order
+    return {slot for slot, m in latest.items()
+            if m.get("action") != REOPEN_ACTION}
+
+
 def seed():
     p = subprocess.run([PY, str(ROOT / "tools" / "growth_queue.py"), "--json"],
                        capture_output=True, text=True, encoding="utf-8",
@@ -52,7 +78,7 @@ def seed():
         print("REFUSED: growth_queue.py failed:\n" + p.stderr[:400]); return 2
     q = json.loads(p.stdout)
     led = load_ledger()
-    closed = {m["slot"] for m in led.get("movements", [])}
+    closed = shut_slots(led.get("movements", []))
     led["open_slots"] = [s for s in q.get("empty_slots", []) if s["slot"] not in closed]
     led["closed_slots"] = sorted(closed)
     led["generated"] = dt.datetime.now().isoformat(timespec="seconds")
