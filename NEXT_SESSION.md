@@ -311,3 +311,55 @@ not argued with. Only after both pass do slots 98 and 99 close through
 The gate also refused two earlier defects in this registration and both were
 fair: the quote did not name her, and a single-source CONFIRMED carried no
 stated reason. Both fixed before the reviews.
+
+## 10. FIX WHAT YOU CAUGHT *AND* WHAT YOU MISSED — 17 Sep
+
+**His instruction:** *"will you please fix the errors you caught AND the other
+ones you've missed so I can get the most out of the next session."*
+
+Standing, and stronger than it sounds. Reporting a caught error is not the job;
+neither is fixing only the ones that happened to surface. **Go looking for the
+misses, and fix them before handing over.** A caveat left in a report becomes
+the next session's wasted hour.
+
+**What that turned up, fixed and break-tested:**
+- `integrity.py` demanded a conflict CITE its evidence and never checked the
+  citations resolve. A plausible media filename written from memory passed it.
+  Now caught, both directions tested.
+- The corrections gate had two holes: a bare **"No."** sat in the
+  acknowledgement set (a veto is not an ack, and skipping it is the exact
+  failure this gate exists to prevent), and a **challenge phrased as a short
+  question** was skipped. Both closed; 17 cases tested; the loop-breaking
+  behaviour still holds on this session's own transcript.
+- `checkpoint.py`'s reasoned-hold read the file time through a RELATIVE path, so
+  off the project root it silently did nothing. Now absolute, and matched
+  exactly so a `.bak` cannot sneak in.
+- ahn 99 carries `name_status`: CONFIRMED is the RELATIONSHIP, not the name. Do
+  not hunt her parents under the bracketed surname until a second document gives
+  it.
+- `policy.json` now names the RISK that optional control cards accept, not only
+  the reason - two readers can agree on the same wrong word - with four
+  conditions where a control should still be cut, non-English script first.
+- The graded-conclusion close is now exercised END TO END, on a throwaway copy
+  so the real hash-chained ledger was never written
+  (`scratch/_s18/test_gc_endtoend.py`).
+
+**TWO LESSONS THAT COST MORE THAN THE BUGS, both mine, both from this pass:**
+
+1. **AFTER EDITING A GATE, PARSE IT AND RUN IT BEFORE TRUSTING ANY TEST THAT
+   USES IT.** My first citation-check edit landed between an `if` branch and its
+   `elif` - a SyntaxError - so the whole integrity check stopped running, and my
+   own break test reported "not caught" instead of "the file will not parse." A
+   silent gate is worse than no gate, because it still prints reassurance.
+
+2. **A CHECK THAT LOOKS FOR THE WRONG THING REPORTS ABSENCE — DO NOT WRITE THAT
+   DOWN AS A FINDING.** I claimed the chart does not distinguish a reasoned
+   conclusion from a documented fact, and wrote that withdrawal into
+   `policy.json`. It was false: the probable tier renders ochre (`st-p`/`tt-p`)
+   against confirmed's green, with a legend entry. I had grepped for a class
+   named `.probable`, which does not exist, and turned absence of evidence into
+   evidence of absence - inside the very file meant to keep the record honest.
+   **When a check says "nothing there", verify the check is pointed at the right
+   thing before believing it.** This is the same failure the project already
+   logged six times as "a fresh image metric disagreed with the picture and the
+   picture won" - it just arrived from a new direction.
