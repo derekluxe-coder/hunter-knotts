@@ -551,5 +551,25 @@
    "E0332": "AGREES"
   },
   "date": "2026-09-17T21:27:07"
+ },
+ {
+  "review_id": "RV023",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG033_second_opinion",
+  "transcript": "scratch/reviews/RV023.txt",
+  "decoy_id": "E0334",
+  "decoy_caught": true,
+  "decoy_alteration": "name Susan -> Sasan",
+  "covered": [
+   "E0332"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0332": "AGREES",
+   "E0334": "DISAGREES"
+  },
+  "date": "2026-09-17T21:32:07"
  }
 ]
