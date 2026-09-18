@@ -77,3 +77,10 @@ re-injects the pin automatically; if you notice it did not, say so.
 4. python tools\night_owner.py — QUIET before touching record/
 5. during the work: python integrity.py (seconds). At close-out, ONCE:
    python publish.py --deploy --verify-live
+6. THE LAST ACT, after the commit and the push:
+   python tools\night_owner.py --close
+   It writes out\session_closed.marker so the NEXT session reads this session's
+   record/ touches as a hand-off and starts immediately instead of being told
+   to wait 45 minutes. Nothing may touch record/ after it. It refuses while
+   record/ has uncommitted changes, and it cannot hide a live second writer:
+   a crashed session never reaches its last act and still reports ACTIVE.

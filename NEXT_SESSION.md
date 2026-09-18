@@ -75,14 +75,35 @@ re-dirties the deploy trees. Use `python integrity.py` during the work — it
 answers the same content questions in **seconds** and cleared two real gate
 failures that way. Then one `publish.py --deploy --verify-live` at the end.
 
+**(f) CLOSE OUT IN THIS ORDER, AND MAKE THE LAST STEP THE LAST STEP.**
+`publish.py --deploy --verify-live` → commit record/ with **explicit paths**
+(never `git add -A`) → push → `python tools/alignment_check.py` → and finally
+`python tools/night_owner.py --close`. That last command is a statement about
+the past, not a reservation, so nothing may touch record/ after it; if something
+does, the next session is correctly told ACTIVE again. `--close` **refuses**
+while record/ has uncommitted changes and names the files, because a hand-off
+declared over unbanked edits is a false statement. Done properly, Derek can
+start a new session the same minute with nothing to remember and no waiting —
+which is the whole point, since the alternative was telling him to sit out
+45 minutes or recite a sentence about his own publishing run.
+
 ## 2. SESSION START (short)
 
 1. `python tools/status_dashboard.py` — the routing line must read
    `anthropic-direct` or there is **no record work this session**.
 2. `python tools/night_owner.py` — QUIET before anything touches record/.
-   Known defect: a session's own `publish` run touches `record/RESUME.md` and
-   makes it report ACTIVE for 45 min. If the only recent toucher is you, it is
-   you.
+   **FIXED 17 Sep — the old "if the only recent toucher is you, it is you"
+   note is gone.** The check could not tell a live second writer from a session
+   that had just finished, so every productive session left the next one blocked
+   for 45 minutes; recorded as a defect three times and never fixed, and on
+   17 Sep it made Derek's own hand-off confusing enough that he had to ask what
+   to do about it. A session's LAST act is now `python tools/night_owner.py
+   --close`, which writes `out/session_closed.marker`; if that marker is newer
+   than the newest record/ touch, this run prints a NOTE naming the hand-off and
+   proceeds. It cannot hide a real collision — a crashed or still-running
+   session never reaches its last act and still reports ACTIVE, and a session
+   that closed and then kept editing makes its own touch newer than the marker,
+   which fires the gate again. If you DO see ACTIVE, believe it.
 3. `python tools/daily_check.py` — any **FAIL** line is the first work item.
 4. Read `record/RESUME.md` and the queue below.
 
