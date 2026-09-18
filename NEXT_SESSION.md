@@ -221,3 +221,37 @@ the work owed is the diagnosis, not another roll of the readers.**
 - Lancaster County **Pennsylvania** is the wrong state for the Birkinbine line —
   the phrase appears nowhere in record/; it lives only in old handoff prose.
 - Full engineering-debt history: `scratch/INFRASTRUCTURE_DEBTS.md` and the archive.
+
+## 8. HOW TO WRITE FOR DEREK — a standing correction, 17 Sep
+
+He asked for plain English **three times in one session**: "explain in plain
+English, kindly", then "I'm still confused. What is happening right now,
+friend?", then "Please explain all of this to me simply and plain english
+without skipping anything." Three requests is not a preference, it is a defect
+report about how this project communicates.
+
+**The rule:** plain English. Define every term the first time — "slot", "control
+card", "the gates" mean nothing to a reader who did not build them. Short
+sentences. Lead with the answer. Say what it means for the tree, not what the
+tool did. Never skip the bad news, and never pad the good news.
+
+**And this is not separate from the bloat — it IS the bloat.** The same habit
+that produced a 2,329-line operating file and 1,988 lines of notes-about-notes
+produces paragraphs Derek has to decode. If a finding cannot be said plainly it
+is probably not understood yet. Write the short version first; if the long
+version is needed, it goes in the archive.
+
+**What he measures.** Not activity, not gates passed, not tokens spent: whether
+the chart moved. "The only thing that matters is completing the project."
+Report closures first, blockers second, machinery last or not at all.
+
+**Say the honest bottom line out loud.** On 17 Sep the machinery was fixed and
+ZERO slots closed, and he was told exactly that in those words. A green board is
+not a finished job. He can act on bad news; he cannot act on a clean-looking
+report that hides it.
+
+**The gate that fired to record this was RIGHT.** The same session had just
+narrowed the corrections gate so questions and one-word answers no longer
+trigger it (3 of his 6 messages now count, down from 6 of 6). This message
+counted, correctly, because it was a real catch. That is the fix working, not
+over-suppressing.
