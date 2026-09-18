@@ -74,11 +74,29 @@ def ocr(path):
     if im.width < 1200:
         im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS)
     im = ImageOps.autocontrast(im).filter(ImageFilter.SHARPEN)
-    tmp = os.path.join(tempfile.gettempdir(), "_ocrcheck.png")
-    im.save(tmp)
-    r = subprocess.run([tesseract_cmd(), tmp, "stdout", "--psm", "6"],
-                       capture_output=True, text=True)
-    return " ".join((r.stdout or "").split())
+    # 17 Sep 2026 — THIS WAS A FIXED SHARED FILENAME AND IT MADE THE GATE LIE.
+    # Every call wrote os.path.join(gettempdir(), "_ocrcheck.png"). publish.py
+    # OCRs ~290 sources in a loop, so ANY second process running this check at
+    # the same time overwrote the file between one call's save and its
+    # tesseract run - and the gate then scored image A against image B's text.
+    # Caught in the act: a source that scores 0.9451 measured alone was
+    # reported by the gate as 0.0549, failing the publish, because a hand-run
+    # check in another shell had replaced the temp file mid-sweep. A flaky gate
+    # is worse than a missing one: it fails the wrong source, and the obvious
+    # response is to "fix" a record that was never broken.
+    # One temp file per call, removed afterwards.
+    fd, tmp = tempfile.mkstemp(prefix="_ocrcheck_", suffix=".png")
+    os.close(fd)
+    try:
+        im.save(tmp)
+        r = subprocess.run([tesseract_cmd(), tmp, "stdout", "--psm", "6"],
+                           capture_output=True, text=True)
+        return " ".join((r.stdout or "").split())
+    finally:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
 
 
 def tokens(text):
