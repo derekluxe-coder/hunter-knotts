@@ -587,5 +587,52 @@
    }
   ],
   "note": "THE IDENTIFICATION IS ARGUED, NOT SETTLED, and this page made it weaker rather than stronger. Two independent tensions now stand between this household and ahn 48's 1900 household: the WIFE'S AGE (28 here, so born about 1851-52; born April 1842 on the 1900 sheet - ten years apart) and the daughter PEARL (3 here; read as born December 1880 there). Either the 1900 index/read is wrong, or this is a different family. WHAT WOULD SETTLE IT, and it is cheap: two crops and two readers on image 351, which the record already holds - the wife's birth-month-and-year cell and Pearl's. That is the next session's first job on this line and it needs no capture. Until it is done, the events below are CONFIRMED FOR THE PERSONS NAMED ON THIS PAGE and their attachment to ahn 48/49 rests on the argued chain above, in the formulation RV015 gave on 10 Sep."
+ },
+ {
+  "identity_id": "ID014",
+  "person_ahn": 49,
+  "source_ids": [
+   "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+  ],
+  "facts": [
+   {
+    "type": "name",
+    "claim": "FULL NAME reads Susan Knotts - the given name and surname of ahn 49 as the record already carries her (Susanna Knott(s))",
+    "from": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ]
+   },
+   {
+    "type": "relationship",
+    "claim": "marital status WIDOWED and NAME OF HUSBAND reads Joseph Knotts - ahn 48, whom ahn 49 married 27 Sep 1871 in Rush Co. Indiana per E0327 (CONFIRMED)",
+    "from": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ]
+   },
+   {
+    "type": "date",
+    "claim": "age at death given as 66 years 3 months 16 days, which places her birth about 1851 - NOT a name",
+    "from": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ]
+   },
+   {
+    "type": "other",
+    "claim": "the 1880 Union Twp Rush Co. sheet gives Joseph's wife as 28 in June 1880, i.e. born about 1851-52, independently matching the age on this certificate - NOT a name",
+    "from": [
+     "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg"
+    ]
+   },
+   {
+    "type": "place",
+    "claim": "filed in Randolph County, Nettle Creek Township, Registered No. 104 - the county adjoining the Madison Co. township where the 1900 census placed the family - NOT a name",
+    "from": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ]
+   }
+  ],
+  "established": "2026-09-17",
+  "by": null,
+  "note": "Every fact above comes from a band read BLIND by both reader families required by policy, with no control card (controls became optional 17 Sep; all runs recorded uncontrolled=true). Engine targets in1917-cert104-identity and in1917-cert104-header. DELIBERATELY EXCLUDED: the date of death, because the two families DISAGREE - one reads June 3, the other calls the month ink-blotted and the day resolvable only as 3[?] or 7[?]. A dispute is a finding, not something to average, so no death date is claimed from this document."
  }
 ]
