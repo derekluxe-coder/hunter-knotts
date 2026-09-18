@@ -77,9 +77,24 @@ FAMILY = {"cowork-opus": "opus", "claude-opus": "opus", "cowork-fable": "fable"}
 _UNRES_WORDS = (
     "unresolvable", "unresolved", "unreadable", "illegible", "indecipherable",
     "not resolved", "cannot resolve", "can not resolve", "no reading",
-    "dont know", "don't know", "do not know", "unknown", "blank", "none",
-    "nothing", "missing", "obscured", "blotted", "torn", "clipped",
+    "not separable", "cut off", "clipped", "cropped", "minims",
+    "blank", "none", "nothing", "missing", "obscured", "blotted", "torn",
 )
+# "DONT KNOW" AND "UNKNOWN" ARE DELIBERATELY ABSENT, AND THIS IS A CORRECTION.
+# 18 Sep 2026: they were in this list, and an independent hand-labelling of 83
+# cross-family pairs caught it. On the 1917 certificate the INFORMANT WROTE
+# "Dont Know" in the parents' birthplace boxes. A reader answering "Dont Know"
+# has therefore RESOLVED the ink - it transcribed what the page says - and
+# treating that as the reader declining to read inverts the meaning completely.
+# The measured consequence on the real pair: one family read "Dont Know" while
+# the other read "Sout[?] [illegible]", i.e. attempted a PLACE NAME. Scoring
+# both as refusals turns a one-witness divergence into "both agree it is
+# unreadable", which is how the 17 Sep record came to assert that "either way
+# the certificate records ignorance" - a claim one of its own two readers
+# contradicts.
+# THE PRINCIPLE: a refusal is the READER's statement about itself. Words that a
+# clerk or informant could have written ON THE FORM are INK, and ink is a value.
+# Brackets remain the reader's meta-channel and are handled separately.
 # A token carrying any of these is a HEDGE MARKER: the reader is telling us the
 # strokes did not settle. Treated as UNRESOLVED, never as a value.
 _UNCERTAIN_CHARS = re.compile(r"[\[\]?*]|—{2,}|\bor\b")
