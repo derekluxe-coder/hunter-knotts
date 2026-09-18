@@ -238,6 +238,53 @@ the work owed is the diagnosis, not another roll of the readers.**
 
 ## 7. DEBTS
 
+- ### THE BIGGEST ACCURACY DEBT ON THE BOARD — MEASURED 18 Sep. READ THIS FIRST.
+  **32 events graded CONFIRMED cite an engine read that does not meet the
+  two-reader rule, and 21 of those citations name a target read ONLY by
+  `claude-sonnet` — the reader Derek removed 5 Sep, whose votes count for
+  nothing by policy.** 54 events are affected in total.
+  Reproduce with `python scratch/_s19/resolve_linkage_discrepancy.py`.
+  Worst offenders seen: E0238, E0239, E0242, E0243, E0244 (all CONFIRMED, all
+  citing a banned-reader-only target), E0240 (cites one banned-only and one
+  single-reader target), plus E0001/E0139/E0155/E0188/E0220/E0224/E0225/E0237
+  (CONFIRMED on a `claude-opus`-only read — not banned, but ONE reader, not two).
+  **WHAT IT DOES AND DOES NOT MEAN.** It does NOT automatically mean those facts
+  are wrong; several may carry other support (an eye pass, a review, a second
+  document) and the `read_by` prose may cite one line of support among many.
+  What it does mean is that **the engine read named cannot carry a CONFIRMED
+  grade**, so each needs a genuine two-family read or an explicitly stated
+  single-source reason.
+  **DO NOT LAUNDER THIS.** The adversarial verifier that found it warned that
+  the false reassurance ("bookkeeping, not bad readings") pointed in the exact
+  direction that invites an edit to make the problem disappear. Nothing has been
+  edited. Re-read the bands or state the reason; never quietly re-grade.
+  **AND THE METHOD LESSON, which cost two wrong measurements to learn:** my
+  first check of this AGREED with the false reassurance, because it matched
+  events to readings through the structured `reading_id`/`reading_ids` field —
+  and **only 42 of 332 events have one.** 290 events cite their reads in PROSE
+  (`read_by`, `basis`, `note`). Any audit that walks structured pointers only is
+  blind to seven events in eight. That is the same dangling-pointer family as
+  the 17 Sep fix, and it is much larger than one event.
+
+- **`tools/queue_ledger.py` HAS NO REOPEN OR UNCLOSE, so a closure is
+  IRREVERSIBLE.** Found 18 Sep by the verifier that stopped a proposed German
+  closure: `seed()` rebuilds the open-slot list as the empty slots minus every
+  slot with a movement, and no subcommand anywhere in `tools/` reverses a
+  movement. A wrong closure would therefore remove a genuinely open ancestor
+  slot from the work queue permanently and silently, while putting nobody on
+  the chart. **Treat every closure as one-way until this is fixed**, and fix it
+  before any batch closing. The hash chain means a reopen must be a new
+  compensating movement, never a deletion.
+
+- **CHECK Q's BLIND SPOT IS NOW VISIBLE (fixed 18 Sep) — the entry below is kept
+  for its reasoning, but step (a) is DONE.** `rules/checks/check_reader_policy.py`
+  now prints every unjudged reading by id with a count, and `--preview-legacy`
+  judges them without touching the exit code. Proven safe before committing:
+  `evaluate()` is element-for-element identical before and after and the failure
+  count is unchanged, so nothing that passed yesterday fails today. Step (b) —
+  deciding the id policy — is still open, and see the accuracy debt above for
+  what the blind spot was hiding.
+
 - **CHECK Q ENFORCES THE TWO-READER RULE ON 20 OF 190 READINGS. MEASURED 17 Sep.**
   `rules/checks/check_reader_policy.py` decides whether to judge a reading by
   matching its id against `r"E(\d+)"` and comparing to the policy cutoff
