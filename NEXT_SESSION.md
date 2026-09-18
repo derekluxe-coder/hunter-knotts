@@ -255,3 +255,59 @@ narrowed the corrections gate so questions and one-word answers no longer
 trigger it (3 of his 6 messages now count, down from 6 of 6). This message
 counted, correctly, because it was a real catch. That is the fix working, not
 over-suppressing.
+
+## 9. DON'T HAND HIM A TEST YOU COULD RUN YOURSELF — 17 Sep
+
+**His catch, and it is a standing rule now.** Told that the next session would
+either close a slot or prove the diagnosis wrong, he answered: *"Before I copy/
+paste anything into a new session, will you please make sure I get a complete
+diagnosis so we're not guessing going into the next session?"*
+
+He was right and the offer was wrong. I had written a falsifiable test and then
+asked **him** to run it. That is the same failure class as narrating instead of
+closing: it looks rigorous and it moves the work onto the person who cannot do
+it. **If a claim can be tested with the tools in hand, test it before reporting
+it.** Ship the answer, not the experiment.
+
+**So it was tested, and the diagnosis is now empirical.** `media/382`, blocked
+for weeks, went through the full path with **no control card** - the exact rule
+that changed. Four bands, both required reader families on every band, eight
+blind runs, every one recorded `uncontrolled=true`:
+
+- header, AGREED: Randolph County | Nettle Creek Township | Registered No. 104
+- her own line, AGREED: FULL NAME **Susan Knotts**, **Widowed**, husband
+  **Joseph Knotts**, age **66 years 3 months 16 days**
+- parents, AGREED: **NAME OF FATHER David Sherry** | **MAIDEN NAME OF MOTHER
+  Eliza Sherry**
+- date of death, **DISPUTED** (fable "June 3"; opus "unresolvable - month
+  ink-blotted, day only 3[?] or 7[?]") - so NOTHING is registered from it.
+
+**THE CONTROL CARD WAS THE REAL BLOCKER.** The evidence had been sufficient all
+along; the rule was refusing to let it register. Registered: ID014 (validated
+"not thin"), event E0332, persons ahn 98 David Sherry and ahn 99
+Eliza [Sherry?].
+
+**Three findings a proxy test would have hidden:**
+1. **The mother's maiden surname is NOT established.** The "MAIDEN NAME OF
+   MOTHER" blank holds the FATHER'S surname - the classic informant error. Both
+   families confirm what is written; that does not make it her birth name. Hence
+   "Eliza [Sherry?]", and the bracket means what it looks like.
+2. **The certificate's own arithmetic does not close.** 19 April 1851 to a death
+   in early June 1917 is 66y 1m, not the 66y 3m 16d written. The YEAR is what
+   both the stated date and the stated age support - and that **settles C067 for
+   1851 over the 1900 sheet's 1842.**
+3. **It confirms a lead already in the queue:** the 1860 Jackson Twp, Rush Co.
+   SHERRY household (an Eliza Sherry b. ~1814, with Francis M, Miller, Sarah E,
+   Amanda) has never been captured. It is now the obvious next document - it
+   would corroborate the parentage and may give her real maiden name.
+
+**STATE AT THIS WRITING: THE SLOTS ARE NOT YET CLOSED.** Check O requires two
+independent blind reviews of E0332, each carrying a planted decoy - PKG032
+(verifier) and PKG033 (second opinion). Both were dispatched to fresh readers
+and were still running when this was written. **A reviewer that misses its decoy
+is VOID and the review is re-run.** If either DISAGREES, the event is reworked,
+not argued with. Only after both pass do slots 98 and 99 close through
+`queue_ledger.py close --slot 98 --via E0332` (and 99).
+The gate also refused two earlier defects in this registration and both were
+fair: the quote did not name her, and a single-source CONFIRMED carried no
+stated reason. Both fixed before the reviews.
