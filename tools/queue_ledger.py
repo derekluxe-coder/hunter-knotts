@@ -11,7 +11,14 @@ instead of trusting prose.
     python tools/queue_ledger.py close --slot 128 --via E0312   # FILLED by event
     python tools/queue_ledger.py close --slot 96 --via N047     # CLOSED by negative
     python tools/queue_ledger.py block --slot 84 --via ID013    # BLOCKED by identity
+    python tools/queue_ledger.py reopen --slot 98 --reason "..."  # UNDO a closure
     python tools/queue_ledger.py show
+
+A closure is undone by a COMPENSATING movement, never by deleting one: the
+movements are hash-chained, so history cannot be rewritten. `reopen` appends a
+REOPENED movement and both `seed` and `close` derive the open/closed sets from
+each slot's LATEST movement. Reopening the ledger does NOT remove a person from
+the chart — if one still occupies the slot, reopen says so.
 
 Writes record/queue_ledger.json atomically. Derived structure + validated
 movements; `seed` preserves movement history and closed slots.
@@ -201,9 +208,83 @@ def close(action, slot, via, session=None, since=None):
     movement["chain"] = _chain_next(prev_chain, movement)
     led.setdefault("movements", []).append(movement)
     led["open_slots"] = [s for s in led.get("open_slots", []) if s["slot"] != slot]
-    led["closed_slots"] = sorted({m["slot"] for m in led["movements"]})
+    led["closed_slots"] = sorted(shut_slots(led["movements"]))
     write_atomic(OUT, led, indent=1)
     print(f"slot {slot} {action_word} via {via} ({kind}) — recorded in the ledger")
+    return 0
+
+
+def reopen(slot, reason, session=None):
+    """Undo a closure with a COMPENSATING movement — never a deletion.
+
+    Written 18 Sep 2026 because the ledger had no way back. NEXT_SESSION
+    section 7: "tools/queue_ledger.py HAS NO REOPEN OR UNCLOSE, so a closure is
+    IRREVERSIBLE ... a wrong closure would remove a genuinely open ancestor
+    slot from the work queue permanently and silently, while putting nobody on
+    the chart." The movements are hash-chained, so history is never rewritten:
+    this appends a new REOPENED movement that the derivation above honours.
+
+    What this does NOT do, stated plainly because the gap is the dangerous
+    part: reopening a slot in the ledger does not remove anyone from the chart.
+    If the closure had put a person in that slot, they are still there, and
+    growth_queue.py will not list the slot as empty — so `seed` cannot restore
+    it to the work queue until the person is withdrawn from record/. That case
+    is detected and reported below rather than left to be discovered later.
+    """
+    reason = (reason or "").strip()
+    if len(reason) < 12:
+        print("REFUSED: --reason must say WHY, in words. Reopening a slot is a "
+              "correction to the record's definition of done and the reason is "
+              "the only thing that explains it later."); return 2
+    led = load_ledger()
+    movements = led.get("movements", [])
+    mine = [m for m in movements if m.get("slot") == slot]
+    if not mine:
+        print(f"REFUSED: slot {slot} has no movement to reopen — it was never "
+              f"closed, so it is already open."); return 2
+    if mine[-1].get("action") == REOPEN_ACTION:
+        print(f"REFUSED: slot {slot} is already reopened (its latest movement "
+              f"is {REOPEN_ACTION} at {mine[-1].get('ts')}). Nothing to undo."); return 2
+    undoes = mine[-1]
+    movement = {"slot": slot, "action": REOPEN_ACTION,
+                "via": undoes.get("via"), "kind": "reopen",
+                "reason": reason,
+                "undoes_chain": undoes.get("chain"),
+                "ts": dt.datetime.now().isoformat(timespec="seconds"),
+                "ts_epoch": dt.datetime.now().timestamp()}
+    if session:
+        movement["session"] = session
+    prev_chain = movements[-1].get("chain", "") if movements else ""
+    movement["chain"] = _chain_next(prev_chain, movement)
+    movements.append(movement)
+    led["movements"] = movements
+    led["closed_slots"] = sorted(shut_slots(movements))
+    write_atomic(OUT, led, indent=1)
+    print(f"slot {slot} {REOPEN_ACTION} (was {undoes.get('action')} via "
+          f"{undoes.get('via')}) — compensating movement recorded; history intact")
+
+    # Is the slot genuinely empty again, or is a person still sitting in it?
+    try:
+        p = subprocess.run([PY, str(ROOT / "tools" / "growth_queue.py"), "--json"],
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=120, cwd=str(ROOT))
+        empty = {s["slot"] for s in json.loads(p.stdout).get("empty_slots", [])} \
+            if p.returncode == 0 else None
+    except Exception:
+        empty = None
+    if empty is None:
+        print("NOTE: could not ask growth_queue.py whether the slot is empty. "
+              "Run `python tools/queue_ledger.py seed` and check it returned.")
+    elif slot in empty:
+        print(f"NOTE: slot {slot} is empty on the chart, so `seed` will return "
+              f"it to the work queue. Run it now.")
+    else:
+        print(f"WARNING: slot {slot} is NOT empty on the chart — a person still "
+              f"occupies it, so `seed` will NOT return it to the work queue. "
+              f"The ledger now says the slot is open while the chart says it is "
+              f"filled, and that disagreement is REAL work: withdraw the person "
+              f"from record/ if the closure was wrong. Reopening the ledger "
+              f"alone does not undo a chart extension.")
     return 0
 
 
@@ -264,6 +345,40 @@ def _selftest():
         os.utime(REC / "events.json", (time.time(), time.time()))
         rc = close("close", 502, "E0900", since=time.time() - 60)
         results.append(("--since allows fresh record", rc == 0))
+
+        # 6. REOPEN — added 18 Sep 2026. A closure must be undoable, by a
+        # compensating movement only, and the undo must survive a re-seed.
+        led = json.loads(OUT.read_text(encoding="utf-8"))
+        results.append(("slot is shut after close",
+                        502 in shut_slots(led["movements"])))
+        rc = reopen(502, "too short")
+        results.append(("reopen refuses a reason that says nothing", rc == 2))
+        rc = reopen(999, "slot 999 was never closed at all, so there is nothing to undo")
+        results.append(("reopen refuses a slot with no movement", rc == 2))
+        rc = reopen(502, "the cited event names the wrong person; closure withdrawn")
+        led = json.loads(OUT.read_text(encoding="utf-8"))
+        results.append(("reopen recorded", rc == 0))
+        results.append(("slot is OPEN after reopen",
+                        502 not in shut_slots(led["movements"])))
+        results.append(("slot left closed_slots", 502 not in led["closed_slots"]))
+        results.append(("history was NOT deleted — both movements survive",
+                        len([m for m in led["movements"] if m["slot"] == 502]) == 2))
+        results.append(("reopen names the movement it undoes",
+                        any(m.get("undoes_chain") for m in led["movements"]
+                            if m.get("action") == "REOPENED")))
+        results.append(("chain still verifies across the reopen",
+                        "intact" in verify_chain(led)))
+        rc = reopen(502, "trying to reopen an already-open slot a second time")
+        results.append(("reopen refuses an already-reopened slot", rc == 2))
+        # re-closing a reopened slot must shut it again
+        rc = close("close", 502, "E0900")
+        led = json.loads(OUT.read_text(encoding="utf-8"))
+        results.append(("re-closing after a reopen shuts it again",
+                        rc == 0 and 502 in shut_slots(led["movements"])))
+        # tamper-evidence must still bite ON a reopen movement
+        led["movements"][-2]["reason"] = "forged"
+        results.append(("tampering with a reopen breaks the chain",
+                        "CHAIN BREAK" in verify_chain(led)))
     finally:
         OUT, REC = saved_out, saved_rec
         shutil.rmtree(tmp, ignore_errors=True)
@@ -286,6 +401,15 @@ def main():
         msg = verify_chain(load_ledger())
         print(msg)
         return 1 if "CHAIN BREAK" in msg else 0
+    if args[0] == "reopen":
+        import argparse
+        ap = argparse.ArgumentParser()
+        ap.add_argument("--slot", type=int, required=True)
+        ap.add_argument("--reason", required=True,
+                        help="why this closure was wrong, in words")
+        ap.add_argument("--session", default=None)
+        a = ap.parse_args(args[1:])
+        return reopen(a.slot, a.reason, session=a.session)
     if args[0] in ("close", "block"):
         import argparse
         ap = argparse.ArgumentParser()

@@ -213,7 +213,14 @@ def fetch_crop(spec, dest):
             spec["region"] = pad_region(spec["region"])
         spec["padded"] = (pad != 0)
     if spec.get("image"):
-        return local_crop(spec["image"], spec.get("region"), spec.get("scale", 1), dest)
+        out, read = local_crop(spec["image"], spec.get("region"),
+                               spec.get("scale", 1), dest)
+        # record what was READ, not what was asked for: padding can run off the
+        # right or bottom edge, and the crop is clamped there while the region
+        # on the ledger was not (18 Sep 2026).
+        if read is not None:
+            spec["region"] = read
+        return out
     return iiif_crop(spec["base"], spec["region"], spec.get("scale", 3), dest)
 
 
