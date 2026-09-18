@@ -98,10 +98,11 @@ settlement, with no Hunter on it, and the nearest explicit book letter above tha
 column is **J**, not I. Certify before spending a paid-login hour on cites taken
 from it. Controls are optional now, so this can simply be read.
 
-**2. SLOT 128 — MADISON COUNTY, not Jessamine.** The standing dig in
-`record/priorities.json` still says Jessamine and all four of its routes are
-Jessamine; **that framing is wrong and priorities.json says "Edit only on
-Derek's word", so it is unchanged — ask him.** Evidence: the bond it hunts is
+**2. SLOT 128 — MADISON COUNTY, not Jessamine. SETTLED: Derek re-aimed it on
+17 Sep** ("I'll take all of your recommendations"), so `record/priorities.json`
+standing[0] now names Madison and its four Jessamine routes are retired into
+`routes_retired_17sep`. His five stated LINES were not touched. Do not
+re-litigate the county; work it. Evidence, for the record: the bond it hunted is
 already held (`media/113`) and reads "both of **Madison** Cty", 10 Apr 1822;
 Madison Will Book A (1787–1813) contains **no Hunter of any kind**; four STRONG
 Jessamine negatives (N044–N047) say no; and there is **not one Madison
