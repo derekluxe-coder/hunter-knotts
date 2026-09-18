@@ -109,6 +109,15 @@ which is the whole point, since the alternative was telling him to sit out
 
 ## 3. THE WORK QUEUE — in order, most decisive first
 
+**BEFORE THIS LIST, two cheap items found on 17 Sep that are already on disk and
+need no login, no credit and no capture — both written up in full in section 7:**
+**(i)** read the **physician's certification band on `media/382`** blind; it
+plausibly settles a date of death that is currently registered as DISPUTED and
+therefore blank. **(ii)** answer the one genuinely owed engine run,
+**`kn1900-rel-line70`** — a Madison County census relationship column, staged
+6 Sep, valid key, never answered. Both were hidden behind a stale-run warning
+that was counting eight deliberately-abandoned folders as owed work.
+
 **1. CERTIFY THE GENERAL INDEX HUNTER BLOCK (`media/346`–`350`). No login, no
 credit, already on disk at ~21 Mpx.** All five carry `transcription: null` and
 "no blind engine read yet", yet **every** book-and-page target in the Hunter dig
@@ -229,6 +238,44 @@ the work owed is the diagnosis, not another roll of the readers.**
 
 ## 7. DEBTS
 
+- **CHECK Q ENFORCES THE TWO-READER RULE ON 20 OF 190 READINGS. MEASURED 17 Sep.**
+  `rules/checks/check_reader_policy.py` decides whether to judge a reading by
+  matching its id against `r"E(\d+)"` and comparing to the policy cutoff
+  `event_id_after = E0301`. So it judges **20** readings and **silently skips
+  170** — every id shaped `RT0020`, `SH1848-relword`, `N047`, `NH...`, `JH...`,
+  `audit3`, plus every E-numbered reading at or below E0301. Skipped is not
+  passed and not failed: **no judgement at all, and no output line saying so.**
+  The backbone rule of the whole method — two independent reader families on any
+  handwriting — is therefore enforced on roughly one reading in ten.
+  **DELIBERATELY NOT FIXED 17 Sep, and this is the reasoning:** turning it on
+  starts judging 170 existing readings and some will fail, which is a real piece
+  of record work with consequences, not a three-line patch to bolt on at the end
+  of a session. Do it FIRST in a session with room to handle the fallout, not
+  last. Two sub-tasks, in order: (a) make the skip VISIBLE — print one line per
+  unjudged reading, so the blind spot can never again be invisible while the
+  check prints reassurance; (b) then decide the id policy deliberately. Note the
+  connection: `SH1848-relword`, the one outstanding re-ask below, is an `SH` id
+  and so check Q cannot police it either way.
+- **READ THE PHYSICIAN'S CERTIFICATION BAND ON `media/382`. Cheap, and it settles
+  a blank field.** Four blind bands were read on that 1917 Randolph County
+  certificate; the date-of-death band came back DISPUTED (one family "June
+  [blotted] 3", the other refusing the month), so **no date of death is
+  registered from it.** Lower on the same sheet the attending physician writes
+  four of his own dated statements — attended to 2 June, last saw alive 2 June,
+  signed 3 June, burial 5 June. **That band was never read blind.** Two reviewers
+  noticed it while checking the work, but a review is not a reading and must not
+  become a vote. The document is already captured and on disk; this is one crop
+  and two readers.
+- **ONE GENUINELY OWED ENGINE RUN: `kn1900-rel-line70`** (`cowork-fable`, staged
+  6 Sep, unanswered 12 days, valid key on file, no registered reading). It is the
+  relationship column of a 1900 census sheet — Monroe Township, **Madison
+  County**, the Knotts household — i.e. squarely in the American lane and in the
+  county that is now the standing dig. It was invisible because the stale-run
+  warning was counting eight dead folders alongside it. Answer it.
+- **ONE OUTSTANDING RE-ASK: `sh1848-will-relword`** (both families,
+  `new_evidence=true`, staged 7 Sep). Lower priority than the above: the original
+  reading `SH1848-relword` **is** registered, so the record is not missing an
+  answer — this is a re-ask that was launched and never completed.
 - `record/veins.json` is `{"veins": []}` while 47 of 60 captured Jessamine
   will-book frames are unread. Do not make "the 60 frames on disk" a vein's unit
   universe — that is a range of convenience the coverage law forbids.
@@ -413,6 +460,98 @@ saying what the tool did.
 **A useful test that costs nothing:** would this paragraph make sense to someone
 who has never opened this repository? If no, it is not finished. He is the reader
 - not the archive, not the next session, not me.
+
+## 11b. HIS CONFUSION IS A BUG DETECTOR, NOT A COMMUNICATION PROBLEM — 17 Sep, fifth and sixth requests
+
+**This is the most useful thing learned today. Read it before section 8.**
+
+He said it twice more, after section 11 was already written:
+
+> *"You said 'Give it about 45 minutes first, or just tell it the recent file
+> activity was my own publishing run.' — I don't know what that means."*
+
+> *"You said '10 engine runs pending over 4 hours — transcripts owed.' … I have
+> no idea what that means."*
+
+Six requests for plain English in one day. Sections 8, 9 and 11 all already said
+"write plainly", and it kept happening, so **"try harder to write plainly" is a
+failed prescription and must be replaced by a mechanical one.**
+
+**THE SHARED MECHANISM, which is narrower than section 11 guessed.** Both times I
+did not write dense prose. I **pasted a tool's own output into a sentence
+addressed to him** and let the machine's phrasing stand as English. "Give it
+about 45 minutes" is the night-owner window. "10 engine run(s) pending >4h —
+transcripts owed" is a literal `daily_check` warning line. Both are fine as
+machine output and both are meaningless to a reader who is not holding the
+source file.
+
+**THE RULE:** NEVER QUOTE A TOOL'S OUTPUT TO HIM WITHOUT TRANSLATING IT IN THE
+SAME BREATH. If a sentence contains a gate name, a check letter, a count from a
+warning line, an id, or a window in minutes, it is machine output wearing a
+sentence's clothes. Translate it or cut it. A status line is evidence *for me*;
+it is never a report *to him*.
+
+**AND THE PART THAT ACTUALLY MATTERS — BOTH TIMES HIS CONFUSION WAS POINTING AT
+A REAL DEFECT, NOT AT MY WORDING.**
+
+* *"I don't know what that means"* about the 45 minutes → the one-writer check
+  could not tell a live second writer from a session that had just finished, so
+  every productive session locked the next one out. Recorded as a defect three
+  times and never fixed. Result: `night_owner.py --close`.
+* *"I have no idea what that means"* about the ten owed transcripts → **eight of
+  the ten were deliberately abandoned folders** the daily check was never taught
+  to skip (one of their own notes says the marker "exists so daily_check stops
+  counting this folder as a stale pending run" — never wired up). Underneath it:
+  the engine's `answer` path would happily file a run whose folder says *"Do NOT
+  answer this run"*, and one such folder **still had a finished transcript in
+  it** — a control patch had handed the reader the answer, and that vote would
+  have counted toward two-family agreement.
+
+Neither was a writing problem. **In both cases the correct response to "I don't
+understand that sentence" was to go read the thing the sentence described, and
+in both cases there was a bug at the bottom of it.** The jargon was not merely
+unclear — it was *concealing* something, because I had accepted a machine's
+summary without checking whether the summary was true.
+
+**SO THE OPERATIONAL ORDER IS:** when he says he does not understand something,
+do not re-word it. **Go and verify the underlying claim first.** If it survives
+verification, then explain it plainly; if it does not, fix it and say what was
+wrong. Treat every "what does that mean?" as an unexamined assertion of mine that
+has just been flagged — because twice in one evening, that is exactly what it
+was. His catches must never need catching twice; this one needed catching twice
+already, which is why it is written as a procedure and not as an aspiration.
+
+### Weighed against the standing order and the gates
+
+The hook requires every correction be weighed, and that **where a correction
+conflicts with the gates, the gates win.** Three of today's fixes came out of
+these two catches and two of them touch gate behaviour, so they are recorded
+here with their reasoning and their residual risk.
+
+1. **`night_owner.py --close` vs NEVER-LIST RULE 5** ("never let two sessions
+   write record/ at once — ACTIVE means stop, touch nothing"). **NO CONFLICT, and
+   rule 5 is untouched.** ACTIVE still means stop. What changed is that the check
+   now distinguishes a *finished* session from a *live* one, which is what it
+   always claimed to do and never did. It cannot be used to silence a real
+   collision: a crashed or still-running session never reaches its last act and
+   still reports ACTIVE, and a session that closes and then keeps editing makes
+   its own record/ touch newer than the marker, which fires the gate again.
+   Break-tested 15 ways. **If you see ACTIVE, rule 5 applies in full — believe it.**
+2. **The engine's new refusal STRENGTHENS the gates** and conflicts with nothing.
+   It closes a contamination channel that the blind two-family protocol exists to
+   prevent, and it aligns the `answer` path with `certify.py`, which already
+   honoured those markers. Verified in both directions: a marked run refuses with
+   exit 2, an unmarked run still passes through to its own honest failure.
+3. **The `daily_check` filter makes a warning quieter, so it earns scrutiny.**
+   RESIDUAL RISK, recorded honestly: **anyone can now silence a genuinely owed
+   run by dropping a `DISCARDED.txt` into its folder.** Three things hold it
+   honest — inert folders are *counted and displayed* (`3 stale pending runs
+   (7 inert, marked discarded/superseded)`), never hidden; the markers are
+   tracked in git, so silencing one is a visible, attributable commit; and the
+   `answer` path now reads the same markers, so marking a folder *forfeits* the
+   run rather than merely hiding it. **Do not write one of these markers to make
+   a number go down.** Write it only when the run is genuinely dead, and say why
+   in the file.
 
 ## 12. WHAT AN ADVERSARIAL AUDIT FOUND IN TODAY'S OWN CHANGES — 17 Sep
 
