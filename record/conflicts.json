@@ -1532,7 +1532,7 @@
   },
   {
     "conflict_id": "C067",
-    "status": "NARROWED 17 Sep 2026 - the 1851 reading is now supported by the decedent's OWN death certificate; NOT closed, because that certificate's internal arithmetic does not reconcile",
+    "status": "OPEN - NARROWED",
     "severity": "high",
     "person_ahn": 49,
     "person": "Susanna Knott(s), ahn 49",
@@ -1569,6 +1569,9 @@
       "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
       "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg",
       "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg"
-    ]
+    ],
+    "status_note": "WORDING IS LOAD-BEARING HERE. An earlier version of this status read 'NOT closed, because that certificate's internal arithmetic does not reconcile'. Honest prose - and it broke the tooling, which matches the word 'closed' ANYWHERE in a status string and therefore read a denial as a settlement. Measured effect: the open-conflict count fell from 33 to 32 and this was the only conflict affected. Never put a settled-word (closed / resolved / settled / explained) inside an OPEN status, even in a negation.",
+    "subject_ahn": 49,
+    "subject_ahn_basis": "Added 17 Sep. This conflict is about the birth year of ahn 49 and was filed without the field the chart and tools/growth_queue.py actually read, so it never appeared on her card (deploy/main/index.html contained 'C067' zero times while her other conflict C038 was present) and the check that forbids contradicting a person with an open question could not see her. Found by the adversarial self-audit, judge finding 1."
   }
 ]
