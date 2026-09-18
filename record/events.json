@@ -3082,14 +3082,23 @@
     "date_precision": "year",
     "place": "Monroe Township, Madison County, Indiana",
     "source_ids": [
+      "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
       "prose:card-narrative"
     ],
     "confidence": "PROBABLE",
     "single_source_reason": "One census enumeration; the link to Grover rests on a compiled tree pending a certificate.",
     "basis": "1900 census, Monroe Township, Madison County, Indiana.",
-    "quote": "head, age 59 (b. ~1841), born Indiana, wife Susanna, his own mother (P. Knotts) in the household, children incl. Grover and Flossie",
-    "note": "HIS OWN MOTHER IS IN THE HOUSEHOLD — 'P. Knotts' — a generation above, unnamed beyond an initial. Identity rides on a linkage to Grover C. Knotts that awaits the 1967 death certificate, so the grade is held at PROBABLE until that paper is read.",
-    "read_by": "read out of this record's own card narrative, 31 Aug 2026 — NO MAGNIFICATION POSSIBLE: this fact rests on a card narrative, an index entry or a data file, not on an image held here. The document it names has not been captured, so there is nothing to magnify. That is the debt, and it is why this fact cannot be checked the way the imaged ones can."
+    "quote": "head, age 59 (b. ~1841), born Indiana, wife Susanna, [WITHDRAWN 18 Sep 2026: 'his own mother (P. Knotts) in the household' - see the note; the row in question reads the given name Pearl to both reader families], children incl. Grover and Flossie",
+    "note": "HIS OWN MOTHER IS IN THE HOUSEHOLD — 'P. Knotts' — a generation above, unnamed beyond an initial. Identity rides on a linkage to Grover C. Knotts that awaits the 1967 death certificate, so the grade is held at PROBABLE until that paper is read. *** CORRECTED 18 Sep 2026. THE CLAIM THAT HIS OWN MOTHER IS IN THIS HOUSEHOLD IS WITHDRAWN. It was never read from a document - this event's own source_ids field says `prose:card-narrative` and its own read_by says the document was never captured. THE DOCUMENT IS HELD: media/351 is this household, and both required reader families have now read its five relationship cells blind (reading E0165-hh160-relations). NEITHER FAMILY READ THE WORD 'MOTHER' ANYWHERE. What they read is Head, Wife, an unresolved cell that one family reads 'Daughter[?]', Son, and Daughter. AND THE 'P.' IS A GIVEN NAME: both families read row 3's name as PEARL (one 'Pearl N', the other 'Pearl M'), and a daughter Pearl aged 3 is already on this couple's 1880 household, E0329. The card narrative turned a daughter into a grandmother. WHY THIS MATTERED ENOUGH TO CHASE: the withdrawn sentence is a claim about SLOT 97, the mother of this man, and it named her. A session hunting a cheap closure would have found a woman of the right surname in the right household with the relationship apparently stated, and put a person on the chart who is not there. WHAT IS NOT CLAIMED: this does not close slot 97 and is not registered as a negative. One of the five relationship cells did not resolve for one family, and a negative here is computed from units every strong reader provably covered. ALSO NOT CONFIRMED BY THAT READ: the child GROVER, whose given name neither family could resolve, and the head's stated AGE OF 59, which the personal-description band would not deliver to either family (reading E0165-hh160-personal). The township, county, year, the head's name and the word Wife are what tie this event to this image.",
+    "read_by": "read out of this record's own card narrative, 31 Aug 2026 — NO MAGNIFICATION POSSIBLE: this fact rests on a card narrative, an index entry or a data file, not on an image held here. The document it names has not been captured, so there is nothing to magnify. That is the debt, and it is why this fact cannot be checked the way the imaged ones can.",
+    "reading_ids": [
+      "E0165-hh160-relations",
+      "E0165-hh160-personal"
+    ],
+    "engine_targets": [
+      "kn1900-hh160-relations",
+      "kn1900-hh160-personal"
+    ]
   },
   {
     "event_id": "E0166",

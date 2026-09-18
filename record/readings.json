@@ -3652,5 +3652,53 @@
       0.38586820345778,
       0.6695200244573525
     ]
+  },
+  {
+    "reading_id": "E0165-hh160-relations",
+    "image": "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "image_sha256": "0f04792ecb4b5a63",
+    "box_fractional": [
+      0.11075094543490005,
+      0.5051602390005432,
+      0.3241491085899514,
+      0.594785442694188
+    ],
+    "scale": 4,
+    "text_read": "Five consecutive rows of a household, name then relationship to head: (1) Knott[s] Joseph / Head; (2) [given name unresolved by one family, Susanna by the other] / Wife; (3) Pearl [middle initial N or M] / [relationship unresolved by one family, 'Daughter[?]' by the other]; (4) [given name unresolved by both] / Son; (5) [Hazel or Flossie] / Daughter[?]. The sixth row begins the next household with a new surname and Head.",
+    "note": "THE READING THAT WITHDRAWS A CLAIM ABOUT SLOT 97. Read blind and independently by cowork-opus (r0544_20260918_061311) and cowork-fable (r0545_20260918_061312), one vote each, uncontrolled. NEITHER FAMILY READ 'MOTHER' IN ANY CELL. VERBATIM, because the two answers differ and are never averaged: cowork-opus - 'Row1 Knott Joseph / Head; Row2 [unresolvable given name] / Wife; Row3 Pearl N / [unresolvable]; Row4 [unresolvable given name] / Son; Row5 Hazel / Daughter[?]'. cowork-fable - '1 Knotts Joseph / Head; 2 Susanna / Wife; 3 Pearl M / Daughter[?]; 4 [too faint, Amos or Emma] / Son; 5 Flossie / Daughter[?]; (6 partial: Marble Thomas / Head)'. WHAT BOTH RESOLVE: the surname and given name on row 1 and the word Head; the word Wife on row 2; the given name Pearl on row 3; the word Son on row 4; a hedged Daughter on row 5. WHAT NEITHER RESOLVES: the given name on row 4 - so GROVER, whom the card narrative places in this household, is NOT confirmed by this read. The two families also DISAGREE on row 5's given name, Hazel against Flossie, and that disagreement is recorded and not resolved. THE CONCLUSION THIS SUPPORTS AND ITS LIMIT: no cell here says Mother, and the only 'P.' in the household is a given name on a row that one family reads as a daughter. That is enough to WITHDRAW the claim that a mother is present. It is NOT enough to register a negative, because one of the five relationship cells did not resolve for one family.",
+    "engine_targets": [
+      "kn1900-hh160-relations"
+    ],
+    "readers": [
+      "cowork-opus",
+      "cowork-fable"
+    ],
+    "uncontrolled": true,
+    "hand": "handwritten",
+    "machine_agreement": "tools/agree.py per field; the cells both families resolve and the cells neither resolves are listed separately in the note"
+  },
+  {
+    "reading_id": "E0165-hh160-personal",
+    "image": "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "image_sha256": "0f04792ecb4b5a63",
+    "box_fractional": [
+      0.2917341977309562,
+      0.5051602390005432,
+      0.42949756888168555,
+      0.594785442694188
+    ],
+    "scale": 5,
+    "text_read": "Colour, sex, month and year of birth, age, marital status and years married for the same five rows: ALMOST ENTIRELY UNREADABLE. Nothing from this band is claimed.",
+    "note": "A FAILED READ, REGISTERED BECAUSE THE FAILURE IS THE FINDING. Read blind by cowork-opus (r0544_20260918_061312) and cowork-fable (r0544_20260918_061313) at 5x, one vote each, uncontrolled. Both returned CONFIDENCE: low and both marked most cells UNREADABLE. cowork-opus verbatim: 'row 1: W / M / F-b[?] / 18-- / UNREADABLE / M / 2[?]; row 2: UNREADABLE / F / UNREADABLE / 1--- / UNREADABLE / UNREADABLE / UNREADABLE; ... row 5: all UNREADABLE'. cowork-fable verbatim: 'R1 W[?] M Feb[?] 18?? 57[?] M 28; R2 ? F ? 18?? ? M[?] ?; R3 ? F Dec[?] 188? 2? S -; R4 W[?] M Jan[?] 18?? ? ? -; R5 ? F[?] Dec[?] 18?? 8[?] S -'. NOT ESTABLISHED, AND EACH MATTERS: the HEAD'S AGE (one family offers 57[?], the other cannot read it; the record's card narrative says 59); the WIFE'S BIRTH MONTH AND YEAR, which is the whole substance of C067 - one family reads '18??' and the other '1---', so this scan still does not deliver April 1842 or anything else; and the daughter's birth date, where one family offers 188? and the other nothing. THIS IS THE THIRD INDEPENDENT READ TO FOUNDER ON THIS SCAN, on a band framed and scaled differently from the two before it. The open route is unchanged and now better evidenced: a native re-capture of this sheet from the holder, exactly as media/384 was re-captured from media/321.",
+    "engine_targets": [
+      "kn1900-hh160-personal"
+    ],
+    "readers": [
+      "cowork-opus",
+      "cowork-fable"
+    ],
+    "uncontrolled": true,
+    "hand": "handwritten",
+    "machine_agreement": "tools/agree.py per field; the cells both families resolve and the cells neither resolves are listed separately in the note"
   }
 ]
