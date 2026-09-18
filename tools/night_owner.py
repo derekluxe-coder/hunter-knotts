@@ -128,8 +128,40 @@ def main():
         # it spends the next session's first twenty minutes on the wrong
         # evidence. Both 22.13(4) and 22.20(1) recorded it as "worth fixing,
         # not fixed"; it is fixed now, and it reports the file the TEST chose.
-        signs.append(f"record/ data file touched {int((now-newest).total_seconds()//60)} min ago "
-                     f"(newest non-derived: {newest_file})")
+        # 17 Sep 2026 — A CLEAN HANDOFF IS NOT A SECOND WRITER.
+        # This test cannot tell "another session is editing right now" from
+        # "the previous session finished four minutes ago", so every session
+        # that did real work marked ITSELF ACTIVE for the next 45 minutes and
+        # the following session was told to stop and touch nothing. Recorded as
+        # a defect three times (22.13(4), 22.20(1), 22.22(6)) and never fixed;
+        # today it made the owner's own hand-off confusing enough that he had to
+        # ask what to do about it.
+        # A session now writes out/session_closed.marker as its LAST act. If
+        # that marker is NEWER than the newest record/ touch, the touch belongs
+        # to a session that has already declared itself finished, and this is a
+        # handoff rather than a collision.
+        # THIS DOES NOT WEAKEN THE GATE, and the reason matters: a crashed or
+        # still-running session never writes the marker, so it still reports
+        # ACTIVE; and if a session wrote the marker and then kept editing, its
+        # new record/ touch would be newer than the marker and the gate would
+        # fire again. The check is self-correcting.
+        closed = os.path.join(ROOT, "out", "session_closed.marker")
+        handed_off = False
+        try:
+            if os.path.isfile(closed):
+                cm = dt.datetime.fromtimestamp(os.path.getmtime(closed))
+                handed_off = cm >= newest
+        except OSError:
+            handed_off = False
+        if handed_off:
+            print(f"NOTE: record/{newest_file} was touched "
+                  f"{int((now-newest).total_seconds()//60)} min ago, but "
+                  f"out/session_closed.marker is newer — the previous session "
+                  f"declared itself finished, so this is a HANDOFF and not a "
+                  f"second writer. Proceeding.")
+        else:
+            signs.append(f"record/ data file touched {int((now-newest).total_seconds()//60)} min ago "
+                         f"(newest non-derived: {newest_file})")
     # 14 Sep: a headless night shift that has not yet touched record/ is
     # invisible to every signal above, so a second scheduler firing at the
     # same minute could pass QUIET beside it. night_run.bat writes this marker
