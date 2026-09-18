@@ -116,6 +116,16 @@ def is_unresolved(s):
     return False
 
 
+def _subseq(small, big):
+    """True when every token of `small` appears in `big` IN ORDER.
+
+    Deliberately a subsequence test, not a substring test: readers interleave
+    label words ('day of', 'Co', 'real estate') between the values they read.
+    """
+    it = iter(big)
+    return all(any(x == y for y in it) for x in small)
+
+
 def normalize(s):
     """Lowercase, drop punctuation and accents-as-noise, collapse space.
 
@@ -262,7 +272,7 @@ def roll_up(verdicts):
     c = collections.Counter(verdicts)
     if c["DISAGREE"]:
         return "DISAGREE"
-    if c["PARTIAL"] or c["UNALIGNED"]:
+    if c["PARTIAL"] or c["UNALIGNED"] or c["CONTAINED"]:
         return "PARTIAL"
     if c["AGREE"] and (c["ONE_SIDED"] or c["AGREE_UNRESOLVED"]):
         return "PARTIAL"
@@ -299,7 +309,7 @@ def compare(answer_a, answer_b):
         # never to soften a conflict into a partial. Without this guard,
         # 'a|b|c' vs 'a|b|z' would refine down to PARTIAL and a real
         # contradiction would be reported as a near-miss.
-        if (v in ("ONE_SIDED", "AGREE_UNRESOLVED") and a and b
+        if (v in ("ONE_SIDED", "AGREE_UNRESOLVED", "CONTAINED") and a and b
                 and not atomic_unresolved(d["a"]) and not atomic_unresolved(d["b"])):
             entry["words"] = compare_words(a, b)
             entry["verdict"] = roll_up(w["verdict"] for w in entry["words"])
@@ -310,10 +320,10 @@ def compare(answer_a, answer_b):
     # PARTIAL or DISAGREE band
     agreed_words = []
     for f in fields:
-        if f["verdict"] == "AGREE" and f.get("value"):
+        if f["verdict"] in ("AGREE", "CONTAINED") and f.get("value"):
             agreed_words.append(f["value"])
         for w in f.get("words", []):
-            if w["verdict"] == "AGREE" and w.get("value"):
+            if w["verdict"] in ("AGREE", "CONTAINED") and w.get("value"):
                 agreed_words.append(w["value"])
     return {
         "overall": overall,
