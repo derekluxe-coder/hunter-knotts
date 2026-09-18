@@ -9,6 +9,25 @@ run, and at 1 AM before a night run starts:
     python tools/night_owner.py            # exit 0 = QUIET (no other session active), exit 1 = ACTIVE
     python tools/night_owner.py --minutes 45
     python tools/night_owner.py --ignore job_068_probe,job_069_integrate   # my own earlier jobs
+    python tools/night_owner.py --close    # LAST act of a session: declare the hand-off
+
+--close, and why it is not a way around the gate
+------------------------------------------------
+A session that did real work leaves record/ files minutes old, and this check
+cannot tell "another session is editing right now" from "the previous session
+finished four minutes ago". So every productive session marked ITSELF ACTIVE and
+told the next one to stop and touch nothing — a defect recorded three times
+(22.13(4), 22.20(1), 22.22(6)) and never fixed, which on 17 Sep made the owner's
+own hand-off confusing enough that he had to ask what to do about it.
+
+--close writes out/session_closed.marker. When that marker is NEWER than the
+newest record/ touch, the touch belongs to a session that has already declared
+itself finished, so this is a hand-off and the check proceeds with a NOTE saying
+so. It cannot be used to silence a real collision: a crashed or still-running
+session never reaches its last act, so it still reports ACTIVE; and a session
+that wrote the marker and then kept editing makes its own record/ touch newer
+than the marker, which fires the gate again. The check is self-correcting.
+Write it LAST. It is a statement about the past, not a reservation.
 
 ACTIVE means: out/runner.log shows a job started within the window, or out/jobs/running/ holds
 an executing .cmd, or a .cmd is queued and unexecuted, or a reading-engine run folder was
