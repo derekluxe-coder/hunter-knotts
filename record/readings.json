@@ -3012,7 +3012,12 @@
     ],
     "uncontrolled": true,
     "hand": "handwritten",
-    "machine_agreement": "UNCOMPARED - answers not identical; agreement established by human field-by-field comparison plus two decoy-catching reviews"
+    "machine_agreement": "UNCOMPARED - answers not identical; agreement established by human field-by-field comparison plus two decoy-catching reviews",
+    "exhausted": {
+      "same_hand_search": "The disputed words are the two BIRTHPLACE rows, not the names. The same phrase occurs TWICE on this sheet in the same registrar's hand - once under the father's name and once under the mother's - and both readers treated both instances identically (cowork-fable 'Dont Know' twice; cowork-opus unresolved twice, refusing to force a place-name). So the dispute is not a one-off stroke ambiguity; it is stable across two instances of the same hand, which is evidence that the words really are hard rather than that one reader slipped. No other page in this registrar's hand is on disk: the roll is ordered ALPHABETICALLY BY SURNAME statewide, so a neighbouring image is a different registrar (measured 17 Sep on sheet 214, a visibly different and much lighter hand).",
+      "second_instance": "Two instances, both inside the disputed band, described above. The NAMES that this reading does claim are not disputed by either family and are not covered by this block.",
+      "independent_route": "The birthplaces of David and Eliza Sherry are answerable from a document that states them directly rather than from this one's handwriting: the 1860 Jackson Township, Rush County SHERRY household already named in the growth queue (an Eliza Sherry born about 1814, with Francis M, Miller, Sarah E and Amanda), which has never been captured, and the 1870 census of the same household. A census nativity column is printed-label evidence and needs no reading of this hand at all. NOTHING IS CLAIMED FROM THE DISPUTED ROWS in the meantime."
+    }
   },
   {
     "reading_id": "E0332-identity",
@@ -3085,6 +3090,11 @@
     "uncontrolled": true,
     "hand": "handwritten",
     "disputed": true,
-    "machine_agreement": "UNCOMPARED - answers not identical; agreement established by human field-by-field comparison plus two decoy-catching reviews"
+    "machine_agreement": "UNCOMPARED - answers not identical; agreement established by human field-by-field comparison plus two decoy-catching reviews",
+    "exhausted": {
+      "same_hand_search": "Searched, and it produced the corroboration that is deliberately NOT being used. The registrar's hand writes the date once, in the disputed cell. The PHYSICIAN'S hand, lower on the same sheet and therefore a different hand, writes dates three further times - 'attended deceased from April 1 1917 to June 2 1917', 'last saw her alive June 2 1917', and the signature 'June 3, 1917' - plus a burial date of June 5. Both blind reviewers (RV022, RV023) noted this independently and both judged that calling the month unresolvable understates the sheet. THAT BAND WAS NEVER READ BLIND, and a review is not a reading, so none of it is registered.",
+      "second_instance": "Yes - four further dated statements on the same sheet, listed above, all consistent with a death on 3 June 1917. They are in the physician's hand, not the registrar's, so they corroborate the DATE without resolving the disputed CELL.",
+      "independent_route": "Read the physician's certification band blind with both reader families - it is on the same image already registered, costs one dispatch pair, and would settle the date from printed-label context ('I HEREBY CERTIFY, that I attended deceased from ___ to ___') rather than from the blotted cell. That is the cheapest open item on this document and it is owed. Failing that, an Indiana death index entry or a cemetery record gives the date independently."
+    }
   }
 ]
