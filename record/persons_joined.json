@@ -4809,7 +4809,8 @@
    "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
    "media/356_Fairview_register_SIGS_vol2_p66_Moore_block.jpg",
    "media/357_Fairview_register_SIGS_vol2_p67_Moore_block.jpg",
-   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
+   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+   "media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg"
   ],
   "notes": [
    "Colonial-era Moore claim. Probate queued.",
@@ -4935,12 +4936,16 @@
     "date_precision": "day",
     "place": "England (birthplace as stated)",
     "source_ids": [
-     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+     "media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "BIRTHPLACE OF FATHER: England, on his daughter Mattie's 1922 death certificate, informant her son (his grandson). An informant's statement about a grandparent is secondary: PROBABLE. First sourced statement of any kind on this card; contradicts the legacy narrative's Prince Edward Island (see conflict).",
+    "basis": "BIRTHPLACE OF FATHER: England, on his daughter Mattie's 1922 death certificate, informant her son (his grandson). An informant's statement about a grandparent is secondary: PROBABLE. First sourced statement of any kind on this card; contradicts the legacy narrative's Prince Edward Island (see conflict). *** CORROBORATED AT NATIVE RESOLUTION BY BOTH REQUIRED READER FAMILIES, 18 Sep 2026, AND THE DISTINCTION MATTERS. This event rested on media/321, a 1115x981 (1.09 MP) viewer screenshot read by the orchestrator and never by the two required families. media/384 is the SAME CERTIFICATE re-captured at 2935x2567 (7.53 MP, 6.9x the pixels), and on 18 Sep cowork-opus (r0498_20260918_012839) and cowork-fable (r0498_20260918_012841) read its parents block blind. tools/agree.py returns the birthplace values as agreed between the families, unhedged by either (reading IN384-parents). THIS IS A BETTER READING OF THE SAME DOCUMENT, NOT A SECOND DOCUMENT. It removes the risk that the birthplace was misread off a low-resolution screenshot; it does NOT add an independent witness, and it does not change who the informant was. The grade therefore stays PROBABLE for the reason it always had: the statement is a grandson's, about a grandparent, in 1922. THE PARENT NAMES ARE STILL UNRESOLVED at 7.53 MP - both families hedge them - so the quoted name in this event remains as unsettled as before.",
     "quote": "NAME OF FATHER James Mo[?] · BIRTHPLACE OF FATHER England",
     "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed).",
+    "reading_ids": [
+     "IN384-parents"
+    ],
     "person_id": "P0042"
    }
   ],
@@ -4967,7 +4972,8 @@
   "source_ids": [
    "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
    "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg",
-   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
+   "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+   "media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg"
   ],
   "notes": [
    "Barnaby colonial claims. Published genealogies queued.",
@@ -5030,12 +5036,16 @@
     "date_precision": "day",
     "place": "New York (birthplace as stated)",
     "source_ids": [
-     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg"
+     "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+     "media/384_1922_death_certificate_Madison_Co_Monroe_Twp_no35934_native.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "BIRTHPLACE OF MOTHER: N.Y., on her daughter Mattie's 1922 death certificate, informant her grandson. Secondary information: PROBABLE. First sourced statement on this card. The legacy narrative's 'a mother from New York' agrees.",
+    "basis": "BIRTHPLACE OF MOTHER: N.Y., on her daughter Mattie's 1922 death certificate, informant her grandson. Secondary information: PROBABLE. First sourced statement on this card. The legacy narrative's 'a mother from New York' agrees. *** CORROBORATED AT NATIVE RESOLUTION BY BOTH REQUIRED READER FAMILIES, 18 Sep 2026, AND THE DISTINCTION MATTERS. This event rested on media/321, a 1115x981 (1.09 MP) viewer screenshot read by the orchestrator and never by the two required families. media/384 is the SAME CERTIFICATE re-captured at 2935x2567 (7.53 MP, 6.9x the pixels), and on 18 Sep cowork-opus (r0498_20260918_012839) and cowork-fable (r0498_20260918_012841) read its parents block blind. tools/agree.py returns the birthplace values as agreed between the families, unhedged by either (reading IN384-parents). THIS IS A BETTER READING OF THE SAME DOCUMENT, NOT A SECOND DOCUMENT. It removes the risk that the birthplace was misread off a low-resolution screenshot; it does NOT add an independent witness, and it does not change who the informant was. The grade therefore stays PROBABLE for the reason it always had: the statement is a grandson's, about a grandparent, in 1922. THE PARENT NAMES ARE STILL UNRESOLVED at 7.53 MP - both families hedge them - so the quoted name in this event remains as unsettled as before.",
     "quote": "MAIDEN NAME OF MOTHER Hen[?]t B[a/o]rn[e/a][?]y · BIRTHPLACE OF MOTHER N.Y.",
     "read_by": "Orchestrator read at 4x from the stitched Ancestry-viewer capture (three zoomed screenshots, aligned by overlap), 5 Sep 2026; the two parent-name fields controlled-read blind by two readers each (engine targets m321-father-name, m321-mother-name; every control passed).",
+    "reading_ids": [
+     "IN384-parents"
+    ],
     "person_id": "P0043"
    }
   ],
@@ -5293,7 +5303,7 @@
      "in1917-cert104-header"
     ],
     "quote": "FULL NAME: Susan Knotts | SINGLE, MARRIED, WIDOWED OR DIVORCED: Widowed | NAME OF HUSBAND OR WIFE: Joseph Knotts | NAME OF FATHER: David Sherry | MAIDEN NAME OF MOTHER: Eliza Sherry",
-    "basis": "Indiana has required statewide death certificates since 1899 and this form devotes fixed rows of the decedent's own Personal and Statistical Particulars to the father's name and the mother's maiden name, so the document names both parents FOR THE DECEDENT HERSELF - which is what CONFIDENCE_POLICY requires for a CONFIRMED link and what a census or an index can never give. PRECISION FORCED BY THE SECOND-OPINION REVIEW, and it is a correction to this basis as first written: on THIS bitonal scan the printed row labels for NAME OF FATHER and MAIDEN NAME OF MOTHER are ILLEGIBLE - the reviewer tried several gray windows at 6-8x and recovered nothing word-legible. The row assignment therefore rests on the form's LAYOUT relative to printed anchors that ARE legible (FULL NAME, PERSONAL AND STATISTICAL PARTICULARS, COLOR OR RACE, the SINGLE/MARRIED/WIDOWED label, the informant certification line, Registered No.), not on reading those two labels. The reviewer judged that the layout admits no alternative reading and did not treat it as a blocker; that judgement is accepted and the overstatement is withdrawn. Saying the labels were read would have been the kind of claim this project exists to refuse. Both reader families required by policy read the parentage band blind and independently and agree on both names: r0491_20260917_210754 (cowork-opus) and r0491_20260917_210755 (cowork-fable). The identity of the decedent as ahn 49 rests on ID014, whose facts come from two further bands also read by both families (name, marital status, husband's name, age; and the county/township/registration header). NO CONTROL CARD was offered on any band. This sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day; all six runs are recorded uncontrolled=true and the engine labelled each one UNCONTROLLED READ. The rigour that remains is the two independent families, the blind folders, and the verbatim disagreements below. RECORDED DISAGREEMENTS, none of them on the two names: the parents' BIRTHPLACE lines (fable 'Dont Know', opus refuses to resolve) and the DATE OF DEATH (fable 'June 3', opus 'unresolvable - month ink-blotted, day only 3[?] or 7[?]'). No date of death is claimed. THE MOTHER'S MAIDEN SURNAME IS NOT ESTABLISHED: the maiden-name field carries the father's surname, a common informant error, so she is recorded as 'Eliza [Sherry?]'.",
+    "basis": "Indiana has required statewide death certificates since 1899 and this form devotes fixed rows of the decedent's own Personal and Statistical Particulars to the father's name and the mother's maiden name, so the document names both parents FOR THE DECEDENT HERSELF - which is what CONFIDENCE_POLICY requires for a CONFIRMED link and what a census or an index can never give. PRECISION FORCED BY THE SECOND-OPINION REVIEW, and it is a correction to this basis as first written: on THIS bitonal scan the printed row labels for NAME OF FATHER and MAIDEN NAME OF MOTHER are ILLEGIBLE - the reviewer tried several gray windows at 6-8x and recovered nothing word-legible. The row assignment therefore rests on the form's LAYOUT relative to printed anchors that ARE legible (FULL NAME, PERSONAL AND STATISTICAL PARTICULARS, COLOR OR RACE, the SINGLE/MARRIED/WIDOWED label, the informant certification line, Registered No.), not on reading those two labels. The reviewer judged that the layout admits no alternative reading and did not treat it as a blocker; that judgement is accepted and the overstatement is withdrawn. Saying the labels were read would have been the kind of claim this project exists to refuse. Both reader families required by policy read the parentage band blind and independently and agree on both names: r0491_20260917_210754 (cowork-opus) and r0491_20260917_210755 (cowork-fable). The identity of the decedent as ahn 49 rests on ID014, whose facts come from two further bands also read by both families (name, marital status, husband's name, age; and the county/township/registration header). NO CONTROL CARD was offered on any band. This sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day; all six runs are recorded uncontrolled=true and the engine labelled each one UNCONTROLLED READ. The rigour that remains is the two independent families, the blind folders, and the verbatim disagreements below. RECORDED DISAGREEMENTS, none of them on the two names: the parents' BIRTHPLACE lines (fable 'Dont Know', opus refuses to resolve) and the DATE OF DEATH (fable 'June 3', opus 'unresolvable - month ink-blotted, day only 3[?] or 7[?]'). No date of death is claimed. THE MOTHER'S MAIDEN SURNAME IS NOT ESTABLISHED: the maiden-name field carries the father's surname, a common informant error, so she is recorded as 'Eliza [Sherry?]'. *** CORRECTED 18 Sep 2026: 'opus unresolved/refuses to resolve' is WRONG and is withdrawn. cowork-opus read 'Sout[?] [illegible]' (father's box) and '[?]out[?] [illegible]' (mother's) - an attempted PLACE NAME consistent with 'South'; cowork-fable read the informant's written words 'Dont Know'. ONE WITNESS EACH WAY, UNSETTLED, nothing claimed. See the full correction on readings.json E0332-parents.note. *** THE OWED THIRD READ WAS DONE, 18 Sep 2026, AND THE SOUTH CAROLINA HYPOTHESIS IS REFUTED. Both required families read the two birthplace boxes blind at scale 4 on a tight band (reading E0332-parent-birthplaces, targets in1917-cert104-parent-birthplaces). WHAT REFUTES IT IS THE SECOND WORD: cowork-opus reads it 'k[?] n[?] o[?] w', four letters ending in an unhedged w; cowork-fable resolves it 'Know'. 'Carolina' is eight letters and ends in a. No reader read a place name in either box, so the phrase cannot be South Carolina and NEITHER BOX NAMES A PLACE. WHAT IS STILL NOT SETTLED, stated so this is not read as more than it is: WORD 1 REMAINS UNRESOLVED. At scale 4 cowork-opus offers the SAME alternatives it offered at scale 2 - the capital D-or-S and the third letter n-or-u, which is the very letter separating 'Dont' from 'Sout'. It has NOT withdrawn 'Sout'. The magnification settled word 2, not word 1. CONSEQUENCE: slots 196 and 197 gain nothing from this certificate and the lead is closed. The live route to either parent's origin is the one already recorded here - the 1860 Jackson Township, Rush County Sherry household, still never captured.",
     "note": "Closes slots 98 and 99. Also settles C067 in favour of a birth about 1851 rather than 1842. The document's own arithmetic does not reconcile (April 19 1851 to early June 1917 is 66y 1m, not the 66y 3m 16d written); the YEAR is what both readings agree on.",
     "single_source_reason": "An Indiana State Board of Health certificate of death IS the determinate record class for parentage, and only one of them exists per death. Since 1899 the form carries PRINTED fields for the father's name and the mother's maiden name, completed from an informant at the time of death, so a single certificate names both parents FOR THE DECEDENT HERSELF - which is exactly what CONFIDENCE_POLICY asks for and what no census or index can supply. There is no second document of this class to corroborate it with. WHAT *IS* CORROBORATED INDEPENDENTLY is the identity of the decedent as ahn 49, which is the part a wrong answer would turn on: media/381, the 1880 Union Twp Rush Co. sheet, gives Joseph's wife as aged 28 in June 1880 (born about 1851-52), independently matching this certificate's age of 66 years in 1917, and E0327 (CONFIRMED) has ahn 49 marrying Joseph Knott(s) in Rush Co. in 1871. Identity block ID014 rests on those. THE CORROBORATION STILL OWED, stated rather than glossed: the 1860 Jackson Twp, Rush Co. SHERRY household already named in the growth queue (an Eliza Sherry born about 1814 with children Francis M, Miller, Sarah E and Amanda) has NOT been captured or read. Reading it would corroborate the parentage itself and would also test the mother's maiden surname, which this document does not establish.",
     "review_corrections": [
@@ -5315,10 +5325,106 @@
      "E0332-dod-disputed"
     ],
     "person_id": "P0045"
+   },
+   {
+    "event_id": "E0340",
+    "type": "death",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917-06-03",
+    "date_precision": "day",
+    "place": "Nettle Creek Township, Randolph County, Indiana",
+    "source_ids": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FULL NAME: Susan Knotts | DATE OF DEATH: June 3, 1917 | I HEREBY CERTIFY, that I attended deceased from April 1, 1917 to June 2, 1917 | that I last saw her alive on June 2, 1917 | Signed F. E. Keith, M.D. | June 3, 1917 | Address: Modoc",
+    "basis": "THE DATE OF DEATH, WHICH THIS RECORD HAS NEVER HELD. Before today ahn 49 carried no death event at all - the certificate was registered, her parents were read from it and slots 98 and 99 closed on it, but the date band had come back DISPUTED so no date was claimed. Both required reader families have now read Month 'June', Day '3', Year '1917' without hedging, independently and blind, on target in1917-cert104-physician. THE DOCUMENT CORROBORATES ITSELF, which is the check this record trusts on a single source: the attending physician writes four further dates in his own hand on the same sheet - attended from April 1 to June 2, last saw her alive June 2, signed June 3 - and the undertaker's block, read as a separate target from a separate crop, gives burial June 5. A death on 3 June 1917 is the only date consistent with all six. WHY PROBABLE AND NOT CONFIRMED, stated so no later session has to guess. (1) ONE SOURCE: there is exactly one Indiana State Board of Health certificate per death and no second document of this class exists to corroborate it. (2) THE SAME FIELD WAS DISPUTED YESTERDAY: reading E0332-dod-disputed records cowork-fable reading 'June [blotted] 3' and cowork-opus calling the month unresolvable on the narrow crop [1640,1000,1120,200]. That dispute STANDS and is not edited. (3) THE TWO NEW READINGS ARE NOT CONTEXT-INDEPENDENT: the band read today covers the whole medical-certificate column, so each reader saw the month beside four further dates in the same pen. That is how a paleographer reads a blotted word and it is legitimate, but it is weaker than two families resolving the word in isolation, and the difference is not recoverable later by adding confidence. WHAT WOULD RAISE THIS TO CONFIRMED: a second, independent document giving the date - the Indiana death index entry for Randolph County 1917 registered no. 104, or a cemetery or memorial record.",
+    "note": "NOT CLAIMED FROM THIS READING: the TIME of death. cowork-fable reads '3 [a/p?] m'; cowork-opus calls it unresolvable because an oversized '4' and '0' are written across that line. The two families disagree and nothing is recorded. THIS EVENT ADDS NO PERSON AND FILLS NO SLOT. It puts a date on a person already on the chart. *** ADDED 18 Sep 2026 after an adversarial re-read of both transcripts. TWO VALUES IN THIS QUOTE ARE HEDGED BY THE READERS AND THE QUOTE DOES NOT SHOW IT. The physician's SIGNATURE: cowork-opus wrote 'F. E. Keith [?]' and added that the 'ei' could be 'ie'; cowork-fable wrote '[F/L?] E Keith'. The two families hedge DIFFERENT parts of the name, so neither the initial nor the surname has two resolving witnesses. The ADDRESS: cowork-opus wrote 'Modoc [?]' and offered 'Modoe'; cowork-fable wrote 'Modoc' unhedged. The quote stands as written because a blind verifier (RV024, decoy caught) read both from the ink and AGREED - but a review is not a reading and does not vote, so these two values rest on one blind family plus one reviewer. NOTHING ON THE CHART DEPENDS ON EITHER: the load-bearing value of this event is the DATE, which both families resolved with no hedge at all. See reading E0332-physician, where every hedge is recorded verbatim.",
+    "read_by": "Blind two-family engine read, 18 Sep 2026, through tools/reader_isolation.py: cowork-opus and cowork-fable, one vote each, no control card offered (uncontrolled=true; this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day). The two answers were compared MECHANICALLY by tools/agree.py per field and per word, not by eye.",
+    "single_source_reason": "An Indiana State Board of Health certificate of death is the determinate record class for a date of death after 1899, and only one exists per death, so there is no second document of this class to corroborate it with. What stands in for corroboration here is INTERNAL: six dates written by two different hands on the one sheet (the physician's five, the undertaker's one), read as three separate blind targets from three separate crops, all consistent with 3 June 1917. The grade is PROBABLE rather than CONFIRMED precisely because internal consistency is not an independent source.",
+    "reading_ids": [
+     "E0332-physician",
+     "E0332-burial",
+     "E0332-identity"
+    ],
+    "engine_targets": [
+     "in1917-cert104-physician"
+    ],
+    "supersedes_dispute": "E0332-dod-disputed is NOT withdrawn and NOT re-graded. It records what the narrow crop produced and remains true of that crop.",
+    "person_id": "P0045"
+   },
+   {
+    "event_id": "E0342",
+    "type": "cause_of_death",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917-06-03",
+    "date_precision": "day",
+    "place": "Nettle Creek Township, Randolph County, Indiana",
+    "source_ids": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FULL NAME: Susan Knotts | The CAUSE OF DEATH was as follows: Probabl[e/y] Carcinoma of Stomach with Secondary | Contributory (SECONDARY): Involvement of Liver | Signed F. E. Keith, M.D.",
+    "basis": "THE ATTENDING PHYSICIAN'S OWN, EXPLICITLY HEDGED, CAUSE OF DEATH. He wrote a qualifier before the diagnosis: this certificate does not assert carcinoma, it records the certifying doctor's probable opinion. That distinction is the substance of this event and is why the qualifier is inside the quote rather than described beside it. Read blind by both required reader families on target in1917-cert104-physician - cowork-opus and cowork-fable - who agree on the diagnosis 'Carcinoma of Stomach' and the contributory 'Involvement of Liver', and who differ only on the qualifier's final letters (opus 'Probable', fable 'Probably'). A third, independent reader - the RV024 verifier, working blind from a neutral package and catching its planted decoy - read 'Probably' from the ink letter by letter. GRADED PROBABLE. One source; and here the source itself is hedged, so a higher grade would claim more certainty than the document contains. WHAT WOULD RAISE IT: nothing on this certificate can. Only another record of the illness - a physician's or hospital record - could, and none is held.",
+    "note": "REWORKED 18 Sep 2026 ON A VERIFIER'S DISAGREEMENT, in the session that registered it. RV024 found the quote had dropped the physician's qualifier and turned a hedged diagnosis into an asserted one. The reviewer was right and the event was reworked rather than argued with; the original quote read 'The CAUSE OF DEATH was as follows: Carcinoma of Stomach'. THE QUALIFIER'S FINAL LETTERS ARE NOT SETTLED and are shown as [e/y] rather than picked: cowork-opus reads 'Probable', cowork-fable and the RV024 verifier read 'Probably'. Nothing turns on which it is - the hedge is the same either way - and the divergence is recorded rather than averaged. ALSO NOT REGISTERED: the word after 'Stomach with'. cowork-fable and the verifier read 'Secondary'; cowork-opus will not resolve it. It is inside the quote as the document's text because two of three readers resolve it, and nothing is claimed FROM it. NO DURATION IS REGISTERED: both families report the duration boxes empty or illegible.",
+    "read_by": "Blind two-family engine read, 18 Sep 2026, through tools/reader_isolation.py: cowork-opus and cowork-fable, one vote each, no control card offered (uncontrolled=true; this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day). The two answers were compared MECHANICALLY by tools/agree.py per field and per word, not by eye.",
+    "single_source_reason": "The same certificate; see E0340. A cause of death is stated once, by the attending physician, on the one certificate.",
+    "reading_ids": [
+     "E0332-physician"
+    ],
+    "engine_targets": [
+     "in1917-cert104-physician"
+    ],
+    "review_corrections": [
+     {
+      "date": "2026-09-18",
+      "from": "RV024 verifier (PKG036_verifier), opus, decoy E0346 caught",
+      "withdrawn": "the quote 'The CAUSE OF DEATH was as follows: Carcinoma of Stomach', which omitted the physician's own qualifier",
+      "stands": "the diagnosis itself, the contributory cause, the certifying physician, and the PROBABLE grade"
+     }
+    ],
+    "person_id": "P0045"
+   },
+   {
+    "event_id": "E0341",
+    "type": "burial",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917-06-05",
+    "date_precision": "day",
+    "place": "[place of burial NOT ESTABLISHED - the cemetery name is disputed]",
+    "source_ids": [
+     "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FULL NAME: Susan Knotts | DATE OF BURIAL: June 5, 1917 | WAS THE BODY EMBALMED? No | EMBALMER'S LICENSE NO.: 37",
+    "basis": "THE DATE OF BURIAL, from the undertaker's block, read blind as its own target (in1917-cert104-burial) from its own crop. Both required reader families read June 5 1917, that the body was not embalmed, and licence number 37. Two days after the death date read from the physician's band, and consistent with it. WHY PROBABLE AND NOT CONFIRMED, stated so no later session has to guess. (1) ONE SOURCE: there is exactly one Indiana State Board of Health certificate per death and no second document of this class exists to corroborate it. (2) THE SAME FIELD WAS DISPUTED YESTERDAY: reading E0332-dod-disputed records cowork-fable reading 'June [blotted] 3' and cowork-opus calling the month unresolvable on the narrow crop [1640,1000,1120,200]. That dispute STANDS and is not edited. (3) THE TWO NEW READINGS ARE NOT CONTEXT-INDEPENDENT: the band read today covers the whole medical-certificate column, so each reader saw the month beside four further dates in the same pen. That is how a paleographer reads a blotted word and it is legitimate, but it is weaker than two families resolving the word in isolation, and the difference is not recoverable later by adding confidence. WHAT WOULD RAISE THIS TO CONFIRMED: a second, independent document giving the date - the Indiana death index entry for Randolph County 1917 registered no. 104, or a cemetery or memorial record.",
+    "note": "THE PLACE OF BURIAL IS NOT ESTABLISHED AND IS NOT GUESSED. The two families disagree on the cemetery name - cowork-fable reads 'Pisgah[?] Cemetry[?]', cowork-opus 'P[?]s[?]p[?]e Cemetery' - and agree only on the word 'Cemetery'. Both readings are recorded verbatim on E0332-burial and NEITHER is registered. THE UNDERTAKER'S NAME IS ALSO DISPUTED ('Davis Merker[?]' against 'N[?]ovis M[?]e[?]ker') and is not registered. A WARNING FOR WHOEVER RESOLVES THIS: the address in the undertaker's block reads 'Alexandria, Ind', which is in MADISON county, while the certificate is filed in RANDOLPH county. That is the undertaker's own address, NOT the place of burial, and it must not be used to place the grave. BOTH READERS HEDGED THE DAY FIGURE with a [?], so under the house rule this is a hedged agreement and wants an eye before anything leans on it. *** SHARPENED 18 Sep 2026 after an adversarial re-read. The hedge on the day is not a formality and the alternative has a name: BOTH families read 5 AND BOTH NAMED 6 as the reading they could not exclude. cowork-opus: 'it is 5, though 6 cannot be fully excluded - call it 5[?]'. cowork-fable: 'most likely 5. A 6 is possible but less consistent with the stroke.' WHY 5 IS CARRIED: a blind verifier (RV024, decoy caught) compared the glyph with the two 6s elsewhere on the same page - in '66 years' and '16 days' - and found they are continuous strokes closing into a bottom loop while this glyph is not. That argument is checkable, and it is the eye the hedged-agreement rule asks for. A REVIEW IS NOT A VOTE, so 6 June is not excluded. AND THE DEATH DATE CANNOT DECIDE IT: a burial three days after death is as ordinary as one two days after, so the consistency noted above supports neither 5 nor 6 over the other and must not be offered as if it did.",
+    "read_by": "Blind two-family engine read, 18 Sep 2026, through tools/reader_isolation.py: cowork-opus and cowork-fable, one vote each, no control card offered (uncontrolled=true; this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day). The two answers were compared MECHANICALLY by tools/agree.py per field and per word, not by eye.",
+    "single_source_reason": "The same certificate; see E0340. The burial block was read as a separate blind target from a separate crop, so it is a second independent READING, which is not the same thing as a second independent SOURCE and is not treated as one.",
+    "reading_ids": [
+     "E0332-burial",
+     "E0332-identity"
+    ],
+    "engine_targets": [
+     "in1917-cert104-burial"
+    ],
+    "person_id": "P0045"
    }
   ],
   "birth": null,
-  "death": null,
+  "death": {
+   "date": "1917-06-03",
+   "precision": "day",
+   "place": "Nettle Creek Township, Randolph County, Indiana",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+   ],
+   "event_id": "E0340"
+  },
   "marriage": {
    "date": "1871-09-27",
    "precision": "day",
@@ -5331,7 +5437,16 @@
    ],
    "event_id": "E0327"
   },
-  "burial": null,
+  "burial": {
+   "date": "1917-06-05",
+   "precision": "day",
+   "place": "[place of burial NOT ESTABLISHED - the cemetery name is disputed]",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+   ],
+   "event_id": "E0341"
+  },
   "sourced": true
  },
  {
@@ -12799,7 +12914,7 @@
   "notes": [
    "FILLED 17 Sep 2026 from a document that names the relationship FOR HIS DAUGHTER HERSELF: the Indiana State Board of Health certificate of death for Susan Knotts (Randolph County, Nettle Creek Township, Registered No. 104), whose printed 'NAME OF FATHER' field reads David Sherry. Read BLIND by both reader families required by policy - cowork-opus (r0491_20260917_210754) and cowork-fable (r0491_20260917_210755) - and both read 'David Sherry'. No control card was offered; this sheet was measured sheet-wide as unable to supply one, and controls became optional on Derek's word the same day. Both runs are recorded uncontrolled=true.",
    "THE READERS' OWN RESERVATION, recorded rather than smoothed: cowork-opus notes the third letter of the given name is not crisp and renders almost as 'Darid', while holding that the stroke count supports David; cowork-fable reads D-a-v-i-d as fully resolved. Both also report the top edge of the band clips the tall strokes of this line.",
-   "HIS BIRTHPLACE IS NOT KNOWN FROM THIS DOCUMENT. The 'BIRTHPLACE OF FATHER' line is where the two families diverge: cowork-fable reads 'Dont Know', cowork-opus will not resolve it and explicitly refuses to force a place-name onto the strokes. Either way the certificate records ignorance, so nothing about his origin is claimed.",
+   "HIS BIRTHPLACE IS NOT KNOWN FROM THIS DOCUMENT. The 'BIRTHPLACE OF FATHER' line is where the two families diverge: cowork-fable reads 'Dont Know', cowork-opus will not resolve it and explicitly refuses to force a place-name onto the strokes. Either way the certificate records ignorance, so nothing about his origin is claimed. *** CORRECTED 18 Sep 2026 - THE SENTENCE ABOVE MISREPORTS WHAT cowork-opus DID, and the misreport is withdrawn. It did NOT refuse and did not decline to name a place. Its verbatim answer on the ledger (run r0491_20260917_210754, confidence medium) is 'David Sherry / Sout[?] [illegible] / Eliza Sherry / [?]out[?] [illegible]' - i.e. it read a word BEGINNING 'Sout' in the father's box and '...out...' in the mother's, an ATTEMPTED PLACE NAME, both consistent with 'South' (as in South Carolina). cowork-fable (confidence high) read 'Dont Know' in both boxes, which is a transcription of what the INFORMANT WROTE. SO THE CLAIM 'either way the certificate records ignorance' IS WITHDRAWN: it is not supported, because if opus is right those boxes name a PLACE, which is the opposite of ignorance. THE HONEST STATE: each birthplace box has ONE WITNESS EACH WAY and is UNSETTLED. Nothing about either parent's origin is claimed - that part of the original stands. WHY THE ERROR HAPPENED: tools/agree.py listed 'dont know' as a way a READER says it cannot read, so a family transcribing the informant's words was scored as declining to read, which collapsed a one-witness divergence into 'both agree it is unreadable'. The tool is fixed. OWED, AND CHEAP: read those two boxes blind a third time. If they say 'South Carolina' that is positive evidence on David Sherry's origin and bears directly on slots 196/197. UNCHANGED: both families read 'David Sherry' and 'Eliza Sherry' on the NAME rows independently and identically; ahn 98 and 99 rest on the names and stand. *** THE OWED THIRD READ WAS DONE, 18 Sep 2026, AND THE SOUTH CAROLINA HYPOTHESIS IS REFUTED. Both required families read the two birthplace boxes blind at scale 4 on a tight band (reading E0332-parent-birthplaces). WHAT REFUTES IT IS THE SECOND WORD: cowork-opus reads it 'k[?] n[?] o[?] w', four letters ending in an unhedged w; cowork-fable resolves it 'Know'. 'Carolina' is eight letters and ends in a. No reader read a place name in either box, so NEITHER BOX NAMES A PLACE and nothing here bears on this man's origin. WHAT IS STILL NOT SETTLED: WORD 1. At scale 4 cowork-opus offers the SAME alternatives as at scale 2 - the capital D-or-S and the third letter n-or-u, the very letter separating 'Dont' from 'Sout'. It has NOT withdrawn 'Sout'; the magnification settled word 2, not word 1. CONSEQUENCE: slots 196 and 197 gain nothing from this certificate. The live route is the 1860 Jackson Township, Rush County Sherry household, still never captured.",
    "THE LEAD THIS CONFIRMS, and it was already in the queue: the growth queue's route for these slots named an 1860 Jackson Township, Rush County SHERRY household containing an Eliza Sherry born about 1814, with Francis M (b. 1840), Miller, Sarah E and Amanda. That household is now the obvious next capture, and David's absence from it would date his death before 1860. NOT yet evidence - it has not been captured or read."
   ],
   "kin_raw": null,
@@ -12829,7 +12944,7 @@
    "FILLED 17 Sep 2026 from a document that names the relationship FOR HER DAUGHTER HERSELF: the certificate of death for Susan Knotts (Randolph County, Nettle Creek Township, Registered No. 104), whose printed 'MAIDEN NAME OF MOTHER' field reads Eliza Sherry. Read BLIND by both required reader families - r0491_20260917_210754 (cowork-opus) and r0491_20260917_210755 (cowork-fable) - and both read 'Eliza Sherry'. No control card; both runs recorded uncontrolled=true.",
    "THE MAIDEN-NAME FIELD CARRIES THE FATHER'S SURNAME, which is the classic informant error on this form: 'MAIDEN NAME OF MOTHER' reads Eliza Sherry while 'NAME OF FATHER' reads David Sherry. Both reader families read both lines independently and agree on both. So the RELATIONSHIP is documented and the given name Eliza is documented, but her maiden surname is NOT established by this document - 'Sherry' here is at least as likely to be her married surname written into the wrong blank. Do not carry Sherry as her birth surname without a second document.",
    "HER NAME IS SHOWN AS 'Eliza [Sherry?]' for exactly that reason: the bracket is the record refusing to assert a birth surname it has not established. The given name carries no such doubt - both families read E-l-i-z-a with the looped z, independently.",
-   "HER BIRTHPLACE IS NOT KNOWN FROM THIS DOCUMENT - same divergence as the father's line (fable 'Dont Know', opus unresolved).",
+   "HER BIRTHPLACE IS NOT KNOWN FROM THIS DOCUMENT - same divergence as the father's line (fable 'Dont Know', opus unresolved). *** CORRECTED 18 Sep 2026: 'opus unresolved/refuses to resolve' is WRONG and is withdrawn. cowork-opus read 'Sout[?] [illegible]' (father's box) and '[?]out[?] [illegible]' (mother's) - an attempted PLACE NAME consistent with 'South'; cowork-fable read the informant's written words 'Dont Know'. ONE WITNESS EACH WAY, UNSETTLED, nothing claimed. See the full correction on readings.json E0332-parents.note.",
    "THE STANDING LEAD: an Eliza Sherry born about 1814 heads a Sherry household in Jackson Township, Rush County in 1860, which is where ahn 49 was living as a married woman in 1880. Capturing and reading that sheet is the route to her maiden surname and to her own parents."
   ],
   "kin_raw": null,
