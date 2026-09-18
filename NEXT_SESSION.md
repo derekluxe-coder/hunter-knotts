@@ -363,3 +363,98 @@ the next session's wasted hour.
    thing before believing it.** This is the same failure the project already
    logged six times as "a fresh image metric disagreed with the picture and the
    picture won" - it just arrived from a new direction.
+
+## 11. THE PLAIN-ENGLISH RULE DID NOT TAKE — 17 Sep, fourth request
+
+**He asked a fourth time:** *"Explain everything you just said in very basic,
+plain english without skipping any of the material."*
+
+Section 9 above was written earlier the same evening, after his third request. It
+says: define every term, short sentences, lead with the answer. **Then the very
+next report I wrote was dense enough that he had to ask again.** So the rule was
+recorded and not followed, which makes it worth more than a rule - it is
+evidence about how this failure actually happens.
+
+**What went wrong, concretely.** I wrote the report for someone who had been in
+the room all day. It used "check Q", "tier B", "dangling pointer", "band",
+"slot", "gate" with no explanation, packed three clauses into every sentence, and
+led with mechanism instead of consequence. Each sentence was true. The whole
+thing was unreadable to the person it was for.
+
+**THE OPERATIONAL RULE, which is stronger than "write plainly":**
+WRITE THE PLAIN VERSION FIRST, AND SEND THAT ONE. Do not draft the technical
+version and then translate on request - translation on request means he has
+already had to ask. Before sending any report, take every term a stranger would
+not know and either define it in the sentence or delete it. If a sentence has
+three clauses, make it three sentences. Say what it means for the tree before
+saying what the tool did.
+
+**A useful test that costs nothing:** would this paragraph make sense to someone
+who has never opened this repository? If no, it is not finished. He is the reader
+- not the archive, not the next session, not me.
+
+## 12. WHAT AN ADVERSARIAL AUDIT FOUND IN TODAY'S OWN CHANGES — 17 Sep
+
+Thirty-one agents attacked every rule and gate changed today. A second agent
+tried to knock down each claim. Eight problems survived. All eight are fixed and
+each fix was tested by deliberately breaking it again. The two ancestors added
+today survived every attack on them.
+
+**READ THESE THREE BEFORE YOU READ A DOCUMENT:**
+
+**(1) THE MACHINE DOES NOT CHECK WHETHER THE TWO READERS AGREE. YOU MUST.**
+The engine used to count how many readers finished and never compare what they
+said. Proven: one reader answering "David Sherry" and the other "Daniel Sherry"
+were reported as agreeing. It now claims agreement ONLY when the two answers are
+identical after normalising; otherwise it prints **UNCOMPARED** and both answers
+side by side. UNCOMPARED is normal on a multi-field band, because each reader
+adds its own notes - it does NOT mean they disagree. It means nothing has
+compared the decisive field, so **read both answers field by field yourself,
+every time, and write down which fields agreed.**
+
+**(2) C067 IS OPEN AND IT IS THE QUESTION EVERYTHING ELSE RESTS ON** - is the
+1917 woman really ahn 49? It briefly vanished from the open list because its
+status was honestly worded as "NOT closed, because...", and the tools match the
+word "closed" ANYWHERE in a status string. **Never put a settled-word (closed /
+resolved / settled / explained) inside an OPEN status, even in a negation.** It
+is reworded, and it now carries subject_ahn so it reaches her card.
+
+**(3) DO NOT USE certify.py TO JUDGE AGREEMENT WITHOUT CHECKING IT.** It graded
+two answers as agreeing when only their FIRST FOUR LETTERS matched - "David
+Sherry" against "David Sherwood", "Knotts" against "Knott" - and that unlocked
+registration. Now a partial match is UNCOMPARED and unlocks nothing. It has
+never registered anything, so nothing in the record rests on it, but it is the
+tool meant for the German conveyor.
+
+**FOUR MORE, ALL FIXED:**
+- A reading pointer only had to be non-empty, never to resolve. E0332 named a
+  reading that did not exist - the only one of 332 events - so check Q never
+  examined the project's most important document. The gate now follows the
+  pointer, and E0332's four readings are registered as `E0332-*` so check Q
+  actually evaluates them (it silently skips any reading id not matching
+  `E<digits>`, which is why 170 of 190 readings are invisible to it - a separate
+  debt).
+- I cited this certificate for the undertaker's address while the same entry
+  lists the undertaker as NOT READ. No gate can catch that class of error.
+  Withdrawn.
+- `record/rules.json` R26b and `record/CONFIDENCE_POLICY.md` still said the
+  OPPOSITE of both of Derek's decisions, while this file says the record wins -
+  so a session obeying the record could have reversed them. Both now carry an
+  amendment beside their original text.
+- Check T refused the publish because two disputes recorded no SEARCH. A dispute
+  claims the evidence does not decide; it must survive a search first. Both
+  searches are now written into the readings.
+
+**A RIG DEFECT WORTH MORE THAN ANY OF THEM: `ocrcheck.py` WROTE EVERY IMAGE TO
+ONE FIXED TEMP FILENAME.** publish.py OCRs ~290 sources in a loop, so any second
+process running the same check overwrote that file mid-sweep, and the gate scored
+one document against another's pixels. A page measuring 0.945 alone was reported
+as 0.055 and blocked the publish. **A FLAKY GATE IS WORSE THAN A MISSING ONE: it
+fails the wrong document, and the natural response is to go and "fix" a record
+that was never broken.** One temp file per call now, break-tested with concurrent
+threads. If a gate result ever looks absurd, suspect the gate before the record.
+
+**STILL OWED on media/382, cheap:** read the physician's certification band
+blind. Both reviewers noted its dated lines corroborate a death on 3 June 1917,
+but that band was never read, and a review is not a reading, so no death date is
+registered.
