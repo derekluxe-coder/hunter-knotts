@@ -420,6 +420,27 @@ def cmd_answer(a):
     pend_path = os.path.join(run_dir, "pending.json")
     if not os.path.exists(pend_path):
         print(f"REFUSED: {a.run} is not a pending external run"); sys.exit(2)
+    # 17 Sep 2026 — A RUN THAT SAYS "DO NOT ANSWER" MUST NOT BE ANSWERABLE.
+    # Eight of the ten stale pending runs carry a DISCARDED.txt or
+    # SUPERSEDED.txt written by the session that staged them, several saying in
+    # plain words "Do NOT answer this run", because the control set leaked part
+    # of the answer: one control was the left-column PLACE while the question
+    # asked for the groom's ORIGIN, and the reader duly returned the very word
+    # it had just been calibrated on. certify.py honours these markers. THIS
+    # path did not — and r0485 still has a transcript.txt sitting in its folder,
+    # so one `answer --run r0485_20260915_013913` would have registered a
+    # contaminated vote as a clean one and it would have counted toward
+    # agreement. Prose in a sidecar file is not a gate. This is.
+    for mark in ("DISCARDED.txt", "SUPERSEDED.txt"):
+        mp = os.path.join(run_dir, mark)
+        if os.path.exists(mp):
+            why = open(mp, encoding="utf-8", errors="replace").read().strip()
+            print(f"REFUSED: {a.run} is marked {mark} and must not be answered.")
+            for line in why.splitlines()[:6]:
+                print("   " + line)
+            print("   -> a marked run consumed no vote and must not gain one. If it is "
+                  "genuinely valid, delete the marker deliberately and record why.")
+            sys.exit(2)
     pend = _load(pend_path, None)
     key = _load(os.path.join(ENG, a.run + "_key.json"), None)
     if not key:
