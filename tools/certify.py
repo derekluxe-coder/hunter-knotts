@@ -319,10 +319,27 @@ def cmd_collect(n):
             continue
         answers = {r: e.get("answer", "") for r, e in results.items()}
         vals = [norm(v) for v in answers.values()]
+        # 17 Sep 2026 - AGREE-PREFIX WAS A FOUR-CHARACTER HANDSHAKE ON A WHOLE
+        # BAND, AND IT UNLOCKED REGISTRATION. Measured by an adversarial audit
+        # against real answers: "David Sherry" vs "David Sherwood", "Eliza
+        # Sherry" vs "Eliza Sherman" and "Knotts" vs "Knott" all graded
+        # AGREE-PREFIX; on a multi-field band a 47-character answer matched a
+        # 38-character one on first4 "davi" while the families differed on every
+        # name past the fourth letter, and collect then printed "TWO-FAMILY
+        # AGREEMENT on all questions - registration unlocked".
+        # This tool has never registered anything, so nothing in the record
+        # rests on it - but it is the tool meant for the German conveyor, i.e. a
+        # trap laid for the next big push.
+        # A prefix match is now UNCOMPARED: honest about what the machine has
+        # and has not seen, and it never unlocks registration.
         if vals[0] and vals[0] == vals[1]:
             a["verdict"] = "AGREE"
-        elif vals[0][:4] and vals[0][:4] == vals[1][:4]:
-            a["verdict"] = "AGREE-PREFIX"
+        elif not vals[0] or not vals[1]:
+            a["verdict"] = "DISAGREE"
+        elif vals[0].startswith(vals[1]) or vals[1].startswith(vals[0]):
+            a["verdict"] = "UNCOMPARED"   # one answer extends the other
+        elif vals[0][:4] == vals[1][:4]:
+            a["verdict"] = "UNCOMPARED"   # a prefix handshake, nothing more
         else:
             a["verdict"] = "DISAGREE"
         a["answers"] = answers
@@ -337,7 +354,7 @@ def cmd_collect(n):
         print("from this step until a clean re-ask with --new-evidence. The chain")
         print("does not average answers; a dispute is a finding.")
         return 1
-    if all(v in ("AGREE", "AGREE-PREFIX") for v in verdicts) and verdicts:
+    if all(v in ("AGREE",) for v in verdicts) and verdicts:
         print(f"\nstep {n}: TWO-FAMILY AGREEMENT on all questions — registration unlocked.")
         print("Run: python tools\\certify.py register " + n)
         return 0
@@ -351,7 +368,7 @@ def cmd_register(n):
         return refuse(f"no step {n}")
     st = prog.setdefault(n, {})
     asks = st.get("asks", {})
-    if not asks or not all(a.get("verdict") in ("AGREE", "AGREE-PREFIX")
+    if not asks or not all(a.get("verdict") in ("AGREE",)
                            for a in asks.values()):
         return refuse(f"step {n} has no two-family agreement on record. "
                       "The record accepts narration from nobody.")
@@ -413,7 +430,7 @@ def cmd_step(n):
     if not all(a.get("verdict") for a in asks.values()):
         print("stage: COLLECT (waiting on readers)")
         return cmd_collect(n)
-    if not all(a.get("verdict") in ("AGREE", "AGREE-PREFIX") for a in asks.values()):
+    if not all(a.get("verdict") in ("AGREE",) for a in asks.values()):
         print("stage: HALT — dispute/void; see collect output")
         return 1
     if not st.get("registered"):
