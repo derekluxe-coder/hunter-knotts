@@ -150,6 +150,13 @@ def normalize(s):
     """
     t = (s or "").lower()
     t = t.replace("ß", "ss")
+    # long-s: one family transcribes 'Jeſsamine' where the other writes
+    # 'Jessamine' across whole bands (measured: fable 3 strings/17 hits).
+    t = t.replace("ſ", "s")
+    # caret superscripts and abbreviation points: dec^d / dec.d / decd / dec'd
+    # are one word. Measured as the ONLY difference in a 95-char band that a
+    # human called identical (sh1850-h108-heading).
+    t = re.sub(r"\^", "", t)
     t = re.sub(r"[^a-z0-9äöüáàéèíóú ]", " ", t)
     return " ".join(t.split())
 
@@ -300,9 +307,82 @@ def roll_up(verdicts):
     return "EMPTY"
 
 
+_MASK = "\x00%d\x00"
+
+
+def _mask_brackets(s):
+    """Hide [...] groups so a delimiter INSIDE one is never split on.
+
+    Readers write alternatives as '[a/b]' and '[n|r]', so splitting on '/' or
+    '|' without masking would tear a single uncertain letter into two fields.
+    """
+    keep = []
+
+    def sub(m):
+        keep.append(m.group(0))
+        return _MASK % (len(keep) - 1)
+
+    return re.sub(r"\[[^\]]*\]", sub, s or ""), keep
+
+
+def _unmask(s, keep):
+    for i, v in enumerate(keep):
+        s = s.replace(_MASK % i, v)
+    return s
+
+
+# Every row/cell separator the two families actually used, measured over 166
+# real answer strings: ' / ' is the COMMONEST (opus 32 strings, fable 35), then
+# ' - ', ', ', '; ', ' | ', ' -- '. No answer contains a newline.
+_DELIMS = (r"\|", r"/", r";", r"—", r"--", r" - ", r",")
+
+
+def _split_on(s, pat):
+    masked, keep = _mask_brackets(s)
+    parts = re.split(pat, masked)
+    out = []
+    for p in parts:
+        p = _unmask(p, keep)
+        p = re.sub(r"^\s*(?:line\s*\d+|L\d+|\[\d+\])\s*[:.\-]?\s*", "", p, flags=re.I)
+        out.append(p.strip())
+    return [p for p in out if p != ""] or [s.strip()]
+
+
+def align_fields(a, b):
+    """Split BOTH answers into the same number of fields, if any delimiter can.
+
+    THE PROBLEM THIS SOLVES, MEASURED: the two families have no house style.
+    Neither uses a consistent delimiter, and on 24 of 59 multi-field pairs (41%)
+    they chose DIFFERENT primary delimiters for the same band - one pipe, one
+    em-dash, for nine identical census cells. Splitting each side on its own
+    delimiter (the old behaviour: pipes only) left the cells unaligned, so real
+    per-cell conflicts hid as "unaligned" and real per-cell agreements were
+    never seen. That is why 27 of 35 genuine disagreements came back merely
+    PARTIAL instead of DISAGREE.
+
+    ALIGNMENT IS CHOSEN BY EQUAL FIELD COUNT ONLY - NEVER BY WHICH SPLIT
+    PRODUCES MORE AGREEMENT. Picking the split that maximises agreement would
+    be fitting the comparator to manufacture the answer, which is precisely how
+    a tool like this puts a wrong ancestor in a tree. Candidates are tried in a
+    fixed order and the first pairing that yields an equal, finer split wins.
+    """
+    base = (_split_on(a, r"\|"), _split_on(b, r"\|"))
+    if len(base[0]) == len(base[1]) and len(base[0]) > 1:
+        return base
+    best = None
+    for da in _DELIMS:
+        for db in _DELIMS:
+            fa, fb = _split_on(a, da), _split_on(b, db)
+            if len(fa) != len(fb) or len(fa) < 2:
+                continue
+            if best is None or len(fa) > len(best[0]):
+                best = (fa, fb)
+    return best or ([str(a or "").strip()], [str(b or "").strip()])
+
+
 def compare(answer_a, answer_b):
     """Compare two readers' full answers. The public entry point."""
-    fa, fb = split_fields(answer_a), split_fields(answer_b)
+    fa, fb = align_fields(answer_a, answer_b)
     n = max(len(fa), len(fb))
     fields = []
     for i in range(n):
