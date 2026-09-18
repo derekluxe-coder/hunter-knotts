@@ -31,7 +31,11 @@ genealogy, or a plausible name.
 
 The chart grew for seven days, the reliability machinery was built on 11 Sep,
 and then `record/events.json` did not change for six days. Queue-ledger
-movements in the project's whole life: **zero**. The cause was not a broken
+movements in the project's whole life: **zero**. *(Corrected 18 Sep: there are
+now **two**, both written 17 Sep — slots 98 and 99, FILLED via E0332. The ledger
+is the source of truth, not this sentence: `python tools/queue_ledger.py show`.
+CLAUDE.md and `.claude/PIN.md` still say "zero" and are stale on this one point;
+everything else in them stands.)* The cause was not a broken
 tool; it was that "done" had been defined out of reach, so the only thing the
 machine could emit was a negative. Derek authorised five changes.
 
@@ -109,6 +113,60 @@ which is the whole point, since the alternative was telling him to sit out
 
 ## 3. THE WORK QUEUE — in order, most decisive first
 
+### WHAT 18 Sep (SECOND SESSION) MEASURED — READ BEFORE PLANNING A DIG
+
+**NO SLOT CLOSED. Four consecutive days.** Derek's objection stands unretracted.
+What follows is why, measured rather than guessed.
+
+**THE STANDING DIG'S FIRST ROUTE IS BLOCKED AT THIS MACHINE, AND NOBODY KNEW.**
+`FamilySearch film 007857240` — the Madison County, Kentucky county-court index
+this file names as route 1 — **is image-restricted here.** All 542 images carry
+the padlock; clicking one leaves the canvas empty. FamilySearch's own wording for
+this state is "You may need to be in a FamilySearch Center or the FamilySearch
+Library to access digital images." So route 1 cannot be worked from this desk at
+all, and the hour the standing dig reserves has been aimed at a locked door.
+**What IS open:** the browser is signed in as DerekMHunter, and **FamilySearch
+FULL-TEXT search works** — a county-anchored query returns Madison, Kentucky deed,
+will and order volumes. That is the live route; the film browse is not.
+
+**JOSEPH KNOTT(S) HAS NO INDIANA DEATH CERTIFICATE THAT ANCESTRY INDEXES.**
+Route `RT0035`. Searched Ancestry collection 60716 (Indiana Death Certificates
+1899-2017) under BOTH spellings: `Knott` born 1841 Indiana died Indiana returns
+8 records, `Knotts` returns 179. **Not one primary record matches him** (the two
+that are his given name and roughly his years are a Marion Co. man who died 1931
+with a wife Anna, and a Tipton Co. man born 1846 with relatives Jno and Cynthia).
+A previous session had already failed to find it — `RT0029` says so in passing —
+but the search was never written down, so it was run again. It is written down
+now. **What the search DID turn up, and it is worth having:** several CHILDREN's
+certificates naming him as father — with mothers indexed as *Susan*, *Susana*
+(twice, with Lelia and with Cora Fanny), *Margaret*, and **once as SARAH, on the
+certificate of GROVER C** — which bears directly on C038 and C067 and has never
+been captured. **And the branch this raises:** if no certificate exists because he
+died before 1899, then the 1900 Madison County household is not his, which is
+C067 hypothesis 3. Not resolved either way; named so it is not forgotten.
+
+**THE FRONTIER IS CAPTURE-BOUND AND THIS WAS MEASURED, NOT ASSUMED.** Every event
+on every reachable empty slot's child was scanned for a quote naming a parent.
+Eight children have one. **All eight are the CHILD's own certificate naming our
+person as the parent** — ahn 42, 43, 88, 89, 92, 93, 95 — so each names the
+person who already occupies the slot's child, never that person's parents.
+Nothing held closes a slot. Reproduce with the scan in `scratch/_s21/`.
+
+**A CORRECTION THAT WAS PROTECTING A PHANTOM.** `E0165` said ahn 48's own MOTHER,
+"P. Knotts", sat in the 1900 household — a named claim about **slot 97**. Its own
+`source_ids` is `prose:card-narrative` and its own `read_by` says the document
+was never captured. **The document is held.** Both families read the household's
+five relationship cells blind: Head, Wife, [one cell unresolved by one family and
+"Daughter[?]" to the other], Son, Daughter. **Neither read "Mother" anywhere**,
+and both read the "P." as the given name **Pearl**. Withdrawn. Not registered as
+a negative — one of five cells did not resolve — so slot 97 is not closed by it.
+
+**`media/351` HAS NOW DEFEATED THREE INDEPENDENT READS.** Today's was a
+differently framed, differently scaled band at 5x, and both families returned the
+wife's birth month and year as `18??` and `1---`. **The native re-capture of
+`media/351` is the single highest-value capture on the board** and is what C067
+actually turns on.
+
 **THOSE THREE CHEAP ITEMS ARE DONE — 18 Sep. Do not re-run them.** All three
 were read blind by both required families through the normal rig, twelve runs,
 all uncontrolled. Outcomes:
@@ -161,15 +219,31 @@ ARE STILL UNRESOLVED at 7.53 MP** — Ancestry's ceiling for that image — and
 nothing here either confirms or contradicts the chart's "Harriet Barnaby": both
 families hedge that word and both allow letters compatible with it.
 
-**1. CERTIFY THE GENERAL INDEX HUNTER BLOCK (`media/346`–`350`). No login, no
-credit, already on disk at ~21 Mpx.** All five carry `transcription: null` and
-"no blind engine read yet", yet **every** book-and-page target in the Hunter dig
-derives from that one uncertified read — and one of its bracketed ditto
-book-letters is now *proven wrong*: the "Hunter, Athy … Settlements [I] 236"
-cite points at a page holding Thos. J. Brown's sale bill and James Hiter's
-settlement, with no Hunter on it, and the nearest explicit book letter above that
-column is **J**, not I. Certify before spending a paid-login hour on cites taken
-from it. Controls are optional now, so this can simply be read.
+**1. DONE 18 Sep — THE GENERAL INDEX BLOCK IS CERTIFIED (`media/346`–`350`).**
+Sixteen bands, both required reader families on every one, thirty-two blind runs,
+all uncontrolled; readings `GI346-*` to `GI350-*`; all five `transcription`
+fields written. **Four defects found, all on `media/349`:**
+- **"Hunter, Athy … Settlements [I] 236" is wrong — it is J.** Both families read
+  the cell above as a stacked lower-case **k** / upper-case **J** (435 over 239),
+  so the last letter typed above the ditto is J. **I is excluded.** The one
+  alternative still live is **k**, if a ditto repeats the *first* line of the cell
+  above rather than the last line typed; nothing on the page states the
+  convention.
+- **TWO ENTRIES WERE MISSING ALTOGETHER.** "Hunter, Nath'l — Guardians'
+  Settlements [H] 353" and **"Hunter, Athy — Divisions & Dowers [I] 95"**. Both
+  are on the right-hand leaf, which nobody had read. A guardians' settlement names
+  a child and a deceased parent; a division or dower divides an estate among
+  NAMED HEIRS. **These are two new unopened units for the standing dig.**
+- "Hunter, Mary E. — Guardians' Settlements H 413" was stated as though H were
+  typed. It is a ditto.
+- "Hunter, Moses — Settlements of Ex'ors K 77-145" **dropped a second page entry,
+  538**, and the two families DISAGREE on which line the K sits on.
+Every cite on `media/346`, `347`, `348` and `350` was checked and is CONFIRMED.
+**NOT certified, and do not let it drift into being so:** the crops were cut
+around this surname, so they are not a read of the whole page, and the claim
+"no Hunter, Thomas on the five H pages" is STILL one orchestrator's read. Nor is
+it known that these five frames are the whole letter H — **the frame after the
+fifth has never been opened.**
 
 **2. SLOT 128 — MADISON COUNTY, not Jessamine. SETTLED: Derek re-aimed it on
 17 Sep** ("I'll take all of your recommendations"), so `record/priorities.json`
@@ -391,6 +465,45 @@ the work owed is the diagnosis, not another roll of the readers.**
   and so check Q cannot police it either way.
 - **DONE 18 Sep — the physician's certification band is read.** See section 3
   item (i). The date of death is registered (E0340, PROBABLE).
+
+- ### DONE 18 Sep (SECOND SESSION) — ahn 49 HAS A BIRTH EVENT AND A BIRTHPLACE
+  **E0343, birth, 1851, PROBABLE.** Her card read `? – ?` for her whole time on
+  the chart. It could not be fixed from the document already held for a reason
+  worth keeping: the certificate gives an AGE, and an age is not a date until you
+  know the day it was counted back from. The record held no date of death until
+  E0340. Three roads now land in the same year — 66y 3m 16d before 3 June 1917 is
+  15 Feb 1851; 66 completed years at that date plus the stated 19 April puts it in
+  1851 and nowhere else; and the year figure itself was read `18[5?][1?]`.
+  **Only the YEAR is registered.** The sheet contradicts itself on the month and
+  day by two months and one day, and today's death date SHARPENS that gap rather
+  than closing it, so the day and month are not registered and 19 April must not
+  be copied out of the quote by a later session.
+  **AND THE VERIFIER EARNED ITS KEEP.** Check O demanded a blind decoy review.
+  RV026 caught its decoy, confirmed the quote letter for letter — and then
+  reported that the record's own transcription of that certificate showed TWO
+  FILLED FIELDS AS BLANK. It was right. `DATE OF DEATH` is written (the record was
+  citing it from this very sheet while transcribing the field as empty), and
+  **`BIRTHPLACE OF DECEASED` reads "Madison Co"** — both families, blind, agreeing
+  (`E0343-birthplace`). A review is not a vote, so the band was READ, not taken on
+  the reviewer's word. **No state is written** and Indiana is deliberately NOT
+  registered: the only reason it looks obvious is the 1900 page C067 disputes.
+  RV027 then AGREED with the reworked event.
+  **THE GENERAL LESSON, worth more than the one sheet:** nothing in this project
+  checks a transcription against the events that cite the same document. A sheet
+  was simultaneously the source of a date of death and transcribed as having
+  none, and no gate noticed. Audit the other transcriptions for the same shape.
+
+- ### TOOLING ADDED 18 Sep, AND THE LIMITATION IT COULD NOT REMOVE
+  `scratch/_s21/dispatch_review.py` dispatches a review package to an isolated
+  reviewer — the package is copied into a throwaway `hk_blind_` temp directory so
+  the reviewer cannot reach the repo, the answer key or the commit subjects.
+  **The verifier prompt tells the reviewer to cut its own crops with PIL and it
+  CANNOT**: the machine's launch guard exempts only the Read tool outside the
+  project root, and granting Bash would let a reviewer walk back into the
+  repository and read the key, voiding the decoy silently. `tile_pack.py` replaces
+  it by tiling every page in a package EXHAUSTIVELY at native resolution, so the
+  reviewer picks its own crops from a complete set instead of being handed crops
+  someone else chose. **That is a weakening and it is recorded as one.**
 
 - ### WHAT 18 Sep LEFT UNTOUCHED, NAMED SO IT IS NOT DISCOVERED LATE
   **NO SLOT CLOSED. That is three consecutive days.** Derek's objection —
