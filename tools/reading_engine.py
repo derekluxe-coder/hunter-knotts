@@ -552,8 +552,21 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, targe
     agreeing = max(groups.items(), key=lambda kv: len(kv[1]))[1] if groups else []
     agree_fams = {READERS.get(x["reader"], {}).get("family", "?") for x in agreeing}
 
+    # FIRST DRAFT OF THIS CHECK CRIED WOLF, AND THAT IS WORTH KEEPING WRITTEN
+    # DOWN. It compared the whole normalized answer string and called any
+    # difference DISPUTED - which flagged all four bands of the 17 Sep closure,
+    # including three the readers agreed on field for field, because each reader
+    # also writes its own prose notes and formats a multi-field band
+    # differently. A check that fires every time is a check that gets ignored.
+    # So the machine now says only what it can honestly know: whether the
+    # answers are IDENTICAL. When they are not, the verdict is UNCOMPARED, not
+    # DISPUTED - it is refusing to claim agreement, not asserting a conflict -
+    # and it prints the answers side by side so a human compares them field by
+    # field. Per-field comparison is the real fix and needs the question to
+    # declare its fields; until then this must never print a tier that IMPLIES
+    # agreement the machine has not seen.
     if len(ok_runs) >= 2 and len(groups) > 1:
-        tier = "DISPUTED"
+        tier = "UNCOMPARED"
     elif largest >= 3 and len(agree_fams) >= 2:
         tier = "A"
     elif largest == 2:
@@ -564,15 +577,17 @@ def _finish_run(run_id, target_id, reader, ts, new_evidence, entries, out, targe
         tier = "NONE"
 
     print(f"target {a_id}: {len(ok_runs)} passing vote(s) from {len(fams)} family(ies); "
-          f"{len(groups)} distinct answer(s), largest agreeing block {largest} "
+          f"{len(groups)} distinct answer(s), largest identical block {largest} "
           f"-> suggested tier {tier}")
-    if tier == "DISPUTED":
-        print("  *** THE PASSING READERS DO NOT AGREE. A dispute is a finding, never something "
-              "to average. Register nothing from the differing part; record both readings "
-              "verbatim. The distinct answers were:")
+    if tier == "UNCOMPARED":
+        print("  *** THE MACHINE HAS NOT ESTABLISHED AGREEMENT. The passing answers are not "
+              "identical. On a multi-field band that is expected and usually harmless - readers "
+              "annotate differently - but it means NOTHING here has compared the decisive field. "
+              "Compare them field by field yourself, record any real divergence VERBATIM, and "
+              "never average one. The distinct answers were:")
         for k, v in groups.items():
             who = ", ".join(sorted(x["reader"] for x in v))
-            print(f"    [{who}] {(v[0].get('answer') or '')[:150]}")
+            print(f"    [{who}] {(v[0].get('answer') or '')[:220]}")
     if any(x.get("uncontrolled") for x in ok_runs):
         print("  note: at least one passing run was UNCONTROLLED (no control card offered), so "
               "nothing mechanically proved the reader could read this hand. Agreement above is "
