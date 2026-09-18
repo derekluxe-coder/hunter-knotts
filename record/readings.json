@@ -3119,7 +3119,12 @@
   ],
   "uncontrolled": true,
   "hand": "handwritten",
-  "machine_agreement": "tools/agree.py --json: overall DISAGREE, counts {PARTIAL 5, DISAGREE 2, CONTAINED 1}. THE ONLY VALUES THE MACHINE ESTABLISHED ARE 'susan' and '1917 to june 2'. It did NOT establish the date of death, the signature, the address or the cause. The field-level DISAGREE is a SEGMENTATION artefact - the two readers order this many-field band differently, so field N of one is not field N of the other - but that judgement was made BY THE ORCHESTRATOR'S EYE over both transcripts, NOT by the machine, and an earlier version of this note wrongly described it as mechanical. The machine's verdict on this band is DISAGREE and it is recorded as DISAGREE."
+  "machine_agreement": "tools/agree.py --json: overall DISAGREE, counts {PARTIAL 5, DISAGREE 2, CONTAINED 1}. THE ONLY VALUES THE MACHINE ESTABLISHED ARE 'susan' and '1917 to june 2'. It did NOT establish the date of death, the signature, the address or the cause. The field-level DISAGREE is a SEGMENTATION artefact - the two readers order this many-field band differently, so field N of one is not field N of the other - but that judgement was made BY THE ORCHESTRATOR'S EYE over both transcripts, NOT by the machine, and an earlier version of this note wrongly described it as mechanical. The machine's verdict on this band is DISAGREE and it is recorded as DISAGREE.",
+  "exhausted": {
+   "same_hand_search": "The physician's hand appears only in the medical-certificate column of this one sheet - the personal-particulars column and the undertaker's block are other hands. This Ancestry roll is ordered ALPHABETICALLY BY SURNAME across the whole state, not by township or registrar, so a neighbouring image is a different county's clerk. That was measured on 17 Sep, not assumed: sheet 214 (44494_350761-01502) was captured and is a different township in a visibly lighter hand. The same-hand fallback therefore does not exist for this sheet and no further capture should be spent looking for one.",
+   "second_instance": "ONE DISPUTED VALUE DOES HAVE A SECOND INSTANCE, and it helps: the address 'Modoc' is written twice on this sheet - once as the physician's address and once as the informant's - and the blind RV024 verifier read the informant's as 'Modoc Ind' independently. That is corroboration and not a vote, so cowork-opus's 'Modo[c/e?]' hedge stands in the reading. THE OTHER DISPUTES HAVE NO SECOND INSTANCE: the signature, the time of death, the cause qualifier and the contributory cause are each written once. The DATE is the opposite case and is why it is not disputed - six dates across three separately-cropped bands all agree.",
+   "independent_route": "For the physician and his address: the Indiana death index entry for Randolph County 1917 registered no. 104, and a 1917 Randolph County physicians' register or Modoc directory, would settle 'Keith' and 'Modoc' without reading this hand at all. NEITHER HAS BEEN TRIED. For the time of death and the cause qualifier there is no independent route: no other document states them. NOTHING IS CLAIMED FROM ANY DISPUTED VALUE in the meantime."
+  }
  },
  {
   "reading_id": "E0332-burial",
@@ -3143,7 +3148,12 @@
   ],
   "uncontrolled": true,
   "hand": "handwritten",
-  "machine_agreement": "tools/agree.py --json: overall PARTIAL, all six fields PARTIAL, and EVERY FIELD'S value IS null - THE MACHINE ESTABLISHED NO VALUE AT ALL ON THIS BAND. Its per-word AGREE list ['undertaker', 'embalmed', 'address'] is the printed LABEL words, which both readers happened to type out beside their answers; it is NOT agreement on the values. An earlier version of this note read that list as value agreement and said both families resolved the date, the embalmed answer, the address and the licence number. THEY DID NOT, and the machine never said so. Field 2 is flagged HEDGED."
+  "machine_agreement": "tools/agree.py --json: overall PARTIAL, all six fields PARTIAL, and EVERY FIELD'S value IS null - THE MACHINE ESTABLISHED NO VALUE AT ALL ON THIS BAND. Its per-word AGREE list ['undertaker', 'embalmed', 'address'] is the printed LABEL words, which both readers happened to type out beside their answers; it is NOT agreement on the values. An earlier version of this note read that list as value agreement and said both families resolved the date, the embalmed answer, the address and the licence number. THEY DID NOT, and the machine never said so. Field 2 is flagged HEDGED.",
+  "exhausted": {
+   "same_hand_search": "The undertaker's block is a third hand on this sheet, distinct from the physician's and the registrar's, and it appears nowhere else on it. This Ancestry roll is ordered ALPHABETICALLY BY SURNAME across the whole state, not by township or registrar, so a neighbouring image is a different county's clerk. That was measured on 17 Sep, not assumed: sheet 214 (44494_350761-01502) was captured and is a different township in a visibly lighter hand. The same-hand fallback therefore does not exist for this sheet and no further capture should be spent looking for one.",
+   "second_instance": "The cemetery name, the undertaker's name, the embalmed answer and the licence number are each written once, so no second instance exists for any of them. The BURIAL YEAR does have five same-page instances and all five read 1917 - which is why the year is not disputed and the DAY is. The day figure itself is written once.",
+   "independent_route": "A cemetery or memorial record for the burial would give both the place and the date from an independent source; the Indiana death index would give the date; a 1917 Indiana embalmers' licence roll would settle licence 37 and with it the undertaker's name. NONE HAS BEEN TRIED. Note that the 1860 Rush County lead recorded on E0332-parents does not bear on this band."
+  }
  },
  {
   "reading_id": "E0332-parent-birthplaces",
@@ -3167,7 +3177,12 @@
   ],
   "uncontrolled": true,
   "hand": "handwritten",
-  "machine_agreement": "tools/agree.py --json: overall PARTIAL, one field, flagged HEDGED. Word-level values established: 'david', 'sherry', 'dont', 'eliza', 'sherry', 'dont'. NOTE WHAT THAT DOES AND DOES NOT MEAN: the machine compares the two ANSWER LINES, on which cowork-opus wrote 'Dont know'[?] for both boxes. In its detailed body cowork-opus does NOT resolve that word's letters. The machine's 'dont' therefore records that both answer lines say Dont; it does not record that both families resolved it."
+  "machine_agreement": "tools/agree.py --json: overall PARTIAL, one field, flagged HEDGED. Word-level values established: 'david', 'sherry', 'dont', 'eliza', 'sherry', 'dont'. NOTE WHAT THAT DOES AND DOES NOT MEAN: the machine compares the two ANSWER LINES, on which cowork-opus wrote 'Dont know'[?] for both boxes. In its detailed body cowork-opus does NOT resolve that word's letters. The machine's 'dont' therefore records that both answer lines say Dont; it does not record that both families resolved it.",
+  "exhausted": {
+   "same_hand_search": "THE DISPUTED PHRASE OCCURS TWICE ON THIS SHEET IN THE SAME HAND - once under the father's name and once under the mother's - and both families read both instances. That is the same-hand search, and it was done inside the band rather than by hunting another page. Its result is evidence the words are genuinely hard rather than that one reader slipped: cowork-opus gives the two instances DIFFERENT capital alternations (D-or-S on the father's, B-or-D on the mother's). This Ancestry roll is ordered ALPHABETICALLY BY SURNAME across the whole state, not by township or registrar, so a neighbouring image is a different county's clerk. That was measured on 17 Sep, not assumed: sheet 214 (44494_350761-01502) was captured and is a different township in a visibly lighter hand. The same-hand fallback therefore does not exist for this sheet and no further capture should be spent looking for one.",
+   "second_instance": "Two instances, described above, both inside this band. They do not resolve each other: cowork-opus resolves the father's box further than the mother's, where it says the interior letters do not resolve individually. cowork-fable reads both as the same phrase.",
+   "independent_route": "A census nativity column states a birthplace under a PRINTED label and needs no reading of this hand at all. The route is already named on E0332-parents and is still open: the 1860 Jackson Township, Rush County SHERRY household (an Eliza Sherry born about 1814, with Francis M, Miller, Sarah E and Amanda), never captured, and the 1870 census of the same household. NOTHING IS CLAIMED from the disputed word in the meantime, and the refutation of South Carolina rests on word 2, which is NOT disputed between the families."
+  }
  },
  {
   "reading_id": "IN384-parents",
@@ -3192,7 +3207,12 @@
   "uncontrolled": true,
   "hand": "handwritten",
   "machine_agreement": "tools/agree.py --json: overall PARTIAL, counts {CONTAINED 3, PARTIAL 4}. Values established: 'ind', 'england', 'n y' - all three are VALUES, not labels. The three CONTAINED fields are those three birthplaces, where one reader wrote the printed label as well as the value; CONTAINED can only ever downgrade a conflict and can never manufacture an AGREE. The four PARTIAL fields - both names, the informant and the address - returned value null, so nothing is registered from them.",
-  "check_q_note": "check Q (rules/checks/check_reader_policy.py) cannot evaluate this reading: it only judges reading ids matching E<digits>, and this document carries no event yet. That is the known id-policy blind spot recorded in NEXT_SESSION section 7, step (b), still open. Recorded here rather than worked around by minting a fake E-id."
+  "check_q_note": "check Q (rules/checks/check_reader_policy.py) cannot evaluate this reading: it only judges reading ids matching E<digits>, and this document carries no event yet. That is the known id-policy blind spot recorded in NEXT_SESSION section 7, step (b), still open. Recorded here rather than worked around by minting a fake E-id.",
+  "exhausted": {
+   "same_hand_search": "NOT DONE, and that is stated rather than implied. This registrar's hand was not hunted on any other image. The roll is the same statewide Ancestry collection whose alphabetical-by-surname ordering was measured on the 1917 roll, so a neighbouring image is unlikely to be the same hand, but that was NOT tested for this 1922 roll and assuming it would be the 22.20(4) mistake in reverse. An open route.",
+   "second_instance": "The father's given name, the father's surname and the mother's maiden name are each written once on this certificate. No second instance exists. The BIRTHPLACES are not disputed and are what this reading registers.",
+   "independent_route": "THERE IS ONE AND THE RECORD ALREADY HOLDS IT: media/378, the 1907 Indiana death certificate of Henry O. Moore (New Albany, Floyd County), a sibling of this decedent, in a DIFFERENT clerk's hand fifteen years earlier, naming the same two parents. It is already cited as evidence on conflict C051 and it has never been read for the parents' NAMES. That is the cheapest next move on slots 84-87. Also open: the 1850-1870 New Albany census of the Moore household, and this decedent's own marriage record - an Indiana marriage names both sets of parents."
+  }
  },
  {
   "reading_id": "KN351-line70",
@@ -3218,6 +3238,11 @@
   "uncontrolled": true,
   "hand": "handwritten",
   "machine_agreement": "tools/agree.py: AGREE_UNRESOLVED on both targets - both families independently reported the ink unreadable. Under the house rule that is agreement that the ink is unreadable, which is evidence for a negative and never for a name.",
-  "check_q_note": "check Q cannot evaluate this reading either - a non-E reading id. Same known blind spot as IN384-parents."
+  "check_q_note": "check Q cannot evaluate this reading either - a non-E reading id. Same known blind spot as IN384-parents.",
+  "exhausted": {
+   "same_hand_search": "THE SAME HAND FILLS THE WHOLE SHEET - one enumerator - and the engine's padding put the neighbouring lines inside the delivered crop, so both readers saw lines of the same hand above and below the target. They still could not resolve line 70. THE PROBLEM IS NOT THE HAND, IT IS INK SURVIVAL: cowork-opus measured that in the densest rows only about 10 percent of pixels fall below 235, so the pen strokes came through the scan's thresholding as disconnected specks. No amount of same-hand comparison recovers ink the scan did not record.",
+   "second_instance": "Line 70's relationship word, birth month, birth year and age are each written once. There is no second instance on this sheet. The adjacent lines ARE legible enough to show the column rules, which is how the row geometry was measured and how the staged crop was proved to be aimed at the cell numbered 71.",
+   "independent_route": "A NATIVE RE-CAPTURE OF THIS SHEET FROM ANCESTRY, exactly as media/384 was re-captured from media/321 - the held copy is a 3702x3682 image whose ink did not survive, and whether Ancestry serves a better copy HAS NOT BEEN TESTED. Also open: the 1900 census index entry for this household, and the 1910 census of the same household, either of which would give the same person's birth year under a printed label."
+  }
  }
 ]
