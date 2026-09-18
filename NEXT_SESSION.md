@@ -553,6 +553,118 @@ here with their reasoning and their residual risk.
    a number go down.** Write it only when the run is genuinely dead, and say why
    in the file.
 
+## 11c. THROUGHPUT: 2 SLOTS OF 123, AND WHAT THE REAL BOTTLENECK TURNED OUT TO BE — 18 Sep
+
+**Derek, in full, because every clause is a separate instruction:**
+
+> *"I've only closed 2 spots out of 123. One long day per two ancestors, this
+> won't finish the project. Most of today went into fixing the machine, not the
+> tree, the very problem the morning audit named. Justified once; it must not
+> become the pattern. The machine must finish the project accurately. The system
+> still doesn't compare what its two readers say - a person (meaning you) has
+> to, every time. And the two-reader rule is only actually checked on 20 of 190
+> readings on file. The German lane: 397 items ready, zero finished. Untouched
+> for six days. Thomas Hunter's parents are no closer. This need fixed,
+> permanently and immediately, so work can be done, friend."*
+
+**THE TENSION HE NAMED, AND THE LINE THAT RESOLVES IT.** He objects to machine
+work, and the two things he asks for ARE machine work. The rule adopted, and the
+one to hold in future: **the only machine work that is justified is work that
+takes a human off the critical path, and it must end in closures in the same
+session.** Everything else waits. Comparing two transcripts by eye on every
+single band was the throughput ceiling of the entire project; fixing it is not
+the same class of activity as building another gate.
+
+**WHAT WAS FIXED (done, tested, committed).** `tools/agree.py` — the machine now
+compares the two readers per FIELD and per WORD, and it is wired into
+`_finish_run`, so it happens at the moment every future transcript is filed.
+See its docstring for the full reasoning. Non-negotiables built in: no fuzzy
+matching (exact equality after normalization, so two surnames one letter apart
+stay a conflict); ONE READER RESOLVING WHILE THE OTHER HEDGES IS ONE WITNESS,
+NEVER AGREEMENT; both hedging is agreement that the ink is unreadable, which is
+evidence for a NEGATIVE and never for a name; hedging prose sets `hedged` so a
+gate can demand an eye. 20 selftest cases, every one built from a REAL ledger
+pair or from the 17 Sep closure with the verdict reached by hand — synthetic
+cases would only prove the code agrees with itself — and five exist purely to
+stay DISAGREE.
+
+**TWO DEFECTS FOUND IN THAT TOOL WHILE TESTING IT, ONE SERIOUS:**
+* It counted a BANNED READER as an independent family. Unrecognised readers fell
+  through to being their own family, so a target answered by one required reader
+  plus `claude-sonnet` — removed on Derek's word 5 Sep, listed in
+  `record/policy.json` under both `banned_readers` and
+  `forbidden_readers_decisive` — was presented as corroborated. **A tool that
+  silently re-admits a banned reader is worse than no tool, because its output
+  looks like confirmation.** The required pair and banned list now come from the
+  record, not from a constant in the tool.
+* Word positions could INVENT a conflict: one family wrote an age as a bare
+  figure, the other as `age 2[0?]`, so position 0 pitted the figure against the
+  word "age" and the band came back DISAGREE — a conflict existing nowhere on
+  the document. Word comparison can now only RECOVER agreement, never declare a
+  conflict; conflicts are declared at FIELD level only.
+
+**MEASURED PAYOFF:** 73 targets were already answered by BOTH required readers —
+work already paid for. 13 outright AGREE, 51 PARTIAL, 9 DISAGREE, and **55 carry
+at least one value both families resolved identically.** The whole-string check
+called every one of them UNCOMPARED and they closed nothing.
+
+### THE HARDER FINDING, WHICH CHANGES WHAT "THROUGHPUT" MEANS
+
+**I checked whether those 55 were closures sitting on the floor. THEY ARE NOT,
+and this must not be assumed again.** Traced three of the strongest (a 1908
+Madison County birth certificate's mother's-maiden-name field reading "Hazel
+Walker", a 1937 death certificate reading "Mary Miser", a 1910 census relation
+reading "Son"): all are registered as readings, NO EVENT CITES ANY OF THEM, and
+the slots they would fill — ahn 29, 57 — **are already occupied.** They
+corroborate the existing chart. That is worth having and it is not a closure.
+
+**THE ACTUAL WORK MAP, measured 18 Sep — put this in front of any plan:**
+* Generations 0-5 (ahn 1-63) are **COMPLETELY FULL**. There is nothing to do there.
+* All 147 empty slots are in generation 6 (39) and generation 7 (108).
+* **Only 69 are REACHABLE** — an empty slot whose child is in the tree. They are
+  the parents of just **35 known people**, and 34 of those 35 need BOTH parents,
+  so the right document closes TWO slots at once. That pairing is the throughput
+  pattern: hunt the record class that names both parents.
+* 25 of the 35 already have a source that NAMES them — **but naming a person is
+  not naming their parents.** Most of those are a CHILD's death certificate on
+  which our person appears as the parent: excellent corroboration of what we
+  already have, useless for going a generation deeper. To move the frontier you
+  need that person's OWN death, marriage or birth record.
+
+**SO THE BINDING CONSTRAINT ON THE FRONTIER IS CAPTURE, NOT COMPARISON.** The
+comparator raises the ceiling on processing, which was genuinely capping the
+project at two ancestors a day. It does not by itself produce closures where the
+document is not yet held. Say this plainly to Derek rather than letting him find
+it out after another long day.
+
+**Thomas Hunter (ahn 64, parents = slots 128/129) has 22 sources**, including
+1850 Jessamine census pages carrying several Hunter households. His is an
+IDENTIFICATION problem — which household is his — not a missing-document
+problem. That is why it is still open, and why it does not yield to throughput.
+
+### Weighed against the standing order and the gates
+
+1. **`agree.py` does NOT weaken never-list rule 7** ("narration closes nothing;
+   slots close ONLY through queue_ledger with a validated id"). It prints
+   evidence to stdout and writes nothing to `record/`. An AGREE from this tool
+   **IS NOT A CLOSURE** and is not a certification; the reading still goes
+   through the house gates and the slot still closes only through the ledger.
+   Anyone tempted to treat a machine AGREE as sufficient should re-read this.
+2. **It does not lower the two-reader bar.** The required pair comes from
+   `record/policy.json:readers.required_readers_handwriting` and banned readers
+   are dropped before counting. THE RECORD WINS over the tool, by construction —
+   which is also why the banned-reader defect above was a policy violation and
+   not merely a bug.
+3. **It never resolves a disagreement.** DISAGREE prints both answers verbatim
+   and claims nothing. Never averaged, never split, never closest-match. This
+   matches `record/CONFIDENCE_POLICY.md` as written.
+4. **Residual risk, recorded honestly:** the `CONTAINED` verdict (one reader
+   wrote more, nothing they both wrote contradicts) and the `hedged` flag are
+   both judgement calls encoded in code. CONTAINED can only ever DOWNGRADE a
+   conflict and can never manufacture an AGREE, so it cannot put a name in the
+   tree. `hedged` is the weaker one: it depends on a reader using recognisable
+   hedging words. **Treat a hedged AGREE as needing an eye, always.**
+
 ## 12. WHAT AN ADVERSARIAL AUDIT FOUND IN TODAY'S OWN CHANGES — 17 Sep
 
 Thirty-one agents attacked every rule and gate changed today. A second agent
@@ -562,7 +674,18 @@ today survived every attack on them.
 
 **READ THESE THREE BEFORE YOU READ A DOCUMENT:**
 
-**(1) THE MACHINE DOES NOT CHECK WHETHER THE TWO READERS AGREE. YOU MUST.**
+**(1) SUPERSEDED 18 SEP — THE MACHINE NOW DOES THIS. See section 11c.**
+> The paragraph below is kept verbatim because its evidence is still true and
+> worth knowing (the engine really did report "David Sherry" and "Daniel Sherry"
+> as agreeing). **But its INSTRUCTION is dead: do not go and compare two
+> transcripts by hand because this line told you to.** `tools/agree.py` compares
+> per field and per word and runs automatically when a transcript is filed. What
+> survives unchanged: an AGREE from the tool is NOT a closure, a DISAGREE is
+> recorded verbatim and claims nothing, and a `hedged` AGREE still needs an eye.
+> A stale instruction in this file is how a fixed problem gets re-fixed, so it is
+> marked rather than left to be obeyed.
+
+**(1, historical) THE MACHINE DOES NOT CHECK WHETHER THE TWO READERS AGREE. YOU MUST.**
 The engine used to count how many readers finished and never compare what they
 said. Proven: one reader answering "David Sherry" and the other "Daniel Sherry"
 were reported as agreeing. It now claims agreement ONLY when the two answers are
