@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-17T11:30:55",
+ "generated": "2026-09-17T20:47:31",
  "open_slots": [
   {
    "slot": 128,
@@ -258,25 +258,6 @@
    "round": 3
   },
   {
-   "slot": 98,
-   "generation": 7,
-   "side": "father",
-   "child_ahn": 49,
-   "child": "Susanna Knott(s)",
-   "child_events": [
-    "attribute",
-    "household",
-    "marriage"
-   ],
-   "child_has_events": true,
-   "route_hint": "American (FamilySearch/NARA/county)",
-   "negatives_logged": [],
-   "child_open_conflicts": [],
-   "priority_rank": 4,
-   "priority_line": true,
-   "round": 3
-  },
-  {
    "slot": 87,
    "generation": 7,
    "side": "mother",
@@ -326,25 +307,6 @@
    "negatives_logged": [],
    "child_open_conflicts": [],
    "priority_rank": 3,
-   "priority_line": true,
-   "round": 4
-  },
-  {
-   "slot": 99,
-   "generation": 7,
-   "side": "mother",
-   "child_ahn": 49,
-   "child": "Susanna Knott(s)",
-   "child_events": [
-    "attribute",
-    "household",
-    "marriage"
-   ],
-   "child_has_events": true,
-   "route_hint": "American (FamilySearch/NARA/county)",
-   "negatives_logged": [],
-   "child_open_conflicts": [],
-   "priority_rank": 4,
    "priority_line": true,
    "round": 4
   },
@@ -2080,7 +2042,31 @@
    "priority_line": false
   }
  ],
- "movements": [],
- "closed_slots": [],
+ "movements": [
+  {
+   "slot": 98,
+   "action": "FILLED",
+   "via": "E0332",
+   "kind": "event",
+   "ts": "2026-09-17T21:32:25",
+   "ts_epoch": 1789695145.270764,
+   "session": "1b020009-29a5-45b8-b008-6a120d162634",
+   "chain": "e17a87a6794b2b40a05315bb60248703107a7e4a2b3131223843baed4d7207ff"
+  },
+  {
+   "slot": 99,
+   "action": "FILLED",
+   "via": "E0332",
+   "kind": "event",
+   "ts": "2026-09-17T21:32:25",
+   "ts_epoch": 1789695145.449234,
+   "session": "1b020009-29a5-45b8-b008-6a120d162634",
+   "chain": "738636e4bc76e3c526697044bbad8da2fb70d8914ccb28df8063b9ddf9c5dd89"
+  }
+ ],
+ "closed_slots": [
+  98,
+  99
+ ],
  "summary_note": "a slot closes only via a registered event id or a logged negative id, validated against record/ at close time (progress-gate v2 reads movements)"
 }
