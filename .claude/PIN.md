@@ -26,9 +26,14 @@ LIVE STATE - CHANGED 17 SEP ON DEREK'S WORD, do not act on the old rules
   invisible.
 * Run `integrity.py` (seconds) during the work; `publish.py` (8-14 min) ONCE at
   close-out.
-* The standing dig's county is WRONG in priorities.json: the bond it hunts is
-  already held and says MADISON. priorities.json says "Edit only on Derek's
-  word" - ask him, do not edit it.
+* THE STANDING DIG IS NOW MADISON COUNTY, not Jessamine - re-aimed 17 Sep on
+  Derek's word. priorities.json standing[0] is updated and the four retired
+  Jessamine routes are kept in `routes_retired_17sep`. Do not re-litigate the
+  county; work it. First route: a Madison guardian appointment (the one record
+  class naming the child AND the deceased parent in words).
+* FASTEST CLOSURE AVAILABLE: media/382 and media/384 are determinate Indiana
+  certificates with PRINTED father/mother fields, captured and registered, and
+  were blocked ONLY by the control-card rule. Read them.
 
 WHY THIS MATTERS: the chart gained no person after 10 Sep and no event after
 11 Sep, with ZERO queue-ledger movements ever, because "done" had been defined

@@ -1150,8 +1150,28 @@ if "--i-know-the-tree-is-dirty" not in sys.argv:
         ["git", "-C", BUILD, "status", "--porcelain", "--",
          "record", "deploy", "tools", ":(glob)*.py"],
         capture_output=True, text=True, encoding="utf-8", errors="replace").stdout or ""
+    # 17 Sep, second fix — THE GATE WAS COUNTING THIS RUN'S OWN OUTPUT.
+    # Step [2] renders index.html and database.html into both trees and step [3]
+    # syncs every record artefact into deploy/*/record/. Those are outputs of
+    # THIS invocation, computed from committed inputs, so the gate that runs at
+    # step [8] was aborting on work it had just done itself. That made every
+    # deploy a mandatory TWO passes at 8-14 minutes each - measured three times
+    # on 17 Sep. Basename matching cannot express this (deploy/main/record/
+    # policy.json and record/policy.json share a basename, and the second one
+    # MUST still abort), so the sync targets are excluded BY PATH PREFIX while
+    # record/ itself stays fully checked.
+    _SYNCED_PREFIXES = ("deploy/main/record/", "deploy/share/record/")
+    _RENDERED = ("deploy/main/index.html", "deploy/main/database.html",
+                 "deploy/share/index.html", "deploy/share/database.html")
+
+    def _is_own_output(rel):
+        rel = rel.replace("\\", "/")
+        return rel.startswith(_SYNCED_PREFIXES) or rel in _RENDERED
+
     _dirty = [l for l in _dirty.splitlines()
-              if l.strip() and os.path.basename(l[3:].strip().strip('"')) not in _DERIVED]
+              if l.strip()
+              and os.path.basename(l[3:].strip().strip('"')) not in _DERIVED
+              and not _is_own_output(l[3:].strip().strip('"'))]
     if _dirty:
         print(f"ABORTING BEFORE DEPLOY - {_len_staged(_dirty)} uncommitted INPUT change(s) under "
               "record/ deploy/ tools/ or the root scripts. The rule is deploy-what-is-"
