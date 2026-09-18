@@ -172,18 +172,28 @@ def iiif_crop(base_id, region, scale, dest):
 
 
 def local_crop(path, region, scale, dest):
-    """Crop from a local image (Matricula scans, preprocessed variants)."""
+    """Crop from a local image (Matricula scans, preprocessed variants).
+
+    Returns (dest, region_actually_read). 18 Sep 2026: it used to return dest
+    alone, so the region CLAMPED here never got back to the caller and the
+    ledger recorded the unclamped padded region instead. On a band near the
+    foot of a page that overstated the crop by 139 rows - a reading citing
+    pixels no reader was ever shown, which is the same class of defect as a
+    citation pointing at the wrong image. The caller now writes this back.
+    """
     from PIL import Image
     im = Image.open(path)
+    read = region
     if region:
         x, y, w, h = region
         x, y = max(0, int(x)), max(0, int(y))
         w, h = min(int(w), im.width - x), min(int(h), im.height - y)
         im = im.crop((x, y, x + w, y + h))
+        read = [x, y, w, h]
     if scale and scale > 1:
         im = im.resize((im.width * scale, im.height * scale), Image.LANCZOS)
     im.save(dest, quality=95)
-    return dest
+    return dest, read
 
 
 def fetch_crop(spec, dest):
