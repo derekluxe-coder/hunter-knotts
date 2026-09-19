@@ -160,6 +160,23 @@ Indiana MARRIAGE records after 1882, which name both sets of parents.
   with the word **Unknown**. Registered as **N048, strength STRONG**. It closes the
   ROUTE, not the slots; `closes_slot` is null and four other roads are listed.
 
+**A FIFTH CERTIFICATE, FOUND LATE AND WORTH THE MOST PER MINUTE: SLOT 122 IS
+CLOSED (E0345).** `media/389`, a 1933 Delaware Co. certificate. Father's row reads
+**James Ray**, both families unhedged; father's birthplace reads **IRELAND**,
+which would be the first Irish origin on this branch and turns the search for HIS
+parents into a search in Irish records. **Slot 123 is NOT closed**: both mother's
+rows read `Unknown`, logged as **N049, strength STRONG**, five untried roads named.
+**THE IDENTIFICATION IS THE STRONGEST THE PROJECT HAS MADE**: the informant is
+**Herman Hatton of Alexandria — ahn 30, her own son.**
+**AND THE SEARCH LESSON, which cost a whole extra pass:** the first sweep declared
+her "not found" after reading **the top three rows of a twenty-row result page.**
+She was further down it. She was also hard to name because she remarried after
+1919 and is indexed under a surname the record never wrote down — so she was
+found by searching the SHAPE (surname + birth year + county) and reading EVERY
+row, not by guessing given names. **Do that first next time.**
+*Do not lift her birth year from the quote:* the sheet says `Jan. 6 1864`, its own
+age implies 1862, and the chart says 1861. Nothing is registered.
+
 **THE TWO THAT DID NOT CLOSE, AND WHY — DO NOT RE-ROLL THE READERS.**
 On `media/386` the two families disagree on the father's SURNAME: cowork-fable
 reads `John [H?F?]utson`, cowork-opus reads `Joh[n?u?] [W?K?F?]a[t?]s[o?]n`. They
@@ -533,25 +550,59 @@ the work owed is the diagnosis, not another roll of the readers.**
 
 ## 7. DEBTS
 
-- ### THE RIG DEFECT THAT COST THE MOST TODAY — FIX IT FIRST, IT IS SMALL
-  **A CONTROL CARD CANNOT REACH A READER, SO EVERY CONTROLLED RUN VOIDS.**
-  `tools/reader_isolation.py` takes a single `--image`. The reading engine stages
-  a blind folder holding `c1.jpg` (the control) AND `t1.jpg` (the target), but the
-  dispatcher can only hand over one file, so the reader receives the target alone,
-  cannot report the control word, and the engine correctly voids the run for
-  "control failure". **The readers did not fail a control; they were never shown
-  one** — every reader said so unprompted ("no control paths were supplied"),
-  which is what makes this certain rather than likely.
-  **MEASURED 18 Sep: 8 of 20 runs voided this way in a single session.** This was
-  already known in the abstract — this file records `sh1848-will-relword` carrying
-  four control cards with "the dispatch path for a controlled multi-image run does
-  not exist yet" — but it had never been costed. It is the reason
-  `sh1848-will-relword` has sat unanswered since 7 Sep.
-  **THE WORKAROUND USED, so the work was not lost:** re-staged uncontrolled, which
-  policy has permitted since 17 Sep and which the engine stamps `uncontrolled=true`.
-  **THE FIX:** let `reader_isolation.py` accept `--image` repeatedly and copy each
-  file into the temp folder under the neutral name the engine's prompt already
-  uses. Small, and it unblocks every controlled read the project will ever do.
+- ### FIXED 18 Sep — AND THE DEFECT WAS NEVER WHERE THIS FILE SAID IT WAS
+  **THE CLAIM THAT `reader_isolation.py` TAKES A SINGLE `--image` IS FALSE AND IS
+  WITHDRAWN.** It has taken a REPEATED `--image` since 13 Sep 2026. Its own source
+  says so, and it deliberately KEEPS the engine's `c1/c2/t1` filenames when more
+  than one image is passed, precisely so `prompt.txt` stays valid verbatim. This
+  file carried the opposite as a standing fact for five days, and on 18 Sep I
+  repeated it — twice, once after eight runs had voided — **without ever opening
+  the tool.** The general lesson is the one worth keeping: **a defect note in a
+  hand-off file is a claim with a date on it, not a standing fact.** This one
+  outlived its own fix and cost a re-ask that had sat unanswered since 7 Sep.
+  **THE REAL DEFECT WAS THE DISPATCHER**, which passed only `t1.jpg`, so the
+  reader got the target and no control, could not report a control word, and the
+  engine correctly voided the run. 8 of 20 runs voided this way on 18 Sep. Every
+  reader said unprompted that no controls were supplied — which should have been
+  read as a dispatch bug the first time, not a tool limitation.
+  **THE WORKING DISPATCHER IS `scratch/_s22/dispatch_multi.py`**: it passes every
+  image in the run folder, controls first and target last. Proven on the real
+  `sh1848-will-relword` runs — the engine recorded genuine control words where it
+  had previously recorded none, and cowork-opus returned `Witnesses`, `God` and
+  `Amen` all correct. **Fold this into the standard dispatch path.**
+  **TWO THINGS THAT RUN STILL EXPOSED, both worth knowing before relying on it:**
+  (a) a control must be a SINGLE WORD. `sh1848`'s `c1` is a three-line exemplar
+  phrase carried with `expect="William"`, and the prompt's `FINAL CONTROLS` line
+  has one slot per control, so a reader handed a phrase can return any word in it.
+  opus returned "my" and the run voided on a DEFECTIVE CONTROL SPECIFICATION, not
+  a failed reader. (b) With five images in one folder, cowork-fable returned the
+  right words against the WRONG LABELS. Keep the image count low and treat label
+  mapping as unproven above about three.
+  **AND THE RESULT THAT IS NOT YET A READING:** both families read the sh1848
+  target as **"my son"** — the word that has stood as "[SECOND WORD UNRESOLVED,
+  'son' neither established nor excluded]" over three rounds, and whose round-3
+  exemplar only reached a reader on 18 Sep. **BOTH RUNS ARE VOID AND NOTHING IS
+  REGISTERED FROM THEM.** The clean re-stage is specified in `DIAGNOSIS.txt` in
+  both run folders. Do not launder a void run into a reading.
+
+- ### FIXED 18 Sep — CHECK O WOULD HAVE ACCEPTED THE SAME MODEL TWICE
+  `rules/checks/check_review.py` validated a reviewer against a FLAT list,
+  `review.reviewer_models_allowed = ["opus","fable"]`, so a verifier AND a second
+  opinion both delivered by opus passed the gate — one family wearing two hats.
+  `record/policy.json` already named which model does which job
+  (`review.verifier_model`, `review.second_opinion_model`); the check never read
+  those fields. **It became reachable the moment the other family hit a spend
+  limit mid-session and the tempting shortcut was to run opus twice.**
+  **TWO LAYERS, deliberately independent.** (1) a review by the wrong model for
+  its kind is now VOID; (2) even if those policy fields are later blanked, an
+  event's verifier and second opinion must still come from DIFFERENT model
+  families — enforced structurally so it cannot be configured away.
+  **PROVED BEFORE AND AFTER.** `evaluate()` is element-for-element identical on
+  the real record (0 errors, 0 notes both ways), so nothing that passed yesterday
+  fails today — all 31 existing reviews already follow policy (verifier=opus x20,
+  second_opinion=fable x11). Break-tested by forging a second opinion onto opus:
+  the OLD gate accepted it, the new one catches it on layer 1, and catches it on
+  layer 2 as well with the policy fields removed. Unforged data still passes 0/0.
 
 - ### `agree.py` PAIRS THE TWO READERS' FIELDS **BY INDEX** — NEW, FOUND 18 Sep
   It returned **overall DISAGREE** on a band where the two families agree on every
