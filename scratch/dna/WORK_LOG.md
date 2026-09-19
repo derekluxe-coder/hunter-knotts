@@ -169,3 +169,23 @@ already filed; keep RESUME priorities.
   treatment queued.
 - The four R-M167 kit numbers are in dna/gedmatch/MANIFEST.md — the moment
   the pairwise pipe works, four one-to-ones run automatically.
+
+## PROVE-THE-TARGETS — routes mapped, queued in order
+TARGETS: 4 R-M167 men (father-line mystery, L001) + 4 exact H13a1a1a carriers
+(mother-line wall, Bathsheba Cartwright) + 3 strong new cousins (Cage/Lewis
+293cM, Kitchens 251cM).
+PROOF ROUTES (documents, per policy — DNA aims, paper proves):
+ 1. Trees: OneToManyGED.php (GEDCOM-by-kit) exists but resists fetch-POST —
+    same SPA wall as the others; excavate its page-flow like OneToManyAPI
+    was excavated (check its page JS + the UserKitSearch init state).
+ 2. Pairwise/segment API: v_compare2 + segment_search mapped, forms dumped;
+    find their data feeds (or the Tier1 'Q Matching' variants) the same way.
+    Then: 8 one-to-ones auto-run; triangulation places each target on a
+    side of the tree.
+ 3. Paper: Cage / Kitchens surnames -> record session's FamilySearch
+    full-text hunt (free, browser, gate-respecting) — counties from their
+    GEDmatch profiles once trees are pulled.
+ 4. MESSAGES (the single fastest move, REQUIRES DEREK'S EXPLICIT OK per
+    standing rule — never without): 4 R-M167 men + 4 H13a1a1a carriers,
+    drafted politely, sent through each site's own messaging.
+NEW-COUSIN FILE: dna/gedmatch/NEW_vs_FTDNA_20260919.json (1,771 people).
