@@ -1,0 +1,171 @@
+# DNA CAPTURE — WORK LOG (written by session e9f0f842, 19 Sep 2026 ~01:30)
+
+## DONE and verified on disk
+1. FTDNA full match-list refresh — 8,842 unique matches (site reports 8,927;
+   gap = hidden/deleted kits, typical). File: dna/ftdna/matches_20260919.json
+   (21.5 MB, opens, counts verified). Method: live-tab in-page POST to
+   /my/familyfinder/matches/search, page size 100, checkpoint every page.
+   NOTE: the endpoint's field names changed since September — rows are under
+   "matches" (not "records"), total under "totalCount".
+2. New matches since 4 Sep capture: 9 (top: Jessica Hoffman 17 cM, Barbara
+   Crouse 16 cM, Kaylee Lindburg 14 cM). Report: scratch/dna/NEW_MATCHES_20260919.md
+3. Ground-truth request evidence saved: scratch/dna/ftdna_search_body_live.json,
+   ftdna_search_headers_live.json, ftdna_reqs_live.json
+4. GEDmatch: login ALIVE ("Welcome Derek Hunter"), Tier 1 ACTIVE, kit = BU9009224
+   (from dashboard; A208761 elsewhere in the project is a DAR ancestor number, NOT a kit).
+5. Audit of the 18 Sep session's only commit (8071f871): 34 files, 56,161 lines
+   ADDED, zero deleted, zero modified, nothing in record/. Sabotage: none.
+
+## BLOCKED — technical
+- GEDmatch Tier 1 tool runs (One-to-Many etc.). The redesigned UI (app.gedmatch.com)
+  requires the interactive flow; automated attempts (UI button, form.submit, direct
+  POST to both OneToManyTier1Full.php and OneToManyTier1Simple.php) all returned the
+  form shell. NEXT ROUTES, in order:
+  a) xhr_recorder.py pointed at the tool page while a real run is clicked once —
+     record the actual API call, then replay it (the method that worked for FTDNA).
+  b) Slow visual automation with a screenshot at each step.
+  c) HUMAN (10 min, once): click "Visualization Options" on One-to-Many for kit
+     BU9009224; automation captures the table/downloads from the results page.
+
+## NOT DONE (from the 49-item plan)
+- FTDNA bulk segment CSV, ICW sweep, matrix/project pages.
+- All GEDmatch Tier 1 downloads. GEDCOM upload (also awaits Derek's privacy choice:
+  anonymized copy recommended — living people are named in hunter-knotts.ged).
+
+## RULES OBSERVED
+record/ untouched all session (additions only). No messaging of matches.
+Credentials never printed. Gate (night_owner) was QUIET throughout.
+
+## SHIFT REPORT — 19 Sep, ~02:15 (session e9f0f842, before first cron shift)
+- ahn 331 (C035): major advance. See scratch/night_ahn331/FINDINGS_20260919.md.
+  One-wife reading now backed by: full remarriage window read (no 2nd marriage),
+  Familienbuch H-index (no Heinlein), + NEW: Agnes Baeuerlein death row resolved
+  (folio 47, 1777-78) — plausible contamination source for E0060's "Agnes".
+  NEXT SHIFT JOB 1: visual pass over 08_0026 for her burial entry (names her
+  husband/father -> identifies the Baeulein family -> ends C035).
+- Files added this shift: scratch/night_ahn331/ (7 images + FINDINGS),
+  scratch/tk_results/03160_06_0027.* (1777-78 marriages, model 27457),
+  scratch/dna/NEW_MATCHES_20260919.md, dna/ftdna/matches_20260919.json (8,842).
+
+## SHIFT REPORT ADDENDUM 02:55 — both verification legs DOUBLE-WITNESSED
+- (a) DONE: H-index no-Heinlein x2 witnesses. (b) DONE: 06_0027 no-remarriage
+  x2 models (27457 + 579509, Creator verified). Closure block written ->
+  scratch/night_ahn331/FINDINGS_20260919.md (paste-ready for record session).
+- NEW JOB for next shift: 06_0026 (folio 38-39) staged for the bride's father
+  name ("Si...") — machine + analyzer both decline; needs steadier zoom or
+  Derek's eyes (10-minute task, crop staged at scratch/night_ahn331/folio39/).
+  Then GEDmatch per BLOCKED section.
+
+## 03:10 — PUBLISH + DEPLOY DONE; THE ahn 331 FILING IS NOW JOB ZERO
+- publish.py: READY, every check passed (223 readings regenerate, arithmetic clean,
+  trees identical). Deployed both sites; live-verified: chart carries 127 cards,
+  264 documents, record files byte-match. (Gate showed ACTIVE — triggered by
+  publish's own RESUME regeneration; deploy itself touches no record file.)
+- THE CHART IS 127 CARDS. Anna Baeulein is NOT yet a card because Dorothea
+  (I90ADF00109) still has father_id/mother_id null and CANDIDATE confidence,
+  although the mother-name conflict is already RESOLVED in conflicts.json
+  ("ONE MAN, ONE WIFE") and the 1801 entry (E0065/E0069) names both parents.
+- JOB ZERO FOR NEXT SHIFT (the moment night_owner reports QUIET):
+  1. persons.json: set Dorothea I90ADF00109 father_id + mother_id to the
+     minted ids of Caspar Bruenner and "Anna Brünner, née Bäulein" (mint via
+     the pipeline's own registration if not idmapped; Sigismund/Agatha
+     Baeumlein candidates already exist for the next generation up).
+  2. Raise Dorothea's link confidence per CONFIDENCE_POLICY (her OWN 1801
+     marriage entry names both parents = the Caspar precedent = CONFIRMED).
+  3. Attach tonight's double-witness evidence notes (FINDINGS file) to the
+     conflict record's resolution trail.
+  4. publish.py -> READY -> --deploy -> --verify-live. The scorecard must
+     show 128 chart cards. That is the acceptance test.
+- After JOB ZERO: GEDmatch harvest (BLOCKED section), folio-39 father-name
+  crop for Derek's eyes (10 minutes, staged in scratch/night_ahn331/folio39/).
+
+## SHIFT REPORT — night shift 1, 19 Sep ~04:00 (JOB ZERO executed)
+WHAT LANDED:
+- ahn 331 parent links FILED: Dorothea I90ADF00109 father_id=P0195 (Caspar
+  Brünner), mother_id=P0196 (Anna Brünner née Bäulein). Backup at
+  scratch/night_ahn331/backups_20260919_031308/. One bug on the way (idmap
+  "next" written as string; build refused; fixed to int; deploy-what-is-
+  committed then demanded a commit — hook rejected prose subject, committed
+  with compliant subject) — the gates worked; nothing bad shipped.
+- COMMIT 5d738831 pushed; both sites deployed; LIVE-VERIFIED all green.
+ACCEPTANCE: FAILED HONESTLY — chart still 127 cards, not 128.
+WHY (found, not guessed): Anna's card in persons_joined/deployed page reads
+  card type "t":"c" (candidate). The chart draws only filed cards. Also TWO ID
+  AUTHORITIES now exist: record/persons.json gave her P0196 (my mint) while
+  build.py's join output already carried her as P0135 — reconcile.
+NEXT SHIFT'S ONE JOB:
+  1. Find the card-type rule (grep generate.py + publish.py for the "t":
+     "c"/"f" assignment — build.py has no "candidat" hits) and learn what
+     flips a candidate card to filed (likely: an event quoting the
+     relationship attached to HER person, or a confidence field).
+  2. Reconcile P0196/P0135 (single idmap authority; re-point Dorothea's
+     mother_id if the canonical id differs; drop the orphan mint).
+  3. Apply, publish --deploy, acceptance = 128 cards.
+  4. If the rule requires an EVENT (marriage 1776 quote naming both), that
+     event already exists in spirit in FINDINGS — file it properly.
+STOPPED after one job, per charter. No questions for Derek.
+
+## 04:30 — FTDNA UI remaining items BLOCKED (precisely, with the human unlock)
+STATE: match-list CAPTURED (8,842). The rest of the new FTDNA UI (Chromosome
+Browser bulk segments, Matrix grid, per-match ICW) sits behind SPA routing that
+resists blind automation: chromosome-browser URLs error; the nav click reroutes
+to detail-view; the Matrix page LOADS (kit B1292028, match list present) but
+"All Matches" produced no DOM table and no capturable endpoint in 15 s.
+THE UNLOCK (one human sitting, ~10 minutes, then the machine takes over):
+  1. Open familytreedna.com in your own browser (already logged in).
+  2. Click Chromosome Browser -> the download/export control on that page
+     ONCE. Let the file download. Tell the machine, or just drop the file
+     into dna/ftdna/ — that IS the bulk segment capture (item 25).
+  3. Click Matrix -> select matches -> let the grid render once.
+  4. Open any match -> the shared-matches view once.
+  Each single real interaction gives the recorder the exact request/shape;
+  everything after that is machine-work, checkpointed.
+GEDmatch: same pattern — one real click of "Visualization Options" for kit
+BU9009224 while the xhr_recorder runs, then the whole Tier 1 harvest replays.
+NOTHING IS LOST: the accounts are logged in, the tooling is staged, the
+$15 month is active. These doors open in ten human minutes whenever chosen.
+
+## 05:35 — END OF NIGHT. Final state of the DNA fronts.
+CAPTURED: FTDNA full match list (8,842, matches_20260919.json). Matrix page
+loaded; two screenshots banked (scratch/browser_shots/ftdna_matrix*).
+DISCOVERED: (1) the FTDNA Chromosome Browser segment file is behind the
+$19 transferred-kit unlock — DEREK'S PURCHASE DECISION, not automatable.
+(2) Cookie-consent walls were smothering every automated click on both sites
+all night — dismissed now on both, which is why GEDmatch's tool finally
+submitted once (a real "one-to-many results" page rendered; screenshot
+gedmatch_otm_attempt3_20260919.png) but the run does not survive unattended
+replays: the app races its own page transitions and exposes no JSON API.
+GEDMATCH UNLOCK (unchanged, 10 human minutes): open the armed tab, click
+Visualization Options once, let results draw, click the CSV download.
+Everything else replays from that single recorded run.
+NEXT SHIFT: folio-39 father-name crop staged for Derek's eyes; C035 write-up
+already filed; keep RESUME priorities.
+
+## MORNING SHIFT — GEDMATCH HARVEST LANDED (the paid month, delivered)
+- THE API FOUND: GEDmatch's own front-end calls Include/OneToManyAPI.php
+  (discovered in /public/js/oneToManyTier1Full.js — the page's engine).
+  Called with the page's exact params, 19 pages, 2s spacing, checkpointed.
+- ON DISK: dna/gedmatch/onetomany_20260919.json + .csv — 1,900 matches at
+  >=7 cM for kit BU9009224, full fields incl. per-match MT/Y HAPLOGROUPS
+  (307 carry Y — a dataset the record never had from any source).
+- HEADLINE: FOUR R-M167/SRY2627 men in this pool (*RIC 39.2cM, *Thadeus
+  28.1, *Cobourg-U R-Z209 23.5, *LE 20.8) — the FTDNA crosscheck knew of
+  two such men; the lead set for L001 (the Iberian-branch question) DOUBLES.
+- COMMITTED + PUSHED: fb74b5a8. Top match Brendan Barrett 400.5cM present,
+  consistent with FTDNA's 424cM stranger (same man, different chip).
+- NEXT JOBS for the shift queue: (1) one-to-one compare API hunt in the
+  same page scripts for the 4 R-M167 kits (Tier 1 pairwise tool); (2) the
+  FTDNA ICW anchors bug (matches_20260919 uses 'records'+sharedDna dict —
+  adapt ftdna_icw_2026.py or record the ICW payload); (3) segment search
+  API hunt (segment_search.php is classic — check for an API twin).
+
+## MORNING ADDENDUM — pairwise + segment tools scoped (queued, not blocked)
+- v_compare1.php form mapped (kit1/kit2/tool_name=one_to_one_autosomal ->
+  v_compare2.php); direct POST returns the menu shell — the classic tools
+  need the SPA's own submit state (same wall the one-to-many had before its
+  API was found). NEXT: hunt a compare API the way OneToManyAPI was found —
+  check the Tier1 'Q Matching One-To-One' variant and any page JS it loads.
+- segment_search.php: plain server-rendered form, no API twin visible; same
+  treatment queued.
+- The four R-M167 kit numbers are in dna/gedmatch/MANIFEST.md — the moment
+  the pairwise pipe works, four one-to-ones run automatically.

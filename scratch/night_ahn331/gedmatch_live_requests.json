@@ -1,0 +1,47 @@
+[
+ {
+  "k": "XHR:POST",
+  "u": "../../Include/NotesAPI.php",
+  "b": "action=open"
+ },
+ {
+  "k": "XHR:POST",
+  "u": "../../Include/NotesAPI.php",
+  "b": "action=open"
+ },
+ {
+  "k": "XHR:GET",
+  "u": "https://cdn.cookielaw.org/consent/cae15db6-bf61-488a-80a9-1f8df71eee8a/cae15db6-bf61-488a-80a9-1f8df71eee8a.json",
+  "b": null
+ },
+ {
+  "k": "XHR:GET",
+  "u": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+  "b": null
+ },
+ {
+  "k": "FETCH",
+  "u": "https://cdn.cookielaw.org/consent/cae15db6-bf61-488a-80a9-1f8df71eee8a/0191c8e8-ff32-787d-9223-c6eee81197db/en.json",
+  "b": null
+ },
+ {
+  "k": "FETCH",
+  "u": "https://cdn.cookielaw.org/scripttemplates/202505.2.0/assets/otFloatingFlat.json",
+  "b": null
+ },
+ {
+  "k": "FETCH",
+  "u": "https://cdn.cookielaw.org/scripttemplates/202505.2.0/assets/v2/otPcPanel.json",
+  "b": null
+ },
+ {
+  "k": "FETCH",
+  "u": "https://cdn.cookielaw.org/scripttemplates/202505.2.0/assets/otCommonStyles.css",
+  "b": null
+ },
+ {
+  "k": "FETCH",
+  "u": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+  "b": null
+ }
+]

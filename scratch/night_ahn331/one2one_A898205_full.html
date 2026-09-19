@@ -1,0 +1,628 @@
+    <!DOCTYPE html>
+
+<html>
+    <head>
+        <title>GEDmatch</title>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no'>
+        <meta http-equiv='Content-Language' content='en-us'>
+        <meta http-equiv='content-type' content='text/html; charset=UTF-8' />
+        <link rel='apple-touch-icon' sizes='180x180' href='/public/images/icons/apple-touch-icon.png'>
+        <link rel='icon' type='image/png' sizes='32x32' href='/public/images/icons/favicon-32x32.png'>
+        <link rel='icon' type='image/png' sizes='16x16' href='/public/images/icons/favicon-16x16.png'>
+        <link rel='mask-icon' href='/public/images/icons/safari-pinned-tab.svg' color='#5bbad5'>
+        <meta name='msapplication-TileColor' content='#da532c'>
+        <meta name='theme-color' content='#ffffff'>
+        <link rel='stylesheet' href='/public/css/app.css?v=2026-09-10T13-36'>
+        <link rel='stylesheet' href='/public/css/header.css?v=2026-09-10T13-36'>
+                <script src='/public/js/modernizr.min.js'></script>
+        <script src='https://code.jquery.com/jquery-3.5.1.min.js'></script>
+        <script src='/public/js/header.js'></script>
+    </head>
+    <body>
+        <!-- Google Tag Manager -->
+<script>      document.addEventListener('DOMContentLoaded', function() {(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KJ83FTS')});
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KJ83FTS"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+    'userid': '1801729', //Current User ID
+    'email': 'derekluxe@gmail.com', //email address of current user
+    'plan_ID': '2', //plan ID of current user (free, Tier 1 monthly, Tier 1 automatic, etc)
+    'creation_date': '2025-04-29T20:34:07.001Z', //date current user joined
+    'tier1 end': '2026-10-18 00:00:00' //end date of Tier 1 membership
+    });
+</script>
+
+        <header id="inner-dashboard-menu">
+            <div class="main-nagivation-desktop container">
+    <div class="main-nagivation-desktop__wrapper--row row">
+        <div class="col-lg-2 main-nagivation-desktop__wrapper--logo">
+            <a href="/select.php" class="logo-main">
+                <img src="/public/images/logo.png" alt="GED Match logo">
+            </a>
+        </div>
+        <div class="col-lg-10 main-nagivation-desktop__wrapper--menu">
+            <nav class="navbar-bar">
+                <ul class="navitems navbar-bar__wrapper" style="list-style-type:none !important;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/select.php">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/dnaupload/">Upload DNA</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                           href="#"
+                           role="button"
+                           id="navbarDropdown"
+                           data-toggle="dropdown"
+                           aria-haspopup="true"
+                           aria-expanded="false"
+                        >
+                            Free Tools
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                            <a class="dropdown-item" href="/OneToManyFreeLimited.php">One-To-Many - Limited Version</a>
+                                                            <a class="dropdown-item" href="/OneToManyFreeOriginal.php">One-To-Many - Original Version</a>
+                                                            <a class="dropdown-item" href="/relationship-probability/">Relationship Probability</a>
+                                                            <a class="dropdown-item" href="/v_compare1.php">One-To-One Autosomal</a>
+                                                            <a class="dropdown-item" href="/vx_compare1.php">One-To-One X</a>
+                                                            <a class="dropdown-item" href="/AdmixtureHeritage.php">Admixture (heritage)</a>
+                                                            <a class="dropdown-item" href="/ap_pops1.php">Admixture / Oracle</a>
+                                                            <a class="dropdown-item" href="/people_match1.php">Match Both or 1 of 2</a>
+                                                            <a class="dropdown-item" href="/kit-diagnostic/">Kit Diagnostic Utility</a>
+                                                            <a class="dropdown-item" href="/v_compare_parents1.php">Are Your Parents Related?</a>
+                                                            <a class="dropdown-item" href="/3D_Chr_Browse1.php">3D Chromosome Browser</a>
+                                                            <a class="dropdown-item" href="/archaic.php">Archaic DNA Matches</a>
+                                                            <a class="dropdown-item" href="/AP/ap_group_list1.php">Ancestor Projects</a>
+                                                    </div>
+                    </li>
+                    <li class="nav-item">
+                    <a class='nav-link' href='https://forums.gedmatch.com/auth/oauth2_basic' target='_blank'>GEDmatch Forums</a>                    </li>
+                                            <li class='nav-item dropdown'>
+                            <a class='nav-link dropdown-toggle' href='#' role='button' id='navbarDropdown'
+                               data-toggle='dropdown' aria-haspopup='true' aria-expanded='false'>
+                                Tier 1 Tools
+                            </a>
+                            <div class='dropdown-menu' aria-labelledby='navbarDropdown'>
+                                                                    <a class="dropdown-item" href="/OneToManyTier1Full.php">One-To-Many - Full Version</a>
+                                                                    <a class="dropdown-item" href="/OneToManyTier1Simple.php">One-To-Many - Classic Version</a>
+                                                                    <a class="dropdown-item" href="/v_compare_q1.php">Q Matching One-To-One</a>
+                                                                    <a class="dropdown-item" href="/segment_search.php">Segment Search</a>
+                                                                    <a class="dropdown-item" href="/v_phase1.php">Phasing</a>
+                                                                    <a class="dropdown-item" href="/triangulate1.php">Triangulation</a>
+                                                                    <a class="dropdown-item" href="/AutoSegment1.php">AutoSegment</a>
+                                                                    <a class="dropdown-item" href="/AutoSegmentSplit.php">AutoSegment Split</a>
+                                                                    <a class="dropdown-item" href="/AutoKinship1.php">AutoKinship</a>
+                                                                    <a class="dropdown-item" href="/MultiKitAnalysis.php">Multiple Kit Analysis (MKA)</a>
+                                                                    <a class="dropdown-item" href="/Lazarus1.php">Lazarus</a>
+                                                                    <a class="dropdown-item" href="/eviltwin.php">My Evil Twin</a>
+                                                                    <a class="dropdown-item" href="/combine_kits.php">Combine multiple kits into 1 superkit</a>
+                                                                    <a class="dropdown-item" href="/AutoClusterEndogamy.php">AutoCluster Endogamy</a>
+                                                                    <a class="dropdown-item" href="/ClusterBasicV2.php">AutoTree Clustering</a>
+                                                                    <a class="dropdown-item" href="/mrca_search.php">MRCA From DNA Matches</a>
+                                                                    <a class="dropdown-item" href="/surname_search.php">Surname Matches From DNA Matches</a>
+                                                            </div>
+                        </li>
+                                        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" id="navbarDropdown"
+                           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Family Trees
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                            <a class="dropdown-item" href="/mini-family-tree/">Create a Mini-Family Tree</a>
+                                                            <a class="dropdown-item" href="/v_upload_gedcomx.php">Upload GEDCOM</a>
+                                                            <a class="dropdown-item" href="/upload_gedcom_familysearch.php">Import from FamilySearch</a>
+                                                    </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" id="navbarDropdown"
+                           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Genealogy Comparisons / Searches
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                            <a class="dropdown-item" href="/GEDmatch_all1.php">1 GEDCOM to all</a>
+                                                            <a class="dropdown-item" href="/GEDmatch_one1.php">2 GEDCOMs Comparison</a>
+                                                            <a class="dropdown-item" href="/GEDCOM/gen_search1.php">Search GEDCOMs</a>
+                                                            <a class="dropdown-item" href="/dna_gedcom_match1.php">GEDCOM + DNA matches</a>
+                                                            <a class="dropdown-item" href="/gedcom_kit_finder.php">Find GEDCOMs by Kit</a>
+                                                            <a class="dropdown-item" href="/GEDCOM/GedComCheck1.php">Check GEDCOM for Errors</a>
+                                                    </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="btn btn--myaccount" dropdown-toggle="" href="#" role="button" id="dashboard-menu"
+                           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <i class="far fa-user"></i> <font color=green> Derek Hunter</font>                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dashboard-menu">
+                            <a class="dropdown-item" href="/select.php">My Dashboard</a>
+                            <a class="dropdown-item" href="/Profile.php">Profile</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="/logout.php">Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</div>
+            <div class="main-nagivation-mobile">
+    <div class="main-nagivation-mobile__wrapper container">
+        <div class="main-nagivation-mobile__wrapper--row">
+            <div class="col-md-12">
+                <div class="mobile-header__wrapper">
+                    <div class="mobile-logo">
+                        <a href="/select.php">
+                            <img src="/public/images/logo.png" alt="GED Match logo">
+                        </a>
+                        <div class="mobile-header__wrapper--item d-inline-block align-top">
+                            <div class="mob-burger-menu">
+                                <div class="bar1"></div>
+                                <div class="bar2"></div>
+                                <div class="bar3"></div>
+                            </div>
+                            <div class="mob-nav-menu">
+                                <a href="javascript:void()" class="btn btn--close-menu">
+                                    <i class="fa fa-times" aria-hidden="true"></i>
+                                </a>
+                                <ul>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/select.php">
+                                            Home <span class="sr-only">(current)</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/dnaupload/">Upload DNA</a>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <a id='free-tools-button' class="nav-link dropdown-toggle"
+                                           href="#"
+                                           role="button"
+                                           id="navbarDropdown"
+                                           data-toggle="dropdown"
+                                           aria-haspopup="true"
+                                           aria-expanded="false"
+                                        >
+                                            Free Tools
+                                        </a>
+                                        <div id='free-tools-dropdown' class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                                            <a class="dropdown-item" href="/OneToManyFreeLimited.php">One-To-Many - Limited Version</a>
+                                                                                            <a class="dropdown-item" href="/OneToManyFreeOriginal.php">One-To-Many - Original Version</a>
+                                                                                            <a class="dropdown-item" href="/relationship-probability/">Relationship Probability</a>
+                                                                                            <a class="dropdown-item" href="/v_compare1.php">One-To-One Autosomal</a>
+                                                                                            <a class="dropdown-item" href="/vx_compare1.php">One-To-One X</a>
+                                                                                            <a class="dropdown-item" href="/AdmixtureHeritage.php">Admixture (heritage)</a>
+                                                                                            <a class="dropdown-item" href="/ap_pops1.php">Admixture / Oracle</a>
+                                                                                            <a class="dropdown-item" href="/people_match1.php">Match Both or 1 of 2</a>
+                                                                                            <a class="dropdown-item" href="/kit-diagnostic/">Kit Diagnostic Utility</a>
+                                                                                            <a class="dropdown-item" href="/v_compare_parents1.php">Are Your Parents Related?</a>
+                                                                                            <a class="dropdown-item" href="/3D_Chr_Browse1.php">3D Chromosome Browser</a>
+                                                                                            <a class="dropdown-item" href="/archaic.php">Archaic DNA Matches</a>
+                                                                                            <a class="dropdown-item" href="/AP/ap_group_list1.php">Ancestor Projects</a>
+                                                                                    </div>
+                                    </li>
+                                    <li class="nav-item">
+                                    <a class='nav-link' href='https://forums.gedmatch.com/auth/oauth2_basic' target='_blank'>GEDmatch Forums</a>                                    </li>
+                                                                            <li class='nav-item dropdown'>
+                                            <a id='tier-one-tools-button' class='nav-link dropdown-toggle' href='#' role='button' id='navbarDropdown'
+                                               data-toggle='dropdown' aria-haspopup='true' aria-expanded='false'>
+                                                Tier 1 Tools
+                                            </a>
+                                            <div id='tier-one-tools-dropdown' class='dropdown-menu' aria-labelledby='navbarDropdown'>
+                                                                                                    <a class="dropdown-item" href="/OneToManyTier1Full.php">One-To-Many - Full Version</a>
+                                                                                                    <a class="dropdown-item" href="/OneToManyTier1Simple.php">One-To-Many - Classic Version</a>
+                                                                                                    <a class="dropdown-item" href="/v_compare_q1.php">Q Matching One-To-One</a>
+                                                                                                    <a class="dropdown-item" href="/segment_search.php">Segment Search</a>
+                                                                                                    <a class="dropdown-item" href="/v_phase1.php">Phasing</a>
+                                                                                                    <a class="dropdown-item" href="/triangulate1.php">Triangulation</a>
+                                                                                                    <a class="dropdown-item" href="/AutoSegment1.php">AutoSegment</a>
+                                                                                                    <a class="dropdown-item" href="/AutoSegmentSplit.php">AutoSegment Split</a>
+                                                                                                    <a class="dropdown-item" href="/AutoKinship1.php">AutoKinship</a>
+                                                                                                    <a class="dropdown-item" href="/MultiKitAnalysis.php">Multiple Kit Analysis (MKA)</a>
+                                                                                                    <a class="dropdown-item" href="/Lazarus1.php">Lazarus</a>
+                                                                                                    <a class="dropdown-item" href="/eviltwin.php">My Evil Twin</a>
+                                                                                                    <a class="dropdown-item" href="/combine_kits.php">Combine multiple kits into 1 superkit</a>
+                                                                                                    <a class="dropdown-item" href="/AutoClusterEndogamy.php">AutoCluster Endogamy</a>
+                                                                                                    <a class="dropdown-item" href="/ClusterBasicV2.php">AutoTree Clustering</a>
+                                                                                                    <a class="dropdown-item" href="/mrca_search.php">MRCA From DNA Matches</a>
+                                                                                                    <a class="dropdown-item" href="/surname_search.php">Surname Matches From DNA Matches</a>
+                                                                                            </div>
+                                        </li>
+                                                                        <li class="nav-item dropdown">
+                                        <a id='family-tree-tools-button' class="nav-link dropdown-toggle" href="#" role="button" id="navbarDropdown"
+                                           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            Family Trees
+                                        </a>
+                                        <div id='family-tree-tools-dropdown' class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                                            <a class="dropdown-item" href="/mini-family-tree/">Create a Mini-Family Tree</a>
+                                                                                            <a class="dropdown-item" href="/v_upload_gedcomx.php">Upload GEDCOM</a>
+                                                                                            <a class="dropdown-item" href="/upload_gedcom_familysearch.php">Import from FamilySearch</a>
+                                                                                    </div>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <a id='genealogy-tools-button' class="nav-link dropdown-toggle" href="#" role="button" id="navbarDropdown"
+                                           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            Genealogy Comparisons /<br> Searches
+                                        </a>
+                                        <div id='genealogy-tools-dropdown' class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                                            <a class="dropdown-item" href="/GEDmatch_all1.php">1 GEDCOM to all</a>
+                                                                                            <a class="dropdown-item" href="/GEDmatch_one1.php">2 GEDCOMs Comparison</a>
+                                                                                            <a class="dropdown-item" href="/GEDCOM/gen_search1.php">Search GEDCOMs</a>
+                                                                                            <a class="dropdown-item" href="/dna_gedcom_match1.php">GEDCOM + DNA matches</a>
+                                                                                            <a class="dropdown-item" href="/gedcom_kit_finder.php">Find GEDCOMs by Kit</a>
+                                                                                            <a class="dropdown-item" href="/GEDCOM/GedComCheck1.php">Check GEDCOM for Errors</a>
+                                                                                    </div>
+                                    </li>
+                                    <li class="nav-item"><!-- This appears to be broken.-->
+                                        <div class="dropdown">
+                                            <a id='profile-button' class="btn btn--myaccount" dropdown-toggle="" href="#" role="button"
+                                               id="dashboard-menu" data-toggle="dropdown" aria-haspopup="true"
+                                               aria-expanded="false">
+                                                <i class="far fa-user"></i> Derek Hunter                                            </a>
+
+                                            <div id='profile-dropdown' class="dropdown-menu" aria-labelledby="dashboard-menu">
+                                                <a class="dropdown-item" href="/select.php">My Dashboard</a>
+                                                <a class="dropdown-item" href="/Profile.php">Profile</a>
+                                                <div class="dropdown-divider"></div>
+                                                <a class="dropdown-item" href="/logout.php">Logout</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src='/public/js/menu.js'></script>        </header>
+
+        
+        <div class="overlay" id="access-overlay-container" style="display:none;">
+            <div class="AccessMessage">
+                <a class="max-exit" href=""><img src="/images/Close.svg" alt="Close"></a>
+                <div class="lg-max-message"></div>
+            </div>
+        </div>
+<script> var SHOW_GENERATIONS_CM_THRESHOLD = 5; </script>
+
+<section class="dashboard dashboard--mrca_search">
+    <div class="dashboard-banner dashboard-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-2">
+                    <div class="dashboard-banner__profile-img">
+                        <img src="./public/images/application-img.png">
+                    </div>
+                </div>
+                <div class="col-md-10">
+                    <div class="dashboard-banner__welcome">
+		    <h2>GEDmatch®
+		       Autosomal                       One-to-one Comparison</h2>
+                        <script>var softwareDate = 'Jun 11 2026 06 11 42'</script><font size=-1>Software Version Jun 11 2026 06 11 42</font><br>                    </div>
+                    <div class="dashboard-banner__notification">
+                        <ul>
+                            <li>Useful YouTube video on using the One to One DNA comparison tool.&nbsp;<a style="display:block!important;padding: 5px 0px 0px 200px;" href="https://www.youtube.com/watch?v=7J2TGtcOYMs&feature=youtu.be" target="_blank">Watch Video<i class="fas fa-play"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="OneToOneFeatures" class="container">
+
+<br>Individual marker indications:<br>
+<table bgcolor='#ffffff' borderColor='#000000' cellSpacing='0' cellPadding='0' border='1'>
+<tr><td width=400>Base Pairs with Full Match &nbsp; </td><td width=140 bgcolor=#00ff00>&nbsp;</td></tr><tr><td width=400>Base Pairs with Half Match  &nbsp; </td><td width=140 bgcolor=#ffff00>&nbsp;</td></tr><tr><td width=400>Match with Phased data &nbsp; </td><td width=140 bgcolor=#c080ff>&nbsp;</td></tr>
+<tr><td width=400>Base Pairs with No Match &nbsp; </td><td width=140 bgcolor=#ff4040>&nbsp;</td></tr></table>
+<br>
+ Validity of segments:<br>
+<table bgcolor='#ffffff' borderColor='#000000' cellSpacing='0' cellPadding='0' border='1'>
+<tr><td width=400>SNP Density 0 to 0.5.  Darker blue means higher density.&nbsp; </td><td style='background: linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(0,0,255,1) 100%);' width=140>&nbsp</td></tr>
+<tr><td width=400>Large gap between adjacent SNPs &nbsp; </td><td bgcolor='#FFC080' width=140>&nbsp</td></tr>
+<tr><td width=400>No Match &nbsp; </td><td bgcolor='#000000' width=140>&nbsp</td></tr>
+</table>
+<br>
+Comparing Kit BU9009224 (Derek Hunter) [23andMe] and Kit A898205 (*RIC) [Migration - F2 - A]<br><br><script>kit1='BU9009224'; kit2='A898205'; </script><script>drupal_session = '';</script><script>cm=7; </script><script>threshold=-1; </script><script>bunch_limit=-1; </script>Hard Breaks Checked for cM (2.0) if GAP is greater than 500000 Basis Pairs.<br>
+<div id=Limits></div><br><br><script> chart = 1;checkbox36 = false;checkbox37 = false;checkbox38 = false;</script><script> resolution=1000;</script><script> debug2 = 0; </script><script> fir_only = 0; </script><script> glbOperationalMode = 'AUTOSOMAL_MODE'; </script><div id=Report></div>
+<div id=Resolution style="width:1000; overflow-x:auto;">
+      <div id=Chromosomes></div>
+</div>
+
+<script>
+// to get proper rounding
+function toFixed(value, precision) {
+    var power = Math.pow(10, precision || 0);
+    return String(Math.round(value * power) / power);
+}
+</script>
+<script>
+    function imgWidth(){
+        var myImg = document.querySelector("#sky"); // id of image
+	var realWidth = my.Img.naturalWidth;
+        alert("Original width=" + realWidth);
+        return myImg.naturalWidth;
+    }
+</script>
+<!-- Must be at the end -->
+
+<script>
+$(document).ready(function(){
+  //$("button").click(function(){
+    $.post("/fcgi-bin/onetooneOAPI.cgi",
+{kit1: 'BU9009224', kit2: 'A898205', chart: '1', onlywithmatch: 'on', resolution: '1000', threshold: '-1', cm: '7', bunch_limit: '-1', fir_only: '0', Gap_BP: '500000', Gap_cM: '2.0' }      , function(data, status, xhd){
+        var errorNum = data['errorNum'];
+        console.log(errorNum);
+        if (errorNum == 0){
+        } else {
+           $("#Report").html(data['errorMsg']);
+        }
+        $("#Report").trigger("update");
+        if (errorNum == 0){
+            // pick up main variables
+            var cpuSecs = data['cpuSecs'];
+            var wallSecs = data['wallSecs'];
+	    var SNPStdLow = data['SNPStdLow'];
+            var SNPStdAvg = data['SNPStdAvg'];
+            var SNPStdHigh = data['SNPStdHigh'];
+
+            // add theshold  and bunch limit info
+            var msg = "";
+            if (threshold == -1){
+              msg = "Segment threshold size will be adjusted dynamically with an average of " + SNPStdAvg + " SNPs.  About 2/3 will occur between " + SNPStdLow + " and " + SNPStdHigh + ".";
+            } else{
+              msg = "Minimum segment threshold size to be included in total = " + threshold + " SNPs.";
+            }
+            if (bunch_limit > 0){
+              msg += "<br>Mismatch-bunching Limit = " + bunch_limit + " SNPs.";
+            } else {
+              msg += "<br>Mismatch-bunching Limit will be adjusted to 60 percent of the segment threshold size for any given segment.";
+            }
+	    var numNotices = data['numNotices'];
+	    if (numNotices > 0){
+	      var noticeArray = data['noticeArray'];
+	      for (j=0; j<noticeArray.length; j++){
+		msg += "<BR>" + noticeArray[j];
+	      }
+	    }
+
+            $("#Limits").html(msg);
+            $("#Limits").trigger("update");
+            var rndGraphic = data['rndGraphic'].toString(16).toUpperCase();
+            var chrs = data['data'];
+            var html = '';
+            console.log(chrs);
+            var needHeading = true;
+            var needFooter = false;
+            for (i=0; i<chrs.length; i++){
+              row = chrs[i];
+              console.log(row['chr']);
+              console.log(row['numSegments']);
+              var chr = row['chr'];
+              if (row['numSegments'] > 0){
+                if (needHeading && chart !=2) {
+                  html += "<table bgcolor='#ffffff' borderColor='#000000' cellSpacing='0' cellPadding='3' border='1'>";
+                  html += "<tr><td> Chr </td>";
+                  if (checkbox36) {
+                    html += "<td>B36 Start Pos'n</td><td>B36 End Pos'n</td>";
+                  }
+                  if (checkbox37) {
+                    html += "<td>B37 Start Pos'n</td><td>B37 End Pos'n</td>";
+                  }
+                  if (checkbox38) {
+                    html += "<td>B38 Start Pos'n</td><td>B38 End Pos'n</td>";
+                  }
+                  html += "<td>Centimorgans (cM)</td><td>SNPs </td><td>Segment threshold</td><td>Bunch limit</td><td>SNP Density Ratio</td></tr>";
+                  needHeading = false;
+                  needFooter = true;
+                }
+                if(chart != 2){
+                  segments = row['segments']
+                  for (j=0; j<segments.length; j++){
+                    seg = segments[j];
+                    html += "<tr><td align=center>" + chr + "</td>";
+                    if (checkbox36) {
+                      html += "<td align=center>" + seg['b36start'].toLocaleString() + "</td>";
+                      html += "<td align=center>" + seg['b36end'].toLocaleString() + "</td>";
+                    }
+                    if (checkbox37) {
+                      html += "<td align=center>" + seg['b37start'].toLocaleString() + "</td>";
+                      html += "<td align=center>" + seg['b37end'].toLocaleString() + "</td>";
+                    }
+                    if (checkbox38) {
+                      html += "<td align=center>" + seg['b38start'].toLocaleString() + "</td>";
+                      html += "<td align=center>" + seg['b38end'].toLocaleString() + "</td>";
+                    }
+                    html += "<td align=center>" + seg['cM'].toLocaleString(undefined, {maximumFractionDigits:1}) + "</td>";
+                    html += "<td align=center>" + seg['snps'].toLocaleString() + "</td>";
+                    console.log("segment" + seg['segment_threshold']);
+                    html += "<td align=center>" + seg['segment_threshold'] + "</td>";
+                    html += "<td align=center>" + seg['bunch_limit'] + "</td>";
+                    html += "<td align=center>" + seg['templateRatio'].toLocaleString(undefined, {maximumFractionDigits:2}) + "</td></tr>";
+                  }
+                }
+              }
+              if (row['haveImages'] > 0){
+  	            if (needFooter){
+        			    needHeading = true;
+        			    needFooter = false;
+        			    html += "</table>";
+  	            }
+                    html += "<br>Chr " + chr + "<br>";
+                    html += "<div id='chr-visualization' style='display: inline-block;'>";
+                    var base = "/gifs/" + kit1 + "_" + kit2 + "_" + chr + "_" + rndGraphic + "_";
+                    imgLink = base + "1.gif";
+                    console.log(imgLink);
+                    for (j=0; j<20; j++){
+                        html += "<img src='" + imgLink + "' style='overflow-x: auto;float: left;max-width: none !important;'>";
+                    }
+                    imgLink = base + "2.gif";
+                    for (j=0; j<15; j++){
+                        html += "<img src='" + imgLink + "' style='overflow-x: auto;float: left;max-width: none !important;'>";
+                    }
+                    if (resolution == 0){
+                        imgLink = base + "3.gif";
+                        html += "<img src='" + imgLink + "' style='overflow-x: auto;float: left;max-width: none !important;'>";
+                    }
+                    if (debug2) {
+                        imgLink = base + "4.gif";
+                        html += "<img src='" + imgLink + "' style='overflow-x: auto;float: left;max-width: none !important;'>";
+                    }
+                    html += "</div>";
+                    if (row['compress'] > 1 ){
+                        html += "<font size=-2>Image size reduction: 1/" + row['compress'] + "</font>";
+                    }
+                    html += "<br><br>";
+		}
+            }
+	    if (needFooter) {
+		    html += "</table>";
+            }
+            // put in bottom info
+            var largest_segment_cm = data['largest_segment_cm'];
+	    var tot_shared_cm = data['tot_shared_cm'];
+	    var gen_computed = -1;
+            if (largest_segment_cm > 0){
+                html += "<br>Largest segment = " + toFixed(largest_segment_cm,1) + " cM<br>";
+		var half_cm = data['half_cm'];
+		var potential_cm = data['potential_cm'];
+		if (fir_only == 0) {
+		    html += "<br>Total " + (glbOperationalMode == "AUTOSOMAL_MODE" ? "Half-Match segments (HIR) " : "segments ");
+		    html += toFixed(half_cm,1) + "cM";
+
+		    if (potential_cm > 0){
+		       html += " (" + toFixed(100.0*half_cm/potential_cm, 3) + " Pct)";
+		    }
+		    html += "<br>";
+		    var shared_cm_floor = cm;
+		    if(glbOperationalMode=="AUTOSOMAL_MODE" && tot_shared_cm >= shared_cm_floor && shared_cm_floor >= SHOW_GENERATIONS_CM_THRESHOLD){
+			html += "Estimated number of generations to MRCA = ";
+			var gen2 = data['gen2'];
+                        if (gen2 < 1.05){
+			  var hir_snps = data['hir_snps'];
+			  if (hir_snps == 0){ // need graphics mode
+				  html +=  "0 or 1 (run this tool with graphics to find out which)"
+			  } else {
+                            var fir_snps = data['fir_snps'];
+                            var pct_identical = 100 * fir_snps / hir_snps ;
+			    gen_computed =  pct_identical >= 90 ? 0 : 1;
+			    html += gen_computed;
+			  }
+			} else {
+			  html += toFixed(gen2, 1);
+			}
+			html += "<br>\n";
+		    }
+		} else {
+		    var full_cm = data['full_cm'];
+		    html += "<br>Total Full-Match segments (FIR) = " + toFixed(full_cm,1) + "cM ";
+		    if (potential_cm > 0){
+		         html +=  toFixed(100.0*full_cm/potential_cm, 3) + " Pct)";
+	            }
+		    html += "<br>";
+		}
+            }
+	    if (tot_shared_cm <= 0){
+	        html += "No shared DNA segments found<br>\n";
+	    } else {
+	         var totalSegsFound = data['totalSegsFound'];
+	         html += "<br>" + totalSegsFound + " shared segments found for this comparison.<br>\n";
+            }
+                var snps_used = data['snps_used'];
+                html += "<br>" + snps_used + " SNPs used for this comparison.<br>\n";
+                if(glbOperationalMode=="AUTOSOMAL_MODE"){
+                    var fir_snps = data['fir_snps'];
+                    console.log("fir_snps" + fir_snps);
+		    // data['hir_snps'] is number of aligned SNPs not half identical snps.
+                    var hir_snps = data['hir_snps'];
+                    console.log("hir_snps" + hir_snps);
+                    if(hir_snps == 0){
+                      html += "<br> To get full identical SNP percentage, please run this tool with graphics.<br>\n";
+                    } else {
+		      html += "<table bgcolor='#ffffff' borderColor='#000000' cellSpacing='0' cellPadding='3' border='1'>";
+		      html += "<tr><th>SNP Metric</th><th>Count</th><th>Percentage</th></tr>";
+		      html += "<tr><td>Aligned</td><td style='text-align: right;'>" + hir_snps + "</td><td style='text-align: right;'>100 %</td></tr>";
+                      pct_identical = 100 * fir_snps / hir_snps ;
+		      html += "<tr><td>Full match</td><td style='text-align: right;''>" + fir_snps + "</td><td style='text-align: right;'>" + toFixed(pct_identical,4) + " %</td></tr>";
+		      var miss_match_snps = data['miss_match_snps'];
+		      var half_match_snps = hir_snps - fir_snps - miss_match_snps;
+                      pct_half = 100 * half_match_snps / hir_snps ;
+		      html += "<tr><td>Half match</td><td style='text-align: right;'>" + half_match_snps + "</td><td style='text-align: right;'>" + toFixed(pct_half,4) + " %</td></tr>";
+		      var pct_miss_match = 100 * miss_match_snps / hir_snps;
+		      html += "<tr><td>Mismatch</td><td style='text-align: right;'>" + miss_match_snps + "</td><td style='text-align: right;'>" + toFixed(pct_miss_match, 6) + " %</td></tr>";
+		      if (gen_computed >= 0) {
+			 var dissonance_snps = gen_computed == 0 ? half_match_snps + miss_match_snps : miss_match_snps;
+			 pct_dissonance = 100 * dissonance_snps/ hir_snps;
+			 html += "<tr><td>" + (gen_computed == 0 ? "Same person" : "Parent child") + " dissonance</td><td style='text-align: right;'>" + dissonance_snps + "</td><td style='text-align: right;'>" + toFixed(pct_dissonance, 6) + " %</td></tr>";
+		      }
+		      html += "</table>\n";
+                    }
+                }
+	
+            wallSecs = data['wallSecs'];
+	    cpuSecs = data['cpuSecs'];
+            html += "<br>";
+            html += "Comparison took " + toFixed(wallSecs,3) + ".<br>";
+	    html += "CPU time used: " + toFixed(cpuSecs,3) + ".<br>";
+
+            html += "<br>";
+	    html += "<font size='2'>Ver: " + softwareDate + "</font><br>";
+
+            $("#Chromosomes").html(html);
+            $("#Chromosomes").trigger("update");
+        }
+      },"json")
+    .fail(function(jqXHR, textStatus, error) { // should have $ for fail
+                        alert( "AJAX error: " + error + "textStatus: " + textStatus);
+			alert("ResponseText: " + jqXHR.responseText);
+      })
+    return false;
+//  })
+})
+</script>
+    </div>
+</section>
+<footer class="footer" style="width:100%;">
+            <section class="welcome-message image-background">
+    <img src="https://app.gedmatch.com/public/images/dna-texture-width-small.png">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2>
+                    May we help you?
+                </h2>
+                <a target='_blank' href="https://support.gedmatch.com/portal/en/kb/gedmatch" class="btn btn--primary">Contact us</a>
+            </div>
+        </div>
+    </div>
+</section>   
+            <a href="header" id="to-top"><i class="fas fa-chevron-up"></i></a>
+            <div class="footer__copyright" style="width:100%;">
+                <div class="container">
+                    <div class="footer__wrapper--row row">
+                        <div class="col-lg-12 footer__item text-center">
+                            Copyright 2026 @ GEDmatch<br>
+                            <a href="https://www.gedmatch.com/terms-of-service-november-22-2024/" target="_blank">Terms of Service</a> | <a href="https://www.gedmatch.com/privacy-policy-november-22-2024/" target="_blank">Privacy Policy</a> | <a href="#" class="ot-sdk-show-settings">Manage Cookies</a>
+                            <a href="/Include/CheckKitAdmin.php" style="display:none;" aria-hidden="true" tabindex="-1">Admin Diagnostic Tool</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="/public/js/app.js"></script>
+    </body>
+</html>
