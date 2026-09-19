@@ -5944,9 +5944,11 @@
    "birth_year": 1861,
    "death_year": 1933
   },
-  "father_id": null,
+  "father_id": "P0199",
   "mother_id": null,
-  "source_ids": [],
+  "source_ids": [
+   "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg"
+  ],
   "notes": [
    "Remarried a Chapman after Eli died — and a Ray and a Chapman both sit in the DNA match list at ~34 cM. Certificate queued."
   ],
@@ -5957,12 +5959,46 @@
    "yr": "1861 – 1933",
    "src": "Herman's memorial"
   },
-  "events": [],
+  "events": [
+   {
+    "event_id": "E0345",
+    "type": "parentage",
+    "person_ahn": 61,
+    "person_name": "Mattie Ray",
+    "date": "1933",
+    "date_precision": "year",
+    "place": "Harrison Township, Delaware County, Indiana",
+    "source_ids": [
+     "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "identity_id": "ID016",
+    "reading_id": "E0345-parents",
+    "reading_ids": [
+     "E0345-parents",
+     "E0345-identity"
+    ],
+    "engine_targets": [
+     "RAY389-parents",
+     "RAY389-ident"
+    ],
+    "parents": [
+     "James Ray",
+     ""
+    ],
+    "quote": "FULL NAME: Mattie Chapman | NAME OF HUSBAND OR WIFE: Cloud Chapman | AGE: 71 years 6 months 21 days | BIRTHPLACE: Ind. | FATHER NAME: James Ray | FATHER BIRTHPLACE: Ireland | MOTHER MAIDEN NAME: Unknown | MOTHER BIRTHPLACE: Unknown | INFORMANT: Herman Hatton, Alexandria Ind. | DATE OF DEATH: July 27, 1933",
+    "basis": "An Indiana death certificate after 1899 devotes printed rows of the decedent's own particulars to the father's name and the mother's maiden name, so it names a parent FOR THE DECEASED HERSELF. Here it names ONE: the father's row reads James Ray and both mother's rows read Unknown. Both required reader families read the band blind, one vote each, and agree without hedging on both outcomes. || THE IDENTIFICATION DOES NOT REST ON THE NAME. The informant is Herman Hatton of Alexandria - ahn 30, her son by her first husband. The husband named is Cloud Chapman, matching a note the record wrote before this document existed. Her father's surname, Ray, is the maiden surname the chart already carried.",
+    "read_by": "Both required reader families, blind, one vote each, uncontrolled: cowork-opus and cowork-fable on RAY389-parents and on RAY389-ident. Neither contradicts the other anywhere on either band.",
+    "note": "CLOSES SLOT 122 ONLY. Slot 123 is NOT closed and is NOT filled: this certificate's mother rows say Unknown, which kills this route to her and is logged as negative N049. || NO BIRTH DATE IS REGISTERED. The sheet's own date of birth (Jan. 6 1864) and its own age (71y 6m 21d, which implies 6 Jan 1862) disagree by two years, and the chart's 1861 agrees with neither. A later session must not lift 1864 out of the quote as settled.",
+    "single_source_reason": "An Indiana death certificate IS the determinate record class for parentage and only one exists per death; there is no second document of this class to corroborate it with. What IS independently corroborated is the part a wrong answer would turn on - that this is ahn 61: the informant is her son, already on the chart at ahn 30 from earlier work, and the second husband's surname matches a note the record wrote before this document was located. THE CORROBORATION STILL OWED: her marriage record to her first husband, and a census household containing a James Ray with a daughter born in the early 1860s. Neither has been searched.",
+    "person_id": "P0053"
+   }
+  ],
   "birth": null,
   "death": null,
   "marriage": null,
   "burial": null,
-  "sourced": false
+  "sourced": true
  },
  {
   "id": "P0054",
@@ -13092,6 +13128,33 @@
    "THE RESIDUAL DOUBT, STATED ANYWAY: an informant can still be wrong about a mother-in-law's maiden name, and the informant here was Mrs. Eli Hatton - the decedent's WIFE, not a blood relative of the woman named. That is one step removed and it is the weakest link in this document. It does not affect the RELATIONSHIP, which the form states directly; it is a caution about the SURNAME only.",
    "HER BIRTHPLACE: 'BIRTHPLACE OF MOTHER' reads Ind., agreed by both families unhedged. cowork-opus hedged the 'e' of the given name ('Jan[e?]'); cowork-fable resolved it and tesseract returned 'Jane Stanley' exactly.",
    "WHAT WOULD CORROBORATE HER: an Indiana marriage record joining a Jacob Hatton to a Jane Stanley, or a census household of Jacob Hatton with a wife Jane and a son Eli born about 1855. Neither has been searched."
+  ],
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0199",
+  "ahn": [
+   122
+  ],
+  "name": "James Ray",
+  "living": false,
+  "life_string": "? - ?",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg"
+  ],
+  "notes": [
+   "FILLED 18 Sep 2026 from a document that names the relationship FOR HIS DAUGHTER HERSELF: the Indiana State Board of Health certificate of death for Mattie Chapman (Delaware County, Harrison Township, Registered No. 20238, filed August 1933), whose printed FATHER / NAME row reads James Ray. Read blind by both required reader families, one vote each, and BOTH RESOLVED THE NAME WITHOUT A SINGLE HEDGED LETTER.",
+   "HIS BIRTHPLACE IS ON THE DOCUMENT AND IS THE MOST INTERESTING THING ON IT: the FATHER / BIRTHPLACE row reads IRELAND. cowork-opus gives 'Ire[l?]an[d?]' and cowork-fable 'I[r?l?]elan[d?]' - each hedges a different letter, neither offers a competing word. If it holds, this is the first Irish origin on this branch of the chart and it makes the search for HIS parents a search in Irish records, not Indiana ones.",
+   "HIS WIFE IS NOT NAMED BY THIS DOCUMENT AND IS NOT GUESSED AT. The MOTHER / MAIDEN NAME row reads 'Unknown' - see negative N049. So slot 123 stays open and this man stands on the chart without a spouse beside him.",
+   "WHAT WOULD CORROBORATE HIM: his daughter's 1880s marriage record; a Delaware or Madison County census household containing a James Ray with a daughter born in the early 1860s; or an Indiana naturalisation record, which the Ireland birthplace makes newly worth searching."
   ],
   "events": [],
   "birth": null,
