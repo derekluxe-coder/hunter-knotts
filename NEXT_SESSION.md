@@ -6,7 +6,19 @@ the file, not the record.
 
 **It is 200-odd lines on purpose.** On 17 Sep 2026 it was 2,329 lines and that
 was measured as a direct cause of the project stalling: ~50,000 tokens of
-reading before the first search. The whole of the old file, and every 22.x
+reading before the first search.
+
+> **THAT SENTENCE IS NO LONGER TRUE AND THE NEXT SESSION SHOULD FIX IT RATHER
+> THAN ADD TO IT. Measured 18 Sep: this file is ~1,350 lines.** It was cut to
+> ~200 on 17 Sep, stood at 975 at the start of 18 Sep, and three sessions of
+> findings have pushed it to where it is now — more than half way back to the
+> length that was measured as a cause of the stall. Each addition was defensible
+> on its own and the aggregate is the problem, which is exactly how it got to
+> 2,329 the first time. **The fix is not to stop recording; it is to MOVE the
+> settled parts out.** Sections 9-12 are 17 Sep session notes that have been
+> superseded or absorbed and belong in `NEXT_SESSION_ARCHIVE/`; section 7 holds
+> several debts now marked DONE that can go with them. Do that at the START of a
+> session, not the end, and nothing is lost — the archive is verbatim. The whole of the old file, and every 22.x
 session note, is preserved verbatim in
 `NEXT_SESSION_ARCHIVE/2026-09-17_operating-file-before-the-cut.md`. Nothing was
 deleted. If you need the history of a decision, read the archive; do not
@@ -472,6 +484,101 @@ several for reasoning errors rather than bad retrieval — which is the point.
   3 — "Guardianship and Apprenticeship"*. A physical folder, not online. That is the
   record class the dig wants, and the dig has never contacted the repository that
   holds it.
+
+## 3b. DEREK'S CATCHES, 18 Sep (THIRD SESSION) — RECORDED AND WEIGHED
+
+Every correction and clarification he gave, with what it changed and how it sits
+against the standing order and the gates. **His input is evidence, not law: where
+an instruction and a gate could pull apart, the gate wins and the reasoning is
+written down.** One such collision happened today and is item 8.
+
+**1. "That's not true, or it shouldn't be." — on the spend cap, and he was half
+right in the most useful way.** He challenged a claim I had published. Going to
+check it found that the ERROR was real (HTTP 429, saved verbatim in two
+`.FAILED` files) but that MY EXPLANATION of it was two unverified assertions
+wearing a measurement's clothes. He then corrected his own challenge — **he HAD
+raised the cap when asked** — which makes the record: *limit errors around 17:46;
+**Derek raised the cap at claude.ai/settings/usage, CONFIRMED BY HIM**; the retry
+succeeded.*
+*Weighed:* no gate conflict, and it exposes a gap. `publish.py` fails on
+"unverified claims about human action" **in the SOURCE CODE only**. A false claim
+about human action in a session report or in THIS FILE is ungated, and that is
+exactly where mine lived. Until a check exists, the rule is stated and unenforced
+(rule 12b): **name who confirmed a thing, or do not state it.**
+
+**2. "Your explanation that your duplicate runs used up the spending budget…
+should be retracted."** Retracted, in section 7. They cost a few dollars; a
+monthly cap is not reached by a few dollars.
+*Weighed:* no gate checks causal claims in prose. **The general shape is worth
+more than the instance: two things that happen close together invite a causal
+story, and the story reads exactly like a measurement once written down.** The
+cheap test is arithmetic — this one failed it by two orders of magnitude.
+
+**3. "I'm logged into both FamilySearch and Ancestry in the research browser — is
+that different than putting it into LOGIN_ONCE?"** Yes, and **my report implied he
+had skipped a setup step. He had not.** Signing in inside the research profile IS
+the main instruction in `tools/LOGIN_ONCE.md`; the credential vault is the
+section that file itself heads *"Optional but better."* They also fail
+differently: cookies expire per site (Ancestry was live while FamilySearch was
+not), and the vault is what would let a dead session heal unattended.
+*Weighed:* no gate conflict. Correct the framing wherever it recurs — an optional
+extra not taken is not a missed step.
+
+**4. "Verify by capability — a real search returning results — never by the nav
+bar."** Done before anything relied on either site, and it caught a second
+defect: my FamilySearch check reported `0 results` because it looked for a count
+header that render does not emit. **A check pointed at the wrong thing reports
+absence** — the project's own repeated failure, arriving from a new direction.
+*Weighed against rule 12:* **this rule is currently PROSE AND UNENFORCED, and
+that is recorded rather than hidden.** No gate can see a browser session. A real
+check would be a session-start probe that issues one known-answer query per paid
+site and fails the start if rows do not come back. Not built this session because
+the session's job was documents (item 6). **It is the highest-value small gate
+left on the board.**
+
+**5. "A disagreement stays a dispute — never average, never force."**
+*Weighed: this changes nothing and confirms everything.* It restates
+`CONFIDENCE_POLICY.md` and the design of `agree.py` (DISAGREE prints both answers
+verbatim and claims nothing). It was tested for real today: four reads of a
+father's surname gave Watson / Hutson / Kelton / Fulton and **nothing was
+registered**. Note the pairing in his own instruction — *"register what resolves"*
+came one clause before *"never force"*, so the permission carried its own
+safeguard. **Check T now enforces the companion rule he did not have to state:
+a dispute must survive a search before it may be parked as one.**
+
+**6. "…after the document work" — tooling comes second.**
+*Weighed: agrees with rule 14 and with the 18 Sep line that the only justified
+machine work is work that takes a human off the critical path AND ends in
+closures in the same session.* Honoured: three slots closed before a line of
+tooling was touched. **Keep this ordering; it is the difference between the two
+days that closed nothing and the day that closed three.**
+
+**7. "Draft the letters… don't wait on me."**
+*Weighed: agrees with rule 9 (don't hand him a test you could run yourself) and
+rule 17 (never hand Derek a task you have not proved you cannot do).* The two
+letters are in `scratch/_s22/letters/` and need only a send. Sending is genuinely
+his — they carry his name, his contact and his payment — so drafting them
+complete is the correct application, not a hedge.
+
+**8. THE ONE PLACE AN INSTRUCTION AND A GATE COLLIDED, AND THE GATE WON.**
+He asked me to *"use it to answer the sh1848 re-ask from 7 September."* The fixed
+dispatcher did reach the readers, and **both families returned "my son"** — the
+word that has stood unresolved over three rounds. **Both runs are VOID**: one on a
+defective control specification (a three-line phrase carried with a single-word
+expected answer), one on scrambled control labels across five images.
+**Nothing was registered.** A void run covers nothing, and laundering one into a
+reading is precisely what the void rule exists to prevent — the same law that
+voids a reader who fails a control word. The instruction was satisfied as far as
+the gates permit: the dispatch path is proven, the answer is recorded as
+EVIDENCE in `DIAGNOSIS.txt` in both run folders, and the clean re-stage is
+specified there. **A later session must not quote "my son" as a reading.**
+
+**9. THE STANDING METHOD NOTE HE ADDED AT THE TOP: "Answer before acting."**
+Followed, and it was right: answering first surfaced that two sentences in my own
+report were unverified, before any of them was built on.
+*Weighed:* agrees with section 8's rule that his confusion is a bug detector.
+**When he challenges a sentence, verify the underlying claim BEFORE re-wording
+it** — twice now that has found a real defect under the sentence.
 
 ## 4. OPERATIONAL FACTS WORTH KEEPING (each cost a session to learn)
 
