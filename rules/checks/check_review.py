@@ -46,7 +46,21 @@ def _after(eid, cutoff):
 
 
 def _valid_reviews(reviews, policy, root):
-    allowed = set((policy.get("review") or {}).get("reviewer_models_allowed") or ["opus", "fable"])
+    pol = policy.get("review") or {}
+    allowed = set(pol.get("reviewer_models_allowed") or ["opus", "fable"])
+    # THE LOOPHOLE THIS CLOSES (18 Sep 2026). `reviewer_models_allowed` is a flat
+    # list, so BOTH kinds of review passed if they came from EITHER model - and
+    # two reviews by the SAME model would satisfy the check while being one
+    # family wearing two hats. That is not a second opinion; it is the same
+    # reader agreeing with itself, which is the exact failure the decoy and the
+    # two-family rule exist to prevent. It became reachable the moment the other
+    # family hit a spend limit mid-session and the tempting shortcut was to run
+    # opus twice. record/policy.json already names WHICH model does WHICH job
+    # (review.verifier_model, review.second_opinion_model); the check simply
+    # never read those fields. Now it does, and a review by the wrong model for
+    # its kind is VOID rather than silently accepted.
+    kind_model = {"verifier": pol.get("verifier_model"),
+                  "second_opinion": pol.get("second_opinion_model")}
     valid, void = [], []
     for r in reviews or []:
         rid = r.get("review_id", "?")
@@ -55,6 +69,12 @@ def _valid_reviews(reviews, policy, root):
             why.append("decoy not caught (or not recorded) - the reviewer failed its control")
         if str(r.get("reviewer")) not in allowed:
             why.append(f"reviewer '{r.get('reviewer')}' not in policy {sorted(allowed)}")
+        want = kind_model.get(r.get("kind"))
+        if want and str(r.get("reviewer")) != str(want):
+            why.append(
+                f"reviewer '{r.get('reviewer')}' is not the model policy assigns to a "
+                f"'{r.get('kind')}' review (policy says '{want}') - a review by the wrong "
+                f"model family is not the independent opinion this kind is for")
         t = r.get("transcript")
         if not t or not os.path.exists(os.path.join(root, t)):
             why.append(f"transcript '{t}' not on disk")
@@ -71,12 +91,33 @@ def evaluate(events, reviews, readings, conflicts, identities, sources, policy, 
     esc = pol.get("escalate_when") or {}
     valid, void = _valid_reviews(reviews, policy, root)
     covered_by = {"verifier": {}, "second_opinion": {}}
+    reviewer_of = {}
     flagged = set()
     for rid, r, _ in valid:
+        reviewer_of[rid] = str(r.get("reviewer"))
         for eid in r.get("covered") or []:
             covered_by[r["kind"]].setdefault(eid, []).append(rid)
         for eid in r.get("flagged") or []:
             flagged.add(eid)
+
+    # SECOND LAYER, deliberately independent of the policy fields above. Even if
+    # verifier_model / second_opinion_model are later removed or blanked, an
+    # event's two covering reviews must still come from DIFFERENT model
+    # families. One model reviewing its own work twice is not two opinions no
+    # matter what the configuration says, so this rule is enforced structurally
+    # rather than by naming models.
+    same_family = []
+    for eid, vids in (covered_by.get("verifier") or {}).items():
+        sids = (covered_by.get("second_opinion") or {}).get(eid) or []
+        if not sids:
+            continue
+        vmods = {reviewer_of.get(i) for i in vids}
+        smods = {reviewer_of.get(i) for i in sids}
+        if vmods and smods and vmods == smods:
+            same_family.append(
+                f"{eid}: its verifier and its second opinion are BOTH "
+                f"'{sorted(vmods)[0]}' - the same model reviewing its own work twice "
+                f"is one opinion, not two")
 
     # escalation inputs
     _, thin, _ = check_identity.evaluate(events, identities, sources, policy)
@@ -91,6 +132,7 @@ def evaluate(events, reviews, readings, conflicts, identities, sources, policy, 
             open_conf.add(c["subject_ahn"])
 
     errors, notes = [], []
+    errors.extend(same_family)
     for eid_, r, why in void:
         notes.append(f"review {eid_} is VOID: " + "; ".join(why))
     for e in events:
