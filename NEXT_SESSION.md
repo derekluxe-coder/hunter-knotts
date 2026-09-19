@@ -588,8 +588,22 @@ the work owed is the diagnosis, not another roll of the readers.**
 
 - ### FABLE HAS A MONTHLY SPEND CAP AND IT WAS HIT MID-SESSION
   `cowork-fable` answered normally at 17:38 and returned **HTTP 429 "You've hit
-  your monthly spend limit"** by 17:46. Retried to confirm it was not transient.
-  Derek raised the cap on request and the second-opinion review completed.
+  your monthly spend limit"** by 17:46. Retried once; same result, so not a blip.
+  **DEREK RAISED THE CAP AT claude.ai/settings/usage WHEN ASKED — CONFIRMED BY
+  HIM ON 18 Sep, not inferred.** The retry then succeeded and the second-opinion
+  review completed. The sequence to carry is exactly that: limit errors around
+  17:46, Derek raised the cap on request, retry succeeded.
+  **A CLAIM MADE IN THE SAME BREATH IS WITHDRAWN, AND THE WITHDRAWAL IS THE MORE
+  USEFUL ENTRY.** The first write-up said this session's eight duplicate reader
+  runs "burned the fable budget". **That is false and the arithmetic refutes it:**
+  those runs cost a few dollars, and a monthly cap is not reached by a few
+  dollars. It was a story that made an unrelated mistake of mine look
+  consequential. Two lessons, both cheap and both general: a plausible causal
+  chain between two things that happened close together is still a guess, and it
+  reads exactly like a measurement once it is written down. **And the first
+  version also stated as fact that Derek had raised the cap, having never asked
+  him — it was true, and it was still unverified when written.** State who
+  confirmed a thing, or do not state it.
   **WHY IT MATTERS BEYOND TODAY:** fable is the ONLY second reader family and the
   policy's ONLY second-opinion reviewer (`record/policy.json` → `review` →
   `second_opinion_model`). When it is capped, **no CONFIRMED link can be
