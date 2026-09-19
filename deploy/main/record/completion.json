@@ -136,25 +136,6 @@
   ]
  },
  {
-  "ahn": 30,
-  "name": "Herman W. Hatton",
-  "found": 0,
-  "negative": 2,
-  "todo": 10,
-  "missing": [
-   "birth",
-   "marriage",
-   "burial",
-   "obituary",
-   "census",
-   "state_census",
-   "draft_card",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
   "ahn": 31,
   "name": "Myrtle McDermott",
   "found": 0,
@@ -168,25 +149,6 @@
    "census",
    "state_census",
    "draft_card",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
-  "ahn": 60,
-  "name": "Eli Hatton",
-  "found": 0,
-  "negative": 0,
-  "todo": 10,
-  "missing": [
-   "birth",
-   "marriage",
-   "death",
-   "burial",
-   "obituary",
-   "census",
-   "state_census",
    "immigration",
    "directory_or_news",
    "probate_or_land"
@@ -2230,6 +2192,19 @@
   ]
  },
  {
+  "ahn": 30,
+  "name": "Herman W. Hatton",
+  "found": 0,
+  "negative": 8,
+  "todo": 4,
+  "missing": [
+   "state_census",
+   "draft_card",
+   "immigration",
+   "directory_or_news"
+  ]
+ },
+ {
   "ahn": 34,
   "name": "William W. Walker",
   "found": 3,
@@ -2384,6 +2359,18 @@
   ]
  },
  {
+  "ahn": 60,
+  "name": "Eli Hatton",
+  "found": 0,
+  "negative": 7,
+  "todo": 3,
+  "missing": [
+   "state_census",
+   "immigration",
+   "directory_or_news"
+  ]
+ },
+ {
   "ahn": 154,
   "name": "Cornelius “Neilly” Bybee",
   "found": 4,
@@ -2481,6 +2468,16 @@
   "todo": 2,
   "missing": [
    "burial",
+   "immigration"
+  ]
+ },
+ {
+  "ahn": 122,
+  "name": "James Ray",
+  "found": 0,
+  "negative": 5,
+  "todo": 1,
+  "missing": [
    "immigration"
   ]
  }

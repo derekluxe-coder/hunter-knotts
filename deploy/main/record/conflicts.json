@@ -1581,5 +1581,31 @@
     "status_note": "WORDING IS LOAD-BEARING HERE. An earlier version of this status read 'NOT closed, because that certificate's internal arithmetic does not reconcile'. Honest prose - and it broke the tooling, which matches the word 'closed' ANYWHERE in a status string and therefore read a denial as a settlement. Measured effect: the open-conflict count fell from 33 to 32 and this was the only conflict affected. Never put a settled-word (closed / resolved / settled / explained) inside an OPEN status, even in a negation.",
     "subject_ahn": 49,
     "subject_ahn_basis": "Added 17 Sep. This conflict is about the birth year of ahn 49 and was filed without the field the chart and tools/growth_queue.py actually read, so it never appeared on her card (deploy/main/index.html contained 'C067' zero times while her other conflict C038 was present) and the check that forbids contradicting a person with an open question could not see her. Found by the adversarial self-audit, judge finding 1."
+  },
+  {
+    "conflict_id": "C068",
+    "severity": "high",
+    "subject_ahn": 55,
+    "subject_name": "Malvina Garner (the surname is the question)",
+    "question": "Is the surname of ahn 55's father - and therefore her own maiden name - GARNER, as the chart has always carried it, or something beginning Gome-, as her own death certificate appears to read?",
+    "positions": [
+      {
+        "claim": "Garner",
+        "type": "contributor-built memorial site, never a record",
+        "support": "The chart carries 'Malvina Garner' and her person note says a memorial site links her father as Vincent R. Garner with six named siblings. That note itself calls the attribution 'contributor-built, one record short of real'. No registered document has ever supported the surname."
+      },
+      {
+        "claim": "a surname beginning Gome-",
+        "type": "her own death certificate, read blind by both required reader families at two magnifications",
+        "support": "The NAME OF FATHER line of media/387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg was read four times: cowork-opus and cowork-fable on the whole parents band at 2x, and both again on the single field at 4x. All four give the stem G-o-m-e. NOT ONE offers an 'a' in second position or an 'rn' cluster, which is what 'Garner' would require. The FINAL letter does not resolve - r, s, z and y are each offered - so no replacement surname is proposed here."
+      }
+    ],
+    "evidence": [
+      "media/387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg"
+    ],
+    "note": "NOTHING IS WRITTEN TO THE CHART FROM THIS. The chart still reads Garner and this conflict is the record of why that is now doubted, not an instruction to change it. What the readings establish is NEGATIVE - that the document does not say Garner - and a negative about a surname cannot supply the right one. || A SEPARATE CAUTION ON THE SAME LINE: the MAIDEN NAME OF MOTHER field of this certificate appears to end in the same stem as the father's, which is the classic informant error already documented on media/382. So even a resolved surname here would describe what the informant wrote, not necessarily her birth name. || The informant-signature exemplar was tried as a tie-breaker and failed: both families read it ending -man (Gosman / Gorman), which does not match the father's line, so the informant may not share the surname.",
+    "resolves_if": "A second document naming her father or naming her with a maiden name: her 1868 Delaware County marriage record (the record already cites the index - book C5 p.175 - but the RETURN has never been captured, and an Indiana marriage return of 1868 may name a parent); a census household of the family before her marriage; or her father's own estate or death record once his name is known. The Muncie and Delaware County newspapers of 17-25 March 1906 are also untried and would name her in an obituary.",
+    "opened": "2026-09-18",
+    "status": "OPEN"
   }
 ]

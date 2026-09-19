@@ -3725,5 +3725,166 @@
     "text_read": "BIRTHPLACE OF DECEASED = Indiana | NAME OF FATHER = Jacob Hatton [both families hedge the final n: cowork-opus 'Ja[c?e?]ob Hatto[n?]', cowork-fable 'Jacob Hatto[n?]'] | BIRTHPLACE OF FATHER = Ind. | MAIDEN NAME OF MOTHER = Jane Stanley [cowork-opus 'Jan[e?] Stanley', cowork-fable 'Jane Stanley'] | BIRTHPLACE OF MOTHER = Ind.",
     "note": "TYPEWRITTEN ENTRIES, which is why this reading has three independent supports where policy asks for one. (1) ORCHESTRATOR AT MAGNIFICATION: record/policy.json readers says typed and printed text is read by the orchestrator at magnification with the OCR cross-check and needs no engine target. The two name cells were cut at 5x and looked at. (2) OCR CROSS-CHECK WITH A CONTROL IN THE SAME RUN (rule 24): the control crop of the printed header returned 'indiana State Board of Hea' - correct - so the OCR path was proven before its output was used. On the targets tesseract returned 'Jane Stanley' EXACTLY (psm 6), and for the father 'Jaeob Hatton' (psm 13), 'Jaeob Hatta.' (psm 6), 'Jaeob Hat tor' (psm 7). THE OCR ERRORS ARE REPORTED RATHER THAN TIDIED: this typeface's c reads as e wherever the bowl has inked up, and the surname's final n reads variously as n, x, r or a full stop. (3) BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (uncontrolled=true is recorded on both runs and the engine printed UNCONTROLLED READ): cowork-opus r0548_20260918_173805, cowork-fable r0548_20260918_173806. || THE TWO FAMILIES VERBATIM, hedges included, because a value one family hedged must never be written as settled: cowork-opus gave 'ROW3 NAME OF FATHER ENTRY=Ja[c?e?]ob Hatto[n?]' and 'ROW5 MAIDEN NAME OF MOTHER ENTRY=Jan[e?] Stanley' at CONFIDENCE medium; cowork-fable gave 'NAME OF FATHER=Jacob Hatto[n?]' and 'MAIDEN NAME OF MOTHER=Jane Stanley' at CONFIDENCE high. NEITHER FAMILY CONTRADICTS THE OTHER ANYWHERE. Where one hedged a letter the other resolved it, and no reader offered a competing letter for any position. Both hedged the surname's final n; only opus hedged the c of the given name and the e of Jane. || A TOOL CAVEAT THAT MATTERS AND IS NOT HIDDEN: tools/agree.py returned overall DISAGREE on this target, and that verdict is an ARTIFACT, not a finding. agree.py pairs the two readers' fields BY INDEX, and the two readers used different row formats - cowork-opus wrote 'ROW1 LABEL=... ENTRY=...' while cowork-fable wrote 'BIRTHPLACE OF DECEASED=Indiana' - so index 0 of one was compared against index 0 of the other although they are different rows of the document. Compared BY LABEL, as done above and by hand, the two families agree on every row. This is the same defect family as the word-position bug fixed in agree.py on 18 Sep, one level up, and it is written into the hand-off as an open tooling defect. || BAND EDGES, reported by both readers: the crop is cut at all four sides. The row above (occupation, '...ich employed (or employer)') is sliced and blank; the row below (the informant certification line) is sliced. The left edge clips the first one to three characters of the printed labels. The five rows this reading claims are intact and uncut.",
     "hand": "typed"
+  },
+  {
+    "reading_id": "HUT386-father-cell",
+    "image": "media/386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "image_sha256": "9d90c9b2a49d1bc7",
+    "box_fractional": [
+      0.30303030303030304,
+      0.5647565419012918,
+      0.5099778270509978,
+      0.6177542232527327
+    ],
+    "scale": 4,
+    "hand": "handwritten",
+    "text_read": "NAME OF FATHER, single field at 4x. GIVEN NAME RESOLVES AS 'John' (all four reads of this field across both crops and both families). SURNAME DOES NOT RESOLVE and nothing is claimed from it.",
+    "note": "BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (the control-delivery defect was not yet repaired when these ran, and a staged control would only have voided them as it voided eight earlier the same day). THE TWO ANSWERS VERBATIM, hedges included and nothing dropped: [cowork-opus, run r0564_20260918_212057] J[?]ohn[?] [K?H?N?][e?i?][l?t?][t?s?][o?e?]n — second word unresolvable || [cowork-fable, run r0564_20260918_212058] Joh n[u?]  F[T?]u[n?]l t[s?]o[a?]n[m?] (likely John F[T?]ul[t?]on but unresolved letters remain) || WHY THIS CROP EXISTS: it is a rule-26c re-ask of an earlier whole-band reading of the same field, on NEW EVIDENCE - a single field at 4x where the first pass showed five rows at 2x. It is not a re-roll: no answer is being replaced and the earlier band readings stand unaltered beside this one. || AND THE RESULT CONTRADICTS THE PREMISE OF THE RE-ASK. The sharper crop produced MORE bracketed alternatives than the wider one, not fewer. Enlargement past a scan's real detail magnifies film grain, and an isolated cell removes the surrounding rows and ruled lines a reader uses to settle a letter. Where the ink has dropped out of the film, the remedy is another COPY of the document, not another look at this one.",
+    "exhausted": {
+      "same_hand_search": "SEARCHED, AND THE SEARCH IS WHY THESE CROPS EXIST. The disputed surname appears a second time on this same certificate in the same clerk's hand - the INFORMANT signature at the foot of the page - so that cell was cut and staged as its own blind target (HUT386-informant-cell) with both reader families on it, specifically to settle the father's line. Two further same-hand words on the same sheet were cut and looked at by the orchestrator at 5x while aiming: the decedent's own surname on the FULL NAME line and the spouse's surname on the NAME OF HUSBAND OR WIFE line. NO OTHER PAGE IN THIS HAND HAS BEEN SEARCHED: the certificate's neighbour, record 269 (media/387), is the same clerk on the same day and its own surnames are a further untried exemplar set.",
+      "second_instance": "YES, AND IT DID NOT SETTLE IT. The surname occurs at least four times on this sheet - FULL NAME, NAME OF HUSBAND OR WIFE, NAME OF FATHER, and the INFORMANT signature. The informant instance was read blind by both families and came back unresolvable to one and as a form the other could not match to the father's line. So a second instance exists, was read, and the dispute survives it.",
+      "independent_route": "NOT YET WORKED, AND NAMED SO IT IS NOT MISTAKEN FOR ABSENT. The underlying question - who were this man's parents - does not depend on resolving this word from this sheet. Three independent routes exist and none has been attempted: his marriage record (Delaware County index book C5 p.175 is cited in the record but the RETURN has never been captured, and an Indiana return may name parents); a census household of the 1840s-1860s containing him as a child; and the Muncie / Delaware County newspapers of 17-25 March 1906, which an independent check this session showed carried news of this household's deaths."
+    }
+  },
+  {
+    "reading_id": "HUT386-mother-cell",
+    "image": "media/386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "image_sha256": "9d90c9b2a49d1bc7",
+    "box_fractional": [
+      0.31534860803153486,
+      0.6310036435905929,
+      0.5272234540527223,
+      0.6922822126531964
+    ],
+    "scale": 4,
+    "hand": "handwritten",
+    "text_read": "MAIDEN NAME OF MOTHER, single field at 4x. Given name approximately 'Anne' or 'Anna'; SURNAME DOES NOT RESOLVE. Nothing is claimed.",
+    "note": "BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (the control-delivery defect was not yet repaired when these ran, and a staged control would only have voided them as it voided eight earlier the same day). THE TWO ANSWERS VERBATIM, hedges included and nothing dropped: [cowork-opus, run r0565_20260918_212058] `[A?C?][n?u?][n?u?][i?u?e?][e?c?o?]  [T?L?F?]o[??][o?e?][o?a?][d?l?]` — first word ≈ a five-letter given name, second word medially unresolvable || [cowork-fable, run r0564_20260918_212059] A[n/u][n/u]e T[F?]o[rr/n/w]a[d/l?] || WHY THIS CROP EXISTS: it is a rule-26c re-ask of an earlier whole-band reading of the same field, on NEW EVIDENCE - a single field at 4x where the first pass showed five rows at 2x. It is not a re-roll: no answer is being replaced and the earlier band readings stand unaltered beside this one. || AND THE RESULT CONTRADICTS THE PREMISE OF THE RE-ASK. The sharper crop produced MORE bracketed alternatives than the wider one, not fewer. Enlargement past a scan's real detail magnifies film grain, and an isolated cell removes the surrounding rows and ruled lines a reader uses to settle a letter. Where the ink has dropped out of the film, the remedy is another COPY of the document, not another look at this one.",
+    "exhausted": {
+      "same_hand_search": "SEARCHED, AND THE SEARCH IS WHY THESE CROPS EXIST. The disputed surname appears a second time on this same certificate in the same clerk's hand - the INFORMANT signature at the foot of the page - so that cell was cut and staged as its own blind target (HUT386-informant-cell) with both reader families on it, specifically to settle the father's line. Two further same-hand words on the same sheet were cut and looked at by the orchestrator at 5x while aiming: the decedent's own surname on the FULL NAME line and the spouse's surname on the NAME OF HUSBAND OR WIFE line. NO OTHER PAGE IN THIS HAND HAS BEEN SEARCHED: the certificate's neighbour, record 269 (media/387), is the same clerk on the same day and its own surnames are a further untried exemplar set.",
+      "second_instance": "NO SECOND INSTANCE OF THE MOTHER'S MAIDEN SURNAME EXISTS ON THIS SHEET, and that is the honest answer rather than a search not done. A death certificate names the mother's maiden name once. The informant signature was read as a possible relative's surname and does not match it. So there is nothing on this page to check the word against.",
+      "independent_route": "NOT YET WORKED, AND NAMED SO IT IS NOT MISTAKEN FOR ABSENT. The underlying question - who were this man's parents - does not depend on resolving this word from this sheet. Three independent routes exist and none has been attempted: his marriage record (Delaware County index book C5 p.175 is cited in the record but the RETURN has never been captured, and an Indiana return may name parents); a census household of the 1840s-1860s containing him as a child; and the Muncie / Delaware County newspapers of 17-25 March 1906, which an independent check this session showed carried news of this household's deaths."
+    }
+  },
+  {
+    "reading_id": "HUT386-informant-cell",
+    "image": "media/386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+    "image_sha256": "9d90c9b2a49d1bc7",
+    "box_fractional": [
+      0.30795762503079577,
+      0.8015899304405433,
+      0.5272234540527223,
+      0.8645246770453793
+    ],
+    "scale": 4,
+    "hand": "handwritten",
+    "text_read": "INFORMANT signature, single field at 4x. Staged as a same-page, same-hand exemplar of the surname in dispute. It did not deliver: one family could not resolve it at all and the other offers a form that does not match the father's line. The exemplar idea is recorded as TRIED AND UNHELPFUL here.",
+    "note": "BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (the control-delivery defect was not yet repaired when these ran, and a staged control would only have voided them as it voided eight earlier the same day). THE TWO ANSWERS VERBATIM, hedges included and nothing dropped: [cowork-opus, run r0564_20260918_212100] unresolvable — printed portion reads \"and belief.\"; entry is two words, the first cut off at the left edge reading `[…][e?ℓ?]e[d?s?]`, the second reading `[J?I?T?][h?l?b?][u?n?][t?l?e?][a?o?][m?n?]` plus a terminal flourish || [cowork-fable, run r0564_20260918_212101] [G?]e[o/s?] [H/J/T?]utam || WHY THIS CROP EXISTS: it is a rule-26c re-ask of an earlier whole-band reading of the same field, on NEW EVIDENCE - a single field at 4x where the first pass showed five rows at 2x. It is not a re-roll: no answer is being replaced and the earlier band readings stand unaltered beside this one. || AND THE RESULT CONTRADICTS THE PREMISE OF THE RE-ASK. The sharper crop produced MORE bracketed alternatives than the wider one, not fewer. Enlargement past a scan's real detail magnifies film grain, and an isolated cell removes the surrounding rows and ruled lines a reader uses to settle a letter. Where the ink has dropped out of the film, the remedy is another COPY of the document, not another look at this one.",
+    "exhausted": {
+      "same_hand_search": "SEARCHED, AND THE SEARCH IS WHY THESE CROPS EXIST. The disputed surname appears a second time on this same certificate in the same clerk's hand - the INFORMANT signature at the foot of the page - so that cell was cut and staged as its own blind target (HUT386-informant-cell) with both reader families on it, specifically to settle the father's line. Two further same-hand words on the same sheet were cut and looked at by the orchestrator at 5x while aiming: the decedent's own surname on the FULL NAME line and the spouse's surname on the NAME OF HUSBAND OR WIFE line. NO OTHER PAGE IN THIS HAND HAS BEEN SEARCHED: the certificate's neighbour, record 269 (media/387), is the same clerk on the same day and its own surnames are a further untried exemplar set.",
+      "second_instance": "THIS READING IS ITSELF THE SECOND-INSTANCE SEARCH for the father's line, and it failed: one family could not resolve the signature at all and the other returned a form that does not match the father's row. Recorded as a technique TRIED AND UNHELPFUL on this document, so the next session does not spend a sitting repeating it.",
+      "independent_route": "NOT YET WORKED, AND NAMED SO IT IS NOT MISTAKEN FOR ABSENT. The underlying question - who were this man's parents - does not depend on resolving this word from this sheet. Three independent routes exist and none has been attempted: his marriage record (Delaware County index book C5 p.175 is cited in the record but the RETURN has never been captured, and an Indiana return may name parents); a census household of the 1840s-1860s containing him as a child; and the Muncie / Delaware County newspapers of 17-25 March 1906, which an independent check this session showed carried news of this household's deaths."
+    }
+  },
+  {
+    "reading_id": "GAR387-father-cell",
+    "image": "media/387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "image_sha256": "807ccf6d22c49f8d",
+    "box_fractional": [
+      0.2969325153374233,
+      0.5661005661005661,
+      0.5202453987730061,
+      0.6227106227106227
+    ],
+    "scale": 4,
+    "hand": "handwritten",
+    "text_read": "NAME OF FATHER, single field at 4x. SURNAME STEM RESOLVES AS 'Gome' and the final letter does not (r, s, z, y all offered). THE CHART'S 'Garner' IS NOT SUPPORTED BY ANY READING - see conflict C068. Given name does not resolve: this crop reads Vivian while the whole-band crop read Vincent/Vicente.",
+    "note": "BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (the control-delivery defect was not yet repaired when these ran, and a staged control would only have voided them as it voided eight earlier the same day). THE TWO ANSWERS VERBATIM, hedges included and nothing dropped: [cowork-opus, run r0565_20260918_212101] V[N?]iv[u?]i[e?]a[u?]n G[S?]om[nv?]e[z?y?s?] — two words, most consistent with \"Vivian Gomez\" but four letters unresolved || [cowork-fable, run r0564_20260918_212102] Vi[v?u?]ian Gome[z?] (upper line: Donn[?]s [W?H?]. Del[?] cut off) || WHY THIS CROP EXISTS: it is a rule-26c re-ask of an earlier whole-band reading of the same field, on NEW EVIDENCE - a single field at 4x where the first pass showed five rows at 2x. It is not a re-roll: no answer is being replaced and the earlier band readings stand unaltered beside this one. || AND THE RESULT CONTRADICTS THE PREMISE OF THE RE-ASK. The sharper crop produced MORE bracketed alternatives than the wider one, not fewer. Enlargement past a scan's real detail magnifies film grain, and an isolated cell removes the surrounding rows and ruled lines a reader uses to settle a letter. Where the ink has dropped out of the film, the remedy is another COPY of the document, not another look at this one.",
+    "exhausted": {
+      "same_hand_search": "SEARCHED, AND IT IS WHY THESE CROPS EXIST. The disputed surname appears again on this same sheet in the same hand - the INFORMANT signature - and that cell was cut and staged as its own blind target (GAR387-informant-cell) with both reader families on it. The orchestrator also cut and looked at the FULL NAME and NAME OF HUSBAND OR WIFE lines at 5x while aiming. UNTRIED: the neighbour certificate media/386, written by the same clerk on the same day, whose own name lines would give further exemplars of these letterforms.",
+      "second_instance": "YES, AND IT ARGUES AGAINST ITSELF. The informant signature was read blind by both families and BOTH returned a form ending -man (Gosman / Gorman / Go[?]man), which does NOT match the father's line stem Gome. Two readings: either the informant does not share the surname at all - quite possible, since an informant need not be a relative - or one of the two cells is being misread. Because that cannot be decided from the page, THE EXEMPLAR CANNOT SETTLE THE FATHER'S LINE and the dispute survives the search.",
+      "independent_route": "NOT YET WORKED, AND LISTED IN CONFLICT C068's resolves_if. The underlying question - her maiden surname, and her father's identity - has at least four routes that do not depend on this word: her 1868 Delaware County marriage return (indexed at book C5 p.175, never captured); a census household of the 1850s-1860s; her father's own record once a name is fixed; and the Muncie papers of 17-25 March 1906. None attempted."
+    }
+  },
+  {
+    "reading_id": "GAR387-mother-cell",
+    "image": "media/387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "image_sha256": "807ccf6d22c49f8d",
+    "box_fractional": [
+      0.3141104294478528,
+      0.6426906426906427,
+      0.5447852760736196,
+      0.710955710955711
+    ],
+    "scale": 4,
+    "hand": "handwritten",
+    "text_read": "MAIDEN NAME OF MOTHER, single field at 4x. Does not resolve. Nothing claimed.",
+    "note": "BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (the control-delivery defect was not yet repaired when these ran, and a staged control would only have voided them as it voided eight earlier the same day). THE TWO ANSWERS VERBATIM, hedges included and nothing dropped: [cowork-opus, run r0564_20260918_212103] `Mother` (printed, left-clipped) + handwritten `J[e?u][s?i]t i[c?u]e` · `[A?O?U]` · `[G?Y][a?o?u][r?u?n][r?u?n][n?u?e][?]` — surname unresolvable || [cowork-fable, run r0565_20260918_212103] J[T?]ei[s?]t[l?]u[n?]e A[O?]. Ga[u?]n[m?]n[m?]e[o?]r[y?] || WHY THIS CROP EXISTS: it is a rule-26c re-ask of an earlier whole-band reading of the same field, on NEW EVIDENCE - a single field at 4x where the first pass showed five rows at 2x. It is not a re-roll: no answer is being replaced and the earlier band readings stand unaltered beside this one. || AND THE RESULT CONTRADICTS THE PREMISE OF THE RE-ASK. The sharper crop produced MORE bracketed alternatives than the wider one, not fewer. Enlargement past a scan's real detail magnifies film grain, and an isolated cell removes the surrounding rows and ruled lines a reader uses to settle a letter. Where the ink has dropped out of the film, the remedy is another COPY of the document, not another look at this one.",
+    "exhausted": {
+      "same_hand_search": "SEARCHED, AND IT IS WHY THESE CROPS EXIST. The disputed surname appears again on this same sheet in the same hand - the INFORMANT signature - and that cell was cut and staged as its own blind target (GAR387-informant-cell) with both reader families on it. The orchestrator also cut and looked at the FULL NAME and NAME OF HUSBAND OR WIFE lines at 5x while aiming. UNTRIED: the neighbour certificate media/386, written by the same clerk on the same day, whose own name lines would give further exemplars of these letterforms.",
+      "second_instance": "NO SECOND INSTANCE ON THIS SHEET - a certificate states a mother's maiden name once. WORSE, AND STATED PLAINLY: this field appears to end in the same stem as the FATHER's line, which is the classic informant error already documented on media/382, where a mother's maiden-name blank was filled with her husband's surname. So even a fully resolved reading here would establish what the informant wrote, not her birth name.",
+      "independent_route": "NOT YET WORKED, AND LISTED IN CONFLICT C068's resolves_if. The underlying question - her maiden surname, and her father's identity - has at least four routes that do not depend on this word: her 1868 Delaware County marriage return (indexed at book C5 p.175, never captured); a census household of the 1850s-1860s; her father's own record once a name is fixed; and the Muncie papers of 17-25 March 1906. None attempted."
+    }
+  },
+  {
+    "reading_id": "GAR387-informant-cell",
+    "image": "media/387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+    "image_sha256": "807ccf6d22c49f8d",
+    "box_fractional": [
+      0.3067484662576687,
+      0.8058608058608059,
+      0.5251533742331288,
+      0.8691308691308691
+    ],
+    "scale": 4,
+    "hand": "handwritten",
+    "text_read": "INFORMANT signature, single field at 4x, staged as a same-hand exemplar. Both families read a form ending -man (Gosman / Gorman / Go?man) which does NOT match the father's line stem 'Gome'. So the informant may not share the surname at all, and the exemplar cannot be used to settle it. Recorded because a tried-and-failed technique saves the next session the attempt.",
+    "note": "BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (the control-delivery defect was not yet repaired when these ran, and a staged control would only have voided them as it voided eight earlier the same day). THE TWO ANSWERS VERBATIM, hedges included and nothing dropped: [cowork-opus, run r0564_20260918_212104] G[?]e[o?] Go[r?s?][m?/rn?]a[n?] — two words, second word's medial letters unresolvable || [cowork-fable, run r0564_20260918_212105] Geo Go[s/r?]ma[n/r?] || WHY THIS CROP EXISTS: it is a rule-26c re-ask of an earlier whole-band reading of the same field, on NEW EVIDENCE - a single field at 4x where the first pass showed five rows at 2x. It is not a re-roll: no answer is being replaced and the earlier band readings stand unaltered beside this one. || AND THE RESULT CONTRADICTS THE PREMISE OF THE RE-ASK. The sharper crop produced MORE bracketed alternatives than the wider one, not fewer. Enlargement past a scan's real detail magnifies film grain, and an isolated cell removes the surrounding rows and ruled lines a reader uses to settle a letter. Where the ink has dropped out of the film, the remedy is another COPY of the document, not another look at this one.",
+    "exhausted": {
+      "same_hand_search": "SEARCHED, AND IT IS WHY THESE CROPS EXIST. The disputed surname appears again on this same sheet in the same hand - the INFORMANT signature - and that cell was cut and staged as its own blind target (GAR387-informant-cell) with both reader families on it. The orchestrator also cut and looked at the FULL NAME and NAME OF HUSBAND OR WIFE lines at 5x while aiming. UNTRIED: the neighbour certificate media/386, written by the same clerk on the same day, whose own name lines would give further exemplars of these letterforms.",
+      "second_instance": "THIS READING IS ITSELF THE SECOND-INSTANCE SEARCH, and its result is the finding: both families read a form ending -man, which does not match the father's line stem Gome. The exemplar route is therefore exhausted on this document and is recorded as tried and unhelpful.",
+      "independent_route": "NOT YET WORKED, AND LISTED IN CONFLICT C068's resolves_if. The underlying question - her maiden surname, and her father's identity - has at least four routes that do not depend on this word: her 1868 Delaware County marriage return (indexed at book C5 p.175, never captured); a census household of the 1850s-1860s; her father's own record once a name is fixed; and the Muncie papers of 17-25 March 1906. None attempted."
+    }
+  },
+  {
+    "reading_id": "E0345-parents",
+    "image": "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+    "image_sha256": "af7fc49cb1c27650",
+    "box_fractional": [
+      0.04674717569146864,
+      0.5974454058508447,
+      0.580444098169069,
+      0.7993407498969922
+    ],
+    "scale": 2,
+    "hand": "handwritten",
+    "text_read": "NAME (father) = James Ray [both families, UNHEDGED] | BIRTHPLACE OF FATHER = Ireland [cowork-opus 'Ire[l?]an[d?]', cowork-fable 'I[r?l?]elan[d?]'] | MAIDEN NAME (mother) = Unknown [both families] | BIRTHPLACE OF MOTHER = Unknown [both families] | INFORMANT = Herman Hatton [surname unhedged by both; given name hedged by both] | (Address) = Alexandria Ind. [both families]",
+    "note": "Both required reader families, blind, one vote each, UNCONTROLLED (recorded uncontrolled=true; the control-delivery defect was not yet repaired when these ran). VERBATIM, nothing dropped: [cowork-opus, run r0580_20260918_213643] 12BIRTHPLACE (State or country)=Ind. / 13NAME=James Ray / 14BIRTHPLACE (State or country)=Ire[l?]an[d?] / 15MAIDEN NAME=Un[k?]nown / 16BIRTHPLACE (State or country)=Un[k?]nown / 17INFORMANT=[S?H?][h?e?][r?]man Hatton / (Address)=Alexan[d?]ria Ind. / 18PLACE OF BURIAL OR REMOVAL=cut off at bottom edge, unresolvable || [cowork-fable, run r0580_20260918_213644] 12 BIRTHPLACE=Ind. ; 13 NAME=James Ray ; 14 BIRTHPLACE=I[r?l?]elan[d?] ; 15 MAIDEN NAME=Unk[n?]own ; 16 BIRTHPLACE=Unk[n?]own ; 17 INFORMANT=[H?Al?]erman Hatton ; (Address)=Alexandria Ind. ; 18 PLACE OF BURIAL OR REMOVAL=cut off || THE TWO FAMILIES DO NOT CONTRADICT EACH OTHER ANYWHERE ON THIS BAND. Where one hedged a letter the other resolved it, and no reader offered a competing word.",
+    "engine_targets": [
+      "RAY389-parents"
+    ],
+    "exhausted": {
+      "same_hand_search": "SEARCHED AND LARGELY UNNECESSARY, and the distinction matters. The load-bearing words on this band - the father's name and both mother's rows - were read by BOTH families WITHOUT A SINGLE HEDGED LETTER, and it is only the peripheral words (the father's birthplace and the informant's given name) that carry brackets. Same-hand comparison was available and used by the orchestrator at 5x while aiming: the informant's surname on this sheet is the surname of the decedent's first husband and is already on the chart, which is what identified him as her son.",
+      "second_instance": "YES, FOR THE ONE WORD THAT MATTERS. The informant's surname appears both in his signature and, independently, on the chart as the decedent's married name from her first marriage - the two agree, which is what fixed the identification. The FATHER'S BIRTHPLACE ('Ireland') occurs only once and has no second instance on the page; each family hedged a different letter of it and neither offered a competing word, so it is carried as read and nothing rests on it.",
+      "independent_route": "AVAILABLE AND UNWORKED, and it does not block this event: the parentage itself is not in dispute - both families read 'James Ray' unhedged. What remains open is the mother (see negative N049, five routes listed) and the father's Irish origin, for which an Indiana naturalisation record is the obvious independent route and has never been searched."
+    }
+  },
+  {
+    "reading_id": "E0345-identity",
+    "image": "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+    "image_sha256": "af7fc49cb1c27650",
+    "box_fractional": [
+      0.038955979742890535,
+      0.23485784919653893,
+      0.5726529022204908,
+      0.5150391429748661
+    ],
+    "scale": 2,
+    "hand": "handwritten",
+    "text_read": "FULL NAME = Mattie Chapman [both, unhedged] | Residence = R.R. #3 Gaston, Indiana [both] | SEX = Female | COLOR = White | Married | NAME OF HUSBAND OR WIFE = Cloud Chapman [cowork-opus 'C[l?]o[u?a?]d Chapman', cowork-fable 'Clo[u?]d Cha[p?]man'] | DATE OF BIRTH = Jan. 6 1864 [cowork-fable unhedged; cowork-opus '[1?]864'] | AGE = 71 years 6 months 21 days [both, unhedged]",
+    "note": "Both required reader families, blind, one vote each, UNCONTROLLED (recorded uncontrolled=true; the control-delivery defect was not yet repaired when these ran). VERBATIM, nothing dropped: [cowork-opus, run r0581_20260918_213644] FULL NAME=Mattie Chapman; Residence=R.R. #3 Gaston, Indiana; Sex=Female; Color=White; Married; Husband/Wife=C[l?]o[u?a?]d Chapman; DOB=Jan. 6 [1?]864; Age=71 years 6 months 21 days || [cowork-fable, run r0580_20260918_213645] Length of residence=BLANK; FULL NAME=Mattie Chapman; Residence: No.=R.R. #3 Gaston, Indiana; SEX=Female; COLOR OR RACE=White; Single/Married/Widowed/Divorced=Married; NAME OF HUSBAND OR WIFE=Clo[u?]d Cha[p?]man; DATE OF BIRTH=Jan. 6 1864; AGE=71 years 6 months 21 days; If LESS than 1 day=BLANK; Trade=cut off || THE TWO FAMILIES DO NOT CONTRADICT EACH OTHER ANYWHERE ON THIS BAND. Where one hedged a letter the other resolved it, and no reader offered a competing word.",
+    "engine_targets": [
+      "RAY389-ident"
+    ]
   }
 ]

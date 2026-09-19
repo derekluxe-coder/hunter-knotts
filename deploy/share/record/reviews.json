@@ -696,5 +696,45 @@
    "E0347": "DISAGREES"
   },
   "date": "2026-09-18T18:04:58"
+ },
+ {
+  "review_id": "RV030",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG042_verifier",
+  "transcript": "scratch/reviews/RV030.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1933 -> 1932",
+  "covered": [
+   "E0345"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0345": "AGREES"
+  },
+  "date": "2026-09-18T21:42:26"
+ },
+ {
+  "review_id": "RV031",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG043_second_opinion",
+  "transcript": "scratch/reviews/RV031.txt",
+  "decoy_id": "E0348",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1933 -> 1943",
+  "covered": [
+   "E0345"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0345": "AGREES",
+   "E0348": "DISAGREES"
+  },
+  "date": "2026-09-18T21:43:23"
  }
 ]

@@ -1948,5 +1948,50 @@
    }
   },
   "note": "THE RUNS WERE UNCONTROLLED AND THAT IS RECORDED RATHER THAN HIDDEN. Control cards became optional on 17 Sep 2026; the engine stamps uncontrolled=true and prints UNCONTROLLED READ. A control was attempted on this page and abandoned after three tries: at 6.79 MP this scan is the lowest-contrast of the four certificates captured today and no isolated same-hand word cut cleanly. That is stated as a property of the scan. || WHAT THIS NEGATIVE IS NOT. It does not close slots 124 or 125 and closes_slot is null. A negative that closes a slot needs two strong readers on every unit of an enumerated universe; this is one band of one document, and what it establishes is that THIS ROAD IS DEAD, not that the two people are unfindable. Four other roads are named in reopen_when and none has been tried."
+ },
+ {
+  "negative_id": "N049",
+  "date": "2026-09-18",
+  "searched_for": "The MOTHER of ahn 61 (slot 123) on her own Indiana death certificate. Route RT0041 named the record class in advance: an Indiana death certificate after 1899 carries PRINTED rows for the father's name and the mother's maiden name, so it names both parents for the deceased herself. It named ONE.",
+  "where": "Ancestry collection 60716 (Indiana Death Certificates 1899-2017; originals at the Indiana Archives and Records Administration), record 4209541, registered as media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg and captured at its full 2567x2427.",
+  "result": "[STRONG: 1/1 units read by a strong reader]",
+  "what_was_found": "BOTH MOTHER ROWS ARE FILLED IN, AND WHAT THEY SAY IS 'Unknown'. Both required reader families read the parents band blind, one vote each, uncontrolled: cowork-opus (r0580_20260918_213643) returned 'MAIDEN NAME=Un[k?]nown / BIRTHPLACE=Un[k?]nown' and cowork-fable (r0580_20260918_213644) returned 'MAIDEN NAME=Unk[n?]own ; BIRTHPLACE=Unk[n?]own'. Each hedges a different single letter; neither offers a competing word. || THE SAME SHEET NAMES HER FATHER WITHOUT HESITATION - 'James Ray', read unhedged by both families, which filled slot 122 as event E0345. So this is not a sheet that was filled in carelessly: the informant knew one parent and said plainly that he did not know the other. || WHO THE INFORMANT WAS, because it explains the gap and it is the best evidence that the gap is real: Herman Hatton of Alexandria, Indiana - her SON, already on the chart at ahn 30. A son who could name his mother's father but not his mother's mother is reporting a genuine family blank, not a clerical one.",
+  "source_ids": [
+   "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg"
+  ],
+  "route_id": "RT0041",
+  "reopen_when": [
+   "Her MARRIAGE record to her first husband is captured. An Indiana marriage return after 1882 names both sets of parents, and she married in that window - this is the strongest remaining road to slot 123 and it has never been searched.",
+   "Her second marriage, to Cloud Chapman, is located: a remarriage return after her first husband died in 1919 would also name her parents.",
+   "A census household of the 1860s or 1870s containing a James Ray with a daughter born in the early 1860s is captured - the wife in that household is the candidate, though a household is a lead to her own records and never proof of parentage by itself.",
+   "Her father's own record is found. His birthplace on this certificate reads IRELAND, so an Indiana naturalisation, or an Irish parish record once a townland is known, may name his wife.",
+   "An obituary is found. She was buried from Alexandria in 1933 and a local Indiana paper is likely to have carried a notice naming survivors."
+  ],
+  "closes_slot": null,
+  "coverage": {
+   "kind": "images",
+   "unit": "band of media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+   "range_declared": [
+    "parents-block"
+   ],
+   "units": {
+    "parents-block": {
+     "status": "read",
+     "image": "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+     "roi": [
+      120,
+      1450,
+      1370,
+      490
+     ],
+     "read_by": [
+      "r0580_20260918_213643",
+      "r0580_20260918_213644"
+     ],
+     "evidence_file": "scratch/vision_test/engine/r0580_20260918_213643/transcript.txt"
+    }
+   }
+  },
+  "note": "WHAT THIS IS NOT. It does not close slot 123 and closes_slot is null. A negative that closes a slot needs two strong readers over every unit of an enumerated universe; this is one band of one document. What it establishes is that THIS ROAD IS DEAD - the one record class that should have named her says the informant did not know - and five other roads are listed above, none of them tried. || The runs were UNCONTROLLED and that is recorded rather than hidden: control cards became optional on 17 Sep 2026, and the control-delivery defect in the dispatch path was still unrepaired when these ran."
  }
 ]

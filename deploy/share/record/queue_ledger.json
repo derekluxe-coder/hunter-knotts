@@ -754,21 +754,6 @@
    "round": 23
   },
   {
-   "slot": 122,
-   "generation": 7,
-   "side": "father",
-   "child_ahn": 61,
-   "child": "Mattie Ray",
-   "child_events": [],
-   "child_has_events": false,
-   "route_hint": "American (FamilySearch/NARA/county)",
-   "negatives_logged": [],
-   "child_open_conflicts": [],
-   "priority_rank": 4,
-   "priority_line": true,
-   "round": 26
-  },
-  {
    "slot": 123,
    "generation": 7,
    "side": "mother",
@@ -2050,13 +2035,23 @@
    "ts": "2026-09-18T18:05:19",
    "ts_epoch": 1789769119.137449,
    "chain": "8229ef566363ad26550ac94ada95bd9f468e7bf0d94814782493ee36dbbd25e8"
+  },
+  {
+   "slot": 122,
+   "action": "FILLED",
+   "via": "E0345",
+   "kind": "event",
+   "ts": "2026-09-18T21:43:49",
+   "ts_epoch": 1789782229.191486,
+   "chain": "01d0fece86cc339ff0664a32ac23b281621da89b62466a84c8f164765d57140a"
   }
  ],
  "closed_slots": [
   98,
   99,
   120,
-  121
+  121,
+  122
  ],
  "summary_note": "a slot closes only via a registered event id or a logged negative id, validated against record/ at close time (progress-gate v2 reads movements)"
 }
