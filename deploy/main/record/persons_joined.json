@@ -5878,9 +5878,11 @@
    "birth_year": 1855,
    "death_year": 1919
   },
-  "father_id": null,
-  "mother_id": null,
-  "source_ids": [],
+  "father_id": "P0197",
+  "mother_id": "P0198",
+  "source_ids": [
+   "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+  ],
   "notes": [
    "BURIAL AND EXACT DATES ADDED 12 Aug 2026: <b>Park View Cemetery, Alexandria, Madison County</b> — 20 October 1855 to 8 March 1919, from the BillionGraves stone record. An Indiana genealogy index independently names a child whose parents are given as Eli Hatton and Mattie Ray, corroborating the couple. Pre-1880 layer still queued: land, probate, county histories."
   ],
@@ -5891,12 +5893,44 @@
    "yr": "1855 – 1919",
    "src": "BillionGraves 40532487, Park View Cem, Alexandria IN · Indiana genealogy index (child's 1961 Delaware Co death) · Herman's memorial"
   },
-  "events": [],
+  "events": [
+   {
+    "event_id": "E0344",
+    "type": "parentage",
+    "person_ahn": 60,
+    "person_name": "Eli Hatton",
+    "date": "1919",
+    "date_precision": "year",
+    "place": "Monroe Township, Madison County, Indiana",
+    "source_ids": [
+     "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "identity_id": "ID015",
+    "reading_id": "E0344-parents",
+    "reading_ids": [
+     "E0344-parents"
+    ],
+    "engine_targets": [
+     "HAT385-parents"
+    ],
+    "parents": [
+     "Jacob Hatton",
+     "Jane Stanley"
+    ],
+    "quote": "FULL NAME: Eli Hatton | NAME OF HUSBAND OR WIFE: Mattie Ray Hatton | DATE OF BIRTH: Oct. 20th. 1855 | AGE: 63 years 4 months 18 days | OCCUPATION: Farmer | BIRTHPLACE OF DECEASED: Indiana | NAME OF FATHER: Jacob Hatton | BIRTHPLACE OF FATHER: Ind. | MAIDEN NAME OF MOTHER: Jane Stanley | BIRTHPLACE OF MOTHER: Ind. | DATE OF DEATH: March 8th. 1919 | PLACE OF BURIAL OR REMOVAL: Park View Cemetery Alexandria Ind.",
+    "basis": "Indiana has required statewide death certificates since 1899, and this form devotes fixed printed rows of the decedent's own Personal and Statistical Particulars to NAME OF FATHER and MAIDEN NAME OF MOTHER. The document therefore names both parents FOR THE DECEASED HIMSELF - which is what CONFIDENCE_POLICY requires for a link, and what a census, an index or a contributor-built memorial can never give. || THE READING. Every entry on this certificate is TYPEWRITER TYPE. record/policy.json readers says typed and printed text is read by the orchestrator at magnification with the OCR cross-check and needs no engine target. It was given all three supports anyway, because this reading extends the chart by two people: (a) the orchestrator cut and looked at both name cells at 5x; (b) tesseract was proven on a known-answer control IN THE SAME RUN (rule 24) - the printed header returned 'indiana State Board of Hea' - and then returned 'Jane Stanley' exactly at psm 6 and 'Jaeob Hatton' at psm 13; (c) both required reader families read the band blind, one vote each, uncontrolled, and neither contradicts the other on any row. || THE IDENTIFICATION does not rest on the name. The certificate names the wife the record already carries at ahn 61; it places the death in the township and county the record already places the family; it gives the burial place the record already carries; and its stated age reconciles exactly with its stated birth and death dates under the 30-day-month convention. Identity block ID015 sets that out fact by fact, including the one weakness - that three of those matches are against chart claims which are themselves unsourced.",
+    "read_by": "TYPED ENTRIES. Orchestrator at 5x magnification (record/policy.json readers permits this for typed and printed text), plus an OCR cross-check whose control passed in the same run, plus BOTH required reader families blind, one vote each: cowork-opus r0548_20260918_173805 and cowork-fable r0548_20260918_173806, both recorded uncontrolled=true, both status OK. VERBATIM, WITH HEDGES: cowork-opus 'NAME OF FATHER ENTRY=Ja[c?e?]ob Hatto[n?]' / 'MAIDEN NAME OF MOTHER ENTRY=Jan[e?] Stanley' (CONFIDENCE medium); cowork-fable 'NAME OF FATHER=Jacob Hatto[n?]' / 'MAIDEN NAME OF MOTHER=Jane Stanley' (CONFIDENCE high). Both families hedge the surname's final n. Neither offers a competing letter anywhere; the only difference between them is resolving versus declining to resolve. Reading E0344-parents carries the crop coordinates so the exact pixels can be regenerated with crop.py --check.",
+    "note": "CLOSES SLOTS 120 AND 121 - the first slots closed since 17 Sep 2026, and the first ever filled from a document captured in the same session. || IT ALSO SOURCES SOMETHING THAT WAS NEVER SOURCED: ahn 60's birth and death dates have been on the chart with an empty source_ids, attributed in prose to a gravestone photograph nobody registered. This certificate is the first registered document to carry either, and it agrees with both to the day. || WHAT IS NOT CLAIMED. No dates, no birthplaces beyond the stated 'Ind.', and no parents are claimed for either new person. The mother's given name was hedged by one family and is recorded as such. The informant was the decedent's WIFE, which is one step removed from the woman whose maiden name she supplied - noted on ahn 121 as the weakest link in the document.",
+    "single_source_reason": "An Indiana State Board of Health certificate of death IS the determinate record class for parentage, and only one exists per death. Since 1899 the form carries PRINTED fields for the father's name and the mother's maiden name, completed from an informant at the time of death, so a single certificate names both parents FOR THE DECEASED HIMSELF. There is no second document of this class to corroborate it with. || WHAT IS INDEPENDENTLY CORROBORATED is the part a wrong answer would turn on - that this is ahn 60. The wife named on the certificate, Mattie Ray Hatton, is already on the chart at ahn 61 and is already named in the record as the mother of ahn 30; the certificate's birth and death dates match the dates the chart has carried for him; and the burial place matches. || THE CORROBORATION STILL OWED, stated rather than glossed: neither new person has been searched for in any other record. A census household of Jacob Hatton with a wife Jane and a son Eli born about 1855, or an Indiana marriage record joining Jacob Hatton to Jane Stanley, would corroborate the couple independently. Neither has been attempted.",
+    "person_id": "P0052"
+   }
+  ],
   "birth": null,
   "death": null,
   "marriage": null,
   "burial": null,
-  "sourced": false
+  "sourced": true
  },
  {
   "id": "P0053",
@@ -13003,6 +13037,62 @@
   "kin_raw": null,
   "page": null,
   "name_status": "GIVEN NAME DOCUMENTED, SURNAME NOT ESTABLISHED. The confidence grade CONFIRMED on this record describes the RELATIONSHIP - a document names her as the decedent's mother, for the decedent herself - and NOT the name. The 'MAIDEN NAME OF MOTHER' row carries the FATHER'S surname, which is the classic informant error on this form, so 'Sherry' may well be her married surname written into the wrong blank. Both required reader families read the row independently and agree on what is WRITTEN; that is not the same as establishing what her birth surname WAS. The bracket in 'Eliza [Sherry?]' is the record refusing to assert it. Do not drop the bracket, and do not search for her parents under Sherry as though it were settled, until a second document gives her maiden name - the 1860 Jackson Twp, Rush Co. Sherry household is the obvious test.",
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0197",
+  "ahn": [
+   120
+  ],
+  "name": "Jacob Hatton",
+  "living": false,
+  "life_string": "? - ?",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+  ],
+  "notes": [
+   "FILLED 18 Sep 2026 from a document that names the relationship FOR HIS SON HIMSELF: the Indiana State Board of Health certificate of death for Eli Hatton (Madison County, Monroe Township, Registered No. 61, certificate No. 10483, filed March 1919), whose printed 'NAME OF FATHER' field reads Jacob Hatton. The entries on this certificate are TYPEWRITTEN, not handwritten.",
+   "READ THREE WAYS, and the record should not pretend that is ordinary. (a) By the orchestrator at 5x magnification, which record/policy.json permits for typed text. (b) By tesseract, with a known-answer control passing in the same run - the control returned 'indiana State Board of Hea' correctly, and the target returned 'Jaeob Hatton' at psm 13. (c) By BOTH required blind reader families, one vote each, uncontrolled.",
+   "THE HEDGE, CARRIED RATHER THAN SMOOTHED: both reader families hedged the FINAL LETTER of the surname - cowork-opus 'Ja[c?e?]ob Hatto[n?]', cowork-fable 'Jacob Hatto[n?]' - and cowork-opus additionally hedged the third letter of the given name. What settles both is that this is machine type: at 5x the third letter is an open-sided c and the surname's last letter is an n whose right leg is filled by the same ink bloom that makes tesseract read this certificate's c as e throughout. No reader offered a COMPETING letter for either position; the disagreement was only between resolving and declining to resolve.",
+   "HIS BIRTHPLACE IS ON THE DOCUMENT AND IS NOT A GUESS: 'BIRTHPLACE OF FATHER' reads Ind., agreed by both families unhedged. Nothing else about him - no dates, no parents, no wife beyond the mother named beside him - is established by this certificate, and none is asserted here.",
+   "WHAT WOULD CORROBORATE HIM, named so the next session does not have to re-derive it: his own record. A Jacob Hatton of Madison or an adjoining Indiana county, in the 1860 or 1870 census with a son Eli born about 1855, or an Indiana marriage record joining a Jacob Hatton to a Jane Stanley. Neither has been searched."
+  ],
+  "events": [],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0198",
+  "ahn": [
+   121
+  ],
+  "name": "Jane Stanley",
+  "living": false,
+  "life_string": "? - ?",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+  ],
+  "notes": [
+   "FILLED 18 Sep 2026 from a document that names the relationship FOR HER SON HIMSELF: the certificate of death for Eli Hatton (Madison County, Monroe Township, Registered No. 61, 1919), whose printed 'MAIDEN NAME OF MOTHER' field reads Jane Stanley. Entries typewritten; read by the orchestrator at magnification, by OCR with a control passing in the same run, and by both required blind reader families.",
+   "HER SURNAME IS WRITTEN WITHOUT BRACKETS, and the reason is worth recording because the last time this record filled a mother's slot it could not do so. On media/382 the 'MAIDEN NAME OF MOTHER' blank held the FATHER'S surname - the classic informant error - so ahn 99 stands as 'Eliza [Sherry?]'. HERE THE TWO SURNAMES DIFFER: the father's line reads Hatton and the mother's maiden line reads Stanley. The field is doing what the form asks of it, so the birth surname is established rather than merely copied.",
+   "THE RESIDUAL DOUBT, STATED ANYWAY: an informant can still be wrong about a mother-in-law's maiden name, and the informant here was Mrs. Eli Hatton - the decedent's WIFE, not a blood relative of the woman named. That is one step removed and it is the weakest link in this document. It does not affect the RELATIONSHIP, which the form states directly; it is a caution about the SURNAME only.",
+   "HER BIRTHPLACE: 'BIRTHPLACE OF MOTHER' reads Ind., agreed by both families unhedged. cowork-opus hedged the 'e' of the given name ('Jan[e?]'); cowork-fable resolved it and tesseract returned 'Jane Stanley' exactly.",
+   "WHAT WOULD CORROBORATE HER: an Indiana marriage record joining a Jacob Hatton to a Jane Stanley, or a census household of Jacob Hatton with a wife Jane and a son Eli born about 1855. Neither has been searched."
+  ],
   "events": [],
   "birth": null,
   "death": null,

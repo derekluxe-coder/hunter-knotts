@@ -6360,5 +6360,35 @@
       "E0340",
       "E0332"
     ]
+  },
+  {
+    "event_id": "E0344",
+    "type": "parentage",
+    "person_ahn": 60,
+    "person_name": "Eli Hatton",
+    "date": "1919",
+    "date_precision": "year",
+    "place": "Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "identity_id": "ID015",
+    "reading_id": "E0344-parents",
+    "reading_ids": [
+      "E0344-parents"
+    ],
+    "engine_targets": [
+      "HAT385-parents"
+    ],
+    "parents": [
+      "Jacob Hatton",
+      "Jane Stanley"
+    ],
+    "quote": "FULL NAME: Eli Hatton | NAME OF HUSBAND OR WIFE: Mattie Ray Hatton | DATE OF BIRTH: Oct. 20th. 1855 | AGE: 63 years 4 months 18 days | OCCUPATION: Farmer | BIRTHPLACE OF DECEASED: Indiana | NAME OF FATHER: Jacob Hatton | BIRTHPLACE OF FATHER: Ind. | MAIDEN NAME OF MOTHER: Jane Stanley | BIRTHPLACE OF MOTHER: Ind. | DATE OF DEATH: March 8th. 1919 | PLACE OF BURIAL OR REMOVAL: Park View Cemetery Alexandria Ind.",
+    "basis": "Indiana has required statewide death certificates since 1899, and this form devotes fixed printed rows of the decedent's own Personal and Statistical Particulars to NAME OF FATHER and MAIDEN NAME OF MOTHER. The document therefore names both parents FOR THE DECEASED HIMSELF - which is what CONFIDENCE_POLICY requires for a link, and what a census, an index or a contributor-built memorial can never give. || THE READING. Every entry on this certificate is TYPEWRITER TYPE. record/policy.json readers says typed and printed text is read by the orchestrator at magnification with the OCR cross-check and needs no engine target. It was given all three supports anyway, because this reading extends the chart by two people: (a) the orchestrator cut and looked at both name cells at 5x; (b) tesseract was proven on a known-answer control IN THE SAME RUN (rule 24) - the printed header returned 'indiana State Board of Hea' - and then returned 'Jane Stanley' exactly at psm 6 and 'Jaeob Hatton' at psm 13; (c) both required reader families read the band blind, one vote each, uncontrolled, and neither contradicts the other on any row. || THE IDENTIFICATION does not rest on the name. The certificate names the wife the record already carries at ahn 61; it places the death in the township and county the record already places the family; it gives the burial place the record already carries; and its stated age reconciles exactly with its stated birth and death dates under the 30-day-month convention. Identity block ID015 sets that out fact by fact, including the one weakness - that three of those matches are against chart claims which are themselves unsourced.",
+    "read_by": "TYPED ENTRIES. Orchestrator at 5x magnification (record/policy.json readers permits this for typed and printed text), plus an OCR cross-check whose control passed in the same run, plus BOTH required reader families blind, one vote each: cowork-opus r0548_20260918_173805 and cowork-fable r0548_20260918_173806, both recorded uncontrolled=true, both status OK. VERBATIM, WITH HEDGES: cowork-opus 'NAME OF FATHER ENTRY=Ja[c?e?]ob Hatto[n?]' / 'MAIDEN NAME OF MOTHER ENTRY=Jan[e?] Stanley' (CONFIDENCE medium); cowork-fable 'NAME OF FATHER=Jacob Hatto[n?]' / 'MAIDEN NAME OF MOTHER=Jane Stanley' (CONFIDENCE high). Both families hedge the surname's final n. Neither offers a competing letter anywhere; the only difference between them is resolving versus declining to resolve. Reading E0344-parents carries the crop coordinates so the exact pixels can be regenerated with crop.py --check.",
+    "note": "CLOSES SLOTS 120 AND 121 - the first slots closed since 17 Sep 2026, and the first ever filled from a document captured in the same session. || IT ALSO SOURCES SOMETHING THAT WAS NEVER SOURCED: ahn 60's birth and death dates have been on the chart with an empty source_ids, attributed in prose to a gravestone photograph nobody registered. This certificate is the first registered document to carry either, and it agrees with both to the day. || WHAT IS NOT CLAIMED. No dates, no birthplaces beyond the stated 'Ind.', and no parents are claimed for either new person. The mother's given name was hedged by one family and is recorded as such. The informant was the decedent's WIFE, which is one step removed from the woman whose maiden name she supplied - noted on ahn 121 as the weakest link in the document.",
+    "single_source_reason": "An Indiana State Board of Health certificate of death IS the determinate record class for parentage, and only one exists per death. Since 1899 the form carries PRINTED fields for the father's name and the mother's maiden name, completed from an informant at the time of death, so a single certificate names both parents FOR THE DECEASED HIMSELF. There is no second document of this class to corroborate it with. || WHAT IS INDEPENDENTLY CORROBORATED is the part a wrong answer would turn on - that this is ahn 60. The wife named on the certificate, Mattie Ray Hatton, is already on the chart at ahn 61 and is already named in the record as the mother of ahn 30; the certificate's birth and death dates match the dates the chart has carried for him; and the burial place matches. || THE CORROBORATION STILL OWED, stated rather than glossed: neither new person has been searched for in any other record. A census household of Jacob Hatton with a wife Jane and a son Eli born about 1855, or an Indiana marriage record joining Jacob Hatton to Jane Stanley, would corroborate the couple independently. Neither has been attempted."
   }
 ]

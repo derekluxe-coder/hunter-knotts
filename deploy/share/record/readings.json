@@ -3710,5 +3710,20 @@
     "uncontrolled": true,
     "hand": "handwritten",
     "machine_agreement": "tools/agree.py per field; the cells both families resolve and the cells neither resolves are listed separately in the note"
+  },
+  {
+    "reading_id": "E0344-parents",
+    "image": "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg",
+    "image_sha256": "c79074190f5381f7",
+    "box_fractional": [
+      0.31272380042969683,
+      0.5780900670712232,
+      0.6612556696108857,
+      0.7824976045991696
+    ],
+    "scale": 2,
+    "text_read": "BIRTHPLACE OF DECEASED = Indiana | NAME OF FATHER = Jacob Hatton [both families hedge the final n: cowork-opus 'Ja[c?e?]ob Hatto[n?]', cowork-fable 'Jacob Hatto[n?]'] | BIRTHPLACE OF FATHER = Ind. | MAIDEN NAME OF MOTHER = Jane Stanley [cowork-opus 'Jan[e?] Stanley', cowork-fable 'Jane Stanley'] | BIRTHPLACE OF MOTHER = Ind.",
+    "note": "TYPEWRITTEN ENTRIES, which is why this reading has three independent supports where policy asks for one. (1) ORCHESTRATOR AT MAGNIFICATION: record/policy.json readers says typed and printed text is read by the orchestrator at magnification with the OCR cross-check and needs no engine target. The two name cells were cut at 5x and looked at. (2) OCR CROSS-CHECK WITH A CONTROL IN THE SAME RUN (rule 24): the control crop of the printed header returned 'indiana State Board of Hea' - correct - so the OCR path was proven before its output was used. On the targets tesseract returned 'Jane Stanley' EXACTLY (psm 6), and for the father 'Jaeob Hatton' (psm 13), 'Jaeob Hatta.' (psm 6), 'Jaeob Hat tor' (psm 7). THE OCR ERRORS ARE REPORTED RATHER THAN TIDIED: this typeface's c reads as e wherever the bowl has inked up, and the surname's final n reads variously as n, x, r or a full stop. (3) BOTH REQUIRED READER FAMILIES, blind, one vote each, UNCONTROLLED (uncontrolled=true is recorded on both runs and the engine printed UNCONTROLLED READ): cowork-opus r0548_20260918_173805, cowork-fable r0548_20260918_173806. || THE TWO FAMILIES VERBATIM, hedges included, because a value one family hedged must never be written as settled: cowork-opus gave 'ROW3 NAME OF FATHER ENTRY=Ja[c?e?]ob Hatto[n?]' and 'ROW5 MAIDEN NAME OF MOTHER ENTRY=Jan[e?] Stanley' at CONFIDENCE medium; cowork-fable gave 'NAME OF FATHER=Jacob Hatto[n?]' and 'MAIDEN NAME OF MOTHER=Jane Stanley' at CONFIDENCE high. NEITHER FAMILY CONTRADICTS THE OTHER ANYWHERE. Where one hedged a letter the other resolved it, and no reader offered a competing letter for any position. Both hedged the surname's final n; only opus hedged the c of the given name and the e of Jane. || A TOOL CAVEAT THAT MATTERS AND IS NOT HIDDEN: tools/agree.py returned overall DISAGREE on this target, and that verdict is an ARTIFACT, not a finding. agree.py pairs the two readers' fields BY INDEX, and the two readers used different row formats - cowork-opus wrote 'ROW1 LABEL=... ENTRY=...' while cowork-fable wrote 'BIRTHPLACE OF DECEASED=Indiana' - so index 0 of one was compared against index 0 of the other although they are different rows of the document. Compared BY LABEL, as done above and by hand, the two families agree on every row. This is the same defect family as the word-position bug fixed in agree.py on 18 Sep, one level up, and it is written into the hand-off as an open tooling defect. || BAND EDGES, reported by both readers: the crop is cut at all four sides. The row above (occupation, '...ich employed (or employer)') is sliced and blank; the row below (the informant certification line) is sliced. The left edge clips the first one to three characters of the printed labels. The five rows this reading claims are intact and uncut.",
+    "hand": "typed"
   }
 ]

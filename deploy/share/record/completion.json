@@ -414,24 +414,6 @@
   ]
  },
  {
-  "ahn": 62,
-  "name": "Myra McDermott",
-  "found": 1,
-  "negative": 0,
-  "todo": 9,
-  "missing": [
-   "birth",
-   "marriage",
-   "death",
-   "obituary",
-   "census",
-   "state_census",
-   "immigration",
-   "directory_or_news",
-   "probate_or_land"
-  ]
- },
- {
   "ahn": 66,
   "name": "Willis Reynolds",
   "found": 1,
@@ -1195,6 +1177,36 @@
  {
   "ahn": 99,
   "name": "Eliza [Sherry?]",
+  "found": 0,
+  "negative": 0,
+  "todo": 6,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "immigration",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 120,
+  "name": "Jacob Hatton",
+  "found": 0,
+  "negative": 0,
+  "todo": 6,
+  "missing": [
+   "birth",
+   "marriage",
+   "death",
+   "burial",
+   "immigration",
+   "probate_or_land"
+  ]
+ },
+ {
+  "ahn": 121,
+  "name": "Jane Stanley",
   "found": 0,
   "negative": 0,
   "todo": 6,
@@ -2228,6 +2240,19 @@
    "census",
    "state_census",
    "immigration"
+  ]
+ },
+ {
+  "ahn": 62,
+  "name": "Myra McDermott",
+  "found": 1,
+  "negative": 5,
+  "todo": 4,
+  "missing": [
+   "state_census",
+   "immigration",
+   "directory_or_news",
+   "probate_or_land"
   ]
  },
  {

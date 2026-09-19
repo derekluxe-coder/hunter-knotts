@@ -649,5 +649,71 @@
         "why_it_matters": "no gate can catch this class of error - a citation to a field the record itself says was never read. It was found only by an agent re-reading the block against the source entry."
       }
     ]
+  },
+  {
+    "identity_id": "ID015",
+    "person_ahn": 60,
+    "source_ids": [
+      "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+    ],
+    "facts": [
+      {
+        "type": "name",
+        "claim": "FULL NAME reads Eli Hatton - the given name and surname of ahn 60 as the record already carries him",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "relationship",
+        "claim": "NAME OF HUSBAND OR WIFE reads Mattie Ray Hatton - ahn 61, the wife the record already carries for him, and the mother the record already carries for their son at ahn 30. This is the single strongest tie and it does not depend on a date",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "date",
+        "claim": "DATE OF BIRTH reads Oct. 20th. 1855, matching TO THE DAY the birth date the record already carries for ahn 60 - NOT a name",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "date",
+        "claim": "DATE OF DEATH reads March 8th. 1919, matching TO THE DAY the death date the record already carries for ahn 60 - NOT a name",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "place",
+        "claim": "PLACE OF BURIAL OR REMOVAL reads Park View Cemetery Alexandria Ind., matching the burial place the record already carries for ahn 60 - NOT a name",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "place",
+        "claim": "filed at County of Madison, Township of Monroe, Registered No. 61, certificate No. 10483, 1919 - the county and town the record places him and his family in - NOT a name",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "occupation",
+        "claim": "OCCUPATION reads Farmer - NOT a name",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      },
+      {
+        "type": "other",
+        "claim": "THE DOCUMENT'S OWN ARITHMETIC CLOSES, which no amount of name-matching can fake: AGE reads 63 years 4 months 18 days. From 20 Oct 1855 to 8 Mar 1919 is 63 years, 4 months and - counting February as a 30-day month, the convention these clerks used - 18 days. The stated birth date, the stated death date and the stated age are mutually consistent - NOT a name",
+        "from": [
+          "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+        ]
+      }
+    ],
+    "note": "ONE LIMITATION STATED PLAINLY RATHER THAN GLOSSED: three of the facts above (birth date, death date, burial place) match claims the record ALREADY CARRIES for ahn 60, and those chart claims are themselves UNSOURCED - his person entry has an empty source_ids and his note attributes the dates to a BillionGraves stone record that was never captured or registered. So those three are a match against the record's own untested belief, not against a registered document, and they are listed here for what they are. || THE IDENTIFICATION DOES NOT REST ON THEM. It rests on the SPOUSE - the certificate names Mattie Ray Hatton, who is ahn 61 on the chart and is named as the mother of ahn 30 in the record already - together with the county, the township, the burial place and the certificate's own internal arithmetic. Same name is not same person; a man of this name, married to a woman of THAT name, farming in THAT township, buried in THAT cemetery, whose stated age reconciles exactly with his stated dates, is this man. || AND THIS DOCUMENT IMPROVES WHAT IT MATCHES: media/385 is the FIRST REGISTERED SOURCE the record has ever held for ahn 60's birth and death dates. They were carried unsourced until today."
   }
 ]
