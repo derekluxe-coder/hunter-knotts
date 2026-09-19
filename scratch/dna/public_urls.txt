@@ -1,0 +1,16 @@
+# Public capture list (no login). Tag per URL: static | browser
+# 'browser' = JS-heavy page; capture via research browser in-session (screenshot + network JSON).
+# FTDNA group-project pages: results visibility is admin-set; capture whatever renders, flag state.
+https://www.familytreedna.com/public/hunter?iframe=ydna-results-overview | static
+https://www.familytreedna.com/public/Stephens-Stevens?iframe=ydna-results-overview | static
+https://www.familytreedna.com/public/Stephens-Stevens?iframe=ymap | static
+https://www.familytreedna.com/groups/knott | static
+https://www.familytreedna.com/groups/mt-dna-h13 | static
+https://www.familytreedna.com/groups/mt-dna-h13/about/results | static
+https://www.familytreedna.com/groups/mt-dna-h13/about/project-statistics | static
+https://www.familytreedna.com/groups/r-sry2627 | static
+https://www.familytreedna.com/public/y-dna-haplotree | browser
+https://discover.familytreedna.com/y-dna/R-SRY2627 | browser
+https://discover.familytreedna.com/mtdna/H13 | browser
+https://yfull.com/tree/R-DF27/ | static
+https://en.wikipedia.org/wiki/Haplogroup_R-M167_(Y-DNA) | static
