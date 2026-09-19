@@ -189,3 +189,20 @@ PROOF ROUTES (documents, per policy — DNA aims, paper proves):
     standing rule — never without): 4 R-M167 men + 4 H13a1a1a carriers,
     drafted politely, sent through each site's own messaging.
 NEW-COUSIN FILE: dna/gedmatch/NEW_vs_FTDNA_20260919.json (1,771 people).
+
+## DAY LEDGER ADDENDUM — target trees + WikiTree list (19 Sep morning)
+- TREE EVIDENCE (from GEDmatch's OneToManyGED viewer, GET ?kit_num=):
+  * RIC A898205 (R-M167, 39.2cM): GEDCOM 6214816 person I729 — mother
+    Doreen Ruth VESSEY (b. 11 Nov 1925, d. 18 Jun 2012); father privacy-hidden
+    (the Currie line — lookup shows 'Living CURRIE'). ANOTHER SURNAME carries
+    R-M167: father-line evidence for L001, recorded as lead not conclusion.
+  * LE XB1752725 (R-M167, 20.8cM): GEDCOM 8014119 person P3 — mother
+    Tracey SAVILL (b. 1967, d. 2010). UK line consistent with ntlworld email.
+- 59 matches hold PUBLIC WikiTree profiles (dna/gedmatch/WIKITREE_PUBLIC_TREES.json);
+  profile pages render via real navigation (bot challenge blocks fetch).
+  NEXT SHIFT RECIPE: navigate profile -> click 'Ancestors' page (not the
+  treewidget — renders empty anonymous); read lineage; match surnames/regions
+  against Cartwright-wall counties. Top: Westphal 40.9cM, Zowarka 35.1,
+  Barker 32.9, Glenn 31.2, Moore 29.3.
+- MESSAGES: 8 drafted + approved (MESSAGES_TO_SEND.md); Derek sends from his
+  mailbox via the one-click links. Contacts + tree ids in target_contacts.json.
