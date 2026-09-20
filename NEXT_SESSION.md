@@ -1,5 +1,16 @@
 # NEXT SESSION — the operating page. Read this, then the record. The record wins.
 
+## DNA WORK — CURRENT STATE (added 19 Sep 2026)
+The DNA harvest is large and ACTIVE. Before any DNA work, read:
+  1. scratch/dna/MASTER_STATE.md — the one-file picture: every capture, every
+     connection, every blocked door and its exact unlock.
+  2. scratch/dna/WORK_LOG.md — the shift log; the last entry is always the
+     current state and the single next job.
+  3. scratch/dna/UNIFIED_LEADS_20260919.md — the ranked lead list both pools.
+Rules unchanged: evidence only, no record writes outside the pipeline, no
+messaging DNA matches without Derek's explicit approval.
+
+
 This file says HOW to work. What is TRUE about the family lives only in record/.
 If this file contradicts record/, record/ is right and this file is stale — fix
 the file, not the record.
