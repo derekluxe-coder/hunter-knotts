@@ -255,3 +255,20 @@ Admixture heritage (mdlp, table + screenshot), 3D browser (captured),
 MKA autosomal matrix (9 rare-branch kits), AutoCluster (ran; diagram
 renders as canvas — placeholder noted as the one imperfect artifact),
 plus the earlier eleven. Ledger updated in MASTER_STATE.md.
+
+## NIGHT SHIFT (early hours, 20 Sep) — RIC's tree opened, one job done
+Job: pull tree content for the rare-Y man's GEDCOM 6214816.
+Method that works: GEDCOM/gen_search1.php LIVE form (fetch gets 404) with
+primary_ged_search_id + primary_name_last exact.
+FINDINGS (dna/gedmatch/RIC_TREE_6214816_SEARCHES.json):
+- Vessey I21: Doreen Ruth Vessey b.11 Nov 1925 (the mother, confirmed).
+- Currie I4678: Charles David Currie — named individual, the paternal line.
+- HUNTER I2193: a HIDDEN (living) person with surname HUNTER inside this
+  tree — the surname-match signal is CONFIRMED at individual level: the
+  rare-R-M167 man's documented tree contains Hunter-surnamed people.
+NEXT SHIFT (one job): walk I2193's deceased ancestors via the individual
+display (OneToManyGED.php?kit_num=A898205 style URLs / the search form with
+father/mother fields) to learn WHICH Hunter line his tree carries; then the
+same probe for Jones/Moore/Stephens/Knott in tree 6214816. This is the L001
+father-line question's best live lead.
+BLOCKED: none for this recipe. GEDmatch session was alive throughout.
