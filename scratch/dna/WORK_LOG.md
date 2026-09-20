@@ -222,3 +222,11 @@ NEW-COUSIN FILE: dna/gedmatch/NEW_vs_FTDNA_20260919.json (1,771 people).
   section (it lazy-loads) or use the printer-friendly /genealogy page.
 - QUEUED: crosscheck adaptation over both pools; pairwise+segment pipe hunt;
   ICW anchors fix; 54 more WikiTree profiles.
+
+## UNIFIED LEAD LIST BUILT — the aiming instrument now exists
+scratch/dna/UNIFIED_LEADS_20260919.md: all 1,900 GEDmatch >=20cM matches ranked
+with cM + rare-branch + X-certainty + cross-pool + chart-surname + public-tree
+bonuses. Head of table: the mother-side-certain 293cM cousin (double-tested),
+the 400.5cM cross-pool man, the four R-M167 men, the H13 quartet, then
+document-huntable chart-surname cross-pool hits (Jones, Duncan) for the record
+session's paper queue.
