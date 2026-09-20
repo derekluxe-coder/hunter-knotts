@@ -863,7 +863,8 @@ def build_all():
       "H13a1a1a is not near H13a1a1; it is INSIDE it. NOTE THE TIE TO X-DNA-09: the corrected "
       "ladder in record/log.md puts position 13326 (H13a1a1a) on Derek's own chip. If that call "
       "is the derived allele, these %d rows are on Derek's terminal branch exactly, not one rung "
-      "below it — and that is a question the chip can answer for free." % gf["mt_strictly_inside_terminal"],
+      "below it — and that is a question the chip can answer for free."
+      % gf["mt_strictly_inside_terminal"],
       bears_on=["E0171", "E0172", "X-DNA-09", "slot 511", "ahn 255"], severity="high")
 
     # ------------------------------------------------------------- G-DNA-06
