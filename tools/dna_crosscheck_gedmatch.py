@@ -807,7 +807,10 @@ def build_all():
       "failure in the haplogroup column, and it is worse, because the Y branch is the single "
       "most consequential open question in the project (L001). Anyone who filters GEDmatch for "
       "'R-SRY2627' concludes there are no such men in this pool. There are %d, and the strongest "
-      "is %.1f cM — more than twice the strongest of the two FTDNA rows."
+      "is %.1f cM — more than twice the strongest of the two FTDNA rows. AND THE FAULT IS IN THE "
+      "TOOLING, NOT IN THE RECORD: L001's own text writes \"His paternal haplogroup is R-M167, "
+      "also called SRY2627\", and E0204 writes \"M167/SRY2627+\". The record carries both names "
+      "in one breath. It was the query built from it that carried only one."
       % (gf["y_terminal_branch"], max(gf["y_terminal_cM"] or [0])),
       bears_on=["L001", "E0204", "slot 128", "slot 129"], severity="critical")
 
@@ -926,7 +929,38 @@ def build_all():
           bears_on=["dna/gedmatch/RIC_PLACEMENT.json", "G-DNA-06", "lead #1"], severity="high")
 
     # ------------------------------------------------------------- G-DNA-08
+    # The 4 Sep comparison numbers are RE-DERIVED from the 4 Sep file with the same adapter, not
+    # quoted from the 17 Sep report.  Quoting them would make this card inherit exactly the kind
+    # of transcription X-DNA-01 exists to complain about — and the first draft of this card did,
+    # and printed the self-contradicting line "H13* 13 -> 13" under the heading "every headline
+    # number moved".  Numbers that did not move now sort themselves into the UNCHANGED list.
     hdr = f["meta"]["header_counts"]
+    prev = None
+    if os.path.exists(FTDNA_04SEP):
+        with open(FTDNA_04SEP, encoding="utf-8") as fh:
+            _b = json.load(fh)
+        prev_rows = [_ftdna_row(x) for x in _b.get("matches") or []]
+        prev = facts_of(prev_rows, {})
+        prev_hdr = {k: v for k, v in _b.items() if isinstance(v, int)}
+    if prev:
+        tracked = [("rows parsed", "rows"), ("Y publishers", "matches_publishing_y"),
+                   ("mt publishers", "matches_publishing_mt"), ("H13* rows", "mt_H13_star"),
+                   ("rows publishing a surname list", "rows_with_any_surname_list"),
+                   ("rows >= 20 cM", "cM_ge_20"), ("top row cM", "top_cM"),
+                   ("terminal-branch Y rows", "y_terminal_branch"),
+                   ("exact-" + MT_TERMINAL + " rows", "mt_terminal_exact"),
+                   ("X rows", "x_matches"),
+                   ("bucketType non-null", "rows_with_bucketType"),
+                   ("sharedSegments non-zero", "rows_with_sharedSegments")]
+        moved = ["%s %s -> %s" % (lbl, prev[k], ff[k]) for lbl, k in tracked if prev[k] != ff[k]]
+        same = ["%s %s" % (lbl, ff[k]) for lbl, k in tracked if prev[k] == ff[k]]
+        prev_line = ("The 4 Sep capture, re-derived with the same adapter this run: header %s, "
+                     "%d rows parsed. MOVED between the two captures: %s. UNCHANGED: %s."
+                     % (json.dumps(prev_hdr), prev["rows"], "; ".join(moved), "; ".join(same)))
+        loss = prev["rows"] - ff["rows"]
+    else:
+        prev_line = "The 4 Sep capture is not on disk, so no comparison could be made."
+        loss = None
     C("G-DNA-08",
       "THE 19 SEP FTDNA CAPTURE'S OWN HEADER IS INTERNALLY INCONSISTENT, AND THE MATCH LIST HAS "
       "SHRUNK SINCE 4 SEP",
@@ -935,22 +969,15 @@ def build_all():
       "A-DNA-02 of the 17 Sep crosscheck, on the 4 Sep capture)",
       "scratch/dna/DNA_CROSSCHECK_17SEP.md, A-DNA-02",
       "The 19 Sep capture header reads %s and %d rows are actually parsed — a shortfall of %d. "
-      "A-DNA-02 PASSES on the 4 Sep file and FAILS on this one. Row counts across the two "
-      "captures: 8,919 -> %d, a net LOSS of %d rows in 15 days while the reported total rose. "
-      "Every headline number moved with it: Y publishers 3,124 -> %d; mt publishers 1,501 -> %d; "
-      "H13* 13 -> %d; rows publishing a surname list 3,473 -> %d; rows >= 20 cM 862 -> %d. "
-      "UNCHANGED: top row 424 cM, terminal-branch Y rows %d, exact-%s rows %d, X rows %d, "
-      "bucketType non-null %d, sharedSegments non-zero %d."
-      % (json.dumps(hdr), ff["rows"], hdr.get("total_reported", 0) - ff["rows"], ff["rows"],
-         8919 - ff["rows"], ff["matches_publishing_y"], ff["matches_publishing_mt"],
-         ff["mt_H13_star"], ff["rows_with_any_surname_list"], ff["cM_ge_20"],
-         ff["y_terminal_branch"], MT_TERMINAL, ff["mt_terminal_exact"], ff["x_matches"],
-         ff["rows_with_bucketType"], ff["rows_with_sharedSegments"]),
+      "A-DNA-02 PASSES on the 4 Sep file and FAILS on this one. %s%s"
+      % (json.dumps(hdr), ff["rows"], hdr.get("total_reported", 0) - ff["rows"], prev_line,
+         " A net LOSS of %d rows in 15 days, while the REPORTED total rose from %s to %s."
+         % (loss, prev_hdr.get("totalCount"), hdr.get("total_reported")) if loss is not None else ""),
       "A NUMBER FROM A MATCH LIST IS ONLY TRUE OF ONE CAPTURE. Nothing here is a fault in the "
       "record — it is the reason X-DNA-01 matters. Every DNA figure the chart publishes must "
       "carry the capture it came from, because the same query answered differently 15 days "
       "later. And the 19 Sep header's own %d-row shortfall means that capture should not be "
-      "treated as complete: 'rows' and 'total_reported' disagree."
+      "treated as complete: 'rows' and 'total_reported' disagree, so some page of it is missing."
       % (hdr.get("total_reported", 0) - ff["rows"]),
       bears_on=["X-DNA-01", "A-DNA-02", "E0231"], severity="high")
 
@@ -1126,10 +1153,11 @@ def build_all():
          "the GEDCOM settles it faster than either." % (gf["y_terminal_cM"] or [0])[0])
 
     lead("uniparental_terminal_on_point", 255, (gf["mt_strictly_inside_terminal_cM"] or [0])[0],
-         "The %d GEDmatch rows reading '%sa' — one rung BELOW Derek's published terminal label, "
-         "i.e. inside his own branch — at %s. Zero rows read '%s' exactly, so the obvious filter "
-         "finds none of them (G-DNA-05)."
+         "The %d GEDmatch rows whose mt label starts with '%s' and goes deeper (%s) — inside "
+         "Derek's own published branch, not merely near it — at %s. Zero rows read '%s' exactly, "
+         "so the obvious filter finds none of them (G-DNA-05)."
          % (gf["mt_strictly_inside_terminal"], MT_TERMINAL,
+            json.dumps(gf["mt_strictly_inside_terminal_labels"]),
             ", ".join("%.1f cM" % c for c in gf["mt_strictly_inside_terminal_cM"]), MT_TERMINAL),
          "Empty slot 511 — the mother of Bathsheba Cartwright (ahn 255), the end of Derek's "
          "matriline, which runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops. Slot 511 is also "
@@ -1137,11 +1165,13 @@ def build_all():
          "same empty slot. Priority line 5, the whole maternal side.",
          "Sort the One-To-Many mt column for H13* and read the %d rows; for each, the direct "
          "maternal line — mother, grandmother, great-grandmother, with places — is what is "
-         "wanted, and %d of the %d already have a tree attached to the kit, so start by opening "
-         "those rather than by writing. Compare against Bathsheba Cartwright and Matilda "
-         "Cartwright. In parallel, settle the free question G-DNA-05 raises: read positions 7337 "
-         "and 13326 out of dna/23andme/mt_calls.txt against a SOURCED rCRS reference; if both "
-         "calls are derived, these rows are on Derek's terminal branch exactly."
+         "wanted. %d of the %d have a tree attached to the kit; open those first, because they "
+         "are documents to read rather than letters to write. Compare against Bathsheba "
+         "Cartwright and Matilda Cartwright. AND FIRST, BECAUSE IT COSTS NOTHING AND CHANGES HOW "
+         "THESE ROWS READ: settle the question G-DNA-05 raises by reading positions 7337 and "
+         "13326 out of dna/23andme/mt_calls.txt against an rCRS reference taken from a source "
+         "rather than from memory. If both calls are derived, these rows sit on Derek's terminal "
+         "branch exactly and lead #2 strengthens; if not, they stay one rung out."
          % (gf["mt_H13_star"],
             sum(1 for r in grows if str(r.get("mtDnaHaplogroup") or "").startswith("H13")
                 and r["_has_gedcom"]), gf["mt_H13_star"]),
@@ -1182,7 +1212,7 @@ def build_all():
     _ev = {e.get("person_ahn") for e in (dx._load("events.json", []) or [])}
     undoc = sorted(a for a in range(4, 16) if a in by_ahn and a not in _ev)
     if new100:
-        lead("autosomal_close_enough_to_place", 11, new100[0]["cM"],
+        lead("autosomal_close_enough_to_place", 4, new100[0]["cM"],
              "%d rows of >= 100 cM that are in the NEW split — they have no counterpart in the "
              "FTDNA pool at all: %s. The FTDNA pool, the only pool the record has ever been "
              "checked against, holds exactly %d row above 100 cM. So this pool roughly %s the "
@@ -1214,8 +1244,11 @@ def build_all():
     kn_f = next((j for j in f["surname_join"]["rows"] if j["class"] == "knotts"), None)
     if kn is not None:
         lead("absence", 48, kn["best_cM"],
-             "Knott/Knotts returns %d rows in this pool against %d in the FTDNA pool captured the "
-             "same week. Chart ahns on this surname: %s."
+             "Knott/Knotts returns %d rows in this pool. THE COMPARISON HAS TO NAME ITS RULES OR "
+             "IT IS NOT A COMPARISON: over the FTDNA capture of the same week the same whole-word "
+             "rule returns %d rows (it reads five name fields, four of which do not exist here), "
+             "while the rule record/sources.json publishes returns 2. Chart ahns on this surname: "
+             "%s."
              % (kn["matches_any_name_token"], (kn_f or {}).get("matches_any_name_token", 0),
                 kn["chart_ahns"]),
              "C067 (OPEN — NARROWED, high) and C066 (OPEN, medium); empty slots 96 and 97, Joseph "
@@ -1376,14 +1409,16 @@ def render_markdown(q):
              ff["y_upstream_df27"], json.dumps(ff["y_upstream_labels"]), nf["y_upstream_df27"]))
     _w(b, "| publish an mt haplogroup | %d | %s | %d |"
           % (gf["matches_publishing_mt"], "{:,}".format(ff["matches_publishing_mt"]), nf["matches_publishing_mt"]))
-    _w(b, "| H13* / exactly H13a1a1 / H13a1a1a | %d / **%d** / **%d** | %d / **%d** / **%d** | %d / %d / %d |"
+    _w(b, "| H13* / exactly H13a1a1 / strictly inside H13a1a1 | %d / **%d** / **%d** | %d / "
+          "**%d** / **%d** | %d / %d / %d |"
           % (gf["mt_H13_star"], gf["mt_terminal_exact"], gf["mt_strictly_inside_terminal"],
              ff["mt_H13_star"], ff["mt_terminal_exact"], ff["mt_strictly_inside_terminal"],
              nf["mt_H13_star"], nf["mt_terminal_exact"], nf["mt_strictly_inside_terminal"]))
     _w(b, "| X matches | %d | %d | %d |" % (gf["x_matches"], ff["x_matches"], nf["x_matches"]))
     _w(b, "| publish an ancestral surname list | **0 — the field does not exist** | %s of %s | 0 |"
           % ("{:,}".format(ff["rows_with_any_surname_list"]), "{:,}".format(ff["rows"])))
-    _w(b, "| rows with a tree attached | %d | %s | %d |"
+    _w(b, "| rows with a tree attached (GEDmatch: a GEDCOM id on the kit; FTDNA: a non-empty "
+          "tree label) | %d | %s | %d |"
           % (gf["rows_with_a_tree_attached"], "{:,}".format(ff["rows_with_a_tree_attached"]),
              nf["rows_with_a_tree_attached"]))
     _w(b, "| In-Common-With / bucketing / segments in the file | none | none (`bucketType` "
@@ -1465,12 +1500,16 @@ def render_markdown(q):
     for r in q["pools"]["gedmatch"]["surname_join"]["rule"]:
         _w(b, "- " + r)
     _w(b)
+    _w(b, "**Rule 5 above is stated for the FTDNA row shape.** In this pool four of those five "
+          "fields do not exist (`G-DNA-10`), so the union collapses onto the single display "
+          "name and the rule is applied to its tokens.")
+    _w(b)
     _w(b, "**%s**" % q["pools"]["gedmatch"]["surname_join"]["column_meaning"])
     _w(b)
     _w(b, "**COVERAGE:** %s" % q["pools"]["gedmatch"]["surname_join"]["coverage_caveat"])
     _w(b)
-    _w(b, "`!` marks a surname carried by more than 1.5%% of the rows — too common to point at "
-          "one line on its own.")
+    _w(b, "`!` marks a surname carried by more than 1.5 per cent of the rows — too common to "
+          "point at one line on its own.")
     _w(b)
     _w(b, "| | chart surname | chart ahns | any name token | as final token | forename-only gap "
           "| best cM | >=20 cM | priority line |")
