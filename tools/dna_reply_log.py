@@ -195,7 +195,7 @@ ID_PATTERNS = (
 # PRIVACY GATE - values, not words (same shape as tools/dna_crosscheck.py assert_privacy).
 # --------------------------------------------------------------------------------------
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
-KIT_RE = re.compile(r"\b[A-Z]{1,2}\d{6,7}\b")          # GEDmatch (XB1752725) and FTDNA (B1234567)
+KIT_RE = re.compile(r"\b[A-Z]{1,2}\d{6,7}\b")   # GEDmatch (2 letters + 7 digits) and FTDNA (B + 7)
 EKIT_RE = re.compile(r"_ekit=[A-Za-z0-9+/=]+")
 B64_RE = re.compile(r"\b[A-Za-z0-9+/]{16,}={1,2}")
 URL_RE = re.compile(r"https?://\S*(?:gedmatch|familytreedna|ancestry)\S*", re.I)
