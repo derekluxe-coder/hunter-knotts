@@ -13,6 +13,7 @@ Usage via reading server / scripts:
 """
 from __future__ import annotations
 
+import json
 import time
 
 import browser_worker as bw
@@ -41,6 +42,30 @@ RECIPES = {
         "fields": {"#username": "user", "#password": "pass"},
         "submit": "button[type=submit], #login-submit",
         "signed_in_test": "(function(){var s=Array.prototype.filter.call(document.querySelectorAll('a,button'),function(e){return /sign in|log in/i.test((e.innerText||'').trim())||/login|signin/i.test(e.href||'');}).length;return s===0 && !!document.querySelector('[class*=\"user\" i]');})()",
+    },
+    "gedmatch": {
+        "status": "CALIBRATED 20 Sep 2026 — full flow run live end to end, unattended, no captcha; "
+                  "verified by rendering a Tier-1 tool page afterwards",
+        "login_url": "https://app.gedmatch.com/index.php",
+        # Auth0 Universal Login is a TWO-PAGE wizard: email -> Continue, then password ->
+        # Continue. A single-page fields+submit recipe cannot drive it, hence "steps".
+        "steps": [
+            {"fields": {"input#username, input[name=username], input[type=email]": "user"},
+             "submit": "button[type=submit][name=action], button[data-action-button-primary], button[type=submit]",
+             "wait": 5.0},
+            {"fields": {"input#password, input[name=password], input[type=password]": "pass"},
+             "submit": "button[type=submit][name=action], button[data-action-button-primary], button[type=submit]",
+             "wait": 8.0},
+        ],
+        # Signed in == an app.gedmatch.com page renders without the auth.gedmatch.com redirect.
+        # Do NOT test on page text: a stale tab keeps its old title and DOM for hours after the
+        # session dies, which read as "logged in" on 20 Sep when the session was in fact dead.
+        "signed_in_test": "(function(){var h=location.href||'';"
+                          "return h.indexOf('app.gedmatch.com')>-1 && h.indexOf('auth.gedmatch.com')===-1;})()",
+        "status_note": "Session expires after a few hours of heavy tool use and the expiry is "
+                       "SILENT — navigation 302s to auth.gedmatch.com. Anything driving GEDmatch "
+                       "should call ensure_logged_in('gedmatch') first rather than trusting a "
+                       "previously-open tab.",
     },
 }
 
@@ -126,6 +151,8 @@ def ensure_logged_in(service: str) -> bool:
                            f"Derek: tools/venv/Scripts/python.exe tools/vault.py set {service}")
     if bw.evaluate(r["signed_in_test"]):
         return True
+    if "steps" in r:  # multi-page wizard (Auth0 Universal Login)
+        return _stepped_login(service, r, user, pw)
     bw.navigate(r["login_url"], wait=4.0)
     for sel, kind in r["fields"].items():
         val = user if kind == "user" else pw
