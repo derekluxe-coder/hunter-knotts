@@ -205,6 +205,25 @@ def pool_identifier_universe():
     return _UNIVERSE
 
 
+# THE ONE JUDGEMENT CALL IN THIS GATE, MADE EXPLICITLY RATHER THAN BURIED IN A REGEX.
+# The pool contains 1,561 display-name tokens that occur in exactly one row, and one of them is
+# the string "DNA" (a match whose display name carries it). Without an exemption the gate would
+# refuse to print "dna_crosscheck.py" or "DNA_CROSSCHECK_17SEP.md" — the tool's own filenames —
+# and the run would fail for a reason that has nothing to do with privacy.
+# So: filename tokens that are the REPOSITORY'S OWN STRUCTURAL VOCABULARY are exempt. This is a
+# LITERAL list, measured on 20 Sep 2026 as the complete set of filename tokens this tool prints
+# from paths HARDCODED IN THIS SOURCE. Names discovered from the filesystem never appear here —
+# they go through derived_ref(). Extending this list is a human edit and should be treated as a
+# privacy change.
+# DELIBERATELY NOT ON IT, and each one currently trips the gate as intended: RIC, TREE, COUSIN —
+# the tokens that derived files in dna/gedmatch/ are actually named after.
+REPO_PATH_VOCABULARY = frozenset("""
+17SEP 20260904 20260919 20260920 BOTH CALLS CLUSTERS CONFIDENCE CROSSCHECK CSV DNA EVENTS FTDNA
+GEDMATCH HITS JOINED JSON LEDGER LOG MANIFEST MATCH MATCHES MD MOTHERSIDE MT NEW ONETOMANY PEOPLE
+PERSONS POLICY PRIORITIES PROSE PY QUEUE RANKED SIDETAGGED SOURCES SURNAME TRIANGULATION TXT VS X
+""".split())
+
+
 def _derived_listing():
     return sorted(fn for fn in os.listdir(DERIVED_DIR)
                   if os.path.isfile(os.path.join(DERIVED_DIR, fn)))
