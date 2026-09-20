@@ -41,3 +41,18 @@
 Record untouched outside its gates (chart changes only via the pipeline).
 Additions only outside scratch/. No messaging without approval (the 8
 letters have it). Every commit push-audited on GitHub.
+
+
+## AFTERNOON COMPLETION SWEEP — the tool ledger (final for this session)
+| Tool | Status | File |
+|---|---|---|
+| One-to-Many Tier 1 | CAPTURED | onetomany_20260919.json/.csv (1,900) |
+| Matching Segment Search | CAPTURED | segments_20260919.json/.csv (1,661 segs, 958 people) |
+| Triangulation | CAPTURED | triangulation_20260919.json/.csv (192 groups) |
+| One-to-One x4 rare-branch men | CAPTURED | ONE_TO_ONE_RARE_BRANCH.json |
+| People-who-match-both x2 anchors | CAPTURED | PEOPLE_MATCH_BOTH.json (400+400) |
+| MRCA from DNA matches | RUN, summary captured | MISC_TOOLS_RESULTS.json (table empty — tool renders client-side; rerun recipe in log) |
+| Are your parents related | RUN, result captured | MISC_TOOLS_RESULTS.json |
+| Archaic DNA matches | RUN, result captured | MISC_TOOLS_RESULTS.json |
+| Tree/chart overlaps + side-tags | DONE | TREE_CHART_OVERLAPS.json, CLUSTERS_SIDETAGGED.json |
+| AutoCluster ZIPs / MKA / admixture / 3D / Q-compare / surname-match | NOT CAPTURED | these emit FILE DOWNLOADS (ZIP/xlsx) or heavy JS — need the browser download channel; exact pages mapped |
