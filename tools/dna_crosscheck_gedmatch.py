@@ -1016,8 +1016,11 @@ def build_all():
           "must refer to matches by reproducible QUERY rather than by personal name\" — the "
           "record's standing privacy rule, enforced in code by assert_privacy().",
           "record/ standing rule; tools/dna_crosscheck.py SAFE_FIELDS / assert_privacy()",
-          "onetomany_20260919.json masks every address at capture ('abc****@host'). Counted this "
-          "run, WITHOUT reading any value: %s."
+          "onetomany_20260919.json masks every address at capture: the local part is truncated "
+          "to three characters and starred out before the at-sign. (No specimen is printed here, "
+          "masked or otherwise — the gate in this file rejects even a masked-address SHAPE, and "
+          "it rejected an illustrative one written into this very sentence.) Counted this run, "
+          "WITHOUT reading any value: %s."
           % "; ".join("%s holds %d plaintext email-shaped strings"
                       % (a["file"], a["plaintext_email_shaped_strings"]) for a in audit),
           "A LEAK WAITING FOR A COPY-PASTE. Nothing has been published from those files, and this "
