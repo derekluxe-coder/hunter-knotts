@@ -3906,7 +3906,7 @@
   ]
  },
  {
-  "reading_id": "HH1810-p306-executor-is-a-friend",
+  "reading_id": "HH1810-p306-executor-appointment",
   "image": "media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
   "image_sha256": "6ad03c7fa5d6570b",
   "box_fractional": [
@@ -3917,7 +3917,7 @@
   ],
   "scale": 2,
   "text_read": "and lastly I be[?] constitute and appoint my well beloved and trusty friend Samuel Hunter. my sole Executor of this my last will and Testament. in wittness whereof. I have hereunt[?] set my hand and seal this fifteenth Day of october in the year of our lord one thousand Eight hundred and ten.",
-  "note": "LOAD-BEARING FOR A SEPARATE LINE OF WORK: the will calls Samuel Hunter a FRIEND, not a son, brother or kinsman. The project holds four images of a Samuel Hunter estate (364 to 367) worked as a possible Hunter kinsman of ahn 64; this will gives no kin relationship between the two men, and that absence is the will's own wording rather than a silence. Both families passed a control cut from a DIFFERENT page (page 304) so the control could not sit inside the target band. Both hedge the word before 'constitute'; nothing turns on it.",
+  "note": "The clause appointing the sole executor. THE EARLIER NOTE ON THIS READING IS WITHDRAWN (20 Sep 2026, after an adversarial check). It said the will calls Samuel Hunter 'a FRIEND, not a son, brother or kinsman' and that 'that absence is the will's own wording rather than a silence'. That is backwards: it is precisely a silence. 'My well beloved and trusty friend' is the period's stock executor formula, the same will styles Sarah 'my well be loved wife', and the will gives a relationship term to no non-legatee at all. This reading establishes NEITHER kinship NOR its absence between the testator and Samuel Hunter, and bears on images 364 to 367 only in that it neither confirms nor refutes kinship. The reading id was renamed for the same reason: the old one asserted the withdrawn conclusion in a string that downstream tools quote. Both families passed a control cut from a DIFFERENT page (304) so the control could not sit inside the target band; both hedge the word before 'constitute'.",
   "hand": "handwritten",
   "engine_targets": [
    "hh1810-p306-executor"
@@ -3934,8 +3934,8 @@
    0.9831786542923434
   ],
   "scale": 2,
-  "text_read": "wittnesses present / Jacob Hunter / Phillip Roberts / Cle[?] [GIVEN NAME UNRESOLVED] his + mark Hutcheson / Henry his + mark Hunter / Jessamine county sct January court 1811 / The within last will and testament of Henry Hunter deceased was this day produced in court proven by two of the subscribeing witnesses thereto and ordered to be recorded. / Test Samuel H. Woodson",
-  "note": "THE TESTATOR SIGNED BY MARK - both families read 'Henry [his X mark] Hunter' - so Henry Hunter could not write, which is a fact about the man and not about the clerk. Two of the three witnesses signed in their own hand; the third, surnamed Hutcheson, also made a mark. THE THIRD WITNESS'S GIVEN NAME DOES NOT RESOLVE and is not supplied: cowork-opus read 'Cleaim[?]', cowork-fable read 'Clea[?]n', and the 20th-century abstract compiler typed 'Clem?' with his own question mark. The probate clause mentions NO CODICIL.",
+  "text_read": "[left-hand column] wittnesses present / Jacob Hunter / Phillip Roberts / Cle[?] [GIVEN NAME UNRESOLVED] his + mark Hutcheson  ||  [right-hand signature column, LEVEL WITH 'wittnesses present', not below the witnesses] Henry his + mark Hunter  ||  [below both] Jessamine county sct January court 1811 / The within last will and testament of Henry Hunter deceased was this day produced in court proven by two of the subscribeing witnesses thereto and ordered to be recorded. / Test Samuel H. Woodson",
+  "note": "THE TESTATOR EXECUTED BY MARK - both families read 'Henry [his X mark] Hunter'. LAYOUT CORRECTED 20 Sep 2026 after an adversarial check, by RE-OPENING THE IMAGE at magnification (logged through look.py as p306-probate-reread-columns, not amended from memory): the leaf is written in TWO COLUMNS and the testator's execution stands in the right-hand signature column LEVEL WITH the heading 'wittnesses present', not beneath the three witnesses. The first version of this reading printed it flat, after Hutcheson and inside a list headed 'wittnesses present', which reads as a fourth subscribing witness. Nothing optical changed; the ordering did. ALSO CORRECTED: this leaf is the CLERK'S REGISTER COPY and is written throughout in ONE hand - body, all four names, both mark notations and the probate. NOBODY SIGNED THIS PAGE. The earlier claim that two of the three witnesses 'signed in their own hand' was an inference reported as an observation and is withdrawn; what the page shows is that the clerk wrote a mark notation beside Hutcheson and beside the testator and none beside Jacob Hunter or Phillip Roberts. THE THIRD WITNESS'S GIVEN NAME DOES NOT RESOLVE and is not supplied: cowork-opus 'Cleaim[?]', cowork-fable 'Clea[?]n', and the 20th-century abstract compiler typed 'Clem?' with his own question mark. The probate clause names NO witnesses and mentions NO codicil.",
   "hand": "handwritten",
   "engine_targets": [
    "hh1810-p306-signature-probate"
