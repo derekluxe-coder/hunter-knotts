@@ -171,7 +171,44 @@ def iiif_crop(base_id, region, scale, dest):
     return dest
 
 
-def local_crop(path, region, scale, dest):
+def stretch_faint(im, lo_pct=0.5, hi_pct=60.0):
+    """Percentile contrast stretch for FAINT, low-contrast scans. OPT-IN ONLY.
+
+    20 Sep 2026. Run r0604 (the 1900 Monroe Twp nativity cells) was VOIDED on
+    both controls, and the reader's own diagnosis was the useful part: "the ink
+    is present, it's the crop's exposure that's destroying it", with a named
+    remedy - clip to roughly the 0.5-60th percentile of the grey histogram.
+    The same cells, autocontrast-stretched by hand, were legible. So the crop
+    pipeline, not the scan, was defeating the read.
+
+    WHY THIS IS OPT-IN AND RECORDED, NEVER AUTOMATIC: a stretch is a lossy,
+    non-invertible transform of the very evidence being read. Applied silently
+    it would let a reading cite a page while actually reading a picture the
+    record never saw, and a clipped histogram can erase a hairline stroke as
+    easily as reveal one - the exact failure this engine exists to prevent.
+    Callers must ask for it, and the caller writes `enhanced` into the ledger
+    so a later session can tell an enhanced read from a raw one and re-cut.
+    """
+    from PIL import Image, ImageOps
+    g = im.convert("L")
+    h = g.histogram()
+    total = sum(h)
+    lo_t, hi_t = total * lo_pct / 100.0, total * hi_pct / 100.0
+    run, lo, hi = 0, 0, 255
+    for v, n in enumerate(h):
+        run += n
+        if run <= lo_t:
+            lo = v
+        if run <= hi_t:
+            hi = v
+    if hi <= lo:                      # degenerate histogram: leave it alone
+        return im, None
+    lut = [0 if v <= lo else 255 if v >= hi else int(round((v - lo) * 255.0 / (hi - lo)))
+           for v in range(256)]
+    return g.point(lut), {"lo_pct": lo_pct, "hi_pct": hi_pct, "lo": lo, "hi": hi}
+
+
+def local_crop(path, region, scale, dest, enhance=False):
     """Crop from a local image (Matricula scans, preprocessed variants).
 
     Returns (dest, region_actually_read). 18 Sep 2026: it used to return dest
