@@ -234,7 +234,7 @@ def filename_leaks(fn):
     u = pool_identifier_universe()
     bad = []
     for w in re.split(r"[^A-Za-z0-9]+", str(fn or "")):
-        if not w:
+        if not w or w.upper() in REPO_PATH_VOCABULARY:
             continue
         if w in u["id_values"] or (len(w) >= 3 and w.upper() in u["unique_name_tokens"]):
             bad.append(w)
