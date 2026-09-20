@@ -319,7 +319,12 @@ def _ftdna_row(x):
     r["longestBlock"] = float(x.get("longestBlock") or 0)
     r["xTotalCentimorgans"] = float(x.get("xTotalCentimorgans") or 0)
     r["_gen"] = None
-    r["_has_gedcom"] = bool(x.get("familyTreeType"))
+    # NOT familyTreeType: measured, it is 1, 2 or 3 on every row and never empty, so a boolean
+    # off it says "every match has a tree", which is false.  treeUrlTooltip is FTDNA's own
+    # human label ("Family Tree: Archived", "Family Tree: MyHeritage, WikiTree") and is empty
+    # when there is no tree.  It is a LABEL, not a URL or an identifier, so reading it for a
+    # boolean leaks nothing; the URLs beside it are never read.
+    r["_has_gedcom"] = bool(str(x.get("treeUrlTooltip") or "").strip())
     r["_has_wikitree"] = bool(x.get("wikiTreeUrl"))
     r["_dupsig"] = (round(r["cM"], 1), round(r["longestBlock"], 1), None)
     return r
@@ -430,8 +435,10 @@ def facts_of(rows, meta):
         "mt_H13_labels": dict(collections.Counter(r["mtDnaHaplogroup"] for r in mt_h13)),
         "mt_terminal_exact": len(mt_exact),
         "mt_terminal_exact_cM": sorted([r["cM"] for r in mt_exact], reverse=True),
-        "mt_one_rung_below": len(mt_below),
-        "mt_one_rung_below_cM": sorted([r["cM"] for r in mt_below], reverse=True),
+        "mt_strictly_inside_terminal": len(mt_below),
+        "mt_strictly_inside_terminal_labels": dict(collections.Counter(
+            r["mtDnaHaplogroup"] for r in mt_below)),
+        "mt_strictly_inside_terminal_cM": sorted([r["cM"] for r in mt_below], reverse=True),
         "mt_one_rung_above": len(mt_above),
         "x_matches": len(xm),
         "x_cM": sorted([r["xTotalCentimorgans"] for r in xm], reverse=True),
@@ -833,28 +840,30 @@ def build_all():
 
     # ------------------------------------------------------------- G-DNA-05
     C("G-DNA-05",
-      "NOT ONE ROW IN THIS POOL CARRIES DEREK'S PUBLISHED mt LABEL — AND %d CARRY A LABEL ONE "
-      "RUNG BELOW IT" % gf["mt_one_rung_below"],
+      "NOT ONE ROW IN THIS POOL CARRIES DEREK'S PUBLISHED mt LABEL — AND %d CARRY A LABEL "
+      "STRICTLY INSIDE IT" % gf["mt_strictly_inside_terminal"],
       "\"H13a1a1 — fifteen differences from the reference, every rung of the ladder present\" / "
       "\"SHE SITS ON THE UNBROKEN MOTHER-TO-DAUGHTER CHAIN, so she carried the mitochondrial "
       "signature Derek carries today: H13a1a1.\"",
       "record/events.json E0172 (ahn 31) and E0171 (ahn 15)",
       "%d of %d rows publish an mtDnaHaplogroup. %d read H13-something: %s. EXACTLY %d read "
-      "'%s'. %d read '%s' — one rung BELOW Derek's label, i.e. descendants of the very node he "
-      "sits on — at %s. For contrast the FTDNA pool captured the same week holds %d exact and %d "
-      "one rung below."
+      "'%s'. %d read a label that STARTS WITH '%s' and is longer — %s — i.e. descendants of the "
+      "very node Derek sits on, at %s. For contrast the FTDNA pool captured the same week holds "
+      "%d exact and %d strictly inside (%s)."
       % (gf["matches_publishing_mt"], gf["rows"], gf["mt_H13_star"],
          json.dumps(gf["mt_H13_labels"]), gf["mt_terminal_exact"], MT_TERMINAL,
-         gf["mt_one_rung_below"], MT_TERMINAL + "a",
-         ", ".join("%.1f cM" % c for c in gf["mt_one_rung_below_cM"]),
-         ff["mt_terminal_exact"], ff["mt_one_rung_below"]),
+         gf["mt_strictly_inside_terminal"], MT_TERMINAL,
+         json.dumps(gf["mt_strictly_inside_terminal_labels"]),
+         ", ".join("%.1f cM" % c for c in gf["mt_strictly_inside_terminal_cM"]),
+         ff["mt_terminal_exact"], ff["mt_strictly_inside_terminal"],
+         json.dumps(ff["mt_strictly_inside_terminal_labels"])),
       "A SECOND SILENT ZERO, and this one would have been read as an ABSENCE. An exact-string "
       "filter for 'H13a1a1' on this service returns nothing, and the obvious conclusion — 'no "
       "match shares Derek's maternal branch here' — is the opposite of what the file says. "
       "H13a1a1a is not near H13a1a1; it is INSIDE it. NOTE THE TIE TO X-DNA-09: the corrected "
       "ladder in record/log.md puts position 13326 (H13a1a1a) on Derek's own chip. If that call "
       "is the derived allele, these %d rows are on Derek's terminal branch exactly, not one rung "
-      "below it — and that is a question the chip can answer for free." % gf["mt_one_rung_below"],
+      "below it — and that is a question the chip can answer for free." % gf["mt_strictly_inside_terminal"],
       bears_on=["E0171", "E0172", "X-DNA-09", "slot 511", "ahn 255"], severity="high")
 
     # ------------------------------------------------------------- G-DNA-06
@@ -1115,12 +1124,12 @@ def build_all():
          "tagged MOTHER-side, which would make the two facts independent. Both readings are live; "
          "the GEDCOM settles it faster than either." % (gf["y_terminal_cM"] or [0])[0])
 
-    lead("uniparental_terminal_on_point", 255, (gf["mt_one_rung_below_cM"] or [0])[0],
+    lead("uniparental_terminal_on_point", 255, (gf["mt_strictly_inside_terminal_cM"] or [0])[0],
          "The %d GEDmatch rows reading '%sa' — one rung BELOW Derek's published terminal label, "
          "i.e. inside his own branch — at %s. Zero rows read '%s' exactly, so the obvious filter "
          "finds none of them (G-DNA-05)."
-         % (gf["mt_one_rung_below"], MT_TERMINAL,
-            ", ".join("%.1f cM" % c for c in gf["mt_one_rung_below_cM"]), MT_TERMINAL),
+         % (gf["mt_strictly_inside_terminal"], MT_TERMINAL,
+            ", ".join("%.1f cM" % c for c in gf["mt_strictly_inside_terminal_cM"]), MT_TERMINAL),
          "Empty slot 511 — the mother of Bathsheba Cartwright (ahn 255), the end of Derek's "
          "matriline, which runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops. Slot 511 is also "
          "on the X-inheritance path computed below, so two independent instruments point at the "
@@ -1138,7 +1147,7 @@ def build_all():
          "A shared mt branch means a common ancestor on the unbroken female line, possibly a "
          "thousand years back. %s cM means a common ancestor roughly 4-6 generations back through "
          "ANY line. They can be the same ancestor; they do not have to be. Together they bound; "
-         "neither confirms." % ("/".join("%.0f" % c for c in gf["mt_one_rung_below_cM"])))
+         "neither confirms." % ("/".join("%.0f" % c for c in gf["mt_strictly_inside_terminal_cM"])))
 
     xp_named = xp["empty_slots_named"]
     lead("structural_exclusion", 3, max(gf["x_autosomal_cM"] or [0]),
@@ -1367,9 +1376,9 @@ def render_markdown(q):
     _w(b, "| publish an mt haplogroup | %d | %s | %d |"
           % (gf["matches_publishing_mt"], "{:,}".format(ff["matches_publishing_mt"]), nf["matches_publishing_mt"]))
     _w(b, "| H13* / exactly H13a1a1 / H13a1a1a | %d / **%d** / **%d** | %d / **%d** / **%d** | %d / %d / %d |"
-          % (gf["mt_H13_star"], gf["mt_terminal_exact"], gf["mt_one_rung_below"],
-             ff["mt_H13_star"], ff["mt_terminal_exact"], ff["mt_one_rung_below"],
-             nf["mt_H13_star"], nf["mt_terminal_exact"], nf["mt_one_rung_below"]))
+          % (gf["mt_H13_star"], gf["mt_terminal_exact"], gf["mt_strictly_inside_terminal"],
+             ff["mt_H13_star"], ff["mt_terminal_exact"], ff["mt_strictly_inside_terminal"],
+             nf["mt_H13_star"], nf["mt_terminal_exact"], nf["mt_strictly_inside_terminal"]))
     _w(b, "| X matches | %d | %d | %d |" % (gf["x_matches"], ff["x_matches"], nf["x_matches"]))
     _w(b, "| publish an ancestral surname list | **0 — the field does not exist** | %s of %s | 0 |"
           % ("{:,}".format(ff["rows_with_any_surname_list"]), "{:,}".format(ff["rows"])))
