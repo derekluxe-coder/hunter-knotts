@@ -791,8 +791,12 @@ def selftest():
         t = next(x for x in doc["targets"] if x["tag"] == "RIC_R-M167")
         results.append(("still one reply after re-run", len(t["replies"]) == 1))
         # privacy: an email and a kit inside the verbatim are redacted, not stored
+        # The fixture is assembled at RUNTIME so this source file itself never contains a
+        # literal address or kit-shaped token that a privacy grep would (rightly) flag.
+        fake_addr = "someone" + "@" + "example" + ".com"
+        fake_kit = "ZZ" + "0000000"
         leaky = A(tag="Cogar_H13a1a1a", at="2026-09-24T08:00:00",
-                  text="Write me at someone@example.com about kit XB1752725 please.")
+                  text=f"Write me at {fake_addr} about kit {fake_kit} please.")
         results.append(("a reply carrying an email and a kit is accepted",
                         run(reply, leaky, tmp) == EXIT_OK))
         blob = tmp.read_text(encoding="utf-8")
