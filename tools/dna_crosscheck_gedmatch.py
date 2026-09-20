@@ -1134,7 +1134,7 @@ def build_all():
           % (cl["widest_mother_side_span_Mb"], max(cl["mother_side_people"] or [0])),
           "\"TRIANGULATION_CLUSTERS.json — 60 shared-stretch clusters (3+ distinct people each) "
           "... clusters containing the X-certified mother-side man are MATERNAL piles by "
-          "arithmetic\" and \"[%s]: kinship placed by segment math, mother-side pile\" (the "
+          "arithmetic\" and \"%s: kinship placed by segment math, mother-side pile\" (the "
           "filename in the original names the match it placed, so it is replaced here by the "
           "same withheld reference G-DNA-11 uses; nothing else in the quote is changed)."
           % place_ref,
