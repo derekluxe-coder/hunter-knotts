@@ -15,3 +15,12 @@ checkpointed. Session cookies; no captcha encountered; no credentials stored.
   parent) · *LE XB1752725 20.8cM. FTDNA's crosscheck knew of 2 such men — this
   pool doubles the L001 lead set.
 - Top match: Brendan Barrett A757442, 400.5 cM (= the FTDNA 424cM stranger).
+
+## Added afternoon: SEGMENTS + TRIANGULATION
+- segments_20260919.json/.csv — 1,661 segment records, 958 distinct matches
+  (kit, chromosome, B37 start/end, cM, SNPs, name, sex). Source: Tier 1
+  Matching Segment Search, submitted through the page's own form.
+- TRIANGULATION_CLUSTERS.json — 60 shared-stretch clusters (3+ distinct
+  people each). First side-sorting signal: clusters containing the
+  X-certified mother-side man are MATERNAL piles by arithmetic; a
+  Hunter-surnamed match triangulates in the chr3 pile (paternal candidate).
