@@ -1,0 +1,35 @@
+{
+ "what": "Measured behaviour of GEDmatch's GEDCOM individual search (POST /GEDCOM/gen_search2.php), probed live on 20 Sep 2026 against GEDCOM 6214816 from an authenticated Tier-1 session.",
+ "why": "An excavation pass claimed the surname field carries an automatic trailing wildcard, so that 26 single-letter searches would enumerate a whole tree. That claim was WRONG in practice: single letters return 'No matches'. These are the measurements that replaced it, and they are what scratch/dna/capture_tools/gm_tree_pull.py is built on.",
+ "provenance": "TRANSCRIBED FROM THE PROBE RUN'S CONSOLE OUTPUT, not written by the script. scratch/dna/capture_tools/gm_tree_probe.py writes its JSON only after the whole loop, and the final probe (a search with no ged id, which searches every GEDCOM on the site) never returned inside 180 s, so the process died before the write. The console output it had already printed is recorded here verbatim. The script now writes incrementally so this cannot recur. Anything not directly observed is marked null rather than inferred.",
+ "probes": [
+  {"label": "last=Jones (known present)", "fields": {"primary_name_last": "Jones"}, "status": 200, "html_bytes": 36291, "rows": 42, "nomatch": false},
+  {"label": "last=Jones exact=1", "fields": {"primary_name_last": "Jones", "primary_name_last_exact_match": "1"}, "status": 200, "html_bytes": 36291, "rows": 42, "nomatch": false},
+  {"label": "last=Jon (prefix)", "fields": {"primary_name_last": "Jon"}, "status": 200, "html_bytes": 36291, "rows": 42, "nomatch": false},
+  {"label": "last=Jo (prefix)", "fields": {"primary_name_last": "Jo"}, "status": 200, "html_bytes": 56640, "rows": 168, "nomatch": false},
+  {"label": "last=J (single letter)", "fields": {"primary_name_last": "J"}, "status": 200, "html_bytes": 30227, "rows": 3, "nomatch": false},
+  {"label": "last=J*", "fields": {"primary_name_last": "J*"}, "status": 200, "html_bytes": 30227, "rows": 3, "nomatch": false},
+  {"label": "last=J%", "fields": {"primary_name_last": "J%"}, "status": 200, "html_bytes": 30227, "rows": 3, "nomatch": false},
+  {"label": "last=%", "fields": {"primary_name_last": "%"}, "status": 200, "html_bytes": 29293, "rows": 0, "nomatch": false, "text_head": "ERROR: You must specify a last name for the primary individual."},
+  {"label": "last=*", "fields": {"primary_name_last": "*"}, "status": 200, "html_bytes": 29293, "rows": 0, "nomatch": false, "text_head": "ERROR: You must specify a last name for the primary individual."},
+  {"label": "all blank (ged only)", "fields": {}, "status": 200, "html_bytes": 29293, "rows": 0, "nomatch": false, "text_head": "ERROR: You must specify a last name for the primary individual."},
+  {"label": "first=a only", "fields": {"primary_name_first": "a"}, "status": 200, "html_bytes": 29293, "rows": 0, "nomatch": false, "text_head": "ERROR: You must specify a last name for the primary individual."},
+  {"label": "sex=M only", "fields": {"primary_sex": "M"}, "status": 200, "html_bytes": 29293, "rows": 0, "nomatch": false, "text_head": "ERROR: You must specify a last name for the primary individual."},
+  {"label": "birth_place=Ontario", "fields": {"primary_birth_place": "Ontario"}, "status": 200, "html_bytes": 29293, "rows": 0, "nomatch": false, "text_head": "ERROR: You must specify a last name for the primary individual."},
+  {"label": "last=Jones, no ged id", "fields": {"primary_ged_search_id": "", "primary_name_last": "Jones"}, "status": null, "html_bytes": null, "rows": null, "nomatch": null, "text_head": "NO RESPONSE WITHIN 180 s — killed the probe process. Omitting the ged id searches every GEDCOM on the site. Never do this."},
+  {"label": "last=m (single letter, from the abandoned first sweep)", "fields": {"primary_name_last": "m"}, "status": 200, "html_bytes": 29936, "rows": 0, "nomatch": true, "text_head": "No matches.  Use your back button to try again.  Try using looser search parameters."}
+ ],
+ "rules_derived": [
+  "A last name is REQUIRED. Blank, '%' and '*' all return 'ERROR: You must specify a last name for the primary individual.' There is therefore NO blank-enumeration route and no wildcard character.",
+  "Matching is by PREFIX and needs 2+ characters to behave as one: 'Jo' -> 168 rows, 'Jon' -> 42, 'Jones' -> 42, but 'J' -> 3 and single letters like 'm' -> 'No matches'. An alphabet sweep must therefore use TWO-letter prefixes (aa..zz), not single letters.",
+  "primary_name_last_exact_match=1 made no difference on 'Jones' (42 rows either way) in this tree; its effect on a surname that is a prefix of a longer one was not isolated, so it is left unset by the puller.",
+  "Omitting primary_ged_search_id searches every GEDCOM on the site and does not return within 180 s. Always pass the ged id.",
+  "Individual ids are NOT always 'I<n>': GEDCOM 8014119 uses 'P<n>'. A reference regex anchored on 'I' reads that whole tree as empty."
+ ],
+ "not_measured": [
+  "Whether a result cap exists. The largest observed result set was 'Moore' at 333 raw rows (111 individuals x 3 row variants) and 'Jo' at 168 rows; no response announced truncation, but no probe deliberately exceeded a suspected cap.",
+  "Whether the prefix match is anchored at the start of the surname only, or also matches mid-string.",
+  "Whether the father_* and mother_* field blocks narrow results as expected — none was exercised."
+ ],
+ "blocked_after": "HTTP 403 site-wide (GEDmatch bot detection) began partway through the follow-on alphabet sweep. See scratch/INFRASTRUCTURE_DEBTS.md, DEBT-09. No further probing until it clears."
+}

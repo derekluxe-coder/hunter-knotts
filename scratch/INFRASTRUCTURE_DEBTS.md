@@ -192,3 +192,43 @@ better documented than legacy TrpServer. Not urgent; broker stays legacy.
 caveman.so and mywrittenword.com (cited by the blueprint report) are content
 farms; the underlying arXiv 2606.22528 is real and is the only source to
 cite for Governance Decay numbers.
+
+## DEBT-09 — GEDmatch WAF block, 20 Sep 2026 (CAUSED BY THIS PROJECT'S AUTOMATION)
+
+**What happened.** A tree-enumeration sweep against `GEDCOM/gen_search2.php` sent roughly
+130 form POSTs in about 15 minutes (64 chart-surname terms x 2 GEDCOMs, then 107 two-letter
+alphabet prefixes) at a 3.5 s nominal pace. GEDmatch's bot detection then returned HTTP 403
+to EVERY request, and now returns 403 for ordinary page loads on `app.gedmatch.com` too —
+`select.php` and `GEDCOM/gen_search1.php` both redirect to `https://www.gedmatch.com/error-403/`.
+The error page reads: *"Our security system thinks you are a bot, or you are using
+software/scripts and your account has been disabled. Please contact our support team."*
+(That sentence is the static description of GEDmatch's generic 403 page, so it is not by
+itself proof that the account is permanently disabled — but the block is real and site-wide.)
+
+**Cost.** Tier 1 is a paid month running to 2026-10-18. While the block holds, every
+remaining GEDmatch capture route is shut: the full tree enumeration, `individual_detail.php`
+walks, one-to-one compares, and any re-pull at a lower cM threshold.
+
+**Two distinct failures, both mine:**
+1. **Pacing.** 3.5 s between POSTs is far above human reading speed for a form that a person
+   submits once every minute or two. The earlier captures that succeeded were a few hundred
+   requests spread over hours; this was a burst.
+2. **A block was banked as data.** `gm_tree_pull.py` recorded all 107 HTTP 403 responses as
+   `rows: 0` and wrote them to the checkpoint. The tree therefore read as "these 107 surname
+   prefixes contain nobody" when the truth was "we were refused 107 times". A negative result
+   and a refusal had the same shape on disk — the precise failure the house rule *gate on the
+   artifact, and check the source of truth* exists to prevent.
+
+**Fixed already:**
+- `gm_tree_pull.py` now hard-stops the run on 401/403/429/503 and banks nothing for that term.
+- The 107 poisoned term records were deleted from the checkpoint, so a resume re-tries them
+  rather than trusting a refusal as absence.
+- `tools/login_recipes.py` gained a calibrated `gedmatch` recipe (Auth0 two-step) so a dead
+  session re-authenticates unattended instead of waiting for a human.
+
+**Still owed:**
+- Do not touch `app.gedmatch.com` until the block clears. Verify with ONE request, not a sweep.
+- Re-pace any future GEDmatch sweep to <= 1 request per 20-30 s with a hard daily ceiling,
+  and make the ceiling a constant in the tool rather than a habit in a session.
+- If the block persists, Derek contacts support@gedmatch.com. The activity was a subscriber
+  reading his own match data through the site's own forms; it was too fast, not deceptive.
