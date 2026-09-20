@@ -1157,7 +1157,8 @@ def build_all():
                    ("rows >= 20 cM", "cM_ge_20"), ("top row cM", "top_cM"),
                    ("terminal-branch Y rows", "y_terminal_branch"),
                    ("exact-" + MT_TERMINAL + " rows", "mt_terminal_exact"),
-                   ("X rows", "x_matches"),
+                   ("X rows (FTDNA's own isXMatch flag)", "x_matches"),
+                   ("X rows (X cM > 0)", "x_rows_x_cM_gt_zero"),
                    ("bucketType non-null", "rows_with_bucketType"),
                    ("sharedSegments non-zero", "rows_with_sharedSegments")]
         moved = ["%s %s -> %s" % (lbl, prev[k], ff[k]) for lbl, k in tracked if prev[k] != ff[k]]
