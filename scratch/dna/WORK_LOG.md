@@ -272,3 +272,21 @@ father/mother fields) to learn WHICH Hunter line his tree carries; then the
 same probe for Jones/Moore/Stephens/Knott in tree 6214816. This is the L001
 father-line question's best live lead.
 BLOCKED: none for this recipe. GEDmatch session was alive throughout.
+
+## RIC TREE WALK COMPLETE (follow-up, same morning)
+The rare-Y mans tree skeleton, as far as privacy permits:
+- Dead, documented lines: LOVE of St. Martins, New Brunswick (Robert Allan II
+  Love 1910-1983; Dale Alayne Love 1936); MOORE incl. Charles Stone Moore b.8
+  May 1826 Moore's Station; CURRIE (Charles David Currie); VESSEY.
+- KNOTT present as a DEAD individual: Robert Knott b.~1850 ONTARIO, CANADA,
+  d.1930 (individual I5856) — compare against the record's Knott line: is
+  Derek's Knott family American-born or does it touch Canada? OPEN QUESTION
+  for the record session with a precise document lead.
+- HUNTER individuals (I2192-94) sit behind the living-privacy wall; their
+  visible dead ancestor so far is the Love line. Which Hunter family they
+  descend from = answerable only by the approved letter to RIC.
+Files: RIC_TREE_HUNTER_LINE.json, RIC_TREE_MORE_SURNAMES.json.
+NEXT: (1) record session checks Robert Knott b.~1850 Ontario against the
+record's Knott line; (2) the letter to RIC (already approved+drafted) now
+carries the tree questions; (3) same dead-surname probes for the other
+three rare-branch mens trees if any exist (only Eloie P3 known).
