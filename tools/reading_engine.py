@@ -325,8 +325,30 @@ def parse_seen_by(out: str):
     return m.group(1).strip() if m else None
 
 
+def _claude_exe():
+    """Resolve the claude CLI to a real path BEFORE spawning it.
+
+    On Windows the CLI is installed by npm as claude.cmd (plus an extensionless
+    shim). subprocess.run() does NOT consult PATHEXT, so the bare name "claude"
+    raises FileNotFoundError [WinError 2] even though `which claude` finds it -
+    which made every in-process reader run die at the spawn, with a traceback
+    that looked like a missing install rather than a name-resolution bug.
+    shutil.which() DOES consult PATHEXT, so it returns the .cmd and the spawn
+    works. Fail loudly and by name if it genuinely is not installed.
+    """
+    exe = shutil.which("claude")
+    if not exe:
+        raise FileNotFoundError(
+            "reading_engine: the 'claude' CLI is not on PATH, so no in-process "
+            "reader can run. Install it, or use an external reader "
+            "(--reader cowork-opus / cowork-fable), which builds the blind "
+            "folder and prints PENDING instead of spawning anything.")
+    return exe
+
+
 def run_claude(reader, prompt, run_dir):
-    cmd = ["claude", "-p", prompt, "--model", READERS[reader]["model"], "--allowedTools", "Read"]
+    cmd = [_claude_exe(), "-p", prompt, "--model", READERS[reader]["model"],
+           "--allowedTools", "Read"]
     eff = READERS[reader]["effort"]
     if eff:
         cmd += ["--effort", eff]
