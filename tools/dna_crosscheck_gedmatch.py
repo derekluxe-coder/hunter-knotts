@@ -5,7 +5,8 @@
 WHY THIS FILE EXISTS (20 Sep 2026).  tools/dna_crosscheck.py was built on 17 Sep for ONE pool:
 dna/ftdna/matches_20260904.json.  It hardcodes that path at module level and its load_matches()
 understands only that file's container key.  A second pool arrived on 19 Sep — 1,900 GEDmatch
-Tier-1 One-To-Many rows for kit BU9009224 — and a third capture of the FTDNA pool with it.
+Tier-1 One-To-Many rows for Derek's kit (number held privately, per the record's 28 Aug 2026
+privacy correction) — and a third capture of the FTDNA pool with it.
 Three pools, three shapes, and a project whose standing rule is that a number must be
 re-derivable from the artefact it is cited to.
 
