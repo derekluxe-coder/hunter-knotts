@@ -5583,5 +5583,32 @@
     "basis": "context"
    }
   ]
+ },
+ {
+  "id": "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg",
+  "image": "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg",
+  "thumb": "mediacat/393_t.jpg",
+  "on_server": true,
+  "route_id": "RT0044",
+  "captured": "2026-09-20T17:30:40",
+  "caption": "CAPTURED 20 Sep 2026 17:30 ET at native resolution (3076x2727) from Matricula, Mechenried volume 03160 Taufen, frame 01_0013, under route RT0044 (check P: the route was logged at 17:30:07, thirty-three seconds before the capture). THE BAPTISM OF KASPAR BRUENNER, ahn 330 - a document this record has never held. Two-page opening: the verso carries no folio number and opens '16. December . 1751.', then the year heading '1752'; the recto is numbered 'f. 17.' and runs Martius to Junius 1752. THE TARGET IS THE LAST ENTRY UNDER APRILIS, before the Majus heading, place column 'Humbrechtsh:', day 26. WHY IT IDENTIFIES ahn 330: his parents married at Humbrechtshausen in August 1751 (media/232) and this is their first child, born eight months later; he is therefore 23 at his marriage of February 1776 (media/228), which calls him 'Adolescens'. WHAT IT DOES NOT SAY, AND THIS IS THE POINT: THE MOTHER IS NAMED ONLY 'Margarethae', WITH NO MAIDEN SURNAME. That absence is MEASURED, not asserted - the reader cowork-fable reported on the pixels that columns 1880-1920 of the delivered crop hold nothing darker than 80 and that blank paper separates the last word from the gutter shadow. So this document does NOT settle C041 by naming; it settles it by SEQUENCE, together with the household reconstruction on folios 22, 35, 39 and 43. The earlier parish-index line 'Brueuer Joh. Caspar - 64' (media/215) points at folio 64, which was opened this session and is 1766 and BRUECKNER (media/222): an index is a finding aid, never the finding.",
+  "repository": "Dioezesanarchiv Wuerzburg via Matricula Online, volume 03160, Taufen, frame 01_0013 (frame map record/archives/matricula_03160_frames.json)",
+  "citation": "Pfarrmatrikel Mechenried, Taufen, fol. 17r, Aprilis 1752, Humbrechtshausen; Matricula 03160, frame 01_0013.",
+  "transcription": "Humbrechtsh: 26. post 8. Vesperti: natus et postridie baptizatus est, [one word struck through with a heavy bar, ~6-7 letters, opens with a capital P-or-B; ILLEGIBLE and not supplied] Joannes Casparus, Petri Bruenner et Margarethae Conj: filius legit: levabat Casparus B[l]uenner solut[us].",
+  "verified_against_image": "Read 20 Sep 2026. The parents' clause was cut as a blind controlled crop (region 2300,1365,650,70 at scale 3) and put to the required reader families with the same-page control word 'Mechenried' (region 1545,1160,215,40). cowork-fable, run r0603_20260920_182721: CONTROLS PASSED. It read 'Petri Bruenner' with every letter certain, counting the minims by stroke-crossing - six crossings at measured x-ranges = u+n+n, 'not 5, not 7' - and 'et Marg[a?]re[t?]hae'. It further measured that THE WRITING ENDS before the right-hand edge, which is what establishes the absence of a maiden surname. cowork-opus, run r0602_20260920_182721: DISPATCHED AND STILL PENDING at the time of registration. Until it returns and is ingested, this document carries ONE required family, not two, and no reading is registered in record/readings.json on its strength. A NOTE ON THE INK, recorded because it is a real observation and not smoothed away: the FATHER's surname is written with the scribe's short shouldered r (B-r-ue-n-n-e-r) while the GODFATHER's, one line below, is written with a tall looped ascender that the reader states the ink supports as l, not r (B-l-ue-n-n-e-r). Same family, two letterforms; transcribed as written per the policy already recorded on E0096.",
+  "people": [
+   {
+    "id": "P0195",
+    "basis": "event"
+   },
+   {
+    "id": "P0151",
+    "basis": "named"
+   },
+   {
+    "id": "P0152",
+    "basis": "named"
+   }
+  ]
  }
 ]
