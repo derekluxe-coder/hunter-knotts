@@ -9910,7 +9910,8 @@
    "media/221_Familienbuch_index_p6_BRUENNER_KASPAR_entry.jpg",
    "media/223_Familienbuch_household_sheet_p110_house42_ELTERN_format.jpg",
    "media/224_Familienbuch_household_sheet_p145_house30.jpg",
-   "media/228_Mechenried_marriages_folio39_1776_KASPAR_BRUENNER_marriage.jpg"
+   "media/228_Mechenried_marriages_folio39_1776_KASPAR_BRUENNER_marriage.jpg",
+   "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg"
   ],
   "notes": [],
   "kin_raw": null,
@@ -9933,6 +9934,31 @@
     "quote": "[folios 2,4,5] Barth · Glückert · Bayer · Schüßler · Weippert · Wiener · Rudolph · Klöffel · Schnauß · Linn",
     "note": "NO BRÜNNER MARRIAGE in 1747-1750. Generation XI on this line is not yet reached and is NOT claimed. Folios 1, 3 and 6-29 remain unread — see N014.",
     "read_by": "Read at 4x on 31 Aug 2026; the Latin naming Petrus Brüner 'quondam' and Margaretha 'p:m:' was read at that magnification.",
+    "person_id": "P0117"
+   },
+   {
+    "event_id": "E0346",
+    "type": "birth",
+    "person_ahn": 330,
+    "person_name": "Joannes Casparus Brünner (chart: Caspar Brünner, ahn 330)",
+    "date": "1752-04-26",
+    "date_precision": "day",
+    "place": "Humbrechtshausen (Humprechtshausen), parish of Mechenried",
+    "source_ids": [
+     "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "reading_id": "E0346-kaspar-1752-parents",
+    "reading_ids": [
+     "E0346-kaspar-1752-parents"
+    ],
+    "engine_targets": [
+     "E0347-kaspar-1752-parents"
+    ],
+    "quote": "Humbrechtsh: 26. post 8. Vesperti: natus et postridie baptizatus est, [one word struck through, ILLEGIBLE, not supplied] Joannes Casparus, Petri Brünner et Margarethae Conj: filius legit: levabat Casparus B[l]ünner solut[us].",
+    "basis": "THE BIRTH EVENT ahn 330 HAS NEVER HAD. Born after 8 in the evening of 26 April 1752 and baptised the following day at Humbrechtshausen; the legitimate son of Petrus Brünner and Margaretha. The parents' clause was read blind by BOTH required reader families with the same-page control 'Mechenried'; both controls passed and the engine's comparator reports both families resolved 'petri', 'brünner' and 'et' identically. See reading E0346-kaspar-1752-parents.",
+    "note": "WHY THIS IS ahn 330, AND WHY THE GRADE IS PROBABLE AND NOT CONFIRMED. The document does not say this child is the man who married in 1776; the identification is drawn across documents and is therefore a reasoned one. (1) SEQUENCE: his parents married at Humbrechtshausen in August 1751 (media/232) and this is their first child, born eight months later. (2) AGE: media/228 calls Kaspar 'Adolescens' at his marriage of February 1776; born April 1752 he is 23. (3) NAMES AND PLACE: father Petrus Brünner, mother Margaretha, village Humbrechtshausen - all three match media/228. WHAT THE DOCUMENT DOES NOT SAY, stated because it is the point of capturing it: THE MOTHER IS NAMED ONLY 'Margarethae', WITH NO MAIDEN SURNAME. CORRECTED 20 Sep after an adversarial check, because the first wording overstated what was measured. WHAT THE TWO CONTROLLED FAMILIES ACTUALLY MEASURED is that LINE 1 ENDS after 'Margarethae' (opus: blank paper x 1890-1925 before the gutter shadow; fable: columns 1880-1920 hold nothing darker than 80). Their crop did NOT include the START of the following line, so a maiden name that wrapped to line 2 would have been outside their image. That line begins 'Conj: filius legit:' - read by the orchestrator at 1.25x-2x, by the frame scanner at 4x-7x, and by the verifier of RV032 at 3x, all uncontrolled for that clause. So the ABSENCE OF A MAIDEN SURNAME IS WELL SUPPORTED BUT IT IS NOT A CONTROLLED TWO-FAMILY MEASUREMENT, and it must not be cited as one. Either way this entry does NOT resolve C041 by naming her, and a bare 'Margaretha' is what BOTH C041 positions predict. SAME NAME IS NOT SAME PERSON, and the trap is live on this page: the godfather of this very child is ANOTHER adult Casparus Brünner, unmarried in 1752. He cannot be ahn 330 - ahn 330 is the newborn, and a man already adult in 1752 would not be called 'Adolescens' in 1776 - but his existence is why this grade is PROBABLE. A separate contemporary Laurentius Brünner household is documented on folios 13, 25 and 38. WHAT WOULD RAISE OR OVERTURN THIS: a Humbrechtshausen burial for an infant Joannes Casparus Brünner between 1752 and 1776 would overturn it outright; a family-book household sheet naming Kaspar with his birth date would confirm it. PRIOR ART CORRECTED: the parish baptism index (media/215) carries the line 'Brüner Joh. Caspar - 64'. Folio 64 was opened this session and is the year 1766 and the surname BRÜCKNER (media/222). An index is a finding aid, never the finding; this entry is on folio 17, fourteen years earlier. ADDED 20 Sep, from the adversarial pass: the village holds several adult Bruenner men in this exact window, and at least three besides the newborn are called Caspar - 'Casparus B[l]uenner solutus' the godfather at this very baptism, 'Caspar Brunner upilio in Ballingshausen' (folio 29, May 1756), and 'Caspar Brunner filius Laurentij' (folio 26, Aug 1755). A separate Laurentius Bruenner + Susanna household runs on folios 25, 30 and 38, and a Nicolaus Bruenner 'pastor' stands godfather on folio 30. THE GRADE STAYS PROBABLE FOR THIS REASON and the identification of this newborn with the groom of 1776 is explicitly NOT claimed as established.",
+    "read_by": "Blind controlled crop at 3x native (region 2300,1365,650,70 on a 3076x2727 image) delivered to BOTH required reader families, 20 Sep 2026; both controls passed on the same-page word 'Mechenried'. Runs r0602_20260920_182721 (cowork-opus, confidence high) and r0603_20260920_182721 (cowork-fable). Each family magnified further within the crop - opus to 4.5x-16x, fable to 8x - and both counted the minims by stroke position rather than by gestalt. The orchestrator also read the whole entry at 1.25x and the parents' clause at 2x on the native frame before dispatch. Reading E0346-kaspar-1752-parents regenerates from its stored coordinates via crop.py --check.",
     "person_id": "P0117"
    },
    {
@@ -10043,7 +10069,16 @@
     "person_id": "P0117"
    }
   ],
-  "birth": null,
+  "birth": {
+   "date": "1752-04-26",
+   "precision": "day",
+   "place": "Humbrechtshausen (Humprechtshausen), parish of Mechenried",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg"
+   ],
+   "event_id": "E0346"
+  },
   "death": null,
   "marriage": {
    "date": "1776",
