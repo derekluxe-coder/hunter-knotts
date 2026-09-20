@@ -403,6 +403,11 @@ def facts_of(rows, meta):
                 and r["mtDnaHaplogroup"] != MT_TERMINAL]
     mt_above = [r for r in mt_pub if r["mtDnaHaplogroup"] == "H13a1a"]
     xm = [r for r in rows if r.get("isXMatch")]
+    # DUPLICATE-KIT TEST.  Only runs where the row carries all three quantitative fields — the
+    # third is GEDmatch's generation estimate, which FTDNA does not ship.  Where it cannot run,
+    # the three counts below are None, NOT zero: a zero would read as "no duplicates measured
+    # and none found", which is a claim this tool has not made about the FTDNA pool.
+    measurable = bool(rows) and rows[0]["_dupsig"][2] is not None
     sig = collections.Counter(r["_dupsig"] for r in rows)
     dup_groups = {k: v for k, v in sig.items() if v > 1 and k[2] is not None}
     # A duplicate-by-numbers group is much stronger evidence of one person twice when the two
