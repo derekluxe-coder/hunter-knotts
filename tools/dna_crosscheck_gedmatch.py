@@ -523,11 +523,22 @@ def facts_of(rows, meta):
     by_sig = collections.defaultdict(list)
     for r in rows:
         by_sig[r["_dupsig"]].append(r)
-    dup_named = 0
+    # TWO RULES, BOTH PRINTED.  "Share a name token" is ambiguous for a group of three or more,
+    # and the two readings give different numbers on this pool, so neither is left implicit:
+    #   any_pair  — at least ONE PAIR in the group shares a folded name key
+    #   all_rows  — at least one folded name key is common to EVERY row in the group
+    # any_pair is the looser and is the one the LIMITS line headlines; all_rows is printed beside
+    # it so the reader can see which was meant and re-derive both.
+    dup_named = dup_named_all = 0
     for k in dup_groups:
         v = by_sig[k]
         if any(v[i]["_keys"] & v[j]["_keys"] for i in range(len(v)) for j in range(i + 1, len(v))):
             dup_named += 1
+        common = set(v[0]["_keys"])
+        for r in v[1:]:
+            common &= r["_keys"]
+        if common:
+            dup_named_all += 1
     return {
         "rows": len(rows),
         "top_cM": cms[0] if cms else 0,
@@ -553,7 +564,15 @@ def facts_of(rows, meta):
             r["mtDnaHaplogroup"] for r in mt_below)),
         "mt_strictly_inside_terminal_cM": sorted([r["cM"] for r in mt_below], reverse=True),
         "mt_one_rung_above": len(mt_above),
+        # TWO RULES AGAIN, AND THEY DISAGREE ACROSS THE POOLS.  x_matches counts the isXMatch
+        # FLAG, which is the service's own on the FTDNA row and DERIVED (x_shared_cm > 0) on the
+        # GEDmatch row, because GEDmatch ships no flag.  x_rows_x_cM_gt_zero applies the GEDmatch
+        # rule to both pools.  On GEDmatch the two are identical by construction; on FTDNA they
+        # are not, and printing only the first put two different measurements in one table row.
         "x_matches": len(xm),
+        "x_matches_rule": ("derived: x_shared_cm > 0 (GEDmatch ships no isXMatch flag)"
+                           if measurable else "the service's own isXMatch flag"),
+        "x_rows_x_cM_gt_zero": sum(1 for r in rows if (r.get("xTotalCentimorgans") or 0) > 0),
         "x_cM": sorted([r["xTotalCentimorgans"] for r in xm], reverse=True),
         "x_autosomal_cM": sorted([r["cM"] for r in xm], reverse=True),
         "rows_with_any_surname_list": sum(1 for r in rows if r["_nsurnames"]),
@@ -566,6 +585,10 @@ def facts_of(rows, meta):
         "duplicate_excess_rows": (sum(v - 1 for v in dup_groups.values())
                                   if measurable else None),
         "duplicate_groups_also_sharing_a_name_token": dup_named if measurable else None,
+        "duplicate_groups_sharing_a_name_token_rule": "ANY PAIR in the group shares a folded "
+                                                      "name key",
+        "duplicate_groups_with_a_name_token_common_to_every_row": (dup_named_all if measurable
+                                                                   else None),
         "duplicate_test_applicable": measurable,
     }
 
@@ -1149,6 +1172,18 @@ def build_all():
       bears_on=["dna/gedmatch/NEW_vs_FTDNA_20260919.json"], severity="medium")
 
     # ------------------------------------------------------------- G-DNA-10
+    # THE COMPARISON MUST BE LIKE FOR LIKE.  Until the 20 Sep audit this card took
+    # max(matches_any_name_token) over ALL classes — which is James, 13 any-token and 0 as a
+    # final token, i.e. the card's own example of PURE FORENAME CONTAMINATION, not a surname
+    # count at all — and set it against a hardcoded 466, which is Jones.  Two different surnames,
+    # one of them not a surname count, in a sentence whose whole job is to say the two columns
+    # are not comparable.  Both sides of the comparison are now pulled from the SAME entry of
+    # published_vs_mine, and the forename-contamination maximum is reported separately as what it
+    # is.
+    _pvm = g["surname_join"]["published_vs_mine"]
+    _anchor = max(_pvm, key=lambda d: d["published_in_sources_json"])
+    _jr = g["surname_join"]["rows"]
+    _widest = max(_jr, key=lambda j: j["matches_any_name_token"]) if _jr else None
     C("G-DNA-10",
       "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE RE-DERIVED FROM THIS POOL AT ALL "
       "— IT CARRIES NO SURNAME LISTS",
@@ -1161,11 +1196,22 @@ def build_all():
       "surnames[] list, no maternalAncestorName, no paternalAncestorName and no separate "
       "lastName. ZERO of %d rows publish an ancestral surname list. The only name evidence is "
       "one display string, and %d of %d rows carry fewer than two usable tokens in it (%d carry "
-      "none at all). The largest chart-surname count this pool can produce is %d, against a "
-      "published FTDNA anchor of 466 for the same surname."
+      "none at all). LIKE FOR LIKE, ON ONE SURNAME: the largest anchor record/sources.json "
+      "publishes is %s %d over the FTDNA pool; the SAME surname returns %d rows here on any name "
+      "token and %d in the surname position — a ratio of about %d to 1 on one name, not a "
+      "disagreement about that name. Separately, and it is NOT a surname count: the largest "
+      "any-token count this pool produces for any chart class is %d (%s), of which %d sit in the "
+      "surname position, so that column is %s forename contamination and is reported here only "
+      "to show the size of the gap between the two columns."
       % (gf["rows"], gf["rows"] - gf["rows_with_two_or_more_name_tokens"], gf["rows"],
          gf["rows_with_no_usable_name_token"],
-         max([j["matches_any_name_token"] for j in g["surname_join"]["rows"]] or [0])),
+         _anchor["surname"], _anchor["published_in_sources_json"], _anchor["mine_any_token"],
+         _anchor["mine_final_token"],
+         int(round(_anchor["published_in_sources_json"] / max(1, _anchor["mine_any_token"]))),
+         _widest["matches_any_name_token"] if _widest else 0,
+         _widest["surname"] if _widest else "—",
+         _widest["matches_as_final_token"] if _widest else 0,
+         "pure" if _widest and _widest["matches_as_final_token"] == 0 else "largely"),
       "NOT A DISAGREEMENT — A DIFFERENT MEASUREMENT WEARING THE SAME WORD. The two pools' "
       "surname columns are not comparable and must never be added, averaged or differenced. "
       "A-DNA-04 recovered the FTDNA rule (a folded substring over five fields including "
