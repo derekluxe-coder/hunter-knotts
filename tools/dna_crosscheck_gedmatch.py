@@ -149,11 +149,32 @@ def assert_privacy_pool(blob, must_not_appear=()):
     """The FTDNA gate, then the GEDmatch-shaped identifiers it cannot see.
 
     Same design as dx.assert_privacy(): it tests for VALUES, and it fails the run rather than
-    emit.  The scope hole dx documents (the `normalisation` and
-    `surname_join.unrecorded_near_variants_NOT_folded` fields are statements about SPELLINGS and
-    are exempt from the NAME test only) is inherited unchanged; the VALUE tests below are not
-    scoped, so an email or a kit number anywhere in the output still fails."""
-    dx.assert_privacy(blob, must_not_appear=must_not_appear)
+    emit.
+
+    ONE THING THIS HAS TO DO THAT dx CANNOT, and it is not a loosening.  dx.assert_privacy()
+    exempts exactly two fields from its NAME test — `normalisation` and
+    `surname_join.unrecorded_near_variants_NOT_folded` / `.rule` — because those are statements
+    about SPELLINGS quoted out of record/ (which variants this tool folds and which it refuses
+    to fold), and a spelling that happens to coincide with some living person's surname must not
+    be censored out of a methods section or the join stops being auditable.  dx looks for those
+    fields at `blob["surname_join"]`.  This report nests one level deeper —
+    `blob["pools"][<pool>]["surname_join"]` — so dx's exemption never reached them and the gate
+    fired on the word "Stevens" inside its own explanation of why Stevens is NOT folded into
+    Stephens.  MEASURED, not guessed: that was the only name that tripped, and it tripped inside
+    `excluded_because`.  The fix applies dx's OWN exemption at this file's nesting depth and
+    nowhere else.
+
+    The VALUE tests stay unscoped and run over the COMPLETE output: an email, an eKit, a base64
+    token or a kit number anywhere in the blob — including inside an exempted field — still
+    fails the run.  That is why dx.assert_privacy is called twice below."""
+    name_view = json.loads(json.dumps(blob, ensure_ascii=False))
+    for p in (name_view.get("pools") or {}).values():
+        sj = p.get("surname_join")
+        if isinstance(sj, dict):
+            sj.pop("unrecorded_near_variants_NOT_folded", None)
+            sj.pop("rule", None)
+    dx.assert_privacy(name_view, must_not_appear=must_not_appear)   # NAME test, dx's own scoping
+    dx.assert_privacy(blob)                                         # VALUE tests, complete output
     s = json.dumps(blob, ensure_ascii=False)
     for pat, what in ((GEDMATCH_KIT, "a GEDmatch kit number"),
                       (GEDMATCH_MASKED_EMAIL, "a masked email address"),
