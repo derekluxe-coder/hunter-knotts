@@ -404,9 +404,16 @@ def seed(path=TRACKER):
         held = (M.get("y_haplogroup") if line == "father" else M.get("mt_haplogroup"))
         mismatch = None
         if asserted and held and asserted != held:
-            mismatch = (f"the approved letter tells this correspondent we share "
-                        f"{asserted}; the held 19 Sep pull records {held} for this row. "
-                        f"Measured mismatch - it changes what a reply can bound.")
+            if held.startswith(asserted):
+                mismatch = (f"UNDERSTATED: the letter names {asserted}; the held 19 Sep pull "
+                            f"records the more specific downstream branch {held} for this "
+                            f"row. The letter's claim is true and cautious.")
+            else:
+                mismatch = (f"NOT SUPPORTED BY HELD DATA: the letter tells this "
+                            f"correspondent we share {asserted}; the held 19 Sep pull "
+                            f"records {held} for this row, which is not that branch. This "
+                            f"changes what a reply from this person can bound, and the "
+                            f"letter should be corrected before it is sent.")
         prev = existing.get(tag, {})
         targets.append({
             "target_id": f"T{i}",
@@ -602,7 +609,7 @@ def reply(a, path=TRACKER):
             if r not in existing["route_ids"]:
                 existing["route_ids"].append(r)
         assert_privacy(doc, "REPLY_TRACKER.json")
-        write_atomic(str(path), doc, indent=2 if False else 1)
+        write_atomic(str(path), doc, indent=1)
         emit(f"already recorded: {reply_id} (idempotent, nothing duplicated"
              + (f"; routes now {existing['route_ids']}" if a.route else "") + ")")
         return EXIT_OK
@@ -690,16 +697,16 @@ def check(as_json=False, path=TRACKER):
     emit("a reply may AIM a hunt, EXCLUDE an alternative, BOUND a depth. It may not FILL, "
          "CLOSE, CONCLUDE or BLOCK a slot.")
     emit("")
-    emit(f"{'id':<4}{'tag':<22}{'line':<8}{'bears on':<22}{'status':<16}"
-         f"{'sent':<12}{'replied':<12}{'#':<3}")
-    emit("-" * 99)
+    emit(f"{'id':<4}{'tag':<22}{'line':<8}{'bears on':<22}{'status':<18}"
+         f"{'sent':<22}{'replied':<22}{'#':<3}")
+    emit("-" * 121)
     for t in ts:
         b = t["bears_on"]
         bears = (b["conflict_id"] or "-") + " / slot " + ",".join(str(s) for s in b["open_ahn_slots"])
-        emit(f"{t['target_id']:<4}{t['tag']:<22}{t['line']:<8}{bears:<22}{t['status']:<16}"
-             f"{str(t['date_sent'] or '-'):<12}{str(t['date_replied'] or '-'):<12}"
+        emit(f"{t['target_id']:<4}{t['tag']:<22}{t['line']:<8}{bears:<22}{t['status']:<18}"
+             f"{str(t['date_sent'] or '-'):<22}{str(t['date_replied'] or '-'):<22}"
              f"{len(t['replies']):<3}")
-    emit("-" * 99)
+    emit("-" * 121)
     by = {}
     for t in ts:
         by[t["status"]] = by.get(t["status"], 0) + 1
