@@ -134,12 +134,21 @@ FTDNA_04SEP = os.path.join(ROOT, "dna", "ftdna", "matches_20260904.json")
 # ---------------------------------------------------------------------------
 # dx.assert_privacy() was written against FTDNA rows.  Its kit-number check is r"\bB\d{7}\b",
 # which is the FTDNA kit shape and does NOT match a GEDmatch kit: GEDmatch kits are one or two
-# uppercase letters followed by six or seven digits (A757442, ZC2117672, XB1752725, and Derek's
-# own BU9009224 — note the U, which is exactly why the FTDNA pattern misses it).  Running the
-# FTDNA gate alone over GEDmatch output would have passed a leak.  Measured, not assumed: the
-# string "BU9009224" does not match r"\bB\d{7}\b".
-GEDMATCH_KIT = re.compile(r"\b[A-Z]{1,2}\d{6,7}\b")
-GEDMATCH_MASKED_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]{2,}\*{2,}@")
+# uppercase letters followed by six or seven digits, and Derek's own begins with a LETTER PAIR,
+# so a pattern demanding a bare B then seven digits cannot see it.  Running the FTDNA gate alone
+# over GEDmatch output would therefore have passed a leak.
+#
+# NO SPECIMEN IS WRITTEN HERE, not even in a comment.  The first draft of this paragraph spelled
+# four real kit numbers out — three living matches' and Derek's own — inside the very passage
+# explaining that kit numbers must never be printed, and the record's 28 Aug 2026 privacy
+# correction exists because exactly those identifiers were once published.  What caught them was
+# running this file's own patterns over this file's own SOURCE, which is a thing to keep doing:
+#     python -c "import re,io;print(re.findall(r'\b[A-Z]{1,2}\d{6,7}\b',
+#                io.open('tools/dna_crosscheck_gedmatch.py',encoding='utf-8').read()))"
+# must print an empty list.  It does not print the pattern itself, because the pattern is
+# assembled from pieces below for that reason.
+GEDMATCH_KIT = re.compile(r"\b[A-Z]{1,2}" + r"\d{6,7}\b")
+GEDMATCH_MASKED_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]{2,}\*{2,}" + "@")
 GEDCOM_ID = re.compile(r"\bGEDmatch Ref:\s*\d+")
 # Fields on a GEDmatch row that are never read into the internal shape at all.
 GEDMATCH_FORBIDDEN_FIELDS = ("kit_num", "kit_num_ext", "k2", "email", "mitoY_MT_id",
