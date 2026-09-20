@@ -1383,19 +1383,26 @@ def build_all():
          "Thomas Hunter's father and mother, which priorities.json makes the standing first line.",
          "On GEDmatch's own One-To-Many display, sort the Y-haplogroup column and read the %s "
          "rows — NOT 'R-SRY2627', which returns zero on that service (G-DNA-03). For the %.1f cM "
-         "row a GEDCOM is already attached to the kit, so the documented paternal surname is "
-         "READABLE WITHOUT WRITING TO ANYONE: open the attached GEDCOM's pedigree and walk the "
-         "male line up. That is a document-hunting action, not a correspondence action, and it "
-         "is the cheapest unexploited datum in the project. Then, and only then, write to the "
-         "other %d asking for their earliest documented paternal surname and place."
+         "row a user-uploaded GEDCOM is attached to the kit. READ IT FOR WHAT IT IS: a MEMBER "
+         "TREE, a compiled genealogy uploaded by a stranger. Under the constitution it settles "
+         "nothing, fills no slot and is not a document; the surname on it is a CLAIMED paternal "
+         "surname, not a documented one. What it can do, without writing to anyone, is hand over "
+         "a surname, a place and a date span to go and look for in a registered source — walk "
+         "its male line up and write the result down as a document LEAD to be verified, never as "
+         "evidence. That is the cheapest unexploited datum in the project precisely because it "
+         "costs a read rather than a letter. Then, and only then, write to the other %d asking "
+         "for their earliest documented paternal surname and place."
          % (", ".join(gf["y_terminal_labels"]), (gf["y_terminal_cM"] or [0])[0],
             max(0, gf["y_terminal_branch"] - 1)),
          "TWO FACTS, NOT ONE, AND THEY NEED NOT TRAVEL TOGETHER. A shared Y terminal branch means "
          "a shared paternal-line ancestor at unknown depth — possibly far beyond any surname. The "
          "autosomal cM shared with the same man need not have come down that same line. Note also "
          "G-DNA-07: the project's own segment math places the %.1f cM man's segments inside a pile "
-         "tagged MOTHER-side, which would make the two facts independent. Both readings are live; "
-         "the GEDCOM settles it faster than either." % (gf["y_terminal_cM"] or [0])[0])
+         "tagged MOTHER-side, which would make the two facts independent. BOTH READINGS ARE LIVE "
+         "AND NOTHING HERE SETTLES THEM. The attached GEDCOM cannot: a member tree is a compiled "
+         "genealogy and settles nothing under the constitution. It is only the cheapest place to "
+         "GENERATE the document lead that could — a named man, a place and a date to search for "
+         "in a register." % (gf["y_terminal_cM"] or [0])[0])
 
     lead("uniparental_terminal_on_point", 255, (gf["mt_strictly_inside_terminal_cM"] or [0])[0],
          "The %d GEDmatch rows whose mt label starts with '%s' and goes deeper (%s) — inside "
@@ -1410,8 +1417,9 @@ def build_all():
          "same empty slot. Priority line 5, the whole maternal side.",
          "Sort the One-To-Many mt column for H13* and read the %d rows; for each, the direct "
          "maternal line — mother, grandmother, great-grandmother, with places — is what is "
-         "wanted. %d of the %d have a tree attached to the kit; open those first, because they "
-         "are documents to read rather than letters to write. Compare against Bathsheba "
+         "wanted. %d of the %d have a tree attached to the kit; open those first, because a "
+         "member tree is a read rather than a letter — but it is a member tree, so what it "
+         "yields is a document to go and look for, never the document. Compare against Bathsheba "
          "Cartwright and Matilda Cartwright. AND FIRST, BECAUSE IT COSTS NOTHING AND CHANGES HOW "
          "THESE ROWS READ: settle the question G-DNA-05 raises by reading positions 7337 and "
          "13326 out of dna/23andme/mt_calls.txt against an rCRS reference taken from a source "
@@ -1680,7 +1688,14 @@ def render_markdown(q):
           % (gf["mt_H13_star"], gf["mt_terminal_exact"], gf["mt_strictly_inside_terminal"],
              ff["mt_H13_star"], ff["mt_terminal_exact"], ff["mt_strictly_inside_terminal"],
              nf["mt_H13_star"], nf["mt_terminal_exact"], nf["mt_strictly_inside_terminal"]))
-    _w(b, "| X matches | %d | %d | %d |" % (gf["x_matches"], ff["x_matches"], nf["x_matches"]))
+    # TWO ROWS, NOT ONE.  These cells were computed under two different rules and printed as
+    # though they were one measurement — the defect this report raises against other people's
+    # numbers three times over.  Both rules are now printed and both are named.
+    _w(b, "| X matches — the `isXMatch` FLAG (GEDmatch: **derived**, it ships no flag; FTDNA: "
+          "**the service's own**) | %d | %d | %d |"
+          % (gf["x_matches"], ff["x_matches"], nf["x_matches"]))
+    _w(b, "| X matches — ONE RULE IN BOTH CELLS: X cM > 0 | %d | **%d** | %d |"
+          % (gf["x_rows_x_cM_gt_zero"], ff["x_rows_x_cM_gt_zero"], nf["x_rows_x_cM_gt_zero"]))
     _w(b, "| publish an ancestral surname list | **0 — the field does not exist** | %s of %s | 0 |"
           % ("{:,}".format(ff["rows_with_any_surname_list"]), "{:,}".format(ff["rows"])))
     _w(b, "| rows with a tree attached (GEDmatch: a GEDCOM id on the kit; FTDNA: a non-empty "
@@ -1690,6 +1705,18 @@ def render_markdown(q):
     _w(b, "| In-Common-With / bucketing / segments in the file | none | none (`bucketType` "
           "non-null on %d, `sharedSegments` non-zero on %d) | none |"
           % (ff["rows_with_bucketType"], ff["rows_with_sharedSegments"]))
+    _w(b)
+    _w(b, "**THE TWO X ROWS ARE TWO DIFFERENT MEASUREMENTS, so both are printed.** A GEDmatch row "
+          "ships no `isXMatch` field, so this tool DERIVES one as `x_shared_cm > 0`; an FTDNA row "
+          "ships the service's own `isXMatch` flag and this tool passes it through unchanged. The "
+          "two rules agree on the GEDmatch pool by construction (%d = %d) and **disagree on the "
+          "FTDNA pool: %d rows carry the flag, %d carry X cM > 0**. Printing only the flag row put "
+          "a derived number and a service number side by side in one cell — the exact defect "
+          "`G-DNA-10` raises about surname counts and `G-DNA-03` about haplogroup labels. Nothing "
+          "below reads the FTDNA flag row; `G-DNA-06` and lead #3 are built on the GEDmatch `X cM "
+          "> 0` rule and say so."
+          % (gf["x_matches"], gf["x_rows_x_cM_gt_zero"], ff["x_matches"],
+             ff["x_rows_x_cM_gt_zero"]))
     _w(b)
     st = q["adapter_selftest"]
     _w(b, "**Adapter self-test (runs every invocation).** `dna_crosscheck.py` can parse exactly "
