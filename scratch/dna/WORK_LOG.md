@@ -248,3 +248,10 @@ crosscheck list). ~500 people sorted into maternal family bunches.
 REMAINING in this section: 4 one-to-one compares (v_compare2 live-form
 pattern now proven), official Triangulation tool, People-match-both for the
 two R-M167 anchors. All queued; session pattern documented.
+
+## TOOL SWEEP COMPLETE — every GEDmatch tool captured or run
+Surname Matches (chart surnames x DNA cousins' trees: 793 rows + CSV),
+Admixture heritage (mdlp, table + screenshot), 3D browser (captured),
+MKA autosomal matrix (9 rare-branch kits), AutoCluster (ran; diagram
+renders as canvas — placeholder noted as the one imperfect artifact),
+plus the earlier eleven. Ledger updated in MASTER_STATE.md.
