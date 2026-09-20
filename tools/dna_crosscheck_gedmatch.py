@@ -314,6 +314,33 @@ Y_UPSTREAM_OF_TERMINAL = ("ZZ12", "Z209", "Z195", "Z198", "DF27")
 # H13a1a1a is on Derek's branch, not merely near it.  H13a1a is one rung ABOVE.
 MT_TERMINAL = "H13a1a1"
 
+# ---------------------------------------------------------------------------
+# WHAT A cM FIGURE DOES AND DOES NOT FIX — the one CITED, not re-derived, statement in this file.
+# ---------------------------------------------------------------------------
+# Until the 20 Sep 2026 audit this tool converted a cM figure straight into a generation band
+# ("At these cM values the common ancestor sits among Derek's grandparents or great-grandparents,
+# ahn 4-15") and then used that conversion to rule out the possibility that those rows bear on an
+# EMPTY slot.  That is a probability distribution written down as a fact, and it was load-bearing:
+# the conclusion "these rows cannot FILL anything" rested on it entirely.
+#
+# THIS TOOL HAS NO SHARED-cM REFERENCE TABLE ON DISK, so unlike every other number in this report
+# the range below CANNOT be re-derived from the captures.  It is flagged as a citation wherever
+# it is printed, and it is deliberately stated as a WIDE band rather than a point estimate.
+# SOURCE: Blaine T. Bettinger, The Shared cM Project version 4.0 (March 2020), as published in
+# the DNA Painter "Shared cM Project" tool — the standard reference for the observed distribution
+# of total shared autosomal cM by relationship.  Anyone checking this report should check that
+# table, not this sentence.
+CM_BAND_CITATION = (
+    "CITED, NOT RE-DERIVED — no shared-cM reference table is on this disk. A single total-cM "
+    "figure is a probability distribution over many relationships, not a generation. Around "
+    "100-300 cM the published distributions (Bettinger, The Shared cM Project v4.0, 2020, as "
+    "published by DNA Painter) overlap second cousin, second cousin once removed, half second "
+    "cousin, third cousin and fourth cousin and their removed forms — whose common ancestors sit "
+    "anywhere from Derek's great-grandparent band (ahn 8-15) to his 3x-great-grandparent band "
+    "(ahn 32-63) and beyond. A cM value therefore BOUNDS how far back the shared ancestor can "
+    "be; it never picks a generation, and it can NEVER be used to rule out that a row bears on "
+    "an empty slot.")
+
 
 def _y_class(label):
     """'exact terminal' / 'upstream DF27' / 'other' / None — for ONE published Y label."""
@@ -1412,15 +1439,18 @@ def build_all():
          "which are maternal but off the X path, so an X match cannot speak to them however "
          "maternal it looks."
          % ", ".join("%d (beside %s)" % (a, nme) for a, nme in xp_named),
-         "This match is also >= 100 cM, which puts the common ancestor inside the generations the "
-         "chart already names — so the document-hunting action is not 'find who this is' but "
-         "'test what is already there': take the %.1f cM figure to the maternal grandparent band "
-         "and ask which named couple can carry it. Concretely, pull the one-to-one segment "
+         "This match is also >= 100 cM. THAT DOES NOT PUT THE COMMON ANCESTOR IN ANY NAMED "
+         "GENERATION — an earlier draft of this card said it did, and it is withdrawn. %s What "
+         "the X segment DOES do is exclude the entire paternal side by arithmetic, and that "
+         "exclusion is what makes this lead worth running: the action is not 'find who this is' "
+         "but 'test the X path that is already there': carry the %.1f cM figure ALONG THE SLOT "
+         "LIST ABOVE and ask, band by band, which named couple could carry it and which empty "
+         "slot could. Concretely, pull the one-to-one segment "
          "comparison for that kit and check whether any segment falls on the X at all beyond the "
          "%.0f cM already reported; an X segment's CHROMOSOMAL POSITION narrows the slot list "
          "above further, and the Tier-1 segment file already on disk can be re-queried for it "
          "without contacting anyone."
-         % (max(gf["x_autosomal_cM"] or [0]), max(gf["x_cM"] or [0])),
+         % (CM_BAND_CITATION, max(gf["x_autosomal_cM"] or [0]), max(gf["x_cM"] or [0])),
          "This is the one place in either pool where DNA gives a hard EXCLUSION rather than a "
          "suggestion, which is why it outscores much larger autosomal matches. The exclusion is "
          "sound even if G-DNA-06 is right that the two rows are one person.")
@@ -1433,27 +1463,35 @@ def build_all():
         lead("autosomal_close_enough_to_place", 4, new100[0]["cM"],
              "%d rows of >= 100 cM that are in the NEW split — they have no counterpart in the "
              "FTDNA pool at all: %s. The FTDNA pool, the only pool the record has ever been "
-             "checked against, holds exactly %d row above 100 cM. So this pool roughly %s the "
-             "number of matches close enough to be placed against a named generation."
+             "checked against, holds exactly %d row above 100 cM. So this pool multiplies the "
+             "count of rows above 100 cM by about %d — that, and only that, is the measured "
+             "claim: a cM figure does not place anyone against a generation."
              % (len(new100), ", ".join("%.1f cM (largest segment %.1f)" % (r["cM"], r["longestBlock"])
                                        for r in new100), ff["cM_ge_100"],
-                "quintuples" if len(new100) >= 4 else "increases"),
-             "Not an empty slot — and saying so precisely is the point. At these cM values the "
-             "common ancestor sits among Derek's grandparents or great-grandparents, ahn 4-15, "
-             "and that band is FULLY POPULATED (%d of 12 slots filled: %s). These rows cannot "
-             "FILL anything; they can only TEST what is there. The open question they bear on is "
-             "OPEN CONFLICT C025 (critical, ahn 4 — 'BROUSE or BOUSE, and is the Derek to William "
-             "to Eldo link actually backed by an image?'), because a >= 100 cM match whose tree "
-             "reaches that couple corroborates the link the imaging question is about. And ahn %s "
-             "carries no sourced event in record/events.json at all."
-             % (len(band_filled), band_filled,
+                int(round(len(new100) / max(1, ff["cM_ge_100"])))),
+             "THIS LEAD NAMES NO SLOT, AND THE REASON IS NOT THE ONE THIS CARD USED TO GIVE. "
+             "Until 20 Sep it read 'at these cM values the common ancestor sits among Derek's "
+             "grandparents or great-grandparents, ahn 4-15' and concluded that these rows 'cannot "
+             "FILL anything'. That was a probability written as a fact and it is withdrawn. %s "
+             "The lowest of these rows is %.1f cM, which sits comfortably inside the range of "
+             "relationships whose common ancestor is FURTHER BACK than any named band — so these "
+             "rows may well bear on an empty slot, and nothing here excludes it. What IS measured: "
+             "ahn 4-15 is fully populated (%d of 12 slots filled: %s), so if a common ancestor "
+             "does fall there these rows TEST rather than FILL. The open question they bear on "
+             "either way is OPEN CONFLICT C025 (critical, ahn 4 — 'BROUSE or BOUSE, and is the "
+             "Derek to William to Eldo link actually backed by an image?'), because a >= 100 cM "
+             "match whose tree reaches that couple corroborates the link the imaging question is "
+             "about. And ahn %s carries no sourced event in record/events.json at all."
+             % (CM_BAND_CITATION, min(r["cM"] for r in new100), len(band_filled), band_filled,
                 ", ".join("%d (%s)" % (a, by_ahn[a]) for a in undoc) if undoc else "(none)"),
              "For each of the %d rows, open the attached tree where there is one (%d of %d have a "
              "GEDCOM on the kit) and read its pedigree for the surnames Mehling, Bouse/Brouse, "
-             "Stephens, Birkinbine. Where there is no tree, run the Tier-1 one-to-one against the "
-             "kit and record WHICH CHROMOSOMES the shared segments sit on, then compare those "
-             "positions against the segment file already on disk. Both are document-and-data "
-             "actions needing no correspondence."
+             "Stephens, Birkinbine — READING A MEMBER TREE, which under the constitution settles "
+             "nothing and at most names a document to go and look for. Where there is no tree, "
+             "run the Tier-1 one-to-one against the kit and record WHICH CHROMOSOMES the shared "
+             "segments sit on, then compare those positions against the segment file already on "
+             "disk. Neither needs correspondence; the first produces LEADS, the second produces "
+             "data."
              % (len(new100), sum(1 for r in new100 if r["_has_gedcom"]), len(new100)),
              "These are the rows the whole GEDmatch capture was worth doing for, and they are "
              "invisible to every check the project has run so far.")
