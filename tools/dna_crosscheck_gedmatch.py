@@ -1790,6 +1790,12 @@ def render_markdown(q):
           "bit-shift, S log-scaled cM. The scorer is `dna_crosscheck.py`'s, imported unchanged, "
           "so these leads rank on the same scale as the 17 September report's.")
     _w(b)
+    _w(b, "**THE D-BAND NAMES ARE IDENTIFIERS, NOT CLAIMS.** They are `dna_crosscheck.py`'s own "
+          "band labels and this tool does not rename them. In particular "
+          "`autosomal_close_enough_to_place` names a cM BAND in the scorer's table; it does not "
+          "assert that any row has been, or can be, placed against a generation — see lead #4, "
+          "which withdraws exactly that inference.")
+    _w(b)
     for l in q["leads"]:
         _w(b, "### #%d — score %.1f  ·  moves %s" % (l["rank"], l["score"], _moves_head(l["moves"])))
         _w(b)
