@@ -49,6 +49,72 @@ def _human_pause():
     time.sleep(2.0)  # typed like a person, not a script
 
 
+# Walls that are a DESIGNED human moment, not a bug. When one of these appears the
+# recipe stops and says so, instead of hammering a form that will never yield.
+_HUMAN_WALL = ("recaptcha", "captcha", "verify you are human", "unusual activity",
+               "too many attempts", "one-time code", "verification code",
+               "continue with a passkey")
+
+
+def _human_wall_hit() -> str:
+    try:
+        txt = (bw.read_text("body", limit=4000).get("text", "") or "").lower()
+    except Exception:
+        return ""
+    # "continue with a passkey" is offered alongside the normal form; only treat a
+    # wall as blocking when the normal password path is absent.
+    for m in _HUMAN_WALL:
+        if m in txt and m != "continue with a passkey":
+            return m
+    return ""
+
+
+def _fill(selector: str, value: str) -> str:
+    """Set a field through the native setter so server-rendered and React forms
+    both register the change (plain e.value is ignored by React-backed inputs)."""
+    js = ("(function(){var e=document.querySelector(%s);if(!e)return 'NOFIELD';"
+          "var s=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set;"
+          "s.call(e,%s);e.dispatchEvent(new Event('input',{bubbles:true}));"
+          "e.dispatchEvent(new Event('change',{bubbles:true}));return 'OK';})()"
+          % (json.dumps(selector), json.dumps(value)))
+    return bw.evaluate(js)
+
+
+def _stepped_login(service: str, r: dict, user: str, pw: str) -> bool:
+    """Multi-page login wizards (Auth0 Universal Login: email page, then password page).
+
+    Calibrated live 20 Sep 2026 against auth.gedmatch.com — the whole GEDmatch Tier-1
+    harvest had been blocked on 'one human login' until this ran unattended.
+    """
+    bw.navigate(r["login_url"], wait=6.0)
+    if bw.evaluate(r["signed_in_test"]):
+        return True
+    for i, step in enumerate(r["steps"], 1):
+        wall = _human_wall_hit()
+        if wall:
+            raise RuntimeError(f"{service}: human wall at step {i} ({wall}) — "
+                               f"Derek must sign in by hand in the research browser")
+        for sel, kind in step["fields"].items():
+            got = _fill(sel, user if kind == "user" else pw)
+            if got == "NOFIELD":
+                raise RuntimeError(f"{service}: step {i} selector miss {sel!r} "
+                                   f"(recipe {r['status']} — selectors likely drifted)")
+        _human_pause()
+        clicked = bw.evaluate(
+            "(function(){var b=document.querySelector(%s);if(!b)return 'NOBTN';"
+            "b.click();return 'CLICKED';})()" % json.dumps(step["submit"]))
+        if clicked == "NOBTN":
+            raise RuntimeError(f"{service}: step {i} submit button not found")
+        time.sleep(step.get("wait", 6.0))
+    for _ in range(6):
+        if bw.evaluate(r["signed_in_test"]):
+            return True
+        time.sleep(2.5)
+    wall = _human_wall_hit()
+    raise RuntimeError(f"{service}: login submitted but signed-in test failed"
+                       + (f" (human wall: {wall})" if wall else ""))
+
+
 def ensure_logged_in(service: str) -> bool:
     """True if signed in (test passes) — re-login from vault if not."""
     r = RECIPES.get(service)
