@@ -206,3 +206,19 @@ NEW-COUSIN FILE: dna/gedmatch/NEW_vs_FTDNA_20260919.json (1,771 people).
   Barker 32.9, Glenn 31.2, Moore 29.3.
 - MESSAGES: 8 drafted + approved (MESSAGES_TO_SEND.md); Derek sends from his
   mailbox via the one-click links. Contacts + tree ids in target_contacts.json.
+
+## BATCH — mother-side certainty + first tree reads
+- X-SORT DONE (both pools): dna/gedmatch/X_MATCHES_MOTHERSIDE.json (2 records =
+  one man double-tested, 293cM + 14cM X) and dna/ftdna/X_MATCHES_MOTHERSIDE.json
+  (3 X-only distant). THE FACT: the strongest new cousin is MOTHER-SIDE with
+  arithmetic certainty (male X inheritance) — his identity hunt is confined to
+  the maternal half. Surname piles saved (dna/gedmatch/SURNAME_PILES.json).
+- WIKITREE BATCH 1 (5 strongest profiles read, WIKITREE_LINEAGES_BATCH1.json):
+  Westphal (large 1900s MN-family), Zowarka (Bohemian line b.1854),
+  Barker(Nebeker/Adams), Glenn (German: Gehrke/Peddinghaus), Moore (Dutch
+  Voorhis). No record-surname overlap in the shallow (privacy-limited) views —
+  consistent with NEW-branch connections. Deep pedigrees need the ancestors
+  tree view: NEXT SHIFT recipe = profile page -> expand/load the pedigree
+  section (it lazy-loads) or use the printer-friendly /genealogy page.
+- QUEUED: crosscheck adaptation over both pools; pairwise+segment pipe hunt;
+  ICW anchors fix; 54 more WikiTree profiles.
