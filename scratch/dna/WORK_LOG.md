@@ -230,3 +230,21 @@ bonuses. Head of table: the mother-side-certain 293cM cousin (double-tested),
 the 400.5cM cross-pool man, the four R-M167 men, the H13 quartet, then
 document-huntable chart-surname cross-pool hits (Jones, Duncan) for the record
 session's paper queue.
+
+## GEDMATCH SESSION EXPIRED (~afternoon) — one human login reopens
+The site logged the automation out (normal session timeout after heavy use).
+ALL harvested data is safe on disk. Blocked until login: segment search,
+pairwise compare, triangulation, people-match-both — the remaining Tier 1
+tools. DEREK'S 2-MINUTE ACTION: open the research browser's gedmatch tab,
+log in normally (captcha may appear — that's the designed human moment);
+the night shift then resumes the tool excavation from the work log.
+
+## SIDE-TAGGING DONE — the genetic family map exists
+CLUSTERS_SIDETAGGED.json: 60 piles -> 11 MOTHER-side (anchored by the
+X-certified man = arithmetic), 2 FATHER-side candidates (chr3+chr18, anchored
+by Hunter-surnamed matches — suggestive, not arithmetic), 46 unanchored
+(owe: anchor via the record's known maternal/paternal cousins from the FTDNA
+crosscheck list). ~500 people sorted into maternal family bunches.
+REMAINING in this section: 4 one-to-one compares (v_compare2 live-form
+pattern now proven), official Triangulation tool, People-match-both for the
+two R-M167 anchors. All queued; session pattern documented.
