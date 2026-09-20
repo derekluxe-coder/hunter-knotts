@@ -1993,5 +1993,154 @@
    }
   },
   "note": "WHAT THIS IS NOT. It does not close slot 123 and closes_slot is null. A negative that closes a slot needs two strong readers over every unit of an enumerated universe; this is one band of one document. What it establishes is that THIS ROAD IS DEAD - the one record class that should have named her says the informant did not know - and five other roads are listed above, none of them tried. || The runs were UNCONTROLLED and that is recorded rather than hidden: control cards became optional on 17 Sep 2026, and the control-delivery defect in the dispatch path was still unrepaired when these ran."
+ },
+ {
+  "negative_id": "N050",
+  "date": "2026-09-20",
+  "person_id": "P0056",
+  "ahn": 64,
+  "name": "Thomas Hunter",
+  "searched_for": "A THOMAS HUNTER (ahn 64, b. c. 1800 Kentucky) among the legatees, children, executor or witnesses named in the LAST WILL AND TESTAMENT OF HENRY HUNTER of Jessamine County, Kentucky - written 15 October 1810, proven January Court 1811, recorded in Will Book A at pages 304, 305 and 306. This is the will the county's own General Index to Wills cites as 'Hunter, Henry - Wills A 304' (image 346, certified read 18 Sep 2026), and the earliest Hunter will in the county.",
+  "where": "Ancestry collection 9066 ('Kentucky, U.S., Wills and Probate Records, 1774-1989'), browse Jessamine County > Probate Records, Vol A-C, 1799-1826, media 004818849, frames 167 (pages 304-305) and 168 (page 306), captured 20 Sep 2026 at native resolution (14.8 and 14.5 megapixels) under route RT0042, which was written at 16:49 ET BEFORE either capture (check P). Registered as images 390, 391 and 392. Seven regions are enumerated in coverage below; each was read blind by BOTH required reader families with a same-hand single-word control, and every control passed.",
+  "result": "[STRONG: 7/7 units read by a strong reader] NOT FOUND, coverage-enumerated. No Thomas Hunter is named anywhere in the will of Henry Hunter of Jessamine County, Kentucky (Will Book A pp. 304-306, written 15 Oct 1810, proven Jan Court 1811). The will names TWELVE people in all, the testator included and enumerates its children by COUNT as well as by name - three by the first wife (William Hunter, Charles Hunter, Peggey Bartlet), two by the present wife Sarah (Nathan, Henry) - with the first count WRITTEN OUT IN WORDS, so the list is self-checking and cannot turn on a misread digit. A son born about 1800 would have been a minor in 1810 and the will provides for its minors at length; there is no third minor son. INFERENCE FROM THIS DOCUMENT, and not part of the reading-coverage grade above: THE TESTATOR IS EXCLUDED as the father of ahn 64 so far as this will can exclude anyone. The will CLOSES TWO SUBSETS AND NO MORE: children by the FIRST wife (counted 'three' in words, followed by '(to wit)' and exactly three names) and SONS by the PRESENT wife Sarah (counted 'two', two named). THESE TWO COUNTS ARE NOT COMMENSURABLE AND NEVER TOTAL ANYTHING: the will nowhere counts the testator's children as a class, nowhere says 'second wife' or how many times he married, carries no unqualified 'my children', and has no general residuary clause. An advanced child is still counted here - William, Charles and Peggy were advanced AND counted - so advancement opens no hole for a child of either named wife. TWO CASES THIS WILL CANNOT REACH, STATED RATHER THAN HIDDEN: (i) a child of a marriage between the first wife and Sarah, since the will never says how many times he married; (ii) a natural child, outside both counts by construction. THE WILL DOES NOT EXCLUDE four other adult Hunter men it names - William, Charles, Samuel (executor, called a FRIEND) and Jacob (witness) - about whose own children it says nothing; they are candidates, not findings. This negative CLOSES A ROUTE, NOT A SLOT: slots 128/129 remain open and four untried roads are listed in reopen_when, including the sale bill at A 345 and the appraisement at A 347, neither of which is captured. Full detail in the text field.",
+  "source_ids": [
+   "media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+   "media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+   "media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg"
+  ],
+  "route_id": "RT0042",
+  "reopen_when": [
+   "the loose ESTATE PAPERS for this testator are found and name a Thomas Hunter - the 1940 WPA inventory of Jessamine's archives records a separate loose series 'ESTATES, 1799-, 120 f.b.' (entry 242) showing date, estate, fiduciary AND HEIRS, with its own 'INDEX TO ESTATES, 1799-' (entry 243); neither has been pulled, and a will book is not that series",
+   "the SALE BILL at Will Book A p. 345 or the APPRAISEMENT at A p. 347 - both cited for this testator by the General Index (image 346) and by the abstract volume's own second entry, and NEITHER CAPTURED - names a Thomas Hunter as purchaser, appraiser or creditor. Neither is registered here; this negative covers the WILL only",
+   "a Jessamine or Madison County guardian appointment or order-book entry names a minor Thomas Hunter with a deceased parent",
+   "a division or dower allotment for any of the five children named in this will names a Thomas Hunter as a co-heir",
+   "any evidence that this testator married more than twice - a Jessamine, Mercer, Madison or Fayette marriage bond, a dower or widow's record for Sarah, or a tax-list sequence showing an intervening wife - since the will's counts are scoped to two NAMED marriages and a child of an intervening marriage falls outside both",
+   "THE GUARDIANSHIP ARISING FROM THIS ESTATE: the Jessamine County Court order book for the January 1811 term and after, and the Guardians' Reports / Guardians' Settlements columns of the General Index already captured as image 346. A will can never exclude a child, because a testator chooses whom to mention; a guardian appointment enumerates a decedent's infant children as a CLASS. That is the record class that could settle what this will can only scope."
+  ],
+  "closes_slot": null,
+  "coverage": {
+   "kind": "images",
+   "unit": "a declared region of one page of Jessamine County Will Book A",
+   "range_declared": [
+    "p304-will-text",
+    "p305-upper",
+    "p305-lower",
+    "p306-top",
+    "p306-children",
+    "p306-executor",
+    "p306-probate"
+   ],
+   "units": {
+    "p304-will-text": {
+     "status": "read",
+     "image": "media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+     "roi": [
+      290,
+      2190,
+      1800,
+      1210
+     ],
+     "read_by": [
+      "r0588_20260920_173312",
+      "r0588_20260920_173313"
+     ],
+     "evidence_file": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+     "note": "The whole of the Hunter will's text on page 304 - the religious preamble. The upper part of the leaf is the close of MARTIN DICKINSON's will and is a different document; the Hunter will begins below it and no legatee is named on this page."
+    },
+    "p305-upper": {
+     "status": "read",
+     "image": "media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+     "roi": [
+      100,
+      140,
+      1960,
+      1660
+     ],
+     "read_by": [
+      "r0588_20260920_173315",
+      "r0588_20260920_173317"
+     ],
+     "evidence_file": "snap/main/media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg"
+    },
+    "p305-lower": {
+     "status": "read",
+     "image": "media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+     "roi": [
+      100,
+      1730,
+      1960,
+      1670
+     ],
+     "read_by": [
+      "r0588_20260920_173318",
+      "r0588_20260920_173320"
+     ],
+     "evidence_file": "snap/main/media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg"
+    },
+    "p306-top": {
+     "status": "read",
+     "image": "media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+     "roi": [
+      280,
+      170,
+      1820,
+      1290
+     ],
+     "read_by": [
+      "r0599_20260920_175230",
+      "r0599_20260920_175231"
+     ],
+     "evidence_file": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+     "note": "Run added specifically to tile the page: the children band and the executor band left the page's first lines and the strip between them outside any DECLARED roi. They had in fact been transcribed inside other runs' padding, but padding is not a declaration."
+    },
+    "p306-children": {
+     "status": "read",
+     "image": "media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+     "roi": [
+      290,
+      360,
+      1810,
+      660
+     ],
+     "read_by": [
+      "r0586_20260920_172937",
+      "r0586_20260920_172939"
+     ],
+     "evidence_file": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+     "note": "THE DECISIVE REGION. Both families returned word-for-word identical text. Reading HH1810-p306-threechildren."
+    },
+    "p306-executor": {
+     "status": "read",
+     "image": "media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+     "roi": [
+      280,
+      1370,
+      1820,
+      820
+     ],
+     "read_by": [
+      "r0594_20260920_174358",
+      "r0594_20260920_174359"
+     ],
+     "evidence_file": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg"
+    },
+    "p306-probate": {
+     "status": "read",
+     "image": "media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+     "roi": [
+      280,
+      2130,
+      1820,
+      1270
+     ],
+     "read_by": [
+      "r0594_20260920_174400",
+      "r0594_20260920_174401"
+     ],
+     "evidence_file": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg"
+    }
+   }
+  },
+  "text": "NO THOMAS HUNTER IS NAMED ANYWHERE IN THIS WILL, and the will's own enumeration is what makes that a finding rather than a silence.\n\nEVERY PERSON THE WILL NAMES, AND WHAT EACH RECEIVED (TWELVE in all):\n  1. HENRY HUNTER, THE TESTATOR - named in the will's first line on page 304 ('I Henry Hunter of Jessamine county and state of Kentucky') and executing at the foot of page 306 by mark, 'Henry [his +] Hunter'. He devises; he receives nothing. NOT to be confused with item 4, his son of the same name.\n  2. SARAH HUNTER, 'my well beloved wife' - one bay horse five years old next spring; the stock of cattle, sheep and hogs and their increase; all the farming tools; all the household and kitchen furniture. Held DURING HER NATURAL LIFE OR WIDDOWHOOD, not absolutely.\n  3. NATHAN HUNTER, son by the present wife, UNDER AGE - one sorrel colt with a small star, to him and his heirs for ever; and half the interest-bearing proceeds of the remaining horse beasts at his majority.\n  4. HENRY HUNTER THE SON, son by the present wife, UNDER AGE - one sorrel mare colt with a blazed face, to him and his heirs for ever; and the other half of those proceeds at his majority. Both sons are also to be given 'as much schooling as in her power' by the widow, paid out of her dowry.\n  5. WILLIAM HUNTER, child by the FIRST wife - NOTHING, expressly.\n  6. CHARLES HUNTER, child by the FIRST wife - NOTHING, expressly.\n  7. PEGGEY BARTLET, child by the FIRST wife, under her married surname - NOTHING, expressly.\n     The testator gives his reason in his own words: the three of them 'shall not have any part of my present small Estate - my Reason for it is that I have Give Each of them more than my preasent small Estate amount to'. They were advanced in his lifetime, so their omission is EXPLAINED rather than silent.\n  8. SAMUEL HUNTER - no legacy. Appointed 'my well beloved and trusty FRIEND ... my sole Executor'. The will calls him a friend and gives him no kin relationship to the testator.\n  9. JACOB HUNTER - witness. No legacy. THIS LEAF IS THE CLERK'S REGISTER COPY, written throughout in one hand - nobody signed this page. The clerk recorded no mark notation beside this name while recording 'his + mark' beside Hutcheson and beside the testator, from which subscribing the lost original in his own hand is INFERRED, not observed.\n 10. PHILLIP ROBERTS - witness. No legacy. THIS LEAF IS THE CLERK'S REGISTER COPY, written throughout in one hand - nobody signed this page. The clerk recorded no mark notation beside this name while recording 'his + mark' beside Hutcheson and beside the testator, from which subscribing the lost original in his own hand is INFERRED, not observed.\n 11. A third witness surnamed HUTCHESON, who signed by mark. HIS GIVEN NAME DOES NOT RESOLVE and is not supplied: cowork-opus read 'Cleaim[?]', cowork-fable 'Clea[?]n', and the 20th-century abstract compiler typed 'Clem?' with his own question mark. No legacy.\n 12. SAMUEL H. WOODSON - the clerk who certified the probate. Not a party.\n\nWHY THE ABSENCE IS EVIDENCE AND NOT MERELY SILENCE - SCOPED, AFTER AN ADVERSARIAL CHECK ON 20 Sep 2026 KNOCKED DOWN THE FIRST VERSION OF THIS PARAGRAPH. The first version said the will 'COUNTS its children ... Three plus two, with five names given'. THAT WAS WRONG and is withdrawn: the will performs two SCOPED counts and never totals them. The will CLOSES TWO SUBSETS AND NO MORE: children by the FIRST wife (counted 'three' in words, followed by '(to wit)' and exactly three names) and SONS by the PRESENT wife Sarah (counted 'two', two named). THESE TWO COUNTS ARE NOT COMMENSURABLE AND NEVER TOTAL ANYTHING: the will nowhere counts the testator's children as a class, nowhere says 'second wife' or how many times he married, carries no unqualified 'my children', and has no general residuary clause. An advanced child is still counted here - William, Charles and Peggy were advanced AND counted - so advancement opens no hole for a child of either named wife. The count for the first family is WRITTEN OUT IN WORDS, so it cannot be a misread digit - which matters, because the typescript abstract that stood in for this will until today (images 130 and 131) carries the count only as a single degraded typed figure, legible as 3 or as 5 at the resolution held. Had it been 5, two children of the first marriage would have gone unnamed and one of them could have been a Thomas. The register removes that possibility.\nA son born about 1800 would moreover have been a MINOR in 1810, and the will handles its minors explicitly and at length - guardianship of the money, interest until majority, schooling out of the widow's dowry. A third minor son would have had to be provided for in those same clauses. He is not there.\n\nSO: HENRY HUNTER OF JESSAMINE COUNTY, THE TESTATOR, IS EXCLUDED AS THE FATHER OF AHN 64 SO FAR AS THIS WILL CAN EXCLUDE ANYONE - its two counted subsets close every child of either wife it names, and its minors are provided for at length, so a third minor son of either wife had to appear in those clauses and does not. TWO CASES THIS WILL CANNOT REACH, NAMED RATHER THAN HIDDEN: (i) a child of an intervening marriage between the first wife and Sarah - the will never says how many times he married. The 1850 census (image 147) makes this close to impossible, giving Nathan 50 and Henry 48, so Sarah was bearing by about 1800; THAT IS EVIDENCE OUTSIDE THIS WILL and is cited here as context, not as part of the exclusion. (ii) a natural child, outside both counts by construction and with no claim the testator needed to bar. That exclusion was already asserted by an earlier session from the ABSTRACT alone (it is stated in passing in the caption of image 346); what is new here is that it now rests on the register copy itself, read blind by two reader families over seven enumerated regions, and on the will's own self-checking enumeration rather than on one degraded digit.\n\nWHAT THIS DOES NOT EXCLUDE - STATED PLAINLY, BECAUSE IT IS THE LIVE PART. The will names FOUR OTHER HUNTER MEN: WILLIAM, CHARLES, SAMUEL (executor) and JACOB (witness). THE WILL LICENSES NO AGE FINDING FOR ANY OF THEM - a correction made 20 Sep after an adversarial check: the only age fact it yields is capacity to act in October 1810, which permits a birth as late as about 1789 and therefore an age of ELEVEN in 1800. It fixes no upper bound on any of their birth years and states no age, birth order or birth year; an advancement may be made to a minor and a witness need not be of full age. THE WILL SAYS NOTHING ABOUT THE CHILDREN OF ANY OF THEM, so it is evidence neither for nor against all four. They are UNEXCLUDED NAMES whose ages must be established from other records before any is carried as a candidate father, and no chart link may be drawn from this document.\n\nTWO COLLATERAL POINTS THE REGISTER GIVES THAT THE ABSTRACT DID NOT, BOTH RESTATED 20 Sep AFTER AN ADVERSARIAL CHECK. (a) The register records the testator's execution BY MARK ('Henry [his + mark] Hunter'), copied by the clerk from the lost original. That is good evidence he could not write, though the mark on this leaf is the clerk's notation and not the man's own hand. (b) THE EXECUTOR GLOSS IS WITHDRAWN. It previously read that Samuel Hunter is 'called a FRIEND, not a kinsman', and that this bore on images 364 to 367. That relabelled a SILENCE as the will's wording. 'My well beloved and trusty friend' is the period's stock executor formula - the same will styles Sarah 'my well be loved wife' - and the will gives a relationship term to NO non-legatee whatever, not Jacob Hunter, not Phillip Roberts, not Hutcheson, not Woodson. The absence is therefore a property of the whole non-legatee class and says nothing about Samuel. It establishes NEITHER kinship NOR its absence, and must not be used to weight images 364 to 367 in either direction. This negative had applied 'silence is not evidence unless the document enumerates' to the children and then abandoned it for the executor.\n\nONE UNRESOLVED LETTER, RECORDED RATHER THAN SMOOTHED: the vowel in CHARLES is ambiguous in the clerk's hand - cowork-opus read 'Charles', cowork-fable read 'Ch[a/o]rles', and the abstract has only 'Chas.'. The name is Charles; the letterform is noted so nobody re-derives a doubt from the image later."
  }
 ]
