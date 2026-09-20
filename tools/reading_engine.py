@@ -227,6 +227,8 @@ def local_crop(path, region, scale, dest, enhance=False):
         w, h = min(int(w), im.width - x), min(int(h), im.height - y)
         im = im.crop((x, y, x + w, y + h))
         read = [x, y, w, h]
+    if enhance:
+        im, _stretch = stretch_faint(im)
     if scale and scale > 1:
         im = im.resize((im.width * scale, im.height * scale), Image.LANCZOS)
     im.save(dest, quality=95)
@@ -251,7 +253,8 @@ def fetch_crop(spec, dest):
         spec["padded"] = (pad != 0)
     if spec.get("image"):
         out, read = local_crop(spec["image"], spec.get("region"),
-                               spec.get("scale", 1), dest)
+                               spec.get("scale", 1), dest,
+                               enhance=bool(spec.get("enhance")))
         # record what was READ, not what was asked for: padding can run off the
         # right or bottom edge, and the crop is clamped there while the region
         # on the ledger was not (18 Sep 2026).
