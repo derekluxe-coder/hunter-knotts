@@ -777,6 +777,26 @@ def cluster_side_tag_audit():
             "median_mother_side_span_Mb": spans[len(spans) // 2] if spans else 0}
 
 
+_BAKEOFF_RULE_TEXT = (
+    "TOKENIZER (all three rules, both sides): split the string on the regex [^A-Za-zÀ-ɏ]+ "
+    "and keep the pieces of length >= 3; then fold each with dna_crosscheck.fold() — Unicode "
+    "NFKD, drop combining marks, lowercase, delete every character that is not a-z. "
+    "MEMBERSHIP: a GEDmatch row is 'in the split' iff its kit id appears in "
+    "NEW_vs_FTDNA_20260919.json; the 129 excluded rows are the complement. Kit ids are compared, "
+    "never printed. "
+    "RULE 1 'full display-name token-set equality': the GEDmatch row's folded token SET, taken "
+    "from its display name, equals the folded token SET of some FTDNA row's `name` field; rows "
+    "with no tokens never match. "
+    "RULE 2 'first token + last token equality': the ORDERED PAIR (first folded token, last "
+    "folded token) of the GEDmatch display name equals that pair for some FTDNA row's `name` "
+    "field; rows with fewer than 2 tokens on either side are skipped, not matched. "
+    "RULE 3 'final token (surname) equality': the LAST folded token of the GEDmatch display name "
+    "is in the set of last folded tokens of the FTDNA rows — and on the FTDNA side that token is "
+    "taken from `lastName` WHERE IT IS NON-EMPTY, falling back to `name` otherwise. That "
+    "fallback is the single detail the prose omitted and it is why rule 3's second figure did "
+    "not re-derive.")
+
+
 def new_pool_rule_bakeoff(ged_raw, new_raw, ftdna_rows_raw):
     """Can the '1,771 NOT in the FTDNA pool' split be re-derived?  Three candidate rules, scored.
 
@@ -822,7 +842,13 @@ def new_pool_rule_bakeoff(ged_raw, new_raw, ftdna_rows_raw):
                     "but_it_would_also_exclude_N_rows_the_split_kept": fp,
                     "exact": tp == len(excluded) and fp == 0})
     return {"gedmatch_rows": len(ged_raw), "new_rows": len(new_raw),
-            "rows_the_split_excluded": len(excluded), "candidate_rules": out}
+            "rows_the_split_excluded": len(excluded), "candidate_rules": out,
+            # WRITTEN DOWN BECAUSE AN AUDITOR COULD NOT REPRODUCE RULES 2 AND 3 FROM THE PROSE.
+            # Rule 1 re-derived for them exactly; rules 2 and 3 matched none of 18 tokenizer and
+            # source combinations they tried, because the prose named neither the tokenizer nor
+            # which FTDNA field each rule reads.  Both are stated here verbatim, so all three
+            # numbers are re-derivable from the files without reading this source.
+            "exact_rule": _BAKEOFF_RULE_TEXT}
 
 
 # ---------------------------------------------------------------------------
@@ -1161,7 +1187,9 @@ def build_all():
                                    b["of_the_%d_excluded_rows_it_reproduces" % bake["rows_the_split_excluded"]],
                                    bake["rows_the_split_excluded"],
                                    b["but_it_would_also_exclude_N_rows_the_split_kept"])
-                   for b in bake["candidate_rules"]), best["rule"]),
+                   for b in bake["candidate_rules"]), best["rule"])
+      + " THE EXACT RULES, so all six numbers above re-derive from the files without reading the "
+        "source. " + bake["exact_rule"],
       "NO RULE TRIED REPRODUCES THE SPLIT. Three candidates is not all possible rules, so this is "
       "'not re-derivable under any rule tried', never 'produced wrongly'. It matters because "
       "cross-service de-duplication BY NAME is the only instrument available — no field in "
@@ -1491,11 +1519,15 @@ def build_all():
         "G-DNA-07)." % (ff["rows_with_bucketType"], ff["rows_with_sharedSegments"],
                         (cl or {}).get("widest_mother_side_span_Mb", 0)),
         "COUNTS IN THE GEDmatch POOL ARE COUNTS OF KITS, NOT OF PEOPLE. %d quantitative "
-        "signatures occur on more than one row, covering %d excess rows, and %d of those groups "
-        "also share a name token. The same person uploading to two services, or twice to one, is "
+        "signatures (shared cM, largest segment and generation estimate, each rounded as "
+        "captured) occur on more than one row, covering %d excess rows. THE NAME RULE, STATED "
+        "BECAUSE THE TWO READINGS GIVE TWO NUMBERS: %d of those groups have at least ONE PAIR of "
+        "rows sharing a folded name key; under the stricter rule — a key common to EVERY row in "
+        "the group — it is %d. The same person uploading to two services, or twice to one, is "
         "ordinary."
         % (gf["duplicate_signature_groups"], gf["duplicate_excess_rows"],
-           gf["duplicate_groups_also_sharing_a_name_token"]),
+           gf["duplicate_groups_also_sharing_a_name_token"],
+           gf["duplicate_groups_with_a_name_token_common_to_every_row"]),
         "A published Y or mt haplogroup is the MATCH's own uniparental line. The autosomal "
         "segment shared with Derek need not run through that line. The two facts constrain "
         "jointly; neither implies the other. Haplogroup labels are also the service's "
@@ -1505,8 +1537,14 @@ def build_all():
         "profileUrl, GEDCOM id or WikiTree handle is read into the internal row shape at all "
         "(see the mapping table at the top of this file), and the output passes "
         "dna_crosscheck.py's assert_privacy() plus a GEDmatch-kit pattern the FTDNA gate cannot "
-        "see. No match is named: every one is addressed by a reproducible QUERY Derek can run on "
-        "his own dashboard.",
+        "see. ADDED 20 Sep 2026 AFTER AN AUDIT CAUGHT WHAT THOSE GATES COULD NOT: a FILENAME is "
+        "output too, and derived files in dna/gedmatch/ are named after the match they were "
+        "built from — one carried a display-name token unique to a single row of the pool and "
+        "that row's 7-digit GEDCOM id, and the report printed it (G-DNA-11). Two further tests "
+        "now run over the complete output — no bare id_family/id_ged value from the pool, and no "
+        "filename any of whose tokens is a unique display-name token or a GEDCOM id — and any "
+        "such name is withheld behind a listing position and a sha1. No match is named: every "
+        "one is addressed by a reproducible QUERY Derek can run on his own dashboard.",
         "The scoring weights (100*D + 40*P + 25*S) and the D bands are dna_crosscheck.py's, "
         "unchanged and imported, so the two reports rank on the same scale. D is capped at 0.95: "
         "there is deliberately no band meaning 'settles it'.",
