@@ -1,5 +1,5 @@
 HUNTER-KNOTTS RECORD — BUILD VALIDATION
-2026-09-20T22:34:03.586560+00:00
+2026-09-20T23:41:34.933730+00:00
 
 [PASS] person IDs unique — 167 ids
 [PASS] person IDs are permanent (from idmap, not hashed names)
@@ -17,11 +17,11 @@ HUNTER-KNOTTS RECORD — BUILD VALIDATION
 [PASS] every GEDCOM pointer resolves to a record — dangling: []
 [PASS] no HTML entities leak into GEDCOM
 [PASS] no person carries a fact-less confidence grade
-[PASS] rendered page shows document thumbnails on person cards — 380 thumbnails
-[PASS] rendered page has an evidence gallery — 267 figures
+[PASS] rendered page shows document thumbnails on person cards — 383 thumbnails
+[PASS] rendered page has an evidence gallery — 268 figures
 [PASS] rendered page contains every person
 
-people 167 · events 338 · documents 298 · conflicts 68
+people 167 · events 339 · documents 299 · conflicts 68
 people with at least one document: 147
 GEDCOM individuals: 167, families: 65
 CHECKS 19/19 PASSED

@@ -736,5 +736,25 @@
    "E0348": "DISAGREES"
   },
   "date": "2026-09-18T21:43:23"
+ },
+ {
+  "review_id": "RV032",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG044_verifier",
+  "transcript": "scratch/reviews/RV032.txt",
+  "decoy_id": "E0348",
+  "decoy_caught": true,
+  "decoy_alteration": "number 26 -> 27",
+  "covered": [
+   "E0346"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0348": "DISAGREES",
+   "E0346": "AGREES"
+  },
+  "date": "2026-09-20T19:04:32"
  }
 ]

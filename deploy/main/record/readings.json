@@ -3981,5 +3981,28 @@
   "engine_targets": [
    "hh1810-p304-will-opening"
   ]
+ },
+ {
+  "reading_id": "E0346-kaspar-1752-parents",
+  "image": "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg",
+  "image_sha256": "907b1ed0545ca71e",
+  "box_fractional": [
+   0.7477243172951885,
+   0.5005500550055005,
+   0.959037711313394,
+   0.5262192885955262
+  ],
+  "scale": 3,
+  "text_read": "Petri Brünner et Margarethae",
+  "note": "THE PARENTS' CLAUSE OF KASPAR BRUENNER'S BAPTISM (ahn 330), Mechenried Taufen fol. 17r, 26 April 1752. Blind controlled crop put to BOTH required reader families with the same-page control word 'Mechenried' (region 1545,1160,215,40). BOTH CONTROLS PASSED: cowork-opus run r0602_20260920_182721 (confidence high) and cowork-fable run r0603_20260920_182721. The engine's field comparator reports BOTH FAMILIES RESOLVED IDENTICALLY on 'petri', 'bruenner', 'et'. MINIM COUNTS WERE MEASURED INDEPENDENTLY AND MATCH: opus counted six downstrokes in three pairs at x 738/771, 818/843, 892/911; fable counted six crossings at x 744-779, 818-851, 887-919. Both = u+n+n, so the surname is BRUENNER and not Brueckner or Bruener. THE UMLAUT IS CARRIED BY AN INTERNAL CONTROL THE READER FOUND ITSELF: opus observed that 'Casparus' on the line below has a plain u with NO mark over it, so this scribe does not dot a plain u and the two dots here are a genuine umlaut. WHAT THIS READING IS FOR: the mother is named ONLY 'Margarethae'. BOTH families independently MEASURED that the writing ENDS there - opus: last ink at x~1885, blank paper x 1890-1925, then the gutter shadow; fable: last ink x~1875, columns 1880-1920 hold nothing darker than 80. So the ABSENCE of a maiden surname is measured, not inferred. This is what bears on C041. A DISAGREEMENT, RECORDED VERBATIM AND NOT AVERAGED: on the line BELOW (the godfather) opus reads the surname 'Brünner' again, counting 2+2+2 minims with two dots; fable reads 'B[l]ünner', stating the second letter is a tall looped ascender and that r is 'not supported by the ink'. UNRESOLVED. That word is outside this reading's text and nothing is claimed from it. ENGINE TARGET ID NOTE: the blind runs were dispatched under the target id 'E0347-kaspar-1752-parents' before this reading was numbered E0346; the ids differ by one and both are stated here so the ledger can be followed.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "E0347-kaspar-1752-parents"
+  ],
+  "exhausted": {
+   "same_hand_search": "The dispute is the SECOND LETTER of the godfather's surname one line below the reading's own text: cowork-opus read 'Brünner' (short shouldered r, matching the father's on the line above); cowork-fable read 'B[l]ünner', stating a tall looped ascender that 'r is not supported by'. The same scribe's letterforms were searched on this same opening: the father's 'Brünner' on the line immediately above (both families certain, short r), 'Brigidae' two entries above on the same page (same short r), and 'J. Michael Brückner' under Junius on the same recto, whose -ck- cluster the frame scanner separated from -nn- at 4x. The independent verifier of review RV032 examined the same word and also recorded the second letter as a tall looped l rather than r. So three independent readers looked at it and the letter still splits two ways.",
+   "second_instance": "YES - the surname occurs TWICE in this single entry: the FATHER's on the reading's own line, and the GODFATHER's on the line below. Both families and the verifier agree the father's is 'Brünner' with a short shouldered r. The two instances are written differently by the same hand in the same entry, which is why the second one is recorded as disputed rather than resolved by the first.",
+   "independent_route": "The family's own spelling is settled elsewhere and does not depend on this word: media/232 (the 1751 marriage of the father) writes 'Joannes Petrus Brünner' and 'Joannis Brunner'; media/215 (the parish baptism index) files the family under 'Brüner'. The untried route that would settle THIS godfather specifically is the Humprechtshausen Familienbuch household sheet for the Brünner houses, which names householders and their kin. NOTHING IS CLAIMED FROM THE DISPUTED WORD: it lies outside this reading's text field, and no event, person or conclusion rests on it."
+  }
  }
 ]
