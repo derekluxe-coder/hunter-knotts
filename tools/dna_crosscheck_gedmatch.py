@@ -101,7 +101,7 @@ GEDmatch One-To-Many row  ->  the internal shape this tool and dna_crosscheck.py
   and printed in the join, because it is large: a chart surname that is also a common forename
   scores high in one column and zero in the other.
 """
-import json, math, os, re, sys, collections, datetime
+import json, math, os, re, sys, collections, datetime, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
