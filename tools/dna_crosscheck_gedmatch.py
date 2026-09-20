@@ -899,9 +899,11 @@ def build_all():
       "record publishes a cM figure that cannot be found in the file it was drawn from — is "
       "wrong: the figure is in a different file, captured from a different service, which was "
       "not on disk when that card was written. The remaining defect is a PROVENANCE defect and "
-      "it is real: the note cites no pool, so a reader cannot tell which of two true numbers for "
-      "the same man it means. THE HONEST FIX IS ONE EDIT — say which service and which capture "
-      "date the 400 came from.",
+      "it is real: the note cites no pool, so a reader cannot tell which of two true numbers it "
+      "means — one from each service, on TWO ROWS THAT SHARE A SURNAME KEY. This card does NOT "
+      "say they are one man: no field in either pool identifies a person across services, which "
+      "is the whole point of G-DNA-04, and nothing here may be read as overriding it. THE HONEST "
+      "FIX IS ONE EDIT — say which service and which capture date the 400 came from.",
       bears_on=["ahn 11", "X-DNA-02 (dna_crosscheck.py)", "X-DNA-01"], severity="high")
 
     # ------------------------------------------------------------- G-DNA-03
@@ -1026,6 +1028,10 @@ def build_all():
     # ------------------------------------------------------------- G-DNA-07
     cl = cluster_side_tag_audit()
     out["cluster_audit"] = cl
+    # The placement file this card is about is NAMED AFTER THE MATCH it placed, so its name is
+    # routed through derived_ref() like every other derived filename — including inside the
+    # verbatim quote, where the substitution is marked rather than made silently.
+    place_ref = derived_ref("RIC_PLACEMENT.json")
     if cl:
         C("G-DNA-07",
           "THE \"MOTHER-side\" PILES ARE WHOLE CHROMOSOMES, NOT SHARED STRETCHES — THE WIDEST "
@@ -1033,10 +1039,12 @@ def build_all():
           % (cl["widest_mother_side_span_Mb"], max(cl["mother_side_people"] or [0])),
           "\"TRIANGULATION_CLUSTERS.json — 60 shared-stretch clusters (3+ distinct people each) "
           "... clusters containing the X-certified mother-side man are MATERNAL piles by "
-          "arithmetic\" and \"RIC_PLACEMENT.json: kinship placed by segment math, mother-side "
-          "pile\".",
-          "dna/gedmatch/MANIFEST.md; dna/gedmatch/CLUSTERS_SIDETAGGED.json; "
-          "dna/gedmatch/RIC_PLACEMENT.json; git subject 519b3d4a",
+          "arithmetic\" and \"[%s]: kinship placed by segment math, mother-side pile\" (the "
+          "filename in the original names the match it placed, so it is replaced here by the "
+          "same withheld reference G-DNA-11 uses; nothing else in the quote is changed)."
+          % place_ref,
+          "dna/gedmatch/MANIFEST.md; dna/gedmatch/CLUSTERS_SIDETAGGED.json; %s; git subject "
+          "519b3d4a" % place_ref,
           "Measured from CLUSTERS_SIDETAGGED.json this run: %d clusters, tags %s. The %d "
           "MOTHER-side piles span %s Mb (median %d Mb) and hold %s people. A span of %d Mb is a "
           "whole chromosome arm or more."
@@ -1050,7 +1058,7 @@ def build_all():
           "inherits all of G-DNA-06's dependence on one X result. WHAT WOULD MAKE IT EVIDENCE: "
           "require pairwise overlap of the ACTUAL segments (GEDmatch Tier-1 Triangulation gives "
           "this directly), not containment in a merged span, and state the minimum overlap in cM.",
-          bears_on=["dna/gedmatch/RIC_PLACEMENT.json", "G-DNA-06", "lead #1"], severity="high")
+          bears_on=[place_ref, "G-DNA-06", "lead #1"], severity="high")
 
     # ------------------------------------------------------------- G-DNA-08
     # The 4 Sep comparison numbers are RE-DERIVED from the 4 Sep file with the same adapter, not
@@ -1222,11 +1230,11 @@ def build_all():
         })
     out["agreements"].append({
         "id": "AG-DNA-02",
-        "headline": "The two pools agree on the man at the top of the list, and on the shape of "
-                    "everything below him",
+        "headline": "The two pools' top ROWS agree on strength, on shape and on a surname key — "
+                    "and the files cannot say whether they are one person",
         "detail": "Both pools' strongest row is a single outlier well clear of the field "
                   "(GEDmatch %.1f cM against a second of %.1f; FTDNA %.0f cM against a second of "
-                  "%.0f) and the two top rows %s a surname key. Below him the pools diverge "
+                  "%.0f) and the two top rows %s a surname key. Below them the pools diverge "
                   "exactly as two services with different thresholds should: GEDmatch holds %d "
                   "rows >= 100 cM to FTDNA's %d, and %d of the GEDmatch rows >= 100 cM are in the "
                   "NEW split, i.e. have no counterpart in the FTDNA pool at all."
