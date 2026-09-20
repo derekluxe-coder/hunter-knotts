@@ -454,9 +454,11 @@ def facts_of(rows, meta):
         "rows_with_bucketType": sum(1 for r in rows if r.get("bucketType")),
         "rows_with_sharedSegments": sum(1 for r in rows if r.get("sharedSegments")),
         "rows_with_a_tree_attached": sum(1 for r in rows if r.get("_has_gedcom")),
-        "duplicate_signature_groups": len(dup_groups),
-        "duplicate_excess_rows": sum(v - 1 for v in dup_groups.values()),
-        "duplicate_groups_also_sharing_a_name_token": dup_named,
+        "duplicate_signature_groups": len(dup_groups) if measurable else None,
+        "duplicate_excess_rows": (sum(v - 1 for v in dup_groups.values())
+                                  if measurable else None),
+        "duplicate_groups_also_sharing_a_name_token": dup_named if measurable else None,
+        "duplicate_test_applicable": measurable,
     }
 
 
@@ -593,7 +595,8 @@ def note_400_probe(ged_top, ftdna_top):
 def derived_file_privacy_audit():
     """How many plaintext email-shaped strings sit in each derived file under dna/gedmatch/.
 
-    Counted, never printed.  The capture itself masks emails ('abc****@host'); several files
+    Counted, never printed.  The capture itself masks emails — three characters of the local
+    part, then stars, then the at-sign and the domain; no specimen is written here.  Several files
     DERIVED from it do not, which means a report built by copying rows out of those files would
     leak where a report built from the capture would not.  This tool reads none of them."""
     root = os.path.join(ROOT, "dna", "gedmatch")
