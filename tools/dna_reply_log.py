@@ -243,6 +243,13 @@ def emit(text):
     print(text)
 
 
+def _rel(path):
+    try:
+        return str(Path(path).relative_to(ROOT))
+    except ValueError:
+        return str(path)
+
+
 # --------------------------------------------------------------------------------------
 # Seeding: read the approved letters and the held GEDmatch pull; keep identifiers in RAM.
 # --------------------------------------------------------------------------------------
@@ -461,7 +468,7 @@ def seed(path=TRACKER):
     write_atomic(str(path), doc, indent=1)
     sent = sum(1 for t in targets if t["date_sent"])
     rep = sum(1 for t in targets if t["replies"])
-    emit(f"seeded {len(targets)} target(s) into {path.relative_to(ROOT)} "
+    emit(f"seeded {len(targets)} target(s) into {_rel(path)} "
          f"({sent} sent, {rep} with replies; existing replies preserved)")
     return EXIT_OK
 
@@ -469,7 +476,7 @@ def seed(path=TRACKER):
 # --------------------------------------------------------------------------------------
 def _load(path):
     if not path.exists():
-        emit(f"REFUSED: {path.relative_to(ROOT)} does not exist - run: "
+        emit(f"REFUSED: {_rel(path)} does not exist - run: "
              f"python tools/dna_reply_log.py seed")
         raise SystemExit(EXIT_USAGE)
     return json.loads(path.read_text(encoding="utf-8"))
