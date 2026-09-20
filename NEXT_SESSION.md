@@ -1,3 +1,9 @@
+## HARD STAND-DOWN (20 Sep): GEDMATCH ACCOUNT DISABLED
+No session touches gedmatch.com for ANY reason until Derek confirms
+reactivation (appeal emailed). Their bot-detector disabled the account after
+heavy automated downloads. All GEDmatch jobs are frozen; local harvested
+files remain valid. FTDNA and all other sites unaffected.
+
 # NEXT SESSION — the operating page. Read this, then the record. The record wins.
 
 ## DNA WORK — CURRENT STATE (added 19 Sep 2026)
