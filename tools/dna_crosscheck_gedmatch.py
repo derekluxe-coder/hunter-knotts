@@ -154,6 +154,90 @@ GEDCOM_ID = re.compile(r"\bGEDmatch Ref:\s*\d+")
 GEDMATCH_FORBIDDEN_FIELDS = ("kit_num", "kit_num_ext", "k2", "email", "mitoY_MT_id",
                              "mitoY_Y_id", "WikiTreeNameID", "WikiTreeAccess", "Tag_ID")
 
+# ---------------------------------------------------------------------------
+# A FILENAME IS OUTPUT TOO — and one on this disk named a match.
+# ---------------------------------------------------------------------------
+# MEASURED 20 Sep 2026, after an independent audit caught it.  dna/gedmatch/ holds files whose
+# NAMES were built from the match they were captured for.  One of them carried, in its filename
+# alone, a display-name token occurring in EXACTLY ONE row of the 1,900-row pool AND that same
+# row's 7-digit id_family — i.e. the report's own headline match and his GEDCOM id, printed in
+# a report whose footer promises that no match is named and whose LIMITS promise that no GEDCOM
+# id is read at all.  It reached the output through os.listdir(), so it regenerated on every
+# run, and neither dx.assert_privacy() (which looks for an FTDNA kit shape, a base64 token or an
+# email) nor GEDMATCH_KIT (which demands a letter prefix) could see a bare 7-digit integer or a
+# three-letter forename sitting inside a filename.
+#
+# So filenames are now tested against the pool exactly the way values are.  A name that collides
+# with a single row is never printed: it is replaced by its position in the sorted directory
+# listing plus a sha1 of the path, both reproducible from disk, neither readable as a name.
+DERIVED_DIR = os.path.join(ROOT, "dna", "gedmatch")
+_UNIVERSE = None
+
+
+def pool_identifier_universe():
+    """Tokens and ids that identify ONE row of the GEDmatch pool.  No value ever leaves here.
+
+    unique_name_tokens: display-name tokens of length >= 3 that occur in exactly one row.  A
+    token shared by two or more rows does not pick a person out and is not treated as one.
+    id_values: every id_family / id_ged on any row — the GEDCOM keys the mapping table says are
+    reduced to booleans at the door."""
+    global _UNIVERSE
+    if _UNIVERSE is not None:
+        return _UNIVERSE
+    counts, ids = collections.Counter(), set()
+    path = POOLS["gedmatch"]["path"]
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            for x in json.load(fh).get("data") or []:
+                for w in {w.upper() for w in re.split(r"[^A-Za-z]+", str(x.get("name") or ""))
+                          if len(w) >= 3}:
+                    counts[w] += 1
+                for k in ("id_family", "id_ged"):
+                    v = str(x.get(k) or "").strip()
+                    if v and v != "0":
+                        ids.add(v)
+    _UNIVERSE = {"unique_name_tokens": {w for w, c in counts.items() if c == 1},
+                 "id_values": ids,
+                 # Gated globally only at length >= 4: id_ged runs to values like 'P1', which
+                 # would fire on ordinary text and turn the gate into noise.  The FILENAME test
+                 # below uses the complete set, because there it is exact-token equality.
+                 "id_values_gated": {v for v in ids if len(v) >= 4}}
+    return _UNIVERSE
+
+
+def _derived_listing():
+    return sorted(fn for fn in os.listdir(DERIVED_DIR)
+                  if os.path.isfile(os.path.join(DERIVED_DIR, fn)))
+
+
+def filename_leaks(fn):
+    """The tokens of a filename that identify ONE row of the pool.  [] means the name is safe."""
+    u = pool_identifier_universe()
+    bad = []
+    for w in re.split(r"[^A-Za-z0-9]+", str(fn or "")):
+        if not w:
+            continue
+        if w in u["id_values"] or (len(w) >= 3 and w.upper() in u["unique_name_tokens"]):
+            bad.append(w)
+    return bad
+
+
+def derived_ref(fn, listing=None):
+    """A printable reference to a file in dna/gedmatch/ that cannot name a match.
+
+    A safe name is printed as itself.  A name carrying a match's display-name token or a GEDCOM
+    id is withheld and replaced by (position in sorted(os.listdir('dna/gedmatch')), sha1 of the
+    relative path, extension) — enough for Derek to identify the file on his own disk in one
+    command, and nothing a reader of the report can turn into a person."""
+    if not filename_leaks(fn):
+        return "dna/gedmatch/" + fn
+    listing = listing if listing is not None else _derived_listing()
+    i = listing.index(fn) + 1 if fn in listing else 0
+    h = hashlib.sha1(("dna/gedmatch/" + fn).encode("utf-8")).hexdigest()[:8]
+    return ("dna/gedmatch/[NAME WITHHELD — it carries a match's display-name token or GEDCOM id; "
+            "file %d of %d in sorted(os.listdir), sha1 %s, %s]"
+            % (i, len(listing), h, os.path.splitext(fn)[1] or "(no extension)"))
+
 
 def assert_privacy_pool(blob, must_not_appear=()):
     """The FTDNA gate, then the GEDmatch-shaped identifiers it cannot see.
@@ -193,6 +277,20 @@ def assert_privacy_pool(blob, must_not_appear=()):
         if m:
             raise SystemExit("PRIVACY GATE (gedmatch): output contains %s (%s...); refusing to "
                              "print." % (what, m.group(0)[:6]))
+    # THE TWO TESTS THE 20 SEP AUDIT PROVED WERE MISSING.  Both test VALUES taken from the pool
+    # itself, so neither can be satisfied by wording.  No specimen is printed in the failure
+    # message — the message names the class and stops.
+    u = pool_identifier_universe()
+    for v in sorted(u["id_values_gated"]):
+        if re.search(r"(?<![0-9A-Za-z])" + re.escape(v) + r"(?![0-9A-Za-z])", s):
+            raise SystemExit("PRIVACY GATE (gedmatch): output contains a GEDCOM/family id that "
+                             "belongs to a row of the pool; refusing to print.")
+    for m in re.finditer(r"[A-Za-z0-9][A-Za-z0-9_.\-]*\.(?:json|csv|md|txt|png|py|ckpt)\b", s):
+        if filename_leaks(os.path.basename(m.group(0))):
+            raise SystemExit("PRIVACY GATE (gedmatch): output prints a FILENAME one of whose "
+                             "tokens identifies a single row of the pool (a display-name token "
+                             "unique to one row, or a GEDCOM id); refusing to print. Route it "
+                             "through derived_ref().")
     return blob
 
 
@@ -608,13 +706,19 @@ def derived_file_privacy_audit():
     Counted, never printed.  The capture itself masks emails — three characters of the local
     part, then stars, then the at-sign and the domain; no specimen is written here.  Several files
     DERIVED from it do not, which means a report built by copying rows out of those files would
-    leak where a report built from the capture would not.  This tool reads none of them."""
-    root = os.path.join(ROOT, "dna", "gedmatch")
+    leak where a report built from the capture would not.  This tool reads none of them.
+
+    THE FILENAME IS ALSO A VALUE.  Until 20 Sep 2026 this function printed the names it found
+    with os.listdir(), and one of those names was itself a leak — see the comment on
+    derived_ref().  Every name now goes through derived_ref(), which withholds any name carrying
+    a display-name token unique to one row of the pool or a GEDCOM id from it."""
+    root = DERIVED_DIR
     pat = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+    listing = _derived_listing()
     out = []
-    for fn in sorted(os.listdir(root)):
+    for fn in listing:
         p = os.path.join(root, fn)
-        if not os.path.isfile(p) or fn.lower().endswith((".png", ".jpg")):
+        if fn.lower().endswith((".png", ".jpg")):
             continue
         try:
             with open(p, encoding="utf-8", errors="replace") as fh:
@@ -623,7 +727,9 @@ def derived_file_privacy_audit():
             continue
         n = len(pat.findall(txt))
         if n:
-            out.append({"file": "dna/gedmatch/" + fn, "plaintext_email_shaped_strings": n})
+            out.append({"file": derived_ref(fn, listing),
+                        "name_withheld": bool(filename_leaks(fn)),
+                        "plaintext_email_shaped_strings": n})
     return out
 
 
@@ -1074,17 +1180,29 @@ def build_all():
           "onetomany_20260919.json masks every address at capture: the local part is truncated "
           "to three characters and starred out before the at-sign. (No specimen is printed here, "
           "masked or otherwise — the gate in this file rejects even a masked-address SHAPE, and "
-          "it rejected an illustrative one written into this very sentence.) Counted this run, "
-          "WITHOUT reading any value: %s."
-          % "; ".join("%s holds %d plaintext email-shaped strings"
-                      % (a["file"], a["plaintext_email_shaped_strings"]) for a in audit),
+          "it rejected an illustrative one written into this very sentence.) AND THE NAME OF A "
+          "DERIVED FILE IS ITSELF A VALUE: %d of the %d files counted below are named after the "
+          "match they were built from, one of them carrying a display-name token that occurs in "
+          "exactly ONE row of the 1,900 AND that row's GEDCOM id. Until this run those names "
+          "were printed verbatim, which named the report's own headline match in a report whose "
+          "footer promises it names none. Those names are now WITHHELD and replaced by a "
+          "position in sorted(os.listdir('dna/gedmatch')) and a sha1 of the path, and a new gate "
+          "test fails the run if any filename token matches a unique display-name token or a "
+          "GEDCOM id. Counted this run, WITHOUT reading any value: %s."
+          % (sum(1 for a in audit if a["name_withheld"]), len(audit),
+             "; ".join("%s holds %d plaintext email-shaped strings"
+                       % (a["file"], a["plaintext_email_shaped_strings"]) for a in audit)),
           "A LEAK WAITING FOR A COPY-PASTE. Nothing has been published from those files, and this "
           "tool reads none of them — every number in this report comes from the three pool "
           "captures. But they sit inside dna/gedmatch/ beside the capture, so the next session "
           "that builds a report by iterating rows out of the nearest JSON will emit live "
           "addresses for living people. They are also the reason this report never names a match: "
-          "an address plus a surname plus a cM value identifies a person completely. FIX: run "
-          "them through the same mask the capture uses, or move them out of the report path.",
+          "an address plus a surname plus a cM value identifies a person completely. AND THE "
+          "SECOND HALF OF THIS CARD IS A FAULT THIS TOOL COMMITTED, NOT ONE IT OBSERVED — it "
+          "printed the identifying filenames itself, for one day, and no gate saw it; that is "
+          "now a test rather than a discipline. FIX FOR THE FILES THEMSELVES: run them through "
+          "the same mask the capture uses, RENAME the ones named after a match, or move them out "
+          "of the report path.",
           bears_on=["the record's standing privacy rule"], severity="high")
 
     # -- AGREEMENTS -------------------------------------------------------------
