@@ -36,7 +36,7 @@ TRANSCRIPT_ROOTS = [
 MARKER = "[REDACTED-SECRET]"
 
 
-def scrub_file(path: str, nb: bytes, apply: bool) -> int:
+def scrub_file(path: str, nb: bytes, apply: bool, backup: bool = False) -> int:
     try:
         with open(path, "rb") as f:
             data = f.read()
@@ -45,9 +45,16 @@ def scrub_file(path: str, nb: bytes, apply: bool) -> int:
     n = data.count(nb)
     if not n or not apply:
         return n
-    backup = path + ".prescrub"
-    if not os.path.exists(backup):
-        shutil.copy2(path, backup)
+    # NO BACKUP BY DEFAULT, and this is a correctness decision, not laziness.
+    # The first version of this tool wrote <path>.prescrub before redacting.
+    # That backup is a verbatim copy of a file we are redacting BECAUSE it
+    # contains a plaintext secret - so the "safety" step doubled the exposure
+    # and left the copy sitting in the same directory. Caught live on 20 Sep
+    # 2026, when a test run produced a 6 MB .prescrub holding the real
+    # password. We validate the rewrite before replacing (below), so the
+    # backup buys nothing that the validation does not already guarantee.
+    if backup:
+        shutil.copy2(path, path + ".prescrub")
     out = data.replace(nb, MARKER.encode())
     tmp = path + ".scrubtmp"
     with open(tmp, "wb") as f:
