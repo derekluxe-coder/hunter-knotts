@@ -1586,3 +1586,87 @@ a stranger's uploaded tree read as a document.
 **CORRECTION 11 — "Before you do anything, just respond simply and tell me the ugliness."**
 Process: when he asks a question, ANSWER IT FIRST in words. Do not open tools, launch
 agents or start work ahead of the answer. The answer is the deliverable at that moment.
+
+## 22.x — DEREK'S CORRECTIONS, session 206b3173 (20 Sep 2026, ~16:53–22:30), weighed
+
+A DIFFERENT session from the 8014119 block above; they ran concurrently and both are
+20 Sep. This one was the Knott/Ontario kinship question. It closed NO slot and wrote
+NOTHING under record/ (git confirms record/ clean end to end).
+
+**CORRECTION A — "Register nothing without following the gates." (his task framing)**
+Pre-authorised read-only work before I could stall on it. night_owner read ACTIVE for the
+first ~3 hours (a second session was writing record/read_log.jsonl for the Jessamine dig).
+WEIGHED: no conflict — this IS the standing order restated. Standing lesson: an ACTIVE
+night_owner does not block research, only record/ WRITES. A verdict delivered to scratch/
+is a legitimate deliverable; do not idle waiting for QUIET when the job never needed it.
+
+**CORRECTION B — "GEDmatch has been temporarily disabled ... but there's a lot of GEDmatch
+information in the project folder."**
+I had reported the stand-down as a hard blocker and effectively closed that line of enquiry.
+He redirected: THE STAND-DOWN BLOCKS THE SITE, NOT THE LOCAL CORPUS. Mining the held files
+then produced the two most load-bearing facts of the session — that *RIC's 39.2 cM is ONE
+continuous ~40 cM block on chr11 (the two "segments" are 29,417 bp apart, 17x below
+GEDmatch's own 500,000 bp break threshold) with zero X, and that the tree's Robert Knott is
+one line reading `FATHER: ??, MOTHER: ??` with no spouse and no children.
+WEIGHED: no conflict, and it cannot create one — member-tree material fills, closes,
+concludes and blocks nothing, so reading it freely is always safe. NOTE THE CONVERGENCE:
+the concurrent session reached this same conclusion independently the same day
+(CORRECTION 6 above, "tree_ckpt/*.json ARE FIRST-CLASS SOURCES"). Two sessions, two
+routes, one lesson — treat it as settled: READ THE RAW BEFORE TRUSTING THE TIDY, and a
+site stand-down is never a reason to stop reading what is already on disk.
+
+**CORRECTION C — "Please fix everything you have found."**
+Not "note it", not "file a debt" — the same escalation as CORRECTION 9 above, from a
+different session on the same day. Findings become FIXES by default. Four were fixed and
+each was verified by deliberately re-triggering the failure: reading_engine could not spawn
+an in-process reader AT ALL on Windows (subprocess ignores PATHEXT, so `claude` never
+resolved to `claude.cmd`); the engine handed readers unstretched crops of faint scans
+(opt-in `--enhance` added, stretching CONTROLS TOO so the check cannot be disarmed);
+progress_gate_v2 charged one session for another's writes; and a void negative was stamped
+into dna/gedmatch/TREE_6214816_20260920.json. That last one closes the loop on the
+"`Knott` has STILL never been searched" debt noted above — the tool was fixed at 16:41,
+but THE DATA FILE PREDATES THE FIX and still published the unsearched term as an absence.
+
+**CORRECTION D — the credential. THIS ONE CONFLICTS WITH A GATE AND THE GATE WINS.**
+He pasted a live FamilySearch password into the chat with "I know I'm not supposed to put
+it in here just fix it." The value is NOT reproduced here or anywhere in the repo.
+THE CONFLICT, stated plainly: `tools/vault.py`'s own standing rule is that passwords are
+"never echoed, never on the command line, never in ... any AI context, never in a project
+file." His instruction and that rule cannot both be honoured; the disclosure had already
+happened by the time I could act.
+WEIGHED — THE GATE WINS AND IS NOT RELAXED. What was done: stored via STDIN so the value
+never became a process argument or a shell-history entry, then VERIFIED by a real query
+returning real indexed records (a login returning True proves nothing — his own rule).
+What must still happen: **ROTATE IT.** Redaction does not undisclose a secret.
+THE HONEST PART A FUTURE SESSION MUST NOT SOFTEN: I made the exposure WORSE before better.
+A disk scan found the value in exactly 1 file of 31,052 (the session transcript; 0
+git-tracked files, 0 commits ever) — but 5 of its 6 occurrences were MINE, added by passing
+the needle through heredocs while scanning for it. Then `tools/scrub_secret.py`, written
+in that same session, shipped with two defects and I hit both live: `--root` ADDED to the
+default roots instead of replacing them, so a test aimed at a throwaway directory rewrote
+the LIVE session transcript; and it wrote a `.prescrub` backup — a verbatim copy of a file
+being redacted precisely BECAUSE it holds a secret, doubling the exposure. The 6 MB copy
+was deleted; both defects are fixed and verified.
+STANDING RULES THAT FOLLOW: (1) never pass a secret as a process argument or heredoc if a
+file-free stdin path exists, and never scan for a secret more than once; (2) a "safety"
+backup of a file you are redacting for containing a secret is not a safety measure;
+(3) the discreet `vault.py set <service>` path in his own terminal remains the ONLY correct
+way in — the worthwhile hardening is a preflight that DETECTS a secret-shaped string in an
+incoming message and refuses to proceed before it reaches a tool call.
+
+**SELF-CORRECTION WORTH MORE THAN THE REST — THE ORCHESTRATOR'S EYE IS NOT A READER.**
+The nativity band of `media/351` had never been cut; I located it, and on my own look
+reported the mother's-birthplace capital as a bold **D**, i.e. corroborating the 1880
+`Del. | Del.` reading. A blind reader working stroke by stroke REJECTED D — "D's left side
+is a straight stem, not a continuous curved wall" — and read **O**, medium confidence,
+naming and setting aside A, Q and G. That leans **Ohio**, the opposite corroboration.
+I had already written the D impression into a message to Derek before the reader ran.
+WEIGHED: this is exactly what the two-reader-family rule exists to catch, and it caught it.
+An orchestrator look is a way to AIM a read. It is never a vote and must never be reported
+as though it were. All four runs (r0604–r0607) VOIDed on controls; nothing is claimed.
+FOR THE RECORD, AND IT MATTERS: the Del.-vs-Ohio question is now OPEN, not settled — a
+future session must NOT assume `media/351` will corroborate Delaware. The Robert Knott
+verdict does not depend on it (neither Delaware nor Ohio is Canada West), but ahn 96/97's
+own content does. The unlock is a BETTER IMAGE, not more readers: `media/351` is a faint
+tile-capture of Ancestry's frame, and FamilySearch digitised the same NARA T623 roll 386
+independently. The credential to fetch it is now in the vault.
