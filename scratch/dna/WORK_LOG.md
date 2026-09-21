@@ -383,3 +383,57 @@ automatic redaction of any email or kit number inside a pasted reply.
    real data pipe is known — that replaces the screen-scraped ONE_TO_ONE_RARE_BRANCH.json
    with reproducible JSON.
 4. Watch the mailbox for replies; log each with `tools/dna_reply_log.py reply`.
+
+## 20 SEP (evening) — CORRECTION TO THE 19 SEP "night shift 1" ENTRY ABOVE
+The entry beginning "SHIFT REPORT — night shift 1, 19 Sep ~04:00 (JOB ZERO executed)"
+contains three claims that are FALSE against the bytes. They cost a night shift and
+generated a follow-up job whose acceptance test could never pass. Corrected here so the
+next session does not re-run it. The originals are left in place; this block overrides them.
+
+1. "Anna's card ... reads card type 't':'c' (candidate)" — WRONG. `c` is CONFIRMED, the
+   TOP tier. The page's own legend (deploy/main/index.html, `var TT=`) reads
+   c:"Confirmed", p:"Probable", u:"Unverified", f:"Candidate — not accepted",
+   l:"Name only", e:"Derek's claim". Anna (ahn 331) has been a fully drawn card at the top
+   grade on both live sites since before 19 Sep, graded by a CONFIRMED parentage event
+   filed to her directly. There was never a promotion to find. The card that actually
+   renders "Candidate" is ahn 165 Dorothea, t='f' — and `f` is sticky by design
+   (generate.py:103-105 returns it before any evidence is consulted), because conflict
+   C034 on ahn 165 is still OPEN.
+
+2. "the chart draws only filed cards" / "acceptance = 128 cards" — WRONG, and unreachable.
+   Card count is set at one line, generate.py:296: one card per record/persons.json entry
+   with a non-empty `ahn`. Commit 5d738831 added ZERO ahn values, so 127 before and 127
+   after was arithmetically inevitable. The "128" was the EMPTY PARENT SLOTS number, which
+   growth_queue.py prints on the same line as the card count and status_dashboard.py carries
+   a standing warning about. For one connected tree the two are locked at empty = cards + 1,
+   so they can never be equal — a 128th card makes the slot count 129. publish.py prints no
+   "cards" figure at all. Tier, confidence, idmap and father_id/mother_id are all outside
+   that filter: none of them can ever change the count.
+
+3. "TWO ID AUTHORITIES now exist ... P0196 vs P0135 — reconcile" — understated. It was not a
+   duplicate, it was a COLLISION. P0195 and P0196 have belonged to ahn 98 (David Sherry) and
+   ahn 99 (Eliza [Sherry?]) since 17 Sep — the only two slots the queue ledger has ever
+   recorded as FILLED — and are published under those ids in record/hunter-knotts.ged. The
+   same commit wound idmap "next" backwards 200 -> 197, so the next three people minted
+   would have taken the ids of Jacob Hatton (ahn 120), Jane Stanley (121) and James Ray (122).
+   Nothing caught it, because build.py:111 overwrites the id from by_ahn and build.py:158-160
+   re-derives parents by ahn arithmetic: the SITE stayed correct while the RECORD said
+   Dorothea Brünner's parents were David and Eliza Sherry, for six days.
+
+FIXED 20 Sep: idmap next restored to 200, the two bogus by_label aliases dropped (idmap.json
+is now byte-identical to its pre-5d738831 blob 087bbec7), Dorothea re-pointed at P0117/P0135,
+and the two stored ids removed so build.py mints them from by_ahn like the other 18
+ahn-bearing entries that carry no id key.
+
+GUARD ADDED so this class cannot recur: `_check_idmap_sane()` in build.py (runs BEFORE any
+id is minted) and check [S] in integrity.py. Two absolute invariants, referencing no prior
+run: (a) `next` must exceed every id already issued; (b) no id may be reachable as two
+different people — an id reached by an ahn AND by that same person's name label is a
+legitimate alias and still passes (P0194 = ahn 56 = "[g/h]ilbert kilgore"). Both were proved
+by deliberate trigger against the broken state before the fix: integrity.py reported exactly
+the 7 real defects and zero false positives, and build.py REFUSED to mint. After the fix:
+integrity.py 0 hard errors.
+
+THE LESSON, for the next session: the tier letters are not mnemonic — `c` is not candidate.
+And before adopting a card-count target, check it against generate.py:296, not against a
+number printed next to it on a dashboard line.

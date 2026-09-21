@@ -721,6 +721,61 @@ try:
 except Exception as _e:  # a check that dies is not a check that passed (rule 20)
     err("N", f"the judgement gates CRASHED: {_e!r}")
 
+# -------------------------------------------------------- S. ID LEDGER SANITY
+# 19 Sep 2026: a session minted "the next two free" ids for two people and got
+# P0195/P0196 — ids record/idmap.json had already assigned to ahn 98 and ahn 99,
+# the only two slots the queue ledger has ever recorded as FILLED. The same edit
+# wound "next" back from 200 to 197, so the next three mints would have re-issued
+# the ids of three more charted people. Nothing caught it: build.py's stability
+# checks compare the idmap against a snapshot of the same file in the same run,
+# and nothing here looked at ids at all. The record carried the wrong parents for
+# six days while the published site looked perfect, because build.py re-derives
+# ids from by_ahn before rendering. These invariants reference no prior run.
+try:
+    _im = json.load(open(f"{REC}/idmap.json", encoding="utf-8"))
+    _issued = {}
+    for _scope, _m in (("ahn", _im.get("by_ahn", {})), ("label", _im.get("by_label", {}))):
+        for _k, _v in _m.items():
+            _issued.setdefault(_v, []).append((_scope, _k))
+    if _issued:
+        _hi = max(int(v[1:]) for v in _issued if re.fullmatch(r"P\d+", v))
+        if int(_im.get("next", 0)) <= _hi:
+            err("S", f"idmap next={_im.get('next')} but P{_hi:04d} is already issued — "
+                     f"the next person minted takes a live person's id (set next to {_hi + 1})")
+        _name_of = {str(a): (p.get("name") or "") for p in persons for a in (p.get("ahn") or [])}
+        for _pid, _where in sorted(_issued.items()):
+            _ahns = [k for s, k in _where if s == "ahn"]
+            if len(_ahns) > 1:
+                err("S", f"id {_pid} is assigned to ahn {' and ahn '.join(sorted(_ahns))} "
+                         f"— one id cannot be two chart people")
+            if not _ahns or len(_where) == 1:
+                continue
+            _owner = _name_of.get(_ahns[0], "")
+            _ot = set(re.findall(r"\w+", _owner.lower()))
+            for _scope, _k in _where:
+                if _scope == "label" and _ot and not (set(re.findall(r"\w+", _k.lower())) & _ot):
+                    err("S", f"id {_pid} is ahn {_ahns[0]} ({_owner!r}) but by_label also points "
+                             f"{_k!r} at it — the two names share no word, so this is a collision")
+    # the record's own father_id/mother_id must agree with the id ledger, or the
+    # record says something different from what the site publishes.
+    _ba = _im.get("by_ahn", {})
+    for _p in persons:
+        if not _p.get("ahn"):
+            continue
+        _a = _p["ahn"][0]
+        for _side, _slot in (("father_id", _a * 2), ("mother_id", _a * 2 + 1)):
+            _held, _canon = _p.get(_side), _ba.get(str(_slot))
+            if _held and _canon and _held != _canon and str(_held).startswith("P"):
+                err("S", f"ahn {_a} ({_p.get('name')!r}) records {_side}={_held}, but ahn {_slot} "
+                         f"is {_canon} — {_held} is "
+                         f"{_name_of.get(next((k for k, v in _ba.items() if v == _held), ''), 'someone else')!r}")
+        if (_p.get("id") or "").startswith("P") and _p["id"] != _ba.get(str(_a)):
+            err("S", f"ahn {_a} ({_p.get('name')!r}) stores id {_p['id']} but the ledger says "
+                     f"{_ba.get(str(_a))} — a stored id that disagrees with by_ahn is ignored "
+                     f"by build.py and silently misleads every reader of the record")
+except Exception as _e:
+    err("S", f"the id-ledger check CRASHED: {_e!r}")
+
 # ------------------------------------------------------------------ REPORT
 print("INTEGRITY — judgement checks")
 print(f"  events {len(events)} · persons {len(persons)} · conflicts {len(conflicts)}")

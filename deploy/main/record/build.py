@@ -65,6 +65,53 @@ _prev_by_label = dict(idmap.get("by_label", {}))
 _prev_next = int(idmap.get("next", 1))
 _prev_count = len(_prev_by_ahn) + len(_prev_by_label)
 
+def _name_tokens(s):
+    return set(re.findall(r"\w+", (s or "").lower()))
+
+def _check_idmap_sane():
+    """ABSOLUTE invariants on the id ledger, checked before anything is minted.
+
+    The three stability checks below compare the idmap against a snapshot taken
+    from the very file they just loaded, so an edit made BETWEEN runs is invisible
+    to every one of them. 19 Sep 2026 proved it: a session hand-wrote
+    "next": 200 -> 197 and added two by_label aliases pointing at P0195/P0196,
+    ids that by_ahn has held for ahn 98 and 99 since 17 Sep. `_check_idmap_stability`
+    compared 197 against 197 and passed; the build then published a GEDCOM in which
+    Dorothea Brünner's parents carried David and Eliza Sherry's ids. The next mint
+    would have re-issued P0197, P0198 and P0199 — three people already on the chart.
+
+    These two invariants hold or fail on their own, with no reference to a prior run:
+      (a) `next` must exceed every id already issued, or the next mint re-uses one;
+      (b) no person id may be reachable as two different people. One id reached both
+          by an ahn and by that same person's name label is a legitimate alias and
+          must keep passing (e.g. P0194 = ahn 56 = "[g/h]ilbert kilgore").
+    """
+    issued = {}
+    for scope, m in (("ahn", idmap.get("by_ahn", {})), ("label", idmap.get("by_label", {}))):
+        for k, v in m.items():
+            issued.setdefault(v, []).append((scope, k))
+    if not issued:
+        return
+    hi = max(int(v[1:]) for v in issued if re.fullmatch(r"P\d+", v))
+    if int(idmap["next"]) <= hi:
+        sys.exit(f"build.py REFUSED: idmap next={idmap['next']} but P{hi:04d} has already "
+                 f"been issued — the next person minted would be handed a live person's "
+                 f"id. Set \"next\" to {hi + 1} in record/idmap.json.")
+    name_of = {str(a): (p.get("name") or "") for p in persons for a in (p.get("ahn") or [])}
+    for pid, where in sorted(issued.items()):
+        ahns = [k for scope, k in where if scope == "ahn"]
+        if len(ahns) > 1:
+            sys.exit(f"build.py REFUSED: id {pid} is assigned to ahn "
+                     f"{' and ahn '.join(sorted(ahns))} — one id, two chart people.")
+        if not ahns or len(where) == 1:
+            continue
+        owner = name_of.get(ahns[0], "")
+        for scope, k in where:
+            if scope == "label" and owner and not (_name_tokens(k) & _name_tokens(owner)):
+                sys.exit(f"build.py REFUSED: id {pid} belongs to ahn {ahns[0]} ({owner!r}) "
+                         f"but by_label also points {k!r} at it, and the two names share no "
+                         f"word — that is a collision, not an alias. Mint {k!r} a fresh id.")
+
 def _check_idmap_stability():
     now_count = len(idmap["by_ahn"]) + len(idmap["by_label"])
     if now_count < _prev_count:
@@ -101,6 +148,11 @@ def id_for_label(label):
     if k not in idmap["by_label"]:
         idmap["by_label"][k] = f"P{idmap['next']:04d}"; idmap["next"] += 1
     return idmap["by_label"][k]
+
+# BEFORE a single id is handed out. The stability checks run after minting and
+# compare against this same run; these compare against nothing and so can see an
+# edit made while the build was not looking.
+_check_idmap_sane()
 
 # A person in persons.json may legitimately have NO ahn — a sibling, a cousin,
 # a parent named in a document who is not on the direct line. This loop assumed
