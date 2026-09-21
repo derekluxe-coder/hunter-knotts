@@ -756,5 +756,25 @@
    "E0346": "AGREES"
   },
   "date": "2026-09-20T19:04:32"
+ },
+ {
+  "review_id": "RV033",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG045_verifier",
+  "transcript": "scratch/reviews/RV033.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "name Humbrechtsh -> Hambrechtsh",
+  "covered": [
+   "E0347"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0347": "AGREES"
+  },
+  "date": "2026-09-20T22:46:41"
  }
 ]

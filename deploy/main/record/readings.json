@@ -4004,5 +4004,28 @@
    "second_instance": "YES - the surname occurs TWICE in this single entry: the FATHER's on the reading's own line, and the GODFATHER's on the line below. Both families and the verifier agree the father's is 'Brünner' with a short shouldered r. The two instances are written differently by the same hand in the same entry, which is why the second one is recorded as disputed rather than resolved by the first.",
    "independent_route": "The family's own spelling is settled elsewhere and does not depend on this word: media/232 (the 1751 marriage of the father) writes 'Joannes Petrus Brünner' and 'Joannis Brunner'; media/215 (the parish baptism index) files the family under 'Brüner'. The untried route that would settle THIS godfather specifically is the Humprechtshausen Familienbuch household sheet for the Brünner houses, which names householders and their kin. NOTHING IS CLAIMED FROM THE DISPUTED WORD: it lies outside this reading's text field, and no event, person or conclusion rests on it."
   }
+ },
+ {
+  "reading_id": "E0347-baeumlein-1752-surname",
+  "image": "media/394_Mechenried_baptisms_folio18-19_1752_SIGISMUND_BAEUMLEIN_baptism.jpg",
+  "image_sha256": "a05268d83f0c1217",
+  "box_fractional": [
+   0.25193798449612403,
+   0.8892555922258892,
+   0.36175710594315247,
+   0.9167583425009168
+  ],
+  "scale": 5,
+  "text_read": "Beünlein",
+  "note": "THE SURNAME OF ahn 662/663 AS THIS SCRIBE WROTE IT, October 1752, Mechenried Taufen fol. 18. Blind controlled crop, both required reader families, same-page control word 'Magdalena' (region 955,2295,190,50). BOTH CONTROLS PASSED. cowork-opus run r0608_20260920_221644 (HIGH) and cowork-fable run r0609_20260920_221644 (HIGH). THE TWO FAMILIES AGREE ON THE WORD AND ON THE MEASUREMENTS BEHIND IT, independently: FOUR minim downstrokes between the e and the l, in TWO PAIRS - opus measured their centres at x 795 / 845 / 932 / 971, fable at x 795 / 846 / 932 / 970. Pair one is joined at the BOTTOM (= u), pair two at the TOP (= n), each family determining this from the grey-level of the column strip between the strokes. THERE IS NO THIRD MINIM IN EITHER GROUP, SO THERE IS NO m. Both excluded a fused pair by stroke width: a merged pair would measure ~50 px and these measure 27-36 px, the same as the single n strokes. AN INTERNAL CONTROL BOTH FAMILIES FOUND FOR THEMSELVES: this scribe leaves a plain u unmarked - the u of 'natus' on the line above carries nothing - so the mark over this u is deliberate. THE ONE OPEN QUESTION IS THE DIACRITIC ONLY, never the letters: the mark over the u is two separate short near-vertical strokes with a fine bridge. Whether it functions as an umlaut (Beünlein) or a u-hook over a plain u (Beunlein) is NOT DETERMINED, and both families said so unprompted. THE COMPARATOR'S VERDICT IS A KNOWN FALSE POSITIVE, NOT A DISAGREEMENT. agree.py printed GENUINE CONFLICT because it pairs the two answers' fields BY INDEX and so compared fragments of the readers' parenthetical explanations. Both headline answers are the identical word. This is the defect already recorded in NEXT_SESSION.md: compare by label, never by position. WHY IT MATTERS TO THE CHART: ahn 331 is carried as 'née BÄULEIN' while her parents ahn 662/663 are carried as 'BÄUMLEIN'. This entry supports the form WITHOUT the m. NOTHING IS RENAMED ON THE STRENGTH OF IT - E0096 already records this record's policy for this family: the chart spelling is retained and the ink is transcribed as written. A SUPERSEDED EARLIER PASS: runs r0594_20260920_174321 / r0594_20260920_174339 read this same word and could not resolve it. Their controls passed, but the crop was 700 px at scale 4 = 2800 px against a 2000 px viewer cap, so both families were handed a DOWNSCALED image - my error, detected and reported by the opus reader unprompted. This re-cut is 340 px at scale 5 = 1700 px, under the cap: legitimate new evidence under rule 26c.",
+  "hand": "handwritten",
+  "engine_targets": [
+   "E0347-baeumlein-1752-surname"
+  ],
+  "exhausted": {
+   "same_hand_search": "The decisive question was whether the group between e and l holds two minims or three. Both families searched this scribe's own letterforms in the same image: the plain u of 'natus' on the line above (two bottom-joined minims, no mark), the n forms inside the same word, and a comparable two-stroke superscript over a vowel in the bottom-line word ending -ael. Stroke widths were measured against each other to exclude a fused pair.",
+   "second_instance": "YES, and it is why this word matters. The same family's surname appears on media/228 in two places: the bride's own clause, carried as 'Bäulein', and a later German marginal note where that source entry CONTRADICTS ITSELF - its transcription field says 'Bäumlein' and its verified_against_image field says 'Bäulein'. The margin was re-read at 5x on 20 Sep and DID NOT RESOLVE: the later hand is crossed by the main text's ink. So the second instance is known, recorded, and itself owed a controlled read.",
+   "independent_route": "The Humprechtshausen Familienbuch household sheets would give the surname in an index hand rather than a running entry; E0104 records the Tafel-to-sheet mapping as the unsolved blocker there. A cheaper route is the other entries for this family located by this sweep on folios 14/15, 31 and 43, captured and unread. NOTHING TURNS ON THE DIACRITIC: no person is renamed and no link is made or broken."
+  }
  }
 ]
