@@ -1670,3 +1670,48 @@ verdict does not depend on it (neither Delaware nor Ohio is Canada West), but ah
 own content does. The unlock is a BETTER IMAGE, not more readers: `media/351` is a faint
 tile-capture of Ancestry's frame, and FamilySearch digitised the same NARA T623 roll 386
 independently. The credential to fetch it is now in the vault.
+
+### Same session, fourth instruction (21 Sep, after the block above was written)
+
+**CORRECTION E — "do the git push."**
+WEIGHED AGAINST NEVER-LIST RULE 3 ("never deploy from an uncommitted tree; never push
+main-history-local"). Both clauses checked before pushing, and the distinction matters
+because a future session will meet it again:
+ - branch was `main`. `main-history-local` EXISTS as a local branch and was left alone.
+ - the working tree was dirty (641 entries) and THE PUSH WAS STILL CORRECT. Rule 3's
+   uncommitted-tree clause governs DEPLOY (`publish.py --deploy`), which copies the working
+   tree, not `git push`, which transmits commits only. Do not refuse a legitimate push
+   because the tree is dirty, and do not read this as softening the deploy rule.
+NO CONFLICT. But the check turned up something that IS load-bearing:
+
+**HIS COMMITS WERE ALREADY ON origin/main BEFORE I RAN THE PRE-PUSH SECRET SCAN.**
+A concurrent session had pushed them. So the "scan before it becomes public" window had
+already closed hours earlier, silently, and I only discovered it while preparing the push.
+THE LESSON, and it generalises well beyond secrets: **with two sessions on one branch,
+ANOTHER SESSION'S PUSH PUBLISHES YOUR COMMITS.** A pre-push check is not a gate you
+control. The only reliable control is never letting the thing reach a commit at all.
+The scan came back clean — 14,240 blobs across all reachable history, 0 hits, plus
+`git log -S` 0 and 0 tracked files — but that was luck in timing, not a working gate.
+
+**THE SCAN METHOD ITSELF WAS THE FIX (scratch/_leakscan_vault.py).** The stdin-based
+scanners were used three times and EACH USE WROTE ANOTHER COPY of the secret into the
+session transcript — I created 5 of the 6 copies that existed. The vault-sourced scanner
+reads the needle from the OS credential store, so it adds none. RULE: once a secret is
+stored, never hand it to a tool again; read it from where it already lives.
+
+**SELF-CORRECTION — A WINDOWS PATH QUIRK FAKED A MISSING FILE, THE SECOND TIME IN ONE DAY.**
+I reported `.claude/hooks/progress_gate_v2.py` as MISSING from origin/main and said so to
+Derek. It was never missing. Git Bash's MSYS layer rewrites an argument shaped like
+`REV:path` into a Windows path list: `origin/main:.claude/hooks/...` became
+`origin\main;.claude\hooks\...`, so git looked up an object that cannot exist. The
+invariant that should have stopped me was already on screen — local HEAD and origin/main
+were the SAME sha, so anything in HEAD is on the remote by definition.
+THIS IS THE SECOND MSYS/Windows ARGUMENT-TRANSLATION BUG OF THE SAME DAY: the first was
+`subprocess` ignoring PATHEXT so `claude` never resolved to `claude.cmd`, which had
+silently disabled EVERY in-process reader run in `reading_engine.py`.
+STANDING RULES: (1) any git argument of the form `<rev>:<path>` must run under
+`MSYS_NO_PATHCONV=1`, or use `git ls-tree <rev> <path>` / `git show <rev>:<path> --` which
+take the path as its own argument; (2) CLAUDE.md's own law — "when a process check
+disagrees with reality, suspect the check before the system" — fired twice today and was
+obeyed only on the second occasion. Verify a negative against a stronger invariant before
+reporting it.
