@@ -430,7 +430,12 @@ def cmd_ask(a):
         run_id = f"r{serial:04d}_{ts}"
     run_dir = os.path.join(ENG, run_id)
     target = {"region": [int(v) for v in a.region.split(",")] if a.region else None,
-              "scale": a.scale, "question": a.question, "pad": a.pad}
+              "scale": a.scale, "question": a.question, "pad": a.pad,
+              # THE CONTROLS ARE ENHANCED TOO, ALWAYS, AND THAT IS THE POINT:
+              # if a stretch fabricated a legible letter the controls would
+              # start passing on ink that isn't there, so enhancing only the
+              # target would disarm the one check that can catch it.
+              "enhance": bool(a.enhance)}
     if a.image:
         target["image"] = a.image
     else:
@@ -440,6 +445,7 @@ def cmd_ask(a):
     controls = [{"name": c.get("name"), "base": c.get("base"), "image": c.get("image"),
                  "region": [int(v) for v in c["region"].split(",")] if c.get("region") else None,
                  "expect": c["expect"], "scale": int(c.get("scale", a.scale)),
+                 "enhance": bool(a.enhance),
                  "pad": int(c["pad"]) if c.get("pad") is not None else a.pad} for c in a.control]
     if not (a.base or a.image):
         print("need --base or --image"); sys.exit(2)
@@ -810,6 +816,11 @@ def main():
     q.add_argument("--image", default=None, help="local image file instead of --base (region optional)")
     q.add_argument("--region", required=True, help="x,y,w,h native pixels")
     q.add_argument("--scale", type=int, default=3)
+    q.add_argument("--enhance", action="store_true",
+                   help="percentile contrast-stretch every crop (target AND controls) "
+                        "before magnifying. For FAINT, low-contrast scans only. The "
+                        "stretch is lossy and is recorded on the run, so an enhanced "
+                        "read is never mistaken for a raw one.")
     q.add_argument("--pad", type=int, default=None,
                    help="native px of padding around every crop (default: max(14, 35%% of the short side); "
                         "0 disables padding and is almost always wrong - see PAD_FRACTION)")
