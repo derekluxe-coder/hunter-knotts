@@ -16,6 +16,52 @@ changes the count — tier, confidence, idmap and father_id/mother_id all sit ou
 filter. And the tier letters are NOT mnemonic: `c` = **Confirmed** (the top), `f` =
 "Candidate — not accepted". Full write-up: end of `scratch/dna/WORK_LOG.md`.
 
+## DEREK'S CATCHES — session 7268bd49, 20 Sep 2026 (recorded and weighed)
+Each one below is recorded, then weighed against the standing order and the gates.
+Where his instruction conflicted with a gate, THE GATE WON and the reasoning is given.
+
+**C1. "Wait for QUIET, then fix."** Offered three ways past a locked record/ —
+wait, interrupt the other session, or report only. He chose WAIT.
+*Weighed:* upholds never-list rule 5 over speed, even with a known-imminent corruption
+one slot-fill away. No conflict; the gate and his instruction agreed. The wait cost
+~2.5 hours and nothing was lost — the other session filled no slot, so the bomb never
+fired. PRECEDENT: a live second writer outranks urgency, including urgency I raised.
+
+**C2. "Fix ids, then add the missing guard"** — chosen over my recommendation of
+"accept 127 and fix the ids only."
+*Weighed:* he upgraded the job. His standing rule is diagnose / fix so it cannot recur /
+verify by deliberate trigger / write it down — ALL FOUR. My recommendation stopped at
+two. The guard (`_check_idmap_sane()` in build.py, check `[S]` in integrity.py) exists
+because he asked for it, not because I proposed it. PRECEDENT: when a repair reveals that
+nothing would have caught the fault, the guard is part of the repair, not a follow-up.
+
+**C3. "Explain all of your findings in basic, simple English without diluting the
+findings."** *Weighed:* a standing communication rule, not a one-off. Plain words,
+full substance — simplifying the LANGUAGE must never drop a finding, a number, a file
+reference or a caveat. No conflict with any gate.
+
+**C4. The task's own premises were false, and I refused them.** The brief said Anna's
+card "renders as tier 'c'-candidate", to find the promotion rule, and to "deploy only if
+the scorecard shows 128 cards."
+*Weighed — THIS IS THE CONFLICT CASE, and the record won:* `c` is Confirmed, not
+candidate; the card was already at the top grade; and no change that adds no new ahn can
+alter the card count, so the 128 gate was unsatisfiable (publish.py prints no card figure
+at all). Per "records outrank narratives" and rule 15, I did NOT deploy and did NOT
+manufacture a 128th card. His instruction was evidence of what he wanted, not licence to
+fake the number. He accepted the refusal (see C2). PRECEDENT: an acceptance test handed
+down in a prompt is still checkable against the code, and must be checked BEFORE it is
+worked toward.
+
+**C5. Two gates fired on me and both were right.** The progress gate refused the session
+for changing record/ without a ledger movement; the corrections gate produced this
+section. *Weighed:* I closed NO slot, correctly — I filled nothing and held no validated
+event/negative/identity/GC id, so a closure would have been narration dressed as
+completion (never-list rule 7). Satisfied by filing
+`.claude/session-reports/7268bd49-…txt` instead. NOTED GAP, not acted on: a pure
+data-integrity repair produces neither a fill nor a negative, so the ledger has no `--via`
+kind for it and the only honest exits are a report or BREAK_GLASS. Do not widen the gate
+to fix this — the temptation it creates is a session closing a slot it did not earn.
+
 # NEXT SESSION — the operating page. Read this, then the record. The record wins.
 
 ## DNA WORK — CURRENT STATE (added 19 Sep 2026)
