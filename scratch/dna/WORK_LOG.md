@@ -437,3 +437,93 @@ integrity.py 0 hard errors.
 THE LESSON, for the next session: the tier letters are not mnemonic — `c` is not candidate.
 And before adopting a card-count target, check it against generate.py:296, not against a
 number printed next to it on a dashboard line.
+
+## 20 Sep 2026 (evening) — THE RAW CHECKPOINTS ARE A SOURCE, NOT SCRATCH
+
+**Job:** walk GEDCOM 8014119 (kit XB1752725) up the generations via individual_detail.php.
+**NOT DONE — blocked.** DEBT-09 still holds app.gedmatch.com at 403 site-wide, and that debt
+names this exact route as shut. night_owner was ACTIVE for the first ~50 min (a second session
+held the repo) and went QUIET only at ~20:20 on its handoff marker. No browser was touched and
+no network request was made all session.
+
+### THE FINDING THAT MATTERS: the curated files discard a column the raw responses contain
+`scratch/dna/tree_ckpt/ged_*.json` hold the UNPARSED response lines behind every curated
+`dna/gedmatch/TREE_*.json`. The results table carries a trailing Details cell
+`, FATHER: <x>, MOTHER: <y>` which WRAPS onto the next scraped line. **`build()` never read it.
+Every father and mother in every curated TREE_*.json is null.** Recovered with the new
+`scratch/dna/capture_tools/mine_parent_column.py` (read-only on its inputs):
+
+| GEDCOM | raw rows | named parent links recovered | surnames recovered | in any published file before? |
+|---|---|---|---|---|
+| 6214816 (*RIC) | 624 | 95 | **23** | no |
+| 8014119 (*LE)  | 51  | 13 | **2**  | no |
+
+- **8014119:** `Jane Elizabeth Young` trails 12 of the 14 James rows; `Mary Evison` trails the
+  Mary Jones b.1735 row. Output: `dna/gedmatch/MINED_PARENTS_8014119_20260920.json`.
+- **6214816:** Canby x11, Hinds x11, Phelps x9, Stone x8, Scroggs x7, Gray/Johnson/McDonald/
+  Streit x6, Culverhouse x5, Mclain/Willson/Wilson x3, Wood x2, then Borden, Bosworth, Fortune,
+  Jack, Littleton, Parker, Ramsay, Star x1. Output:
+  `dna/gedmatch/MINED_PARENTS_6214816_20260920.json`.
+- **Why these were invisible:** they are MOTHER-side maiden names, and the sweep can only ask
+  for surnames that are on the chart. A wife's maiden name almost never is. **A surname sweep is
+  structurally blind to exactly the half of the tree this column records.**
+- **CAPTURED** = the parent-name string and the child id it trails. **INFERRED** = that she is
+  the mother (female given names in a FATHER:/MOTHER: column; the father half is usually lost to
+  the wrap). Member trees: settles nothing, fills nothing.
+
+**CROSS-CHECK AGAINST THE RECORD — a clean negative.** None of the 25 recovered surnames appears
+among the 74 distinct surnames in `record/persons.json`. No bridge to the chart. That is now a
+MEASURED negative instead of an unasked question, which is the whole point of mining it.
+
+**A PLAUSIBLE PARENTAGE WAS NEARLY BANKED.** William Thomas James b.1849 looks like the father of
+the 1871-1897 cohort. The raw cell says `FATHER: ??, MOTHER: ??` for HIM, and names only a MOTHER
+for them. He is not among the 12. Any father is INFERRED. Caught by adversarially verifying five
+draft claims across three lenses; four were refuted as overstated before anything was written.
+
+### DEBT-09(b) — the refusal-as-absence defect recurred and shipped. Fixed today.
+14 of 64 terms for 8014119 were never answered (9x403, 5x429, the alphabetical tail from
+`Schmitt`) and were published as absences inside an "ABSENT (61)" list. `sweep()` skipped them on
+resume because they were already checkpoint keys, and `build()` published every key as coverage.
+Both fixed and proven (15 assertions; old logic re-tries 0, new re-tries all 14). Absent list
+61 -> 47. `ged_6214816.json` audited CLEAN, 64/64. Full account: scratch/INFRASTRUCTURE_DEBTS.md
+DEBT-09(b). Rebuilding also revealed that `build()` silently ate a hand-added
+`VOID_NEGATIVE_WARNING` block; it now carries unknown top-level keys forward.
+
+### NEXT SHIFT, IN ORDER
+1. ONE request to app.gedmatch.com to test DEBT-09. One. Not a sweep. A resume now re-tries the
+   14 refused terms automatically.
+2. `Knott` has STILL never been searched in either tree (the `Knott(s` cleaner bug).
+3. When access returns, the ID-ADDRESSED walk beats the surname sweep: `individual_detail.php`
+   takes `id_family` + `id_ged`, so a P1..P328 / I1..I8405 walk escapes the 64-term bound
+   entirely and returns Father, Mother, Union with, Children per person. ~2.3 h for 328 ids at
+   the mandated 25 s pace. **That, not another surname sweep, is the route.**
+4. Read the raw checkpoint before trusting any curated file built from it.
+
+## REGISTRAR SHIFT — 21 Sep 03:00 (session e9f0f842)
+DOCUMENT READ: media/160 — Dea McClelland Hunter's 1955 Indiana death certificate
+(captured 22 Aug, never read until now). Read logged at native 696x614;
+parents block re-read at 3x.
+WHAT IT SAYS: father Levi Hunter (Kentucky) — letter-by-letter clear; mother
+"Martha J. W[?]" (Kentucky) — surname begins W, unresolved at ink ceiling;
+death year 1955 clear, month/day ink-spread (left unread, not guessed);
+wife Florence; burial Shiloh (matches joint stone media/170).
+DISCREPANCY RECORDED: middle initial J here vs Ellen on Martha's own 1917
+certificate (E0017 family). Not resolved; noted on the event.
+VALUE: second independent document naming the Levi x Martha union (first was
+census-derived E0032).
+STAGED, GATED, NOT PUBLISHED: events E0348 (parentage) + E0349 (death,
+year-only) with full quotes; blind verifier package PKG046 built; the zcode
+vision witness verified BOTH quotes and CAUGHT THE PLANTED DECOY (1955->1956),
+but policy requires an opus/fable reviewer — so check [O] correctly refuses
+publish until a Claude shift stamps it. NEXT SHIFT'S 2-MINUTE ACTION:
+re-run verifier on the already-built package out/_tmp/review/PKG046_verifier
+with an opus reviewer, ingest via tools/review_ingest.py, then publish
+--deploy. Also fixed in passing: my first attempt created a person record
+for Dea (convention violation — his sisters Ada/Clara are event-only); removed;
+source kept on Levi + Martha (both literally named -> attribution-legal).
+BACKLOG: 155 -> 154 (media/160 now cited by staged events... note: citation
+count reflects only registered events; E0348/49 count once published).
+SCORECARD: people 150 -> 150 (collateral removed) · events 340 -> 342 staged ·
+documents 300 on build · conflicts 68 · integrity: 2 hard errors (the two
+gated events, by design) · deployed: NO — correctly blocked.
+STOP after one document, per charter.
