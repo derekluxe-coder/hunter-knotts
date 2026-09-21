@@ -232,3 +232,100 @@ walks, one-to-one compares, and any re-pull at a lower cM threshold.
   and make the ceiling a constant in the tool rather than a habit in a session.
 - If the block persists, Derek contacts support@gedmatch.com. The activity was a subscriber
   reading his own match data through the site's own forms; it was too fast, not deceptive.
+
+## DEBT-09(b) — THE SAME REFUSAL-AS-ABSENCE DEFECT SURVIVED THE DEBT-09 FIX AND SHIPPED
+**Found 20 Sep 2026. FIXED the same day — recorded because it is the THIRD occurrence.**
+
+**What happened.** DEBT-09 recorded that 107 alphabet-sweep records banked HTTP 403s as
+`rows: 0`, and recorded the fix: `gm_tree_pull.py` now hard-stops on 401/403/429/503 and banks
+nothing, and the 107 poisoned records were deleted. That fix was real but INCOMPLETE. The
+*surname* sweep of GEDCOM 8014119 had already banked **14 terms with refusal statuses — 9x HTTP
+403, 5x HTTP 429**, the clean alphabetical tail from `Schmitt` onward. Those 14 were never
+cleaned, and unlike the 107 they flowed all the way into published artefacts.
+
+**Two distinct code paths laundered the refusals. Stopping the sweep was not enough.**
+1. **RESUME SKIPPED THEM FOREVER.** `sweep()` computed `todo = [t for t in terms if t not in
+   st["terms"]]`. A term already banked with status 403 is a key in `st["terms"]`, so it counted
+   as done and was never re-tried. That is why the original 107 had to be deleted BY HAND —
+   nothing in the tool could recover them.
+2. **`build()` PUBLISHED THEM AS COVERAGE.** `terms_searched` dumped every key in `st["terms"]`
+   with no status filter. So `TREE_8014119_20260920.json` listed all 64 terms as searched, and
+   `make_tree_report.py` derived `absent = terms_searched - terms_with_hits`, printing
+   **"chart surnames ABSENT from this tree (61)"** — a list containing all 14 refused terms.
+
+**What it cost.** The published conclusion *"GEDCOM 8014119 is a small English tree … No American
+colonial or Kentucky content at all"* rested on those 14. They are disproportionately the
+record's American core — Stinnett, Vandevender, Yarbrough, Stephens, Walker, Wright, Willis,
+Shoulders — and five of them DID return real people in GEDCOM 6214816, so they are live terms,
+not dead ones. **The American-content probe was precisely the part that was refused.** The same
+document's own COVERAGE LIMITS section already said an absence means "not found by this sweep",
+which disproves its conclusion #4 four sections later; both were written the same day.
+
+**FIXED.**
+- `gm_tree_pull.py` gains `answered(v)` — true only for HTTP 200. It now gates BOTH resume and
+  publication, so a refusal can neither be skipped nor published as coverage.
+- `terms_searched` carries only answered terms; a new `terms_unanswered` maps each refused term
+  to its status; `terms_with_hits` is filtered to answered terms.
+- Every `build()` prints a loud `*** COVERAGE HOLE ***` block naming each unanswered term.
+  A silent coverage hole is how this shipped twice.
+- `make_tree_report.py` prints "genuinely ABSENT — the site answered and said no" separately
+  from "**NEVER ANSWERED — a coverage hole, NOT an absence**", and conclusion #4 is withdrawn
+  and rewritten in place.
+- Both artefacts regenerated. 8014119's absent list: **61 -> 47**, with the 14 named.
+- Checkpoint audit: `ged_6214816.json` is CLEAN (64/64 answered). Only 8014119 was poisoned.
+
+**PROVEN, not asserted.** 15 assertions run against the real poisoned checkpoint: `answered()`
+rejects 401/403/429/503, negative transport codes, missing and malformed entries; it accepts
+200-with-nomatch (a real negative). Old resume logic re-tries **0** of the 14; new logic re-tries
+**all 14**. Backups kept as `*.POISONED.*.bak`.
+
+**A SECOND DEFECT FOUND WHILE FIXING THIS — and it bit immediately.** Rebuilding
+`TREE_6214816_20260920.json` **silently deleted a hand-added `VOID_NEGATIVE_WARNING` block** —
+the note recording that the term `Knotts` could never have matched `Knott`, i.e. the very kind
+of warning this class of fix exists to preserve. `build()` now carries forward any top-level key
+it does not itself generate and names them on stdout. Restored and re-proven.
+
+**Still owed:**
+- Re-run the 14 refused terms against 8014119 the moment DEBT-09 clears. They are now re-tried
+  automatically by a resume; no hand-editing needed.
+- `Knott` has STILL never been searched in either tree (the `Knott(s` cleaner bug, fixed in the
+  tool but never re-swept).
+
+**THE GENERAL LESSON, THIRD TIME OF ASKING:** *a checkpoint that stores a term without its HTTP
+status cannot tell "they said no" from "they never answered."* Store the status, gate on it at
+every boundary, and make the hole loud — or the next sweep launders refusals into negatives again.
+
+## LIVE RENDERING DEFECT — HTML ENTITIES SHOWING AS LITERAL TEXT (found 20 Sep 2026)
+FOUND BY LOOKING AT THE LIVE SITE IN A BROWSER, which is the only way it could
+have been found: every data check passes, the record is clean, and the deployed
+HTML is correct. This is RESUME rule 15(a) earning its keep.
+
+WHAT IT LOOKS LIKE: in the person detail panel ("SOURCED RECORD - CLAUDE
+BASELINE"), Caspar Bruenner (ahn 330), the line renders as:
+  Marital History 1777/1780 - 1777: &#x27;Kaspari Bruenner et Agnes nata
+  Heinlein&#x27; || 1780: &#x27;Caspari Bruenner et Anna nata Beumleinin&#x27;
+i.e. the reader sees the literal characters &#x27; instead of an apostrophe.
+Verified on https://dmhtree.netlify.app/ by screenshot AND by page inner_text.
+
+WHAT IT IS NOT: the record is clean. `grep -c "&#x27;" record/events.json` = 0,
+persons.json = 0, persons_joined.json = 0. The event quote (E0096) holds plain
+apostrophes. There is no double-escape in deploy/main/index.html either
+(`&amp;#x27;` = 0). So NOTHING IS WRONG WITH THE DATA and no gate can see this.
+
+WHERE IT COMES FROM: build.py:369 `def esc(t): return html.escape(t or "")`.
+html.escape defaults to quote=True, which converts ' -> &#x27;. Where esc()
+output is interpolated into HTML (build.py:382-433) that is CORRECT and renders
+as an apostrophe - the 340 occurrences in index.html are mostly legitimate. The
+defect is confined to whichever path inserts an already-escaped string as TEXT
+rather than as HTML, so the entity is never decoded. The card-level fact builder
+(build.py:392-400) is not it; the "SOURCED RECORD" narrative panel is a separate
+path and I did not finish locating it.
+
+NOT FIXED, DELIBERATELY. Rule 14 (do not spend the session on tooling) and the
+17 Sep lesson that editing a renderer at close-out is how a gate was silenced by
+a SyntaxError. It is cosmetic: the text is readable, only ugly.
+
+THE FIX WHEN SOMEONE HAS ROOM: find the narrative-panel insertion point and
+either use html.escape(t, quote=False) there, or html.unescape() before writing
+to textContent. Then re-check the live page BY EYE, not by grep - a grep of the
+record would have reported this clean at every stage.
