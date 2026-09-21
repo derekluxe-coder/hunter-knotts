@@ -46,6 +46,20 @@ REC = PROJECT_ROOT / "record"
 DERIVED_RECORD_FILES = {
     "verification_ledger.json", "work_ledger.json", "queue_ledger.json",
     ".last_scorecard.json", ".tool_hashes.json",
+    # 20 Sep 2026 — THE GATE WAS CHARGING ONE SESSION FOR ANOTHER SESSION'S
+    # WRITES. read_log.jsonl is an append-only AUDIT LOG of which image files
+    # were opened at what resolution. It is not record data: appending a line
+    # to it states nothing about anybody's ancestry and closes no slot.
+    # session_record_changes() below asks git "did anything under record/
+    # move?", and git has no notion of WHICH session moved it. With two
+    # sessions live, session B's image-opens landed in session A's diff and
+    # blocked a read-only session that had `git status record/` clean and had
+    # opened no image at all. Same family as the pgrep-matches-its-own-carrier
+    # law in CLAUDE.md: a check that cannot tell whose work it is measuring.
+    # Excluding the log restores the gate's actual intent - it fires on record
+    # DATA moving - and a session doing real work still trips it, because real
+    # work writes events/persons/negatives/readings, none of which are here.
+    "read_log.jsonl",
 }
 STATE_DIR = PROJECT_ROOT / ".claude" / "session-state"
 REPORT_DIR = PROJECT_ROOT / ".claude" / "session-reports"
