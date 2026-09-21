@@ -29,6 +29,7 @@ import json
 import os
 import shutil
 import sys
+import time
 
 TRANSCRIPT_ROOTS = [
     os.path.join(os.path.expanduser("~"), ".claude", "projects"),
@@ -83,7 +84,18 @@ def main():
     ap.add_argument("--apply", action="store_true",
                     help="actually rewrite; without it this is a dry run")
     ap.add_argument("--root", action="append", default=None,
-                    help="extra directory to scan (repeatable)")
+                    help="directory to scan. REPLACES the default transcript "
+                         "roots (repeatable). It used to ADD to them, which "
+                         "meant a test run aimed at a throwaway directory also "
+                         "rewrote the live session transcript - exactly what "
+                         "the module docstring warns against.")
+    ap.add_argument("--backup", action="store_true",
+                    help="keep a <file>.prescrub copy. OFF by default: that "
+                         "copy still holds the plaintext secret.")
+    ap.add_argument("--include-live", action="store_true",
+                    help="also rewrite transcripts modified in the last 5 "
+                         "minutes. Off by default - those are almost certainly "
+                         "open and being appended to by a running session.")
     a = ap.parse_args()
 
     needle = sys.stdin.readline().rstrip("\n")
@@ -92,8 +104,10 @@ def main():
         sys.exit(2)
     nb = needle.encode("utf-8", "ignore")
 
-    roots = list(TRANSCRIPT_ROOTS) + list(a.root or [])
-    total_files, total_hits, failed = 0, 0, 0
+    # --root REPLACES the defaults; it does not extend them.
+    roots = list(a.root) if a.root else list(TRANSCRIPT_ROOTS)
+    total_files, total_hits, failed, skipped_live = 0, 0, 0, 0
+    now = time.time()
     for root in roots:
         if not os.path.isdir(root):
             continue
@@ -102,13 +116,25 @@ def main():
                 if not fn.endswith((".jsonl", ".json", ".txt", ".log")):
                     continue
                 p = os.path.join(dirpath, fn)
-                n = scrub_file(p, nb, a.apply)
+                if a.apply and not a.include_live:
+                    try:
+                        if now - os.path.getmtime(p) < 300:
+                            if scrub_file(p, nb, False):
+                                skipped_live += 1
+                                print(f"   SKIPPED (live, modified <5 min ago): {p}")
+                            continue
+                    except OSError:
+                        pass
+                n = scrub_file(p, nb, a.apply, backup=a.backup)
                 if n == -1:
                     failed += 1
                 elif n:
                     total_files += 1
                     total_hits += n
                     print(f"   x{n}  {p}")
+    if skipped_live:
+        print(f"\n{skipped_live} live file(s) skipped. Exit the client and re-run, "
+              f"or pass --include-live if you are sure nothing is writing to them.")
 
     print(f"\nfiles containing the secret : {total_files}")
     print(f"occurrences                 : {total_hits}")
@@ -117,8 +143,12 @@ def main():
     if not a.apply:
         print("DRY RUN - nothing was written. Re-run with --apply to redact.")
     else:
-        print("Redacted. Originals kept alongside as *.prescrub - DELETE THOSE TOO:")
-        print("  they still contain the plaintext secret.")
+        if a.backup:
+            print("Redacted. You passed --backup, so *.prescrub copies remain "
+                  "alongside each file - DELETE THEM: they still contain the "
+                  "plaintext secret.")
+        else:
+            print("Redacted in place, no backups written.")
     print("\nThis does not undisclose the secret. Rotate the password.")
 
 
