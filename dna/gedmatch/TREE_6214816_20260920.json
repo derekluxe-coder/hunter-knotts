@@ -2381,5 +2381,17 @@
    "living_hidden": false,
    "raw": "             6214816 : I8405   Kezia Walker, b. 1741, Bristol, Connecticut, USA, d. 1775, Bristol, connecticut, USA"
   }
- ]
+ ],
+ "VOID_NEGATIVE_WARNING": {
+  "stamped": "2026-09-20",
+  "applies_to": [
+   "Knott"
+  ],
+  "what": "This capture's terms_searched contains 'Knotts' and NOT 'Knott'. GEDmatch's GEDCOM search matches by PREFIX, so the term 'Knotts' CANNOT return an individual surnamed 'Knott'. The zero-Knott result in this file is therefore an UNSEARCHED TERM, not an absence.",
+  "proof_it_is_wrong": "A targeted live search on 20 Sep 2026 DID return Robert Knott, individual I5856, from this very GEDCOM (see dna/gedmatch/RIC_TREE_MORE_SURNAMES.json). The surname is demonstrably present in tree 6214816.",
+  "root_cause": "An earlier chart_terms() stripped punctuation BEFORE removing the optional-plural marker, turning the chart surname 'Knott(s)' into 'Knott(s' - which the alphabetic filter then dropped silently.",
+  "tool_status": "FIXED in scratch/dna/capture_tools/gm_tree_pull.py at 16:41 on 20 Sep 2026: chart_terms() now removes '(s)' first and emits BOTH 'Knott' and 'Knotts'. THIS DATA FILE PREDATES THE FIX AND WAS NEVER RE-SWEPT.",
+  "why_not_re_swept": "gedmatch.com is under a HARD STAND-DOWN - the account was disabled by their bot detector on 20 Sep 2026. The re-sweep is owed the moment access returns.",
+  "do_not": "Do NOT cite this file as evidence that KNOTT is absent from GEDCOM 6214816, and do not build a negative on any surname whose only searched form was a plural."
+ }
 }
