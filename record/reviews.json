@@ -776,5 +776,28 @@
    "E0347": "AGREES"
   },
   "date": "2026-09-20T22:46:41"
+ },
+ {
+  "review_id": "RV034",
+  "kind": "verifier",
+  "reviewer": "zcode",
+  "model_id": "zai-vision-witness",
+  "package": "PKG046_verifier",
+  "transcript": "scratch/reviews/RV034.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1955 -> 1956",
+  "covered": [
+   "E0348",
+   "E0349"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0349": "AGREES",
+   "E0348": "AGREES"
+  },
+  "date": "2026-09-21T03:11:04",
+  "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
  }
 ]
