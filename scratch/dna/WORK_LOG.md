@@ -527,3 +527,25 @@ SCORECARD: people 150 -> 150 (collateral removed) · events 340 -> 342 staged ·
 documents 300 on build · conflicts 68 · integrity: 2 hard errors (the two
 gated events, by design) · deployed: NO — correctly blocked.
 STOP after one document, per charter.
+
+## REGISTRAR SHIFT — 22 Sep 03:00 (session e9f0f842)
+DOCUMENT READ: media/171 — Dea M. Hunter's 1955 Kokomo Tribune obituary.
+FINDINGS: age 55 (fits Aug 1900 birth); death month OCTOBER 1955 legible in
+print (day crease-blurred) — refines E0349 to 1955-10, month precision;
+"son of Levi and Martha Hunter" — THIRD independent document for the
+Levi x Martha union (after the census derivation and the death certificate).
+FIXED MY OWN ERROR from last shift: reading E0348-parents-160 hand field now
+'typed' (check Q passes).
+VERIFICATION: PKG048 built (enriched events); zcode witness verified both
+quotes blind and CAUGHT THE DECOY (item number 11->12). Recorded RV035 —
+policy still requires opus/fable for validity, so E0348/E0349 remain the
+record's only 2 hard errors. *** DAY ACTION (2 min, one Claude session):
+verify packages PKG046(now superseded by PKG048 — use PKG048) with an opus
+reviewer via the blind folder, ingest, then publish --deploy + verify-live.
+Until then nothing deploys. ***
+BACKLOG: 154 -> 153 (media/171 now cited by staged events).
+SCORECARD: people 150 · events 342 (0 new ids; 2 enriched) · documents 300 ·
+conflicts 68 · hard errors 2 (the gated pair, by design) · deployed: NO.
+NEXT DOCUMENT for next shift: media/163 (Clery Willard Hunter 1942 draft
+card, "in his own hand") — print+hand, likely birth date/place.
+STOP after one document, per charter.
