@@ -799,5 +799,28 @@
   },
   "date": "2026-09-21T03:11:04",
   "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
+ },
+ {
+  "review_id": "RV035",
+  "kind": "verifier",
+  "reviewer": "zcode",
+  "model_id": "zai-vision-witness",
+  "package": "PKG048_verifier",
+  "transcript": "scratch/reviews/RV035.txt",
+  "decoy_id": "E0353",
+  "decoy_caught": true,
+  "decoy_alteration": "number 11 -> 12",
+  "covered": [
+   "E0348",
+   "E0349"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0349": "AGREES",
+   "E0348": "AGREES",
+   "E0353": "DISAGREES"
+  },
+  "date": "2026-09-22T03:06:30",
+  "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
  }
 ]

@@ -6480,11 +6480,12 @@
     "date": null,
     "place": null,
     "source_ids": [
-      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg"
+      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+      "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "His death certificate names both parents: father Levi Hunter (birthplace Kentucky), mother Martha J. W[?] (birthplace Kentucky, surname partly illegible at this scan's ceiling). The father is Levi L. Hunter (ahn 16) by name, place and family fit; the mother is consistent with Martha (Walker) Hunter (ahn 17) by given name and surname initial, though the certificate writes the middle initial J where her own 1917 certificate writes Ellen.",
-    "quote": "11. Name — Levi Hunter | 12. Birthplace — Kentucky | 13. — Martha J. W[?]… | 14. — Kentucky",
+    "basis": "His death certificate names both parents: father Levi Hunter (birthplace Kentucky), mother Martha J. W[?] (birthplace Kentucky, surname partly illegible at this scan's ceiling). The father is Levi L. Hunter (ahn 16) by name, place and family fit; the mother is consistent with Martha (Walker) Hunter (ahn 17) by given name and surname initial, though the certificate writes the middle initial J where her own 1917 certificate writes Ellen. The obituary independently names the parents: 'son of Levi and Martha Hunter' — a third document for the Levi x Martha union.",
+    "quote": "11. Name — Levi Hunter | 12. Birthplace — Kentucky | 13. — Martha J. W[?]… | 14. — Kentucky || obit: 'son of Levi and Martha Hunter'",
     "read_by": "Registrar shift read 21 Sep 2026: native 696x614; parents block at 3x with contrast enhancement; father's name read letter-by-letter at high confidence by one vision witness; mother's surname unresolved at the scan's ink-spread ceiling.",
     "parents": [],
     "note": "DISCREPANCY RECORDED, NOT RESOLVED: middle initial J (this certificate, informant likely the widow) vs Ellen (her own certificate, E0017 family). Second independent document naming the Levi x Martha union (first: the 1910/1900 census derivation E0032)."
@@ -6494,17 +6495,18 @@
     "type": "death",
     "person_ahn": null,
     "person_name": "Dea McClelland Hunter",
-    "date": "1955",
-    "date_precision": "year",
+    "date": "1955-10",
+    "date_precision": "month",
     "place": "Indiana (state given; county line unresolved at scan ceiling)",
     "source_ids": [
-      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg"
+      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+      "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "Certificate of death No. 38695, Indiana State Board of Health: year 1955 clear; month/day digits ink-spread and not resolved — recorded as year-only rather than guessed. Age and birth month (August 1900) partially legible.",
-    "quote": "Dea McClell[an]d Hunter … Date of Death — [1?]0 [6?] 1955 … 1955",
+    "basis": "Certificate of death No. 38695, Indiana: year 1955 clear, month/day ink-spread. The obituary (Kokomo Tribune) reads 'died [Oc]tober [6?], 1955' and age 55 — month October legible in the obit, day still uncertain. Recorded as 1955-10 with day unknown rather than guessed.",
+    "quote": "Dea McClell[an]d Hunter … Date of Death — [1?]0 [6?] 1955 … 1955 || obit: 'Dea M. Hunter, 55, … died [Oc]tober [6?], 1955'",
     "read_by": "Registrar shift read 21 Sep 2026: native 696x614 full frame; month/day deliberately left unread rather than guessed.",
     "parents": [],
-    "note": "Burial at Shiloh Cemetery per the certificate, matching the joint stone with Florence (media/170)."
+    "note": "Burial at Shiloh Cemetery per certificate, matching the joint stone (media/170). Age 55 at death (obit) is consistent with the certificate's birth month August 1900."
   }
 ]
