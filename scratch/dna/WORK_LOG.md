@@ -549,3 +549,24 @@ conflicts 68 · hard errors 2 (the gated pair, by design) · deployed: NO.
 NEXT DOCUMENT for next shift: media/163 (Clery Willard Hunter 1942 draft
 card, "in his own hand") — print+hand, likely birth date/place.
 STOP after one document, per charter.
+
+## REGISTRAR SHIFT — 23 Sep 03:00 (session e9f0f842)
+DOCUMENT READ: media/163 — Clery Willard Hunter's 1942 WWII draft card,
+filled in his own hand. Name letter-by-letter clear; age 34; birthplace
+Indiana; residence Kokomo; birth-date digits fold-obscured (bracketed, year
+~1908 not forced). Signature his own.
+STAGED: E0350 (birth, Clery — fourth evidenced child of Levi x Martha after
+Ada, Clara, Dea, Eldo). Reading E0350-draftcard-163 recorded (hand=mixed).
+GATES: zcode witness verified blind, decoy caught (item 1->2, RV036) — policy
+still requires opus/fable; E0350 also owes the two-family engine read (check Q
+correctly fired on the handwritten cells). Hard errors now 4, ALL deliberate
+gates: E0348, E0349, E0350, E0350-reading.
+ESCALATED: the stamp backlog is 3 days old and blocks ALL deploys. Banner
+raised to the very top of NEXT_SESSION.md — any Claude session now sees
+"STAMP THE GATED WORK" as its first action with exact commands.
+BACKLOG: 153 -> 152.
+SCORECARD: people 150 · events 342 -> 343 staged · documents 300 · conflicts
+68 · hard errors 4 (gated by design) · deployed: NO.
+NEXT DOCUMENT: media/099 (Hazel Bell Hunter obituary, fuller frame — likely
+corroborates existing cited obit media/100; may clear without new gates).
+STOP after one document, per charter.
