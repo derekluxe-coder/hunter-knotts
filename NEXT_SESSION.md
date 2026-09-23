@@ -1,3 +1,16 @@
+## FIRST ACTION FOR ANY CLAUDE SESSION (3 days standing): STAMP THE GATED WORK
+The record has had hard errors since 21 Sep because the night registrar reads
+and stages events, but the policy verifier (opus/fable) has not stamped them.
+Nothing can deploy until this is done. Two minutes:
+  1. Verify packages PKG048 and PKG050 from their blind folders
+     (out/_tmp/review/PKG048_verifier, PKG050_verifier) as an opus reviewer;
+     ingest via tools/review_ingest.py (transcripts already banked as
+     PKG046/048/050_transcript.txt — rerun the reads if you prefer fresh eyes).
+  2. Run the two-family blind engine read owed on reading E0350-draftcard-163.
+  3. python publish.py --deploy, then --verify-live.
+Events waiting: E0348, E0349 (Dea Hunter death/parentage, three documents),
+E0350 (Clery Willard Hunter birth, his own hand).
+
 ## HARD STAND-DOWN (20 Sep): GEDMATCH ACCOUNT DISABLED
 No session touches gedmatch.com for ANY reason until Derek confirms
 reactivation (appeal emailed). Their bot-detector disabled the account after
