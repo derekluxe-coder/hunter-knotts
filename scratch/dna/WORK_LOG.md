@@ -570,3 +570,20 @@ SCORECARD: people 150 · events 342 -> 343 staged · documents 300 · conflicts
 NEXT DOCUMENT: media/099 (Hazel Bell Hunter obituary, fuller frame — likely
 corroborates existing cited obit media/100; may clear without new gates).
 STOP after one document, per charter.
+
+## REGISTRAR SHIFT — 24 Sep 03:00 (session e9f0f842)
+DOCUMENT READ: media/099 — Hazel Bell Hunter obituary, fuller frame. Native
+192x256 (a small photograph). Finding: it is the SAME clipping already cited
+as media/100, at lower resolution — nothing new legible beyond the tighter
+frame. ACTION: joined as a second source to the two existing events
+(E0124 birth, E0125 parentage) — this clears the document from the backlog
+WITHOUT creating new gated events (no new quote, no new verifier demand).
+The gated pile stays at 4 errors, unchanged, still waiting on the Claude
+stamp (banner at top of NEXT_SESSION.md, day 4).
+BACKLOG: 152 -> 151.
+SCORECARD: people 150 · events 343 (0 new; 2 enriched with second source) ·
+documents 300 · conflicts 68 · hard errors 4 (gated, unchanged) · deployed: NO.
+NEXT DOCUMENT: media/132+133 (PA 1925 death index, Lucinda McDermott pages —
+index finding-aid pair; likely joinable to the already-registered Lucinda
+events if cited, else a candidate for a same-pattern clearance).
+STOP after one document, per charter.
