@@ -87,8 +87,8 @@ _PROMPT_FILE_REF = re.compile(r"\b([ct]\d+\.(?:jpe?g|png|tiff?|webp|gif|bmp))\b"
 # "First read the CONTROL images (c1, c2)" and "FINAL CONTROLS: c1=<word> ...");
 # only the target carries one ("read t1.jpg").
 _PROMPT_CONTROL_LIST = re.compile(r"CONTROL images?\s*\(([^)]*)\)", re.I)
-_PROMPT_HAS_FINAL = re.compile(r"FINAL CONTROLS", re.I)
-_CONTROL_SLOT = re.compile(r"\b(c\d+)\s*=", re.I)   # "c1=<word>" anywhere, as ow_reader does
+_FINAL_LINE = re.compile(r"FINAL CONTROLS[^\n]*", re.I)   # the line itself, wherever it sits
+_TARGET_SLOT = re.compile(r"\bTARGET\s*:", re.I)
 _SERIAL = re.compile(r"\b(c\d+)\b", re.I)
 
 
