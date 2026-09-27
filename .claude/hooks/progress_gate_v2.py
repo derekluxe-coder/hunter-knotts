@@ -120,16 +120,34 @@ def file_sha256(path: Path):
         return None
 
 
-def porcelain_names(text: str) -> set:
-    out = set()
+def _unquote(p: str) -> str:
+    """A path as git's (non -z) porcelain prints it -> the real path. git quotes
+    names holding non-ASCII or special bytes and escapes them in octal
+    ("record/\303\251.json"); read literally, such a path names no file."""
+    p = p.strip()
+    if len(p) >= 2 and p[0] == '"' and p[-1] == '"':
+        try:
+            return (p[1:-1].encode("latin-1", "backslashreplace")
+                    .decode("unicode_escape").encode("latin-1").decode("utf-8"))
+        except (UnicodeError, ValueError):
+            return p[1:-1]
+    return p
+
+
+def porcelain_entries(text: str) -> dict:
+    """{path: XY status code} from a stored (non -z) `git status --porcelain`."""
+    out = {}
     for line in (text or "").splitlines():
         if len(line) > 3:
-            entry = line[3:]
-            if " -> " in entry:
-                out.update(t.strip().strip('"') for t in entry.split(" -> ") if t.strip())
-            else:
-                out.add(entry.strip().strip('"'))
-    return {n.replace("\\", "/") for n in out}
+            code, entry = line[:2], line[3:]
+            for t in (entry.split(" -> ") if " -> " in entry else [entry]):
+                if t.strip():
+                    out[_unquote(t).replace("\\", "/")] = code
+    return out
+
+
+def porcelain_names(text: str) -> set:
+    return set(porcelain_entries(text))
 
 
 def baseline_epoch(baseline: dict) -> float:
@@ -139,10 +157,25 @@ def baseline_epoch(baseline: dict) -> float:
                   if baseline.get("ts") else 0))
 
 
+def _git(root: Path, *args) -> str:
+    """git with UNQUOTED paths; a failure RAISES (main() turns that into a
+    block). The old helper discarded the exit code, so a git that failed
+    printed nothing and read as "no record/ changes" - fail OPEN, against this
+    file's own contract that any internal error blocks (review, 27 Sep)."""
+    import subprocess
+    p = subprocess.run(["git", "-c", "core.quotepath=false", *args], cwd=str(root),
+                       capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", timeout=60)
+    if p.returncode != 0:
+        raise RuntimeError("git %s failed (exit %s): %s"
+                           % (" ".join(args[:2]), p.returncode, (p.stderr or "").strip()[:200]))
+    return p.stdout
+
+
 def record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> list:
     """record/ data files THIS session changed (committed or working tree).
 
-    27 Sep 2026 — TWO FAULTS, OPPOSITE DIRECTIONS, ONE CAUSE: the old version
+    27 Sep 2026 - TWO FAULTS, OPPOSITE DIRECTIONS, ONE CAUSE: the old version
     judged "was this file already dirty at session start?" by NAME alone.
       * FALSE BLAME: it unioned `git diff <baseline head> HEAD` without
         subtracting files already uncommitted at the start. Ten record/ files
@@ -151,60 +184,57 @@ def record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> list:
         diff charged all ten to it, and it was blocked at stop for work it had
         not done.
       * FALSE PASS: it subtracted the baseline porcelain from the current one,
-        so a session that edited an ALREADY-dirty file further, and did not
-        commit, escaped the gate entirely. Excluding pre-dirty files outright
-        (the obvious fix for the first fault) would widen this second one:
-        the same session DID edit a pre-dirty file (readings.json) for real.
+        so a session that edited an ALREADY-dirty file further (or reverted
+        it), and did not commit, escaped the gate entirely. Excluding pre-dirty
+        files outright (the obvious fix for the first fault) would widen this
+        second one: the same session DID edit a pre-dirty file for real.
     A pre-dirty file therefore counts only if its CONTENT moved since the
-    snapshot (session-baseline.py records a sha256 per dirty record/ file).
-    Baselines written before that field existed fall back to "modified after
-    the snapshot time" - weaker, but it errs toward counting (fails closed).
-    A file clean at session start that moved is counted, as before.
+    snapshot: session-baseline.py records a sha256 for every file under
+    record/ that was uncommitted at the start (-uall, so every file inside an
+    untracked folder is listed by name) and that list is AUTHORITATIVE - a file
+    not in it was not dirty at the start. Every fingerprinted file is
+    re-examined even if it looks clean now (a revert is a change).
+    Baselines written before the fingerprints existed fall back to "modified
+    after the snapshot time", erring toward counting (fails closed), except a
+    file that was already deleted at the start and is still deleted.
+    Paths come from git with -z and core.quotepath=false (non-ASCII names were
+    otherwise escaped into paths that name no file) and --no-renames (rename
+    detection hid a record/ file moved OUT of record/ once it was committed).
+    A git failure raises; it is never read as "no changes".
     """
-    import subprocess
-
-    def sh(*cmd):
-        return subprocess.run(cmd, cwd=str(root), capture_output=True,
-                              text=True, encoding="utf-8", errors="replace",
-                              timeout=60).stdout
-
-    was_dirty = porcelain_names(baseline.get("porcelain", ""))
     prints = baseline.get("record_dirty_sha256")
-    if isinstance(prints, dict):
-        was_dirty |= set(prints)
-    candidates = porcelain_names(sh("git", "status", "--porcelain", "-uall", "--", "record"))
-    # Every file dirty at the start is re-examined even if it looks clean now:
-    # reverting it to its committed text is a change too, and that file is in
-    # neither the current porcelain nor the diff (found by the selftest below
-    # the first time it ran). Legacy baselines have no fingerprints, so only
-    # pre-dirty files that exist now are added (one deleted before the session
-    # and still deleted has not moved).
-    if isinstance(prints, dict):
+    fingerprinted = isinstance(prints, dict)
+    legacy = porcelain_entries(baseline.get("porcelain", ""))
+    status = _git(root, "status", "--porcelain=v1", "-z", "-uall", "--no-renames", "--", "record")
+    candidates = {e[3:] for e in status.split("\0") if len(e) > 3}
+    if fingerprinted:
         candidates |= set(prints)
     else:
-        candidates |= {n for n in was_dirty if (root / n).is_file()}
+        candidates |= {n for n in legacy if (root / n).is_file()}
     head_at_start = baseline.get("head", "")
     if head_at_start:
-        diff = sh("git", "diff", "--name-only", head_at_start, "HEAD")
-        candidates |= {l.strip().replace("\\", "/") for l in diff.splitlines() if l.strip()}
+        diff = _git(root, "diff", "--name-only", "-z", "--no-renames", head_at_start, "HEAD")
+        candidates |= {n for n in diff.split("\0") if n}
     since = baseline_epoch(baseline)
     changed = []
-    for n in sorted(candidates):
+    for n in sorted({c.replace("\\", "/") for c in candidates}):
         if not n.startswith("record/") or Path(n).name in DERIVED_RECORD_FILES:
             continue
-        pre_dirty = n in was_dirty or any(d.endswith("/") and n.startswith(d) for d in was_dirty)
-        if not pre_dirty:
+        if fingerprinted:
+            if n not in prints or file_sha256(root / n) != prints[n]:
+                changed.append(n)
+            continue
+        # LEGACY baseline (no fingerprints): names and times only
+        if not (n in legacy or any(d.endswith("/") and n.startswith(d) for d in legacy)):
             changed.append(n)
-        elif isinstance(prints, dict) and n in prints:
-            if file_sha256(root / n) != prints[n]:
-                changed.append(n)
-        else:
-            try:
-                moved_after = (root / n).stat().st_mtime > since + 1  # ts is whole seconds
-            except OSError:
-                moved_after = True  # gone since the snapshot: that is a change
-            if moved_after or not since:
-                changed.append(n)
+            continue
+        try:
+            moved_after = (root / n).stat().st_mtime > since + 1  # ts is whole seconds
+        except OSError:
+            # absent now: a change, unless it was already a deletion at the start
+            moved_after = "D" not in legacy.get(n, "")
+        if moved_after or not since:
+            changed.append(n)
     return changed
 
 
@@ -250,9 +280,21 @@ def decide(payload: dict) -> int:
             baseline = json.loads((STATE_DIR / f"{sid}.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             baseline = None
-    charged = record_changes(baseline or {"porcelain": "", "head": ""})
-    if not charged:
-        return allow("this session changed nothing under record/ (out of scope)")
+    # 27 Sep 2026: WITHOUT A USABLE SNAPSHOT THE SCOPE CANNOT BE DECIDED, SO IT
+    # IS NOT DECIDED IN THE SESSION'S FAVOUR. The old code scoped a missing
+    # baseline as {"porcelain": "", "head": ""}: with no start head it saw only
+    # UNCOMMITTED record/ changes, so any change the checkpoint hook had already
+    # committed was invisible and the session stopped clean (review, 27 Sep).
+    # An empty or garbage snapshot ({}, no head, no time) did the same and also
+    # let the whole ledger history count as "this session's" movements.
+    usable = (isinstance(baseline, dict) and bool(baseline.get("head"))
+              and bool(baseline_epoch(baseline)))
+    if usable:
+        charged = record_changes(baseline)
+        if not charged:
+            return allow("this session changed nothing under record/ (out of scope)")
+    else:
+        baseline = None
 
     forced = bool(payload.get("stop_hook_active"))  # informational only
     if breakglass_fresh():
