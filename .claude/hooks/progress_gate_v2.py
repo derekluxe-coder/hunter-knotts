@@ -232,10 +232,15 @@ def record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> list:
             changed.append(n)
             continue
         try:
-            moved_after = (root / n).stat().st_mtime > since + 1  # ts is whole seconds
+            st = (root / n).stat()
+            # ctime too: a file COPIED in with its old mtime preserved has a new
+            # creation (Windows) / inode-change (POSIX) time (second review round)
+            moved_after = max(st.st_mtime, st.st_ctime) > since + 1  # ts is whole seconds
         except OSError:
-            # absent now: a change, unless it was already a deletion at the start
-            moved_after = "D" not in legacy.get(n, "")
+            # absent now: a change, unless it was already gone at the start - a
+            # deletion, or the OLD side of a rename (porcelain "R  old -> new")
+            code = legacy.get(n, "")
+            moved_after = "D" not in code and "R" not in code
         if moved_after or not since:
             changed.append(n)
     return changed
@@ -297,13 +302,21 @@ def decide(payload: dict) -> int:
     # committed was invisible and the session stopped clean (review, 27 Sep).
     # An empty or garbage snapshot ({}, no head, no time) did the same and also
     # let the whole ledger history count as "this session's" movements.
-    usable = (isinstance(baseline, dict) and bool(baseline.get("head"))
-              and bool(baseline_epoch(baseline)))
-    if usable:
-        charged = record_changes(baseline)
-        if not charged:
-            return allow("this session changed nothing under record/ (out of scope)")
-    else:
+    # A git failure or a malformed snapshot time is ALSO "scope unknown" - it
+    # is not allowed, but it must not bypass the report / BREAK_GLASS escapes
+    # either: raised straight to main() it blocked with no way out (second
+    # review round, 27 Sep; a regression the first version of this fix made).
+    scope_error = None
+    try:
+        usable = (isinstance(baseline, dict) and bool(baseline.get("head"))
+                  and bool(baseline_epoch(baseline)))
+        if usable:
+            charged = record_changes(baseline)
+            if not charged:
+                return allow("this session changed nothing under record/ (out of scope)")
+    except (RuntimeError, ValueError, TypeError, OSError) as e:
+        usable, scope_error = False, e
+    if not usable:
         baseline = None
 
     forced = bool(payload.get("stop_hook_active"))  # informational only
@@ -321,9 +334,14 @@ def decide(payload: dict) -> int:
         return allow("session report filed")
 
     if baseline is None:
-        block("progress_gate_v2: no usable session-start snapshot "
-              f"(.claude/session-state/{sid or '<no session id>'}.json is missing, empty or "
-              "unreadable), so which record/ changes are this session's cannot be "
+        if not sid:
+            block("progress_gate_v2: the stop payload carries no session id, so neither a "
+                  "snapshot nor a session report can be matched to this session — refusing "
+                  "to stop (fail closed). Only .claude/BREAK_GLASS with a reason releases it.")
+        why = (f"deciding this session's scope failed ({scope_error})" if scope_error else
+               f"no usable session-start snapshot (.claude/session-state/{sid}.json is missing, "
+               "empty or unreadable)")
+        block(f"progress_gate_v2: {why}, so which record/ changes are this session's cannot be "
               "decided — refusing to stop (fail closed). File a session report "
               f"(python tools/night_report.py > .claude/session-reports/{sid}.txt) "
               "or write .claude/BREAK_GLASS with a reason.")
