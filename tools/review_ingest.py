@@ -95,15 +95,18 @@ def main():
     tdir = os.path.join(ROOT, (pol.get("review") or {}).get("transcript_dir", "scratch/reviews"))
     os.makedirs(tdir, exist_ok=True)
     tpath = os.path.join(tdir, rid + ".txt")
-    header = (f"[{rid} — {key['kind']} review by {a.reviewer} ({a.model_id}) of package {a.pack}, ingested "
+    header = (f"[{rid} — {key['kind']} review by {a.reviewer} ({model_id}; model {model_source}) of package {a.pack}, ingested "
               f"{dt.datetime.now().isoformat(timespec='seconds')}; decoy {decoy or 'none'}: "
               f"{'CAUGHT' if decoy_caught else 'MISSED - REVIEW VOID'}; reply saved verbatim below]\n\n")
     open(tpath, "w", encoding="utf-8").write(header + reply)
-    entry = {"review_id": rid, "kind": key["kind"], "reviewer": a.reviewer, "model_id": a.model_id,
+    entry = {"review_id": rid, "kind": key["kind"], "reviewer": a.reviewer, "model_id": model_id,
+             "model_source": model_source,
              "package": a.pack, "transcript": os.path.relpath(tpath, ROOT).replace(os.sep, "/"),
              "decoy_id": decoy, "decoy_caught": decoy_caught, "decoy_alteration": (key.get("decoy") or {}).get("alteration"),
              "covered": covered if decoy_caught else [], "flagged": flagged if decoy_caught else key["items"],
              "verdicts": verdicts, "date": dt.datetime.now().isoformat(timespec="seconds")}
+    if answered_by:
+        entry["answered_by"] = answered_by
     if a.reviewer not in allowed:
         entry["note"] = f"reviewer {a.reviewer} is not in policy {sorted(allowed)}: recorded, covers nothing"
     reviews.append(entry)
