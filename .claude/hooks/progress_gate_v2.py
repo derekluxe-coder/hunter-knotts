@@ -110,34 +110,95 @@ def audit_breakglass(payload: dict) -> None:
         pass
 
 
-def session_record_changes(baseline: dict) -> bool:
-    """record/ files changed since the baseline (committed or working tree)."""
+def file_sha256(path: Path):
+    """Content fingerprint of a working-tree file, None if absent/unreadable.
+    MUST stay identical to session-baseline.file_sha256: the two are compared."""
+    try:
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+    except OSError:
+        return None
+
+
+def porcelain_names(text: str) -> set:
+    out = set()
+    for line in (text or "").splitlines():
+        if len(line) > 3:
+            entry = line[3:]
+            if " -> " in entry:
+                out.update(t.strip().strip('"') for t in entry.split(" -> ") if t.strip())
+            else:
+                out.add(entry.strip().strip('"'))
+    return {n.replace("\\", "/") for n in out}
+
+
+def baseline_epoch(baseline: dict) -> float:
+    return float(baseline.get("ts_epoch", 0) or
+                 (time.mktime(time.strptime(str(baseline.get("ts", "")),
+                                            "%Y-%m-%dT%H:%M:%S"))
+                  if baseline.get("ts") else 0))
+
+
+def record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> list:
+    """record/ data files THIS session changed (committed or working tree).
+
+    27 Sep 2026 — TWO FAULTS, OPPOSITE DIRECTIONS, ONE CAUSE: the old version
+    judged "was this file already dirty at session start?" by NAME alone.
+      * FALSE BLAME: it unioned `git diff <baseline head> HEAD` without
+        subtracting files already uncommitted at the start. Ten record/ files
+        edited 25-26 Sep sat uncommitted when session c08e4bc1 began; the
+        checkpoint hook committed them on that session's first Bash call, the
+        diff charged all ten to it, and it was blocked at stop for work it had
+        not done.
+      * FALSE PASS: it subtracted the baseline porcelain from the current one,
+        so a session that edited an ALREADY-dirty file further, and did not
+        commit, escaped the gate entirely. Excluding pre-dirty files outright
+        (the obvious fix for the first fault) would widen this second one:
+        the same session DID edit a pre-dirty file (readings.json) for real.
+    A pre-dirty file therefore counts only if its CONTENT moved since the
+    snapshot (session-baseline.py records a sha256 per dirty record/ file).
+    Baselines written before that field existed fall back to "modified after
+    the snapshot time" - weaker, but it errs toward counting (fails closed).
+    A file clean at session start that moved is counted, as before.
+    """
     import subprocess
 
     def sh(*cmd):
-        return subprocess.run(cmd, cwd=str(PROJECT_ROOT), capture_output=True,
+        return subprocess.run(cmd, cwd=str(root), capture_output=True,
                               text=True, encoding="utf-8", errors="replace",
                               timeout=60).stdout
 
-    def names(text):
-        out = set()
-        for line in text.splitlines():
-            if len(line) > 3:
-                entry = line[3:]
-                if " -> " in entry:
-                    out.update(t.strip() for t in entry.split(" -> ") if t.strip())
-                else:
-                    out.add(entry.strip().strip('"'))
-        return out
-
-    changed = names(sh("git", "status", "--porcelain")) - names(
-        baseline.get("porcelain", ""))
+    was_dirty = porcelain_names(baseline.get("porcelain", ""))
+    prints = baseline.get("record_dirty_sha256")
+    if isinstance(prints, dict):
+        was_dirty |= set(prints)
+    candidates = porcelain_names(sh("git", "status", "--porcelain", "-uall", "--", "record"))
     head_at_start = baseline.get("head", "")
     if head_at_start:
         diff = sh("git", "diff", "--name-only", head_at_start, "HEAD")
-        changed |= {l.strip() for l in diff.splitlines() if l.strip()}
-    return any(n.replace("\\", "/").startswith("record/")
-               and Path(n).name not in DERIVED_RECORD_FILES for n in changed)
+        candidates |= {l.strip().replace("\\", "/") for l in diff.splitlines() if l.strip()}
+    since = baseline_epoch(baseline)
+    changed = []
+    for n in sorted(candidates):
+        if not n.startswith("record/") or Path(n).name in DERIVED_RECORD_FILES:
+            continue
+        pre_dirty = n in was_dirty or any(d.endswith("/") and n.startswith(d) for d in was_dirty)
+        if not pre_dirty:
+            changed.append(n)
+        elif isinstance(prints, dict) and n in prints:
+            if file_sha256(root / n) != prints[n]:
+                changed.append(n)
+        else:
+            try:
+                moved_after = (root / n).stat().st_mtime > since + 1  # ts is whole seconds
+            except OSError:
+                moved_after = True  # gone since the snapshot: that is a change
+            if moved_after or not since:
+                changed.append(n)
+    return changed
+
+
+def session_record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> bool:
+    return bool(record_changes(baseline, root))
 
 
 # 18 Sep 2026: a REOPENED movement is the UNDOING of a closure, so it must
