@@ -9,7 +9,10 @@ CLOSED = a negatives.json change, BLOCKED = an identities.json change.
 This hook never blocks a session START: on ANY error it exits 0 without
 writing. But a missing baseline no longer lets a session STOP clean - since
 27 Sep progress_gate_v2 treats it as "scope unknown" and asks for a session
-report or BREAK_GLASS (fail closed), so a failure here is visible at stop.
+report or BREAK_GLASS (fail closed). LIMIT, stated so it is not overclaimed:
+if a later SessionStart for the same session (compact, resume) succeeds, it
+writes the first snapshot THEN, and changes made before that point are not
+counted - a failure here is visible at stop only until such a restart.
 
 One snapshot per session (27 Sep): a later SessionStart for the same session
 id (compact, resume) KEEPS the first one. KNOWN TRADE-OFF, chosen on purpose:
