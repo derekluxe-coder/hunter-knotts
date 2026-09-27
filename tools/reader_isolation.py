@@ -282,6 +282,29 @@ def selftest() -> int:
           substitution_check(None, opus_ans)[0], None)
     check("family_of reads the alias", family_of("fable"), "fable")
     check("family_of reads a full id", family_of("claude-opus-5[1m]"), "opus")
+    # 3b. 27 Sep: a lone engine crop keeps the name its prompt uses; a
+    # descriptive filename is still neutralised (it would leak context).
+    check("single engine target keeps t1.jpg",
+          staged_name(Path("r0610/t1.jpg"), 1), "t1.jpg")
+    check("single engine control keeps c1.jpg",
+          staged_name(Path("c1.jpg"), 1), "c1.jpg")
+    check("single DESCRIPTIVE image still renamed (debt 23)",
+          staged_name(Path("163_1942_Some_Person_draft_card.jpg"), 1), "item.jpg")
+    check("look-alike name is not an engine serial",
+          staged_name(Path("t1_Some_Person.jpg"), 1), "item.jpg")
+    check("multi-image names unchanged",
+          staged_name(Path("t1.jpg"), 3), "t1.jpg")
+    engine_prompt = ("First read the CONTROL images (): ...\n"
+                     "Then read t1.jpg — transcribe ...")
+    check("the 27 Sep defect is REFUSED: prompt names t1.jpg, only item.jpg staged",
+          unstaged_prompt_refs(engine_prompt, ["item.jpg"]), ["t1.jpg"])
+    check("fixed staging passes the guard",
+          unstaged_prompt_refs(engine_prompt, [staged_name(Path("t1.jpg"), 1)]), [])
+    check("controlled run: every named crop staged passes",
+          unstaged_prompt_refs("read c1.jpg, c2.jpg then t1.jpg",
+                               ["c1.jpg", "c2.jpg", "t1.jpg"]), [])
+    check("a free-text question naming no file passes",
+          unstaged_prompt_refs("transcribe the surname", ["item.jpg"]), [])
     # 4. the leak guard must still bite (rule 26a)
     check("answer-bearing question still refused",
           bool(re.findall(r"\b(expected|should read|probably reads|we think|"
@@ -416,9 +439,17 @@ def main() -> int:
         # defensively: only the images named on the command line cross over.
         names = []
         for img in imgs:
-            dest = Path(d) / (img.name if len(imgs) > 1 else neutral_name(img))
+            dest = Path(d) / staged_name(img, len(imgs))
             shutil.copy2(img, dest)
             names.append(dest.name)
+        # A prompt that names a file the reader was not given is refused before
+        # anything is spawned (27 Sep: "read t1.jpg" with only item.jpg staged).
+        missing = unstaged_prompt_refs(question, names)
+        if missing:
+            print(f"REFUSE: the prompt tells the reader to open {missing} but the "
+                  f"blind folder holds only {names}. The reader would be handed "
+                  "instructions that do not match its files.")
+            return 1
         # 15 Sep 2026: A READER REFUSED THE WHOLE JOB WITHOUT EVER CALLING
         # Read, and it was RIGHT to be suspicious. It tried Bash and Glob
         # first, both of which the global launch guard denies from this temp
