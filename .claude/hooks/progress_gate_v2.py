@@ -244,9 +244,8 @@ def record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> list:
             moved_after = max(st.st_mtime, st.st_ctime) > since + 1  # ts is whole seconds
         except OSError:
             # absent now: a change, unless it was already gone at the start - a
-            # deletion, or the OLD side of a rename (porcelain "R  old -> new")
-            code = legacy.get(n, "")
-            moved_after = "D" not in code and "R" not in code
+            # deletion, or the OLD side of a rename (recorded as "D" above)
+            moved_after = "D" not in legacy.get(n, "")
         if moved_after or not since:
             changed.append(n)
     return changed
@@ -293,14 +292,19 @@ def decide(payload: dict) -> int:
         snap = STATE_DIR / f"{sid}.json"
         try:
             baseline = json.loads(snap.read_text(encoding="utf-8"))
-            # keep a LIVE session's snapshot young: session-baseline.py sweeps
-            # snapshots older than 7 days by mtime, and since it now keeps the
-            # first snapshot of a session (never rewrites it), a long session
-            # would otherwise lose it and be re-baselined, forgiving its own
-            # earlier edits (second review round, 27 Sep)
-            os.utime(snap, None)
         except (OSError, ValueError):
             baseline = None
+        # keep a LIVE session's snapshot young: session-baseline.py sweeps
+        # snapshots older than 7 days by mtime, and since it now keeps the
+        # first snapshot of a session (never rewrites it), a long session
+        # would otherwise lose it and be re-baselined, forgiving its own
+        # earlier edits (second review round). Its own try: a snapshot that
+        # cannot be touched (read-only) is still a good snapshot (third round).
+        if baseline is not None:
+            try:
+                os.utime(snap, None)
+            except OSError:
+                pass
     # 27 Sep 2026: WITHOUT A USABLE SNAPSHOT THE SCOPE CANNOT BE DECIDED, SO IT
     # IS NOT DECIDED IN THE SESSION'S FAVOUR. The old code scoped a missing
     # baseline as {"porcelain": "", "head": ""}: with no start head it saw only
@@ -312,15 +316,19 @@ def decide(payload: dict) -> int:
     # is not allowed, but it must not bypass the report / BREAK_GLASS escapes
     # either: raised straight to main() it blocked with no way out (second
     # review round, 27 Sep; a regression the first version of this fix made).
+    # ANY exception here means the same thing - scope unknown - (a third round
+    # found OverflowError from a year-1 timestamp, AttributeError from a
+    # non-text porcelain field and a git timeout still escaping to main()'s
+    # no-escape block). SystemExit is not an Exception and still propagates.
     scope_error = None
     try:
         usable = (isinstance(baseline, dict) and bool(baseline.get("head"))
                   and bool(baseline_epoch(baseline)))
         if usable:
-            charged = record_changes(baseline)
+            charged = record_changes(baseline, PROJECT_ROOT)
             if not charged:
                 return allow("this session changed nothing under record/ (out of scope)")
-    except (RuntimeError, ValueError, TypeError, OSError) as e:
+    except Exception as e:  # noqa: BLE001 - deliberately broad, see above
         usable, scope_error = False, e
     if not usable:
         baseline = None
@@ -539,9 +547,17 @@ def _scope_cases() -> list:
         git(root, "mv", "--", "record/persons.json", "record/people.json")
     case("LEGACY: rename staged BEFORE the session, then checkpointed -> not charged",
          True, renamed_before, lambda r: checkpoint(r, "people.json"), [])
+    # a legacy snapshot's time is whole seconds, so a file born in the SAME
+    # second as the snapshot is invisible to it by design; the copy is made
+    # 1.2 s later so the case is deterministic (it was timing-dependent)
     case("LEGACY: file copied into an untracked-at-start folder with an OLD mtime -> charged",
-         True, untracked_dir, lambda r: put(r, "stage/b.json", "b\n", time.time() - 900),
+         True, untracked_dir,
+         lambda r: (time.sleep(1.2), put(r, "stage/b.json", "b\n", time.time() - 900)),
          ["record/stage/b.json"])
+    case("LEGACY: the renamed-TO file (present at start) deleted in the session -> charged",
+         True, renamed_before,
+         lambda r: (checkpoint(r, "people.json"), (r / "record" / "people.json").unlink()),
+         ["record/people.json"])
 
     nogit = Path(tempfile.mkdtemp(prefix="pgv2_nogit_"))
     (nogit / "record").mkdir()
@@ -583,11 +599,18 @@ def _scope_cases() -> list:
 
 def _decide_cases() -> list:
     """decide() with no usable snapshot must not let a session stop clean."""
+    import stat
+    import subprocess
     import tempfile
-    global STATE_DIR, REPORT_DIR, BREAK
-    saved = (STATE_DIR, REPORT_DIR, BREAK)
+    global STATE_DIR, REPORT_DIR, BREAK, PROJECT_ROOT
+    saved = (STATE_DIR, REPORT_DIR, BREAK, PROJECT_ROOT)
     tmp = Path(tempfile.mkdtemp(prefix="pgv2_decide_"))
     STATE_DIR, REPORT_DIR, BREAK = tmp / "state", tmp / "reports", tmp / "BREAK_GLASS"
+    # NOT the real repository: decide() scopes against PROJECT_ROOT, and these
+    # cases must not run git in the project (third review round). A plain
+    # folder makes every git call fail - exactly the "git failure" case.
+    PROJECT_ROOT = tmp / "not_a_repo"
+    PROJECT_ROOT.mkdir()
     STATE_DIR.mkdir()
     REPORT_DIR.mkdir()
     out = []
@@ -626,8 +649,38 @@ def _decide_cases() -> list:
         outcome("empty")
         out.append(("the gate refreshes a live session's snapshot mtime",
                     (STATE_DIR / "empty.json").stat().st_mtime > time.time() - 60))
+        # third round: exceptions other than the four first caught are ALSO
+        # "scope unknown", and the report escape still works for them
+        (STATE_DIR / "year1.json").write_text(json.dumps(
+            {"head": "abc123", "ts": "0001-01-01T00:00:00", "porcelain": ""}), encoding="utf-8")
+        (REPORT_DIR / "year1.txt").write_text("report", encoding="utf-8")
+        out.append(("year-1 snapshot time (OverflowError), report filed -> allowed",
+                    outcome("year1") == 0))
+        (STATE_DIR / "intporc.json").write_text(json.dumps(
+            {"head": "abc123", "ts_epoch": time.time(), "porcelain": 5}), encoding="utf-8")
+        out.append(("non-text porcelain field (AttributeError) -> blocked", outcome("intporc") == 2))
+        (REPORT_DIR / "intporc.txt").write_text("report", encoding="utf-8")
+        out.append(("non-text porcelain field, report filed -> allowed", outcome("intporc") == 0))
+        # a READ-ONLY but valid snapshot is still a snapshot: a clean session in
+        # a real (throwaway) repo must be allowed, not blocked as "missing"
+        repo = tmp / "clean_repo"
+        (repo / "record").mkdir(parents=True)
+        (repo / "record" / "events.json").write_text("v1\n", encoding="utf-8")
+        for a in (["init", "-q"], ["config", "user.email", "s@l"], ["config", "user.name", "s"],
+                  ["add", "--", "record"], ["commit", "-qm", "init"]):
+            subprocess.run(["git", *a], cwd=str(repo), capture_output=True, check=True)
+        head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(repo), capture_output=True,
+                              text=True, check=True).stdout.strip()
+        PROJECT_ROOT = repo
+        ro = STATE_DIR / "readonly.json"
+        ro.write_text(json.dumps({"head": head, "ts_epoch": time.time(), "porcelain": "",
+                                  "record_dirty_sha256": {}}), encoding="utf-8")
+        os.chmod(ro, stat.S_IREAD)
+        out.append(("READ-ONLY valid snapshot, nothing changed -> allowed (not 'missing')",
+                    outcome("readonly") == 0))
+        os.chmod(ro, stat.S_IREAD | stat.S_IWRITE)
     finally:
-        STATE_DIR, REPORT_DIR, BREAK = saved
+        STATE_DIR, REPORT_DIR, BREAK, PROJECT_ROOT = saved
     return out
 
 
