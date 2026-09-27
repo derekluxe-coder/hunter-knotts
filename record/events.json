@@ -6523,10 +6523,13 @@
       "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
     ],
     "confidence": "PROBABLE",
-    "basis": "His 1942 draft registration writes age 59 and date of birth 7 Nov 1882; state of birth is written \"Ketucky\". County handwriting begins \"Jes...\" and ends \"Co.\" but intervening letters cannot be certified from this copy. The separate 1900 census says Nov 1881, so birth-year conflict C057 stays open.",
-    "quote": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Place of birth: \"Jes[unreadable] Co., Ketucky\"",
-    "read_by": "Source recheck 25 Sep 2026: native 815x520 image, full field 6 and birth-date line magnified; county letters between Jes and Co. unresolved. Fresh blind review pending.",
+    "basis": "His 1942 draft registration writes age 59 and date of birth 7 Nov 1882; state of birth is written \"Ketucky\". The county is written \"Jesm[a/o?]n Co.\": two blind readers, one from each required family, agree on J-e-s-m, the sixth letter n and the following \"Co.\"; the fifth letter is read a by one reader and a-or-o by the other, so it stays unresolved. The string is recorded as written and is not matched to any county here. The separate 1900 census says Nov 1881, so birth-year conflict C057 stays open.",
+    "quote": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Place of birth: \"Jesm[a/o?]n Co., Ketucky\"",
+    "read_by": "Source recheck 25 Sep 2026: native 815x520 image, full field 6 and birth-date line magnified; county letters between Jes and Co. unresolved. 27 Sep 2026: blind engine reads of the whole card at 2x by both required reader families, no control card offered (both UNCONTROLLED), engine target e0350-draftcard-county: cowork-opus run r0610_20260927_020333 read 'Jesman'; cowork-fable run r0610_20260927_020337 read 'Jesman (a/o at position 5 uncertain) Co.'. Registered as reading E0350-draftcard-163.",
+    "reading_ids": [
+      "E0350-draftcard-163"
+    ],
     "parents": [],
-    "note": "Draft card says 7 Nov 1882 and Kentucky, not 1908/Indiana; C057 preserves the 1900 census's November 1881 conflict. County spelling in field 6 remains uncertain."
+    "note": "Draft card says 7 Nov 1882 and Kentucky, not 1908/Indiana; C057 preserves the 1900 census's November 1881 conflict. County spelling in field 6: the fifth letter remains uncertain (a or o)."
   }
 ]
