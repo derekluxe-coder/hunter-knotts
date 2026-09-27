@@ -14,7 +14,7 @@ Rules:
   * the reply is copied verbatim to scratch/reviews/<RVid>.txt with a header line naming
     the reviewer model, the package and the time; check O demands that file exist.
 """
-import argparse, datetime as dt, json, os, re, shutil, sys
+import argparse, datetime as dt, hashlib, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from atomic_json import write_atomic  # noqa: E402  (record writes are atomic)
@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(ROOT, "record")
 
 
-def resolve_model(reviewer, typed, transcript):
+def resolve_model(reviewer, typed, transcript, pack=None):
     """(model_id, answered_by, source, refusal) for the review being filed.
 
     27 Sep 2026: the model_id written to record/reviews.json was whatever the
@@ -32,34 +32,71 @@ def resolve_model(reviewer, typed, transcript):
     actually answered, and the dispatcher never saved that fact. RV038's id
     had to be recovered by hand from the CLI's session log. The dispatcher now
     writes <reply>.provenance.json from the CLI's own modelUsage (the same
-    record a reading's transcript has carried since 15 Sep), and this reads it:
-      * provenance present -> the model comes from it; a typed --model-id that
-        is not among the answering models is REFUSED, and so is a reviewer
-        whose family did not answer (an opus review signed by fable is not a
-        verifier review);
+    record a reading's transcript has carried since 15 Sep), and this reads it.
+    An adversarial review of the first version found six ways to file a review
+    under a signature it did not earn; each is now a refusal:
+      * provenance present -> it must be well-formed, belong to THIS package,
+        fingerprint THIS reply file (reply_sha256 of the bytes on disk), have
+        been dispatched to the reviewer's family (requested_model), and name an
+        answering model of that family; the model_id comes from it, and a
+        typed --model-id must be one of the reviewer-family models it names;
+      * a zcode review never carries CLI provenance - one that does was written
+        by a Claude model and is not filed as zcode;
       * no provenance (older replies; the zcode courier, which has no CLI) ->
-        --model-id is still required, and the entry says it was typed.
+        --model-id is required, must be of the reviewer's own family (a Claude
+        id can never sign a zcode review), and the entry says it was typed.
     """
+    def no(why, got=None):
+        return None, got, None, why
+
     prov_p = transcript + ".provenance.json"
     if not os.path.exists(prov_p):
         if not typed:
-            return None, None, None, (f"no provenance file ({prov_p}) and no --model-id: "
-                                      "which model wrote this review cannot be recorded")
+            return no(f"no provenance file ({prov_p}) and no --model-id: "
+                      "which model wrote this review cannot be recorded")
+        fam = family_of(typed)
+        if reviewer in ("opus", "fable") and fam != reviewer:
+            return no(f"--model-id {typed!r} is not a {reviewer} model - a review is "
+                      "filed under the family that wrote it")
+        if reviewer == "zcode" and fam:
+            return no(f"--model-id {typed!r} is a Claude {fam} id; it cannot sign a zcode review")
         return typed, None, "typed by operator (--model-id); no provenance file", None
     try:
-        got = list(json.load(open(prov_p, encoding="utf-8")).get("answered_by") or [])
+        prov = json.load(open(prov_p, encoding="utf-8"))
     except (OSError, ValueError) as e:
-        return None, None, None, f"provenance file unreadable ({e})"
+        return no(f"provenance file unreadable ({e})")
+    got = prov.get("answered_by") if isinstance(prov, dict) else None
+    if not isinstance(got, list) or not all(isinstance(g, str) and g.strip() for g in got):
+        return no(f"provenance file is malformed (answered_by must be a list of model ids): {prov_p}")
     if not got:
-        return None, got, None, "provenance names NO answering model - unattributable, not filed"
-    if typed and typed not in got:
-        return None, got, None, (f"--model-id {typed!r} is not the model that answered "
-                                 f"(provenance: {got}) - the record would carry a false signature")
+        return no("provenance names NO answering model - unattributable, not filed", got)
+    if reviewer == "zcode":
+        return no(f"a zcode review has no CLI provenance, but this reply carries one answered "
+                  f"by {got} - it was written by that model and is not filed as zcode", got)
+    if pack is not None and prov.get("package") != pack:
+        return no(f"the provenance belongs to package {prov.get('package')!r}, not {pack!r}", got)
+    want = prov.get("reply_sha256")
+    if not want:
+        return no("the provenance does not fingerprint its reply (no reply_sha256), so it "
+                  "cannot vouch for this file", got)
+    try:
+        have = hashlib.sha256(open(transcript, "rb").read()).hexdigest()
+    except OSError as e:
+        return no(f"reply unreadable ({e})", got)
+    if have != want:
+        return no("the reply file is not the one the provenance signed (sha256 differs) - "
+                  "edited or replaced after dispatch", got)
+    req = prov.get("requested_model")
+    if req and family_of(req) != reviewer:
+        return no(f"the reply was dispatched to {req!r} but is being filed as a {reviewer} review", got)
     fam = [g for g in got if family_of(g) == reviewer]
-    if reviewer != "zcode" and not fam:
-        return None, got, None, (f"--reviewer {reviewer} but the answering model(s) {got} are "
-                                 "another family - a review is filed under the family that wrote it")
-    return (typed or (fam or got)[0]), got, "claude CLI modelUsage (provenance file)", None
+    if not fam:
+        return no(f"--reviewer {reviewer} but the answering model(s) {got} are another family - "
+                  "a review is filed under the family that wrote it", got)
+    if typed and typed not in fam:
+        return no(f"--model-id {typed!r} is not a {reviewer} model that answered "
+                  f"(provenance: {got}) - the record would carry a false signature", got)
+    return (typed or fam[0]), got, "claude CLI modelUsage (provenance file)", None
 
 
 def main():
@@ -71,7 +108,7 @@ def main():
                     help="only needed when the reply has no .provenance.json beside it; "
                          "when it has one, a --model-id that disagrees with it is refused")
     a = ap.parse_args()
-    model_id, answered_by, model_source, why = resolve_model(a.reviewer, a.model_id, a.transcript)
+    model_id, answered_by, model_source, why = resolve_model(a.reviewer, a.model_id, a.transcript, a.pack)
     if why:
         print("REFUSED:", why); return 2
     keyp = os.path.join(ROOT, "out", "_tmp", "review", a.pack + "_key.json")
