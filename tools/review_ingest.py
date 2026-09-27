@@ -28,7 +28,59 @@ REC = os.path.join(ROOT, "record")
 
 
 REVIEW_FAMILIES = ("opus", "fable")          # record/policy.json assigns reviews to these two
-_CANON_ID = re.compile(r"^claude-(opus|fable)-\d[\w.\-\[\]]*$", re.I)
+# whole-string, ASCII-only (a third review round: re.match + "$" accepted a trailing newline,
+# "\d" accepted Unicode digits, and the free tail accepted a second family word)
+_CANON_ID = re.compile(r"claude-(opus|fable)-[0-9]+(?:-[0-9]+)*(?:\[[0-9a-z]+\])?", re.I | re.ASCII)
+_FAILURE_MARK = re.compile(r"#\s*NOT A (?:REVIEW|READING)\s*-\s*dispatch", re.I)
+
+
+def is_failure_evidence(path):
+    """A dispatcher's refusal evidence (<reply>.FAILED, "# NOT A REVIEW - dispatch refused").
+    Checked on the NAME and on the CONTENT, after BOMs and whitespace, in UTF-8 or UTF-16:
+    a leading space or a re-encode used to walk it past a startswith() test."""
+    if path.lower().rstrip(". ").endswith(".failed"):
+        return True
+    raw = open(path, "rb").read(4096)
+    for enc in ("utf-8", "utf-16"):
+        try:
+            txt = raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+        if _FAILURE_MARK.search(txt.replace("\ufeff", "")) or (
+                "--- raw stdout ---" in txt and "--- stderr ---" in txt):
+            return True
+    return False
+
+
+def find_provenance(transcript):
+    """Every provenance file that belongs to this reply: by NAME (the path as typed AND the
+    canonical path of the file actually opened) and by CONTENT (a sidecar in the same folder
+    whose reply_sha256 is this reply's). A third review round showed the name alone could be
+    dodged by spelling the path "reply.txt." or "reply.txt::$DATA" - Windows opens the same
+    file, the sidecar lookup misses, and a fable-signed reply was filed as opus."""
+    real = os.path.realpath(transcript)
+    seen, found = set(), []
+
+    def add(f):
+        key = os.path.normcase(os.path.realpath(f))
+        if key not in seen:
+            seen.add(key)
+            found.append(f)
+    for c in (transcript + ".provenance.json", real + ".provenance.json"):
+        if os.path.isfile(c):
+            add(c)
+    sha = hashlib.sha256(open(transcript, "rb").read()).hexdigest()
+    folder = os.path.dirname(real) or "."
+    for name in os.listdir(folder):
+        if name.lower().endswith(".provenance.json"):
+            f = os.path.join(folder, name)
+            try:
+                j = json.load(open(f, encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if isinstance(j, dict) and j.get("reply_sha256") == sha:
+                add(f)
+    return found
 _CLAUDE_WORD = re.compile(r"claude|anthropic|opus|fable|sonnet|haiku", re.I)
 
 
@@ -64,14 +116,16 @@ def resolve_model(reviewer, typed, transcript, pack=None, no_prov_reason=None):
         return None, got, None, why
 
     try:
-        head = open(transcript, "rb").read(200).decode("utf-8", "replace").lstrip("﻿")
+        if is_failure_evidence(transcript):
+            return no("this file is a dispatch's FAILURE EVIDENCE, not a review - it is never filed")
+        provs = find_provenance(transcript)
     except OSError as e:
         return no(f"reply unreadable ({e})")
-    if transcript.endswith(".FAILED") or head.startswith(("# NOT A REVIEW", "# NOT A READING")):
-        return no("this file is a dispatch's FAILURE EVIDENCE, not a review - it is never filed")
-
-    prov_p = transcript + ".provenance.json"
-    if not os.path.exists(prov_p):
+    if len(provs) > 1:
+        return no(f"more than one provenance file claims this reply ({provs}) - "
+                  "settle which is real before filing")
+    prov_p = provs[0] if provs else transcript + ".provenance.json"
+    if not provs:
         if not typed:
             return no(f"no provenance file ({prov_p}) and no --model-id: "
                       "which model wrote this review cannot be recorded")
@@ -79,17 +133,21 @@ def resolve_model(reviewer, typed, transcript, pack=None, no_prov_reason=None):
             if _CLAUDE_WORD.search(typed):
                 return no(f"--model-id {typed!r} looks like a Claude id; it cannot sign a zcode review")
             return typed, None, "typed by operator (--model-id); zcode courier has no CLI provenance", None
-        m = _CANON_ID.match(typed)
+        m = _CANON_ID.fullmatch(typed)
         if not m or m.group(1).lower() != reviewer:
             return no(f"--model-id {typed!r} is not a well-formed {reviewer} model id "
                       f"(claude-{reviewer}-<version>) - a review is filed under the family that wrote it")
-        if not no_prov_reason or len(no_prov_reason.strip()) < 12:
+        # one line (it is written into the transcript header, where a newline could plant a
+        # VERDICT line), real words (12 dots used to pass), and never a verdict itself
+        reason = " ".join((no_prov_reason or "").split())
+        if (len(reason) < 12 or len(re.findall(r"[A-Za-z]{2,}", reason)) < 3
+                or re.search(r"verdict", reason, re.I)):
             return no("an opus/fable review with NO provenance file can no longer be filed silently: "
                       "dispatch it with scratch/_s21/dispatch_review.py (which writes the provenance), "
-                      "or state why there is none with --no-provenance-reason \"<at least 12 characters>\" "
-                      "- the reason is written into the review record")
+                      "or state why there is none with --no-provenance-reason \"<a sentence of at least "
+                      "three words>\" - the reason is written into the review record")
         return (typed, None, "typed by operator (--model-id); no provenance file - reason given: "
-                + no_prov_reason.strip(), None)
+                + reason, None)
     try:
         prov = json.load(open(prov_p, encoding="utf-8"))
     except (OSError, ValueError) as e:
