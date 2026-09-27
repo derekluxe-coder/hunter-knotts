@@ -1,0 +1,40 @@
+[RV037 — verifier review by opus (claude-opus-5) of package PKG052_verifier, ingested 2026-09-26T06:10:30; decoy E0351: CAUGHT; reply saved verbatim below]
+
+﻿## Verification report ΓÇö PKG052
+
+**Tool limitation, stated up front:** I had only the Read tool ΓÇö no Bash/PowerShell and therefore no PIL. I could not cut my own crops. My finest view of each document is the supplied 3├ù nearest-neighbour full-frames (`fullframe01ΓÇô03_3x.png`), which I treated as magnification only, not as independent evidence, plus the native `item01ΓÇô07.jpg`. Where that resolution was not enough to certify a figure, I say so below rather than guess.
+
+The seven item JPGs are three distinct documents: `item01`=`item03`=`item06` (death certificate 38695), `item02`=`item04`=`item07` (Kokomo Tribune obituary), `item05` (1942 draft card).
+
+### What the documents actually say
+
+**Death certificate No. 38695 (Indiana State Board of Health)** ΓÇö Death No. `38695` top right, Local No. faint.
+- 3. Name: `Dea` | `McClelland` | `Hunter` Γ£ö
+- 6. Date of death: `Dec.` `__` `19 55` ΓÇö the day figures are the faintest typing on the card; consistent with `29` but I cannot certify the two digits.
+- 8. Date of birth: `Nov. 28 1890` ΓÇö the year reads 1-8-9-0 legibly.
+- 9. Age: two digits. **To my eye this reads `66`, and I cannot certify the second digit** (5 vs 6) at the resolution I have.
+- 11. Birthplace: `Jessamine Co., Kentucky` Γ£ö
+- 13. Father's name: **not blank.** A very faint typed entry is present, shaped like `Levi Hunter` (4-char word beginning L, 6-char word beginning H). I cannot certify it letter by letter.
+- 14. Mother's maiden name: `Martha S. Walker` Γ£ö
+- 17. Informant: `Florence Hunter, 1913 N. Indiana` Γ£ö
+- 22a: physician attended "ΓÇªto `Dec 29` 195[5]", death occurred `6:2? A.M.`; 21c date signed `12-30-55`; received by local health officer `DEC 31 1955`. These independently corroborate a 29 Dec 1955 death.
+
+**Obituary (two clippings on one image)** ΓÇö "Dea M. Hunter, 65, 1913 N. Indiana Ave., died at 6 a m Thursday at St. Joseph Hospital of a respiratory disorder." ΓÇª "Born in Jessamine County, Kentucky, Nov. 28, 1890, the son of Levi and Martha Hunter, he had lived in this vicinity since an early age." Handwritten `29 Dec 1955` after "unexpected."; a second handwritten `30 Dec 1955` under the "DEA M. HUNTER RITES" notice. Burial Shilloh/Shiloh Cemetery, Ellers Funeral Chapel.
+
+**1942 draft card** ΓÇö `CleRY WilLARD HUNTeR`; 5. Age in years `59`; Date of birth `Nov. 7 1882`; 6. Place of birth `Jes╠▓m╠▓A╠▓n╠▓, Co.` / `KeTUCKY`. Residence Union Twp, Miami, Ind.
+
+### Findings
+
+1. **E0351 is wrong on the birth year.** Its quote says "born 28 Nov **1889**". Both the certificate (field 8) and the obituary print **1890**. Nothing in either image supports 1889. E0349 carries the identical quote with 1890 ΓÇö these two items are the same death event, and one of them states a birth year the documents contradict.
+2. **"Age 65" is attributed to the certificate by E0349, E0351, the certificate caption and the Dea person card. I cannot confirm it from the certificate** ΓÇö the age box looks like `66` to me and the second digit is not resolvable here. 65 is what the *obituary* prints, clearly, and 65 is what Nov 1890 ΓåÆ Dec 1955 arithmetic gives. The safe form is to source "65" to the obituary, not to the certificate. Flagging, not scoring, since I cannot read the digit.
+3. **The certificate's father cell is not empty.** E0348 and both captions call it unreadable/too faint to certify; I agree it cannot be certified letter by letter, but a verifier should know there *is* faint typing there and its shape is consistent with `Levi Hunter`. The items' caution is defensible; "unreadable" slightly overstates the emptiness.
+4. **The draft card county is more legible than the items allow.** Between "Jes" and "Co." I can make out three letterforms, `m A n` ΓÇö i.e. `Jesman Co.`, the registrant's phonetic spelling of Jessamine. E0350 and both Clery surfaces call those letters unreadable/uncertain. That is conservative rather than wrong, but it is a finding: the field can be read.
+5. Reading-box checks pass. `E0349-obit-171` box [0,0,1,0.4] does contain all four quoted elements (headline, "65", "6 a m Thursday", the handwritten `29 Dec 1955`, and "son of Levi and Martha Hunter") ΓÇö the parentage line sits at roughly 20 % height, well inside. `E0348-parents-160` and `E0350-draftcard-163` are full-frame boxes and their `text_read` matches the fields I can see.
+6. Claims judged separately: certificate caption ΓÇö agrees on 38695, 28 Nov 1890, Martha S. Walker, father-cell caution, Thursday (29 Dec 1955 was a Thursday); its "age 65" carries finding 2. Draft-card caption and Clery person card ΓÇö agree on name, 59, 7 Nov 1882, "Ketucky"; county wording carries finding 4; the C057 / 1900-census birth-year conflict is not testable from these images. Dea person card ΓÇö same as the certificate caption, plus the obituary parentage line, which is verbatim correct. Prose "died 29 Dec 1955, Kokomo, aged 65" ΓÇö Kokomo Γ£ö (certificate 1b/1d, St. Joseph Hospital), 29 Dec Γ£ö via obit annotation and physician certification, 65 Γ£ö via obituary print. Prose "The obituary prints that Dea was the son of Levi and Martha Hunter" ΓÇö exact Γ£ö.
+
+Nothing else in the images remains unclear beyond the three points I marked uncertain: the certificate's death-day digits, its age figure, and its father-name cell.
+
+VERDICT E0350: AGREES - Draft card reads Clery Willard Hunter, age 59, Nov. 7 1882, "Ketucky"; county letters after "Jes" in fact appear as "man" (Jesman Co.), i.e. more legible than the quote allows.
+VERDICT E0351: DISAGREES - Quote says born 28 Nov 1889, but certificate field 8 and the obituary both read Nov. 28, 1890.
+VERDICT E0349: AGREES - Certificate 28 Nov 1890 and obituary "Dea M. Hunter, 65", "died at 6 a m Thursday", handwritten "29 Dec 1955" all match; certificate's own age figure looks like 66 and its day digits are uncertifiable at this resolution.
+VERDICT E0348: AGREES - Obituary prints "the son of Levi and Martha Hunter" verbatim and field 14 reads Martha S. Walker; father cell 13 is faint but not blank, its ghost text consistent with "Levi Hunter" and still uncertifiable letter by letter.

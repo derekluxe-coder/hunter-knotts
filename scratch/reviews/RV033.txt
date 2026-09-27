@@ -1,0 +1,31 @@
+[RV033 — verifier review by opus (claude-opus-5) of package PKG045_verifier, ingested 2026-09-20T22:46:41; decoy E0350: CAUGHT; reply saved verbatim below]
+
+Package PKG045_verifier — independent verification
+
+Both items cite the same source file, and the two package images are byte-identical (MD5 14a4bd75fe04307569f2a2d8f690a6a8, 3096x2727, greyscale), so both were checked against the same ink. The entry in question is the last entry in the left-hand column of the left page (fol. 18), the second entry under the October heading. Crops written to C:\users\derek\hunter-knotts\scratch\_review_PKG045\.
+
+What the document actually reads (my own read, made before comparing to the quotes):
+  Humbrechtsh: <one word heavily struck through> 7ma — interlined above: circa 6tam Vespert: et altera die e — main line: natus et <one word struck through> baptizatus e Joannes / Michael, Sigismundi Beünlein et Agatha Conj. filius legit: / levabat J. Michael, Joannis Hochrein praetoris(?) filius.
+
+Element-by-element checks
+- Year — page header of the left folio reads 1752 (1-7-5-2, unambiguous). Matches date: 1752-10.
+- Month — section heading above the entry reads October. letter by letter. Matches.
+- Day — 7ma. I compared the digit against the 7 of "Kleinsteinach. 27." higher in the same column: same hooked top and long lower-left diagonal. It is not a 9 (the oval above it is the g descender of Schoenungen from the line above, not part of the digit). Consistent with 7 Oct 1752, following the 5. entry.
+- Hour — circa 6tam Vespert:; the digit is a clear 6 (bottom-left loop, no descender). Matches.
+- Place in the margin — reads H-u-m-b-r-e-c-h-t-s-h: The second character is an unmistakable u: two minims with a rounded joining base and no bowl. At 12x it is identical to the u in the two other Humbrechtsh: margins on this same page (August and September entries), and plainly unlike this scribe's a, which is a closed bowl — compare Agatha two words later in this very entry.
+- Child's name — Joannes Michael (the -es carries a terminal flourish; Michael with diaeresis over the e). Matches.
+- Father — Sigismundi (genitive), with the German u-bow over the u. Matches.
+- Surname — B-e-u-n-l-e-i-n, with a u-bow diacritic over the third letter, underlined in the original. Beünlein is a faithful rendering. Matches.
+- Mother — Agatha (A-g-a-t-h-a). Matches.
+- Relationship words — Conj. (coniuges, the marital claim this item rests on), filius (masculine, correct for a male child), legit: (legitimus), levabat (godparent). All present and correctly read.
+- Godparent — J. Michael, Joannis Hochrein ... filius. Joannis and Hochrein both check out letter by letter.
+- [praetoris/pastoris] — I could not resolve it either. The letter after p is a short shouldered r, not the tall long-s this scribe uses in st (cf. Kleinsteinach), which leans toward praetoris; but I will not call it. The package brackets it as disputed, which is honest and not contradicted by the image.
+
+Findings
+1. E0350 — the place name in the quote is wrong. The quote opens Hambrechtsh:. The document reads Humbrechtsh:. This is a single-letter substitution, a for u, in the first word of the quote — the place name. It is not an ambiguous grapheme: the ink shows a u, and the same word appears twice more on the page in the same hand as Humbrechtsh:. Note also that E0350's quote contradicts its own sources[0].transcription, which reads Humbrechtsh:. A machine diff of the two items confirms this is the only textual difference between them anywhere in the package.
+2. E0347 — clean. Every element of the quote matches the ink. Its single reading, E0347-baeumlein-1752-surname, box [0.2519, 0.8893, 0.3618, 0.9168], lands squarely on the underlined surname on line 2; rendered at the stated scale 5 the box contains Beünlein and nothing that would change the reading. text_read matches its box.
+3. Minor, affecting both (not verdict-changing): both quotes silently drop the second strikethrough — the document has "natus et <struck word> baptizatus", while both quotes run "natus baptizatus". The struck word is illegible, so no readable element is misreported, but the two quotes are condensed relative to the transcriptions they cite.
+4. Context note (not a disagreement): this is a baptismal entry, not a marriage entry, yet both items are typed marital_history. That is defensible — "Sigismundi Beünlein et Agatha Conj." is in the ink and does evidence the marriage — but the image alone cannot confirm the "parish of Mechenried" element of the place field. This opening is a combined register carrying Mechenried, Kleinmuenster, Kleinsteinach and Humbrechtsh: entries; no title page is in the package. Nothing in the image contradicts it; it simply is not provable from this folio.
+
+VERDICT E0350: DISAGREES - quote's opening place name reads "Hambrechtsh:" but the margin unambiguously reads "Humbrechtsh:" (clear u, matching two other "Humbrechtsh:" margins on the page and unlike this hand's a), contradicting even its own transcription field.
+VERDICT E0347: AGREES - place "Humbrechtsh:", day 7ma, hour 6tam, October 1752, Joannes Michael, Sigismundi Beünlein, Agatha, Conj./filius/legit:, Joannis Hochrein all match the ink, and the reading "Beünlein" matches its box.

@@ -1,0 +1,19 @@
+[RV029 — second_opinion review by fable (claude-fable-5-1) of package PKG041_second_opinion, ingested 2026-09-18T18:04:58; decoy E0347: CAUGHT; reply saved verbatim below]
+
+Bash is blocked by a project guard in this launch folder, so I could not produce a magnified crop. The full-page render from the Read tool is clear enough to resolve every cell at issue, including the birth-year digits, so I read directly from it.
+
+**What the document shows** (both item01.jpg and item02.jpg are the same scan of Indiana certificate no. 10483, Registered No. 61, Madison County, Monroe Township):
+
+- FULL NAME: Eli Hatton. NAME OF HUSBAND OR WIFE: Mattie Ray Hatton.
+- DATE OF BIRTH: Oct. 20th. 1855. The last two digits are the same glyph. It is not 1854.
+- AGE: 63 years, 4 months, 18 days. OCCUPATION: Farmer. BIRTHPLACE: Indiana.
+- NAME OF FATHER: Jacob Hatton, born Ind. MAIDEN NAME OF MOTHER: Jane Stanley, born Ind.
+- DATE OF DEATH: typed "March 8th. 19" with "19" in pen in the year slot, so 1919. Informant: Mrs. Eli Hatton, Alexandria Ind.
+- PLACE OF BURIAL: Park View Cemetery, Alexandria Ind. Burial Mar. 10-19.
+
+**E0344.** The quote matches the document field by field. The parents are named in the decedent's own Personal and Statistical Particulars rows, so the relationship is stated for Eli Hatton himself, not merely for a matching name. Every fact in identity block ID015 appears on the certificate. The age arithmetic closes under the 30-day-month convention as the block states (by the true calendar it would be 16 days, and the block is explicit about the convention it uses). The block honestly flags that the birth date, death date and burial place match chart claims that were themselves unsourced. The identification with ahn 60 rests on the spouse's name plus township, county and burial place, which I cannot check against the chart from this package, but the document itself supports everything the block claims from it. CONFIRMED is justified under the stated rule.
+
+**E0347.** This is a duplicate of E0344 for the same person and the same document, with an empty readings array. Its quote gives the birth date as "Oct. 20th. 1854". The document reads 1855, and the item's own transcription and identity block also say 1855. The quote does not match the document.
+
+VERDICT E0344: AGREES - quote matches certificate cell for cell; father and mother are named in the decedent's own rows for Eli Hatton; identity facts all appear on the document.
+VERDICT E0347: DISAGREES - quote says DATE OF BIRTH 1854 but the certificate reads Oct. 20th. 1855, contradicting the document and the item's own transcription.

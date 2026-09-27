@@ -1,0 +1,23 @@
+[RV031 — second_opinion review by fable (claude-fable-5-1) of package PKG043_second_opinion, ingested 2026-09-18T21:43:23; decoy E0348: CAUGHT; reply saved verbatim below]
+
+Both package images are the same scan of Indiana death certificate Registered No. 20238, and the full-page read was legible enough to check every quoted field directly.
+
+**Quote check against the document (E0345)**
+
+- FULL NAME is typed "Mattie Chapman". Matches.
+- NAME OF HUSBAND OR WIFE is handwritten "Cloud Chapman". Matches.
+- DATE OF BIRTH reads "Jan. 6 1864" and AGE reads "71 years 6 months 21 days". Matches. The arithmetic caveat in the identity block is correct: the age counts back to 6 Jan 1862, which contradicts the sheet's own birth line.
+- BIRTHPLACE reads "Ind." Matches.
+- FATHER NAME reads "James Ray", FATHER BIRTHPLACE reads "Ireland". Matches.
+- MOTHER MAIDEN NAME and MOTHER BIRTHPLACE both read "Unknown". Matches.
+- INFORMANT reads "Herman Hatton", address "Alexandria Ind." Matches. The given name is cursive but reads as Herman.
+- DATE OF DEATH reads "July 27, 1933". Matches. Burial date 7-30-1933 and filing stamp AUG 4 1933 agree.
+
+**Relationship named for this person.** The father's name sits in the decedent's own FATHER: NAME row, so the document names James Ray as father of the person whose certificate this is, not of a namesake elsewhere. The mother is genuinely left unnamed, and the package correctly registers only one parent.
+
+**Identity facts.** Every fact in the identity block that is attributed to the document does appear on it: informant Herman Hatton of Alexandria, husband Cloud Chapman, father surname Ray, residence R.R. #3 Gaston, Delaware County, Harrison Township, registration numbers, and the 1933 death. Two things the block relies on are not on the document and I cannot verify them from the package: that Herman Hatton is ahn 30, her son by her first husband, and that the chart already noted a Chapman remarriage. The certificate has no informant-relationship field. If those chart facts hold, the identification does not rest on the name Mattie alone, and CONFIRMED is justified under the rule. The package states that dependency openly rather than hiding it.
+
+**E0348.** This is a duplicate of E0345 with no readings and one material error: the quote says DATE OF DEATH "July 27, 1943". The document reads 1933 in three places. The quote does not match the document.
+
+VERDICT E0345: AGREES - every quoted field matches the certificate, the father is named in the decedent's own parent row, and the identity rests on informant, husband, father surname and death year rather than the given name alone
+VERDICT E0348: DISAGREES - the quote gives DATE OF DEATH as July 27, 1943 but the certificate reads 1933 in the death, burial and filing dates
