@@ -1,15 +1,26 @@
-## FIRST ACTION FOR ANY CLAUDE SESSION (3 days standing): STAMP THE GATED WORK
-The record has had hard errors since 21 Sep because the night registrar reads
-and stages events, but the policy verifier (opus/fable) has not stamped them.
-Nothing can deploy until this is done. Two minutes:
-  1. Verify packages PKG048 and PKG050 from their blind folders
-     (out/_tmp/review/PKG048_verifier, PKG050_verifier) as an opus reviewer;
-     ingest via tools/review_ingest.py (transcripts already banked as
-     PKG046/048/050_transcript.txt — rerun the reads if you prefer fresh eyes).
-  2. Run the two-family blind engine read owed on reading E0350-draftcard-163.
-  3. python publish.py --deploy, then --verify-live.
-Events waiting: E0348, E0349 (Dea Hunter death/parentage, three documents),
-E0350 (Clery Willard Hunter birth, his own hand).
+## DONE 27 Sep (session c08e4bc1) — THE GATED WORK IS STAMPED AND LIVE
+This was the 3-day standing first action; do not redo it. E0348/E0349/E0350 are
+verified (RV037; RV038 re-verified E0350 after its quote changed) and published;
+publish --deploy and a separate --verify-live both passed, alignment ALIGNED.
+The E0350 two-family blind read is registered (reading E0350-draftcard-163,
+engine target e0350-draftcard-county, both runs UNCONTROLLED): the county is
+written "Jesm[a/o?]n Co." — opus resolves letter 5 as a, fable hedges a/o. Keep
+the bracket (a verifier's "clearly a" is a review, not a vote) and do NOT map the
+string to a county without a new document. Check S failed on media/160, 163 and
+171 (people lists predated persons P0017/P0200/P0201); fixed by completing the
+lists — event where an event on the person cites it, context otherwise. The
+certificate's "Martha S. Walker" is attached to the chart's Martha ELLEN Walker
+as CONTEXT, not named: this document alone does not make them one person.
+OPEN, found this session, not fixed:
+  1. progress_gate_v2 charges a checkpoint commit of PRE-EXISTING record/ dirt to
+     whichever session triggers it: session_record_changes() unions the
+     baseline-head..HEAD diff without subtracting the baseline porcelain.
+  2. reader_isolation.py renames a lone t1.jpg to item.jpg while the engine
+     prompt says t1.jpg (cosmetic; 86 of 86 past uncontrolled runs coped).
+  3. scratch/_s21/dispatch_review.py prints modelUsage but does not save it; the
+     reviewer's model had to be recovered from the CLI's own transcript.
+  4. scratch/reviews/RV026-RV036.txt, cited by record/reviews.json, are not in
+     git, so a fresh clone cannot show the reviews check O relies on.
 
 ## HARD STAND-DOWN (20 Sep): GEDMATCH ACCOUNT DISABLED
 No session touches gedmatch.com for ANY reason until Derek confirms
