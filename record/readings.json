@@ -4032,15 +4032,10 @@
     "reading_id": "E0348-parents-160",
     "image": "deploy/main/media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
     "image_sha256": "987889c2c93b2cfc",
-    "box_fractional": [
-      0.0,
-      0.52,
-      0.62,
-      0.78
-    ],
+    "box_fractional": [0.0, 0.0, 1.0, 1.0],
     "scale": 3,
-    "text_read": "11. Name — Levi Hunter | 12. Birthplace — Kentucky | 13. — Martha J. W[?]… | 14. — Kentucky",
-    "note": "Registrar read 21 Sep. Father letter-by-letter clear at 3x; mother's surname begins W, unresolved at ink-spread ceiling; middle initial J (differs from her own 1917 certificate's Ellen — recorded as discrepancy, not resolved).",
+    "text_read": "Mother appears \"Martha S. Walker\". Father-name cell unreadable at this resolution; obituary independently prints \"son of Levi and Martha Hunter\".",
+    "note": "25 Sep source recheck: prior crop [0,.52,.62,.78] was not the parents block; whole certificate referenced until a verified crop can be set. Father Levi is NOT a certified certificate transcription.",
     "hand": "typed"
   },
   {
@@ -4054,23 +4049,18 @@
       0.4
     ],
     "scale": 2,
-    "text_read": "Dea M. Hunter, 55, … died [Oc]tober [6?], 1955 … son of Levi and Martha Hunter",
-    "note": "Registrar read 22 Sep. Age 55 clear; month October legible ('[Oc]tober'); day digit crease-blurred; parents line 'son of Levi and Martha Hunter' clear — third independent document for the union.",
+    "text_read": "Printed: \"Dea M. Hunter, 65\"; \"died at 6 a.m. Thursday\"; \"son of Levi and Martha Hunter\". Handwritten annotation: \"29 Dec 1955\".",
+    "note": "25 Sep source recheck: printed age 65 and Thursday death; handwritten 29 Dec 1955 annotation is not printed obituary text.",
     "hand": "printed"
   },
   {
     "reading_id": "E0350-draftcard-163",
     "image": "deploy/main/media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg",
     "image_sha256": "5bbdf6ae2e856074",
-    "box_fractional": [
-      0.0,
-      0.0,
-      0.5,
-      1.0
-    ],
+    "box_fractional": [0.0, 0.0, 1.0, 1.0],
     "scale": 2,
-    "text_read": "1. Name — Clery Willard Hunter | 4. Age — 34 | 5. Date of birth — [19]0[8?] | 6. Place of birth — Indiana",
-    "note": "Registrar read 23 Sep. Registrant's own handwriting; name letter-by-letter clear; age 34 clear; birth year digits partially fold-obscured, recorded with brackets; birthplace Indiana. OWED: two-family blind engine read of the birth-date and name cells (registrant's own hand) — the zcode witness read them blind with the decoy control passed, but policy's handwriting rule requires the engine families; staged for the same day action as the verifier stamps.",
+    "text_read": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Birthplace: Jes[unreadable] Co., Ketucky",
+    "note": "25 Sep source recheck: full card needed to include field 6, excluded by prior left-half crop. Kentucky state is misspelled on card; county uncertain. Fresh independent handwriting review still owed.",
     "hand": "mixed"
   }
 ]

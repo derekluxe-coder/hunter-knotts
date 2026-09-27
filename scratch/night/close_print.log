@@ -111,3 +111,16 @@ ABORTING BEFORE DEPLOY - 7 uncommitted change(s) under record/ deploy/ tools/ or
 [2026-09-15 02:07:04]   derived outputs committed and pushed
 [2026-09-15 02:07:04] STEP 4: alignment check (local == GitHub == live)
 [2026-09-15 02:07:06] CLOSE PRINT OK — all printers aligned
+[2026-09-26 06:38:13] STEP 1: publish gates + build (dry)
+[2026-09-26 06:46:52]  way)
+  ok    arithmetic: 25 readings verified against a second number in their own source; 101 have no second number and cannot be checked this way
+      TWO-READ COMPARISON — 0 crops
+        NOTHING has been read twice through this tool (record/tworead.json does not exist)
+        reading engine: 357 targets with a passing controlled read, 124 with two or more independent passing readers
+  ok    main: no broken image references
+  ok    share: no broken image references
+  ok    both deploy trees byte-identical apart from their own front pages
+
+ABORTING BEFORE DEPLOY — 3 completeness failures
+
+[2026-09-26 06:46:52] ALARM: CLOSE PRINT FAILED at step 1 (gates/build): see close_print.log

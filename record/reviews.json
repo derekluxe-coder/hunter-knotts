@@ -843,5 +843,29 @@
   },
   "date": "2026-09-23T03:03:48",
   "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
+ },
+ {
+  "review_id": "RV037",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG052_verifier",
+  "transcript": "scratch/reviews/RV037.txt",
+  "decoy_id": "E0351",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1890 -> 1889",
+  "covered": [
+   "E0348",
+   "E0349",
+   "E0350"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "AGREES",
+   "E0351": "DISAGREES",
+   "E0349": "AGREES",
+   "E0348": "AGREES"
+  },
+  "date": "2026-09-26T06:10:30"
  }
 ]
