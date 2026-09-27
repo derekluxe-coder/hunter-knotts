@@ -279,8 +279,15 @@ def decide(payload: dict) -> int:
     # Stop hook blocked the previous attempt - corrections-gate, stop-gate).
     baseline = None
     if sid:
+        snap = STATE_DIR / f"{sid}.json"
         try:
-            baseline = json.loads((STATE_DIR / f"{sid}.json").read_text(encoding="utf-8"))
+            baseline = json.loads(snap.read_text(encoding="utf-8"))
+            # keep a LIVE session's snapshot young: session-baseline.py sweeps
+            # snapshots older than 7 days by mtime, and since it now keeps the
+            # first snapshot of a session (never rewrites it), a long session
+            # would otherwise lose it and be re-baselined, forgiving its own
+            # earlier edits (second review round, 27 Sep)
+            os.utime(snap, None)
         except (OSError, ValueError):
             baseline = None
     # 27 Sep 2026: WITHOUT A USABLE SNAPSHOT THE SCOPE CANNOT BE DECIDED, SO IT
