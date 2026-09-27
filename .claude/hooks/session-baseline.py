@@ -6,8 +6,17 @@ progress-gate.py compares against. Slot semantics come from the machine's own
 counting (tools/night_report.py): FILLED = a new chart ahn in persons.json,
 CLOSED = a negatives.json change, BLOCKED = an identities.json change.
 
-Fail-safe by design: on ANY error this exits 0 without writing, and a missing
-baseline makes progress-gate allow. Never blocks a session.
+This hook never blocks a session START: on ANY error it exits 0 without
+writing. But a missing baseline no longer lets a session STOP clean - since
+27 Sep progress_gate_v2 treats it as "scope unknown" and asks for a session
+report or BREAK_GLASS (fail closed), so a failure here is visible at stop.
+
+One snapshot per session (27 Sep): a later SessionStart for the same session
+id (compact, resume) KEEPS the first one. KNOWN TRADE-OFF, chosen on purpose:
+a session resumed after a pause is compared against its FIRST start, so
+record/ commits other sessions made while it was paused are charged to it
+(the escape is a session report); the alternative - re-baselining - silently
+forgave the session's own edits from before the compaction.
 """
 
 import datetime as dt
