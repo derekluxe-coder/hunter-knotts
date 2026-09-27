@@ -48,6 +48,46 @@ def neutral_name(src: Path) -> str:
     return "item" + ext.lower()
 
 
+# The reading engine's own crop names (c1.jpg, c2.jpg, t1.jpg ...). They are
+# ALREADY neutral - serials that carry no person, place or answer - and the
+# engine's prompt.txt names them ("Then read t1.jpg").
+ENGINE_NAME = re.compile(r"^[ct]\d+\.(?:jpe?g|png)$", re.I)
+
+
+def staged_name(src: Path, n_images: int) -> str:
+    """The filename an image gets inside the blind temp dir.
+
+    27 Sep 2026: a SINGLE-image run renamed the engine's t1.jpg to item.jpg
+    while the engine's prompt told the reader to "read t1.jpg", so every
+    uncontrolled (target-only) engine run handed the reader a prompt naming a
+    file that was not there. 77 of 86 such transcripts say so unprompted
+    ("there is no t1.jpg"); the readers coped by reading the only image, which
+    is why it went unfixed. The rename exists because DESCRIPTIVE filenames
+    leak context (debt 23: a media filename carries the person's name), so it
+    stays for those; an engine serial is kept because it is neutral already
+    and the prompt depends on it. Multi-image runs keep their names as before.
+    """
+    if n_images > 1 or ENGINE_NAME.match(src.name):
+        return src.name
+    return neutral_name(src)
+
+
+_PROMPT_FILE_REF = re.compile(r"\b([ct]\d+\.(?:jpe?g|png))\b", re.I)
+
+
+def unstaged_prompt_refs(prompt: str, staged: list) -> list:
+    """Image files the prompt tells the reader to open that are NOT staged.
+
+    The guard the 27 Sep defect lacked: nothing compared the filenames a
+    prompt names against the files actually handed over, so a mismatch ran
+    86 times without a single refusal. Any engine-style filename in the
+    prompt must exist in the blind folder, or the dispatch is refused.
+    """
+    have = {s.lower() for s in staged}
+    return sorted({m.group(1) for m in _PROMPT_FILE_REF.finditer(prompt or "")
+                   if m.group(1).lower() not in have})
+
+
 def claude_exe() -> str | None:
     """Resolve the CLI to a real file BEFORE spawning it.
 
