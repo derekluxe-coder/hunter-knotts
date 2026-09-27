@@ -5,7 +5,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 21 SEP 2026
+1 DATE 27 SEP 2026
 1 SUBM @SUB1@
 0 @SUB1@ SUBM
 1 NAME Derek Michael Hunter
@@ -68,6 +68,7 @@
 2 DATE 24 AUG 1900
 2 PLAC Goldsmith, Indiana
 2 SOUR @S11@
+2 SOUR @S10@
 1 FAMC @F0009@
 1 FAMS @F0004@
 0 @P0010@ INDI
@@ -1040,6 +1041,19 @@
 1 NAME The volume did not end at fiche 08 — fiches 09-12 /identified/
 0 @P0168@ INDI
 1 NAME 1703 marriage — machine re-read challenges one /surname/
+0 @P0200@ INDI
+1 NAME Dea McClelland /Hunter/
+1 DEAT
+2 DATE 29 DEC 1955
+2 PLAC Howard County, Indiana (death certificate and obituary)
+2 SOUR @S47@
+2 SOUR @S58@
+0 @P0201@ INDI
+1 NAME Clery Willard /Hunter/
+1 BIRT
+2 DATE 7 NOV 1882
+2 PLAC Kentucky (county handwriting partly unreadable)
+2 SOUR @S50@
 0 @F0001@ FAM
 1 HUSB @P0002@
 1 WIFE @P0003@
@@ -1488,7 +1502,7 @@
 1 OBJE
 2 FILE media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg
 0 @S47@ SOUR
-1 TITL CAPTURED 22 Aug · DEA McCLELLAND HUNTER’S 1955 CERTIFICATE (No. 38695) — FATHER typed LEVI HUNTER; mother Martha S. Walker; wife Florence; cerebral hemorrhage; died 29 DEC 1955 — the image that…
+1 TITL DEA McCLELLAND HUNTER 1955 DEATH CERTIFICATE (No. 38695): birth 28 Nov 1890; age 65; mother appears Martha S. Walker. Father-name cell too faint to certify from this copy. The date appears Dec 29,…
 1 OBJE
 2 FILE media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg
 0 @S48@ SOUR
@@ -1500,7 +1514,7 @@
 1 OBJE
 2 FILE media/162_1910_census_sheet5B_Eldo_Inez_lines.jpg
 0 @S50@ SOUR
-1 TITL CAPTURED 22 Aug · IN HIS OWN HAND — Clery Willard Hunter’s 1942 draft card (serial U-28): name printed CLERY WILLARD HUNTER, signed C.W. Hunter; born Nov. 7, 1882, “Jesman. Co., Ketucky” (his own…
+1 TITL CLERY WILLARD HUNTER'S 1942 DRAFT CARD: age 59, born 7 Nov 1882, state written "Ketucky"; county written "Jesm[a/o?]n Co." - two blind readers agree on every letter but the fifth (a, or possibly o),…
 1 OBJE
 2 FILE media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg
 0 @S51@ SOUR

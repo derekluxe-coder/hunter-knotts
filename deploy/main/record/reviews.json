@@ -776,5 +776,116 @@
    "E0347": "AGREES"
   },
   "date": "2026-09-20T22:46:41"
+ },
+ {
+  "review_id": "RV034",
+  "kind": "verifier",
+  "reviewer": "zcode",
+  "model_id": "zai-vision-witness",
+  "package": "PKG046_verifier",
+  "transcript": "scratch/reviews/RV034.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1955 -> 1956",
+  "covered": [
+   "E0348",
+   "E0349"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0349": "AGREES",
+   "E0348": "AGREES"
+  },
+  "date": "2026-09-21T03:11:04",
+  "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
+ },
+ {
+  "review_id": "RV035",
+  "kind": "verifier",
+  "reviewer": "zcode",
+  "model_id": "zai-vision-witness",
+  "package": "PKG048_verifier",
+  "transcript": "scratch/reviews/RV035.txt",
+  "decoy_id": "E0353",
+  "decoy_caught": true,
+  "decoy_alteration": "number 11 -> 12",
+  "covered": [
+   "E0348",
+   "E0349"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0349": "AGREES",
+   "E0348": "AGREES",
+   "E0353": "DISAGREES"
+  },
+  "date": "2026-09-22T03:06:30",
+  "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
+ },
+ {
+  "review_id": "RV036",
+  "kind": "verifier",
+  "reviewer": "zcode",
+  "model_id": "zai-vision-witness",
+  "package": "PKG050_verifier",
+  "transcript": "scratch/reviews/RV036.txt",
+  "decoy_id": "E0355",
+  "decoy_caught": true,
+  "decoy_alteration": "number 1 -> 2",
+  "covered": [
+   "E0350"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "AGREES",
+   "E0355": "DISAGREES"
+  },
+  "date": "2026-09-23T03:03:48",
+  "note": "reviewer zcode is not in policy ['fable', 'opus']: recorded, covers nothing"
+ },
+ {
+  "review_id": "RV037",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG052_verifier",
+  "transcript": "scratch/reviews/RV037.txt",
+  "decoy_id": "E0351",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1890 -> 1889",
+  "covered": [
+   "E0348",
+   "E0349",
+   "E0350"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "AGREES",
+   "E0351": "DISAGREES",
+   "E0349": "AGREES",
+   "E0348": "AGREES"
+  },
+  "date": "2026-09-26T06:10:30"
+ },
+ {
+  "review_id": "RV038",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5-5",
+  "package": "PKG053_verifier",
+  "transcript": "scratch/reviews/RV038.txt",
+  "decoy_id": "E0353",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1882 -> 1883",
+  "covered": [
+   "E0350"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "AGREES",
+   "E0353": "DISAGREES"
+  },
+  "date": "2026-09-27T12:16:06"
  }
 ]

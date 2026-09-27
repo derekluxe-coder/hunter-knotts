@@ -566,13 +566,14 @@
     "date": "1900-08-24",
     "place": "Goldsmith, Indiana",
     "source_ids": [
-     "media/100_Hazel_Bell_Bouse_Hunter_Obituary.jpeg"
+     "media/100_Hazel_Bell_Bouse_Hunter_Obituary.jpeg",
+     "media/099_Hazel_Bell_Hunter_obituary_fuller_frame.jpg"
     ],
     "confidence": "CONFIRMED",
     "single_source_reason": "An obituary reporting a birth is second-hand, but this one is corroborated by the chart's own dates and by her parents being named consistently.",
     "basis": "Her obituary, read in the fuller frame photographed for this record.",
     "quote": "born 24 Aug 1900 at Goldsmith, daughter of Alexis and Della (Jones) Bouse",
-    "note": "THE OBITUARY HAD BEEN ON THIS CARD UNREAD. It gives her birth date, her birthplace and both parents.",
+    "note": "THE OBITUARY HAD BEEN ON THIS CARD UNREAD. It gives her birth date, her birthplace and both parents. || 24 Sep 2026: media/099 (the fuller frame of the same clipping) examined at native 192x256 and joined as a second source; no text beyond the tighter frame (media/100) is legible at this resolution.",
     "read_by": "obituary photograph on file, read 31 Aug 2026",
     "date_precision": "day",
     "person_id": "P0009"
@@ -585,7 +586,8 @@
     "date": "1900-08-24",
     "place": "Goldsmith, Indiana",
     "source_ids": [
-     "media/100_Hazel_Bell_Bouse_Hunter_Obituary.jpeg"
+     "media/100_Hazel_Bell_Bouse_Hunter_Obituary.jpeg",
+     "media/099_Hazel_Bell_Hunter_obituary_fuller_frame.jpg"
     ],
     "confidence": "CONFIRMED",
     "single_source_reason": "An obituary naming both parents, agreeing with the chart's ahn 18 and 19.",
@@ -607,7 +609,8 @@
    "place": "Goldsmith, Indiana",
    "confidence": "CONFIRMED",
    "sources": [
-    "media/100_Hazel_Bell_Bouse_Hunter_Obituary.jpeg"
+    "media/100_Hazel_Bell_Bouse_Hunter_Obituary.jpeg",
+    "media/099_Hazel_Bell_Hunter_obituary_fuller_frame.jpg"
    ],
    "event_id": "E0124"
   },
@@ -1512,7 +1515,7 @@
     ],
     [
      "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg",
-     "IN HIS OWN HAND — Clery Willard Hunter's 1942 draft card (serial U-28): name printed CLERY WILLARD HUNTER, signed C.W. Hunter; b. Nov 7 1882, \"Jesman. Co., Ketucky\"; farmer, self-employed, Union Twp., Miami Co., Macy R.R. 1; wife MRS. MARGRET HUNTER. The document that closes his identity across 1900→1942→1952."
+     "CLERY WILLARD HUNTER'S 1942 DRAFT CARD: name, age 59 and 7 Nov 1882 birth date legible; birthplace state written 'Ketucky', county letters between 'Jes' and 'Co.' uncertain. C057 keeps the 1900 census's 1881 birth-year conflict open."
     ],
     [
      "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
@@ -1520,7 +1523,7 @@
     ],
     [
      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
-     "DEA McCLELLAND HUNTER'S DEATH CERTIFICATE (No. 38695, Kokomo, 1955): b. Nov 28 1890 Jessamine Co. Ky.; FATHER LEVI HUNTER; mother Martha S. Walker; wife/informant Florence Hunter, 1913 N. Indiana; cerebral hemorrhage; d. 29 DEC 1955 — the date that corrects the index; buried ~1 Jan 1956, Shiloh(?) Cemetery, Howard Co.; Ellers Mortuary, the same firm as his father's funeral."
+     "DEA McCLELLAND HUNTER'S 1955 DEATH CERTIFICATE (No. 38695): birth 28 Nov 1890, age 65; mother appears Martha S. Walker. Father-name cell unreadable in this copy; his obituary independently prints 'son of Levi and Martha Hunter.' The 29 Dec 1955 date is supported by the obituary's handwritten annotation and printed Thursday; the certificate's day figures are faint."
     ],
     [
      "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
@@ -1850,6 +1853,7 @@
    "media/123_Hunter_Marth_Ellen_Walker.jpeg",
    "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
    "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+   "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
    "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
    "media/164_Clara_L_Hunter_gravestone_Salem.jpg",
    "media/165_Levi_Martha_Hunter_joint_gravestone_Salem.jpg",
@@ -14237,6 +14241,133 @@
    }
   ],
   "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0200",
+  "ahn": [],
+  "name": "Dea McClelland Hunter",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+   "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": null,
+  "events": [
+   {
+    "event_id": "E0349",
+    "type": "death",
+    "person_ahn": null,
+    "person_name": "Dea McClelland Hunter",
+    "date": "1955-12-29",
+    "date_precision": "day",
+    "place": "Howard County, Indiana (death certificate and obituary)",
+    "source_ids": [
+     "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+     "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Dea's obituary prints that he died at 6 a.m. Thursday, age 65, and a handwritten annotation dates it 29 Dec 1955. Thursday was 29 Dec 1955. The death certificate supports December 1955, birth 28 Nov 1890 and age 65, but some date digits are faint; the handwritten annotation must not be presented as printed obituary text.",
+    "quote": "Certificate: Dea McClelland Hunter, born 28 Nov 1890, age 65, died Dec [29?] 1955. Obituary print: \"Dea M. Hunter, 65\" and \"died at 6 a.m. Thursday\"; handwritten annotation: \"29 Dec 1955\".",
+    "read_by": "Source recheck 25 Sep 2026: certificate full image and obituary print/handwritten annotation inspected separately. Fresh blind review pending.",
+    "parents": [],
+    "note": "Old October 1955/age 55 reading was false. Obituary annotation gives 29 Dec 1955, consistent with printed Thursday and certificate burial 1 Jan 1956; date attribution distinguishes printed and handwritten layers.",
+    "person_id": "P0200"
+   },
+   {
+    "event_id": "E0348",
+    "type": "parentage",
+    "person_ahn": null,
+    "person_name": "Dea McClelland Hunter",
+    "date": null,
+    "place": null,
+    "source_ids": [
+     "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+     "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "The obituary explicitly identifies Dea McClelland Hunter as a son of Levi and Martha Hunter. The death certificate appears to give his mother as Martha S. Walker; its father-name cell cannot be certified at this scan resolution. The parentage claim is grounded in the obituary, not a claimed legible father field on the certificate.",
+    "quote": "Obituary: \"the son of Levi and Martha Hunter\". Certificate: mother appears \"Martha S. Walker\"; father-name cell unreadable at this resolution.",
+    "read_by": "Source recheck 25 Sep 2026: obituary print inspected at native resolution; certificate parents block enlarged; father-name cell remains unreadable. Fresh blind review pending.",
+    "parents": [],
+    "note": "Obituary names Dea's parents, not Clery's. The apparent S on Dea's certificate is distinct from Martha Ellen Walker's documented name; the certificate father-name cell remains unresolved.",
+    "person_id": "P0200"
+   }
+  ],
+  "birth": null,
+  "death": {
+   "date": "1955-12-29",
+   "precision": "day",
+   "place": "Howard County, Indiana (death certificate and obituary)",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+    "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+   ],
+   "event_id": "E0349"
+  },
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0201",
+  "ahn": [],
+  "name": "Clery Willard Hunter",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": "son of Levi L. and Martha Hunter",
+  "events": [
+   {
+    "event_id": "E0350",
+    "type": "birth",
+    "person_ahn": null,
+    "person_name": "Clery Willard Hunter (son of Levi L. and Martha Hunter)",
+    "date": "1882-11-07",
+    "date_precision": "day",
+    "place": "Kentucky (county handwriting partly unreadable)",
+    "source_ids": [
+     "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "His 1942 draft registration writes age 59 and date of birth 7 Nov 1882; state of birth is written \"Ketucky\". The county is written \"Jesm[a/o?]n Co.\": two blind readers, one from each required family, agree on J-e-s-m, the sixth letter n and the following \"Co.\"; the fifth letter is read a by one reader and a-or-o by the other, so it stays unresolved. The string is recorded as written and is not matched to any county here. The separate 1900 census says Nov 1881, so birth-year conflict C057 stays open.",
+    "quote": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Place of birth: \"Jesm[a/o?]n Co., Ketucky\"",
+    "read_by": "Source recheck 25 Sep 2026: native 815x520 image, full field 6 and birth-date line magnified; county letters between Jes and Co. unresolved. 27 Sep 2026: blind engine reads of the whole card at 2x by both required reader families, no control card offered (both UNCONTROLLED), engine target e0350-draftcard-county: cowork-opus run r0610_20260927_020333 read 'Jesman'; cowork-fable run r0610_20260927_020337 read 'Jesman (a/o at position 5 uncertain) Co.'. Registered as reading E0350-draftcard-163.",
+    "reading_ids": [
+     "E0350-draftcard-163"
+    ],
+    "parents": [],
+    "note": "Draft card says 7 Nov 1882 and Kentucky, not 1908/Indiana; C057 preserves the 1900 census's November 1881 conflict. County spelling in field 6: the fifth letter remains uncertain (a or o).",
+    "person_id": "P0201"
+   }
+  ],
+  "birth": {
+   "date": "1882-11-07",
+   "precision": "day",
+   "place": "Kentucky (county handwriting partly unreadable)",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+   ],
+   "event_id": "E0350"
+  },
   "death": null,
   "marriage": null,
   "burial": null,

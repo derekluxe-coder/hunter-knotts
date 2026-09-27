@@ -18611,5 +18611,1869 @@
   "control_readings": {},
   "answer": "Melvina H[u?]t[t?]son — Female, W, Widow; husband E[n?]os H[u?]tson; Age 54 years; died March th[e?] 19 [year cut]; attended March th[e?] 8 1906 to March th[e?] 1[9?]; death at 12 o'clock; Chief Cause Pneumon[i?]a, Duration Twelve d…; Immediate Cause Heart Produced[?] (right and bottom edges cut)",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0561_20260918_174624",
+  "target_id": "HUT386-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_174624",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Place of Death=H[u?]r[o?]n Tp [D?]el C[y?]; Name of Father=John [H?]u[t?]s[o?]n; Birthplace of Father=O; Maiden Name of Mother=A[n?]n[e?] C[r?]o[s?][s?]; Birthplace of Mother=O",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0561_20260918_174625",
+  "target_id": "HUT386-ident",
+  "reader": "cowork-fable",
+  "ts": "20260918_174625",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Full Name Eno[s?] H[u]t[t?/l?]son; Sex Male; Color White; Married (Single/Widowed struck); spouse Mel[v?/m?]i[n?]a Hu[t?/l?]son; Date of Birth BLANK; Age 65 y 5 m 24 d; Occupation Farmer (cut); Date of Death March the 16 190[?] (3 / 24 / 65[?] beneath); attended November th 10 1905 to March the 15 190[?]; last saw him March the 15 1906; 6 o'clock; Chief Cause Phthi[z/s]i[z/s] Pulmonali[z/s]; Duration F[ew?] years; Immediate Cause Pneumonia",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0560_20260918_174627",
+  "target_id": "GAR387-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_174627",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    860,
+    1630,
+    1370,
+    660
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "(State or Country.)=BLANK; Place of Death=Lo[n/u]i[s/e] [T/J].P. Del C[a/o]; Name of Father=Vi[n/u][c?]en[t?] Gome[r/s]; Birthplace of Father=[I?]nd.; Maiden Name of Mother=Jul[i/u][e/a] A. G[o/u]me[r/s]; Birthplace of Mother=Ky",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0560_20260918_174628",
+  "target_id": "GAR387-ident",
+  "reader": "cowork-fable",
+  "ts": "20260918_174628",
+  "new_evidence": "The four prior runs on this target were VOIDED on control failure, and the cause is measured rather than assumed: reader_isolation.py takes a single --image, so the control crop was never delivered to either reader and both reported unprompted that no control images were supplied. The readers did not fail a control; they were never shown one. Re-asked UNCONTROLLED, which record/policy.json has permitted since 17 Sep 2026 and which the engine records as uncontrolled=true. This is not a re-ask prompted by disappointment with an answer - no answer is being replaced.",
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    810,
+    565,
+    2560,
+    930
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Full Name=Melvina Hu[tt?][s?]on; Sex=Female; Color=W; Widow; Husband=E[n?]os Hut[s?]on; Date of Birth=BLANK (dashes); Age=54 years; Date of Death=March the[?] 19 [190]6; attended March 8 1906 to March 19; last saw her March 19 1906; 12 o'clock; Chief Cause=Pneumonia, Duration=Twelve d[...]; Immediate Cause=Heart Produced [...]; Occupation cut off",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0564_20260918_212057",
+  "target_id": "HUT386-father-cell",
+  "reader": "cowork-opus",
+  "ts": "20260918_212057",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    1230,
+    1705,
+    840,
+    160
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "J[?]ohn[?] [K?H?N?][e?i?][l?t?][t?s?][o?e?]n — second word unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212058",
+  "target_id": "HUT386-father-cell",
+  "reader": "cowork-fable",
+  "ts": "20260918_212058",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    1230,
+    1705,
+    840,
+    160
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Joh n[u?]  F[T?]u[n?]l t[s?]o[a?]n[m?] (likely John F[T?]ul[t?]on but unresolved letters remain)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0565_20260918_212058",
+  "target_id": "HUT386-mother-cell",
+  "reader": "cowork-opus",
+  "ts": "20260918_212058",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    1280,
+    1905,
+    860,
+    185
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "`[A?C?][n?u?][n?u?][i?u?e?][e?c?o?]  [T?L?F?]o[??][o?e?][o?a?][d?l?]` — first word ≈ a five-letter given name, second word medially unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212059",
+  "target_id": "HUT386-mother-cell",
+  "reader": "cowork-fable",
+  "ts": "20260918_212059",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    1280,
+    1905,
+    860,
+    185
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "A[n/u][n/u]e T[F?]o[rr/n/w]a[d/l?]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212100",
+  "target_id": "HUT386-informant-cell",
+  "reader": "cowork-opus",
+  "ts": "20260918_212100",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    1250,
+    2420,
+    890,
+    190
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "unresolvable — printed portion reads \"and belief.\"; entry is two words, the first cut off at the left edge reading `[…][e?ℓ?]e[d?s?]`, the second reading `[J?I?T?][h?l?b?][u?n?][t?l?e?][a?o?][m?n?]` plus a terminal flourish",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212101",
+  "target_id": "HUT386-informant-cell",
+  "reader": "cowork-fable",
+  "ts": "20260918_212101",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    1250,
+    2420,
+    890,
+    190
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "[G?]e[o/s?] [H/J/T?]utam",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0565_20260918_212101",
+  "target_id": "GAR387-father-cell",
+  "reader": "cowork-opus",
+  "ts": "20260918_212101",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    1210,
+    1700,
+    910,
+    170
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "V[N?]iv[u?]i[e?]a[u?]n G[S?]om[nv?]e[z?y?s?] — two words, most consistent with \"Vivian Gomez\" but four letters unresolved",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212102",
+  "target_id": "GAR387-father-cell",
+  "reader": "cowork-fable",
+  "ts": "20260918_212102",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    1210,
+    1700,
+    910,
+    170
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Vi[v?u?]ian Gome[z?] (upper line: Donn[?]s [W?H?]. Del[?] cut off)",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212103",
+  "target_id": "GAR387-mother-cell",
+  "reader": "cowork-opus",
+  "ts": "20260918_212103",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    1280,
+    1930,
+    940,
+    205
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "`Mother` (printed, left-clipped) + handwritten `J[e?u][s?i]t i[c?u]e` · `[A?O?U]` · `[G?Y][a?o?u][r?u?n][r?u?n][n?u?e][?]` — surname unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0565_20260918_212103",
+  "target_id": "GAR387-mother-cell",
+  "reader": "cowork-fable",
+  "ts": "20260918_212103",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    1280,
+    1930,
+    940,
+    205
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "J[T?]ei[s?]t[l?]u[n?]e A[O?]. Ga[u?]n[m?]n[m?]e[o?]r[y?]",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212104",
+  "target_id": "GAR387-informant-cell",
+  "reader": "cowork-opus",
+  "ts": "20260918_212104",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    1250,
+    2420,
+    890,
+    190
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "G[?]e[o?] Go[r?s?][m?/rn?]a[n?] — two words, second word's medial letters unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0564_20260918_212105",
+  "target_id": "GAR387-informant-cell",
+  "reader": "cowork-fable",
+  "ts": "20260918_212105",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    1250,
+    2420,
+    890,
+    190
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Geo Go[s/r?]ma[n/r?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0580_20260918_213643",
+  "target_id": "RAY389-parents",
+  "reader": "cowork-opus",
+  "ts": "20260918_213643",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+   "base": null,
+   "region": [
+    120,
+    1450,
+    1370,
+    490
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "12BIRTHPLACE (State or country)=Ind. / 13NAME=James Ray / 14BIRTHPLACE (State or country)=Ire[l?]an[d?] / 15MAIDEN NAME=Un[k?]nown / 16BIRTHPLACE (State or country)=Un[k?]nown / 17INFORMANT=[S?H?][h?e?][r?]man Hatton / (Address)=Alexan[d?]ria Ind. / 18PLACE OF BURIAL OR REMOVAL=cut off at bottom edge, unresolvable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0580_20260918_213644",
+  "target_id": "RAY389-parents",
+  "reader": "cowork-fable",
+  "ts": "20260918_213644",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+   "base": null,
+   "region": [
+    120,
+    1450,
+    1370,
+    490
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "12 BIRTHPLACE=Ind. ; 13 NAME=James Ray ; 14 BIRTHPLACE=I[r?l?]elan[d?] ; 15 MAIDEN NAME=Unk[n?]own ; 16 BIRTHPLACE=Unk[n?]own ; 17 INFORMANT=[H?Al?]erman Hatton ; (Address)=Alexandria Ind. ; 18 PLACE OF BURIAL OR REMOVAL=cut off",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0581_20260918_213644",
+  "target_id": "RAY389-ident",
+  "reader": "cowork-opus",
+  "ts": "20260918_213644",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+   "base": null,
+   "region": [
+    100,
+    570,
+    1370,
+    680
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "FULL NAME=Mattie Chapman; Residence=R.R. #3 Gaston, Indiana; Sex=Female; Color=White; Married; Husband/Wife=C[l?]o[u?a?]d Chapman; DOB=Jan. 6 [1?]864; Age=71 years 6 months 21 days",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0580_20260918_213645",
+  "target_id": "RAY389-ident",
+  "reader": "cowork-fable",
+  "ts": "20260918_213645",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg",
+   "base": null,
+   "region": [
+    100,
+    570,
+    1370,
+    680
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Length of residence=BLANK; FULL NAME=Mattie Chapman; Residence: No.=R.R. #3 Gaston, Indiana; SEX=Female; COLOR OR RACE=White; Single/Married/Widowed/Divorced=Married; NAME OF HUSBAND OR WIFE=Clo[u?]d Cha[p?]man; DATE OF BIRTH=Jan. 6 1864; AGE=71 years 6 months 21 days; If LESS than 1 day=BLANK; Trade=cut off",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1848-will-relword__cowork-opus__20260907_221912",
+  "target_id": "sh1848-will-relword",
+  "reader": "cowork-opus",
+  "ts": "20260907_221912",
+  "new_evidence": "an exemplar of this same clerk's hand has been found on the facing opening (Benjamine Mitchell's will, Jessamine Will Book G pp. 524-525, same December 1848 court): six standalone instances of one short word, three of them immediately before a capital letter, where the terminal stroke runs long into that capital. The first four readers had no exemplar of this hand and judged the target's terminal in isolation. One of those instances is supplied here as a control.",
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img644.jpg",
+   "base": null,
+   "region": [
+    865,
+    1065,
+    350,
+    170
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img643.jpg",
+    "base": null,
+    "region": [
+     3068,
+     1997,
+     865,
+     171
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img644.jpg",
+    "base": null,
+    "region": [
+     1455,
+     207,
+     280,
+     170
+    ],
+    "scale": 4,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img644.jpg",
+    "base": null,
+    "region": [
+     1682,
+     222,
+     231,
+     136
+    ],
+    "scale": 4,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img644.jpg",
+    "base": null,
+    "region": [
+     619,
+     1372,
+     322,
+     127
+    ],
+    "scale": 4,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': False, 'c3': True, 'c4': True, 'c2': True}",
+  "controls_ok": false,
+  "controls_offered": 4,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "my",
+   "c2": "Witnesses",
+   "c3": "God",
+   "c4": "Amen"
+  },
+  "answer": "my son",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "sh1848-will-relword__cowork-fable__20260907_221913",
+  "target_id": "sh1848-will-relword",
+  "reader": "cowork-fable",
+  "ts": "20260907_221913",
+  "new_evidence": "an exemplar of this same clerk's hand has been found on the facing opening (Benjamine Mitchell's will, Jessamine Will Book G pp. 524-525, same December 1848 court): six standalone instances of one short word, three of them immediately before a capital letter, where the terminal stroke runs long into that capital. The first four readers had no exemplar of this hand and judged the target's terminal in isolation. One of those instances is supplied here as a control.",
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img644.jpg",
+   "base": null,
+   "region": [
+    865,
+    1065,
+    350,
+    170
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/jess_pr_FG_img643.jpg",
+    "base": null,
+    "region": [
+     3068,
+     1997,
+     865,
+     171
+    ],
+    "scale": 3,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img644.jpg",
+    "base": null,
+    "region": [
+     1455,
+     207,
+     280,
+     170
+    ],
+    "scale": 4,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img644.jpg",
+    "base": null,
+    "region": [
+     1682,
+     222,
+     231,
+     136
+    ],
+    "scale": 4,
+    "padded": true
+   },
+   {
+    "image": "scratch/jess_pr_FG_img644.jpg",
+    "base": null,
+    "region": [
+     619,
+     1372,
+     322,
+     127
+    ],
+    "scale": 4,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c3': False, 'c4': True, 'c2': True, 'c1': True}",
+  "controls_ok": false,
+  "controls_offered": 4,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Witnesses",
+   "c2": "Amen",
+   "c3": "\"desired",
+   "c4": "God"
+  },
+  "answer": "my son",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0586_20260920_172937",
+  "target_id": "hh1810-p306-firstwife-children",
+  "reader": "cowork-opus",
+  "ts": "20260920_172937",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    76,
+    146,
+    2094,
+    1088
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "Henry as much schooling as in her power to be paid for out of the Dowry which I have bequethed my wife — Item it is my will and Desire. that neither of my three children by my first wife (to wit) William Hunter Charles Hunter and peggey Bartlet — shall not have any part of my present small Estate — my Reason for it is that I have Give Each of them more than my preasent small Estate amount to which I have willed to my two",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0586_20260920_172939",
+  "target_id": "hh1810-p306-firstwife-children",
+  "reader": "cowork-fable",
+  "ts": "20260920_172939",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    76,
+    146,
+    2094,
+    1088
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "Henry as much schooling as in her power to be paid for out of the Dowry which I have bequethed my wife – Item it is my will and Desire. that neither of my three children by my first wife (to wit) William Hunter Charles Hunter and peggey Bartlet – shall not have any part of my present small Estate – my Reason for it is that I have Give Each of them more than my preasent small Estate amount to which I have willed to my two",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0588_20260920_173312",
+  "target_id": "hh1810-p304-will-opening",
+  "reader": "cowork-opus",
+  "ts": "20260920_173312",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+   "base": null,
+   "region": [
+    0,
+    1784,
+    2152,
+    1637
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "produced in court proven by the subscribeing witnesses thereto and ordered to be recorded. Test Leslie [Z?] Combs D C — In the name of God aman. I Henry Hunter of Jessamine county and state of Kentucky, being weak in boddy but of perfect mind and me[n]mory, thanks be given to God, there fore knowing that that it is appointed for all men once to Die; Do make and ordain this my last will and Testament. that is to say first of all I Give and Recommend my soul unto the hands of God that Gave it. and as to my Bodey I recommend it to a Decent christian Buriel at the Discretion of my Executers, hopeing that I shall Receive the same at the Resurection by the almighty",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0588_20260920_173313",
+  "target_id": "hh1810-p304-will-opening",
+  "reader": "cowork-fable",
+  "ts": "20260920_173313",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+   "base": null,
+   "region": [
+    0,
+    1784,
+    2152,
+    1637
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "produced in court proven by the subscribing witnesses thereto and ordered to be recorded. Test Leslie Z Combs D C / In the name of God aman I Henry Hunter of Jessamine county and state of Kentucky — being weak in boddy but of perfect mind and mem^nory — thanks be given to God — there fore knowing that that it is appointed for all men once to Die — Do make and ordain this my last will and Testament. that is to say first of all I Give and Recommend my soul unto the hands of God that Gave it. and as to my Bodey I recommend [i]t to a Decent christian Buriel at the Discretion of my Executers, hopeing that I shall Receive the same at the Resurection by the almighty",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0588_20260920_173315",
+  "target_id": "hh1810-p305-upper",
+  "reader": "cowork-opus",
+  "ts": "20260920_173315",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    2100,
+    2364
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "A will passage devising to wife Sarah Hunter a bay horse, stock and farming tools during her natural life or widowhood, two colts to sons nathan Hunter and Henry Hunter, the rest of the horse beasts to be sold by the Executors and the money loaned at interest until the two sons come of age; bottom line partly cut and unresolvable",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0588_20260920_173317",
+  "target_id": "hh1810-p305-upper",
+  "reader": "cowork-fable",
+  "ts": "20260920_173317",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    2100,
+    2364
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "power of God, and as to such worldly Estate where with it has pleased God to bless me with in this life. I devise and Dispose of in following manner and form _ in the first place it is my will and I Do Desire that all my Just Debts which are but few and small. shall be paid and satisfied _ Item I Give and bequeth unto my well be loved wife Sarah Hunter one bay horse five years old Next sprin[g] also my stock of cattle sheep and hogs and there Increase and all my farming to[l?]ls. and also all my househould and kitchen furniture. During her natural life or widdowhood _ Item I Give unto my two sons. by my present present wife Sarah Hunter two colts ( to wit to my son nathan Hunte[r] I Give one sorrel colt with a small star to him and his Heirs for Ever _ I also Give unto my son Henry Hunter one sorrel mare colt a blazed fase to him and his Heirs for Ever _ Item it is my will and Desire that the rest of my hors beasts shall be sold by my Executors and the mony ariseing from the sale of them shall be loaned at Interest. (turn over) untill my two sons nathan Hunter Henry Hunter shall come of age and when they become of age; it is my will [&?] desire that the mony so loand out [...]all be collected and Equally",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0588_20260920_173318",
+  "target_id": "hh1810-p305-lower",
+  "reader": "cowork-opus",
+  "ts": "20260920_173318",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+   "base": null,
+   "region": [
+    0,
+    1159,
+    2100,
+    2262
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "A will passage bequeathing colts and the proceeds of horse beasts to the testator's two sons, nathan Hunter and Henry Hunter — \"my two sons. by my present p[?]... / Hunter two colts ( to wit to my son nathan Hunte[r] / I Give one sorrel colt with a small star to him / and his Heirs for Ever _ I also Give unto my son Henry / Hunter one sorrel mare colt a blazed fase...\" through \"...wife shall Give my two sons nathan and\" (line 1's tail unresolvable; line-end letters cut at lines 2, 18, 19)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0588_20260920_173320",
+  "target_id": "hh1810-p305-lower",
+  "reader": "cowork-fable",
+  "ts": "20260920_173320",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/391_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p305_bequests.jpg",
+   "base": null,
+   "region": [
+    0,
+    1159,
+    2100,
+    2262
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+    "base": null,
+    "region": [
+     605,
+     2305,
+     400,
+     195
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Roberts"
+  },
+  "answer": "my two sons. by my present pre[?] / Hunter two colts ( to wit to my son nathan Hunte[r] / I Give one sorrel colt with a small star to him / and his Heirs for Ever _ I also Give unto my son Henry / Hunter one sorrel mare colt a blazed fase to him / and his Heirs for Ever _ Item it is my will and Desire / that the rest of my hors beasts shall be sold by my / Executors and the mony ariseing from the sale / of them shall be loaned at Interest. (turn over) / untill my two sons nathan Hunter Henry Hunter / shall come of age _ and when they become of age; / it is my will & desire that the mony so loand out / and the Interest shall be collected and Equally / divided between my two sons nathan Hunter / & Henry Hunter _ if they should have become / of age at the time _ if not the Dowry bequethed / my wife with the Increase shall be sold and / the mony ariseing from the sale there of sha[ll] / be Equally Devided between my two sons natha[n] / and Henry when they shall become of age _ / Item it is also my will and desire that my / wife shall Give my two sons nathan and",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0594_20260920_174321",
+  "target_id": "E0346-baeumlein-1752-names",
+  "reader": "cowork-opus",
+  "ts": "20260920_174321",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/_s23_kaspar_baptism/01_0014.jpg",
+   "base": null,
+   "region": [
+    596,
+    2406,
+    748,
+    118
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/_s23_kaspar_baptism/01_0014.jpg",
+    "base": null,
+    "region": [
+     937,
+     2277,
+     226,
+     86
+    ],
+    "scale": 4,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Magdalena"
+  },
+  "answer": "[?] 7ma natus et [cancelled word — unresolvable] bapti[z]atus e[...] / [...]el, Sigismundi B-[e/a]-[u/ü/ä]-[n/m/er]-l-e-i-n et Agatha Conj. [?] / [...]al J. Michael, Joannis Hochrein praetori[s]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0594_20260920_174358",
+  "target_id": "hh1810-p306-executor",
+  "reader": "cowork-opus",
+  "ts": "20260920_174358",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    10,
+    1100,
+    2160,
+    1360
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+    "base": null,
+    "region": [
+     1331,
+     2291,
+     418,
+     213
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Kentucky"
+  },
+  "answer": "amount to which I have willed to my two sons by my present wife Nathan and Henry – and lastly I be[?] constitute and appoint my well beloved and trusty friend Samuel Hunter. my sole Executor of this my last will and Testament. in wittness whereof. I have hereunt[?] set my hand and seal this fifteenth Day of October in the year of our lord one thousand eight hundred and ten. — wittnesses present / Jacob Hunter / Phillip Roberts; signed Henry [his ✗ mark] Hunter",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0594_20260920_174359",
+  "target_id": "hh1810-p306-executor",
+  "reader": "cowork-fable",
+  "ts": "20260920_174359",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    10,
+    1100,
+    2160,
+    1360
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+    "base": null,
+    "region": [
+     1331,
+     2291,
+     418,
+     213
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Kentucky"
+  },
+  "answer": "[...]mall Estate amount to which I have willed to my two sons by my present wife Nathan and Henry — and lastly I be[?] constitute and appoint my well beloved and trusly friend Samuel Hunter my sole Executor of this my last will and Testament. in wittness whereof. I have hereunt set my hand and seal this fifteenth Day of october in the year of our lord one thousand eight hundred and ten. wittnesses present Jacob Hunter, Phillip Roberts; Henry Hunter (his X mark)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0594_20260920_174400",
+  "target_id": "hh1810-p306-signature-probate",
+  "reader": "cowork-opus",
+  "ts": "20260920_174400",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    0,
+    1702,
+    2170,
+    1746
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+    "base": null,
+    "region": [
+     1331,
+     2291,
+     418,
+     213
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Kentucky"
+  },
+  "answer": "Testament. in wittness whereof. I have here unt set my hand and seal this fifteenth Day of October in the year of our lord one thousand Eight hundred and ten. — wittnesses present / Jacob Hunter / Phillip Roberts / Cleaim[?] his + mark Hutcheson — Henry his + mark Hunter — Jessamine county Sct January court 1811. The within last will and testament of Henry Hunter deceased was this day produced in court proven by two of the subscribeing witnesses thereto and ordered to be recorded. — Test Samuel H. Woodson",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0594_20260920_174401",
+  "target_id": "hh1810-p306-signature-probate",
+  "reader": "cowork-fable",
+  "ts": "20260920_174401",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    0,
+    1702,
+    2170,
+    1746
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+    "base": null,
+    "region": [
+     1331,
+     2291,
+     418,
+     213
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Kentucky"
+  },
+  "answer": "Testament. in wittness whereof. I have here unt set my hand and seal this fifteenth Day of october in the year of our lord one thousand eight hundred and ten. wittnesses present Jacob Hunter, Phillip Roberts, Clea[?]n (his X mark) Hutcheson; Henry (his X mark) Hunter. Jessamine county sct January court 1811 The within last will and testament of Henry Hunter deceased was this day produced in court proven by two of the subscribeing wittnesses thereto and ordered to be recorded. Test Samuel H Woodson",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0599_20260920_175230",
+  "target_id": "hh1810-p306-top-strip",
+  "reader": "cowork-opus",
+  "ts": "20260920_175230",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    2170,
+    1894
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+    "base": null,
+    "region": [
+     1331,
+     2291,
+     418,
+     213
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Kentucky"
+  },
+  "answer": "Henry as much schooling as in her power to be paid for out of the Dowry which I have bequethed my wife – Item it is my will and Desire. that neither of my three children by my first wife (to wit) William Hunter Charles Hunter and peggey Bartlet – shall not have any part of my present small Estate – my Reason for it is that I have Give Each of them more than my preasent small Estate amount to which I have willed to my two sons by my present wife Nathan and Henry – and lastly I be[?] constitute and appoint my well beloved and trusty[?] friend Samuel Hunter. my sole Executor of this my last will and Testament. in wittness whereof I have hereunt set my hand and seal this fifteenth Day",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0599_20260920_175231",
+  "target_id": "hh1810-p306-top-strip",
+  "reader": "cowork-fable",
+  "ts": "20260920_175231",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "snap/main/media/392_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p306_heirs_signature_probate.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    2170,
+    1894
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "snap/main/media/390_1810_will_Henry_Hunter_Jessamine_KY_Will_Book_A_p304_opening.jpg",
+    "base": null,
+    "region": [
+     1331,
+     2291,
+     418,
+     213
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Kentucky"
+  },
+  "answer": "Henry as much schooling as in her power to be paid for out of the Dowry which I have bequethed my wife – Item it is my will and Desire. that neither of my three children by my first wife (to wit) William Hunter Ch[a/o]rles Hunter and peggey Bartlet – shall not have any part of my present small Estate – my Reason for it is that I have Give Each of them more than my preasent small Estate amount to which I have willed to my two sons by my present wife Nathan and Henry – and lastly I be constitute and appoint my well beloved and trusly friend Samuel Hunter. my sole Executor of this my last will and Testament. in wittness whereof I have here unt[o?] set my hand and seal this fifteenth Da[y?]",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0594_20260920_174339",
+  "target_id": "E0346-baeumlein-1752-names",
+  "reader": "cowork-fable",
+  "ts": "20260920_174339",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/_s23_kaspar_baptism/01_0014.jpg",
+   "base": null,
+   "region": [
+    596,
+    2406,
+    748,
+    118
+   ],
+   "scale": 4,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/_s23_kaspar_baptism/01_0014.jpg",
+    "base": null,
+    "region": [
+     937,
+     2277,
+     226,
+     86
+    ],
+    "scale": 4,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Magdalena"
+  },
+  "answer": "[B-or-N?]eunlein (u with bow, ue unverifiable; letter 6 l-or-t)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0603_20260920_182721",
+  "target_id": "E0347-kaspar-1752-parents",
+  "reader": "cowork-fable",
+  "ts": "20260920_182721",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/_s23_kaspar_baptism/01_0013.jpg",
+   "base": null,
+   "region": [
+    2276,
+    1341,
+    698,
+    118
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/_s23_kaspar_baptism/01_0013.jpg",
+    "base": null,
+    "region": [
+     1531,
+     1146,
+     243,
+     68
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Mechenried"
+  },
+  "answer": "8, Petri Brünner et Marg[a?]re[t?]hae / ba[t?] Caspa[r?]us B[l]ünner [S/L][c][h/l]u[l/t][g/y]. — surname read B-r-ü-n-n-e-r (line 2, 6 minims, two dots) and B-l-ü-n-n-e-r (line 3); writing ends before the right edge",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0602_20260920_182721",
+  "target_id": "E0347-kaspar-1752-parents",
+  "reader": "cowork-opus",
+  "ts": "20260920_182721",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "scratch/_s23_kaspar_baptism/01_0013.jpg",
+   "base": null,
+   "region": [
+    2276,
+    1341,
+    698,
+    118
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "scratch/_s23_kaspar_baptism/01_0013.jpg",
+    "base": null,
+    "region": [
+     1531,
+     1146,
+     243,
+     68
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Mechenried"
+  },
+  "answer": "[…]s, Petri. Brünner et Margarethae — writing ends there; blank paper then the dark page edge to the right (lower line: […]al Casparus Brünner [?].)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0604_20260920_195429",
+  "target_id": "kn351-joseph-mother-nativity",
+  "reader": "claude-opus",
+  "ts": "20260920_195429",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    2172,
+    1856,
+    302,
+    91
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1904,
+     2109,
+     302,
+     91
+    ],
+    "scale": 8,
+    "padded": true
+   },
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1904,
+     1906,
+     302,
+     91
+    ],
+    "scale": 8,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 2,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0605_20260920_195956",
+  "target_id": "kn351-joseph-mother-nativity",
+  "reader": "claude-opus",
+  "ts": "20260920_195956",
+  "new_evidence": "r0604 VOIDed on both controls; the reader's own diagnosis was that the ink is present and the crop's exposure was destroying it. Crops are now percentile contrast-stretched (engine --enhance), target AND controls alike.",
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    2172,
+    1856,
+    302,
+    91
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1904,
+     2109,
+     302,
+     91
+    ],
+    "scale": 8,
+    "padded": true
+   },
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1904,
+     1906,
+     302,
+     91
+    ],
+    "scale": 8,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': False, 'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 2,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0606_20260920_200407",
+  "target_id": "kn351-joseph-mother-nativity",
+  "reader": "claude-opus",
+  "ts": "20260920_200407",
+  "new_evidence": "r0604/r0605 VOIDed. TWO defects, both mine, both now measured and fixed: (1) the crops were unstretched, which the r0604 reader itself diagnosed - --enhance now percentile-stretches target AND controls; (2) the control regions were off by a row - rule lines measured at y=1869/2026/2182 and the named rows pinned against a pixel ruler show the 'Marsh' control at y=2128 was actually sitting on the Flossie/Daughter row. Regions corrected, pad tightened from 18 to 6 so a 47px row no longer drags in its neighbour.",
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    2185,
+    1872,
+    276,
+    59
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1917,
+     1929,
+     276,
+     59
+    ],
+    "scale": 8,
+    "padded": true
+   },
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1917,
+     2142,
+     276,
+     54
+    ],
+    "scale": 8,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c1': True, 'c2': False}",
+  "controls_ok": false,
+  "controls_offered": 2,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Indiana",
+   "c2": "unresolvable"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0607_20260920_200808",
+  "target_id": "kn351-joseph-mother-nativity",
+  "reader": "claude-opus",
+  "ts": "20260920_200808",
+  "new_evidence": "r0606: control c1 PASSED (Indiana) so the pipeline is now sound, but c2 was cut from the Marsh household row where the ink is at paper level. Replacing c2 with a same-row, same-hand control whose value the record already holds independently: the head's OWN birthplace cell (column 14) on this very line.",
+  "target_spec": {
+   "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+   "base": null,
+   "region": [
+    2185,
+    1872,
+    276,
+    59
+   ],
+   "scale": 8,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1917,
+     1929,
+     276,
+     59
+    ],
+    "scale": 8,
+    "padded": true
+   },
+   {
+    "image": "deploy/main/media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+    "base": null,
+    "region": [
+     1640,
+     1872,
+     284,
+     59
+    ],
+    "scale": 8,
+    "padded": true
+   }
+  ],
+  "status": "VOID",
+  "reason": "control failure: {'c2': True, 'c1': False}",
+  "controls_ok": false,
+  "controls_offered": 2,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "unresolvable",
+   "c2": "Indiana"
+  },
+  "answer": "unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0609_20260920_221644",
+  "target_id": "E0347-baeumlein-1752-surname",
+  "reader": "cowork-fable",
+  "ts": "20260920_221644",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/394_Mechenried_baptisms_folio18-19_1752_SIGISMUND_BAEUMLEIN_baptism.jpg",
+   "base": null,
+   "region": [
+    754,
+    2399,
+    392,
+    127
+   ],
+   "scale": 5,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/394_Mechenried_baptisms_folio18-19_1752_SIGISMUND_BAEUMLEIN_baptism.jpg",
+    "base": null,
+    "region": [
+     937,
+     2277,
+     226,
+     86
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Magdalena"
+  },
+  "answer": "Beünlein (B e u[two-stroke mark above] n l e i n; four minims between e and l, 2+2, not three)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0608_20260920_221644",
+  "target_id": "E0347-baeumlein-1752-surname",
+  "reader": "cowork-opus",
+  "ts": "20260920_221644",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/394_Mechenried_baptisms_folio18-19_1752_SIGISMUND_BAEUMLEIN_baptism.jpg",
+   "base": null,
+   "region": [
+    754,
+    2399,
+    392,
+    127
+   ],
+   "scale": 5,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/394_Mechenried_baptisms_folio18-19_1752_SIGISMUND_BAEUMLEIN_baptism.jpg",
+    "base": null,
+    "region": [
+     937,
+     2277,
+     226,
+     86
+    ],
+    "scale": 5,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Magdalena"
+  },
+  "answer": "Beünlein (letters B-e-u-n-l-e-i-n; 2 bottom-joined minims at x~795/845 = u, 2 top-joined minims at x~932/971 = n; two-stroke mark over the u — \"Beunlein\" if that mark is a u-hook rather than an umlaut)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0610_20260927_020333",
+  "target_id": "e0350-draftcard-county",
+  "reader": "cowork-opus",
+  "ts": "20260927_020333",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    815,
+    520
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Jesman",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0610_20260927_020337",
+  "target_id": "e0350-draftcard-county",
+  "reader": "cowork-fable",
+  "ts": "20260927_020337",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    815,
+    520
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 0,
+  "uncontrolled": true,
+  "control_readings": {},
+  "answer": "Jesman (a/o at position 5 uncertain) Co.",
+  "confidence": "medium"
  }
 ]
