@@ -193,3 +193,35 @@ RULES GATE PASSED — every rule stamped; every fixture-proven check fires and p
           … and 12 more
   ok    sweep: no impossible records (182 flags for review, none fatal)
   ok    all 233 recorded readings regenerate from their stored coordinates
+  ok    OCR cross-check: 23 machine-readable sources agree with their transcriptions (the rest are hand-written and cannot be checked this way)
+  ok    arithmetic: 25 readings verified against a second number in their own source; 101 have no second number and cannot be checked this way
+      TWO-READ COMPARISON — 0 crops
+        NOTHING has been read twice through this tool (record/tworead.json does not exist)
+        reading engine: 358 targets with a passing controlled read, 125 with two or more independent passing readers
+  ok    main: no broken image references
+  ok    share: no broken image references
+  ok    both deploy trees byte-identical apart from their own front pages
+
+[5] SCORECARD
+     people       169  (unchanged)
+     events       343  (unchanged)
+     documents    269  (unchanged)
+     conflicts     68  (unchanged)
+     negatives     49  (unchanged)
+     verification: single-witness events 251 · multi-source 80 · readings recorded 186 · links verified 8/122 chart persons
+  ok    RESUME.md left as deployed (verify-live mode)
+  ok    deploy manifest rebuilt and copied into both trees before deploy
+
+[6] READY. Both trees complete and consistent.
+
+[9] VERIFY LIVE — the same matrix, against what the network returns
+  ok    main: live chart carries all 127 expected cards
+  ok    main: live database.html complete, 269 documents in gallery
+  ok    main: live record files match the deployed bytes
+  ok    main: newest documents fetch clean
+  ok    share: live chart carries all 127 expected cards
+  ok    share: live database.html complete, 269 documents in gallery
+  ok    share: live record files match the deployed bytes
+  ok    share: newest documents fetch clean
+
+LIVE VERIFIED — every person, document and record file is published on both sites.
