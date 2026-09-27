@@ -528,6 +528,15 @@ def _scope_cases() -> list:
          True, pre_dirty, lambda r: (r / "record" / "readings.json").unlink(),
          ["record/readings.json"])
 
+    # --- round three (27 Sep, second review round) ---
+    def renamed_before(root):
+        git(root, "mv", "--", "record/persons.json", "record/people.json")
+    case("LEGACY: rename staged BEFORE the session, then checkpointed -> not charged",
+         True, renamed_before, lambda r: checkpoint(r, "people.json"), [])
+    case("LEGACY: file copied into an untracked-at-start folder with an OLD mtime -> charged",
+         True, untracked_dir, lambda r: put(r, "stage/b.json", "b\n", time.time() - 900),
+         ["record/stage/b.json"])
+
     nogit = Path(tempfile.mkdtemp(prefix="pgv2_nogit_"))
     (nogit / "record").mkdir()
     try:
@@ -542,18 +551,22 @@ def _scope_cases() -> list:
     sb.PROJECT_ROOT, sb.REC = root, root / "record"
     sb.STATE_DIR = Path(tempfile.mkdtemp(prefix="pgv2_state_"))
     saved_stdin = sys.stdin
+    snap = sb.STATE_DIR / "selftest-sid.json"
     try:
         for source in ("startup", "compact"):
             sys.stdin = io.TextIOWrapper(io.BytesIO(json.dumps(
                 {"session_id": "selftest-sid", "source": source}).encode()))
             sb.main()
             if source == "startup":
-                first = (sb.STATE_DIR / "selftest-sid.json").read_text(encoding="utf-8")
+                first = snap.read_text(encoding="utf-8")
                 put(root, "events.json", "edited before compaction\n", later)
-        kept = (sb.STATE_DIR / "selftest-sid.json").read_text(encoding="utf-8") == first
+                os.utime(snap, (time.time() - 8 * 86400,) * 2)   # 8 days old
+        kept = snap.read_text(encoding="utf-8") == first
+        refreshed = snap.stat().st_mtime > time.time() - 60
     finally:
         sys.stdin = saved_stdin
     out.append(("SessionStart on compact KEEPS the first snapshot", kept))
+    out.append(("...and refreshes its mtime, so the 7-day sweep cannot take it", refreshed))
     b = json.loads(first)
     out.append(("...so an edit made before the compaction is still charged",
                 record_changes(b, root) == ["record/events.json"]))
@@ -590,6 +603,23 @@ def _decide_cases() -> list:
         out.append(("unreadable snapshot -> blocked", outcome("garbage") == 2))
         (REPORT_DIR / "nobase.txt").write_text("report", encoding="utf-8")
         out.append(("no snapshot but a session report filed -> allowed", outcome("nobase") == 0))
+        # round three: a git failure / malformed time is "scope unknown", and the
+        # escapes still work (it used to block with NO way out)
+        (STATE_DIR / "gitfail.json").write_text(json.dumps(
+            {"head": "0" * 40, "ts_epoch": time.time() - 60, "porcelain": ""}), encoding="utf-8")
+        out.append(("git failure while scoping -> blocked", outcome("gitfail") == 2))
+        (REPORT_DIR / "gitfail.txt").write_text("report", encoding="utf-8")
+        out.append(("git failure while scoping, report filed -> allowed", outcome("gitfail") == 0))
+        (STATE_DIR / "badts.json").write_text(json.dumps(
+            {"head": "abc123", "ts": "not a time", "porcelain": ""}), encoding="utf-8")
+        out.append(("malformed snapshot time -> blocked", outcome("badts") == 2))
+        (REPORT_DIR / "badts.txt").write_text("report", encoding="utf-8")
+        out.append(("malformed snapshot time, report filed -> allowed", outcome("badts") == 0))
+        out.append(("no session id at all -> blocked", outcome(None) == 2))
+        os.utime(STATE_DIR / "empty.json", (time.time() - 8 * 86400,) * 2)
+        outcome("empty")
+        out.append(("the gate refreshes a live session's snapshot mtime",
+                    (STATE_DIR / "empty.json").stat().st_mtime > time.time() - 60))
     finally:
         STATE_DIR, REPORT_DIR, BREAK = saved
     return out

@@ -22,6 +22,7 @@ forgave the session's own edits from before the compaction.
 import datetime as dt
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -111,6 +112,10 @@ def main() -> int:
         # found by an adversarial review). The FIRST snapshot of a session is
         # the baseline; a later SessionStart for the same id keeps it.
         if (STATE_DIR / f"{safe_sid}.json").exists():
+            try:  # still in use: keep it clear of the 7-day sweep below
+                os.utime(STATE_DIR / f"{safe_sid}.json", None)
+            except OSError:
+                pass
             print(f"[session-baseline] keeping the first snapshot for this session "
                   f"({payload.get('source', 'restart')}); not re-baselining", file=sys.stderr)
             return 0
@@ -152,8 +157,8 @@ def main() -> int:
             except OSError:
                 pass
     except Exception as e:
-        print(f"[session-baseline] could not snapshot ({e}); "
-              f"progress gate will allow", file=sys.stderr)
+        print(f"[session-baseline] could not snapshot ({e}); the progress gate will "
+              f"ask for a session report or BREAK_GLASS at stop", file=sys.stderr)
     return 0  # a SessionStart hook must never block
 
 
