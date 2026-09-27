@@ -143,9 +143,15 @@ def porcelain_entries(text: str) -> dict:
     for line in (text or "").splitlines():
         if len(line) > 3:
             code, entry = line[:2], line[3:]
-            for t in (entry.split(" -> ") if " -> " in entry else [entry]):
-                if t.strip():
-                    out[_unquote(t).replace("\\", "/")] = code
+            if " -> " in entry:
+                # a rename: the OLD side was gone at the start (a deletion); the
+                # NEW side existed. Giving both the "R" code (third review round)
+                # let a session delete the renamed-to file unnoticed.
+                old, new = entry.split(" -> ", 1)
+                out[_unquote(old).replace("\\", "/")] = "D "
+                out[_unquote(new).replace("\\", "/")] = code
+            elif entry.strip():
+                out[_unquote(entry).replace("\\", "/")] = code
     return out
 
 
