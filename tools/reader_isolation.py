@@ -64,9 +64,10 @@ def staged_name(src: Path, n_images: int) -> str:
     27 Sep 2026: a SINGLE-image run renamed the engine's t1.jpg to item.jpg
     while the engine's prompt told the reader to "read t1.jpg", so every
     uncontrolled (target-only) engine run handed the reader a prompt naming a
-    file that was not there. 77 of 86 such transcripts say so unprompted
-    ("there is no t1.jpg"); the readers coped by reading the only image, which
-    is why it went unfixed. The rename exists because DESCRIPTIVE filenames
+    file that was not there. Measured over the 86 uncontrolled runs before
+    27 Sep: 77 replies name item.jpg (the file they were actually given) and
+    18 say in words that no t1.jpg was there; the readers coped by reading the
+    only image, which is why it went unfixed. The rename exists because DESCRIPTIVE filenames
     leak context (debt 23: a media filename carries the person's name), so it
     stays for those; an engine serial is kept because it is neutral already
     and the prompt depends on it. Multi-image runs keep their names as before.
@@ -76,20 +77,39 @@ def staged_name(src: Path, n_images: int) -> str:
     return neutral_name(src)
 
 
-_PROMPT_FILE_REF = re.compile(r"\b([ct]\d+\.(?:jpe?g|png))\b", re.I)
+_PROMPT_FILE_REF = re.compile(r"\b([ct]\d+\.(?:jpe?g|png|tiff?|webp|gif|bmp))\b", re.I)
+# The engine names its CONTROLS without an extension (reading_engine.make_prompt:
+# "First read the CONTROL images (c1, c2)" and "FINAL CONTROLS: c1=<word> ...");
+# only the target carries one ("read t1.jpg").
+_PROMPT_CONTROL_LIST = re.compile(r"CONTROL images \(([^)]*)\)", re.I)
+_PROMPT_FINAL_LINE = re.compile(r"^FINAL CONTROLS:(.*)$", re.I | re.M)
+_SERIAL = re.compile(r"\b(c\d+)\b", re.I)
 
 
 def unstaged_prompt_refs(prompt: str, staged: list) -> list:
-    """Image files the prompt tells the reader to open that are NOT staged.
+    """Images the prompt tells the reader to open that are NOT staged.
 
-    The guard the 27 Sep defect lacked: nothing compared the filenames a
-    prompt names against the files actually handed over, so a mismatch ran
-    86 times without a single refusal. Any engine-style filename in the
-    prompt must exist in the blind folder, or the dispatch is refused.
+    The guard the 27 Sep defect lacked: nothing compared the files a prompt
+    names against the files actually handed over, so a mismatch ran 86 times
+    without a single refusal. Checked, against what is staged:
+      * every engine-style FILENAME in the prompt (t1.jpg, c1.png ...), by name;
+      * every CONTROL the engine's own prompt lists - bare serials in its
+        "CONTROL images (c1, c2)" list and its "FINAL CONTROLS: c1=" line - by
+        stem. The first version matched filenames only, and an adversarial
+        review showed it therefore passed all 548 real controlled prompts with
+        only t1.jpg staged: exactly the target-only dispatch that voided eight
+        controlled runs on 18 Sep (scratch/_s22/dispatch_multi.py).
     """
     have = {s.lower() for s in staged}
-    return sorted({m.group(1) for m in _PROMPT_FILE_REF.finditer(prompt or "")
-                   if m.group(1).lower() not in have})
+    stems = {s.rsplit(".", 1)[0] for s in have}
+    text = prompt or ""
+    missing = {m.group(1) for m in _PROMPT_FILE_REF.finditer(text)
+               if m.group(1).lower() not in have}
+    for block in ([m.group(1) for m in _PROMPT_CONTROL_LIST.finditer(text)]
+                  + [m.group(1).split("|")[0] for m in _PROMPT_FINAL_LINE.finditer(text)]):
+        missing |= {s.group(1) for s in _SERIAL.finditer(block)
+                    if s.group(1).lower() not in stems}
+    return sorted(missing)
 
 
 def claude_exe() -> str | None:
@@ -304,11 +324,33 @@ def selftest() -> int:
           unstaged_prompt_refs(engine_prompt, ["item.jpg"]), ["t1.jpg"])
     check("fixed staging passes the guard",
           unstaged_prompt_refs(engine_prompt, [staged_name(Path("t1.jpg"), 1)]), [])
-    check("controlled run: every named crop staged passes",
-          unstaged_prompt_refs("read c1.jpg, c2.jpg then t1.jpg",
-                               ["c1.jpg", "c2.jpg", "t1.jpg"]), [])
     check("a free-text question naming no file passes",
           unstaged_prompt_refs("transcribe the surname", ["item.jpg"]), [])
+    check("year-shaped name is NOT an engine serial (t1942.jpg renamed)",
+          staged_name(Path("t1942.jpg"), 1), "item.jpg")
+    check("number-shaped control look-alike renamed (c18629.jpg)",
+          staged_name(Path("c18629.jpg"), 1), "item.jpg")
+    check("non-jpg extension named in a prompt is checked too",
+          unstaged_prompt_refs("Then read t1.tif", ["item.tif"]), ["t1.tif"])
+    # the REAL prompt format, built by the engine itself - an invented format
+    # ("read c1.jpg, c2.jpg") is what let the first version of this guard pass
+    # all 548 real controlled prompts with only the target staged
+    try:
+        from reading_engine import make_prompt
+        ents = {"c1": {"role": "control"}, "c2": {"role": "control"},
+                "t1": {"role": "target"}}
+        real = make_prompt(ents, "transcribe the surname", "a test hand")
+        check("REAL controlled prompt, only t1.jpg staged -> REFUSED (c1, c2)",
+              unstaged_prompt_refs(real, ["t1.jpg"]), ["c1", "c2"])
+        check("REAL controlled prompt, one control missing -> REFUSED (c2)",
+              unstaged_prompt_refs(real, ["c1.jpg", "t1.jpg"]), ["c2"])
+        check("REAL controlled prompt, every crop staged -> passes",
+              unstaged_prompt_refs(real, ["c1.jpg", "c2.jpg", "t1.jpg"]), [])
+        unc = make_prompt({"t1": {"role": "target"}}, "transcribe", "a test hand")
+        check("REAL uncontrolled prompt, t1.jpg staged -> passes",
+              unstaged_prompt_refs(unc, ["t1.jpg"]), [])
+    except ImportError as e:
+        check(f"reading_engine.make_prompt importable ({e})", False, True)
     # 4. the leak guard must still bite (rule 26a)
     check("answer-bearing question still refused",
           bool(re.findall(r"\b(expected|should read|probably reads|we think|"
