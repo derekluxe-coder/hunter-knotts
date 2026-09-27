@@ -67,23 +67,24 @@ def record_dirty_fingerprints(root: Path = PROJECT_ROOT) -> dict:
     also be edited again), so it gets the CONTENT at session start: a pre-dirty
     file counts as this session's change only if its content moved since.
     """
+    Paths come NUL-separated and unquoted (-z, core.quotepath=false): git
+    otherwise escapes a non-ASCII name into octal, a path that names no file,
+    and its fingerprint was always None. --no-renames lists both sides of a
+    rename. Returns None (not {}) if git fails, so the gate falls back to its
+    legacy path instead of reading an empty list as "nothing was dirty".
+    """
     try:
-        text = subprocess.run(
-            ["git", "status", "--porcelain", "-uall", "--", "record"],
+        p = subprocess.run(
+            ["git", "-c", "core.quotepath=false", "status", "--porcelain=v1",
+             "-z", "-uall", "--no-renames", "--", "record"],
             cwd=str(root), capture_output=True, text=True, encoding="utf-8",
-            errors="replace", timeout=60).stdout
+            errors="replace", timeout=60)
+        if p.returncode != 0:
+            return None
     except Exception:
-        return {}
-    out = {}
-    for line in text.splitlines():
-        if len(line) <= 3:
-            continue
-        entry = line[3:]
-        for p in (entry.split(" -> ") if " -> " in entry else [entry]):
-            p = p.strip().strip('"')
-            if p:
-                out[p] = file_sha256(root / p)
-    return out
+        return None
+    return {e[3:]: file_sha256(root / e[3:])
+            for e in p.stdout.split("\0") if len(e) > 3}
 
 
 def main() -> int:
