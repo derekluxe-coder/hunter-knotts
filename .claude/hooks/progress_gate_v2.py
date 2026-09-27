@@ -549,8 +549,12 @@ def _decide_cases() -> list:
     out = []
 
     def outcome(sid):
+        import contextlib
+        import io
         try:
-            return decide({"session_id": sid})
+            with contextlib.redirect_stdout(io.StringIO()), \
+                 contextlib.redirect_stderr(io.StringIO()):
+                return decide({"session_id": sid})
         except SystemExit as e:
             return e.code
     try:

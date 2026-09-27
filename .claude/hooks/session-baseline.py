@@ -66,7 +66,6 @@ def record_dirty_fingerprints(root: Path = PROJECT_ROOT) -> dict:
     pre-existing dirt from this session's work by NAME (a pre-dirty file may
     also be edited again), so it gets the CONTENT at session start: a pre-dirty
     file counts as this session's change only if its content moved since.
-    """
     Paths come NUL-separated and unquoted (-z, core.quotepath=false): git
     otherwise escapes a non-ASCII name into octal, a path that names no file,
     and its fingerprint was always None. --no-renames lists both sides of a
@@ -96,13 +95,24 @@ def main() -> int:
             return 0
         safe_sid = re.sub(r"[^A-Za-z0-9_-]", "_", sid)[:64]
 
+        # 27 Sep 2026: SessionStart fires again on compact / resume with the
+        # SAME session_id, and this used to OVERWRITE the snapshot - so every
+        # record/ edit the session made before a compaction became
+        # "pre-existing" and the progress gate stopped counting it (fail open,
+        # found by an adversarial review). The FIRST snapshot of a session is
+        # the baseline; a later SessionStart for the same id keeps it.
+        if (STATE_DIR / f"{safe_sid}.json").exists():
+            print(f"[session-baseline] keeping the first snapshot for this session "
+                  f"({payload.get('source', 'restart')}); not re-baselining", file=sys.stderr)
+            return 0
+
         persons = load(REC / "persons.json", [])
         snapshot = {
             "ts": dt.datetime.now().isoformat(timespec="seconds"),
             "ts_epoch": dt.datetime.now().timestamp(),
             "head": sh("git", "rev-parse", "HEAD").strip(),
             "porcelain": sh("git", "status", "--porcelain"),
-            "record_dirty_sha256": record_dirty_fingerprints(),
+            "record_dirty_sha256": record_dirty_fingerprints(PROJECT_ROOT),
             "person_ahns": sorted({
                 p["ahn"][0] for p in persons
                 if isinstance(p, dict) and isinstance(p.get("ahn"), list)
