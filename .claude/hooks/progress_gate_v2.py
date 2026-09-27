@@ -24,7 +24,10 @@ v2 contract:
     proves the granted stop happened); consuming it at Stop let a sibling
     hook's veto burn the note before the retry (one note bought zero stops).
   * a session that never touched record/ is out of scope (allowed) - this is
-    decided FIRST.
+    decided FIRST, against the session's start snapshot. Files already
+    uncommitted at the start count only if their content moved (27 Sep).
+    With NO usable snapshot the scope cannot be decided, so the stop needs a
+    report or BREAK_GLASS like any other (fail closed, 27 Sep).
 
 REVERT: repoint the Stop hook in .claude/settings.json to progress-gate.py.
 
@@ -307,14 +310,16 @@ def decide(payload: dict) -> int:
     except OSError:
         pass
 
-    if baseline is None:
-        block("progress_gate_v2: no baseline snapshot but record/ changed — "
-              "refusing to stop (fail closed). Close a slot via "
-              "tools/queue_ledger.py, file a session report, or write "
-              ".claude/BREAK_GLASS with a reason.")
-
     if sid and (REPORT_DIR / f"{sid}.txt").exists():
         return allow("session report filed")
+
+    if baseline is None:
+        block("progress_gate_v2: no usable session-start snapshot "
+              f"(.claude/session-state/{sid or '<no session id>'}.json is missing, empty or "
+              "unreadable), so which record/ changes are this session's cannot be "
+              "decided — refusing to stop (fail closed). File a session report "
+              f"(python tools/night_report.py > .claude/session-reports/{sid}.txt) "
+              "or write .claude/BREAK_GLASS with a reason.")
 
     base_epoch = baseline_epoch(baseline)
     try:
