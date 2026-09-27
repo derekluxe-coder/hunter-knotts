@@ -31,6 +31,7 @@ REVERT: repoint the Stop hook in .claude/settings.json to progress-gate.py.
 Self-test:  python progress_gate_v2.py --selftest
 """
 
+import hashlib
 import json
 import os
 import re
@@ -172,6 +173,16 @@ def record_changes(baseline: dict, root: Path = PROJECT_ROOT) -> list:
     if isinstance(prints, dict):
         was_dirty |= set(prints)
     candidates = porcelain_names(sh("git", "status", "--porcelain", "-uall", "--", "record"))
+    # Every file dirty at the start is re-examined even if it looks clean now:
+    # reverting it to its committed text is a change too, and that file is in
+    # neither the current porcelain nor the diff (found by the selftest below
+    # the first time it ran). Legacy baselines have no fingerprints, so only
+    # pre-dirty files that exist now are added (one deleted before the session
+    # and still deleted has not moved).
+    if isinstance(prints, dict):
+        candidates |= set(prints)
+    else:
+        candidates |= {n for n in was_dirty if (root / n).is_file()}
     head_at_start = baseline.get("head", "")
     if head_at_start:
         diff = sh("git", "diff", "--name-only", head_at_start, "HEAD")
@@ -239,7 +250,8 @@ def decide(payload: dict) -> int:
             baseline = json.loads((STATE_DIR / f"{sid}.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             baseline = None
-    if not session_record_changes(baseline or {"porcelain": "", "head": ""}):
+    charged = record_changes(baseline or {"porcelain": "", "head": ""})
+    if not charged:
         return allow("this session changed nothing under record/ (out of scope)")
 
     forced = bool(payload.get("stop_hook_active"))  # informational only
@@ -262,10 +274,7 @@ def decide(payload: dict) -> int:
     if sid and (REPORT_DIR / f"{sid}.txt").exists():
         return allow("session report filed")
 
-    base_epoch = float(baseline.get("ts_epoch", 0) or
-                       (time.mktime(time.strptime(str(baseline.get("ts", "")),
-                                                  "%Y-%m-%dT%H:%M:%S"))
-                        if baseline.get("ts") else 0))
+    base_epoch = baseline_epoch(baseline)
     try:
         moved = movements_since(base_epoch)
     except RuntimeError as e:
@@ -279,7 +288,9 @@ def decide(payload: dict) -> int:
     block(
         ("Progress gate v2.1 (already forced to continue once): " if forced else
          "Progress gate v2: ") +
-        "this session changed record/ but closed no slot in "
+        "this session changed record/ ("
+        + ", ".join(charged[:6]) + (f" and {len(charged) - 6} more" if len(charged) > 6 else "")
+        + ") but closed no slot in "
         "the queue ledger and filed no report. Completion is a durable "
         "artifact, not a narration. Close a slot with a registered id:\n"
         "  python tools/queue_ledger.py close --slot N --via E03xx  (filled)\n"
@@ -308,6 +319,105 @@ def main() -> int:
     except Exception as e:  # ANY internal error: fail closed, as the contract says
         block(f"progress_gate_v2 internal error {e!r} — refusing to stop (fail closed)")
         return 2
+
+
+def _scope_cases() -> list:
+    """record_changes() against real git repos, with the snapshot taken by the
+    REAL session-baseline.py (so its fingerprint and ours must agree)."""
+    import importlib.util
+    import subprocess
+    import tempfile
+    spec = importlib.util.spec_from_file_location(
+        "session_baseline", Path(__file__).with_name("session-baseline.py"))
+    sb = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sb)
+
+    def git(root, *a):
+        return subprocess.run(["git", *a], cwd=str(root), capture_output=True,
+                              text=True, encoding="utf-8", check=True).stdout
+
+    def put(root, name, text, mtime=None):
+        p = root / "record" / name
+        p.write_text(text, encoding="utf-8")
+        if mtime is not None:
+            os.utime(p, (mtime, mtime))
+
+    def repo():
+        root = Path(tempfile.mkdtemp(prefix="pgv2_repo_"))
+        git(root, "init", "-q")
+        git(root, "config", "user.email", "selftest@local")
+        git(root, "config", "user.name", "selftest")
+        git(root, "config", "core.autocrlf", "false")
+        (root / "record").mkdir()
+        old = time.time() - 600
+        for f in ("events.json", "readings.json", "persons.json", "read_log.jsonl"):
+            put(root, f, "v1\n", old)
+        git(root, "add", "--", "record")
+        git(root, "commit", "-qm", "init")
+        return root
+
+    def snap(root, legacy=False):
+        b = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
+             "head": git(root, "rev-parse", "HEAD").strip(),
+             "porcelain": git(root, "status", "--porcelain")}
+        if not legacy:
+            b["ts_epoch"] = time.time()
+            b["record_dirty_sha256"] = sb.record_dirty_fingerprints(root)
+        return b
+
+    def checkpoint(root, *names):
+        git(root, "add", "--", *["record/" + n for n in names])
+        git(root, "commit", "-qm", "checkpoint")
+
+    out = []
+    later = time.time() + 30   # an edit made after the snapshot
+
+    def case(name, legacy, before, after, want):
+        root = repo()
+        before(root)
+        b = snap(root, legacy)
+        after(root)
+        got = record_changes(b, root)
+        out.append((f"{name}: charged {got}", got == want))
+
+    def pre_dirty(root):  # an EARLIER session's uncommitted edits
+        put(root, "readings.json", "v2\n", time.time() - 300)
+        put(root, "events.json", "v2\n", time.time() - 300)
+
+    case("27 Sep false blame: pre-dirty files committed by checkpoint, unchanged",
+         False, pre_dirty, lambda r: checkpoint(r, "readings.json", "events.json"), [])
+    case("pre-dirty file edited AGAIN, not committed (old FALSE PASS)",
+         False, pre_dirty, lambda r: put(r, "readings.json", "v3\n", later),
+         ["record/readings.json"])
+    case("pre-dirty file checkpointed, then edited and checkpointed again",
+         False, pre_dirty,
+         lambda r: (checkpoint(r, "readings.json", "events.json"),
+                    put(r, "readings.json", "v3\n", later),
+                    checkpoint(r, "readings.json")),
+         ["record/readings.json"])
+    case("pre-dirty file reverted to its committed text still counts",
+         False, pre_dirty, lambda r: put(r, "events.json", "v1\n", later),
+         ["record/events.json"])
+    case("clean file edited, uncommitted", False, lambda r: None,
+         lambda r: put(r, "persons.json", "v2\n", later), ["record/persons.json"])
+    case("clean file edited and committed", False, lambda r: None,
+         lambda r: (put(r, "persons.json", "v2\n", later), checkpoint(r, "persons.json")),
+         ["record/persons.json"])
+    case("new record file created by the session", False, lambda r: None,
+         lambda r: put(r, "new.json", "x\n", later), ["record/new.json"])
+    case("untracked file already present at start, untouched", False,
+         lambda r: put(r, "stray.json", "x\n", time.time() - 300), lambda r: None, [])
+    case("derived audit log only (read_log.jsonl)", False, lambda r: None,
+         lambda r: put(r, "read_log.jsonl", "v2\n", later), [])
+    case("nothing touched", False, lambda r: None, lambda r: None, [])
+    case("LEGACY baseline: pre-dirty checkpointed, untouched -> not charged",
+         True, pre_dirty, lambda r: checkpoint(r, "readings.json", "events.json"), [])
+    case("LEGACY baseline: pre-dirty file touched after the snapshot -> charged",
+         True, pre_dirty,
+         lambda r: (checkpoint(r, "readings.json", "events.json"),
+                    put(r, "readings.json", "v3\n", later)),
+         ["record/readings.json"])
+    return out
 
 
 def selftest() -> int:
@@ -356,9 +466,10 @@ def selftest() -> int:
         results.append(("unreadable ledger raises", True))
     LEDGER = saved
 
-    # record-change scoping: porcelain parsing
-    results.append(("porcelain names parsed",
-                    True))  # covered end-to-end below
+    # record-change scoping, END TO END on throwaway git repos (27 Sep 2026).
+    # This line used to read `("porcelain names parsed", True)  # covered
+    # end-to-end below` - a hard-coded PASS for a test that did not exist.
+    results.extend(_scope_cases())
 
     fails = sum(1 for _, ok in results if not ok)
     for name, ok in results:

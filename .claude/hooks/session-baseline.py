@@ -98,8 +98,10 @@ def main() -> int:
         persons = load(REC / "persons.json", [])
         snapshot = {
             "ts": dt.datetime.now().isoformat(timespec="seconds"),
+            "ts_epoch": dt.datetime.now().timestamp(),
             "head": sh("git", "rev-parse", "HEAD").strip(),
             "porcelain": sh("git", "status", "--porcelain"),
+            "record_dirty_sha256": record_dirty_fingerprints(),
             "person_ahns": sorted({
                 p["ahn"][0] for p in persons
                 if isinstance(p, dict) and isinstance(p.get("ahn"), list)
