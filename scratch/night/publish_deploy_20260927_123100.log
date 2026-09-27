@@ -193,3 +193,53 @@ RULES GATE PASSED — every rule stamped; every fixture-proven check fires and p
           … and 12 more
   ok    sweep: no impossible records (182 flags for review, none fatal)
   ok    all 233 recorded readings regenerate from their stored coordinates
+  ok    OCR cross-check: 23 machine-readable sources agree with their transcriptions (the rest are hand-written and cannot be checked this way)
+  ok    arithmetic: 25 readings verified against a second number in their own source; 101 have no second number and cannot be checked this way
+      TWO-READ COMPARISON — 0 crops
+        NOTHING has been read twice through this tool (record/tworead.json does not exist)
+        reading engine: 358 targets with a passing controlled read, 125 with two or more independent passing readers
+  ok    main: no broken image references
+  ok    share: no broken image references
+  ok    both deploy trees byte-identical apart from their own front pages
+
+[5] SCORECARD
+     people       169  (167 -> 169, +2)
+     events       343  (340 -> 343, +3)
+     documents    269  (unchanged)
+     conflicts     68  (unchanged)
+     negatives     49  (unchanged)
+     verification: single-witness events 251 · multi-source 80 · readings recorded 186 · links verified 8/122 chart persons
+  ok    RESUME.md scorecard block regenerated from the record
+  ok    RESUME.md targets block already current
+  ok    RESUME.md copied into both trees after regeneration
+  ok    deploy manifest rebuilt and copied into both trees before deploy
+
+[6] READY. Both trees complete and consistent.
+
+[8] DEPLOY BOTH SITES — reached only with zero failures above
+   
+     [main] uploading C:\users\derek\hunter-knotts\deploy/main
+       site 'dmhtree' (dmhtree.netlify.app) id fabbaa07-33a7-4e4c-a18a-30563b7a1599
+       deploy 6ab947293d8845499307aad4 created: 556 files, 18 to upload
+         uploaded 18/18
+       LIVE at https://dmhtree.netlify.app  (deploy 6ab947293d8845499307aad4)
+       done.
+   
+     [share] uploading C:\users\derek\hunter-knotts\deploy/share
+       site 'dmhtree-share' (dmhtree-share.netlify.app) id c9e1c865-7df5-44b4-9aee-b645810bd758
+       deploy 6ab94735c11a339584096dfc created: 556 files, 1 to upload
+         uploaded 1/1
+       LIVE at https://dmhtree-share.netlify.app  (deploy 6ab94735c11a339584096dfc)
+       done.
+
+[9] VERIFY LIVE — the same matrix, against what the network returns
+  ok    main: live chart carries all 127 expected cards
+  ok    main: live database.html complete, 269 documents in gallery
+  ok    main: live record files match the deployed bytes
+  ok    main: newest documents fetch clean
+  ok    share: live chart carries all 127 expected cards
+  ok    share: live database.html complete, 269 documents in gallery
+  ok    share: live record files match the deployed bytes
+  ok    share: newest documents fetch clean
+
+DEPLOYED AND LIVE VERIFIED — both sites carry every person, document and record file.
