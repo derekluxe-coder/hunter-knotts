@@ -11,16 +11,34 @@ string to a county without a new document. Check S failed on media/160, 163 and
 lists — event where an event on the person cites it, context otherwise. The
 certificate's "Martha S. Walker" is attached to the chart's Martha ELLEN Walker
 as CONTEXT, not named: this document alone does not make them one person.
-OPEN, found this session, not fixed:
-  1. progress_gate_v2 charges a checkpoint commit of PRE-EXISTING record/ dirt to
-     whichever session triggers it: session_record_changes() unions the
-     baseline-head..HEAD diff without subtracting the baseline porcelain.
-  2. reader_isolation.py renames a lone t1.jpg to item.jpg while the engine
-     prompt says t1.jpg (cosmetic; 86 of 86 past uncontrolled runs coped).
-  3. scratch/_s21/dispatch_review.py prints modelUsage but does not save it; the
-     reviewer's model had to be recovered from the CLI's own transcript.
-  4. scratch/reviews/RV026-RV036.txt, cited by record/reviews.json, are not in
-     git, so a fresh clone cannot show the reviews check O relies on.
+FIXED later the same day (four repairs, then three adversarial review rounds
+whose every confirmed finding was fixed with a deliberate test; record/ untouched):
+  1. The 12 (not 11: RV026-RV037) review transcripts reviews.json cites are in git.
+  2. tools/reader_isolation.py keeps the engine's lone t1.jpg (prompt matches) and
+     REFUSES any dispatch whose prompt names a crop - c1, c2 or t1.jpg - that is
+     not staged (548/548 real controlled prompts refused target-only, 0 false
+     positives over 712: scratch/_s23/test_reader_guard_corpus.py). The target-only
+     dispatchers in scratch/_s20-_s22 (dispatch.py etc.) are now refused on
+     controlled runs, correctly; use scratch/_s22/dispatch_multi.py.
+  3. REVIEWS NOW CARRY THE MODEL THAT ANSWERED. scratch/_s21/dispatch_review.py
+     writes <reply>.provenance.json (CLI modelUsage + reply sha256) and refuses a
+     wrong-family, mixed-family or unattributable reply; tools/review_ingest.py
+     reads it (found by name AND by content) and refuses a false signature. An
+     opus/fable reply with NO provenance now needs --no-provenance-reason, which
+     is written into the record. Older entries' model_id was hand-typed and
+     cannot be verified now.
+  4. progress_gate_v2 counts a file already uncommitted at session start only if
+     its CONTENT changed (session-baseline.py fingerprints it); it no longer
+     blames a session for pre-existing dirt, and no longer misses edits to or
+     reverts of it. A missing/garbage snapshot or a git failure now needs a report
+     or BREAK_GLASS (it used to allow). SessionStart on compact/resume KEEPS the
+     first snapshot. KNOWN TRADE-OFF: a resumed session is charged for record/
+     commits other sessions made while it was paused (escape: a session report).
+  Tests: tools/reader_isolation.py --selftest, scratch/_s21/dispatch_review.py
+  --selftest, .claude/hooks/progress_gate_v2.py --selftest (48 cases),
+  scratch/_s23/test_*.py. Residuals, all narrow: multi-image runs still pass
+  descriptive filenames (no caller does this today); legacy (pre-27-Sep)
+  snapshots have a 1-second blind window.
 
 ## HARD STAND-DOWN (20 Sep): GEDMATCH ACCOUNT DISABLED
 No session touches gedmatch.com for ANY reason until Derek confirms
