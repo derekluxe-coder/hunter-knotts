@@ -18,9 +18,48 @@ import argparse, datetime as dt, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from atomic_json import write_atomic  # noqa: E402  (record writes are atomic)
+from reader_isolation import family_of  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(ROOT, "record")
+
+
+def resolve_model(reviewer, typed, transcript):
+    """(model_id, answered_by, source, refusal) for the review being filed.
+
+    27 Sep 2026: the model_id written to record/reviews.json was whatever the
+    operator TYPED for --model-id; nothing checked it against the model that
+    actually answered, and the dispatcher never saved that fact. RV038's id
+    had to be recovered by hand from the CLI's session log. The dispatcher now
+    writes <reply>.provenance.json from the CLI's own modelUsage (the same
+    record a reading's transcript has carried since 15 Sep), and this reads it:
+      * provenance present -> the model comes from it; a typed --model-id that
+        is not among the answering models is REFUSED, and so is a reviewer
+        whose family did not answer (an opus review signed by fable is not a
+        verifier review);
+      * no provenance (older replies; the zcode courier, which has no CLI) ->
+        --model-id is still required, and the entry says it was typed.
+    """
+    prov_p = transcript + ".provenance.json"
+    if not os.path.exists(prov_p):
+        if not typed:
+            return None, None, None, (f"no provenance file ({prov_p}) and no --model-id: "
+                                      "which model wrote this review cannot be recorded")
+        return typed, None, "typed by operator (--model-id); no provenance file", None
+    try:
+        got = list(json.load(open(prov_p, encoding="utf-8")).get("answered_by") or [])
+    except (OSError, ValueError) as e:
+        return None, None, None, f"provenance file unreadable ({e})"
+    if not got:
+        return None, got, None, "provenance names NO answering model - unattributable, not filed"
+    if typed and typed not in got:
+        return None, got, None, (f"--model-id {typed!r} is not the model that answered "
+                                 f"(provenance: {got}) - the record would carry a false signature")
+    fam = [g for g in got if family_of(g) == reviewer]
+    if reviewer != "zcode" and not fam:
+        return None, got, None, (f"--reviewer {reviewer} but the answering model(s) {got} are "
+                                 "another family - a review is filed under the family that wrote it")
+    return (typed or (fam or got)[0]), got, "claude CLI modelUsage (provenance file)", None
 
 
 def main():
@@ -28,8 +67,13 @@ def main():
     ap.add_argument("--pack", required=True)
     ap.add_argument("--transcript", required=True)
     ap.add_argument("--reviewer", required=True, choices=["opus", "fable", "zcode"])
-    ap.add_argument("--model-id", required=True)
+    ap.add_argument("--model-id", default=None,
+                    help="only needed when the reply has no .provenance.json beside it; "
+                         "when it has one, a --model-id that disagrees with it is refused")
     a = ap.parse_args()
+    model_id, answered_by, model_source, why = resolve_model(a.reviewer, a.model_id, a.transcript)
+    if why:
+        print("REFUSED:", why); return 2
     keyp = os.path.join(ROOT, "out", "_tmp", "review", a.pack + "_key.json")
     if not os.path.exists(keyp):
         print("REFUSED: no key for", a.pack); return 2
