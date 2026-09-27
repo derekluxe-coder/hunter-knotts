@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """review_ingest.py — record a blind review (check O) from the reviewer's verbatim reply.
 
-    python tools/review_ingest.py --pack PKG001_verifier --transcript path/to/reply.txt --reviewer opus --model-id claude-opus-5
+    python scratch/_s21/dispatch_review.py PKG001_verifier opus path/to/reply.txt   (writes reply.txt.provenance.json)
+    python tools/review_ingest.py --pack PKG001_verifier --transcript path/to/reply.txt --reviewer opus
+The model is read from the provenance. A reply with none needs --model-id and, for opus/fable,
+--no-provenance-reason "..." (written into the record); a zcode courier reply needs --model-id.
 
 Reads out/_tmp/review/<PKG>_key.json (the decoy) and the reply. Parses the verdict lines
     VERDICT <id>: AGREES | DISAGREES | CANNOT TELL - reason
@@ -24,7 +27,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(ROOT, "record")
 
 
-def resolve_model(reviewer, typed, transcript, pack=None):
+REVIEW_FAMILIES = ("opus", "fable")          # record/policy.json assigns reviews to these two
+_CANON_ID = re.compile(r"^claude-(opus|fable)-\d[\w.\-\[\]]*$", re.I)
+_CLAUDE_WORD = re.compile(r"claude|anthropic|opus|fable|sonnet|haiku", re.I)
+
+
+def resolve_model(reviewer, typed, transcript, pack=None, no_prov_reason=None):
     """(model_id, answered_by, source, refusal) for the review being filed.
 
     27 Sep 2026: the model_id written to record/reviews.json was whatever the
@@ -33,34 +41,55 @@ def resolve_model(reviewer, typed, transcript, pack=None):
     had to be recovered by hand from the CLI's session log. The dispatcher now
     writes <reply>.provenance.json from the CLI's own modelUsage (the same
     record a reading's transcript has carried since 15 Sep), and this reads it.
-    An adversarial review of the first version found six ways to file a review
-    under a signature it did not earn; each is now a refusal:
+    Two adversarial review rounds found ways to file a review under a
+    signature it did not earn; each is now a refusal:
+      * a dispatch's FAILURE EVIDENCE (<reply>.FAILED, "# NOT A REVIEW") is
+        never a review;
       * provenance present -> it must be well-formed, belong to THIS package,
-        fingerprint THIS reply file (reply_sha256 of the bytes on disk), have
-        been dispatched to the reviewer's family (requested_model), and name an
-        answering model of that family; the model_id comes from it, and a
-        typed --model-id must be one of the reviewer-family models it names;
+        fingerprint THIS reply file (reply_sha256 of the bytes on disk), say
+        which family it was dispatched to (requested_model, required) and
+        that must be the reviewer's family; an answering model of that family
+        must be named and NO model of the other review family; the model_id
+        comes from it, and a typed --model-id must be one of those models;
       * a zcode review never carries CLI provenance - one that does was written
         by a Claude model and is not filed as zcode;
-      * no provenance (older replies; the zcode courier, which has no CLI) ->
-        --model-id is required, must be of the reviewer's own family (a Claude
-        id can never sign a zcode review), and the entry says it was typed.
+      * NO provenance for an opus/fable review is no longer a silent escape
+        (delete the sidecar, type an id): it needs --no-provenance-reason,
+        which is written into the record, and a well-formed id of the
+        reviewer's own family (claude-opus-..., claude-fable-...);
+      * a zcode courier reply (no CLI, so no provenance) needs --model-id, and
+        no Claude-looking id can sign it.
     """
     def no(why, got=None):
         return None, got, None, why
+
+    try:
+        head = open(transcript, "rb").read(200).decode("utf-8", "replace").lstrip("﻿")
+    except OSError as e:
+        return no(f"reply unreadable ({e})")
+    if transcript.endswith(".FAILED") or head.startswith(("# NOT A REVIEW", "# NOT A READING")):
+        return no("this file is a dispatch's FAILURE EVIDENCE, not a review - it is never filed")
 
     prov_p = transcript + ".provenance.json"
     if not os.path.exists(prov_p):
         if not typed:
             return no(f"no provenance file ({prov_p}) and no --model-id: "
                       "which model wrote this review cannot be recorded")
-        fam = family_of(typed)
-        if reviewer in ("opus", "fable") and fam != reviewer:
-            return no(f"--model-id {typed!r} is not a {reviewer} model - a review is "
-                      "filed under the family that wrote it")
-        if reviewer == "zcode" and fam:
-            return no(f"--model-id {typed!r} is a Claude {fam} id; it cannot sign a zcode review")
-        return typed, None, "typed by operator (--model-id); no provenance file", None
+        if reviewer == "zcode":
+            if _CLAUDE_WORD.search(typed):
+                return no(f"--model-id {typed!r} looks like a Claude id; it cannot sign a zcode review")
+            return typed, None, "typed by operator (--model-id); zcode courier has no CLI provenance", None
+        m = _CANON_ID.match(typed)
+        if not m or m.group(1).lower() != reviewer:
+            return no(f"--model-id {typed!r} is not a well-formed {reviewer} model id "
+                      f"(claude-{reviewer}-<version>) - a review is filed under the family that wrote it")
+        if not no_prov_reason or len(no_prov_reason.strip()) < 12:
+            return no("an opus/fable review with NO provenance file can no longer be filed silently: "
+                      "dispatch it with scratch/_s21/dispatch_review.py (which writes the provenance), "
+                      "or state why there is none with --no-provenance-reason \"<at least 12 characters>\" "
+                      "- the reason is written into the review record")
+        return (typed, None, "typed by operator (--model-id); no provenance file - reason given: "
+                + no_prov_reason.strip(), None)
     try:
         prov = json.load(open(prov_p, encoding="utf-8"))
     except (OSError, ValueError) as e:
@@ -76,7 +105,7 @@ def resolve_model(reviewer, typed, transcript, pack=None):
     if pack is not None and prov.get("package") != pack:
         return no(f"the provenance belongs to package {prov.get('package')!r}, not {pack!r}", got)
     want = prov.get("reply_sha256")
-    if not want:
+    if not isinstance(want, str) or not want:
         return no("the provenance does not fingerprint its reply (no reply_sha256), so it "
                   "cannot vouch for this file", got)
     try:
@@ -87,8 +116,14 @@ def resolve_model(reviewer, typed, transcript, pack=None):
         return no("the reply file is not the one the provenance signed (sha256 differs) - "
                   "edited or replaced after dispatch", got)
     req = prov.get("requested_model")
-    if req and family_of(req) != reviewer:
+    if not isinstance(req, str) or not req.strip():
+        return no("the provenance does not say which model the review was dispatched to "
+                  "(requested_model missing or not text)", got)
+    if family_of(req) != reviewer:
         return no(f"the reply was dispatched to {req!r} but is being filed as a {reviewer} review", got)
+    other = [g for g in got if family_of(g) in REVIEW_FAMILIES and family_of(g) != reviewer]
+    if other:
+        return no(f"mixed-family reply: {got} - a review must come from one family", got)
     fam = [g for g in got if family_of(g) == reviewer]
     if not fam:
         return no(f"--reviewer {reviewer} but the answering model(s) {got} are another family - "
@@ -107,8 +142,12 @@ def main():
     ap.add_argument("--model-id", default=None,
                     help="only needed when the reply has no .provenance.json beside it; "
                          "when it has one, a --model-id that disagrees with it is refused")
+    ap.add_argument("--no-provenance-reason", default=None,
+                    help="required to file an opus/fable reply that has NO provenance file; "
+                         "the reason is written into the review record")
     a = ap.parse_args()
-    model_id, answered_by, model_source, why = resolve_model(a.reviewer, a.model_id, a.transcript, a.pack)
+    model_id, answered_by, model_source, why = resolve_model(
+        a.reviewer, a.model_id, a.transcript, a.pack, a.no_provenance_reason)
     if why:
         print("REFUSED:", why); return 2
     keyp = os.path.join(ROOT, "out", "_tmp", "review", a.pack + "_key.json")
