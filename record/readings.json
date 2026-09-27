@@ -4059,8 +4059,9 @@
     "image_sha256": "5bbdf6ae2e856074",
     "box_fractional": [0.0, 0.0, 1.0, 1.0],
     "scale": 2,
-    "text_read": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Birthplace: Jes[unreadable] Co., Ketucky",
-    "note": "25 Sep source recheck: full card needed to include field 6, excluded by prior left-half crop. Kentucky state is misspelled on card; county uncertain. Fresh independent handwriting review still owed.",
-    "hand": "mixed"
+    "text_read": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Birthplace: Jesm[a/o?]n Co., Ketucky",
+    "note": "25 Sep source recheck: full card needed to include field 6, excluded by prior left-half crop. Kentucky state is misspelled on card; county uncertain. Fresh independent handwriting review still owed. 27 Sep: that review is done, blind, by both required reader families. Engine target e0350-draftcard-county: whole card (region 0,0,815,520, scale 2), question 'transcribe the county name in the place-of-birth field letter by letter'; no control card was offered, so both runs are UNCONTROLLED. cowork-opus (run r0610_20260927_020333, answered by claude-opus-5-5): 'TARGET: Jesman | CONFIDENCE: medium' (J, e, s, m, a each 'clear', n 'fairly clear', then '. co.'). cowork-fable (run r0610_20260927_020337, answered by claude-fable-5-1): 'TARGET: Jesman (a/o at position 5 uncertain) Co. | CONFIDENCE: medium' (fifth letter 'reads as a, but an o is possible [a/o?]'). Letters 1-4 (J-e-s-m), letter 6 (n) and the following 'Co.' agree; letter 5 is resolved 'a' by opus ONLY while fable hedges a/o, so it is one witness, not agreement, and stays bracketed. agree.py printed 'jesman' as resolved identically by both families; that list ignores fable's hedge written in prose (its own HEDGED flag was raised), so do not quote it. Neither reader mapped the string to a known county (both were told not to) and this reading does not either. Both readers also read the state line without its n, consistent with 'Ketucky' above; the other fields were not asked and are not re-certified by these runs.",
+    "hand": "mixed",
+    "engine_targets": ["e0350-draftcard-county"]
   }
 ]
