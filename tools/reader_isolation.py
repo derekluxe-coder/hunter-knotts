@@ -48,14 +48,15 @@ def neutral_name(src: Path) -> str:
     return "item" + ext.lower()
 
 
-# The reading engine's own crop names - EXACTLY the shapes build_blind_folder
-# writes: c1.jpg .. c99.jpg for controls and t1.jpg for the target (t1..t9
-# allowed). They are ALREADY neutral - small serials that carry no person,
-# place or answer - and the engine's prompt.txt names them ("Then read t1.jpg").
-# Deliberately narrow: an adversarial review found the first version
-# (^[ct]\d+) let year- or number-shaped names like t1942.jpg / c18629.jpg keep
-# their names, and a digit run can carry a year or a certificate number.
-ENGINE_NAME = re.compile(r"^(?:c[1-9]\d?|t[1-9])\.jpg$", re.I)
+# The ONE lone file the reading engine ever hands a reader: its target, t1.jpg
+# (reading_engine.build_blind_folder). Controls (c1.jpg ...) always travel WITH
+# t1.jpg, which makes the run multi-image, so no single-image run is ever a
+# control. The name is neutral - it carries no person, place or answer - and
+# the engine's prompt.txt names it ("Then read t1.jpg"). Deliberately exact:
+# two adversarial rounds showed wider patterns (^[ct]\d+, then c1..c99/t1..t9)
+# let number-shaped names like t1942.jpg or c42.jpg keep their names, and a
+# digit run can carry a year, an age or a certificate number.
+ENGINE_NAME = re.compile(r"^t1\.jpg$", re.I)
 
 
 def staged_name(src: Path, n_images: int) -> str:
