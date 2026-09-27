@@ -114,13 +114,16 @@ def unstaged_prompt_refs(prompt: str, staged: list) -> list:
     serials = set()
     for block in (m.group(1) for m in _PROMPT_CONTROL_LIST.finditer(text)):
         serials |= {s.group(1) for s in _SERIAL.finditer(block)}
-    # Second, independent source: the answer slots. A second review round
-    # showed anchoring on a FINAL line at column 0 and cutting it at the first
-    # "|" missed indented, quoted or bold FINAL lines and every control after
-    # a stray "|". Like tools/ow_reader.protocol_check: once "FINAL CONTROLS"
-    # appears anywhere, every "cN=" slot in the prompt names a control.
-    if _PROMPT_HAS_FINAL.search(text):
-        serials |= {s.group(1) for s in _CONTROL_SLOT.finditer(text)}
+    # Second, independent source: the answer slots on the FINAL CONTROLS line.
+    # Three review rounds shaped this: anchoring the line at column 0 and
+    # cutting at the first "|" missed indented/quoted/bold lines and every
+    # control after a stray "|"; scanning the WHOLE prompt for "cN=" then
+    # dropped slots written "c1: <w>" or "c1 <w>" and falsely refused a
+    # question that happened to say "c3 = age". So: every serial on the line
+    # itself, wherever it sits, up to its TARGET slot.
+    for m in _FINAL_LINE.finditer(text):
+        slots = _TARGET_SLOT.split(m.group(0), maxsplit=1)[0]
+        serials |= {s.group(1) for s in _SERIAL.finditer(slots)}
     missing |= {s for s in serials if s.lower() not in stems}
     return sorted(missing)
 
@@ -369,6 +372,14 @@ def selftest() -> int:
         check("a '|' between controls no longer hides the ones after it",
               unstaged_prompt_refs("FINAL CONTROLS: c1=<w> | c2=<w> | TARGET: x",
                                    ["c1.jpg", "t1.jpg"]), ["c2"])
+        check("FINAL slots written WITHOUT '=' (c1: <w> / c1 <w>) still name their controls",
+              [unstaged_prompt_refs("read t1.jpg\nFINAL CONTROLS: c1: <w>, c2: <w> | TARGET: x", ["t1.jpg"]),
+               unstaged_prompt_refs("read t1.jpg\nFINAL CONTROLS: c1 <w> c2 <w> | TARGET: x", ["t1.jpg"])],
+              [["c1", "c2"], ["c1", "c2"]])
+        check("'c3 = age' inside the QUESTION is not a control (no false refusal)",
+              unstaged_prompt_refs(make_prompt({"t1": {"role": "target"}},
+                                               "read the age column (c3 = age in years)", "a hand"),
+                                   ["t1.jpg"]), [])
         check("singular 'CONTROL image (c1)' list is read too",
               unstaged_prompt_refs("First read the CONTROL image (c1). Then read t1.jpg",
                                    ["t1.jpg"]), ["c1"])
