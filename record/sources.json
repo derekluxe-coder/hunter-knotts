@@ -918,7 +918,7 @@
   "id": "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg",
   "image": "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg",
   "thumb": "mediacat/163_t.jpg",
-  "caption": "CLERY WILLARD HUNTER'S 1942 DRAFT CARD: age 59, born 7 Nov 1882, state written \"Ketucky\"; county field begins \"Jes\" and ends \"Co.\", intervening letters uncertain. The 1900 census birth-year conflict remains open as C057.",
+  "caption": "CLERY WILLARD HUNTER'S 1942 DRAFT CARD: age 59, born 7 Nov 1882, state written \"Ketucky\"; county written \"Jesm[a/o?]n Co.\" - two blind readers agree on every letter but the fifth (a, or possibly o), and the string is not matched to any county. The 1900 census birth-year conflict remains open as C057.",
   "repository": null,
   "citation": null,
   "transcription": null,
@@ -927,6 +927,10 @@
    {
     "id": "P0016",
     "basis": "context"
+   },
+   {
+    "id": "P0201",
+    "basis": "event"
    }
   ]
  },
@@ -1091,6 +1095,10 @@
    {
     "id": "P0016",
     "basis": "named"
+   },
+   {
+    "id": "P0200",
+    "basis": "event"
    }
   ]
  },
