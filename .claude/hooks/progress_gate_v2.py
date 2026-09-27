@@ -464,6 +464,105 @@ def _scope_cases() -> list:
          lambda r: (checkpoint(r, "readings.json", "events.json"),
                     put(r, "readings.json", "v3\n", later)),
          ["record/readings.json"])
+
+    # --- round two: every fault an adversarial review reproduced, 27 Sep ---
+    def untracked_dir(root):
+        (root / "record" / "stage").mkdir()
+        put(root, "stage/a.json", "a\n", time.time() - 300)
+
+    case("new file, OLD mtime, inside a folder untracked at start -> charged",
+         False, untracked_dir, lambda r: put(r, "stage/b.json", "b\n", time.time() - 900),
+         ["record/stage/b.json"])
+
+    def move_out(root):
+        (root / "elsewhere").mkdir()
+        os.replace(root / "record" / "persons.json", root / "elsewhere" / "persons.json")
+        git(root, "rm", "-q", "--cached", "--", "record/persons.json")
+        git(root, "add", "--", "elsewhere/persons.json")
+        git(root, "commit", "-qm", "checkpoint")
+    case("record/ file moved OUT of record/ and committed -> charged",
+         False, lambda r: None, move_out, ["record/persons.json"])
+
+    def uni_dirty(root):
+        put(root, "café.json", "v1\n", time.time() - 300)
+    case("non-ASCII name dirty at start, untouched -> not charged",
+         False, uni_dirty, lambda r: None, [])
+    case("non-ASCII name dirty at start, edited -> charged",
+         False, uni_dirty, lambda r: put(r, "café.json", "v2\n", later),
+         ["record/café.json"])
+    case("non-ASCII name created and committed by the session -> charged",
+         False, lambda r: None,
+         lambda r: (put(r, "über.json", "x\n", later), checkpoint(r, "über.json")),
+         ["record/über.json"])
+
+    def deleted_before(root):
+        (root / "record" / "persons.json").unlink()
+    case("LEGACY: file deleted BEFORE the session, still deleted -> not charged",
+         True, deleted_before, lambda r: None, [])
+    case("LEGACY: pre-dirty file deleted DURING the session -> charged",
+         True, pre_dirty, lambda r: (r / "record" / "readings.json").unlink(),
+         ["record/readings.json"])
+
+    nogit = Path(tempfile.mkdtemp(prefix="pgv2_nogit_"))
+    (nogit / "record").mkdir()
+    try:
+        record_changes({"head": "0" * 40, "porcelain": "", "ts_epoch": 1.0}, nogit)
+        out.append(("a git failure RAISES (never reads as 'no changes')", False))
+    except RuntimeError:
+        out.append(("a git failure RAISES (never reads as 'no changes')", True))
+
+    # the snapshot hook must KEEP a session's first baseline on compact/resume
+    import io
+    root = repo()
+    sb.PROJECT_ROOT, sb.REC = root, root / "record"
+    sb.STATE_DIR = Path(tempfile.mkdtemp(prefix="pgv2_state_"))
+    saved_stdin = sys.stdin
+    try:
+        for source in ("startup", "compact"):
+            sys.stdin = io.TextIOWrapper(io.BytesIO(json.dumps(
+                {"session_id": "selftest-sid", "source": source}).encode()))
+            sb.main()
+            if source == "startup":
+                first = (sb.STATE_DIR / "selftest-sid.json").read_text(encoding="utf-8")
+                put(root, "events.json", "edited before compaction\n", later)
+        kept = (sb.STATE_DIR / "selftest-sid.json").read_text(encoding="utf-8") == first
+    finally:
+        sys.stdin = saved_stdin
+    out.append(("SessionStart on compact KEEPS the first snapshot", kept))
+    b = json.loads(first)
+    out.append(("...so an edit made before the compaction is still charged",
+                record_changes(b, root) == ["record/events.json"]))
+    out.append(("snapshot carries ts_epoch and a fingerprint dict",
+                isinstance(b.get("ts_epoch"), float) and isinstance(b.get("record_dirty_sha256"), dict)))
+    return out
+
+
+def _decide_cases() -> list:
+    """decide() with no usable snapshot must not let a session stop clean."""
+    import tempfile
+    global STATE_DIR, REPORT_DIR, BREAK
+    saved = (STATE_DIR, REPORT_DIR, BREAK)
+    tmp = Path(tempfile.mkdtemp(prefix="pgv2_decide_"))
+    STATE_DIR, REPORT_DIR, BREAK = tmp / "state", tmp / "reports", tmp / "BREAK_GLASS"
+    STATE_DIR.mkdir()
+    REPORT_DIR.mkdir()
+    out = []
+
+    def outcome(sid):
+        try:
+            return decide({"session_id": sid})
+        except SystemExit as e:
+            return e.code
+    try:
+        out.append(("NO snapshot at all -> blocked", outcome("nobase") == 2))
+        (STATE_DIR / "empty.json").write_text("{}", encoding="utf-8")
+        out.append(("EMPTY snapshot {} -> blocked", outcome("empty") == 2))
+        (STATE_DIR / "garbage.json").write_text("not json", encoding="utf-8")
+        out.append(("unreadable snapshot -> blocked", outcome("garbage") == 2))
+        (REPORT_DIR / "nobase.txt").write_text("report", encoding="utf-8")
+        out.append(("no snapshot but a session report filed -> allowed", outcome("nobase") == 0))
+    finally:
+        STATE_DIR, REPORT_DIR, BREAK = saved
     return out
 
 
@@ -517,6 +616,7 @@ def selftest() -> int:
     # This line used to read `("porcelain names parsed", True)  # covered
     # end-to-end below` - a hard-coded PASS for a test that did not exist.
     results.extend(_scope_cases())
+    results.extend(_decide_cases())
 
     fails = sum(1 for _, ok in results if not ok)
     for name, ok in results:
