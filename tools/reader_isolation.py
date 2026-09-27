@@ -69,9 +69,13 @@ def staged_name(src: Path, n_images: int) -> str:
     27 Sep: 77 replies name item.jpg (the file they were actually given) and
     18 say in words that no t1.jpg was there; the readers coped by reading the
     only image, which is why it went unfixed. The rename exists because DESCRIPTIVE filenames
-    leak context (debt 23: a media filename carries the person's name), so it
-    stays for those; an engine serial is kept because it is neutral already
-    and the prompt depends on it. Multi-image runs keep their names as before.
+    leak context (debt 23: a media filename carries the person's name), so on
+    a single-image run it stays for every name except the engine's t1.jpg,
+    which is neutral already and which the prompt depends on.
+    NOT ADDRESSED, and pre-existing: a MULTI-image run keeps every name as
+    given, descriptive or not. Every current caller passes only engine crops
+    (c1.jpg ... t1.jpg) on that path; a caller that passes descriptive
+    multi-image sets would leak them.
     """
     if n_images > 1 or ENGINE_NAME.match(src.name):
         return src.name
@@ -82,8 +86,9 @@ _PROMPT_FILE_REF = re.compile(r"\b([ct]\d+\.(?:jpe?g|png|tiff?|webp|gif|bmp))\b"
 # The engine names its CONTROLS without an extension (reading_engine.make_prompt:
 # "First read the CONTROL images (c1, c2)" and "FINAL CONTROLS: c1=<word> ...");
 # only the target carries one ("read t1.jpg").
-_PROMPT_CONTROL_LIST = re.compile(r"CONTROL images \(([^)]*)\)", re.I)
-_PROMPT_FINAL_LINE = re.compile(r"^FINAL CONTROLS:(.*)$", re.I | re.M)
+_PROMPT_CONTROL_LIST = re.compile(r"CONTROL images?\s*\(([^)]*)\)", re.I)
+_PROMPT_HAS_FINAL = re.compile(r"FINAL CONTROLS", re.I)
+_CONTROL_SLOT = re.compile(r"\b(c\d+)\s*=", re.I)   # "c1=<word>" anywhere, as ow_reader does
 _SERIAL = re.compile(r"\b(c\d+)\b", re.I)
 
 
@@ -106,10 +111,17 @@ def unstaged_prompt_refs(prompt: str, staged: list) -> list:
     text = prompt or ""
     missing = {m.group(1) for m in _PROMPT_FILE_REF.finditer(text)
                if m.group(1).lower() not in have}
-    for block in ([m.group(1) for m in _PROMPT_CONTROL_LIST.finditer(text)]
-                  + [m.group(1).split("|")[0] for m in _PROMPT_FINAL_LINE.finditer(text)]):
-        missing |= {s.group(1) for s in _SERIAL.finditer(block)
-                    if s.group(1).lower() not in stems}
+    serials = set()
+    for block in (m.group(1) for m in _PROMPT_CONTROL_LIST.finditer(text)):
+        serials |= {s.group(1) for s in _SERIAL.finditer(block)}
+    # Second, independent source: the answer slots. A second review round
+    # showed anchoring on a FINAL line at column 0 and cutting it at the first
+    # "|" missed indented, quoted or bold FINAL lines and every control after
+    # a stray "|". Like tools/ow_reader.protocol_check: once "FINAL CONTROLS"
+    # appears anywhere, every "cN=" slot in the prompt names a control.
+    if _PROMPT_HAS_FINAL.search(text):
+        serials |= {s.group(1) for s in _CONTROL_SLOT.finditer(text)}
+    missing |= {s for s in serials if s.lower() not in stems}
     return sorted(missing)
 
 
@@ -311,8 +323,11 @@ def selftest() -> int:
     # descriptive filename is still neutralised (it would leak context).
     check("single engine target keeps t1.jpg",
           staged_name(Path("r0610/t1.jpg"), 1), "t1.jpg")
-    check("single engine control keeps c1.jpg",
-          staged_name(Path("c1.jpg"), 1), "c1.jpg")
+    check("a LONE control-shaped name is renamed (the engine never sends one alone)",
+          staged_name(Path("c1.jpg"), 1), "item.jpg")
+    check("two-digit look-alike renamed (t7.jpg / c42.jpg can carry a day or an age)",
+          [staged_name(Path("t7.jpg"), 1), staged_name(Path("c42.jpg"), 1)],
+          ["item.jpg", "item.jpg"])
     check("single DESCRIPTIVE image still renamed (debt 23)",
           staged_name(Path("163_1942_Some_Person_draft_card.jpg"), 1), "item.jpg")
     check("look-alike name is not an engine serial",
@@ -347,6 +362,16 @@ def selftest() -> int:
               unstaged_prompt_refs(real, ["c1.jpg", "t1.jpg"]), ["c2"])
         check("REAL controlled prompt, every crop staged -> passes",
               unstaged_prompt_refs(real, ["c1.jpg", "c2.jpg", "t1.jpg"]), [])
+        check("wrapped/edited FINAL line (indented, bold) still names its controls",
+              [unstaged_prompt_refs("read t1.jpg\n  FINAL CONTROLS: c1=<w> c2=<w> | TARGET: x", ["t1.jpg"]),
+               unstaged_prompt_refs("read t1.jpg\n**FINAL CONTROLS:** c1=<w> | TARGET: x", ["t1.jpg"])],
+              [["c1", "c2"], ["c1"]])
+        check("a '|' between controls no longer hides the ones after it",
+              unstaged_prompt_refs("FINAL CONTROLS: c1=<w> | c2=<w> | TARGET: x",
+                                   ["c1.jpg", "t1.jpg"]), ["c2"])
+        check("singular 'CONTROL image (c1)' list is read too",
+              unstaged_prompt_refs("First read the CONTROL image (c1). Then read t1.jpg",
+                                   ["t1.jpg"]), ["c1"])
         unc = make_prompt({"t1": {"role": "target"}}, "transcribe", "a test hand")
         check("REAL uncontrolled prompt, t1.jpg staged -> passes",
               unstaged_prompt_refs(unc, ["t1.jpg"]), [])
