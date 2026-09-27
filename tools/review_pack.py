@@ -273,7 +273,7 @@ def main():
     print(f"  key          : {os.path.join(ROOT, 'out', '_tmp', 'review', pkg + '_key.json')}   (NOT for the reviewer)")
     print(f"  next         : python scratch\\_s21\\dispatch_review.py {pkg} opus|fable <new reply file>   (blind dispatch; writes <reply>.provenance.json naming the model that answered)")
     print(f"                 then  python tools\\review_ingest.py --pack {pkg} --transcript <reply file> --reviewer opus|fable   (the model is read from the provenance)")
-    print(f"                 a reply with no provenance needs --model-id <id>, and the review record says the id was typed, not attested")
+    print(f"                 a reply with no provenance needs --model-id <id> and --no-provenance-reason \"<why>\"; the record says the id was typed, and why")
     return 0
 
 
