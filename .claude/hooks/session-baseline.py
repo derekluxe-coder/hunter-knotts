@@ -47,6 +47,45 @@ def sh(*cmd) -> str:
         return ""
 
 
+def file_sha256(path: Path):
+    """Content fingerprint of a working-tree file, None if absent/unreadable.
+    MUST stay identical to progress_gate_v2.file_sha256: the two are compared."""
+    try:
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+    except OSError:
+        return None
+
+
+def record_dirty_fingerprints(root: Path = PROJECT_ROOT) -> dict:
+    """{path: sha256} for every record/ file already uncommitted at session start.
+
+    27 Sep 2026: the progress gate blamed a session for record/ edits made by
+    an EARLIER session - they sat uncommitted when this session started, and
+    the checkpoint hook committed them on this session's first Bash call, so
+    they appeared in the baseline-head..HEAD diff. The gate cannot tell
+    pre-existing dirt from this session's work by NAME (a pre-dirty file may
+    also be edited again), so it gets the CONTENT at session start: a pre-dirty
+    file counts as this session's change only if its content moved since.
+    """
+    try:
+        text = subprocess.run(
+            ["git", "status", "--porcelain", "-uall", "--", "record"],
+            cwd=str(root), capture_output=True, text=True, encoding="utf-8",
+            errors="replace", timeout=60).stdout
+    except Exception:
+        return {}
+    out = {}
+    for line in text.splitlines():
+        if len(line) <= 3:
+            continue
+        entry = line[3:]
+        for p in (entry.split(" -> ") if " -> " in entry else [entry]):
+            p = p.strip().strip('"')
+            if p:
+                out[p] = file_sha256(root / p)
+    return out
+
+
 def main() -> int:
     try:
         raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
