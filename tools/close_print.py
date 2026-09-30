@@ -31,8 +31,15 @@ ALARM = os.path.join(ROOT, "scratch", "night", "DEPLOY_ALARM.txt")
 
 
 def sh(cmd, cwd=ROOT, timeout=1800):
-    p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
-                       encoding="utf-8", errors="replace", timeout=timeout)
+    # 30 Sep 2026: a timeout used to raise straight out of main(), past every
+    # step's alarm() - a deploy killed at 30 min left NO standing alarm. It now
+    # returns a failure, so the step's own alarm path fires.
+    try:
+        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
+                           encoding="utf-8", errors="replace", timeout=timeout)
+    except subprocess.TimeoutExpired as e:
+        part = e.stdout if isinstance(e.stdout, str) else ""
+        return 124, f"{part}\nTIMEOUT after {timeout}s: {' '.join(map(str, cmd))}"
     return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 
