@@ -59,6 +59,9 @@ def main() -> int:
 
     results = {}
     for label, url, out_m, in_m in SITES:
+        if label in STAND_DOWN:
+            results[label] = "STOOD-DOWN"
+            continue
         verdict = "UNKNOWN"
         try:
             browser_worker.navigate(url, wait=4.0)
@@ -94,6 +97,8 @@ def main() -> int:
     line += f" | vault: {', '.join(vault_names) or 'EMPTY'} | browser: up, port 9333"
     print(line)
     for label, verdict in results.items():
+        if verdict == "STOOD-DOWN":
+            print(f"  {label}: NOT PROBED — {STAND_DOWN[label]}")
         if verdict == "OUT" and label in RESTORE_NOTE:
             print(f"  restore {label}: {RESTORE_NOTE[label]}")
         if verdict == "OUT" and label not in RESTORE_NOTE:
