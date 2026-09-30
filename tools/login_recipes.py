@@ -154,11 +154,16 @@ def ensure_logged_in(service: str) -> bool:
     if "steps" in r:  # multi-page wizard (Auth0 Universal Login)
         return _stepped_login(service, r, user, pw)
     bw.navigate(r["login_url"], wait=4.0)
+    # 30 Sep 2026: fields go through _fill (native setter), never `e.value=`.
+    # MEASURED on ident.familysearch.org: its username box is React-controlled
+    # (props value/onChange, form submits via React onSubmit, no action URL);
+    # plain assignment fired onChange 0 times, the native setter 1 time. So the
+    # recipe typed into the DOM, React's state stayed empty, and the vault
+    # re-login "failed its signed-in test" with correct selectors and creds.
     for sel, kind in r["fields"].items():
-        val = user if kind == "user" else pw
-        bw.evaluate(f"(function(){{var e=document.querySelector({sel!r});"
-                    f"if(!e)throw new Error('selector miss {sel}');e.focus();"
-                    f"e.value={val!r};e.dispatchEvent(new Event('input',{{bubbles:true}}));}})()")
+        if _fill(sel, user if kind == "user" else pw) == "NOFIELD":
+            raise RuntimeError(f"{service}: selector miss {sel!r} "
+                               f"(recipe {r['status']} — selectors likely drifted)")
         _human_pause()
     if "sso" in r:  # e.g. Fold3: click SSO button, follow the OAuth popup
         bw.evaluate("(function(){var b=Array.from(document.querySelectorAll('button')).find(function(e){return (e.innerText||'').includes("
