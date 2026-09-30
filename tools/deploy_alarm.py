@@ -479,6 +479,13 @@ def _selftest():
         n, msg = manual_retire(ev, root, align=aligned, unpushed_fn=zero)
         check(n is None and "no leading date" in msg and len(standing(root)) == 2,
               "an undated entry (mixed with dated ones) is refused")
+        make(root, "CLOSE PRINT FAILED, see the log of 2026-09-20 for why\n", computed="2026-09-27")
+        n, msg = manual_retire(ev, root, align=aligned, unpushed_fn=zero)
+        check(n is None and "no leading date" in msg and len(standing(root)) == 1,
+              "a date in the MIDDLE of an undated entry does not date it: refused")
+        make(root, two, computed="2026-09-27")
+        n, msg = manual_retire("x" * 20, root, align=aligned, unpushed_fn=zero)
+        check(n == 2 and standing(root) == [], "evidence of exactly 20 characters: accepted")
         make(root, two, computed=None)
         n, msg = manual_retire(ev, root, align=aligned, unpushed_fn=zero)
         check(n is None and len(standing(root)) == 2, "no published RESUME: refused")

@@ -2095,3 +2095,83 @@ non-conflicting sessions start, and has material been misplaced? CHECKED 30 Sep 
     checked summary above is in git.
 - **NOT CHECKED:** your home folder outside the project, for a second copy of the project or
   stray files. Two read-only searches timed out at 20 s, so this is unknown, not clean.
+
+## 22.x — SESSION ffeda0d2, 30 Sep 2026 (from 05:42): START-UP, ONE REGISTRAR, FOUR REPAIRS
+
+**THE INSTRUCTION, AND WHOSE IT IS.** One turn, headed "Assistant routing note" - an OPERATOR
+NOTE, not Derek's words: "read CLAUDE/NEXT_SESSION and last f9a13c60 audit. Old Sep27 tabs
+exited. Run startup checks; one registrar. S" - cut off after "S". Weighed: agrees with the
+start order and never-list rule 5. **The cut-off tail was not guessed at or acted on.**
+
+**START-UP CHECKS, all run as scripts under timeouts (measured 05:44-05:47):** dashboard 1.1 s,
+routing anthropic-direct on both lines; session_start 0.9 s; night_owner QUIET 0.2 s (exit 0);
+integrity 0.7 s, 0 hard errors; alignment_check ALIGNED 2.9 s; queue ledger 118 open | 5
+closed, chain intact over 5 movements. daily_check 6.8 s had ONE FAIL - the stale deploy
+alarm below, now repaired; it now shows only the no-slot-movement WARN.
+
+**ONE REGISTRAR - VERIFIED, NOT ASSUMED.** Windows process list at 05:45: exactly one Claude
+Code CLI process, PID 43384, started 05:42:47 - this session. PIDs 33420 (c08e4bc1), 4180
+(d6a6c1c0) and 34076 (f9a13c60) are gone. Those three transcripts were touched at 05:41-05:42,
+and their final entries show why: exit bookkeeping only (last-prompt / cost-state; c08e4bc1's
+and d6a6c1c0's last real turns are 27 Sep; f9a13c60 ran `/exit` at 05:42:27). So the
+dashboard's "4 transcripts modified in 15 min" was three exits plus this session. The Claude
+desktop app (PID 9936, up since 29 Sep 16:10) still runs; it touched no transcript of this
+project. d6a6c1c0's Transkribus collection job therefore died unrun - still never done.
+**The push:** this session's FIRST Bash call (the dashboard) set off checkpoint.py, which
+pushed 05f5d7c5, f4491a31 and 940fe835 at 05:44:59 (origin reflog). Same mechanism
+f9a13c60 recorded; whether the save hook keeps auto-pushing is still Derek's decision.
+
+**REPAIR 1 - THE DEPLOY ALARM THAT COULD NEVER CLEAR.** daily_check's FAIL read "1 deploy
+alarm standing - printers diverged and never reconciled". The line was a 26 Sep close print
+that ABORTED AT STEP 1 (gates refused, 3 completeness failures): nothing was deployed, so it
+never diverged anything. The 27 Sep round then succeeded (record/.tool_hashes.json, written
+only after a passing round, 27 Sep 12:53; deploy RESUME committed 949e2008) and both live
+sites serve byte-identical canaries. Cause: NOTHING in the repo ever removed an alarm line,
+though publish.py's own HALF-DEPLOY text says "This line stays until both sides verify".
+Fixed: `tools/deploy_alarm.py` MOVES lines to `scratch/night/DEPLOY_ALARM.resolved.log`
+with the evidence (never deletes; log written first, so a crash leaves the alarm standing).
+publish.py calls it after DEPLOYED AND LIVE VERIFIED, inside a guard that cannot fail a
+verified deploy. The manual path (`deploy_alarm.py retire --evidence ...`) REFUSES unless
+alignment reads ALIGNED now AND the published RESUME was computed on a day after the newest
+alarm. daily_check now names the newest alarm instead of always saying "diverged".
+Proven: selftest 15/15, each refusal triggered deliberately; publish.py's block run on a
+scratch root, both branches; the real line retired through the gated path.
+**publish.py is on its own tool-hash ledger, so the next publish prints "CHANGED publish.py"
+- this entry is the what-and-why owed to Derek for it.**
+
+**REPAIR 2 - sessions_check.py WAS BREACHING THE GEDMATCH STAND-DOWN.** Its SITES list loaded
+`gedmatch.com/site/login` on every run - a touch the HARD STAND-DOWN (top of this file)
+forbids "for ANY reason". Now a STAND_DOWN set is never loaded and prints NOT PROBED with the
+reason. Proven with the browser stubbed: the pre-fix file navigated to gedmatch.com/site/login,
+the fixed one to 0 gedmatch URLs. Remove the entry only on Derek's confirmation.
+
+**REPAIRS 3-4 - FAMILYSEARCH VAULT RE-LOGIN: TWO DEFECTS FIXED, LOGIN STILL FAILS.** The
+research browser was DOWN; started on 9333. Capability checks (one known-answer query each,
+human-paced): **Ancestry IN** (collection 60716 returned "1-15 of 15" rows). **FamilySearch
+OUT** (full-text search redirects to its login page). Fold3 OUT / Newspapers UNKNOWN / FTDNA
+OUT come from header markers only, NOT capability-tested. Vault re-login, three attempts:
+ 1. failed "signed-in test". Real cause, found only by attempt 2: the recipe's login_url, the
+    bare ident.familysearch.org, now answers **503 Service Unavailable** with no form. The
+    JS selector-miss throw was swallowed (see debt below). **Nothing was submitted.**
+ 2. with fix (b) below: raised "selector miss #userName" on that 503 page. Nothing submitted.
+ 3. with the URL fixed (a): the form was filled and submitted; FamilySearch answered **"The
+    username or password was incorrect."** Not retried.
+Fixed: (a) login_url -> `/en/identity/login/`; (b) fields now go through `_fill` (native
+setter). MEASURED without submitting: the username box is React-controlled (props value/
+onChange, form posts via React onSubmit, no action URL); plain `e.value=` fired onChange
+**0 times**, the native setter **1 time** - so even at the right URL the old recipe would
+have submitted an empty form. (I first reported (b) as the root cause of attempt 1; that
+was premature - attempt 1 never reached a form.)
+**NEEDS DEREK (one minute):** the vaulted FamilySearch username is an EMAIL ADDRESS, not the
+account username DerekMHunter (checked by shape only - nothing printed). Whether FamilySearch
+refuses email sign-in here or the password is stale is UNDETERMINED. Sign in by hand in the
+research browser (open now, port 9333); for self-healing, re-run
+`tools\venv\Scripts\python.exe tools\vault.py set familysearch` with the username.
+**Until then the standing dig's full-text route (section 3) cannot run.**
+
+**NEW DEBT, not fixed:** `browser_worker.evaluate()` drops CDP `exceptionDetails`, so a JS
+`throw` comes back as None. That turned a selector miss into "failed its signed-in test".
+Many callers depend on evaluate(); change it with a survey, not in passing.
+
+**NOTHING UNDER record/ WAS WRITTEN AND NO SLOT MOVED.** The record corrections the f9a13c60
+audit lists are still owed.
