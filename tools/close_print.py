@@ -55,10 +55,14 @@ def log(msg):
 
 def alarm(msg):
     log("ALARM: " + msg)
+    # 30 Sep 2026: ONE line per alarm. Steps 2/3b embed raw git output, whose
+    # newlines split one alarm into several undated lines (miscounted, and
+    # daily_check showed a git "hint:" as the newest alarm).
+    one = " | ".join(l.strip() for l in str(msg).splitlines() if l.strip())
     try:
         os.makedirs(os.path.dirname(ALARM), exist_ok=True)
         open(ALARM, "a", encoding="utf-8").write(
-            f"{dt.datetime.now().isoformat(timespec='seconds')} {msg}\n")
+            f"{dt.datetime.now().isoformat(timespec='seconds')} {one}\n")
     except OSError:
         pass
 
@@ -118,6 +122,11 @@ def main():
                   "stale or divergent — see close_print.log and DEPLOY_ALARM")
             return 1
         log("  both sites live-verified")
+        # 30 Sep 2026: publish's deploy-alarm lines (retired / kept / WARNING)
+        # were captured here and thrown away; a failed retire left no trace.
+        for l in out.splitlines():
+            if "deploy alarm" in l:
+                log("  " + l.strip())
 
     # 3b. commit the pipeline's derived outputs (manifest, hashes, VALIDATION,
     # RESUME, scorecard) so the tree is clean for the alignment check and

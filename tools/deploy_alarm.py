@@ -74,13 +74,10 @@ def entries_of(text):
     for line in text.splitlines():
         if not line.strip():
             continue
-        if _DATED.match(line) or not out or not _DATED.match(out[-1]):
-            # a dated line opens an entry; so does an undated line with no
-            # dated entry above it (it cannot be anybody's continuation)
-            if _DATED.match(line) or not out:
-                out.append(line.rstrip())
-                continue
-        out[-1] += "\n" + line.rstrip()
+        if _DATED.match(line) or not out:
+            out.append(line.rstrip())        # a dated line opens an entry
+        else:
+            out[-1] += "\n" + line.rstrip()  # an undated one continues the last
     return out
 
 
@@ -398,6 +395,7 @@ def _selftest():
         moved, _ = retire(ev, root)
         check(len(moved) == 2 and not os.path.exists(pend), "the next retire absorbs a leftover")
         make(root, two)
+        log_before = _read(resolved)
         real_replace = os.replace
         os.replace = lambda a, b: (_ for _ in ()).throw(PermissionError("writer holds the file"))
         try:
@@ -408,7 +406,7 @@ def _selftest():
                 ok = True
         finally:
             os.replace = real_replace
-        check(ok and standing(root) == [S1, HD] and not os.path.exists(resolved),
+        check(ok and standing(root) == [S1, HD] and _read(resolved) == log_before,
               "a refused rename (file held open) changes nothing and logs nothing")
 
     print("-- retire_after_verified_deploy()")
@@ -424,10 +422,9 @@ def _selftest():
                                            unpushed_fn=zero, head_fn=h)
         check([kind(e) for e in standing(root)] == ["alignment"] and "HEAD abc1234567" in _read(paths(root)[1]),
               "nothing unpushed: the push alarm retires too, HEAD is in the evidence; alignment stays")
-        check(retire_after_verified_deploy(root, standing(root), ["publish.py"], unpushed_fn=None,
-                                           head_fn=h).endswith("resolves - kept")
-              if False else "kept" in retire_after_verified_deploy(root, standing(root), ["x"],
-                                                                   unpushed_fn=zero, head_fn=h),
+        msg = retire_after_verified_deploy(root, standing(root), ["publish.py", "--deploy"],
+                                           unpushed_fn=zero, head_fn=h)
+        check([kind(e) for e in standing(root)] == ["alignment"] and "resolves - kept" in msg,
               "an alignment/other alarm is never retired by a deploy")
         make(root, two)
         msg = retire_after_verified_deploy(root, standing(root),
@@ -476,7 +473,7 @@ def _selftest():
         check(n is None and len(standing(root)) == 2, "evidence of only spaces: refused")
         make(root, S1 + "\nCLOSE PRINT FAILED, orphan with no date\n", computed="2026-09-27")
         n, msg = manual_retire(ev, root, align=aligned, unpushed_fn=zero)
-        check(n == 2 and standing(root) == [],
+        check(n == 1 and standing(root) == [],
               "an undated line UNDER a dated one is its continuation, retired with it")
         make(root, "CLOSE PRINT FAILED, no date\n" + S1 + "\n", computed="2026-09-27")
         n, msg = manual_retire(ev, root, align=aligned, unpushed_fn=zero)
