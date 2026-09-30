@@ -1,0 +1,94 @@
+{
+ "_what": "Session s0930b DRAFTS for registrar review. Registrar = the orchestrator (one writer). Nothing here is in record/ yet. Convention for text_read: a bracket wherever EITHER family hedged or the two split; the verbatim answers of both runs are in the note. Verdict vocabulary: AGREE = same reading, no hedge either side; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - it stays bracketed); SPLIT = the two firm readings differ; UNRESOLVED = at least one family declines to read it. No eye tiebreak has been applied anywhere: the registrar has seen both answers.",
+ "readings": [
+  {
+   "reading_id": "FB395-lower-hv",
+   "target": "fb124-lower-hv",
+   "text_read": "1787 | De[c/r] | 1[7] | Joh. Jacob Br[u/ü]nner",
+   "verdicts": {"year": "AGREE 1787", "month": "CONSISTENT: fable 'Dec.' firm; opus De[c/r] (month column)", "day": "CONSISTENT: fable '17.' firm; opus 1[7?]", "name": "AGREE letter for letter including the same u/ü hedge", "right-edge fragment": "fable only; outside the cell - the read region runs to x 930, past the rule (~x 918) into the Copulations-Zeit column"},
+   "note": "p.124 LOWER household block, Hausvater cells (Alter: Jahr | Monat | Tag, then Name). This Hausvater has no 'Eltern' sub-entry. cowork-opus r0612_20260930_065645 (claude-opus-5-5): '1787 | De[c/r] | 1[7?] | Joh. Jacob Br[u/ü]nner'. cowork-fable r0613_20260930_065646 (claude-fable-5-1): '1787 | Dec. | 17. | Joh. Jacob Br[u/ü]nner | [?] (cut off at right edge)'. Both controls passed ('Eltern', same hand, upper block)."
+  },
+  {
+   "reading_id": "FB395-lower-cop",
+   "target": "fb124-lower-cop",
+   "text_read": "181[4/6] | Ju[l/n]i | 6",
+   "verdicts": {"year": "'181' AGREE; LAST DIGIT SPLIT - opus prefers 6 and does not exclude 4, fable reads 4 firm", "month": "both prefer Juli; opus does not exclude Juni", "day": "AGREE 6 (fable adds a raised t, opus a raised stroke it cannot name)"},
+   "note": "p.124 lower block, Copulations-Zeit. cowork-opus r0613_20260930_065645: '181[6?/4?] | J[u?]l[i?] (Juli; alt. Juni) | 6'. cowork-fable r0614_20260930_065646: '1814 | J[u/a?]li (Juli) | 6t[?] | [?] (cut off at edge)'. The same 4-versus-6 split recurs in FB395-lower-kids-birth line 2 (same hand, same direction: opus 6, fable 4) - a systematic difference between the two families on one letterform, recorded and not resolved."
+  },
+  {
+   "reading_id": "FB395-lower-hm",
+   "target": "fb124-lower-hm",
+   "text_read": "Margaretha Schmi[t/d]t / Eltern / Johann Schmi[t/d]t / Marg. Gl[ü/ö]cker[t/d]",
+   "verdicts": {"Margaretha, Eltern, Johann, Marg.": "AGREE", "Schmi?t (twice)": "CONSISTENT: opus 'tt' (alt dt/ll), fable [d/t]t", "Gl?cker?": "agreed G-l-c-k-e-r; vowel ü (opus) / ü-or-ö (fable); final t? (opus) / t-or-d (fable)"},
+   "note": "p.124 lower block, Hausmutter cell with its 'Eltern' sub-entry; her own age cells are blank. cowork-opus r0612_20260930_065644: 'Margaretha Schmitt / Eltern / Johann Schmitt / Marg. Glückert[?]' (prose: the final pair could also be dt or ll). cowork-fable r0612_20260930_065646: 'Margaretha Schmi[d/t]t / Eltern / Johann Schmi[d/t]t / Marg. Gl[ü/ö]cker[t/d]'."
+  },
+  {
+   "reading_id": "FB395-lower-kids-names",
+   "target": "fb125-lower-names",
+   "text_read": "[A/H]. M. Margaretha / 1 Johannes / 2 E[v/o]a Margaretha",
+   "verdicts": {"line 1": "AGREE 'A. M. Margaretha' in both final lines; fable's prose allows H for the first initial", "line 2": "AGREE Johannes", "line 3": "CONSISTENT: fable 'Eva'; opus E[v/o]a", "margin numerals": "BOTH report '1' beside Johannes and '2' beside Eva Margaretha and NONE beside line 1 (fable in prose: 'the margin numerals 1 and 2 noted separately')"},
+   "note": "p.125, 'Verhaeltnisse der Kinder' Name column for the LOWER household, with the numeral column at its left. cowork-opus r0618_20260930_073108: 'A. M. Margaretha / 1 Johannes / 2 E[v/o]a Margaretha'. cowork-fable r0618_20260930_073109: 'A. M. Margaretha / Johannes / Eva Margaretha' (prose: first initial A, alternative H; margin numerals 1 and 2)."
+  },
+  {
+   "reading_id": "FB395-lower-kids-birth",
+   "target": "fb125-lower-birth",
+   "text_read": "181[3/9] | Mai | 12 / 181[4/6] | Jan. | 18 / (empty) / 1815 | Jun | 16",
+   "verdicts": {"line 1": "year '181' + last digit 3 preferred by both, 9 the alternative of both; Mai AGREE; 12 AGREE (fable: 2, possibly 8)", "line 2": "year last digit SPLIT, both firm: opus 1816, fable 1814; Jan. AGREE; 18 AGREE", "line 3": "AGREE empty", "line 4": "AGREE 1815 | Jun | 16 (fable 'Jun.')"},
+   "note": "p.125 lower household, Geburt (Jahr | Monat | Tag). cowork-opus r0619_20260930_073109: '181[3/9] | Mai | 12 / 1816 | Jan. | 18 / (empty) / 1815 | Jun | 16'. cowork-fable r0618_20260930_073110: '1813 | Mai | 12 // 1814 | Jan. | 18 // (empty line) // 1815 | Jun. | 16'. NEITHER family read 1810 or 10 on line 1."
+  },
+  {
+   "reading_id": "FB395-lower-kids-cop",
+   "target": "fb125-lower-cop",
+   "text_read": "1801 | Sept | 13 | Michael Wer[b/l/h]. / (lines 2-3 empty)",
+   "verdicts": {"year": "AGREE 1801, unhedged by both (fable prose allows 180[1/i] for the last digit only)", "month/day": "AGREE Sept 13", "name": "AGREE Michael Wer? - final letter b/l (opus), b/l/h (fable)", "row": "BOTH: only the first ruled line carries writing; lines below empty"},
+   "note": "p.125 lower household, Copulation (wann: Jahr | Monat | Tag; mit wem). cowork-opus r0619_20260930_073110: '1801 | Sept | 13 | Michael Wer[b/l].' cowork-fable r0620_20260930_073110: '1801 | Sept | 13 | Michael Werb[?] [b/l/h]. | (empty) - remaining lines empty'. AS READ, THE YEAR CANNOT BE THIS MARRIAGE'S: the parish register dates it 13 Sept 1831 (E0011) and the groom was born 29 Sept 1805 (E0010). Either the clerk wrote 0 for 3 or both families misread one digit; not resolved."
+  },
+  {
+   "reading_id": "FB395-upper-hv",
+   "target": "fb124-upper-hv",
+   "text_read": "Kaspar Bru[?][?]ner / Eltern / Peter B[?][?][?]ner / Margaretha Scha[ff]ner / ([St/M/N][a/ä][b/d]lein)-",
+   "verdicts": {"Kaspar, Eltern, Peter, Margaretha": "AGREE", "Kaspar's surname": "SPLIT/UNRESOLVED: fable 'Brückner' through an ink blot it names; opus 'Bru[?][?]ner', blotted, a superscript stroke that may be a u-bow or a doubling bar over n ('Brunner') - cannot separate from 'Bruckner'", "Peter's surname": "SPLIT/UNRESOLVED: fable 'Brückner'; opus 'B[i/r/u][?][?]ner'", "Schaffner": "CONSISTENT: fable firm, opus 'Scha[ff?]ner'", "parenthetical": "fable '(Stä[b/d]lein)-'; opus '([St/M/N?]ablein[?])'"},
+   "note": "p.124 UPPER household block, Hausvater name and 'Eltern' sub-entry; his age cells are empty. cowork-opus r0618_20260930_073111: 'Kaspar Bru[?][?]ner / Eltern / Peter B[i/r/u][?][?]ner / Margaretha Scha[ff?]ner / ([St/M/N?]ablein[?])'. cowork-fable r0619_20260930_073111: 'Kaspar Brückner / Eltern / Peter Brückner / Margaretha Schaffner / (Stä[b/d]lein)-'. Control for this target was the Hausmutter's 'Eltern:' (the usual control lies inside this region). THE BRUECKNER READING IS ONE FAMILY'S, AND IT IS THE TRAP THE RECORD ALREADY NAMES (the Brünner/Brückner/Brümmer confusion) - no surname is claimed from this cell."
+  },
+  {
+   "reading_id": "FB395-upper-cop",
+   "target": "fb124-upper-cop",
+   "text_read": "[year struck through / overwritten: opus unresolvable; fable 177[6/4]] | Febr | 5",
+   "verdicts": {"year": "UNRESOLVED: opus reports a heavy diagonal strike-out over 3-4 small characters and declines; fable reads '177' clearly and the last digit 6 or 4", "month": "AGREE Febr (opus: F, D possible; fable: F, S possible)", "day": "CONSISTENT: fable 5; opus 5[?] (S / 5 / ditto)"},
+   "note": "p.124 upper block, Copulations-Zeit. cowork-opus r0618_20260930_073112: 'col1 [struck through, unresolvable] / col2 Febr / col3 5[?]'. cowork-fable r0619_20260930_073112: 'col1 177[6/4] | col2 Febr | col3 5'."
+  },
+  {
+   "reading_id": "FB395-upper-hm",
+   "target": "fb124-upper-hm",
+   "text_read": "Anna Ba[u/ü][n/m?]lein / Eltern: / Sigismund Ba[u/ü][n/m?]lein / Agatha Sche[u/i]ring",
+   "verdicts": {"Anna, Eltern:, Sigismund, Agatha": "AGREE", "Ba?nlein (twice)": "fable 'Ba[u/ü]nlein'; opus 'Baun[?]lein' - its prose: the minims after 'a' cannot be counted reliably, u+n fits best, 'Baumlein' not excluded; both take the mark over the u as a u-bow or umlaut without deciding", "Scheuring": "CONSISTENT: opus 'Scheuring' firm; fable Sche[u/i]ring"},
+   "note": "p.124 upper block, Hausmutter and her 'Eltern' sub-entry. cowork-opus r0618_20260930_073113: 'Anna Baun[?]lein / Eltern: / Sigismund Baun[?]lein / Agatha Scheuring'. cowork-fable r0619_20260930_073113: 'Anna Ba[u/ü]nlein / Eltern: / Sigismund Ba[u/ü]nlein / Agatha Sche[u/i]ring'."
+  },
+  {
+   "reading_id": "FB395-upper-kids-names",
+   "target": "fb125-upper-names",
+   "text_read": "1 Anna Dorothea / 2 Leonard / 3 Margaretha / 4 Joh. Jacob",
+   "verdicts": {"names": "AGREE all four", "margin numerals": "BOTH report 1-4 (opus in prose: 'the left column holds entry numbers', last one 4[4/2]; fable 4 faint)"},
+   "note": "p.125, children Name column for the UPPER household. cowork-opus r0618_20260930_073114: 'Anna Dorothea / Leonard / Margaretha / Joh. Jacob' (prose table: 1, 2, 3, 4[?]). cowork-fable r0619_20260930_073114: '1 Anna Dorothea / 2 Leonard / 3 Margaretha / 4 Joh. Jacob'."
+  },
+  {
+   "reading_id": "FB395-upper-kids-birth",
+   "target": "fb125-upper-birth",
+   "text_read": "177[7/5] | Febr | 6 / 1780 | Jan. | 22 / 1784 | Mai | [1/2]9 / 178[7/9] | De[c/r] | 17",
+   "verdicts": {"line 1": "CONSISTENT: fable 1777 firm, opus 177[7/5]; Febr 6 AGREE", "line 2": "AGREE 1780 Jan. 22", "line 3": "1784 Mai AGREE; day: opus 19, fable 1[?2]9 (first digit 1, alternative 2)", "line 4": "CONSISTENT: fable 1787 firm, opus 178[7/9]; month Dec (opus) / De[c/r] (fable); 17 AGREE"},
+   "note": "p.125 upper household, Geburt. cowork-opus r0620_20260930_073114: '177[7/5] | Febr | 6 / 1780 | Jan. | 22 / 1784 | Mai | 19 / 178[7/9] | Dec | 17'. cowork-fable r0618_20260930_073115: '1777 | Febr | 6 // 1780 | Jan. | 22 // 1784 | Mai | 1[?2]9 // 1787 | De[c/r] | 17'."
+  },
+  {
+   "reading_id": "FB395-upper-kids-cop",
+   "target": "fb125-upper-cop",
+   "text_read": "1801 | Nov. | 24 | Valentin Wer[b/k/t]. / 1810 | Juli | 16 | Marg. Müller v[n]. Ke[?][?]tein. / 181[3/2] | Nov | 23 | Konrad B[o/ö][h/k][o/e/m][n]",
+   "verdicts": {"line 1": "AGREE 1801 Nov. 24 Valentin Wer? (b preferred by both; k opus alt, t fable alt)", "line 2": "AGREE 1810 Juli 16 Marg. Müller; connective v[n] both; place Ke + two unresolved tall letters + -in (opus Ke[s/f][t/l]in; fable Ke[ß/fs/ss]tein)", "line 3": "year 181 + last digit 3 preferred by both (opus alt 2; fable alts 0/9); Nov 23 AGREE; Konrad AGREE; surname opus Bo[h/k][o/e]n, fable Böhm"},
+   "note": "p.125 upper household, Copulation (wann; mit wem). cowork-opus r0619_20260930_073115: '1801 | Nov. | 24 | Valentin Wer[b/k]. / 1810 | Juli | 16 | Marg. Müller v[n] Ke[s/f][t/l]in. / 181[3/2] | Nov | 23 | Konrad Bo[h/k][o/e]n'. cowork-fable r0618_20260930_073116: '1801 | Nov. | 24 | Valentin Wer[b?]. // 1810 | Juli | 16 | Marg. Müller v[n?]. Ke[ß/fs/ss?]tein. // 181[3?] | Nov | 23 | Konrad Böhm'. Line 4 (Joh. Jacob) has no marriage entry here (both: nothing below line 3)."
+  }
+ ],
+ "conflict_updates": {
+  "C019": "30 SEP (session s0930b): THE FAMILY-BOOK HOUSEHOLD SHEET IS READ - media/395 (Familienbuch Humprechtshausen pp.124-125, registered 30 Sep under RT0045), p.124 lower block and its children on p.125, two-family blind reads (cowork-opus + cowork-fable), every control passed; readings FB395-lower-hv, -cop, -hm, -kids-names, -kids-birth, -kids-cop. WHAT BOTH FAMILIES READ: the household of 'Joh. Jacob Br[u/ü]nner', born 1787 Dec 17, and 'Margaretha Schmi[t/d]t', whose Eltern are 'Johann Schmi[t/d]t' and 'Marg. Gl[ü/ö]cker[t/d]'; Copulations-Zeit 181[4/6] Ju[l/n]i 6 (the last digit of the year SPLIT: opus 6, fable 4). Children: line 1 '[A/H]. M. Margaretha', born 181[3/9] Mai 12, with NO margin numeral; line 2, numeral 1, 'Johannes', born 181[4/6] Jan. 18 (split the same way, same hand); line 3, numeral 2, 'E[v/o]a Margaretha', born 1815 Jun 16. Marriage columns, line 1 only: '1801 | Sept | 13 | Michael Wer[b/l/h].' WHAT THIS BEARS ON - bearing, not proof: (1) the family book places the Margaretha who married a Michael Werb on 13 Sept in Jacob Brünner's household as a child of that sheet, the placement E0013 gives her. (2) She is the one child on the sheet without a margin numeral, and her year as read by both (181[3], 9 the alternative of both) falls before either reading of the parents' marriage (July 1814 or 1816) - consistent with, not proof of, a birth before her parents' marriage, which is reading (b) in this conflict's note. (3) TWO CONTRADICTIONS, RECORDED AND NOT RESOLVED: (a) the chart's life string gives her birth as 10 May 1810, but no event in record/events.json carries that date, and neither family read 1810 or 10 here - they read Mai 12, 181[3/9]; (b) the marriage year reads 1801 to both families, unhedged, while the parish register dates this marriage 13 Sept 1831 (E0011) and the groom was born 1805 (E0010) - so the cell as read cannot be the true year; either the clerk wrote 0 for 3 or both readers misread one digit. Month and day agree with E0011. NOTHING IS CLAIMED: no surname is decided, the status stands, and nothing on the chart changes. The resolves_if route is unchanged - her own baptism entry - and should now be searched at 1813 as well as 1810.",
+  "C035": "30 SEP (session s0930b): THE ROUTE THIS CONFLICT'S resolves_if NAMES IS NOW READ - Kaspar Brünner's household sheet in the Humprechtshausen family book, media/395 p.124 upper block and its children on p.125; two-family blind reads, every control passed; readings FB395-upper-hv, -cop, -hm, -kids-names, -kids-birth, -kids-cop. WHAT BOTH FAMILIES READ: Hausvater 'Kaspar' with a surname they DO NOT AGREE ON (below); Eltern 'Peter' (same unresolved surname) and 'Margaretha Scha[ff]ner', with a parenthetical '([St/M/N][a/ä][b/d]lein)'; Copulations-Zeit with its YEAR STRUCK THROUGH OR OVERWRITTEN (opus declines to read it; fable reads 177[6/4]), month Febr, day 5; Hausmutter 'Anna Ba[u/ü][n/m?]lein', Eltern 'Sigismund Ba[u/ü][n/m?]lein' and 'Agatha Sche[u/i]ring'. Children, margin-numbered 1 to 4 by both families: 1 Anna Dorothea, born 177[7/5] Febr 6, married 1801 Nov. 24 Valentin Wer[b]; 2 Leonard, 1780 Jan. 22, married 1810 Juli 16 Marg. Müller v[n]. Ke[?][?]tein; 3 Margaretha, 1784 Mai [1/2]9, married 181[3/2] Nov 23 Konrad B[o/ö]h[?][?]; 4 Joh. Jacob, 178[7/9] De[c/r] 17, no marriage entered. BEARING: the family book - a register COMPILED from the parish books, so not independent of them - enters ONE Kaspar household with ONE wife, Anna, and places the Anna Dorothea born on 6 Feb of 177[7] (the date of E0060) as that household's first child and as the bride of Valentin Werb on 24 Nov 1801 (the date of E0065/E0069). It agrees with the 1776 marriage (E0096-E0098: the groom's parents Peter and Margaretha Schäfferin; the bride's parents Sigismund Bäumlein and Agatha Schewing) and with the 1780 baptism, and it does NOT carry the 1777 baptism's 'Agnes nata Heinlein' (E0060/E0061). That is this conflict's resolution (one man, one wife, Anna) seen from a further record; it does not explain the 1777 entry, whose two-family read (update_30sep) split on exactly the mother's given name. THE SURNAME IS NOT AGREED: cowork-fable reads 'Brückner' for both Kaspar and Peter through an ink blot it names; cowork-opus leaves the two middle letters unresolved and names a doubling bar over n as possible. That is the Brünner/Brückner confusion this record already warns about - no surname is claimed from this sheet. NOTHING ON THE CHART CHANGES.",
+  "C031": "30 SEP (session s0930b): A SHEET THAT BEARS ON THIS QUESTION, AND IT IS NOT HOUSE 86. On the same family-book page (media/395, p.124-125), the upper household's fourth child is 'Joh. Jacob', born 178[7/9] De[c/r] 17 (FB395-upper-kids-names/-birth), and the lower household's Hausvater is 'Joh. Jacob Br[u/ü]nner', born 1787 Dec 17 (FB395-lower-hv) - the same given names and the same day and month on consecutive blocks of one page. IF they are one man, Jacob Brünner (ahn 166) is a son of the upper household - Kaspar and Anna Ba?nlein, the persons already at ahn 330/331 - which would make Michael Werb (82) and his wife (83) first cousins, his mother Anna Dorothea (165) being that household's first child. THAT IS AN IDENTITY ARGUMENT, NOT A READ LINK: the lower Hausvater has no 'Eltern' sub-entry, the upper household's surname cell is not agreed between the families (FB395-upper-hv), and no cross-reference on the sheet was read (the Bemerkungen column was not asked). Nothing is filled: slots 332/333 stay empty (Derek, 30 Sep: no tree expansion this session). What would make it a link: Jacob's own baptism (17 Dec 1787 by this sheet) in the Mechenried register naming his parents, or an identity block / graded conclusion that cites it."
+ }
+}

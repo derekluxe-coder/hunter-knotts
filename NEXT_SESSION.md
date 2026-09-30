@@ -2345,15 +2345,17 @@ which); all 24 controls passed ('Eltern'); provenance: the requested family answ
 LABEL (vocabulary AGREE / CONSISTENT / BOTH-HEDGED / DIVERGENT / SPLIT / UNRESOLVED, in every reading's note),
 then THREE review rounds in isolated worktrees before the write: round 1 (opus verifier, fable second opinion,
 opus record-consistency: 3 blockers, 37 fixes, 25 nits - review_results.json), round 2 on the corrections (1
-blocker, 15 fixes, 19 nits - rereview_results.json), a final check (finalcheck_results.json). The texts to be
-written are drafts_v3.json, pinned by sha256 in register.py (lock taken before reading).
+blocker, 15 fixes, 19 nits - rereview_results.json), a final check (opus + fable: 4 fixes, 12 nits, no blocker - finalcheck_results.json).
+The texts WRITTEN are drafts_v4.json = v3 + the final check's corrections, applied as suggested and verified field
+by field against v3 (every change maps to a finding) - NOT re-reviewed; pinned with geometry.json by sha256 in
+register.py, which also required night_owner QUIET and took the readings lock before reading.
 
-**TO BE REGISTERED - STATUS AT WRITING (08:23): NOTHING under record/ is written yet; drafts_v3 await the final check. The CLOSE-OUT line at the end of this section states what was actually written. Planned:** readings FB395-lower-hv/-cop/-hm/-kids-names/
+**REGISTERED (the registrar's only record/ writes, 08:42:58; routing anthropic-direct, one Claude Code CLI, night_owner QUIET):** readings FB395-lower-hv/-cop/-hm/-kids-names/
 -kids-birth/-kids-cop and FB395-upper-hv/-cop/-hm/-kids-names/-kids-birth/-kids-cop; conflict updates on
 C019, C020, C031, C034, C035 (update_30sep_2), C041; media/395 transcription + verified_against_image.
 **NO SLOT MOVED. NO PERSON ADDED.** RT0045's read is done and 334/335 are deliberately NOT filled.
 
-**WHAT THE SHEET SAYS, SHORT (every bracket is in the readings):**
+**WHAT THE SHEET SAYS, SHORT (brackets shortened here; the readings hold the full forms):**
 - UPPER household = Kaspar/Anna Ba?nlein by CONTENT (given names of both sets of parents match E0096-E0098;
   children's dates match E0060 6 Feb, E0070 22 Jan 1780, E0063 24 Nov 1801). Surname NOT agreed: fable
   "Brückner" (the named trap), opus unresolved. Marriage-year cell: opus sees a strike and declines, fable
@@ -2380,8 +2382,8 @@ C019, C020, C031, C034, C035 (update_30sep_2), C041; media/395 transcription + v
    directions (read 1801 vs register 1831; read 181[3] vs register 1810). Same method: agreed 0 and 3 from this sheet
    (e.g. "1780", "13") as controls.
 3. **Haus-Nro. cells of p.124** (never asked; the lower one holds a numeral) — C031's resolves_if needs it.
-4. **media/186:** a controlled two-family read of the bride-birth cell AND of the "Disp." column heading
-   (C019 and C020 both turn on it).
+4. **media/186:** a controlled two-family read of the bride-birth cell; and the heading of the column carrying
+   "Ohne Disp." - which is NOT in media/186's crop, so capture that register page's head first (C019, C020).
 5. Jacob Brünner's baptism BY DATE (Dec 1787 / 1789) in the Mechenried register (index E0059 has no Jacob).
 Only after 1-5 is a graded conclusion on 332/333 or 334/335 worth drafting. This session's "no tree expansion"
 was an operator note scoped to this session, not a standing rule; whether a later session may fill is for its
@@ -2404,4 +2406,14 @@ RELEASED line at 12:15 - an uncommitted scratch change the next session should e
 
 **NOT RUN:** publish.py (operator note: no public deployment). record/ changed, so the next close-out's publish is owed.
 
-**CLOSE-OUT:** (pending at writing - updated at close)
+**CLOSE-OUT (08:44):** record/ = readings.json (+12 FB395-*), conflicts.json (C019, C020, C031, C034, C035, C041:
+one update key each + media/395 in evidence), sources.json (media/395 transcription, verified_against_image, one
+caption sentence). Every other byte of the three files unchanged (register.py asserts; git diff shows only the
+structural comma re-emits); CRLF kept. integrity.py: 0 hard errors, 225 warnings right after the write - the one
+new warning was check I (the transcription's notation phrase used a literal "..."); that phrase alone was changed
+in sources.json and build_v4.py -> 224, the ffeda0d2 baseline. NO SLOT MOVED, NO PERSON ADDED; queue ledger
+untouched. The progress gate is answered by .claude/session-reports/294d68b4-2ce0-400d-b9d5-1aadb2738d14.txt.
+publish.py NOT run (operator note: no public deployment) - owed at the next close-out that may deploy; its
+media people-list check (S) has not seen media/395's new conflict citations. Reviewer side effect: one round-3
+reviewer wrote two scratch dumps to the system temp dir outside the repo (/tmp/v3dump.txt, /tmp/runs24.txt) -
+harmless, recorded. Committed and pushed with explicit paths; night_owner --close is the last act.

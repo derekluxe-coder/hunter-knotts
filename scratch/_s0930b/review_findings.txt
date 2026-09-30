@@ -1,0 +1,324 @@
+[FABLE-2nd] BLOCKER C031
+  CLAIM: A SHEET THAT BEARS ON THIS QUESTION, AND IT IS NOT HOUSE 86.
+  EVID: No reading in the drafts covers a house number; every read region starts at x>=270 or x>=895. The leftmost printed column of p.124 is headed 'Haus / Nro' (my crop of x 200-520, y 240-560 of media/395), and beside the LOWER block, below the Hausvater's age line at about x 240-285, y 1130-1160, that column carries a two-digit handwritten numeral that no reader family has seen (my eye, having seen the answers: it does not look like 86, but that is not a read). The upper block's Haus-Nro cell is empty. As drafted the headline asserts a fact about the sheet that rests on no registered read - narration, which the pin forbids.
+  FIX: Either delete 'AND IT IS NOT HOUSE 86' or replace it with what is true: 'this is p.124, a different sheet from the house-86 sheet (media/208, p.399); the Haus-Nro cell beside the lower block carries a numeral that was NOT read (outside every region) and is a target for a follow-up two-family read - it is the house number C031's resolves_if needs.'
+
+[FABLE-2nd] FIX C019
+  CLAIM: (a) the chart's life string gives her birth as 10 May 1810, but no event in record/events.json carries that date, and neither family read 1810 or 10 here
+  EVID: The 10 May 1810 is not a bare life-string artefact. persons.json (ahn 165 page, caption for media/191) records the 1831 marriage register's bride column as read at 6x on 28 Aug 2026: 'Jacob BRÜÑER et Maria Margaretha n. SCHMITT · 1810 den 10 May in Humprechtshausen'; the ahn 83 page repeats 'born 10 May 1810 ... from the parish register read at six times magnification'. It was never registered as an event (grep of events.json for 1810-05-10 finds nothing), but it is a documentary date from media/186. The contradiction is therefore between two documents - the marriage register's bride column (10 May 1810, direct read, no event) and the family book (Mai 12, 181[3/9], two-family read) - not bet
+  FIX: Rewrite (a): 'the 1831 marriage register's bride column gives her birth as 1810 den 10 May (media/186, direct read 28 Aug at 6x, recorded only in persons.json prose - never registered as an event); the family book reads Mai 12, 181[3/9]; two documents disagree by three years and two days. Registering media/186's bride-column date as an event (two-family read) is now owed.'
+
+[FABLE-2nd] FIX C019
+  CLAIM: her year as read by both (181[3], 9 the alternative of both) falls before either reading of the parents' marriage (July 1814 or 1816) - consistent with, not proof of, a birth before her parents' marriage
+  EVID: Only true for the preferred digit 3. Under the alternative 9 that both families named, 1819 falls AFTER both readings of the marriage. Further, the sheet's dates as read are mutually incompatible for one mother under EITHER 4/6 reading, which the update omits: 12 May 1813 (line 1) to 18 Jan 1814 (line 2, fable) is 8 months; 16 Jun 1815 (line 4) to 18 Jan 1816 (line 2, opus) is 7 months and puts numeral-2 Eva before numeral-1 Johannes. So at least one date on the sheet as read is wrong or one child is not this mother's, and the 1813 the bearing leans on is exactly the date that the register's 10 May 1810 would replace to make the whole sheet consistent (May 1810, Jan 1814, Jun 1815, marriage 
+  FIX: State the condition ('if the last digit is 3, as both prefer, ... ; if 9, after both') and add the chronology: 'the three children's dates as read cannot all be one mother's under either reading of the 4/6 glyph (8 months line1-line2 with 4; 7 months line4-line2 with 6); one of them is wrong as read, and the sheet's 1813 is the one the register's 1810 would correct - so this bearing is weak and is recorded as such.' Write 'Ju[l/n]i 181[4/6]' not 'July'.
+
+[FABLE-2nd] FIX C019
+  CLAIM: so the cell as read cannot be the true year; either the clerk wrote 0 for 3 or both readers misread one digit
+  EVID: A third alternative is unstated: that line 1's marriage entry is not E0011's marriage (i.e. the identification of this household/child with ahn 166/167/83 is wrong). The identification rests on 'Michael Wer[b/l/h]' + 'Sept 13' + Hausvater 'Joh. Jacob Br[u/ü]nner' + Hausmutter 'Margaretha Schmi[t/d]t' (and, already in the record, the family-book index line 'Brünner Joh. Jacob · Margar. Schmitt' quoted on the ahn 167 page). Choosing the year as the error is reasonable but is a choice. My review of the pixels (having seen the answers): the third digit is a closed oval like the 0 of '1780'/'1810' elsewhere on the sheet and unlike the open two-bump 3 of '13' two columns right; the last digit is a
+  FIX: Add the third branch and its ground: 'or line 1 is not this marriage - the identification rests on the surname fragment Wer[b/l/h], the day Sept 13 and the parents' names, not on the year'. Optionally note the 1801 immediately above as a possible copying mechanism, labelled as a hypothesis.
+
+[FABLE-2nd] FIX C035
+  CLAIM: It agrees with the 1776 marriage (E0096-E0098: the groom's parents Peter and Margaretha Schäfferin; the bride's parents Sigismund Bäumlein and Agatha Schewing)
+  EVID: The given names agree exactly; the surnames as read are variants, not agreements: sheet 'Scha[ff]ner' (both families: Schaffner) vs E0097 'Schäfferin'; sheet 'Ba[u/ü][n/m?]lein' (opus: Baunlein, 'Baumlein not excluded'; fable Ba[u/ü]nlein) vs E0096/E0098 'Bäuleinin'/'Bäumlein'; sheet 'Sche[u/i]ring' (opus Scheuring firm) vs E0098 'Schewing'. 'Agrees' flattens three surname discrepancies that a future reader of C035 needs to see, especially in a conflict whose history includes a Bäulein/Bäumlein/B[eu]llein spelling problem.
+  FIX: 'It matches the 1776 marriage in every given name (Peter, Margaretha, Sigismund, Agatha) and in the surname stems, with the compiler's spellings differing from the register's: Schaffner for Schäfferin, Ba[u/ü][n/m?]lein for Bäu(m)lein, Sche[u/i]ring for Schewing.'
+
+[FABLE-2nd] FIX C035
+  CLAIM: Copulations-Zeit with its YEAR STRUCK THROUGH OR OVERWRITTEN (opus declines to read it; fable reads 177[6/4])
+  EVID: 'Overwritten' is in neither transcript. r0618_20260930_073112 (opus): 'struck through with a heavy diagonal stroke ... three or four small characters ... Unresolvable.' r0619_20260930_073112 (fable): reads '177' clearly, last digit 6/4, and says nothing about any strike. So the two families disagree not only on the digits but on whether the cell is struck at all; the draft merges that into one registrar's phrase. My review of the pixels (x6, having seen the answers): heavy strokes do run through/over three or four digits; I can make out 1-7-7 and a final closed-bowl digit; the strike opus reports is real and fable's silence is a gap in fable's read. UNRESOLVED is the right label. The same ph
+  FIX: Attribute: 'year cell: opus reports a heavy diagonal strike-out over 3-4 small characters and declines to read; fable reports no strike and reads 177[6/4]. UNRESOLVED: the families disagree on whether the cell is struck, not only on the digits.' Drop 'overwritten' from both the C035 text and the FB395-upper-cop text_read, or mark it as the registrar's own eye, not a read.
+
+[FABLE-2nd] FIX C031
+  CLAIM: the lower household's Hausvater is 'Joh. Jacob Br[u/ü]nner', born 1787 Dec 17 (FB395-lower-hv) ... Jacob's own baptism (17 Dec 1787 by this sheet)
+  EVID: FB395-lower-hv's own text_read is '1787 | De[c/r] | 1[7]' (opus: De[c/r], 1[7?]); FB395-upper-kids-birth line 4 is '178[7/9] | De[c/r] | 17'. 'Dec 17' and '17 Dec 1787 by this sheet' flatten both hedges and hide that the two blocks may not agree on the year: the lower block reads 1787 to both, the upper 1787 (fable) / 178[7/9] (opus). My review (x4, having seen the answers): the upper block's last digit has a rounded closed top unlike the crossbarred 7s of '1777' on line 1 - 9 is at least as plausible to my eye, so the bracket must stay. The paragraph is honest that it is an identity argument, but the input it cites must carry the reads' brackets, since a 1787/1789 difference is exactly what
+  FIX: 'born 1787 De[c/r] 1[7] (FB395-lower-hv)' and 'the upper household's fourth child ... 178[7/9] De[c/r] 17'; then 'the same given names and the same day and month; the year agrees only under one of opus's two readings of the upper block'. And: 'Jacob's own baptism (De[c/r] 17 of 1787 by the lower block, 178[7/9] by the upper) in the Mechenried register'.
+
+[FABLE-2nd] FIX C031
+  CLAIM: IF they are one man, Jacob Brünner (ahn 166) is a son of the upper household
+  EVID: The paragraph takes 'the lower Hausvater = ahn 166' as given without saying on what it rests. Nothing in the drafts registers that identification; the record's support for it is (i) the family-book index line 'Brünner Joh. Jacob · Margar. Schmitt' already quoted on the ahn 167 page, (ii) this sheet's Hausmutter 'Margaretha Schmi[t/d]t' matching the register's 'Maria Margaretha n. Schmitt', and (iii) the children's line 'Michael Wer[b/l/h] Sept 13' with the 1801/1831 year problem. Item (4) of the review asks whether the paragraph is honest about being an argument: it is, for the upper-to-lower link, but it silently treats the lower-to-chart link as settled.
+  FIX: Insert one sentence before the IF: 'The lower household is taken as ahn 166 x 167 on the index line already in the record ("Brünner Joh. Jacob · Margar. Schmitt") and on this sheet's Hausmutter and Werb marriage line - itself an identification, not yet an identity block.'
+
+[FABLE-2nd] FIX FB395-upper-kids-cop
+  CLAIM: line 1: AGREE 1801 Nov. 24 Valentin Wer? (b preferred by both; k opus alt, t fable alt)
+  EVID: r0619_20260930_073115 (opus) prose: 'The year's last digit looks most like 1, but I can't rule out 7.' The drafts' own convention is 'a bracket wherever EITHER family hedged', and the registrar applied it to fable's prose-only hedge in FB395-lower-kids-cop ('fable prose allows 180[1/i]'). The same rule is not applied here, and C035 then leans on the line: 'the bride of Valentin Werb on 24 Nov 1801 (the date of E0065/E0069)'. A 1807 alternative would not match E0065.
+  FIX: Verdict: 'CONSISTENT 1801: fable firm; opus 1801 with 7 not excluded for the last digit (prose)'; C035: '180[1] Nov. 24 (opus prose: 7 not excluded) - matching E0065/E0069 under the reading both prefer'.
+
+[FABLE-2nd] NIT C019
+  CLAIM: the family book places the Margaretha who married a Michael Werb on 13 Sept in Jacob Brünner's household
+  EVID: The read is 'Michael Wer[b/l/h].' (opus b/l, fable b/l/h); the Hausvater is 'Joh. Jacob Br[u/ü]nner'. 'Werb' resolves a bracket the readers left open. Bearing language should carry the brackets it is built on.
+  FIX: 'a Michael Wer[b]' and 'Joh. Jacob Br[u/ü]nner's household'.
+
+[FABLE-2nd] NIT C019
+  CLAIM: should now be searched at 1813 as well as 1810
+  EVID: Both families named 9 as the alternative last digit (181[3/9]); and the chronology finding above makes 1810 (the register's date) the only value under which the sheet's other dates are mutually consistent. Also the update does not state the disposition of RT0045's own question (slots 334/335, parents of ahn 167, 'Johann Schmi[t/d]t' and 'Marg. Gl[ü/ö]cker[t/d]' now read but not filled).
+  FIX: 'searched at 1810 first (the register's date), then 1813, then 1819' and add one line: 'RT0045's target - the Hausmutter's Eltern - was read (FB395-lower-hm) and is NOT filled at 334/335: the household is identified only by argument (see C031 update) and Derek ordered no tree expansion this session.'
+
+[FABLE-2nd] NIT C035
+  CLAIM: month Febr, day 5 ... Children, margin-numbered 1 to 4 by both families ... Valentin Wer[b] ... the bride of Valentin Werb ... Konrad B[o/ö]h[?][?] ... Marg. Müller v[n]. Ke[?][?]tein
+  EVID: Day: opus '5[?] (S / 5 / ditto)' - hedged. Numeral 4: opus '4[?] ... could be 2 [4/2]', fable '4 faint'. 'Valentin Werb' drops the bracket in the bearing sentence. 'B[o/ö]h[?][?]' shows h unbracketed while the reading's text_read has [h/k]. 'Ke[?][?]tein' imposes fable's '-tein' ending: opus read 'Ke[s/f][t/l]in' (six letters, ending -in), fable 'Ke[ß/fs/ss?]tein' - the two families do not even agree on the letter count. Line 3 year '181[3/2]' omits fable's alternatives 0/9 (transcript: '[3/0/9]').
+  FIX: 'day [5]'; 'margin-numbered 1 to [4]'; 'the bride of Valentin Wer[b]'; 'Konrad B[o/ö][h/k][o/e/m][n]'; give both readings for the place: 'Ke[s/f][t/l]in (opus) / Ke[ß/fs/ss]tein (fable)'; '181[3/2/0/9]' in both text_read and C035.
+
+[FABLE-2nd] NIT FB395-lower-cop
+  CLAIM: a systematic difference between the two families on one letterform, recorded and not resolved
+  EVID: Fair as a record of the reads. My review of the pixels (x6 strip, having seen the answers - a review, not a vote): the disputed glyph in both places has an open top, no closed bowl and a right-hand stem descending below the line; every clear 6 on the sheet (lower-cop day '6', kids-birth line 4 '16', upper-birth line 1 '6') has a closed bowl at the bottom and a stem rising to the upper right - the mirror of it. The identical open form is the last digit of '1784' (FB395-upper-kids-birth line 3), which BOTH families read as 4 (opus: 'the looped Kurrent form of 4'; fable: 'open, u-shaped old-style 4'). That same-hand exemplar is the natural control for any re-read and is already agreed in the re
+  FIX: Add to the note: 'A same-hand exemplar exists on this sheet: the last digit of 1784 in FB395-upper-kids-birth, read 4 by both families - the control for any future re-read of the two split cells. The sheet's internal chronology (see C019) also bears on the call.'
+
+[FABLE-2nd] NIT FB395-upper-hv
+  CLAIM: SPLIT/UNRESOLVED: fable 'Brückner' through an ink blot it names; opus 'Bru[?][?]ner' ... a superscript stroke that may be a u-bow or a doubling bar over n ('Brunner')
+  EVID: Fair, and correctly no surname is claimed. My review (x5 crops of both surname lines, having seen the answers): both lines show 'Br', a u with a bow-like superscript, then a cluster - blotted in Kaspar's line, cleaner in Peter's - that contains a tall looped ascender, then 'ner'. A plain 'nn' under a doubling bar would not produce a tall ascender; a Kurrent k would. So the trap the draft names is live in the ink, not hypothetical; the label should stay exactly as drafted. Note also that the household's identity with ahn 330/331 does not depend on the surname: every given name, the 6 Feb 1777, 22 Jan 1780 and 24 Nov 1801 dates, and all four grandparents' given names match the register events.
+  FIX: No change to the verdict. Optionally add: 'the household is identified with ahn 330/331 by given names and dates, independently of how the compiler spelt the surname - so this cell says something about the compiler's spelling, not about which family it is.'
+
+[FABLE-2nd] NIT FB395-lower-kids-birth
+  CLAIM: line 1: year '181' + last digit 3 preferred by both, 9 the alternative of both ... NEITHER family read 1810 or 10 on line 1
+  EVID: Fair. My review (x4, having seen the answers): the last digit is open-topped and 3-like; 9 is not excluded; it is not the closed oval this hand uses for 0. The day reads 12 to me as well. The chronology incompatibility between lines 1, 2 and 4 (see C019 finding) belongs in this reading's note too, since it is a property of the cell block as read.
+  FIX: Add to the note: 'As read, lines 1, 2 and 4 cannot all be one mother's under either reading of line 2's last digit (8 months line 1 to line 2 with 4; 7 months line 4 to line 2 with 6, and out of numeral order). One date on this block is wrong as read; which one is not settled here.'
+
+[FABLE-2nd] NIT C035
+  CLAIM: month Febr, day 5
+  EVID: Left out as bearing: E0098 records that the entry immediately above Kaspar's on folio 39 is dated 5 Feb 1776 and E0096's clause opens 'Ibidem eodem' (same place, same [day]). If the registrar confirms on media/228 that 'eodem' refers to that 5 Feb entry, the sheet's 'Febr 5' agrees with the register's day for the 1776 marriage independently of the struck year - an agreement the update could state. E0096 currently carries only year precision, so this is a suggestion, not a defect.
+  FIX: Either verify on media/228 and add 'Febr 5 matches the day the register gives (E0096 eodem -> the 5 Feb 1776 entry of E0098)', or leave it out; do not add it unverified.
+
+[OPUS-verifier] FIX FB395-upper-kids-cop
+  CLAIM: text_read line 2: "Marg. Müller v[n]. Ke[?][?]tein." (the verdict itself says "Ke + two unresolved tall letters + -in")
+  EVID: Only fable read '-tein': 'Ke[ß/fs/ss?]tein.' Opus read 'Ke[s/f][t/l]in.' (K, e, two tall letters, i, n) and has no 'e' before '-in'. The text_read asserts t-e-i-n as agreed although one family read it. The full stop after 'v[n]' is also fable-only: opus has 'v[n] Ke...' and fable has 'v[n?]. Ke...'.
+  FIX: Do not merge the two. For example: "v[n][.] Ke[?][?][?]in." with both forms given in the verdict: opus 'Ke[s/f][t/l]in', fable 'Ke[ß/fs/ss]tein'. Carry the same fix into C035 ("Marg. Müller v[n]. Ke[?][?]tein").
+
+[OPUS-verifier] FIX FB395-upper-kids-cop
+  CLAIM: line 1 verdict "AGREE 1801 Nov. 24 ...", text_read "1801"; line 3 text_read "181[3/2]"
+  EVID: Opus, line 1 prose: "The year's last digit looks most like 1, but I can't rule out 7." Fable, line 3 prose: "a final digit I read as `3`, alternatives `[3/0/9]`". Both hedges are missing from text_read. Line 1 is CONSISTENT, not AGREE.
+  FIX: Line 1: "180[1/7]", labelled CONSISTENT (fable firm 1; opus 1 with 7 as alternative). Line 3: "181[3/2/0/9]".
+
+[OPUS-verifier] FIX FB395-upper-kids-cop
+  CLAIM: text_read surname "Konrad B[o/ö][h/k][o/e/m][n]"; C035 has "Konrad B[o/ö]h[?][?]"
+  EVID: Opus: 'Bo[h/k][o/e]n' (5 letters; prose: 'a mark above that may be an umlaut or just a flourish'). Fable: 'Böhm' (4 letters, firm). The 5-slot text_read puts fable's m into opus's vowel slot and keeps opus's n, so it admits 'Böhmn', which neither family read. C035 uses a different form again and drops opus's [h/k]. The verdict gives no vocabulary label.
+  FIX: Use one form in both places, e.g. "B[o/ö][h/k][on/en/m]", or give both readings separately. Label it: fable's firm 'Böhm' is not among opus's alternatives and opus is not firm, so none of AGREE/CONSISTENT/SPLIT applies (see the vocabulary finding).
+
+[OPUS-verifier] FIX FB395-lower-kids-cop
+  CLAIM: verdict year "AGREE 1801, unhedged by both (fable prose allows 180[1/i] for the last digit only)"; text_read "1801 | Sept | 13"; verdict "month/day AGREE Sept 13"
+  EVID: The verdict contradicts itself. Fable's prose gives "Alternative: `180[1/i]`", and opus writes "The last digit has a dot-like mark at its top and looks a bit like 'i'". Fable also hedges the month: "Alternative for the last letter: t [t/l]". text_read drops both hedges. The name verdict "AGREE Michael Wer?" is labelled AGREE although both families hedged the final letter ([b/l] and [b/l/h]).
+  FIX: text_read: "180[1/i] | Sep[t/l] | 13 | Michael Wer[b/l/h]." Year: '180' unhedged by both; last digit 1, fable alternative i. Drop AGREE on the name. Correct C019 (3b), "the marriage year reads 1801 to both families, unhedged", to "the '180' is unhedged by both". The 0-for-3 argument rests on the 0, so it survives.
+
+[OPUS-verifier] FIX FB395-lower-kids-cop
+  CLAIM: note quotes cowork-fable r0620_20260930_073110 as '1801 | Sept | 13 | Michael Werb[?] [b/l/h]. | (empty) - remaining lines empty'
+  EVID: The runs.json answer is '1801 | Sept | 13 | Michael Werb[?] [b/l/h]. | (empty) — remaining lines empty'. The draft has a hyphen where the answer has an em dash (U+2014), so the quote is not character-exact.
+  FIX: Paste the runs.json answer verbatim, em dash included.
+
+[OPUS-verifier] FIX FB395-upper-cop
+  CLAIM: note quotes cowork-fable r0619_20260930_073112 as 'col1 177[6/4] | col2 Febr | col3 5'
+  EVID: The runs.json answer is 'col1 `177[6/4]` | col2 `Febr` | col3 `5`'. The draft drops all six backticks.
+  FIX: Paste the runs.json answer verbatim, backticks included.
+
+[OPUS-verifier] FIX FB395-upper-cop
+  CLAIM: text_read "[year struck through / overwritten: opus unresolvable; fable 177[6/4]]"; C035: "Copulations-Zeit with its YEAR STRUCK THROUGH OR OVERWRITTEN"
+  EVID: Only opus reports a strike-out ("struck through with a heavy diagonal stroke ... something like `1[?] 2[?] [?]`"). Fable reports no strike and reads '177[6/4]' (its prose first renders it '17[?]7[?]', then says '177' clearly). Neither transcript says 'overwritten'. My own look (a review, not a vote): a heavy diagonal crosses the cell, and I cannot tell a strike-out from a digit's descender joined by the flourish coming from the name column.
+  FIX: Attribute the observation instead of stating it as fact: "[opus: struck through, unresolvable (glimpses 1[?] 2[?] [?]); fable: 177[6/4], no strike reported]". Remove 'overwritten' in both the reading and C035.
+
+[OPUS-verifier] FIX FB395-upper-cop
+  CLAIM: verdict "month: AGREE Febr (opus: F, D possible; fable: F, S possible)"; "day: CONSISTENT: fable 5; opus 5[?]"; text_read "| Febr | 5"
+  EVID: Both families hedged the capital, so AGREE contradicts _what ("AGREE = same reading, no hedge either side"). text_read also drops both hedges. The day is labelled CONSISTENT, but text_read leaves '5' unbracketed, against _what's "it stays bracketed". Opus gives '[S / 5 / ″]' as alternatives.
+  FIX: text_read: "[F/D/S]ebr | [5/S/″]" (or at least "[5]"). Change the month label from AGREE. Carry both into C035 ("month Febr, day 5").
+
+[OPUS-verifier] FIX FB395-lower-cop
+  CLAIM: verdict "LAST DIGIT SPLIT - opus prefers 6 and does not exclude 4, fable reads 4 firm"; C019: "(the last digit of the year SPLIT: opus 6, fable 4)"
+  EVID: _what defines SPLIT as 'the two firm readings differ'. Opus is not firm: its answer is '181[6?/4?]' ("reads most like 6, but 4 can't be ruled out"). Fable reads '1814' with "alternatives considered: none plausible". One family is firm and the other has that reading among its alternatives, which is CONSISTENT by definition. C019's 'opus 6' presents a hedged preference as a firm reading. The true split, with both firm, is only lower-kids-birth line 2 (opus 1816, fable 1814).
+  FIX: Label CONSISTENT on 4 and record that opus prefers 6. In C019, write "181[4/6] (fable 4 firm; opus prefers 6, 4 not excluded)". Keep "same direction" as a preference pattern, not "a systematic split".
+
+[OPUS-verifier] FIX FB395-lower-cop
+  CLAIM: text_read "181[4/6] | Ju[l/n]i | 6"; month verdict "both prefer Juli; opus does not exclude Juni"
+  EVID: Both families hedged the second letter: opus 'J[u?]l[i?]', fable 'J[u/a?]li' ("alternative reading `a` [u/a?]"). Opus also hedged the final i. text_read writes 'Ju' and 'i' unbracketed, and the verdict omits fable's u/a. On the day, fable's final line has '6t[?]', but text_read keeps only '6'. Opus saw "a small raised stroke ... I can't resolve".
+  FIX: text_read: "181[4/6] | J[u/a][l/n][i] | 6[t?]". Add fable's u/a alternative to the month verdict. C019's "(July 1814 or 1816)" should read "Ju[l/n]i".
+
+[OPUS-verifier] FIX FB395-lower-hm
+  CLAIM: text_read "Margaretha Schmi[t/d]t / Eltern / Johann Schmi[t/d]t / Marg. Gl[ü/ö]cker[t/d]"; verdict "Schmi?t (twice): CONSISTENT: opus 'tt' (alt dt/ll), fable [d/t]t"
+  EVID: Opus's prose headers are "Margaretha Sch[m]i[tt]" and "Johann Sch[m]i[tt]" ("minims that I read as m"), so the m is bracketed. It says the final pair "could also be 'dt' or 'll'", and of Glückert: "The flourish could be just an ending stroke, or it could hide a further 's' or 'in'." text_read drops the [m] hedge, the ll alternative and the s/in ending, and the Gl?cker? verdict omits s/in. CONSISTENT needs one family firm, but opus hedges in prose, so both are hedged.
+  FIX: text_read: "Margaretha Sch[m]i[tt/dt/ll] / Eltern / Johann Sch[m]i[tt/dt/ll] / Marg. Gl[ü/ö]cker[t/d][s/in?]". Relabel per the vocabulary finding. Carry the change into C019's "Johann Schmi[t/d]t" and "Marg. Gl[ü/ö]cker[t/d]".
+
+[OPUS-verifier] FIX FB395-lower-kids-birth
+  CLAIM: text_read line 1 "181[3/9] | Mai | 12"; verdict "12 AGREE (fable: 2, possibly 8)"
+  EVID: Fable hedged the second digit: "Day: 1 followed by 2 [2, possibly 8, but the lower loop reads as 2]". text_read drops it, and AGREE contradicts _what, since fable hedged. Opus also softly hedges the first digit ("the first stroke is looped, but I'm fairly sure it's 1").
+  FIX: text_read "1[2/8]", labelled CONSISTENT (opus 12 firm; fable 2 with 8 as alternative). In C019, "born 181[3/9] Mai 1[2/8]".
+
+[OPUS-verifier] FIX FB395-lower-kids-names
+  CLAIM: verdict "line 1: AGREE 'A. M. Margaretha' ... fable's prose allows H"; "margin numerals: BOTH report '1' beside Johannes and '2' beside Eva Margaretha and NONE beside line 1"
+  EVID: Fable hedged the initial ([A / H]), so the label is CONSISTENT, not AGREE; text_read is already right. On the numerals, only opus's layout shows line 1 unnumbered. Fable says nothing about line 1 and only names numerals on lines 2 and 3, so silence is being reported as a statement. My look (a review): the numeral cell beside 'A. M.' is blank; I see only a speck on the ruled line. The quoted fable prose is also not exact: fable wrote 'the margin numerals "1" and "2" noted separately'.
+  FIX: Line 1: CONSISTENT. Numerals: "opus shows 1 and 2 beside lines 2-3 and none on line 1; fable reports 1 and 2 beside lines 2-3 and is silent on line 1". Restore fable's inner quotation marks. C019 point (2) relies on this, so reword it the same way.
+
+[OPUS-verifier] FIX FB395-upper-hv
+  CLAIM: text_read "Kaspar Bru[?][?]ner / Eltern / Peter B[?][?][?]ner / Margaretha Scha[ff]ner / ([St/M/N][a/ä][b/d]lein)-"; verdicts "Kaspar, Eltern, Peter, Margaretha: AGREE", "Schaffner: CONSISTENT: fable firm", "SPLIT/UNRESOLVED"
+  EVID: Fable hedged the capital of Kaspar ("Kurrent K [alt: C?]"), so it is not AGREE. On the surname, fable reads "u with a diacritic hook above (ü)" where opus has plain 'u', a split that text_read's 'Bru' hides. Fable is not firm on Schaffner: "two long descending strokes read as 'ff' [alt: 'ſſ'?]" (and ſſ gives 'Schassner'). Opus prose also has [ff/ſf/?]. On the parenthetical, opus's prose has "b or l" and "l-e-i-n or l-e-i-n-?"; text_read's [b/d] drops the l and the trailing [?]. 'SPLIT/UNRESOLVED' is not a vocabulary label: opus declines the middle letters, which makes it UNRESOLVED.
+  FIX: text_read: "[K/C]aspar Br[u/ü][?][?]ner / Eltern / Peter B[i/r/u][?][?]ner / Margaretha Scha[ff/ſſ/ſf]ner / ([St/M/N][a/ä][b/d/l]lein[?])-". Labels: UNRESOLVED for both surnames, not CONSISTENT for Schaffner. Carry the parenthetical and Schaffner changes into C035.
+
+[OPUS-verifier] FIX FB395-upper-kids-names
+  CLAIM: text_read "1 Anna Dorothea / 2 Leonard / 3 Margaretha / 4 Joh. Jacob"; verdict "last one 4[4/2]; fable 4 faint"
+  EVID: Both families hedged numeral 4. Opus: "looks most like 4, but it could be 2 [4/2]". Fable: "reads as 4[? 4/h-shaped stroke]", which is a hedge, not just 'faint'. text_read writes '4' unbracketed.
+  FIX: text_read "[4/2] Joh. Jacob". Verdict: "fable 4[? 4/h-shaped stroke]". In C035, "margin-numbered 1 to [4] by both families".
+
+[OPUS-verifier] FIX FB395-upper-kids-birth
+  CLAIM: line 4 verdict "month Dec (opus) / De[c/r] (fable)"; text_read "178[7/9] | De[c/r] | 17"
+  EVID: Opus's prose: "Row 4, month: It is written 'Dec' or 'Dez'". The z alternative is dropped. Line 3's day ([1/2]9: opus 19, fable 1[?2]9) has no label; under the vocabulary it is CONSISTENT.
+  FIX: text_read "De[c/r/z]". Label the line 3 day CONSISTENT. Carry the month into C035 and C031 ("178[7/9] De[c/r] 17").
+
+[OPUS-verifier] FIX FB395-lower-hv
+  CLAIM: note: "This Hausvater has no 'Eltern' sub-entry."; C031: "the lower Hausvater has no 'Eltern' sub-entry"
+  EVID: Neither reader was shown that area. geometry.json gives the read region as [270,985,660,150], so y 985-1135 only; both transcripts describe a single band. The claim is the registrar's eye, while _what says no eye was applied. My look (a review): the Name cell below 'Joh. Jacob Brunner' (x~500-913, y~1135-1450) is blank.
+  FIX: Mark it "registrar's eye, not a two-family read (verifier's review concurs: cell blank)", or put the area before both families as a logged negative. C031 uses it as an argument, so the attribution must travel with it.
+
+[OPUS-verifier] FIX C019
+  CLAIM: "her year as read by both (181[3], 9 the alternative of both) falls before either reading of the parents' marriage (July 1814 or 1816)"; also "born 1787 Dec 17"; "Copulations-Zeit 181[4/6] Ju[l/n]i 6 (... SPLIT: opus 6, fable 4)"
+  EVID: Both families gave 9 as an alternative. 1819 falls after both 1814 and 1816, so "falls before either reading" holds only for the preferred 3. 'July' drops the Ju[l/n]i hedge. The Hausvater date drops the hedges in FB395-lower-hv's own text_read, "1787 | De[c/r] | 1[7]". The SPLIT label is wrong (see FB395-lower-cop). Separately, "which is reading (b)": reading (b) in the note is that she carried her mother's name. A birth before the marriage would support it but is not the same thing.
+  FIX: "on the preferred digit (3) her year falls before either reading of the parents' marriage (Ju[l/n]i 1814 or 1816); on the alternative both give (9) it falls after". Use "1787 De[c/r] 1[7]". "consistent with ... a pre-marital birth, which would support reading (b)". Carry in the fixes from the kids-birth, kids-cop and hm findings.
+
+[OPUS-verifier] FIX C035
+  CLAIM: "It agrees with the 1776 marriage (E0096-E0098: the groom's parents Peter and Margaretha Schäfferin; the bride's parents Sigismund Bäumlein and Agatha Schewing)"
+  EVID: The sheet as read gives 'Scha[ff]ner' (E0097: 'Schäfferin'), 'Ba[u/ü][n/m?]lein' (E0098: 'Bäumlein', matched only through opus's m alternative) and 'Sche[u/i]ring' (E0098: 'Schewing', where -uring and -wing differ in letters). The given names Peter, Margaretha, Sigismund and Agatha agree; the surnames are close forms, not agreement.
+  FIX: "Its given names agree with the 1776 marriage (E0096-E0098); its surnames are close variants of the register's (Scha[ff]ner/Schäfferin, Ba[u/ü][n/m]lein/Bäumlein, Sche[u/i]ring/Schewing)".
+
+[OPUS-verifier] FIX C035
+  CLAIM: "married 1801 Nov. 24 Valentin Wer[b]"; "married 181[3/2] Nov 23 Konrad B[o/ö]h[?][?]"; "cowork-fable reads 'Brückner' for both Kaspar and Peter through an ink blot it names"; "split on exactly the mother's given name"
+  EVID: The first two drop hedges in the readings (opus 180[1/7]; Wer[b/k/t]; fable's 0/9 year alternatives; opus [h/k]), and the Konrad form does not match the reading's text_read. Fable names the blot only on Kaspar's line and calls Peter's "same construction as line 1 but cleaner". C035 update_30sep records a split on TWO cells, the father's surname initial (Brünner/Grünner[?]) and the mother's given name.
+  FIX: Quote each reading's corrected text_read verbatim. Write "through an ink blot it names on Kaspar's line". Change "split on the father's surname initial and, decisively here, the mother's given name".
+
+[OPUS-verifier] FIX C031
+  CLAIM: "the lower household's Hausvater is 'Joh. Jacob Br[u/ü]nner', born 1787 Dec 17 ... the same given names and the same day and month"; "Kaspar and Anna Ba?nlein, the persons already at ahn 330/331"
+  EVID: Opus read the lower Hausvater's cells as 'De[c/r] | 1[7?]', and the upper child's month carries opus's c/z hedge. The 'same day and month' holds on preferred readings only. The upper household is equated with ahn 330/331 flatly, although FB395-upper-hv's surname is UNRESOLVED and C035's own update says "no surname is claimed from this sheet".
+  FIX: "born 1787 De[c/r] 1[7]" and "the same day and month on preferred readings". Write "the upper household, which C035's update matches to ahn 330/331 by the children's dates (surname cell not agreed)".
+
+[OPUS-verifier] FIX drafts._what (verdict vocabulary)
+  CLAIM: "AGREE = same reading, no hedge either side; CONSISTENT = one family firm, the other hedged ...; SPLIT = the two firm readings differ; UNRESOLVED = at least one family declines"
+  EVID: The vocabulary has no label for cases where BOTH families hedge. The drafts handle them inconsistently: AGREE for the lower-hv name ('including the same u/ü hedge'), the lower-kids-cop name and the upper-cop month; CONSISTENT for lower-hm Schmi?t; no label for upper-hm Ba?nlein, the upper-kids-cop surname and the upper-kids-birth line 3 day; and a made-up 'SPLIT/UNRESOLVED' for upper-hv.
+  FIX: Add a label for both-hedged cases (e.g. BOTH-HEDGED with the shared and differing alternatives listed) and apply it. Never use AGREE where either family hedged, as _what already requires.
+
+[OPUS-verifier] NIT FB395-upper-hv
+  CLAIM: note: "his age cells are empty"; FB395-lower-hm note: "her own age cells are blank"
+  EVID: Neither read region covered those cells. The upper-hv region starts at x 450, and the Hausvater Alter columns run x≈290-498. The lower-hm region ends at x 1530, and the Hausmutter Alter columns run x≈1505-1690. No transcript mentions them. My look (a review): both look blank.
+  FIX: Attribute them to the registrar's eye, or drop them.
+
+[OPUS-verifier] NIT C031
+  CLAIM: "A SHEET THAT BEARS ON THIS QUESTION, AND IT IS NOT HOUSE 86."
+  EVID: No reader read the Haus-Nro column. My look (a review): the upper block's Haus-Nro cell is blank, and the lower block's (x≈240, y≈1140) holds a numeral that looks like '15'. The basis for 'not house 86' is not stated; if it is the page number (house 86 is p.399 per C031's new_evidence_30aug), say so.
+  FIX: State the basis ("p.124, not the p.399 sheet of house 86; the Haus-Nro cells were not read").
+
+[OPUS-verifier] NIT FB395-lower-hv
+  CLAIM: verdict "right-edge fragment: fable only; outside the cell - the read region runs to x 930, past the rule (~x 918) into the Copulations-Zeit column"; also "name: AGREE letter for letter including the same u/ü hedge"
+  EVID: The claim HOLDS on measurement. Column darkness (255-gray, mean over y 985-1135): cell x 883-913 ≤6.1; a DOUBLE rule with peaks 216.6 at x=916 and 182.9 at x=921 (trough 52.6 at x=919); region edge 270+660=930. In 15-row blocks the cell strip x 880-913 is ≤8.8 everywhere, the rule 111-151, and the strip x 923-930 111.7 at y 1060-1075. A zoom shows that ink is the leading '1' of the Copulations-Zeit year. Opus reports four columns and no fragment, so 'fable only' is right. The rule is double, x 914-922, not one rule at ~918. The name's AGREE label is covered by the vocabulary finding. Opus's soft hedge on the year ("fairly confident about the 8, but it is a little compressed") is not reflecte
+  FIX: "past the double rule (x 914-922)"; optionally note opus's remark on the 8.
+
+[OPUS-verifier] NIT FB395-lower-kids-birth
+  CLAIM: line 4 verdict "AGREE 1815 | Jun | 16 (fable 'Jun.')"; text_read "Jun"
+  EVID: Opus explicitly says "I can't see a closing letter or full stop", while fable reads 'Jun.' with a period. That is a one-character difference labelled AGREE.
+  FIX: text_read "Jun[.]"; month label CONSISTENT on 'Jun', with the period fable-only.
+
+[OPUS-verifier] NIT C019
+  CLAIM: "line 3, numeral 2, 'E[v/o]a Margaretha', born 1815 Jun 16"; "(split the same way, same hand)"
+  EVID: The names readers count written lines (Eva on line 3). The birth readers count ruled lines (1815 on line 4, line 3 empty). The name-date-marriage pairing across separate crops is registrar geometry, not something a reader said. My look (a review) confirms the pairings in both blocks share rows (Eva ↔ 1815; A. M. Margaretha ↔ 1813 ↔ 1801 Sept 13; upper rows 1-4 ↔ births ↔ marriages 1-3). 'Same hand' is also not in any transcript.
+  FIX: Say the pairing is by shared row position (registrar's layout; verifier's review concurs), and number lines consistently. Drop 'same hand' or attribute it.
+
+[OPUS-verifier] NIT FB395-upper-hm
+  CLAIM: verdict "Ba?nlein (twice): ... both take the mark over the u as a u-bow or umlaut without deciding"
+  EVID: Fable leans ("reads as the standard u-bow rather than two umlaut dots, so I take it as plain u") while still bracketing. The item has no vocabulary label. Otherwise the reading is clean: text_read 'Ba[u/ü][n/m?]lein' and 'Sche[u/i]ring' carry every hedge, and Scheuring's CONSISTENT label is correct.
+  FIX: "both bracket u/ü; fable leans to a plain u-bow". Add a label per the vocabulary finding.
+
+[OPUS-verifier] NIT FB395-upper-hv
+  CLAIM: text_read "Peter B[?][?][?]ner"
+  EVID: Opus gave alternatives for the second letter, 'B[i/r/u][?][?]ner' ("looks more like 'i' or 'r' than 'ru'"). Replacing them with [?] loses them.
+  FIX: "Peter B[i/r/u][?][?]ner" (fable: Brückner).
+
+[OPUS-record] BLOCKER C031
+  CLAIM: "IF they are one man, Jacob Brünner (ahn 166) is a son of the upper household ... which would make Michael Werb (82) and his wife (83) first cousins"
+  EVID: record/conflicts.json C020 (status NARROWED, subject ahn 82, question 'Were Michael Werb and his wife blood relatives') already records the opposite position, citing E0011's 'Ohne Disp. getraut': "Catholic canon law required a dispensation for marriage within the prohibited degrees ... Its explicit absence is a positive statement by the parish that no such impediment existed", and its note says "It does exclude close kinship." The C031 draft never mentions C020, and the batch has no C020 update. Registered as drafted, the record would hold two unreconciled statements about 82 and 83.
+  FIX: Cite C020 in the C031 update and add a C020 update. State the tension openly: either the two Joh. Jacobs are different men, or C020's reading of 'Ohne Disp.' as a consanguinity statement is wrong (for example, it refers to dispensation from the banns; C020 asserts the meaning without a read of the column heading). Record C020 as the excluded alternative any future graded conclusion on 332/333 must answer.
+
+[OPUS-record] BLOCKER C019
+  CLAIM: "(a) the chart's life string gives her birth as 10 May 1810, but no event in record/events.json carries that date, and neither family read 1810 or 10 here"
+  EVID: First half confirmed: persons.json IAEDA79D8AB (ahn 83) life_string is '10 May 1810, Humprechtshausen – aft. 1880 Indiana'. Second half is literally true: events.json has no '1810' anywhere, the only ahn-83 events are E0011 and E0013, and readings.json has no reading on media/186. But the date is sourced. sources.json, media/186 caption: "Right leaf, the bride: Maria Margaretha, of Humprechtshausen, daughter of JACOB BRÜNER and MARIA MARGARETHA nata SCHMITT, born 10 May 1810 in Humprechtshausen ... read at magnification, 28 Aug 2026." The same statement is in persons.json notes and in prose.json/log.md ('already settled at six times ... the bride's birth 10 May 1810'). The 1854 Oldenburg man
+  FIX: Rewrite (a) along these lines: "the 1831 marriage entry (media/186, the entry of E0011/E0013) gives the bride's birth as '1810 den 10 May in Humprechtshausen' (caption read 28 Aug 2026; never registered as an event or a controlled reading), and the 1854 manifest (media/181) gives her age as 44; the family book as read by both families gives Mai 12, 181[3/9]." That makes it a disagreement between two documents, not an unsourced chart date. Optionally note it as owed: a controlled two-family read of that cell and an event for it.
+
+[OPUS-record] FIX C041
+  CLAIM: C035 draft: "It agrees with the 1776 marriage (E0096-E0098: the groom's parents Peter and Margaretha Schäfferin ...)", and it mentions "a parenthetical '([St/M/N][a/ä][b/d]lein)'" without naming C041. No C041 update is drafted.
+  EVID: C041 (OPEN, severity high, ahn 661) asks "Petrus Brünner's wife — Stäublein or Schäffer?". Its update_20sep says "WHAT WOULD NOW SETTLE THIS: the Humprechtshausen Familienbuch household sheet for Peter Bruenner, which states a householder's own parents and his wife" and flags the index's 'Marg. SCHAFFNER' as a live third reading. FB395-upper-hv reads Kaspar's Eltern as 'Peter ... / Margaretha Scha[ff]ner / ([St/M/N][a/ä][b/d]lein)-' (fable 'Stä[b/d]lein'). That is the family book writing C041's other surname beside the Schaffner name. My eye, as a review only, sees the parenthetical as '(Stäblein)'. Saying the sheet 'agrees with' E0097's 'Schäfferin' leaves out the one feature of the cell th
+  FIX: Add a C041 update citing FB395-upper-hv: the family book gives Kaspar's mother as Margaretha Scha[ff]ner with the parenthetical (Stä[b/d]lein) (fable) / ([St/M/N?]ablein) (opus). Bearing, not a claim. In C035, change 'agrees' to 'agrees on the given names; the mother's surname cell carries both Schaffner and a parenthetical read as Stä?lein, see C041'. Add C041 to the source note's 'Evidence banked on' list.
+
+[OPUS-record] FIX C034
+  CLAIM: C035 draft: "places the Anna Dorothea born on 6 Feb of 177[7] (the date of E0060) as that household's first child and as the bride of Valentin Werb on 24 Nov 1801". No C034 update is drafted.
+  EVID: C034 (OPEN, 'no longer load-bearing', ahn 165) asks "Is the Anna Dorothea Brünner baptised 6 Feb 1777 at Humprechtshausen the woman who married Valentin Werb ...?" Its 'against' reads "No document read so far connects the 1777 infant to the ... marriage entry." FB395-upper-kids-names/-birth/-cop put '177[7/5] Febr 6' and '1801 Nov. 24 Valentin Wer[b/k/t]' on the same numbered child line. That is exactly the link C034 says is missing, and the C035 draft states it without banking it on C034.
+  FIX: Add a C034 update: the family book joins the Feb 6 177[7/5] birth and the 24 Nov 1801 Werb marriage in one child entry. It is a compiled register (the C035 draft's own caveat), the year's last digit is hedged 7/5 by opus, and it is bearing, not closure. Add C034 to the source note's list.
+
+[OPUS-record] FIX FB395-lower-hm
+  CLAIM: The drafts never mention RT0045's question or slots 334/335. C019: "NOTHING IS CLAIMED ... nothing on the chart changes". C031: "Nothing is filled: slots 332/333 stay empty".
+  EVID: routes_log.jsonl line 45, RT0045 (the route media/395 is registered under): slot 334, person_ahn 167, question "Who were the parents of the Hausmutter of the lower household on ... p.124 ...? A two-family blind read of her Eltern sub-entry fills slots 334/335 if the household is identified as ahn 166/167." FB395-lower-hm is that read ('Johann Schmi[t/d]t / Marg. Gl[ü/ö]cker[t/d]'). Slots 334 and 335 are open in queue_ledger.json and absent from persons.json. persons.json already carries ahn 167 as 'Maria Margaretha Schmitt', which matches the Hausmutter as read, but no draft says so.
+  FIX: In the FB395-lower-hm note and in C019, cite RT0045 and state the route's outcome: Eltern read as above; slots 334/335 not filled, with the reason (the lower household is not yet formally identified as 166×167 by an identity block or graded conclusion; surname letters hedged; plus whatever instruction applies). Note that the Hausmutter as read matches chart ahn 167.
+
+[OPUS-record] FIX C035
+  CLAIM: "THE ROUTE THIS CONFLICT'S resolves_if NAMES IS NOW READ - Kaspar Brünner's household sheet ..." and "the family book ... enters ONE Kaspar household with ONE wife, Anna"
+  EVID: C035 resolves_if asks for "household sheets for BOTH Casparus Bruenner entries", and update_31aug says the index lists 'Casparus Bruenner' and 'Casparus Bruener' separately. E0075/E0104 record that the index numbers for 'Brünner Kaspar / Anna Bäumlein — 22. 19. etc. 137. et. 24.' are Familientafel numbers that have never been mapped to pages, so nothing ties p.124 to that index entry. The sheet's own surname is not agreed (fable 'Brückner'), and media/223 shows a real Brückner household (Andreas Brückner, parents Johann Brückner and Barbara Schmitt) in this same book. 'ONE Kaspar household' is the index finding (update_31aug_2), not something one sheet can show.
+  FIX: Say ONE sheet was read and that it is identified by content (Kaspar + Anna Ba?nlein + Eltern Peter/Margaretha Scha[ff]ner and Sigismund/Agatha Sche[u/i]ring, matching E0096-E0098 and the index line 'Bruenner Peter / Marg. Schaffner'), not by its surname or an index number. Drop 'Kaspar Brünner's household sheet' as a flat label (for example, 'the Kaspar/Anna Ba?nlein sheet'). Attribute 'one Kaspar household' to update_31aug_2. Say the resolves_if route is advanced, not completed.
+
+[OPUS-record] FIX C031
+  CLAIM: "A SHEET THAT BEARS ON THIS QUESTION, AND IT IS NOT HOUSE 86."
+  EVID: None of the 12 readings covers a house number. p.124 has a 'Haus Nro.' column left of every read region (lower-hv starts at x 270). My eye, as a review only: the upper block's Haus-Nro. cell looks blank, and the lower block's carries a number that looks like '15', which no reader was asked. House 86's sheet is p.399 (E0045, media/208), and E0104 shows sheets are not ordered by house number, with one house able to span several sheets (media/211 and 212 are both house 32½).
+  FIX: Either run a two-family read of the two Haus-Nro. cells before asserting a house, or reword: 'a different sheet (p.124; house 86's sheet is p.399, E0045); its Haus-Nro. cell was not read'.
+
+[OPUS-record] FIX C031
+  CLAIM: The draft says the sheet 'BEARS ON THIS QUESTION' but spells out only the first-cousin consequence.
+  EVID: C031's question is whether Johannes Brünner the shepherd of house 86 is an ancestor of Jacob Brünner (166). The existing record already supplies the chain: E0097 makes Petrus (660) Kaspar's (330) father, and C040's resolution says 'Joannes Brünner the shepherd IS the father of Petrus Brünner'. So under the draft's IF, the shepherd would be Jacob's great-grandfather. That is the direct bearing on C031, and the draft does not state it. The draft also takes a second identity step silently: that the lower Hausvater IS ahn 166. RT0045 itself calls it only 'the household that may be ahn 166 x ahn 167'.
+  FIX: State the chain with ids (E0097, C040 resolution) as a conditional, and name both identity steps: lower Hausvater = ahn 166, and upper child 4 = lower Hausvater.
+
+[OPUS-record] FIX C019
+  CLAIM: C019 draft cites the family book's placement as bearing on the surname question. In the same batch the C035 draft says the family book is "a register COMPILED from the parish books, so not independent of them".
+  EVID: Existing C019 update_30aug says "A SECOND INDEPENDENT RECORD CALLS HER SCHMITT ... a different document, compiled separately from the 1831 marriage register", and C019's status 'OPEN — EVIDENCE NOW FAVOURS SCHMITT' partly rests on that. Registering the C035 draft's caveat while the C019 draft stays silent leaves the record calling the same book independent in one conflict and dependent in another.
+  FIX: Put the same compiled-source caveat in the C019 update and say it qualifies update_30aug's 'independent'. Or, if the registrar does not hold that view, soften the C035 wording. Either way, make the two agree.
+
+[OPUS-record] NIT C035
+  CLAIM: "It agrees with the 1776 marriage ... and with the 1780 baptism" (no id)
+  EVID: The 1780 Leonhard baptism is E0070 (baptism, 1780-01-22, quote 'Leonardus filius legitimus Caspari Brünner et Anna nata Beumleinin'). It matches upper-kids line 2 '1780 | Jan. | 22'.
+  FIX: Cite E0070.
+
+[OPUS-record] NIT C035
+  CLAIM: "as the bride of Valentin Werb on 24 Nov 1801 (the date of E0065/E0069)"
+  EVID: E0065 and E0069 are parentage events that carry the date. The marriage itself is E0063 (type marriage, person_ahn 164, spouse_ahn 165, 1801-11-24).
+  FIX: Cite E0063 for the marriage (E0065/E0069 can stay as the parentage events).
+
+[OPUS-record] NIT C035
+  CLAIM: "whose two-family read (update_30sep) split on exactly the mother's given name"
+  EVID: C035 update_30sep: "THEY SPLIT ON TWO CELLS: the father's surname initial (opus 'Brünner'; fable 'Grünner[?]') and the mother's given name (opus 'Agnetis'; fable 'Annae')."
+  FIX: 'split on the mother's given name (and on the father's surname initial)'.
+
+[OPUS-record] NIT C035
+  CLAIM: Hedges are dropped in the conflict texts: C019/C031 "born 1787 Dec 17"; C035 "Valentin Wer[b]" and "Konrad B[o/ö]h[?][?]".
+  EVID: The drafts' own text_read values: FB395-lower-hv '1787 | De[c/r] | 1[7]'; FB395-upper-kids-cop 'Valentin Wer[b/k/t].' and 'Konrad B[o/ö][h/k][o/e/m][n]'. The drafts' own convention says to bracket wherever either family hedged.
+  FIX: Carry the text_read brackets into the conflict texts verbatim.
+
+[OPUS-record] NIT C019
+  CLAIM: "consistent with, not proof of, a birth before her parents' marriage, which is reading (b) in this conflict's note"
+  EVID: C019 note's reading (b) is "the bride legally carried her mother's name". A pre-marital birth is one way (b) would hold, not the text of (b).
+  FIX: Quote (b) as written and say a birth before the parents' marriage is one mechanism for it.
+
+[OPUS-record] NIT C019
+  CLAIM: The draft equates the family book's "[A/H]. M. Margaretha" with the bride without comment.
+  EVID: E0011 has 'Maria Margaretha', and the register's name column (C019 positions) has 'Maria Marg: Schmitt'. The index has 'M. Marg. Schmitt' (C019 update_30aug). The sheet reads '[A/H]. M. Margaretha', an extra leading initial.
+  FIX: Note the given-name form as read and that it differs from the register's.
+
+[OPUS-record] NIT C019
+  CLAIM: "The resolves_if route is unchanged - her own baptism entry - and should now be searched at 1813 as well as 1810."
+  EVID: This is an inference, labelled as such. E0059 (the Brünner-section baptism index) lists the Margaretha candidates at folios 22, 113, 47 and 180. Folio 97 is 1777 (E0060), 107 is 1780 (E0070) and 227 is 1805 (media/188), so none of those folios falls in 1810-1813. C019 update_30aug_2 says the Schmitt section is unchecked.
+  FIX: Add that the Brünner index as transcribed offers no 1810-1813 Margaretha, so the search runs by date in 03160 or through the unchecked Schmitt section.
+
+[OPUS-record] NIT C031
+  CLAIM: "What would make it a link: Jacob's own baptism (17 Dec 1787 by this sheet) in the Mechenried register naming his parents"
+  EVID: E0059, the Brünner-section index used to locate E0060 (fol. 97) and E0070 (fol. 107), lists no Jacob or Joh. Jacob in either Brünner group as transcribed.
+  FIX: Note that the index lookup as transcribed does not carry him, so the baptism has to be sought by date, and that his absence from the Brünner section may itself bear on the surname.
+
+[OPUS-record] NIT C031
+  CLAIM: "(Derek, 30 Sep: no tree expansion this session)"
+  EVID: The attribution appears in no record file, NEXT_SESSION.md, record/RESUME.md or scratch/_s0930b file (grep for 'expansion' finds only the draft). RT0045, logged 06:54 today, was opened specifically to fill slots 334/335.
+  FIX: Cite where Derek said it (session transcript or handoff), or drop the attribution and give the registrar's own reason.
+
+[OPUS-record] NIT C035
+  CLAIM: All three conflict updates are labelled "(session s0930b)".
+  EVID: register.py's STAMP and source note say 'session 294d68b4, scratch/_s0930b'. Existing conflict updates use session hashes (C035 update_30sep: 'session ffeda0d2').
+  FIX: Use 'session 294d68b4' in the conflict texts, with s0930b as the scratch folder.
+
+[OPUS-record] NIT C019
+  CLAIM: register.py updates only media/395's verified_against_image.
+  EVID: The media/395 caption in sources.json will keep saying "NOTHING IS READ OR CLAIMED FROM IT YET" and "p.124 has never been transcribed" after registration. The new note's 'Evidence banked on C019, C031 and C035' will also be incomplete if C020/C034/C041 updates are added.
+  FIX: Amend the caption's 'not yet read' sentences (or mark them as of capture time) and extend the banked-on list.

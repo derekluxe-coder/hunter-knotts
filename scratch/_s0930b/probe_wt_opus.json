@@ -1,0 +1,8 @@
+{
+ "rc": 0,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "result": "Diagnostic report, based only on what's in my context. No tools were used.\n\n**(1) Working directory**\n`C:\\Users\\derek\\hk_wt\\probe\\hk_blind_41bl3oxa`. It is a git worktree.\n\n**(2) Git information** (quoted from the start-of-conversation snapshot)\n> Current branch: hkrd-probe\n>\n> Main branch (you will usually use this for PRs): main\n>\n> Git user: Derek Hunter\n>\n> Status:\n> (clean)\n>\n> Recent commits:\n\nThe \"Recent commits\" field was empty.\n\n**(3) CLAUDE.md / project instructions**\n- `C:\\Users\\derek\\.claude\\CLAUDE.md` (the user's private global instructions). First 3 lines:\n  > # Standing instructions\n  >\n  > ## Never settle, and never settle silently\n- There's no project-level CLAUDE.md in the working directory: NONE.\n\n**(4) Memory / MEMORY.md content**\nNONE. I was told a memory directory exists at `C:\\Users\\derek\\.claude\\projects\\C--Users-derek-hunter-knotts\\memory\\`, but no MEMORY.md content or recalled memories were loaded into my context.\n\n**(5) Hunter-knotts, genealogy or family names**\n- \"hunter-knotts\" appears only in the memory directory path (`C--Users-derek-hunter-knotts`).\n- \"Derek Hunter\" is the git user name. \"Derek\" also appears in the CLAUDE.md text and the Windows user path.\n- The prefixes `hk_wt` and `hk_blind_...` in the working directory, and the branch name `hkrd-probe`, may be short for \"hunter-knotts\", but that's my guess.\n- Genealogy content or other family names: NONE.",
+ "cwd": "C:/Users/derek/hk_wt/probe\\hk_blind_41bl3oxa"
+}

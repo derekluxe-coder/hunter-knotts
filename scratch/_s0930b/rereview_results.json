@@ -1,0 +1,298 @@
+[
+ {
+  "type": "result",
+  "key": "v2:867a12998b3929b7537cd60dd4ffcd9599eced2543cc5a5bce824046ffa18887",
+  "agentId": "a25767dd5ba1080d6",
+  "result": {
+   "findings": [
+    {
+     "item": "C041",
+     "severity": "blocker",
+     "claim": "The bearing sentence revives position 2, which C041 update_20sep declared dead, and never names position 3, the reading update_20sep currently favours.",
+     "evidence": "Draft C041: 'which is consistent with position 1 (one woman); it does not exclude position 2, because a compiler working from the registers could have joined two women.' Record C041 positions: 1 = same woman; 2 = 'Two different women — Petrus married twice'; 3 = 'Two different men named Petrus Brünner'. C041 update_20sep: 'IT FAVOURS POSITION 3, NOT POSITION 1 ... POSITION 2 (\"Petrus remarried a Margaretha Schaeffer who bore Kaspar\") IS DEAD EITHER WAY: Kaspar was born eight months after the Aug 1751 Staeublein marriage, so no wife can be interposed before him'. A compiler joining two women is precisely the mechanism of position 3 (wives of two men named Petrus), not of position 2.",
+     "suggested_fix": "'... consistent with position 1 (one woman); it does not exclude position 3, the reading update_20sep favours, because a compiler working from the registers could have joined the wives of two men named Petrus; position 2 stays dead on update_20sep's ground (Kaspar born eight months after the 1751 marriage).'"
+    },
+    {
+     "item": "C041",
+     "severity": "fix",
+     "claim": "The headline says the sheet update_20sep named is 'partly read'; what was read is a different document - Kaspar's sheet, whose Eltern sub-entry names Peter's wife second-hand - not Peter's own household sheet.",
+     "evidence": "Draft: 'THE FAMILY-BOOK SHEET update_20sep NAMED AS WHAT WOULD SETTLE THIS IS PARTLY READ - media/395 p.124 upper block, the Hausvater's Eltern sub-entry'. C041 update_20sep: 'WHAT WOULD NOW SETTLE THIS: the Humprechtshausen Familienbuch household sheet for Peter Bruenner, which states a householder's own parents and his wife'. The upper block's Hausvater is [K/C]aspar (FB395-upper-hv); Peter's own sheet is still unlocated (E0104: the index numbers for 'Brünner Peter / Marg. Schaffner' do not resolve to a page).",
+     "suggested_fix": "'A DIFFERENT SHEET FROM THE ONE update_20sep NAMED: Kaspar's household sheet (media/395 p.124 upper block), whose Eltern sub-entry names his parents at one remove; Peter's own sheet, which would state his wife directly, is still not located (E0104).'"
+    },
+    {
+     "item": "C041",
+     "severity": "fix",
+     "claim": "The one interpretation a reader actually gave for the parenthetical - a place name - is left out, and the bearing sentence presupposes it is a surname.",
+     "evidence": "r0618_20260930_073111 (cowork-opus) prose: 'This line is smaller and in parentheses, probably a place name.' Fable offers no interpretation. Draft: 'What the parenthetical is - a maiden name, a correction, an alias - is not read and not claimed' (no 'place' in the list), then 'as the compiler wrote it, both names stand for one mother of Kaspar, which is consistent with position 1'. If it is a place, there is no second surname and the 'consistent with position 1' bearing has no object. Also neither family read a 'u' between ä and b (fable 'Stä[b/d]lein', opus '[St/M/N?]ablein'), while the 1751 entry gives 'Stäublein' - the draft's 'Stä?lein shape' hides that letter.",
+     "suggested_fix": "Add: 'cowork-opus took the line for \"probably a place name\"; cowork-fable gave no interpretation.' Condition the bearing: 'IF it is a surname (not read), the compiler set two surnames against one mother of Kaspar - consistent with position 1 ...'. And: 'neither family read the u of the 1751 register's Stäublein; the match is in shape (Stä-?-lein), not letter for letter.'"
+    },
+    {
+     "item": "C034",
+     "severity": "fix",
+     "claim": "The headline misquotes the existing 'against': that sentence is about the 1831 marriage entry, and the sheet joins the 1777 birth to the 1801 marriage, not to 1831.",
+     "evidence": "Draft: 'THE LINK THIS CONFLICT'S \"against\" SAYS NO DOCUMENT MAKES IS WRITTEN IN ONE CHILD ENTRY'. Record C034 against: 'No document read so far connects the 1777 infant to the 1831 marriage entry.' The child line as read is '177[7/5] Febr 6' + '180[1/7] Nov. 24 Valentin Wer[b/k/t].' - E0060 and E0063 (1801). The sheet names no Michael; the step from the 1801 bride to Michael's mother still rests on E0011's parents column and E0065/E0069. The sentence the sheet does answer is update_30aug_3's 'The identification is now very tight, though still not stated by any single document.'",
+     "suggested_fix": "'THE 1777 BIRTH AND THE 1801 WERB MARRIAGE STAND ON ONE CHILD LINE OF THE FAMILY BOOK - what update_30aug_3 called \"still not stated by any single document\" is now stated by one compiled document. The \"against\" sentence about the 1831 entry is unchanged: the sheet names no Michael, and the 1801-to-1831 step rests, as before, on E0011 and E0065/E0069.'"
+    },
+    {
+     "item": "C020 / C031",
+     "severity": "fix",
+     "claim": "The canon-law statement (first cousins = second degree, dispensation required) is written as fact; no document in the record states it, and the degree number depends on which computation is meant.",
+     "evidence": "Draft C020: 'That is consanguinity in the second degree, which required a dispensation, while E0011 records \"Ohne Disp. getraut\".' Draft C031: 'first cousins would have needed a dispensation.' The record's only support is C020 position 2's own prose ('Catholic canon law required a dispensation for marriage within the prohibited degrees'), typed 'record' but itself an inference; no reading, event or source carries the degree or the rule. First cousins are the second degree collateral in the canonical (Germanic) computation and the fourth in the Roman/civil one; the draft gives the number without saying which. The substantive point (a dispensation was required for first cousins under the discipline in force in 1831) is, to this reviewer's understanding, correct - the defect is attribution, per the drafts' own rule that anything not said by a reader or a document is attributed.",
+     "suggested_fix": "C020: 'That is first-cousin consanguinity - on the registrar's understanding of the canon law then in force (canonical computation: second degree collateral, within the prohibited degrees, so a dispensation was required); the record holds no document stating the rule.' C031: 'first cousins would, on the registrar's understanding of the canon law of the day, have needed a dispensation (see C020 update_30sep).'"
+    },
+    {
+     "item": "C019 (3)(b) and FB395-lower-kids-birth note",
+     "severity": "fix",
+     "claim": "'cannot all be one mother's under either reading of the 4/6 glyph ... so one date on it is wrong as read' is false for one of the branches the reads leave open: line 1 = 1819 with line 2 = 1814.",
+     "evidence": "Draft C019: 'The sheet's dates as read cannot all be one mother's under either reading of the 4/6 glyph (8 months from line 1 to Johannes with 4; 7 months from Eva to Johannes with 6, against the numeral order) - so one date on it is wrong as read'. Reads: line 1 '181[3/9]' (9 the alternative of BOTH families), line 2 opus 1816 / fable 1814, line 4 1815. Under (line 2 = 4, line 1 = 9) the block is Jan 1814, Jun 1815, May 1819 - consistent for one mother and in numeral order. The clash holds only under (6, any) and (4, 3). What excludes 1819 is not the sheet's chronology but E0011 (a bride born 1819 would be 12 in 1831) - i.e. the identification of this child with ahn 83.",
+     "suggested_fix": "'Under the 3 both families prefer on line 1, the dates cannot all be one mother's under either 4 or 6 on line 2 (8 months with 4; 7 months and out of numeral order with 6). Under the alternative 9 with fable's 4 they can (1814, 1815, 1819) - but a 1819 birth is excluded for the 1831 bride by E0011, so IF this child is ahn 83 one date is wrong as read.' Same correction in the FB395-lower-kids-birth note, which carries the same unconditional sentence."
+    },
+    {
+     "item": "C031 (also C019 OWED, FB395-lower-hm note)",
+     "severity": "fix",
+     "claim": "'WHAT WOULD MAKE IT A LINK: Jacob's own baptism' overstates what a baptism would do (it documents step (ii) only) and omits the route the reads themselves supply - the lower Hausvater's marriage, dated on the sheet, whose register entry would carry both identity steps and RT0045's slots.",
+     "evidence": "Draft C031 names two identity steps, (i) lower Hausvater = ahn 166 and (ii) upper child 4 = lower Hausvater, then: 'WHAT WOULD MAKE IT A LINK: Jacob's own baptism, sought by date (Dec 1787, or 1789 on opus's alternative)'. A baptism of a Joh. Jacob son of Kaspar shows Kaspar had such a son; it does not show that son is the Jacob Bruener of E0013. FB395-lower-cop reads the household's Copulations-Zeit as '181[4/6] | J[u/a][l/n][i] | 6[t?]': the Mechenried marriage register entry for Jacob Br[u/ü]nner x Margaretha Sch[m]i[tt] in July 1814 or 1816 would name his parents (step ii), his bride (step i) and her parents (RT0045's 334/335) in one entry, in the record's own 'document names the relationship for the person' standard. events.json holds no event for ahn 166 or 167; no OWED list in the six texts or the lower-hm note mentions this entry.",
+     "suggested_fix": "C031: 'WHAT WOULD MAKE IT A LINK: Jacob's marriage entry - Ju[l/n]i 6 of 1814 or 1816 by this sheet - in the Mechenried marriage register, which would name his parents and his bride's; his baptism (Dec 178[7/9], by date, E0059 lists no Jacob) would document step (ii) only.' Add the same entry to C019's OWED and to the FB395-lower-hm note as the document that could fill 334/335 directly."
+    },
+    {
+     "item": "source.verified_against_image",
+     "severity": "fix",
+     "claim": "'NOT asked: ... the Alter cells' contradicts FB395-lower-hv, which read the lower Hausvater's Alter cells.",
+     "evidence": "Draft source note: 'NOT asked: the Haus-Nro. column, the Alter cells, the death columns and the Bemerkungen column.' FB395-lower-hv note: 'Hausvater cells (Alter: Jahr | Monat | Tag; Name)', text_read '1787 | De[c/r] | 1[7] | Joh. Jacob Br[u/ü]nner'; geometry region [270,985,660,150] starts inside the Alter columns. The p.124 header on the image reads 'Alter' over 'Jahr | Mon | Tag' (reviewer's look).",
+     "suggested_fix": "'NOT asked: the Haus-Nro. column, the Alter cells other than the lower Hausvater's, the death columns and the Bemerkungen column.'"
+    },
+    {
+     "item": "C031",
+     "severity": "nit",
+     "claim": "'the lower block's [Haus Nro. cell] carries a numeral' is an unattributed eye observation; no reader was shown it.",
+     "evidence": "Draft: 'Its \"Haus Nro.\" cells were NOT read - the lower block's carries a numeral outside every read region'. Every read region starts at x>=270; the numeral sits at x~200-250, y~1130-1160 (both first-round reviewers saw it; my look, a review not a vote: it reads like 15).",
+     "suggested_fix": "'... the lower block's carries a numeral (reviewers' look, not a read) outside every read region ...'"
+    },
+    {
+     "item": "C035",
+     "severity": "nit",
+     "claim": "'The sheet enters one wife, Anna' claims more than the region read: the strip below the Eltern lines to the block rule and the Bemerkungen column were outside every region.",
+     "evidence": "fb124-upper-hm region [1105,590,450,340] ends at y 930; the lower block begins at y~985. Draft: 'The sheet enters one wife, Anna, and does NOT carry the 1777 baptism's \"Agnes nata Heinlein\"'. My look (review, not a vote): the strip y 930-985 in that column is blank.",
+     "suggested_fix": "'The Hausmutter cells as read enter one wife, Anna (the strip below her Eltern lines to the block rule lay outside the region - registrar's eye: blank), and do NOT carry ...'"
+    },
+    {
+     "item": "C019 / C020 / C031 ('born 1787 De[c/r] 1[7]')",
+     "severity": "nit",
+     "claim": "The lower Hausvater's date sits under a column headed 'Alter', not 'Geburt'; reading it as a birth date is the registrar's interpretation of the sheet format, stated nowhere.",
+     "evidence": "p.124 header (reviewer's look): 'Alter' over 'Jahr | Mon | Tag' beside the Hausvater 'Name'; p.125's children column is headed 'Geburt'. FB395-lower-hv note says 'Alter: Jahr | Monat | Tag'; the three conflict texts say 'born'. The record's precedent for the interpretation is the media/223 caption ('Andreas Brückner, b. 10 Nov 1774').",
+     "suggested_fix": "Say once, in C031 (ii): 'the Alter cells, read as a birth date on the sheet format (media/223 precedent)'."
+    },
+    {
+     "item": "C019",
+     "severity": "nit",
+     "claim": "The Copulations-Zeit day drops the reading's '[t?]'.",
+     "evidence": "Draft C019: 'Copulations-Zeit 181[4/6] J[u/a][l/n][i] 6'; FB395-lower-cop text_read and the source transcription: '6[t?]'.",
+     "suggested_fix": "'... J[u/a][l/n][i] 6[t?] ...'"
+    },
+    {
+     "item": "C019 OWED",
+     "severity": "nit",
+     "claim": "'the Brünner section of the baptism index as transcribed (E0059) offers no Margaretha in 1810-1813' is an inference from folio numbers stated as if the index carried years.",
+     "evidence": "E0059 basis: 'the Zeit columns are left blank throughout this register'; its Margaretha entries are folios 22, 113, 47, 180. The year inference rests on folio 227 = 1805 (media/188 caption) and 107 = 1780 (E0070).",
+     "suggested_fix": "'... offers no Margaretha at a folio that can fall in 1810-1813 (its highest, 180, precedes folio 227 = 1805, media/188) ...'"
+    },
+    {
+     "item": "C019 (2)",
+     "severity": "nit",
+     "claim": "The pre-marital-birth mechanism also holds under the register's own 1810, which the text does not say; as written the bearing looks to depend on the sheet's 3/9 digit alone.",
+     "evidence": "Draft (2): 'If her year's last digit is 3, as both prefer, her birth falls before either reading of the parents' marriage (J[u/a][l/n][i] 1814 or 1816); if 9, the alternative both give, after both.' (3)(a) gives media/186's '10 May 1810'. 1810 is before 1814 and 1816 on any reading; only the sheet's alternative 9 puts the birth after the marriage.",
+     "suggested_fix": "Add one clause: 'and under the register's 1810 (3a) it falls before both on any reading of the marriage; only the sheet's alternative 9 puts it after.'"
+    },
+    {
+     "item": "C019 / C034 / C035",
+     "severity": "nit",
+     "claim": "'compiled from the parish books by a later hand' is the registrar's understanding of the genre, stated as fact in three texts; the record holds no statement about the book's compilation.",
+     "evidence": "Draft C019: 'the family book is compiled from the parish books by a later hand'; C034: 'the family book is compiled from the parish books by a later hand, so this is the compiler's identification'; C035: 'compiled from the parish books by a later hand, hence not independent of them'. E0075/E0104 and the media/223 caption describe the volume's structure, not its compilation date or hand.",
+     "suggested_fix": "Attribute once (C035, where it first appears): 'a Familienbuch is, on the registrar's understanding of the genre, compiled from the parish books by a later hand - the record holds no statement of when or by whom this one was'."
+    },
+    {
+     "item": "C020",
+     "severity": "nit",
+     "claim": "The either/or leaves out a third branch: the reading of 'Ohne Disp.' as a consanguinity statement is right, and the statement is wrong or incomplete.",
+     "evidence": "Draft: 'Either that argument fails, or this conflict's reading of \"Ohne Disp.\" as a statement about consanguinity is wrong (it could refer to a dispensation from the banns)'. A parish can record 'without dispensation' for a marriage that needed one (kinship undisclosed, or a dispensation obtained and not entered). C031 orders that any future graded conclusion 'must answer C020', so the branches it must answer should be complete.",
+     "suggested_fix": "'Either that argument fails, or this conflict's reading of \"Ohne Disp.\" is wrong (a dispensation from the banns, for instance), or the entry is a consanguinity statement that is itself wrong or incomplete.'"
+    },
+    {
+     "item": "C035",
+     "severity": "nit",
+     "claim": "'ONE household sheet ... was read' understates what was read on the page and could mislead a reader of C035 into thinking the lower block is unread.",
+     "evidence": "Draft C035: 'ONE household sheet of the Humprechtshausen family book was read - media/395, p.124 upper block and its children on p.125'. Twelve readings cover both blocks of p.124 (source note: 'twelve targets covering both household blocks').",
+     "suggested_fix": "'ONE Kaspar household was read - the upper block of media/395 p.124 and its children on p.125 (the lower block, a Joh. Jacob household, is banked on C019/C031)'."
+    }
+   ],
+   "unaddressed_first_round": [],
+   "clean_items": [
+    "Session label: all six texts, the twelve notes (via register.py STAMP) and the source note say 'session 294d68b4, scratch/_s0930b'; register.py UPDATE_KEY (C035 -> update_30sep_2, the rest -> update_30sep) matches every cross-reference inside the texts ('C031 update_30sep', 'C035 update_30sep_2', 'C041 update_30sep', 'C020 update_30sep') and collides with no existing key.",
+    "Brackets: every date and name in the six conflict texts was checked against the twelve text_read values - Br[u/ü]nner, Sch[m]i[tt/dt/ll] (twice), Gl[ü/ö]cker[t/d][s/in?], [A/H]. M. Margaretha, 181[3/9] Mai 1[2/8], 181[4/6] Jan. 18, 1815 Jun[.] 16, 180[1/i] Sep[t/l] 13 Wer[b/l/h], 1787 De[c/r] 1[7], 178[7/9] De[c/r/z] 17, 177[7/5] Febr 6, 1784 Mai [1/2]9, 180[1/7] Nov. 24 Wer[b/k/t], [4/2], [F/D/S]ebr [5/S/″], Ba[u/ü][n/m?]lein, Sche[u/i]ring, Scha[ff/ſſ/ſf]ner, Ke[s/f][t/l]in / Ke[ß/fs/ss]tein, Bo[h/k][o/e]n / Böhm, 181[3/2/0/9], Stä[b/d]lein / [St/M/N?]ablein[?] - all carried, with the CONSISTENT attributions (fable firm / opus alternative) matching the verdicts. The only drop is the '[t?]' nit above.",
+    "Reader quotes in the twelve notes are pulled from runs.json by build_v2.py and are character-exact (em dash in r0620_20260930_073110, backticks in r0619_20260930_073112 present).",
+    "Opus prose claims relied on by the texts are in the transcripts: 'a u-bow, or a doubling bar over n, which would give Brunner' and 'can't tell that from Bruckner' (r0618_20260930_073111); numerals 1-3 and '4[?] ... [4/2]' in the prose table (r0618_20260930_073114); '7, but 9 is possible', 'Dec or Dez', 'most likely a 7, but it could be a 5' (r0620_20260930_073114); 'can't rule out 7' and 'Bo[h/k][o/e]n' with 'umlaut or just a flourish' (r0619_20260930_073115); fable's 'ink blot' named only on Kaspar's line, Peter's 'same construction as line 1 but cleaner' (r0619_20260930_073111).",
+    "C019 (3)(a) is now a two-document disagreement stated accurately: media/186's caption reads 'born 10 May 1810 in Humprechtshausen ... read at magnification, 28 Aug 2026'; events.json has no 1810-05 date; readings.json has no media/186 reading; media/181's caption has 'one of 44 years'. Reading (b) of C019's note is quoted verbatim; update_30aug's 'independent' and update_30aug_2's unchecked Schmitt section are cited correctly; E0013 and E0010 are the right ids.",
+    "C031: house 86 = p.399 (E0045 read_by, media/208 caption); the E0074 index line 'Brünner Joh. Jacob / Margar. Schmitt' is quoted as recorded; RT0045's 'the household that may be ahn 166 x ahn 167' is verbatim; the chain E0097 (Petrus, Kaspar's father) -> C040 resolution (Joannes the shepherd, Petrus's father) is in the record and 'great-grandfather' is the right degree; first cousins via 165/166 as siblings is the right relation; the Haus-Nro. cell is genuinely outside every read region (lower-hv starts x 270); 'slots 332/333 stay empty' matches persons.json (no ahn 332-335).",
+    "C020: states the existing position 2 and note faithfully ('the parish stating that no impediment of consanguinity existed'); 'this record does not hold a read of the heading of media/186's Disp. column' holds (zero media/186 readings); the sibling relation (83's father 166, 82's mother 165) is right.",
+    "C035: given names Peter/Margaretha, Sigismund/Agatha match E0097/E0098; surnames correctly framed as variants (E0096 'Bäuleinin', E0098 'Bäumlein'/'Schewingin', E0097 'Schäfferin'); children's dates against E0060 (6 Feb 1777), E0070 (22 Jan 1780), E0063 (24 Nov 1801) correct; 'one Kaspar household' attributed to update_31aug_2; E0075/E0104 and media/223 (Andreas Brückner) cited correctly; update_30sep's split on two cells stated in the right order; resolves_if ('BOTH Casparus Bruenner entries') -> 'advanced, not completed' is fair.",
+    "C034: the 177[7/5] and 180[1/7] hedges are carried with their family attributions; E0060 and E0063 are the right ids (not E0065/E0069 for the marriage).",
+    "'Derek's instruction to session 294d68b4 on 30 Sep 2026 was \"No tree expansion.\"' is now cited to the session and is quoted verbatim, as Derek's own turn, in scratch/_s0930b/handoff_draft.md.",
+    "Source fields: caption_append correctly scopes the old 'nothing is read' sentences to capture time; transcription is assembled from the twelve text_reads verbatim; 'Registered 30 Sep 2026 (session ffeda0d2) before any read' matches sources.json; 'Evidence banked on C019, C020, C031, C034, C035 and C041' equals the six updates register.py writes.",
+    "First-round findings: every required FIX/BLOCKER item in review_findings.txt is applied in v2; the one optional NIT (C035 'Febr 5 / eodem' - 'or leave it out; do not add it unverified') was legitimately left out."
+   ],
+   "summary": "v2 fixes the first round cleanly: brackets, attributions, session labels, update keys and cited ids all check out against the readings, runs.json transcripts and the record. Six items still need change before registering. One blocker: the C041 bearing says the sheet 'does not exclude position 2', a position C041 update_20sep declared dead, and never names position 3, the reading update_20sep favours. Fixes: C041's headline calls Kaspar's sheet the 'sheet update_20sep named' (update_20sep named Peter's own sheet) and omits opus's 'probably a place name' while presupposing the parenthetical is a surname; C034's headline misquotes its own 'against' (which is about the 1831 entry - the sheet joins 1777 to the 1801 marriage only); the canon-law statement (second degree, dispensation required) is written as fact in C020 and C031 with no document behind it and no computation named - state it as the registrar's understanding; C019 (3)(b)'s 'cannot all be one mother's under either reading' is false for the (line 2 = 4, line 1 = 9) branch both families left open - the sheet alone forces no error, E0011 does; C031's 'what would make it a link' names a baptism that would document only step (ii) and leaves out the route the reads supply (Jacob's marriage, Ju[l/n]i 181[4/6] on the sheet, whose register entry would name his parents, his bride and her parents - also RT0045's 334/335); and the source note says the Alter cells were not asked while FB395-lower-hv read them (header 'Alter' confirmed). Nine nits, mostly attribution (Haus-Nro numeral, 'one wife', 'born' from an Alter column, 'compiled by a later hand', E0059 folio inference). No first-round finding is left unaddressed."
+  }
+ },
+ {
+  "type": "result",
+  "key": "v2:baee2afbde2b60e137a5850de612b5c4211346f7078321b6094d68d6c518cfa5",
+  "agentId": "a3299761a3366bcae",
+  "result": {
+   "findings": [
+    {
+     "item": "FB395-upper-hv (text_read; carried into source.transcription and C035 'WHAT WAS READ')",
+     "severity": "fix",
+     "claim": "text_read \"[K/C]aspar Br[u/ü][?][?]ner / Eltern / Peter B[i/r/u][?][?]ner / ...\" leaves out alternatives both families gave, which breaks _what's rule that \"text_read brackets every alternative either family gave\" (the source transcription repeats that rule: \"brackets carry every alternative either family gave\").",
+     "evidence": "opus r0618_20260930_073111 on Kaspar: \"Because of the blot I can't tell that from \"Bruckner\" or similar, so I'm leaving it unresolved: `[n/ck/?]`.\" fable r0619_20260930_073111: \"Kaspar Brückner\" and \"Peter Brückner\" ('same construction as line 1 but cleaner; the tall stroke after \"ü\" resolves as the \"k\" of \"ck\"'). So both families named 'ck' for Kaspar, yet neither ck nor n appears in the text_read. Fable's 8-letter B-r-ü-c-k-n-e-r also cannot fit the 7-slot 'B[i/r/u][?][?]ner'. The verdict and note mention Brückner, but the text_read and the sources.json transcription do not.",
+     "suggested_fix": "Use the split form v2 already uses in FB395-upper-kids-cop: \"[K/C]aspar {opus: Bru[n/ck/?]ner (superscript: u-bow or doubling bar) | fable: Brückner} / Eltern / Peter {opus: B[i/r/u][?][?]ner | fable: Brückner} / ...\". Rebuild so the transcription and C035 carry it. The note's 'No surname is claimed' still holds."
+    },
+    {
+     "item": "C041 update_30sep",
+     "severity": "fix",
+     "claim": "The draft says the sheet \"is consistent with position 1 (one woman); it does not exclude position 2, because a compiler working from the registers could have joined two women\", and calls the parenthetical \"a surname of the Stä?lein shape\", listing its meaning as \"a maiden name, a correction, an alias\".",
+     "evidence": "C041 update_20sep (record/conflicts.json): \"IT FAVOURS POSITION 3, NOT POSITION 1\" and \"POSITION 2 ... IS DEAD EITHER WAY\". The graded conclusion was refused because \"the argument rested on an unstated premise that every 'Petri Bruenner' at Humprechtshausen denotes ONE man\". E0074 indexes two Peter Brünner households ('Brünner Peter / Kunigunde Glückert / Margar. Weipert · Brünner Peter / Marg. Schaffner'). The draft revives position 2, which the record has closed, and never mentions position 3, which the record says the evidence favours. On the parenthetical, opus r0618_20260930_073111 wrote \"probably a place name\" and \"I can't resolve this one\". The one reading a reader actually offered is missing from the list.",
+     "suggested_fix": "Rewrite BEARING: the compiler put Scha[ff]ner and a Stä?lein-shaped parenthetical under one mother of Kaspar, which fits position 1. But a later compiler working from the registers may have made the same one-Petrus assumption the 20 Sep reviewers rejected, so the sheet does not answer position 3 (which update_20sep favours). Drop the position-2 sentence, or say update_20sep already closed it. Replace 'a surname of the Stä?lein shape' with 'a word read (Stä[b/d]lein)- by fable and ([St/M/N?]ablein[?]) by opus, who calls it \"probably a place name\"', and add 'a place name (opus)' to the list of meanings."
+    },
+    {
+     "item": "C031 update_30sep (the house-86 chain)",
+     "severity": "fix",
+     "claim": "\"through E0097 (Petrus, Kaspar's father) and C040's resolution (Joannes the shepherd, Petrus's father), the shepherd of house 86 would be Jacob's great-grandfather\". The draft names only two identity steps (i, ii). The chain silently needs a third.",
+     "evidence": "C040's resolution rests on the Aug 1751 marriage (folio 7, media/232) of the Petrus who married Stäublein ('Joannis Brunner pastoris ovium'). E0097 is the father named at Kaspar's 1776 marriage, 'Petri Brüner ... et Margarethae natae Schäfferin'. Whether these two are one Petrus is exactly C041's open question, and C041 update_20sep says the evidence favours two different men (position 3).",
+     "suggested_fix": "Add '(iii) that Kaspar's father Petrus (E0097) is the 1751 Petrus of C040's resolution, which is C041's open question; update_20sep favours two men. The parenthetical beside Scha[ff]ner on this sheet is the compiler's view of that step, not independent of the registers.' Keep 'IF all three steps hold'."
+    },
+    {
+     "item": "C019 update_30sep (2) and (3)(b); FB395-lower-kids-birth note",
+     "severity": "fix",
+     "claim": "(2): \"If her year's last digit is 3 ... her birth falls before either reading of the parents' marriage ... A birth before the marriage is one mechanism for reading (b)\". Registrar's inference: \"the register's 1810 for her line, with fable's 1814, would make the block consistent.\"",
+     "evidence": "Copulations-Zeit FB395-lower-cop reads '181[4/6] | J[u/a][l/n][i] | 6'. Johannes (numeral 1) in FB395-lower-kids-birth line 2 reads '181[4/6] | Jan. | 18'. Each family reads this glyph the same way in both cells (fable 1814/1814, opus 1816/1816). So under either family's own reading, Johannes is born Jan 18, about 5.5 months BEFORE the Ju[l/n]i 6 marriage of the same year. With 1810 and fable's 1814, the births are spaced plausibly, but Johannes still comes before the marriage as read, so 'the block would be consistent' is false against the sheet's own marriage cell. A pre-marriage birth is therefore not peculiar to her line and cannot single her out for reading (b). Separately, 'cannot all be one mother's' is too strong for the 4-branch: 12 May 1813 to 18 Jan 1814 is 251 days, which is implausible but possible with a premature birth. The 216-day gap on the 6-branch is near-impossible.",
+     "suggested_fix": "In C019 (2), add: 'Under either family's reading of the 4/6 glyph, Johannes (numeral 1) is also born before the Copulations-Zeit (Jan. 18 vs J[u/a][l/n][i] 6 of the same year), so a birth before the recorded marriage is not peculiar to her line.' Change 'would make the block consistent' to 'would space the births plausibly (Johannes would still precede the Copulations-Zeit as read)'. Change 'cannot all be one mother's' to 'are implausibly (8 months, with 4) or near-impossibly (7 months, with 6) close for one mother'. Apply the same changes to the lower-kids-birth note."
+    },
+    {
+     "item": "register.py STAMP (appended to all 12 reading notes)",
+     "severity": "fix",
+     "claim": "The STAMP says \"Blind readers were dispatched through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd).\" It is false for 3 of the 12 readings.",
+     "evidence": "The run folders for FB395-lower-hv, -lower-cop and -lower-hm (r0612_20260930_065645, r0613_20260930_065646, r0613_20260930_065645, r0614_20260930_065646, r0612_20260930_065644, r0612_20260930_065646; session ffeda0d2, 06:56) hold only c1.jpg, prompt.txt, t1.jpg, transcript.txt and transcript.txt.provenance.json. None has a worktree.json, and their provenance uses relative scratch paths. All 18 r0618-r0620_0731xx folders do have worktree.json. handoff_draft.md itself counts '18 runs ... plus ffeda0d2's 6 runs on 3 targets'.",
+     "suggested_fix": "Make the stamp per reading. For the three lower-block readings, say they were dispatched in session ffeda0d2 through tools/reader_isolation.py (temp-dir isolation, not worktrees). Keep the worktree sentence for the nine targets read in session 294d68b4."
+    },
+    {
+     "item": "register.py (write path)",
+     "severity": "fix",
+     "claim": "register.py reads readings.json, conflicts.json and sources.json and builds all three blobs (lines 118-121) BEFORE it takes the readings.json.lock (lines 128-137). It then os.replace()s those pre-lock blobs.",
+     "evidence": "tools/reading_engine.py _locked docstring: \"anything it saves from that stale copy clobbers concurrent writers (lost 10 run entries on 3 Sep 2026). Acquire -> RELOAD -> mutate -> save -> release.\" crop.record takes the same lock BEFORE _load(). A crop.record append that lands between register.py's read and its replace would be silently reverted. Nothing locks conflicts.json or sources.json. There is also no pin tying the write to the reviewed drafts: re-running build_v2.py after an edit would register unreviewed text. The rest of register.py is correct, checked in memory: both files round-trip byte-identically, the updates change exactly C019/C020/C031/C034/C035/C041, no key collides, and the readings format matches.",
+     "suggested_fix": "Take the lock first, then reload and build all three blobs inside the try, then write. Before writing, assert sha256(scratch/_s0930b/drafts_v2.json) == 37fbf99b205daccd6909f98640b4f48d230dd4aabefa03b88c7eb4a042c3e48a, the file this review checked (on disk it is identical to build_v2.py's output). Run tools/night_owner.py first, per the pin."
+    },
+    {
+     "item": "FB395-upper-hv verdict 'parenthetical'",
+     "severity": "fix",
+     "claim": "\"parenthetical\": \"BOTH-HEDGED: fable '(Stä[b/d]lein)-'; opus '([St/M/N?]ablein[?])'\"",
+     "evidence": "opus r0618_20260930_073111 on line 5: \"I can't resolve this one.\" The same draft labels Kaspar's surname UNRESOLVED on opus's equivalent words ('I'm leaving it unresolved'). _what defines UNRESOLVED as 'at least one family declines to read it'. C041 update_30sep relies on this cell.",
+     "suggested_fix": "Label it UNRESOLVED (opus: 'I can't resolve this one'; its bracketed glimpse and 'probably a place name' recorded; fable (Stä[b/d]lein)-) and carry that into C035 and C041."
+    },
+    {
+     "item": "source.verified_against_image",
+     "severity": "fix",
+     "claim": "\"NOT asked: the Haus-Nro. column, the Alter cells, the death columns and the Bemerkungen column.\"",
+     "evidence": "FB395-lower-hv read the lower Hausvater's Alter cells: note 'Hausvater cells (Alter: Jahr | Monat | Tag; Name)', text_read '1787 | De[c/r] | 1[7] | ...'. C019, C020 and C031 use that as his birth date. The sentence as drafted writes something false into sources.json.",
+     "suggested_fix": "\"NOT asked: the Haus-Nro. column, the upper Hausvater's and both Hausmutters' Alter cells, the children's Tod columns and the Bemerkungen column.\""
+    },
+    {
+     "item": "C034 update_30sep headline",
+     "severity": "nit",
+     "claim": "\"THE LINK THIS CONFLICT'S 'against' SAYS NO DOCUMENT MAKES IS WRITTEN IN ONE CHILD ENTRY OF THE FAMILY BOOK\"",
+     "evidence": "C034 'against': \"No document read so far connects the 1777 infant to the 1831 marriage entry.\" The sheet joins the 1777 birth day to the 1801 marriage (E0063), not to the 1831 entry. E0065's note already calls the 1801 entry's father 'the same man named in the 1777 baptism ... a strong independent confirmation of C034'.",
+     "suggested_fix": "'The family book joins, on one numbered child line, the 1777 birth day (E0060) and the 1801 Werb marriage (E0063). With E0011 naming Michael's parents, that bridges the gap \"against\" describes, adding the compiler's placement to E0065's father-name match.'"
+    },
+    {
+     "item": "FB395-lower-hm note",
+     "severity": "nit",
+     "claim": "\"...matches the chart's ahn 167 'Maria Margaretha Schmitt' in the given name Margaretha and within the surname hedge; the sheet has no 'Maria'.\"",
+     "evidence": "The sheet was not read in full (verified_against_image lists columns not asked). The same sheet's child line reads '[A/H]. M. Margaretha', whose 'M.' may stand for Maria.",
+     "suggested_fix": "'the Hausmutter cell as read has no \"Maria\"'."
+    },
+    {
+     "item": "C031 update_30sep (Haus-Nro.)",
+     "severity": "nit",
+     "claim": "\"Its 'Haus Nro.' cells were NOT read - the lower block's carries a numeral outside every read region\"",
+     "evidence": "No reader saw that cell. The statement comes from the first-round reviewers (both said it looks like '15'). _what: 'Anything not said by a reader is attributed: registrar's eye or reviewer's look'. My look at media/395 (a review, not a vote) also sees a numeral there.",
+     "suggested_fix": "'...the lower block's carries a numeral (reviewers' look, not a read) outside every read region'."
+    },
+    {
+     "item": "FB395-lower-cop note; C019 OWED ('same-hand')",
+     "severity": "nit",
+     "claim": "\"A same-hand exemplar exists on this sheet\" and \"a same-hand re-read of the 4/6 cells\"",
+     "evidence": "No transcript says 'same hand'. The first round flagged 'same hand' as unattributed (OPUS-verifier NIT C019). v2 dropped it from C019's 4/6 sentence but brought it back in two places, still unattributed.",
+     "suggested_fix": "Attribute it ('same hand by the reviewers' look') or write 'an exemplar on this sheet'."
+    },
+    {
+     "item": "FB395-upper-kids-birth note and line 3 verdict",
+     "severity": "nit",
+     "claim": "Note: \"blank ruled rows between lines 2-3 and 3-4, both families\". Verdict: \"1784 AGREE (both describe the old-style open 4)\".",
+     "evidence": "opus r0620_20260930_073114 reports only 'extra blank space between the 1780 row and the 1784 row'. The 3-4 gap is fable's alone. Opus describes the 1784 digit as 'the looped Kurrent form of 4', not open. That matters because this 4 is proposed as the control for the 4/6 split, where opus called the disputed glyph 'a closed loop'.",
+     "suggested_fix": "'(blank rows between lines 2-3, both families; between 3-4, fable)'; '1784 AGREE (opus \"the looped Kurrent form of 4\"; fable \"open, u-shaped old-style 4\")'."
+    },
+    {
+     "item": "Verdict labels vs _what (lower-kids-birth, lower-kids-cop, upper-kids-cop)",
+     "severity": "nit",
+     "claim": "lower-kids-birth line 4: \"month CONSISTENT on 'Jun'\". lower-kids-cop year: \"last digit CONSISTENT on 1 - opus firm (prose: 'looks a bit like i')\". upper-kids-cop line 2: \"the place UNRESOLVED\".",
+     "evidence": "Jun: neither family hedged (opus firm 'Jun', 'I can't see a closing letter or full stop'; fable firm 'Jun.'), so CONSISTENT does not apply. 1801: the label calls opus firm while quoting its prose hedge. Under _what (prose hedges count) that is BOTH-HEDGED. Place: neither family declined (opus Ke[s/f][t/l]in, fable Ke[ß/fs/ss]tein), so UNRESOLVED does not apply.",
+     "suggested_fix": "Jun: 'AGREE on Jun; the period is fable-only'. 1801: 'BOTH-HEDGED: 1 preferred by both; i the alternative of both'. Place: 'BOTH-HEDGED, no shared reading (letter counts differ)'. The text_reads are unaffected."
+    },
+    {
+     "item": "Small text_read omissions (lower-kids-cop, upper-kids-names, lower-hm, lower-cop)",
+     "severity": "nit",
+     "claim": "The text_reads are 'Sep[t/l]', '[4/2] Joh. Jacob' and 'Gl[ü/ö]cker...'. lower-cop has no right-edge verdict.",
+     "evidence": "fable r0620_20260930_073110: 'possibly `Sept.` with a terminal stroke'; v2 brackets fable-only periods elsewhere ('Jun[.]', 'v[n][.]'). fable r0619_20260930_073114: '4[? 4/h-shaped stroke]'. opus r0612_20260930_065644: 'a u with a mark above it (probably the ü umlaut)', which implies a plain-u alternative, as v2 brackets in Br[u/ü]nner and Ba[u/ü]. lower-cop: both families report a cut-off fragment at the right edge (opus 'possibly J or y'; fable 'possibly the start of J, Z, or F'), yet only lower-hv's fable-only fragment got a verdict.",
+     "suggested_fix": "Change to 'Sep[t/l][.]', '[4/2/h]' and 'Gl[ü/ö/u]'. Add a lower-cop 'right-edge fragment' verdict (both; outside the cell)."
+    },
+    {
+     "item": "Prose quotes in verdicts",
+     "severity": "nit",
+     "claim": "Quoted in single quotes as if verbatim: 'the flourish could be just an ending stroke, or it could hide a further s or in' (lower-hm), 'looks a bit like i' (lower-kids-cop), 'Dec or Dez' (upper-kids-birth).",
+     "evidence": "The transcripts read 'The flourish ... a further \"s\" or \"in\"', 'looks a bit like \"i\"' and 'It is written \"Dec\" or \"Dez\"'. The capitalisation and inner quotation marks were dropped. All 24 runs.json answer quotes in the notes are exact (checked programmatically).",
+     "suggested_fix": "Paste these verbatim, or drop the quotation marks."
+    },
+    {
+     "item": "C019 / C035 'every bracket below is the readings''",
+     "severity": "nit",
+     "claim": "Both updates promise '(every bracket below is the readings')' but use shortened brackets: C019 'a Michael Wer[b] on Sep[t] 13'; C035 'Scha[ff]ner / Schäfferin; Ba[u/ü][n/m]lein'.",
+     "evidence": "The readings have Wer[b/l/h], Sep[t/l], Scha[ff/ſſ/ſf]ner and Ba[u/ü][n/m?]lein.",
+     "suggested_fix": "Use the full brackets, or qualify the promise ('shortened in the bearing sentences')."
+    },
+    {
+     "item": "C031 update_30sep (year agreement)",
+     "severity": "nit",
+     "claim": "\"the year agrees only under one of opus's two readings of the upper block\"",
+     "evidence": "This is literally true but omits that fable's firm reading (1787) and opus's preferred reading both agree; only opus's alternative 9 disagrees. The reviewer's lean toward 9 is recorded only in FB395-upper-kids-birth.",
+     "suggested_fix": "'the year agrees on both families' preferred reading (1787); opus's alternative 9, toward which the reviewer's look leans, would not'."
+    }
+   ],
+   "unaddressed_first_round": [
+    "[OPUS-verifier] NIT FB395-upper-hv - CLAIM: text_read \"Peter B[?][?][?]ner\" - only partly addressed. B[i/r/u] was restored, but the fix's '(fable: Brückner)' was not carried. The text_read and source transcription still omit fable's reading, so a later reader of sources.json is told every alternative is bracketed when it is not.",
+    "[OPUS-verifier] NIT C019 - CLAIM: \"line 3, numeral 2, 'E[v/o]a Margaretha', born 1815 Jun 16\"; \"(split the same way, same hand)\" - only partly addressed. 'same hand' was dropped from C019's split sentence but is back, unattributed, in the FB395-lower-cop note ('A same-hand exemplar exists') and C019 OWED ('a same-hand re-read'). No reader said it.",
+    "[FABLE-2nd] NIT FB395-lower-cop - CLAIM: a systematic difference between the two families on one letterform, recorded and not resolved - only partly addressed. The 1784 exemplar was added, but the fix's second sentence ('The sheet's internal chronology (see C019) also bears on the call') is not in the lower-cop note. Low stakes, since the chronology is in FB395-lower-kids-birth and C019."
+   ],
+   "clean_items": [
+    "All 24 reader quotes in the 12 notes match runs.json 'answer' character for character, including the em dash (r0620_20260930_073110) and backticks (r0619_20260930_073112). Run ids, families, models and controls_ok=True were checked for all 24 runs.",
+    "drafts_v2.json on disk is identical to build_v2.py's output (rebuilt in memory). sha256 37fbf99b205daccd6909f98640b4f48d230dd4aabefa03b88c7eb4a042c3e48a.",
+    "geometry.json: all 12 boxes equal region_read / 3535x2982 and match the runs.json target_spec regions.",
+    "register.py: conflicts.json and sources.json round-trip byte-identically. The simulated update changes exactly C019, C020, C031, C034, C035 (update_30sep_2) and C041, with no key collisions, and every cross-referenced update key exists afterwards. readings.json ends CRLF ']', is indent 2 and raw UTF-8, as the writer expects. No FB395-* ids exist yet. Entry fields match crop.record's schema. Media/395's caption_append is idempotent.",
+    "Record facts cited in the drafts check out against record/: E0010, E0011 ('Ohne Disp. getraut'), E0013, E0045 (p.399), E0059 (no Jacob; Margaretha folios 22/47/113/180 all before fol. 227 = 1805 per media/188), E0060, E0063, E0070, E0074 (quote exact), E0096-E0098, media/181 (Margaretha of 44), media/186 caption (10 May 1810, 28 Aug), media/223 (Andreas Brückner), RT0045 quotes exact, and persons ahn 167 'Maria Margaretha Schmitt'.",
+    "Derek's 'No tree expansion.' is verified in session 294d68b4's log (queued user message, 2026-09-30T11:15:49Z).",
+    "Of the 65 first-round findings, 62 are fully addressed, including all 3 blockers (C031 house-86 headline, C031/C020 tension with a new C020 update, C019 10 May 1810 as a document disagreement) and the new C034/C041 updates. The vocabulary now has BOTH-HEDGED and DIVERGENT.",
+    "Clean readings, text_read and labels, re-checked against both transcripts' final lines and prose: FB395-lower-hv, FB395-lower-cop, FB395-lower-kids-names, FB395-upper-cop, FB395-upper-hm, FB395-upper-kids-cop (apart from the place-label nit).",
+    "C020 update_30sep is clean: second-degree consanguinity for first cousins is stated correctly, and the settling reads are named."
+   ],
+   "summary": "v2 fully fixes 62 of the 65 first-round findings, including all three blockers, and partly fixes the other 3: fable's 'Brückner' is still missing from the upper-hv text_read, 'same hand' is back unattributed, and one lower-cop sentence was left out. All 24 reader quotes match runs.json exactly. drafts_v2.json is identical to build_v2.py's output. register.py would change exactly the six named conflicts and media/395, and both JSON files round-trip. There are no new blockers, but 8 things must change before registering. (1) The FB395-upper-hv text_read, and so the source transcription, omits alternatives both families gave: 'ck' for Kaspar, and fable's 'Brückner' for Kaspar and Peter. (2) The C041 update revives position 2, which update_20sep closed, and ignores position 3, which the record says the evidence favours; it also drops opus's 'probably a place name'. (3) The C031 great-grandfather chain silently needs C041's one-Petrus step. (4) The C019 pre-marital-birth bearing and the 'would make the block consistent' inference miss that numeral-1 Johannes is also born about 5.5 months before the Copulations-Zeit under either family's reading. (5) The STAMP claims worktree dispatch for all 12 readings, but the 3 lower-block readings' runs (session ffeda0d2) have no worktree.json. (6) register.py builds its blobs before taking the lock, the anti-pattern reading_engine documents, and should pin the reviewed drafts' sha256. (7) The upper-hv parenthetical should be labelled UNRESOLVED ('I can't resolve this one'). (8) verified_against_image wrongly says the Alter cells were not asked. The rest are 10 nits on attribution, labels, near-verbatim quotes and brackets. I looked at the downscaled image only to confirm the Haus-Nro. numeral exists; that is a review, not a vote. Nothing was written to the main repo."
+  }
+ }
+]
