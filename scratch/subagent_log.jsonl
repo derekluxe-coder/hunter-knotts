@@ -1746,3 +1746,10 @@
 {"ts": "2026-09-30T11:16:28", "agent_type": "", "agent_id": "a427b999ae9f90e01", "stop_hook_active": false, "final_head": "Listing changed sentences in drafts_v3.json"}
 {"ts": "2026-09-30T11:16:54", "agent_type": "", "agent_id": "aba2282b13b6be21f", "stop_hook_active": false, "final_head": "Checking media/228 margin_contradiction in sources.json"}
 {"ts": "2026-09-30T11:17:01", "agent_type": "", "agent_id": "a5ca2ed76b2c434cd", "stop_hook_active": false, "final_head": "Checking job list in NEXT_SESSION.md"}
+{"ts": "2026-09-30T11:17:56", "agent_type": "", "agent_id": "a48cd02aebd9307c9", "stop_hook_active": false, "final_head": "Searching NEXT_SESSION.md for 294d68b4 jobs"}
+{"ts": "2026-09-30T11:18:09", "agent_type": "", "agent_id": "aab7f88036fef7f9c", "stop_hook_active": false, "final_head": "Matching drafts_v3.json quotes against record"}
+{"ts": "2026-09-30T11:18:29", "agent_type": "", "agent_id": "ac95cad98bd6a29c1", "stop_hook_active": false, "final_head": "Checking drafts_v3.json quotes against record"}
+{"ts": "2026-09-30T11:18:43", "agent_type": "", "agent_id": "a2682ff68a76dc11a", "stop_hook_active": false, "final_head": "Verifying bracketed tokens in drafts_v3.json"}
+{"ts": "2026-09-30T11:19:01", "agent_type": "", "agent_id": "ab2ea463413d79f73", "stop_hook_active": false, "final_head": "Searching review_round1.md for round-2 record"}
+{"ts": "2026-09-30T11:19:14", "agent_type": "general-purpose", "agent_id": "ae87d0ce7652ffc13", "stop_hook_active": false, "final_head": "I found no BLOCKERs and no FIXes, only two NITs, so v3 is ready for the registrar write.\n\nI compared v3 against v2 field by field; 19 fields changed (18 sentences plus `_about`). I checked every changed sentence against `record/readings.json`, `events.json`, `conflicts.json` and `sources.json`, and "}
+{"ts": "2026-09-30T11:19:16", "agent_type": "", "agent_id": "a9fbd2e30c875e987", "stop_hook_active": false, "final_head": "Cross-checking IX226 and MR396 quotes"}
