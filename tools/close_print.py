@@ -91,6 +91,15 @@ def step(n, name):
 
 def main():
     skip_deploy = "--skip-deploy" in sys.argv
+    # 30 Sep 2026: the alarms standing when this run BEGINS; CLOSE PRINT OK
+    # proves every one of them resolved (tools/deploy_alarm.py).
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import deploy_alarm
+        alarm_snapshot = deploy_alarm.standing_entries(ROOT)
+    except Exception as e:
+        alarm_snapshot = None
+        log(f"  WARNING: deploy alarm snapshot failed ({e!r}) - none will be retired")
 
     # 1. gates + build (dry run must be READY)
     step(1, "publish gates + build (dry)")
@@ -103,12 +112,7 @@ def main():
 
     # 2. commit + push (explicit paths only — never -A)
     step(2, "commit + push the printed state")
-    paths = ["record", "deploy", "tools", "CLAUDE.md", "NEXT_SESSION.md",
-             "build.py", "publish.py", "generate.py", "netlify.py",
-             "verify.py", "verify_all.py", "integrity.py", "crop.py",
-             "rules_gate.py", "arith.py", "sweep.py", "tworead.py",
-             "no_guess_audit.py", "rules"]
-    for p in paths:
+    for p in COMMIT_PATHS:
         sh(["git", "add", "--", p])
     rc, out = sh(["git", "diff", "--cached", "--name-only", "HEAD"])
     if out.strip():
@@ -176,6 +180,14 @@ def main():
         return 1
 
     log("CLOSE PRINT OK — all printers aligned")
+    if not skip_deploy:
+        try:
+            m = deploy_alarm.retire_after_close_print(ROOT, alarm_snapshot)
+            if m:
+                log(m)
+        except Exception as e:
+            log(f"  WARNING: standing deploy alarms NOT retired ({e!r}) - "
+                "python tools/deploy_alarm.py show")
     return 0
 
 
