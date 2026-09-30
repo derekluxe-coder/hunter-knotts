@@ -1819,3 +1819,36 @@ say whose they are, write "operator note".
 - Still to be appended: the German inventory and the previous-session audit (workflow
   wf_0ac749aa-dd2, read-only, each group checked by an adversarial verifier). Only results
   that survive the verifier are banked here.
+
+**TWO LATER TURNS, SAME SESSION.** Neither says whose words it is, so under the rule above
+both are recorded as operator notes with the source not confirmed, not as Derek's:
+ (d) "You may edit local handoff and bank verified results. Those three notes were assistant
+     operational notes, NOT Derek quotes. Fix attribution." WEIGHED: no conflict. It edits
+     the hand-off, not record/. Banked by explicit path with no name, date or year in the
+     subject (a3fc764d, NEXT_SESSION.md only, 62 lines added, 0 removed, nothing else staged).
+ (e) "Before any family-record edits run real night_owner check, timeout and diagnose if
+     needed. Do not bypass safeguards." WEIGHED: agrees with never-list rule 5 and with the
+     session start order. It tightens the entry above: a hand check does not stand in for
+     the script. No conflict.
+
+**THE REAL START-UP CHECKS, RUN AFTER (e), each under a timeout, measured 30 Sep ~04:54:**
+- `python tools/night_owner.py`: **QUIET, exit 0, 0.38 s.** A QUIET is true only at the
+  moment it runs, so it is re-run immediately before any record/ write, not quoted from here.
+- `python tools/status_dashboard.py`: exit 0, 1.29 s. Routing `env (anthropic-direct) | file
+  (anthropic-direct)`, which matches the hand check. It reports 669 uncommitted files, 0
+  unpushed commits, work ledger 684 items [397 prepped | 287 registered], no night
+  scheduler, and break glass not set.
+- `python tools/session_start.py`: exit 0, 0.88 s. Its own embedded night_owner call also
+  printed QUIET.
+- **So the start-up hang did not reproduce.** The reported hang is unexplained and was not
+  seen this time. That is not proof it is gone.
+- The dashboard line "11 transcript(s) modified in the last 15 min" is **this session, not
+  a second writer.** `live_sessions()` (status_dashboard.py lines 89-100) counts every
+  *.jsonl under ~/.claude/projects touched in the last 900 s. This session's workflow
+  folder held 9 agent transcripts plus journal.jsonl, and with this session's own
+  transcript that makes 11. The count matches exactly; each file's timestamp was not
+  checked one by one. **The line cannot tell one session's helper agents from a second
+  session.** Anyone who sees a high number there should look at the folders before
+  believing it.
+- Outputs are kept at `scratch/_f9a13c60_dashboard.txt` and
+  `scratch/_f9a13c60_session_start.txt`.
