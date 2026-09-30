@@ -103,22 +103,33 @@ def main():
     bg_age = None
     if os.path.exists(bg):
         bg_age = (time.time() - os.path.getmtime(bg)) / 3600
-    alarm = os.path.join(ROOT, "scratch", "night", "DEPLOY_ALARM.txt")
-    alarm_lines = []
-    if os.path.exists(alarm):
-        alarm_lines = [l for l in open(alarm, encoding="utf-8",
-                                       errors="replace").read().splitlines()
-                       if l.strip()]
+    # 30 Sep 2026: read through tools/deploy_alarm.py - ENTRIES, not lines (a
+    # git alarm spans several), a crashed retire's leftover still counts, and
+    # the FAIL names the newest dated alarm and its kind instead of always
+    # "printers diverged" (the one standing then was a gates refusal that had
+    # deployed nothing). A raw read is the fallback, so an import problem can
+    # never hide an alarm.
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import deploy_alarm
+        alarm_entries = deploy_alarm.standing_entries(ROOT)
+        top = deploy_alarm.newest(alarm_entries)
+        top = f"[{deploy_alarm.kind(top)}] {top.splitlines()[0]}" if top else ""
+    except Exception:
+        alarm = os.path.join(ROOT, "scratch", "night", "DEPLOY_ALARM.txt")
+        alarm_entries = []
+        for f in (alarm, alarm + ".retiring"):
+            if os.path.exists(f):
+                alarm_entries += [l for l in open(f, encoding="utf-8",
+                                                  errors="replace").read().splitlines()
+                                  if l.strip()]
+        top = alarm_entries[-1] if alarm_entries else ""
     lines.append(f"standing alarms      : breakglass "
                  f"{'%.1fh old' % bg_age if bg_age is not None else 'none'}, "
-                 f"deploy alarms {len(alarm_lines)}")
-    if alarm_lines:
-        # 30 Sep 2026: say WHICH failure, not always "diverged" - the one
-        # standing line then was a gates refusal that deployed nothing. A
-        # live-verified publish now retires alarms (tools/deploy_alarm.py).
-        fails.append(f"{len(alarm_lines)} deploy alarm(s) standing — no "
-                     "live-verified deploy since; newest: "
-                     f"{alarm_lines[-1][:140]}  (python tools/deploy_alarm.py show)")
+                 f"deploy alarms {len(alarm_entries)}")
+    if alarm_entries:
+        fails.append(f"{len(alarm_entries)} deploy alarm(s) standing — newest: "
+                     f"{top[:150]}  (python tools/deploy_alarm.py show)")
 
     # 5. stranded work: uncommitted durable + unpushed + pending engine runs
     rc, out = sh(["git", "status", "--porcelain"])
