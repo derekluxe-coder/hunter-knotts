@@ -113,8 +113,12 @@ def main():
                  f"{'%.1fh old' % bg_age if bg_age is not None else 'none'}, "
                  f"deploy alarms {len(alarm_lines)}")
     if alarm_lines:
-        fails.append(f"{len(alarm_lines)} deploy alarm(s) standing — printers "
-                     "diverged and never reconciled")
+        # 30 Sep 2026: say WHICH failure, not always "diverged" - the one
+        # standing line then was a gates refusal that deployed nothing. A
+        # live-verified publish now retires alarms (tools/deploy_alarm.py).
+        fails.append(f"{len(alarm_lines)} deploy alarm(s) standing — no "
+                     "live-verified deploy since; newest: "
+                     f"{alarm_lines[-1][:140]}  (python tools/deploy_alarm.py show)")
 
     # 5. stranded work: uncommitted durable + unpushed + pending engine runs
     rc, out = sh(["git", "status", "--porcelain"])
