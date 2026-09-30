@@ -2038,3 +2038,60 @@ claims CONFIRMED, and the corrections are folded in.
 
 **NOTHING UNDER record/ WAS WRITTEN THIS SESSION, AND NO SLOT CLOSED.** The record
 corrections named above are owed, not done.
+
+**DEREK'S QUESTION AT 05:25, RELAYED BY AN OPERATOR NOTE (not a direct quote): did several
+non-conflicting sessions start, and has material been misplaced? CHECKED 30 Sep ~05:30.**
+- **YES, SEVERAL CLAUDE PROCESSES ARE RUNNING RIGHT NOW** (Windows process list, measured):
+  - PID 33420, a terminal session started 27 Sep 01:43. It is session c08e4bc1, which wrote
+    the "closed cleanly" marker but whose window was never closed.
+  - PID 4180, started 27 Sep 02:43. It is session d6a6c1c0.
+  - The Claude desktop app, started 29 Sep 16:10.
+  - PID 34076, started 30 Sep 04:14. It is this session (0bfa8fad, which became f9a13c60 at
+    `/clear`).
+  Three session starts this morning, measured from `.claude/session-state`:
+  - e3309d89 at 04:13:44. Its transcript is two lines and it did nothing; it has no process
+    of its own, and which window created it is undetermined.
+  - 0bfa8fad at 04:14:15.
+  - f9a13c60 at 04:20:37.
+- **NONE OF THEM CONFLICTED.** No record/ file changed after the 27 Sep marker. Today's
+  commits are all helper-log checkpoints and this file, all from this process. A search of
+  every transcript under `~/.claude/projects` finds 30 Sep activity only in this process's
+  transcripts, so no session worked from the wrong folder today.
+- **THE ONE-WRITER CHECK CANNOT SEE AN IDLE OPEN WINDOW.** night_owner.py (lines 112-258)
+  reads the runner log, job folders, engine run folders, record/ file times and the night
+  marker. It never looks at processes. The two 27 Sep windows could resume and write record/
+  at any moment, and QUIET would not have warned. Close them, or treat them as live.
+- **A JOB THAT NEVER RAN:** d6a6c1c0 was asked to "Collect every finished Transkribus
+  transcript into the project" (no submits, no credits, no record/ writes). It stopped at
+  step 1 because night_owner read ACTIVE while c08e4bc1 was writing `record/readings.json`.
+  It made NO Transkribus call and wrote nothing, and has been waiting for an answer ever
+  since. **That collection has never been done.** Whether finished transcripts sit only on
+  Transkribus's side is UNCHECKED: finding out needs their API, and no call was made.
+- **MATERIAL IN THE WRONG PLACE OR OUTSIDE GIT (checked; the per-item evidence is in the
+  inventory and audit above):**
+  - Evidence the record cites, not in git: the 68 blind-read run folders under
+    scratch/vision_test/engine (they are on disk).
+  - A finished fix never committed: the five 20 Sep DNA files.
+  - Untracked DNA files: dna/ftdna/matches_20260919.json, LINES_8014119, both MINED_PARENTS
+    files and the .bak files.
+  - The dispatcher this file tells sessions to use, `scratch/_s22/dispatch_multi.py`, is
+    untracked.
+  - Frames stored outside where the notes say: the 03168_02 frames sit in scratch/calibration
+    (27) and scratch/matricula (4), while HANDOFF.md says they are "not on disk". The 03168
+    section 04 images are on disk but marked not_fetched. Seven transcripts sit in
+    scratch/matricula, outside tk_results and outside the work ledger. 21 broker
+    transcripts of 03168 from 13 Sep are missing from the work ledger. Media 251-255 exist
+    only in snap/main/media.
+  - **113 copies of record files outside record/:** sandboxes and backups in
+    out_tmp/_refute_*, out_tmp/refute_x02, out_tmp/_r2dedupe, scratch/_gedverify/*,
+    scratch/_guardtest, scratch/_idfix_backup_20260920_195817 and
+    scratch/night_ahn331/backups_20260919_031308. All are untracked, and none is the record.
+    A tool pointed at the wrong root would read them. out_tmp/ alone holds 1,630 untracked
+    files.
+  - This session's own raw workflow results are outside the repository. They sit in the
+    temp folder under the pre-`/clear` id (`AppData/Local/Temp/claude/.../0bfa8fad.../tasks/
+    whxyca1w9.output`, 314 KB, cleanable by Windows) and in
+    `~/.claude/projects/.../f9a13c60.../workflows/wf_0ac749aa-dd2/journal.jsonl`. Only the
+    checked summary above is in git.
+- **NOT CHECKED:** your home folder outside the project, for a second copy of the project or
+  stray files. Two read-only searches timed out at 20 s, so this is unknown, not clean.
