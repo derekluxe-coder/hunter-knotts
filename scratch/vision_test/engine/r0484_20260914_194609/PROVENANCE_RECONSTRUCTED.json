@@ -1,0 +1,27 @@
+{
+ "status": "RECONSTRUCTED 30 Sep 2026 (session ffeda0d2) - NOT a reader_isolation sidecar",
+ "requested_model": "opus",
+ "answered_by": [
+  "claude-opus-5"
+ ],
+ "how": "in-session Explore subagent, not tools/reader_isolation.py",
+ "evidence": {
+  "session": "26e153e7-dd12-4d45-8500-3c72da3fc4bf",
+  "agent": "agent-ad5a21d1df7f7026a",
+  "meta_json": {
+   "agentType": "Explore",
+   "description": "Blind read run r0484",
+   "model": "opus"
+  },
+  "message_models": {
+   "claude-opus-5": 101
+  },
+  "span_utc": [
+   "2026-09-14T23:46:40.655Z",
+   "2026-09-15T00:14:00.693Z"
+  ],
+  "files_touched": "only prompt.txt, c1.jpg, c2.jpg and t1.jpg of this run folder (Read, and PIL/numpy via Bash)",
+  "final_reply_equals_transcript_txt": true
+ },
+ "durability": "the session transcript lives outside the repository under ~/.claude/projects and can be cleaned; this file is the durable summary"
+}
