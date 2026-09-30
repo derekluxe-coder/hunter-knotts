@@ -1757,3 +1757,65 @@ take the path as its own argument; (2) CLAUDE.md's own law — "when a process c
 disagrees with reality, suspect the check before the system" — fired twice today and was
 obeyed only on the second occasion. Verify a negative against a stronger invariant before
 reporting it.
+
+## 22.x — SESSION f9a13c60, 30 Sep 2026: WHO SAID WHAT, AND WHAT WAS CHECKED
+
+**ATTRIBUTION FIRST, BECAUSE IT WAS NEARLY GOT WRONG.** Three instructions arrived in
+this session's human turns:
+ (a) read CLAUDE.md and NEXT_SESSION.md with Read, not Bash; start-up Python hangs; no
+     credits and no publishing;
+ (b) Bash hangs even for git; use only Read/Glob/Grep for the inventory; do not edit yet;
+ (c) git and bare Python now return, so the earlier diagnosis was incomplete; do the German
+     inventory first, then the previous-session audit, then onward.
+A later turn stated that (a)-(c) were **ASSISTANT OPERATIONAL NOTES, NOT DEREK'S WORDS.**
+They are recorded here as operator notes. **None of them is a Derek quote, and none may be
+cited anywhere as "Derek said".** The same later turn authorised editing this local hand-off
+and banking verified results.
+
+**THE NEAR-MISS IS A GATE DEFECT.** The corrections gate (`.claude/hooks/corrections-gate.py`)
+counted those turns as "2 human messages" of corrections and told the session to write them
+up as "DEREK'S CATCHES". A draft was prepared under that heading, calling note (c) "his
+catch". It was never written, because the session asked before editing and the attribution
+was then corrected. **The gate cannot tell Derek's own words from operator notes that
+arrive through the same channel.** Followed literally, it puts invented Derek quotes into
+this file: the same failure as "an unverified claim about human action" (section 3b item
+1). NOT FIXED: this session was authorised to edit only the hand-off. UNTIL IT IS FIXED:
+before writing "Derek said" or "his catch", confirm the words are his. If the turn does not
+say whose they are, write "operator note".
+
+**WEIGHED AGAINST THE STANDING ORDER AND THE GATES:**
+- (a) No credits agrees with never-list rule 8; no publishing agrees with publishing once at
+  close-out. No conflict.
+- (a) and (b) versus CLAUDE.md's "session start order (never skip)". **THIS IS A REAL
+  CONFLICT.** The three start-up scripts (`status_dashboard.py`, `session_start.py`,
+  `night_owner.py`) were NOT run. Their questions were answered by hand from the files
+  instead (list below). That is weaker than running the scripts, and it is recorded as
+  weaker. It was acceptable ONLY because nothing under record/ has been written. **Before
+  any record/ write, `night_owner.py` must run as a script and report QUIET. A hand check
+  does not satisfy it.**
+- (b) "do not edit yet" conflicted with the corrections gate's demand for a write here.
+  Resolved by asking, not by silently picking a side. The later turn authorised it.
+- (c) The hang. Measured in this session: `python -c "print(...)"` returned in 0.15 s (timed),
+  and `git log` returned normally. One Bash call with several commands in it was stopped
+  from the human turn; whether it had hung is not known. So "Bash hangs even for git" was
+  NOT reproduced by this session's own measurements: the hang is intermittent at most. One
+  hang is a sample, not a diagnosis. Measure again before routing a whole session around
+  it. Suspect under read-only investigation, INFERRED and UNPROVEN: `session-baseline.py`,
+  as changed on 27 Sep, fingerprints the contents of every file already uncommitted at
+  session start, and the tree carries hundreds of such entries, including whole untracked
+  folders.
+
+**CHECKED BY HAND AT START (measured from the files; the scripts were not run):**
+- Routing: `~/.claude/settings.json` sets no base-URL override, and the environment has no
+  `ANTHROPIC_BASE_URL`, so routing is anthropic-direct.
+- `out/session_closed.marker` reads "session closed cleanly at 2026-09-27T14:41:31". There
+  is no `.claude/BREAK_GLASS` and no `.git/*.lock`.
+- `.git/refs/heads/main` == `.git/refs/remotes/origin/main` == `acef7ece`, the 30 Sep 04:19
+  "checkpoint: scratch/subagent_log.jsonl". That log's newest line is dated 27 Sep 14:45:04,
+  so that commit banked a line written on 27 Sep. What triggered it at 04:19 is being traced.
+- Tracked files left uncommitted since 20 Sep: `dna/gedmatch/TARGET_TREES_20260920.md`,
+  `dna/gedmatch/TREE_6214816_20260920.json`, `dna/gedmatch/TREE_8014119_20260920.json`,
+  `scratch/dna/capture_tools/gm_tree_pull.py`, `scratch/dna/capture_tools/make_tree_report.py`.
+- Still to be appended: the German inventory and the previous-session audit (workflow
+  wf_0ac749aa-dd2, read-only, each group checked by an adversarial verifier). Only results
+  that survive the verifier are banked here.
