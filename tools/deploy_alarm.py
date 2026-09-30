@@ -623,6 +623,10 @@ def _selftest():
         check(_uncommitted(work, ["a.txt"]) == 1 and _uncommitted(work, ["b.txt"]) == 0,
               "a dirty file counts only inside its pathspec")
         check(_uncommitted(work, []) is None, "an empty pathspec is unknown (None), never 'clean'")
+        nogit = os.path.join(tmp, "not_a_repo")
+        os.makedirs(nogit)
+        check(_uncommitted(nogit, ["a.txt"]) is None and _unpushed(nogit) is None,
+              "git failing (not a repository) is unknown (None), never 'clean' or 0")
         cp = _commit_paths()
         check(bool(cp) and "record" in cp and "NEXT_SESSION.md" in cp,
               "close_print's own COMMIT_PATHS are read from close_print.py")

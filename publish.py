@@ -105,6 +105,7 @@ _tools = ["build.py", "publish.py", "integrity.py", "netlify.py", "view.py",
           "crop.py", "sweep.py", "arith.py", "look.py", "tworead.py", "htr.py", "glyph.py", "ocrcheck.py",
           "tools/reading_engine.py", "tools/growth_queue.py", "tools/routes.py", "tools/session_start.py", "tools/build_ledger.py",
           "tools/route.py", "tools/identity.py", "tools/review_pack.py", "tools/review_ingest.py", "tools/night_owner.py", "tools/night_report.py", "tools/set_gate_cutoffs.py", "tools/negative.py",
+          "tools/deploy_alarm.py",  # 30 Sep 2026: executed by every verified deploy (section 8)
           "rules/checks/check_identity.py", "rules/checks/check_review.py", "rules/checks/check_route_log.py", "rules/checks/check_reader_policy.py", "rules/checks/check_cutoff_lock.py", "rules/checks/check_negatives.py",
           "rules/checks/check_route.py", "rules/checks/check_claims.py", "rules/checks/check_reading_form.py", "rules/checks/check_attribution.py", "rules/checks/check_exhaustion.py",
           "record/policy.json", "record/priorities.json"]
@@ -1134,11 +1135,27 @@ if "--verify-live" in sys.argv and "--deploy" not in sys.argv:
     # closing print failed on stale sites three times tonight before the
     # culprit was found. Deploy takes precedence: --deploy alone (or with
     # --verify-live) falls through to [8], deploys, then verifies at the end.
+    # 30 Sep 2026: both sites verifying live is exactly what resolves a
+    # HALF-DEPLOY (its text: "stays until both sides verify") - retire those,
+    # and only those, from a snapshot taken before the verify. Guarded.
+    try:
+        sys.path.insert(0, os.path.join(BUILD, "tools"))
+        import deploy_alarm
+        _alarm_snapshot = deploy_alarm.standing_entries(BUILD)
+    except Exception as _e:
+        _alarm_snapshot = None
     verify_live()
     print()
     if FAILURES:
         print(f"LIVE VERIFICATION FAILED — {len(FAILURES)} problems"); sys.exit(1)
     print("LIVE VERIFIED — every person, document and record file is published on both sites.")
+    try:
+        _m = deploy_alarm.retire_after_live_verify(BUILD, _alarm_snapshot)
+        if _m:
+            print(_m)
+    except Exception as _e:
+        print(f"  WARNING: HALF-DEPLOY alarms NOT retired ({_e!r}) - "
+              "python tools/deploy_alarm.py show")
     _persist_tool_hashes()
     sys.exit(0)
 
@@ -1205,6 +1222,16 @@ if "--i-know-the-tree-is-dirty" not in sys.argv:
               "committed. Commit and push first (tools/close_print.py does this in one "
               "command), or pass --i-know-the-tree-is-dirty to override consciously.")
         sys.exit(1)
+# 30 Sep 2026: snapshot the standing deploy alarms BEFORE the upload, so a
+# verified deploy can retire only alarms that existed when it began, and only
+# the kinds a deploy proves (tools/deploy_alarm.py). Guarded like its use below.
+try:
+    sys.path.insert(0, os.path.join(BUILD, "tools"))
+    import deploy_alarm
+    _alarm_snapshot = deploy_alarm.standing_entries(BUILD)
+except Exception as _e:
+    _alarm_snapshot = None
+    print(f"  WARNING: deploy alarm snapshot failed ({_e!r}) - none will be retired this run")
 _dep_main = run_quiet([PY, "netlify.py", f"{DEPLOY}/main", "main"])
 _dep_share = run_quiet([PY, "netlify.py", f"{DEPLOY}/share", "share"])
 # 13 Sep, print-lane 8 — HALF-DEPLOY PROTECTION: a one-sided Netlify failure
@@ -1213,9 +1240,11 @@ _dep_share = run_quiet([PY, "netlify.py", f"{DEPLOY}/share", "share"])
 if _dep_main != _dep_share:
     _alarm = os.path.join(BUILD, "scratch", "night", "DEPLOY_ALARM.txt")
     _which = "main" if _dep_main else "share"
+    # 30 Sep 2026: the re-run command named _which - the side that DEPLOYED.
+    _failed = "share" if _dep_main else "main"
     _msg = (f"{dt.datetime.now().isoformat(timespec='seconds')} HALF-DEPLOY: "
-            f"{_which} deployed, the other FAILED. The sites are DIVERGENT. "
-            f"Re-run the failed side (python netlify.py deploy/{_which} {_which}) "
+            f"{_which} deployed, {_failed} FAILED. The sites are DIVERGENT. "
+            f"Re-run the failed side (python netlify.py deploy/{_failed} {_failed}) "
             f"or redeploy both. This line stays until both sides verify.")
     try:
         os.makedirs(os.path.dirname(_alarm), exist_ok=True)
@@ -1230,4 +1259,19 @@ if FAILURES:
           f"The trees above are correct; re-run the deploy or investigate.")
     sys.exit(1)
 print("DEPLOYED AND LIVE VERIFIED — both sites carry every person, document and record file.")
+# 30 Sep 2026: a live-verified deploy retires the alarms it PROVES resolved -
+# those in the pre-deploy snapshot, of the kinds a deploy resolves (HALF-DEPLOY,
+# close print step 1/3; step 2/3b only when nothing is unpushed; never step 4;
+# nothing at all after --i-know-the-tree-is-dirty). They are MOVED to
+# scratch/night/DEPLOY_ALARM.resolved.log, never deleted. Nothing used to clear
+# them: a gates-REFUSED close print from 26 Sep stood as a daily_check FAIL
+# after the 27 Sep deploy had verified both sites. Guarded - a failure here
+# must never turn a verified deploy into a failed one.
+try:
+    _m = deploy_alarm.retire_after_verified_deploy(BUILD, _alarm_snapshot, sys.argv)
+    if _m:
+        print(_m)
+except Exception as _e:
+    print(f"  WARNING: standing deploy alarms NOT retired ({_e!r}) - "
+          "python tools/deploy_alarm.py show")
 _persist_tool_hashes()

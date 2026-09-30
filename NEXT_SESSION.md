@@ -2102,6 +2102,10 @@ non-conflicting sessions start, and has material been misplaced? CHECKED 30 Sep 
 NOTE, not Derek's words: "read CLAUDE/NEXT_SESSION and last f9a13c60 audit. Old Sep27 tabs
 exited. Run startup checks; one registrar. S" - cut off after "S". Weighed: agrees with the
 start order and never-list rule 5. **The cut-off tail was not guessed at or acted on.**
+A second turn, source not stated (so recorded as an operator note, not Derek's words):
+"Finish review then German reading/banking only. Two blind readers, one registrar."
+Weighed: agrees with the two-reader-family rule and never-list rule 5; it narrows this
+session's scope to the German lane after the review. No conflict.
 
 **START-UP CHECKS, all run as scripts under timeouts (measured 05:44-05:47):** dashboard 1.1 s,
 routing anthropic-direct on both lines; session_start 0.9 s; night_owner QUIET 0.2 s (exit 0);
@@ -2128,16 +2132,35 @@ never diverged anything. The 27 Sep round then succeeded (record/.tool_hashes.js
 only after a passing round, 27 Sep 12:53; deploy RESUME committed 949e2008) and both live
 sites serve byte-identical canaries. Cause: NOTHING in the repo ever removed an alarm line,
 though publish.py's own HALF-DEPLOY text says "This line stays until both sides verify".
-Fixed: `tools/deploy_alarm.py` MOVES lines to `scratch/night/DEPLOY_ALARM.resolved.log`
-with the evidence (never deletes; log written first, so a crash leaves the alarm standing).
-publish.py calls it after DEPLOYED AND LIVE VERIFIED, inside a guard that cannot fail a
-verified deploy. The manual path (`deploy_alarm.py retire --evidence ...`) REFUSES unless
-alignment reads ALIGNED now AND the published RESUME was computed on a day after the newest
-alarm. daily_check now names the newest alarm instead of always saying "diverged".
-Proven: selftest 15/15, each refusal triggered deliberately; publish.py's block run on a
-scratch root, both branches; the real line retired through the gated path.
-**publish.py is on its own tool-hash ledger, so the next publish prints "CHANGED publish.py"
-- this entry is the what-and-why owed to Derek for it.**
+Fixed: `tools/deploy_alarm.py` (its docstring is the spec). Alarms are ENTRIES (a dated
+line plus continuations), with a KIND read only from the writer's prefix, and each kind
+retires only on the proof that resolves it: a live-verified `publish --deploy` retires
+HALF-DEPLOY and step-1/3 alarms, push alarms only when nothing is unpushed, commit alarms
+only when also close_print's paths are clean; `publish --verify-live` retires HALF-DEPLOY
+(the remedy its own text names now works); CLOSE PRINT OK retires everything that stood
+when it began; step-4 and unknown alarms only by CLOSE PRINT OK or by hand. Only entries
+snapshotted BEFORE the proving work are retired. Entries are MOVED to
+`scratch/night/DEPLOY_ALARM.resolved.log`, never deleted, under an exclusive lock, rename
+first; a crash at any point leaves every alarm visible. The manual path
+(`deploy_alarm.py retire --evidence ...`) refuses unless dated, later-RESUME (not for
+step 4), pushed/clean where relevant, and ALIGNED now. daily_check names the newest alarm
+and its kind instead of always "diverged".
+**Also fixed, found by the reviews:** the HALF-DEPLOY alarm told you to re-run the side that
+had SUCCEEDED (since 13 Sep); close_print wrote NO alarm when a step timed out, and even
+with a timeout a stalled git helper held the pipe open (now the whole process tree is
+killed - measured 2.5 s against a 25 s pipe holder, 0 orphans); close_print discarded
+publish's retire/warning lines; close_print's git alarms were split across several lines.
+**HOW IT WAS CHECKED:** two adversarial review rounds (24 + 13 agents): round 1 confirmed 21
+findings, round 2 confirmed 10 on the rewrite and refuted 1; ALL fixed. Selftest 71/71,
+with a real throwaway git repo for the unpushed/uncommitted probes; mutation testing of
+the final file: every non-equivalent mutant of 31 killed (one survivor is equivalent:
+`search` on a `^`-anchored pattern). Every publish.py and close_print.py block was run
+as written on a scratch root, both branches. The real 26 Sep line was retired through
+the gated manual path (ALIGNED + RESUME 27 Sep > alarm 26 Sep).
+**publish.py is on its own tool-hash ledger (and now so is tools/deploy_alarm.py), so the
+next publish prints "CHANGED publish.py" and "tools/deploy_alarm.py (new)" - this entry is
+the what-and-why owed to Derek for both.** Not run for real yet: the next close-out's
+publish is the first live exercise of the publish-side blocks.
 
 **REPAIR 2 - sessions_check.py WAS BREACHING THE GEDMATCH STAND-DOWN.** Its SITES list loaded
 `gedmatch.com/site/login` on every run - a touch the HARD STAND-DOWN (top of this file)
