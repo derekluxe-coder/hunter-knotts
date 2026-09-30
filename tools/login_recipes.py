@@ -178,9 +178,8 @@ def ensure_logged_in(service: str) -> bool:
         if not popup:
             raise RuntimeError(f"{service}: OAuth popup never appeared")
         for sel, kind in r["sso"]["fields"].items():
-            val = user if kind == "user" else pw
-            bw.evaluate(f"(function(){{var e=document.querySelector({sel!r});if(!e)throw new Error('selector miss {sel}');"
-                        f"e.focus();e.value={val!r};e.dispatchEvent(new Event('input',{{bubbles:true}}));}})()")
+            if _fill(sel, user if kind == "user" else pw) == "NOFIELD":
+                raise RuntimeError(f"{service}: SSO selector miss {sel!r}")
             _human_pause()
         bw.evaluate(f"(function(){{var e=document.querySelector({r['sso']['submit']!r});if(!e)throw new Error('submit miss');e.click();}})()")
         _t.sleep(8.0)
