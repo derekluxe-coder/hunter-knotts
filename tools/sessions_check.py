@@ -30,6 +30,17 @@ SITES = [
     ("ftdna",        "https://www.familytreedna.com/",    "Sign In", "Sign Out"),
 ]
 
+# 30 Sep 2026: A SITE UNDER A STAND-DOWN IS NEVER LOADED, not even its login
+# page. NEXT_SESSION.md "HARD STAND-DOWN (20 Sep)": no session touches
+# gedmatch.com for ANY reason until Derek confirms the account is reactivated
+# (its bot detector disabled the account after automated downloads). This probe
+# loaded the gedmatch login page at every run - exactly such a touch. Remove an
+# entry ONLY on Derek's confirmation, and record it in NEXT_SESSION.md.
+STAND_DOWN = {
+    "gedmatch": "HARD STAND-DOWN since 20 Sep (account disabled) - not loaded "
+                "until Derek confirms reactivation",
+}
+
 RESTORE_NOTE = {
     "gedmatch": "creds VAULTED: browser login from vault (human-paced typing, browser idle; never scripted — captcha).",
     "ftdna": "creds VAULTED: browser login from vault, or use the authenticated cookie session (~/.zcode/sessions/ftdna_cookies.txt).",
