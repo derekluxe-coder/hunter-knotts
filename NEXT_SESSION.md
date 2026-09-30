@@ -1803,7 +1803,7 @@ say whose they are, write "operator note".
   it. Suspect under read-only investigation, INFERRED and UNPROVEN: `session-baseline.py`,
   as changed on 27 Sep, fingerprints the contents of every file already uncommitted at
   session start, and the tree carries hundreds of such entries, including whole untracked
-  folders.
+  folders. **WITHDRAWN LATER THE SAME SESSION, DISPROVED: see "THE HANG" below.**
 
 **CHECKED BY HAND AT START (measured from the files; the scripts were not run):**
 - Routing: `~/.claude/settings.json` sets no base-URL override, and the environment has no
@@ -1852,3 +1852,189 @@ both are recorded as operator notes with the source not confirmed, not as Derek'
   believing it.
 - Outputs are kept at `scratch/_f9a13c60_dashboard.txt` and
   `scratch/_f9a13c60_session_start.txt`.
+
+**FOUR MORE OPERATOR NOTES, SAME SESSION.** None is Derek's words: (i) says so itself, and
+the source of (f)-(h) is not confirmed.
+ (f) "Pause edits. Auto-push violated no-publication scope. Read-only: report repository
+     remote URL/visibility, which commits pushed..." WEIGHED: agrees with note (a). Honoured:
+     nothing was edited, committed or pushed while paused.
+ (g) "use Read on workflow result for concise checked German inventory/audit now. No more
+     edits/commits..." **THE CORRECTIONS GATE THEN DEMANDED A WRITE HERE THREE TIMES AND WAS
+     REFUSED EACH TIME, AND THE REASON IS WRITTEN HERE:** an edit to this file is
+     auto-pushed once its 15-minute hold lapses, so obeying the gate would have repeated the
+     publication that (f) had just stopped. The gate's purpose, that no correction is lost,
+     was served by deferral, not defeat: every correction was stated in the conversation at
+     the time and is written here at the first authorised moment. The gate's demand also
+     rested on counting operator notes as Derek's catches, the defect recorded above.
+ (h) "authenticated GitHub integration confirms derekluxe-coder/hunter-knotts PRIVATE. Do not
+     infer visibility from..." **A CORRECTION OF THIS SESSION:** the orchestrator had called
+     the repository "almost certainly private" because an anonymous GitHub API request got
+     404. A 404 cannot tell private from misnamed or refused. **Repository visibility is
+     established only by an authenticated query, never inferred from an anonymous 404.**
+ (i) "Assistant operational instruction, not Derek quote: resume saving checked
+     inventory/audit handoff in existing PRIVATE repo; auto-" (cut off after "auto-"). Acted
+     on the clear part only: this entry, committed by explicit path, with no push run.
+
+**THE AUTOMATIC PUSH: WHAT WENT TO GITHUB (measured from .git/logs).**
+Remote `https://github.com/derekluxe-coder/hunter-knotts.git`, PRIVATE (authenticated, note (h)).
+Mechanism: `.claude/hooks/checkpoint.py` runs after every Bash / Write / Edit / MultiEdit /
+NotebookEdit call. After a Bash call it commits any changed file on its DURABLE list (lines
+45-51), which includes `scratch/subagent_log.jsonl`. `maybe_push()` (lines 175-195) then
+pushes origin main at most once per 600 s. Every helper agent that finishes appends a line
+to that log, so any Bash call after agents finish makes a commit, plus a push if ten
+minutes have passed. This file is held 15 minutes (lines 126-127), then any later call
+banks and pushes it. Read, Glob and Grep never trigger the hook.
+Pushes on 30 Sep, EDT (origin reflog lines 458-461):
+ - 04:19:38 `acef7ece`: log line 1636, the 27 Sep session's one-sentence summary. It was set
+   off in this process before `/clear`, before note (a) reached this conversation.
+ - 04:39:21 `5fd7013f`: log lines 1637-1638 (agent ids, empty summaries), set off by a Bash
+   call of this session.
+ - 04:53:58 `5b5c643e`, carrying `a3fc764d` (this file, 62 lines), set off by the night_owner
+   run.
+ - 05:08:32 `8a09bf7d`, carrying `08d907a1` (this file, 33 lines), set off by the first Bash
+   call after the workflow ended.
+Which log lines rode in which push is inferred from timestamps; the commits were not
+opened. Nothing secret went up, and no subject carries a name, date or year.
+**THE ORCHESTRATOR'S TWO ERRORS:** (1) it told the human turn "nothing is pushed" about two
+minutes after `a3fc764d` had gone up; (2) it ran Bash under a no-publishing note without
+first reading the save hook, whose own docstring says it pushes. **Under any no-publishing
+scope, read `checkpoint.py` first: in this repo any Bash, Write or Edit call can publish,
+and spawning agents dirties the log it pushes.**
+**DECISION OWED TO DEREK, NOT TAKEN:** whether the save hook keeps auto-pushing. Changing it
+means editing a safeguard.
+
+**GERMAN INVENTORY.** Workflow wf_0ac749aa-dd2: five read-only agents and one adversarial
+verifier, which CONFIRMED 38 of the 44 claims it tested; the rest are corrected below. Items
+marked "not recounted" were reported but not independently recounted.
+- **20 empty German parent slots whose child is on the chart:** 80, 81, 332-335, 656-659,
+  1322-1327, 2640-2643. None has a queue-ledger movement, none is on a priority line, and
+  none has a logged negative attached. German negatives lack the top-level `ahn` field the
+  queue links by.
+- **SECTION 3 ITEM 6's "very deep (660s, 1320s)" IS WRONG.** Slots 660-663 and 1320-1321 are
+  OCCUPIED. The shallowest empty Werb/Brünner slots are 332-335, the parents of ahn 166 and
+  167. Slots 80/81 (parents of ahn 40, born in Bavaria) are generation 7. Section 11's work
+  map counted only ahn < 256; the queue holds 56 open slots at 256 and above, 18 German.
+- **The growth queue sends ten of them to AMERICAN archives:** the route_hint for 332-335,
+  658/659, 2642/2643 and 80/81. The hint follows whether the child has events
+  (`tools/growth_queue.py` 20-21, 57-61, 74, 79-81), so regenerating the queue will not fix it.
+- **Prep pile** (`record/work_ledger.json`, generated 12 Sep, i.e. BEFORE the 17 Sep change):
+  684 items = 397 prepped + 287 registered, 0 certified. Types: transkribus_read 377,
+  document_capture 261, crop 45, german_prep 1. There is no `kind` key at all. Triage piles:
+  a 181 / b 23 / c 193, with no parentage field. The ledger lacks the 21 broker transcripts
+  of 03168 made on 13 Sep.
+- **`tools/certify.py` NEVER RECEIVED THE 17 SEP CHANGE.** It has no uncontrolled path and
+  refuses any step with fewer than two eye-confirmed controls, while the reading engine
+  does run uncontrolled. Seven staged control cards are missing from disk (153106_00/01/02,
+  153108_04/05, 153359_00, 170911_00). RUNSHEET step 9 says two frames are missing; both are
+  in snap/main/media.
+- **A FINISHED TWO-FAMILY READ THAT NEVER REACHED THE RECORD:** RUNSHEET step 1, the 1777
+  entry (target s1q1). r0484 cowork-opus read "Brünner ... Agnetis"; r0485 cowork-fable read
+  "Grünner[?] ... Annae". DISAGREE, recorded nowhere in record/, and RUNSHEET still shows
+  r0485 PENDING. Its control "Dominico" passed only on a four-letter prefix match.
+- **"Roughly EIGHT carry a parentage statement" (section 3 item 6)** comes from
+  `scratch/_s19/parentage_counts.json`, whose generating script is not on disk: 23 of 351
+  entries are nonzero, over 15 frames. A fresh word search found about 57 pages whose
+  machine text states a parent: 22 Latin parish folios, 1 German index note, and 34
+  Humprechtshausen family-book pages with a printed "Eltern" (parents) field. That count
+  was spot-checked, NOT recounted. The three "fragmentary" samples section 3 quotes (Ilam,
+  Nro, Bergrhunted) all come from `03168_04_0004L.txt`, a page that itself has four Eltern
+  entries. **Leads, from MACHINE TEXT ONLY and UNCHECKED** (pointers for blind readers,
+  never facts): 03168_03_0022R/0023R for slots 332-335; 03160_06_0027 lines 111-114 (1777
+  Schmitt x Glückert marriage) for 334/335; 03159_04_0026 lines 22-27 (Melchior Bäumlein x
+  Eva, 1724/25) for 1324/1325.
+- **Holdings.**
+  - Frames mapped: 1,245 (03158 92 / 03159 234 / 03160 389 / 03161 114 / 03168 416).
+  - The coverage ledger has 1,245 keys and 72 marked read. It marks 03159_04_0027-0030 read
+    though no transcript of them exists anywhere.
+  - Transcripts: `scratch/tk_results` has 536 .txt files (21 empty). Seven more *.tk.txt sit
+    in scratch/matricula, outside the work ledger. 0 transcripts are certified.
+  - 03168 section 04: all 36 images are on disk but marked not_fetched; 04_0013-0029 have no
+    transcript.
+  - "267 frames held as images, 72 captured but unread" was reported, not recounted.
+  - `scratch/read_log.jsonl` stops at 11 Sep, although RESUME.md:486-487 says every read is
+    logged there.
+- **Transkribus:** `scratch/tk_jobs.jsonl` holds 82 paid submits, 0 open, the last on 19 Sep.
+  The cap is the TK_CREDIT_CAP environment variable (default 60 per 24 h), not a file. No
+  credit was spent this session.
+- **Engine.** `runs.json` holds 611 runs; 88 are uncontrolled, none of them on a German
+  target. Cowork runs on German targets number 24, 12 opus and 12 fable; one report's 10/10
+  was corrected. Exactly two German two-family readings are registered:
+  E0346-kaspar-1752-parents and E0347-baeumlein-1752-surname. Reading E0346 still says the
+  missing maiden surname is "measured, not inferred", while event E0346 was corrected to say
+  it is not. Runs r0602/r0603/r0608/r0609 have no provenance file.
+- **TWO SEPARATE REFUSED GRADED CONCLUSIONS, often merged into one:**
+  - 18 Sep: C049, slots 2640/2641. No text of it exists on disk.
+  - 20 Sep: slots 1322/1323 from media/232, refused DO_NOT_REGISTER by four reviewers
+    (conflicts.json:820, C041).
+  C041 now favours TWO Petrus Brünners, which bears on ahn 660 and so on 1320/1321,
+  1322/1323 and 2640-2643. C049 omits the media/232 "Mariae" counter-evidence.
+- **TOOL HOLE:** `queue_ledger.close()` never checks that the slot is open, or that a graded
+  conclusion's own slot is the slot being closed.
+- **Record inconsistencies, all confirmed, NONE edited.**
+  - The 10 German persons at ahn 328-331, 660-663, 1320 and 1321 have no id and no confidence
+    field.
+  - Ahn 164's parent links are null, while 165's use P-ids.
+  - C047 (Larma Hutson) is cited where C049 is meant: events.json 4389 and 4398 (E0233),
+    persons.json 4607, sources.json 3874, and persons_joined.json 11492/11501/11510.
+  - None of the 16 identity blocks is German.
+  - N019/N020 coverage is all not_read. N011 claims pages read that its coverage lists as
+    unread. N032 says "Dorothea Brücknerin" where E0234 says "Rosina".
+  - The queue ledger omits E0347 from slot 1324/1325.
+- **Stale hand-off lines:**
+  - Section 3 item 6: "C035 still waits for Derek's eye", but C035 is RESOLVED.
+  - `scratch/prep_de/HANDOFF.md:250`: the 03168_02 frames are "not on disk", but all 31 are.
+  - HANDOFF.md 257-259: slots 660-663 and 1320-1327 named as a generation to open.
+  - HANDOFF.md section 6e: the bride's mother as "ANNAE", where the record reads "Cunigunda".
+
+**PREVIOUS-SESSION AUDIT (c08e4bc1, 27 Sep).** Three agents and one verifier; 25 of 34 tested
+claims CONFIRMED, and the corrections are folded in.
+- **Its claims hold:**
+  - E0350 is PROBABLE, with its reading and the a/o bracket.
+  - RV038 caught its decoy.
+  - All 38 review transcripts are on disk and in git.
+  - The progress gate's selftest has 48 cases.
+  - record/ matches RESUME.md's scorecard (169 / 343 / 269 / 68 / 49 / 22).
+  - No record/ file changed after its hand-off marker, and nothing happened on 28-29 Sep.
+- **What it left:**
+  - E0348 and E0349 read_by still say "Fresh blind review pending", though RV037 AGREES on
+    both.
+  - `scratch/_s22/dispatch_multi.py`, the dispatcher this file tells sessions to use, is NOT
+    in git.
+  - The queue ledger reads 118 open | 5 closed; section 3's "119 | 4" is stale.
+- **UNBANKED WORK, root cause measured:** checkpoint.py's DURABLE list omits dna/,
+  scratch/dna/ and scratch/vision_test/.
+  - **The 20 Sep CORRECTION 9 fix is DONE on disk and was never committed:**
+    - `answered()` gates both resume and publication.
+    - TARGET_TREES:120-121 now reads ABSENT (47) plus NEVER ANSWERED (14), and the colonial
+      claim is withdrawn.
+    - ged_6214816 is 64/64 HTTP 200.
+    The committed WORK_LOG and INFRASTRUCTURE_DEBTS already say FIXED. Lines 1546-1551
+    still list those two write-ups as outstanding; they are done. Line 1579's "HAS NOT BEEN
+    MINED" is stale: WORK_LOG.md:454-466 records the mining.
+  - `dna/ftdna/matches_20260919.json` is untracked, though `tools/dna_crosscheck_gedmatch.py`
+    reads it.
+  - 68 blind-read run folders that record/ cites as evidence are untracked, so a fresh clone
+    would fail `scratch/_s23/test_reader_guard_corpus.py`.
+- **PRIVACY:** ten dna/gedmatch files already in git, and already pushed, hold 2,232 lines
+  of other people's email-shaped strings. The repository is private, which limits the
+  exposure. Whether those strings belong in history is Derek's decision.
+
+**THE HANG: THE SUSPECT NAMED ABOVE IS WITHDRAWN.**
+- **Why it is withdrawn:** `session-baseline.py` fingerprints record/ ONLY (lines 90-91), and
+  all three 30 Sep snapshots hashed 0 files.
+- **What was actually seen:** one stall, in this same process before `/clear`, 30 Sep
+  04:15-04:19 EDT. Two start-up commands with no timeout never returned and were
+  interrupted, and a diagnostic call after them never ran. It overlapped a user-initiated
+  exit and restart.
+- **Cause: UNDETERMINED.** Inferred: the harness or command-start layer, not the repo
+  scripts. Every call since then has been fast; one that triggers a checkpoint push takes
+  5-7 s.
+**HOOK DEFECTS FOUND, confirmed, NOT fixed:**
+- A git failure at session start writes a snapshot with an empty head. Keep-first then makes
+  it permanent, and progress_gate_v2 blocks every stop until a report or BREAK_GLASS.
+- session-baseline and the pre-tool guard have no timeout in settings.
+- stop-gate.py makes two git calls with no timeout.
+- checkpoint.py commits with no pathspec, so anything already staged rides along.
+
+**NOTHING UNDER record/ WAS WRITTEN THIS SESSION, AND NO SLOT CLOSED.** The record
+corrections named above are owed, not done.
