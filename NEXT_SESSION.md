@@ -2196,5 +2196,88 @@ research browser (open now, port 9333); for self-healing, re-run
 `throw` comes back as None. That turned a selector miss into "failed its signed-in test".
 Many callers depend on evaluate(); change it with a survey, not in passing.
 
-**NOTHING UNDER record/ WAS WRITTEN AND NO SLOT MOVED.** The record corrections the f9a13c60
-audit lists are still owed.
+**INCIDENT - A REVIEW AGENT WROTE INTO THE REAL record/ FOR 1.5 SECONDS (06:04:26-28).**
+Found because night_owner read ACTIVE at 06:25/06:45 ("events.json touched") with `git
+status record/` clean. Traced through every transcript's tool calls in that window: a
+skeptic in this session's first review workflow (agent a56a4f3fa846c431b) ran
+`cd "$(ls -dt $TEMP/skeptic_* | head -1)/work"; echo "r3" > record/events.json; ...;
+git add record deploy tools/x.py; ...; git reset -q; git checkout -q -- record deploy;
+rm -f tools/x.py`. The `cd` FAILED (a backslash $TEMP does not glob in Git Bash), so the
+writes landed in the repo, and the same command restored them. **Verified independently,
+not from its report:** events.json and both deploy RESUMEs are byte-identical to HEAD
+(sha256), no commit today touches record/ or deploy/ (the next checkpoint, af7038fe,
+holds only scratch/subagent_log.jsonl - the hook fires AFTER a Bash call, by which time
+the files were restored), origin's blob equals local, tools/x.py was never committed.
+Residue: events.json's mtime, which made night_owner ACTIVE until 06:49:28 - it was
+allowed to lapse, not bypassed. **Why it could happen:** read-only was a PROMPT rule, and a
+failed `cd` silently runs the rest of a line in the repo. **Prevention, applied from here
+on:** any agent allowed to run experiments gets `isolation: worktree` (its own checkout, so
+a failed cd lands there), and scratch work is `D=$(mktemp -d) && cd "$D" || exit 1`.
+**Structural fix owed (not built - scope):** a PreToolUse guard refusing a subagent Bash
+command that redirects into, `git add`s, or `git checkout`s record/ or deploy/.
+
+**THE GERMAN BATCH (operator note: "German reading/banking only. Two blind readers, one
+registrar"; then "Checkpoint this bounded batch, then stop for fresh session").** Mapped
+first by a read-only workflow (five mappers + a critic; outputs kept at
+`scratch/_ffeda0d2_german_map.json` and `_ffeda0d2_german_critic.json` - they QUOTE the
+s1q1 answers, so never feed them to a reader). Three record/ writes, in this order:
+ 1. **s1q1 BANKED as evidence, not as a reading:** `record/conflicts.json` C035
+    `update_30sep` (runs r0484_20260914_194609 opus / r0485_20260914_194609 fable; the two
+    split on the father's surname initial and the mother's given name; NOTHING claimed; the
+    caveats written there: 3920 px crop, a frame at a different encoding from media/216,
+    lenient control matches, r0484 provenance RECONSTRUCTED and saved beside the run).
+    RUNSHEET step 1 marked done so `certify.py register 1` is never run on a DISAGREE.
+    E0060/E0061 unchanged - whether their quote should carry the dispute is owed.
+ 2. **Route RT0045** (slot 334, person 167, lane B) logged 06:54:10.
+ 3. **media/395 REGISTERED:** Familienbuch Humprechtshausen pp.124-125, Matricula 03168
+    frame 03_0023, captured 06:54:20 (check P passes), decoded pixels identical to the
+    11 Sep working copy. p.124's LOWER household block: Hausvater (age cells + name, NO
+    Eltern sub-entry), Copulations-Zeit, Hausmutter with an 'Eltern' sub-entry - the cell
+    that can FILL 334/335 (precedent E0045: a CONFIRMED parentage from exactly this
+    sub-entry). The lower Hausmutter's own age cells are BLANK.
+**THE READS - six blind runs, all through reader_isolation, all controls passed ('Eltern',
+same hand, upper block, eye-confirmed by stroke count), provenance checked by hand with the
+corrected rule (requested family present, other required family absent):**
+ - `fb124-lower-hm` (Hausmutter + Eltern; region 1110,1000,400,340 pad 20 x3):
+   opus r0612_20260930_065644 "Margaretha Schmitt / Eltern / Johann Schmitt / Marg.
+   Glückert[?]"; fable r0612_20260930_065646 "Margaretha Schmi[d/t]t / Eltern / Johann
+   Schmi[d/t]t / Marg. Gl[ü/ö]cker[t/d]". agree.py PARTIAL, agreed tokens margaretha,
+   eltern, johann, marg - the SURNAMES are not machine-agreed (fable's hedges).
+ - `fb124-lower-hv` (Hausvater age + name; 290,1005,620,110 pad 20 x2): opus
+   r0612_20260930_065645 "1787 | De[c/r] | 1[7?] | Joh. Jacob Br[u/ü]nner"; fable
+   r0613_20260930_065646 "1787 | Dec. | 17. | Joh. Jacob Br[u/ü]nner | [?] (cut off at right
+   edge)". PARTIAL, agreed 1787, joh, jacob.
+ - `fb124-lower-cop` (Copulations-Zeit; 915,1005,205,110 pad 20 x3): opus
+   r0613_20260930_065645 "181[6?/4?] | J[u?]l[i?] (Juli; alt. Juni) | 6"; fable
+   r0614_20260930_065646 "1814 | J[u/a?]li (Juli) | 6t[?] | [?] (cut off at edge)".
+   PARTIAL, NOTHING agreed - THE MARRIAGE YEAR IS SPLIT (opus 1816-or-1814, fable 1814).
+**NOTHING FROM THESE READS IS IN record/ YET, AND NO SLOT MOVED.** The runs, their
+provenance sidecars, runs.json and reliability.json are committed.
+**THE NEXT SESSION'S FIRST JOB, in order:** (1) judge the three pairs field by field
+BY LABEL (agree.py pairs by index and cannot see that a hedge includes the other reader's
+letter); on the split cells an eye tiebreak is owed (policy.json:120) and must be named -
+this registrar has seen the answers. The 'cut off at edge' notes on hv/cop say the right
+edge clipped a stroke: a re-ask with a wider crop is legitimate new evidence (rule 26c).
+(2) Identity: chart 166 "Jacob Brünner" (CONFIRMED, life 'fl. 1810') and 167 "Maria
+Margaretha Schmitt" (CONFIRMED, NO source_ids) rest on E0013 (the 1831 marriage's bride's-
+parents column, "Jacob Bruener et Maria Margaretha"). ahn 83 was born 10 May 1810; a 1814
+or 1816 marriage postdates her birth - that is C019's legitimacy question, and this sheet
+bears on it. (3) Register readings with `crop.record(..., engine_targets=[...])` (check Q
+is satisfied: both families OK on each target), then an event for the Eltern, then decide
+the grade: a CONFIRMED link needs an identity block (check N) plus an opus verifier and a
+fable second opinion (check O) - reviewers are NOT the "two blind readers", so confirm
+they are in scope before dispatching them. Only then `queue_ledger.py close --slot 334/335`
+(hand-check the slot is open and the event is its own: close() checks neither).
+**RECORD-WRITE PROTOCOL USED (night_owner cannot pass a registrar's second write):** QUIET
+before the first write; afterwards proceed only if the ONLY sign is "record/ data file
+touched" naming a file this session wrote, AND the Windows process list shows exactly one
+Claude Code CLI (`@(Get-CimInstance Win32_Process ... -like '*claude-cod[e]*').Count`,
+run from a .ps1 file - inline in bash `$( )` it returned nothing). A check that
+could not measure (an empty count) failed closed and was fixed, not overridden. **A LINE-
+ENDING TRAP:** record JSON files are CRLF; a Python write with newline="" produced LF and a
+1,613-line diff - caught and corrected before any commit. Write record JSON with CRLF.
+
+**NOTHING UNDER record/ WAS WRITTEN BY THIS SESSION EXCEPT the three writes above, AND NO
+SLOT MOVED** (the 1.5 s incident was a review agent's, restored within the same command).
+The record corrections the f9a13c60 audit lists are still owed. **NOT RUN: publish.py.**
+record/ changed (C035, media/395, RT0045), so the next close-out's publish is owed.

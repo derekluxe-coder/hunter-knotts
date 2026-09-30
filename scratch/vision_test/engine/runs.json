@@ -20475,5 +20475,263 @@
   "control_readings": {},
   "answer": "Jesman (a/o at position 5 uncertain) Co.",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0612_20260930_065644",
+  "target_id": "fb124-lower-hm",
+  "reader": "cowork-opus",
+  "ts": "20260930_065644",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+   "base": null,
+   "region": [
+    1090,
+    980,
+    440,
+    380
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "base": null,
+    "region": [
+     648,
+     678,
+     154,
+     69
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Eltern"
+  },
+  "answer": "Margaretha Schmitt / Eltern / Johann Schmitt / Marg. Glückert[?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0612_20260930_065646",
+  "target_id": "fb124-lower-hm",
+  "reader": "cowork-fable",
+  "ts": "20260930_065646",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+   "base": null,
+   "region": [
+    1090,
+    980,
+    440,
+    380
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "base": null,
+    "region": [
+     648,
+     678,
+     154,
+     69
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Eltern"
+  },
+  "answer": "Margaretha Schmi[d/t]t / Eltern / Johann Schmi[d/t]t / Marg. Gl[ü/ö]cker[t/d]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0612_20260930_065645",
+  "target_id": "fb124-lower-hv",
+  "reader": "cowork-opus",
+  "ts": "20260930_065645",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+   "base": null,
+   "region": [
+    270,
+    985,
+    660,
+    150
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "base": null,
+    "region": [
+     648,
+     678,
+     154,
+     69
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Eltern"
+  },
+  "answer": "1787 | De[c/r] | 1[7?] | Joh. Jacob Br[u/ü]nner",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0613_20260930_065646",
+  "target_id": "fb124-lower-hv",
+  "reader": "cowork-fable",
+  "ts": "20260930_065646",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+   "base": null,
+   "region": [
+    270,
+    985,
+    660,
+    150
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "base": null,
+    "region": [
+     648,
+     678,
+     154,
+     69
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Eltern"
+  },
+  "answer": "1787 | Dec. | 17. | Joh. Jacob Br[u/ü]nner | [?] (cut off at right edge)",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0613_20260930_065645",
+  "target_id": "fb124-lower-cop",
+  "reader": "cowork-opus",
+  "ts": "20260930_065645",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+   "base": null,
+   "region": [
+    895,
+    985,
+    245,
+    150
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "base": null,
+    "region": [
+     648,
+     678,
+     154,
+     69
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Eltern"
+  },
+  "answer": "181[6?/4?] | J[u?]l[i?] (Juli; alt. Juni) | 6",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0614_20260930_065646",
+  "target_id": "fb124-lower-cop",
+  "reader": "cowork-fable",
+  "ts": "20260930_065646",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+   "base": null,
+   "region": [
+    895,
+    985,
+    245,
+    150
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "base": null,
+    "region": [
+     648,
+     678,
+     154,
+     69
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Eltern"
+  },
+  "answer": "1814 | J[u/a?]li (Juli) | 6t[?] | [?] (cut off at edge)",
+  "confidence": "medium"
  }
 ]
