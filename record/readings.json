@@ -4063,5 +4063,221 @@
     "note": "25 Sep source recheck: full card needed to include field 6, excluded by prior left-half crop. Kentucky state is misspelled on card; county uncertain. Fresh independent handwriting review still owed. 27 Sep: that review is done, blind, by both required reader families. Engine target e0350-draftcard-county: whole card (region 0,0,815,520, scale 2), question 'transcribe the county name in the place-of-birth field letter by letter'; no control card was offered, so both runs are UNCONTROLLED. cowork-opus (run r0610_20260927_020333, answered by claude-opus-5-5): 'TARGET: Jesman | CONFIDENCE: medium' (J, e, s, m, a each 'clear', n 'fairly clear', then '. co.'). cowork-fable (run r0610_20260927_020337, answered by claude-fable-5-1): 'TARGET: Jesman (a/o at position 5 uncertain) Co. | CONFIDENCE: medium' (fifth letter 'reads as a, but an o is possible [a/o?]'). Letters 1-4 (J-e-s-m), letter 6 (n) and the following 'Co.' agree; letter 5 is resolved 'a' by opus ONLY while fable hedges a/o, so it is one witness, not agreement, and stays bracketed. agree.py printed 'jesman' as resolved identically by both families; that list ignores fable's hedge written in prose (its own HEDGED flag was raised), so do not quote it. Neither reader mapped the string to a known county (both were told not to) and this reading does not either. Both readers also read the state line without its n, consistent with 'Ketucky' above; the other fields were not asked and are not re-certified by these runs.",
     "hand": "mixed",
     "engine_targets": ["e0350-draftcard-county"]
+  },
+  {
+    "reading_id": "FB395-lower-hv",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.0764,
+      0.3303,
+      0.2631,
+      0.3806
+    ],
+    "scale": 2,
+    "text_read": "1787 | De[c/r][.] | 1[7][.] | Joh. Jacob Br[u/ü]nner",
+    "note": "p.124 LOWER household block, Hausvater cells (Alter: Jahr | Monat | Tag; Name). cowork-opus r0612_20260930_065645 (claude-opus-5-5): '1787 | De[c/r] | 1[7?] | Joh. Jacob Br[u/ü]nner'. cowork-fable r0613_20260930_065646 (claude-fable-5-1): '1787 | Dec. | 17. | Joh. Jacob Br[u/ü]nner | [?] (cut off at right edge)'. Both runs' controls passed. The Name cell below this line lay outside the read region; the registrar's eye (sessions ffeda0d2 and 294d68b4) and the verifier's review both see no 'Eltern' sub-entry there - an observation, not a read. Engine target fb124-lower-hv, region read [270, 985, 660, 150] (native px, padded), scale 2. BY LABEL: year: AGREE 1787 (opus prose: 'fairly confident about the 8, but it is a little compressed' - a hedge naming no alternative); month: CONSISTENT: fable 'Dec.' firm; opus De[c/r]; day: CONSISTENT: fable '17.' firm; opus 1[7?]; name: BOTH-HEDGED, identically: 'Joh. Jacob Br[u/ü]nner' - the mark over the u is a u-bow or an umlaut, neither family decides; right-edge fragment: fable only; outside the cell - measured by the verifier's review: a double column rule at x 914-922, the cell strip x 883-913 blank, and the ink at x 923-930 (the read region ends at x 930) is the leading stroke of the Copulations-Zeit year. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session ffeda0d2 through tools/reader_isolation.py from a temp directory (not a worktree). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb124-lower-hv"
+    ]
+  },
+  {
+    "reading_id": "FB395-lower-cop",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.2532,
+      0.3303,
+      0.3225,
+      0.3806
+    ],
+    "scale": 3,
+    "text_read": "181[4/6] | J[u/a][l/n][i] | 6[t?]",
+    "note": "p.124 lower block, Copulations-Zeit. cowork-opus r0613_20260930_065645 (claude-opus-5-5): '181[6?/4?] | J[u?]l[i?] (Juli; alt. Juni) | 6'. cowork-fable r0614_20260930_065646 (claude-fable-5-1): '1814 | J[u/a?]li (Juli) | 6t[?] | [?] (cut off at edge)'. Both runs' controls passed. Preference pattern, not a settled fact: in this cell and in FB395-lower-kids-birth line 2 opus prefers 6 and fable 4 (there both are firm). An exemplar exists on this sheet (same hand by the reviewers' look, not a reader's statement): the last digit of '1784' in FB395-upper-kids-birth line 3, read 4 by both families (opus 'the looped Kurrent form of 4'; fable 'open, u-shaped old-style 4') - the natural control for any re-read of the two cells. (Reviewer's look, not a vote: the disputed glyph has that same open form.) The sheet's internal chronology (FB395-lower-kids-birth; C019 update_30sep) also bears on the call. Engine target fb124-lower-cop, region read [895, 985, 245, 150] (native px, padded), scale 3. BY LABEL: year: '181' AGREE; last digit CONSISTENT on 4 - fable '1814' firm ('alternatives considered: none plausible'); opus prefers 6 and does not exclude 4; month: BOTH-HEDGED: both prefer 'Juli'; opus J[u?]l[i?] with Juni as alternative; fable J[u/a?]li; day: 6 in both; a raised stroke after it - fable 't[?]' (ordinal), opus a stroke it cannot resolve; right-edge fragment: both report one (opus 'possibly J or y'; fable a tall looped downstroke, J, Z or F) - beyond the column rule, in the Hausmutter column (registrar's layout), not part of this cell. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session ffeda0d2 through tools/reader_isolation.py from a temp directory (not a worktree). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb124-lower-cop"
+    ]
+  },
+  {
+    "reading_id": "FB395-lower-hm",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.3083,
+      0.3286,
+      0.4328,
+      0.4561
+    ],
+    "scale": 3,
+    "text_read": "Margaretha Sch[m]i[tt/dt/ll] / Eltern / Johann Sch[m]i[tt/dt/ll] / Marg. Gl[ü/ö/u]cker[t/d][s/in?]",
+    "note": "p.124 lower block, Hausmutter with her 'Eltern' sub-entry. cowork-opus r0612_20260930_065644 (claude-opus-5-5): 'Margaretha Schmitt / Eltern / Johann Schmitt / Marg. Glückert[?]'. cowork-fable r0612_20260930_065646 (claude-fable-5-1): 'Margaretha Schmi[d/t]t / Eltern / Johann Schmi[d/t]t / Marg. Gl[ü/ö]cker[t/d]'. Both runs' controls passed. This is the read route RT0045 was logged for (slot 334, person ahn 167: 'A two-family blind read of her Eltern sub-entry fills slots 334/335 if the household is identified as ahn 166/167'). OUTCOME: the Eltern are read, hedged as above; slots 334/335 are NOT filled - the household is identified with 166 x 167 only by argument (see C031 update_30sep), the surnames are hedged, and an operator note to session 294d68b4 on 30 Sep 2026 (an operator's instruction, not Derek's words) said 'No tree expansion.' The Hausmutter as read, 'Margaretha Sch[m]i[tt/dt/ll]', matches the chart's ahn 167 'Maria Margaretha Schmitt' in the given name Margaretha and within the surname hedge; the Hausmutter cell as read has no 'Maria'. The document that could fill 334/335 directly is the couple's own marriage entry in the Mechenried register - J[u/a][l/n][i] 6 of 1814 or 1816 by this sheet (FB395-lower-cop) - which would name the bride's parents. Engine target fb124-lower-hm, region read [1090, 980, 440, 380] (native px, padded), scale 3. BY LABEL: Margaretha, Eltern, Johann, Marg.: AGREE; Sch?i?? (twice): m CONSISTENT (fable firm; opus brackets it: 'minims that I read as m'); final pair BOTH-HEDGED - opus tt (alternatives dt, ll), fable [d/t]t; shared: tt, dt; Gl?cker?: BOTH-HEDGED: G-l-c-k-e-r shared; vowel ü (opus: a u with a mark above it, probably the umlaut - so plain u is its alternative) / ü or ö (fable); ending t? (opus: the flourish could be just an ending stroke or could hide a further s or in) / t or d (fable); left-edge fragment: both report one (opus: a looped mark like b or 6 it cannot read; fable: a partial stroke belonging to the neighbouring column) - outside the cell, in the Copulations-Zeit column (registrar's layout). Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session ffeda0d2 through tools/reader_isolation.py from a temp directory (not a worktree). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb124-lower-hm"
+    ]
+  },
+  {
+    "reading_id": "FB395-lower-kids-names",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.4752,
+      0.3203,
+      0.6082,
+      0.4058
+    ],
+    "scale": 3,
+    "text_read": "[A/H]. M. Margaretha / 1 Johannes / 2 E[v/o]a Margaretha",
+    "note": "p.125, 'Verhaeltnisse der Kinder' Name column for the LOWER household, with the numeral column at its left. cowork-opus r0618_20260930_073108 (claude-opus-5-5): 'A. M. Margaretha / 1 Johannes / 2 E[v/o]a Margaretha'. cowork-fable r0618_20260930_073109 (claude-fable-5-1): 'A. M. Margaretha / Johannes / Eva Margaretha'. Both runs' controls passed. The given-name form as read, '[A/H]. M. Margaretha', differs from the 1831 register's 'Maria Margaretha' (E0011) and the family-book index's 'M. Marg. Schmitt' (C019 update_30aug). Engine target fb125-lower-names, region read [1680, 955, 470, 255] (native px, padded), scale 3. BY LABEL: line 1: CONSISTENT: opus 'A. M. Margaretha' firm; fable the same in its final line, with H as the alternative for the first initial in its prose; line 2: AGREE Johannes; line 3: CONSISTENT: fable 'Eva' firm; opus E[v/o]a; margin numerals: opus shows 1 and 2 beside lines 2-3 and none on line 1; fable reports 'the margin numerals \"1\" and \"2\"' beside lines 2-3 and is silent on line 1 (reviewer's look, not a vote: the numeral cell beside line 1 is blank). Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb125-lower-names"
+    ]
+  },
+  {
+    "reading_id": "FB395-lower-kids-birth",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.5983,
+      0.3203,
+      0.6704,
+      0.4058
+    ],
+    "scale": 3,
+    "text_read": "181[3/9] | Mai | 1[2/8] / 181[4/6] | Jan. | 18 / (empty) / 1815 | Jun[.] | 16",
+    "note": "p.125 lower household, Geburt (Jahr | Monat | Tag). Line numbers here count ruled lines (the names reading counts written lines, so its line 3 'Eva Margaretha' is this reading's line 4); the pairing of names, births and marriages across the three p.125 crops is by shared row position - registrar's layout, which the verifier's review confirms. cowork-opus r0619_20260930_073109 (claude-opus-5-5): '181[3/9] | Mai | 12 / 1816 | Jan. | 18 / (empty) / 1815 | Jun | 16'. cowork-fable r0618_20260930_073110 (claude-fable-5-1): '1813 | Mai | 12 // 1814 | Jan. | 18 // (empty line) // 1815 | Jun. | 16'. Both runs' controls passed. NEITHER family read 1810 or 10 on line 1. CHRONOLOGY, as read: under the 3 both families prefer on line 1, the dates are implausibly (8 months, with 4 on line 2) or near-impossibly (7 months and against the numeral order, Johannes 1 and Eva 2, with 6) close for one mother; under the alternative 9 with fable's 4 they are consistent (1814, 1815, 1819), but a birth in May 1819 would make the 1831 bride about twelve at E0011's date (implausible; media/186's caption and media/181 point to 1810) - so IF line 1 is ahn 83, one date on this block is probably wrong as read (or two births fell about eight months apart); under 6 on line 2 the Eva-Johannes clash stands whatever line 1 reads. Which date, is not settled here. Under either family's reading of the 4/6 glyph, Johannes (numeral 1) is born Jan. 18 before the Copulations-Zeit J[u/a][l/n][i] 6 of the same year (FB395-lower-cop). (Registrar's inference, not a read: the 1831 register's '10 May 1810' for line 1 with fable's 1814 would space the births plausibly; Johannes would still precede the Copulations-Zeit as read.) Engine target fb125-lower-birth, region read [2115, 955, 255, 255] (native px, padded), scale 3. BY LABEL: line 1: year BOTH-HEDGED - 3 preferred by both, 9 the alternative of both; Mai AGREE; day CONSISTENT - opus 12 (prose: 'the first stroke is looped, but I'm fairly sure it's 1'), fable 2 with 8 as alternative; line 2: year SPLIT, both firm: opus 1816, fable 1814; Jan. AGREE; 18 AGREE; line 3: AGREE empty; line 4: 1815 AGREE; month AGREE on 'Jun' (the period is fable's only; opus: 'I can't see a closing letter or full stop'); 16 AGREE. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb125-lower-birth"
+    ]
+  },
+  {
+    "reading_id": "FB395-lower-kids-cop",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.6987,
+      0.3203,
+      0.8713,
+      0.4058
+    ],
+    "scale": 2,
+    "text_read": "180[1/i] | Sep[t/l][.] | 13 | Michael Wer[b/l/h]. / (lines below empty)",
+    "note": "p.125 lower household, Copulation (wann: Jahr | Monat | Tag; mit wem). cowork-opus r0619_20260930_073110 (claude-opus-5-5): '1801 | Sept | 13 | Michael Wer[b/l].'. cowork-fable r0620_20260930_073110 (claude-fable-5-1): '1801 | Sept | 13 | Michael Werb[?] [b/l/h]. | (empty) — remaining lines empty'. Both runs' controls passed. AS READ, THE YEAR CANNOT BE THIS MARRIAGE'S: the parish register dates the marriage of Michael Werb and Maria Margaretha 13 Sept 1831 (E0011) and the groom was born 29 Sept 1805 (E0010); the '180' is unhedged by both families. Three branches, none chosen: the clerk wrote 0 for 3; both readers misread the digit; or this line is not the E0011 marriage - the identification rests on 'Wer[b/l/h]', 'Sep[t/l] 13' and the household's parents, not on the year. (Hypothesis only: '1801' is the year written higher in the same column, for the upper household's first child - a possible copying slip.) Engine target fb125-lower-cop, region read [2470, 955, 610, 255] (native px, padded), scale 2. BY LABEL: year: '180' AGREE, unhedged by both; last digit BOTH-HEDGED - 1 preferred by both, i the alternative of both (opus prose: the digit looks a bit like an i; fable: 180[1/i]); month: CONSISTENT: opus 'Sept' firm; fable 'Sept' with t/l for the last letter, possibly 'Sept.' with a terminal stroke; day: AGREE 13; name: 'Michael' AGREE; surname BOTH-HEDGED - W-e-r shared, final letter b/l (opus), b/l/h (fable); rows: BOTH: only the first ruled line carries writing; every line below is empty. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb125-lower-cop"
+    ]
+  },
+  {
+    "reading_id": "FB395-upper-hv",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.1273,
+      0.1979,
+      0.2588,
+      0.3253
+    ],
+    "scale": 3,
+    "text_read": "[K/C]aspar {opus: Bru[n/ck/?]ner (superscript: u-bow or doubling bar) | fable: Brückner} / Eltern / Peter {opus: B[i/r/u][?][?]ner | fable: Brückner} / Margaretha Scha[ff/ſſ/ſf]ner / {opus: ([St/M/N?]a[b/l]lein[?])-, unresolved, probably a place name | fable: (Stä[b/d]lein)-}",
+    "note": "p.124 UPPER household block, Hausvater name and 'Eltern' sub-entry. The control for this target was the Hausmutter's 'Eltern:' (the usual control lies inside this region). cowork-opus r0618_20260930_073111 (claude-opus-5-5): 'Kaspar Bru[?][?]ner / Eltern / Peter B[i/r/u][?][?]ner / Margaretha Scha[ff?]ner / ([St/M/N?]ablein[?])'. cowork-fable r0619_20260930_073111 (claude-fable-5-1): 'Kaspar Brückner / Eltern / Peter Brückner / Margaretha Schaffner / (Stä[b/d]lein)-'. Both runs' controls passed. THE BRUECKNER READING IS ONE FAMILY'S, AND IT IS THE TRAP THE RECORD ALREADY NAMES (the Brünner/Brückner/Brümmer confusion, C031's note); this same book holds a real Brückner household (media/223, Andreas Brückner). A reviewer, having seen the answers, judged the cluster to contain a tall ascender that a plain 'nn' would not make - the trap is live in the ink; that is a review, not a vote. No surname is claimed from this cell. The Hausvater's age cells lay outside the read region and are not described here. Engine target fb124-upper-hv, region read [450, 590, 465, 380] (native px, padded), scale 3. BY LABEL: Kaspar: CONSISTENT: opus firm; fable K with C as alternative; Kaspar's surname: UNRESOLVED: opus 'Bru[?][?]ner' (prose: [n/ck/?]) - the middle letters blotted, a superscript stroke that may be a u-bow or a doubling bar over n ('Brunner'), cannot be told from 'Bruckner'; fable 'Brückner' - u with a diacritic hook (ü), 'ck' read through an ink blot it names on this line; Eltern, Peter, Margaretha: AGREE; Peter's surname: UNRESOLVED: opus 'B[i/r/u][?][?]ner'; fable 'Brückner' ('same construction as line 1 but cleaner'); Scha??ner: BOTH-HEDGED: opus Scha[ff?]ner (prose [ff/ſf/?]); fable 'Schaffner' with ſſ as alternative; parenthetical: UNRESOLVED: opus declines ('I can't resolve this one'), recording the glimpse '([St/M/N?]ablein[?])' (b or l; l-e-i-n or l-e-i-n-?) and calling the line 'probably a place name'; fable '(Stä[b/d]lein)-'. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb124-upper-hv"
+    ]
+  },
+  {
+    "reading_id": "FB395-upper-cop",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.256,
+      0.1979,
+      0.3168,
+      0.2414
+    ],
+    "scale": 3,
+    "text_read": "{opus: struck through, unresolvable (glimpses 1[?] 2[?] [?]) | fable: 177[6/4], no strike reported} | [F/D/S]ebr | [5/S/″]",
+    "note": "p.124 upper block, Copulations-Zeit. cowork-opus r0618_20260930_073112 (claude-opus-5-5): 'col1 [struck through, unresolvable] / col2 Febr / col3 5[?]'. cowork-fable r0619_20260930_073112 (claude-fable-5-1): 'col1 `177[6/4]` | col2 `Febr` | col3 `5`'. Both runs' controls passed. Engine target fb124-upper-cop, region read [905, 590, 215, 130] (native px, padded), scale 3. BY LABEL: year: UNRESOLVED: opus reports a heavy diagonal strike-out over three or four small characters and declines; fable reads '177' clearly with the last digit 6 or 4 and reports no strike - the families disagree on whether the cell is struck, not only on the digits; month: BOTH-HEDGED: both read 'Febr'; opus F with D as alternative, fable F with S as alternative; day: CONSISTENT: fable 5 firm; opus 5[?] with S or a ditto mark as alternatives. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb124-upper-cop"
+    ]
+  },
+  {
+    "reading_id": "FB395-upper-hm",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.3126,
+      0.1979,
+      0.4399,
+      0.3119
+    ],
+    "scale": 3,
+    "text_read": "Anna Ba[u/ü][n/m?]lein / Eltern: / Sigismund Ba[u/ü][n/m?]lein / Agatha Sche[u/i]ring",
+    "note": "p.124 upper block, Hausmutter and her 'Eltern:' sub-entry. cowork-opus r0618_20260930_073113 (claude-opus-5-5): 'Anna Baun[?]lein / Eltern: / Sigismund Baun[?]lein / Agatha Scheuring'. cowork-fable r0619_20260930_073113 (claude-fable-5-1): 'Anna Ba[u/ü]nlein / Eltern: / Sigismund Ba[u/ü]nlein / Agatha Sche[u/i]ring'. Both runs' controls passed. Engine target fb124-upper-hm, region read [1105, 590, 450, 340] (native px, padded), scale 3. BY LABEL: Anna, Eltern:, Sigismund, Agatha: AGREE; Ba??lein (twice): BOTH-HEDGED: both bracket u/ü (fable leans to a plain u-bow); opus cannot count the minims after 'a' - u+n fits best, 'Baumlein' not excluded; fable reads n; Sche?ring: CONSISTENT: opus 'Scheuring' firm; fable Sche[u/i]ring. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb124-upper-hm"
+    ]
+  },
+  {
+    "reading_id": "FB395-upper-kids-names",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.4752,
+      0.1828,
+      0.6082,
+      0.3068
+    ],
+    "scale": 3,
+    "text_read": "1 Anna Dorothea / 2 Leonard / 3 Margaretha / [4/2/h] Joh. Jacob",
+    "note": "p.125, children Name column for the UPPER household, with the numeral column at its left. cowork-opus r0618_20260930_073114 (claude-opus-5-5): 'Anna Dorothea / Leonard / Margaretha / Joh. Jacob'. cowork-fable r0619_20260930_073114 (claude-fable-5-1): '1 Anna Dorothea / 2 Leonard / 3 Margaretha / 4 Joh. Jacob'. Both runs' controls passed. Engine target fb125-upper-names, region read [1680, 545, 470, 370] (native px, padded), scale 3. BY LABEL: names: AGREE all four; margin numerals: 1-3 reported by both (opus in its prose table); the fourth BOTH-HEDGED - opus 4 with 2 as alternative, fable '4[? 4/h-shaped stroke]'. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb125-upper-names"
+    ]
+  },
+  {
+    "reading_id": "FB395-upper-kids-birth",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.5983,
+      0.1828,
+      0.6704,
+      0.3068
+    ],
+    "scale": 3,
+    "text_read": "177[7/5] | Febr | 6 / 1780 | Jan. | 22 / 1784 | Mai | [1/2]9 / 178[7/9] | De[c/r/z] | 17",
+    "note": "p.125 upper household, Geburt. Line numbers count written lines (blank rows between lines 2-3, both families; between 3-4, fable). cowork-opus r0620_20260930_073114 (claude-opus-5-5): '177[7/5] | Febr | 6 / 1780 | Jan. | 22 / 1784 | Mai | 19 / 178[7/9] | Dec | 17'. cowork-fable r0618_20260930_073115 (claude-fable-5-1): '1777 | Febr | 6 // 1780 | Jan. | 22 // 1784 | Mai | 1[?2]9 // 1787 | De[c/r] | 17'. Both runs' controls passed. Engine target fb125-upper-birth, region read [2115, 545, 255, 370] (native px, padded), scale 3. BY LABEL: line 1: year CONSISTENT - fable 1777 firm, opus 7 with 5 as alternative; Febr 6 AGREE; line 2: AGREE 1780 Jan. 22; line 3: 1784 AGREE (opus 'the looped Kurrent form of 4'; fable 'open, u-shaped old-style 4'); Mai AGREE; day CONSISTENT - opus 19 firm, fable first digit 1 with 2 as alternative; line 4: year CONSISTENT - fable 1787 firm, opus 7 with 9 as alternative (reviewer's look, not a vote: leans 9); month BOTH-HEDGED - opus Dec (prose: Dec or Dez), fable De[c/r]; 17 AGREE. Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb125-upper-birth"
+    ]
+  },
+  {
+    "reading_id": "FB395-upper-kids-cop",
+    "image": "media/395_Familienbuch_Humprechtshausen_p124-125_frame03_0023.jpg",
+    "image_sha256": "21f1f1a687528028",
+    "box_fractional": [
+      0.6987,
+      0.1861,
+      0.8854,
+      0.3068
+    ],
+    "scale": 2,
+    "text_read": "180[1/7] | Nov. | 24 | Valentin Wer[b/k/t]. / 1810 | Juli | 16 | Marg. Müller v[n][.] {opus: Ke[s/f][t/l]in. | fable: Ke[ß/fs/ss]tein.} / 181[3/2/0/9] | Nov | 23 | Konrad {opus: Bo[h/k][o/e]n | fable: Böhm}",
+    "note": "p.125 upper household, Copulation (wann; mit wem). cowork-opus r0619_20260930_073115 (claude-opus-5-5): '1801 | Nov. | 24 | Valentin Wer[b/k]. / 1810 | Juli | 16 | Marg. Müller v[n] Ke[s/f][t/l]in. / 181[3/2] | Nov | 23 | Konrad Bo[h/k][o/e]n'. cowork-fable r0618_20260930_073116 (claude-fable-5-1): '1801 | Nov. | 24 | Valentin Wer[b?]. // 1810 | Juli | 16 | Marg. Müller v[n?]. Ke[ß/fs/ss?]tein. // 181[3?] | Nov | 23 | Konrad Böhm'. Both runs' controls passed. Engine target fb125-upper-cop, region read [2470, 555, 660, 360] (native px, padded), scale 2. BY LABEL: line 1: year CONSISTENT - fable 1801 firm, opus 1 with 7 not ruled out (prose); Nov. 24 AGREE; Valentin AGREE (opus notes a small circle-like mark above the V); surname BOTH-HEDGED - b preferred by both, opus alternative k, fable alternative t; line 2: 1810 Juli 16 AGREE; 'Marg. Müller' AGREE; the connective BOTH-HEDGED 'v[n]' (the full stop is fable's only); the place BOTH-HEDGED with no shared reading - the families do not agree on its letter count (opus six letters ending -in, fable -tein); line 3: year BOTH-HEDGED - 3 preferred by both; opus alternative 2, fable alternatives 0 and 9; Nov 23 AGREE; Konrad AGREE; surname DIVERGENT - fable 'Böhm' firm, opus 'Bo[h/k][o/e]n' (umlaut-or-flourish mark noted) without Böhm among its alternatives; line 4: both: nothing written below line 3 (Joh. Jacob has no marriage entry here). Verdict vocabulary (v2, after review): AGREE = same reading and NEITHER family hedged, in its final line or its prose; CONSISTENT = one family firm, the other hedged with that reading among its alternatives (one witness, not agreement - stays bracketed); BOTH-HEDGED = both families hedged (shared and differing alternatives listed; stays bracketed); DIVERGENT = one family firm, the other hedged WITHOUT that reading among its alternatives; SPLIT = two firm readings differ; UNRESOLVED = at least one family declines to read it. text_read brackets every alternative either family gave. Anything not said by a reader is attributed: 'registrar's eye' or 'reviewer's look' - neither is a vote. A prose hedge that names no alternative (e.g. 'fairly sure', 'fair confidence') is quoted in the verdict and adds no bracket; it does not by itself change a label. No eye tiebreak was applied: the registrar had seen both answers. Both runs were dispatched in session 294d68b4 through tools/reader_isolation.py from per-run orphan git worktrees (scratch/_s0930b/wt_dispatch.py; each run folder's worktree.json records the worktree and the reader's recorded cwd). Registered 30 Sep 2026 by the session registrar (session 294d68b4, scratch/_s0930b) after adversarial review in isolated worktrees: round 1 (opus verifier, fable second opinion, opus record-consistency; review_results.json), round 2 on the corrections (opus, fable; rereview_results.json), and a final check of the round-2 corrections (opus, fable; finalcheck_results.json), whose own corrections were applied as suggested and checked field by field against the version it reviewed, not re-reviewed.",
+    "hand": "handwritten",
+    "engine_targets": [
+      "fb125-upper-cop"
+    ]
   }
 ]
