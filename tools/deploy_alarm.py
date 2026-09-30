@@ -580,6 +580,23 @@ def _selftest():
         finally:
             g["_read"] = real_read
         check(st == [S1, HD], "standing_entries re-reads until stable: a concurrent rename never shows 0")
+        make(root, None)
+        open(pend, "w", encoding="utf-8").write(S1 + "\n" + HD + "\n")  # a retire mid-flight
+        calls = {"n": 0}
+
+        def finishing_read(path):  # between our reads, that retire moves S1 and puts HD back
+            calls["n"] += 1
+            text = real_read(path)
+            if calls["n"] == 2 and path == alarm:
+                open(alarm, "w", encoding="utf-8").write(HD + "\n")
+                os.remove(pend)
+            return text
+        g["_read"] = finishing_read
+        try:
+            st = standing_entries(root)
+        finally:
+            g["_read"] = real_read
+        check(st == [HD], "a retire finishing between the two reads is re-read, never shown as 0")
 
     print("-- the real git probes")
     with tempfile.TemporaryDirectory() as tmp:
