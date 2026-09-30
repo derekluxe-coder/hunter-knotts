@@ -276,11 +276,17 @@ assigns the expect" is only safe with STROKE-COUNTING discipline. I rejected
 parocho for being readable only by gestalt and then assigned an expect by
 gestalt. An expect needs a counted justification recorded at cut time.
 
-**RESUME (no re-ask needed):** r0484 (opus) is ANSWERED and OK. r0485 (fable)
-is still PENDING on the SAME staged images. When credits return, dispatch that
-one folder, save the reply verbatim as `transcript.txt`, run
-`certify.py collect 1` — it reuses opus's OK run without re-spending it — then
-`register 1`.
+**DONE — STEP 1 IS FINISHED AND BANKED (30 Sep, session ffeda0d2).** The old
+resume note ("r0485 still PENDING ... then `register 1`") is superseded:
+r0485_20260914_194609 (fable) was dispatched and collected 17 Sep, both runs are
+OK, and `certify_progress.json` holds verdict **DISAGREE** — so `register 1` is
+refused by design and must NOT be run. The two families split on two cells
+(the father's surname initial and the mother's given name); nothing is claimed.
+Banked as `record/conflicts.json` C035 `update_30sep`, with the measured caveats
+(3920 px crop above the reader's downscale size; this frame is media/216's page
+at a different JPEG encoding; lenient control matches; r0484's provenance
+reconstructed). Any re-ask must be framed by someone who has not seen the two
+answers.
 
 ## STEP 2 — the 1779 marriage entry
 
