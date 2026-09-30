@@ -30,17 +30,35 @@ LOG = os.path.join(ROOT, "scratch", "night", "close_print.log")
 ALARM = os.path.join(ROOT, "scratch", "night", "DEPLOY_ALARM.txt")
 
 
+# Step 2 commits exactly these (explicit paths, never -A). Module level so
+# tools/deploy_alarm.py can check the same list before retiring a commit alarm.
+COMMIT_PATHS = ["record", "deploy", "tools", "CLAUDE.md", "NEXT_SESSION.md",
+                "build.py", "publish.py", "generate.py", "netlify.py",
+                "verify.py", "verify_all.py", "integrity.py", "crop.py",
+                "rules_gate.py", "arith.py", "sweep.py", "tworead.py",
+                "no_guess_audit.py", "rules"]
+
+
 def sh(cmd, cwd=ROOT, timeout=1800):
     # 30 Sep 2026: a timeout used to raise straight out of main(), past every
     # step's alarm() - a deploy killed at 30 min left NO standing alarm. It now
-    # returns a failure, so the step's own alarm path fires.
+    # returns rc 124, so the step's own alarm path fires. The WHOLE process
+    # tree is killed first: a stalled git-remote-https / credential helper
+    # inherits the capture pipe, and killing git.exe alone left communicate()
+    # waiting on that pipe (measured: 20 s past a 3 s timeout).
+    p = subprocess.Popen(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                         text=True, encoding="utf-8", errors="replace")
     try:
-        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
-                           encoding="utf-8", errors="replace", timeout=timeout)
-    except subprocess.TimeoutExpired as e:
-        part = e.stdout if isinstance(e.stdout, str) else ""
-        return 124, f"{part}\nTIMEOUT after {timeout}s: {' '.join(map(str, cmd))}"
-    return p.returncode, (p.stdout or "") + (p.stderr or "")
+        out, _ = p.communicate(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)],
+                       capture_output=True, timeout=60)
+        try:
+            out, _ = p.communicate(timeout=30)
+        except subprocess.TimeoutExpired:
+            out = ""
+        return 124, f"{out or ''}\nTIMEOUT after {timeout}s: {' '.join(map(str, cmd))}"
+    return p.returncode, out or ""
 
 
 def log(msg):
