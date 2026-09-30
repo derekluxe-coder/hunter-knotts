@@ -776,6 +776,22 @@ try:
 except Exception as _e:
     err("S", f"the id-ledger check CRASHED: {_e!r}")
 
+# ------------------------------------- X. EXHAUSTION (publish.py's Check T)
+# 30 Sep 2026 (session 61a66725). publish.py refuses a disputed reading on a
+# document above the cutoff that carries no `exhausted` block
+# (rules/checks/check_exhaustion.py), but this file - the check sessions run
+# DURING the work since 17 Sep - never ran it: twelve readings registered on
+# 30 Sep passed here with 0 hard errors and would have failed the next publish
+# 8-14 minutes in. Same module, same verdict, seconds instead of minutes.
+# (Letter X because this file already uses T for a different check.)
+try:
+    import check_exhaustion as _cx
+    _rp = os.path.join(REC, "readings.json")
+    for _x in _cx.evaluate(json.load(open(_rp, encoding="utf-8")) if os.path.exists(_rp) else []):
+        err("X", "publish Check T - " + _x)
+except Exception as _e:  # a check that dies is not a check that passed (rule 20)
+    err("X", f"the exhaustion check CRASHED: {_e!r}")
+
 # ------------------------------------------------------------------ REPORT
 print("INTEGRITY — judgement checks")
 print(f"  events {len(events)} · persons {len(persons)} · conflicts {len(conflicts)}")

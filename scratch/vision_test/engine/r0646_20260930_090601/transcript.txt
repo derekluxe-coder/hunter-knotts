@@ -1,0 +1,24 @@
+Both images read cleanly enough to transcribe. Here is what the pixels show.
+
+**Control c1**
+
+- Top edge: bottom strokes of a word cut by the upper edge of the image, unresolvable.
+- Main word: `Böhm.` (Kurrent B, ö with two dots, h, m, followed by a period).
+
+**Target t1** (one column between two vertical rules; small stray marks at the far left on lines 2 and 3 are from the neighbouring column and cut by the edge)
+
+```
+Joh. Schmi[dt/tt]
+d[e?] Wettringen pm. [tall stroke, cut by right edge]
+et Margaretha
+n. Glücker[t?].
+```
+
+Notes, letter by letter where uncertain:
+
+- **Line 1**: `Joh.` is clear. The surname reads `Schmi` followed by two tall strokes with a crossbar. That ending resolves as either `dt` or `tt`. I cannot separate a looped Kurrent d from a second t here, so I mark it `[dt/tt]`.
+- **Line 2**: The first short word is blotted or overwritten. The shape fits `de`, but the second letter is smeared, so `d[e?]`. `Wettringen` reads W-e-t-t-r-i-n-g-e-n. The double tall letters after `We` carry a crossbar, so `tt` rather than `ll`. Then `pm.` with a period. After that a single tall stroke sits at the right rule and is cut by the image edge. It is unresolvable.
+- **Line 3**: `et Margaretha`, all letters resolve.
+- **Line 4**: `n.` then `Glücker` with a final tall stroke and period. The final letter looks like `t`, but it merges with the period, so `[t?]`.
+
+FINAL CONTROLS: c1=Böhm. | TARGET: Joh. Schmi[dt/tt] / d[e?] Wettringen pm. [cut] / et Margaretha / n. Glücker[t?]. | CONFIDENCE: medium

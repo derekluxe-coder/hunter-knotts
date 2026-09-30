@@ -1,0 +1,229 @@
+=== r0644_20260930_090556
+CONTROLS PASSED — answer: [col1] 10[?5] / 1813. | [col2] Nomen ſponſi | [col3] Status / religio / domicil | [col4] ſponſi (c above) / parentes | [col5] utrum / ſolutus / an viduus | [col6] locus / et tempus / nativit / . et domic | [col7] tempus benedi- / ctionis nupt. / utrum cum d[?ſſ/ſp][?] ; heading: Matricula Conjuga[cut]  [controls: {'c1': 'Böhm'}]
+target mr396-head-l: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090556
+CONTROLS PASSED — answer: 105 / 1813. || Nomen Sponsi || Status / religio / domicil. || Sponsi / parentes. || utrum / solutus / an viduus. || locus / et tempus / nativit. / et domic. || tempus benedi, / ctionis nupt. / utrum cum di[?] || header: Matricula Conjuga  [controls: {'c1': 'Böhm.'}]
+target mr396-head-l: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 7, 'AGREE': 5}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['1813', 'religio', 'domicil', 'parentes', 'solutus', 'an', 'viduus', 'et tempus', 'nativit', 'ctionis nupt', 'utrum', 'cum', 'matricula']
+      field 0: PARTIAL
+         [cowork-opus] [col1] 10[?5]
+         [cowork-fable] 105
+      field 1: PARTIAL
+         [cowork-opus] 1813. | [col2] Nomen ſponſi | [col3] Status
+         [cowork-fable] 1813. || Nomen Sponsi || Status
+         -> word 0 agreed by both: '1813'
+      field 3: PARTIAL
+         [cowork-opus] domicil | [col4] ſponſi
+         [cowork-fable] domicil. || Sponsi
+         -> word 0 agreed by both: 'domicil'
+      field 4: PARTIAL
+         [cowork-opus] parentes | [col5] utrum
+         [cowork-fable] parentes. || utrum
+         -> word 0 agreed by both: 'parentes'
+      field 6: PARTIAL
+         [cowork-opus] an viduus | [col6] locus
+         [cowork-fable] an viduus. || locus
+         -> word 0 agreed by both: 'an'
+         -> word 1 agreed by both: 'viduus'
+      field 9: PARTIAL
+         [cowork-opus] . et domic | [col7] tempus benedi-
+         [cowork-fable] et domic. || tempus benedi,
+      field 11: PARTIAL
+         [cowork-opus] utrum cum d[?ſſ/ſp][?] ; heading: Matricula Conjuga[cut]
+         [cowork-fable] utrum cum di[?] || header: Matricula Conjuga
+         -> word 0 agreed by both: 'utrum'
+         -> word 1 agreed by both: 'cum'
+         -> word 5 agreed by both: 'matricula'
+  the passing answers verbatim:
+    [cowork-opus] [col1] 10[?5] / 1813. | [col2] Nomen ſponſi | [col3] Status / religio / domicil | [col4] ſponſi (c above) / parentes | [col5] utrum / ſolutus / an viduus | [col6] locus / et tempus / nativit / . et domic | [col7] tempus 
+    [cowork-fable] 105 / 1813. || Nomen Sponsi || Status / religio / domicil. || Sponsi / parentes. || utrum / solutus / an viduus. || locus / et tempus / nativit. / et domic. || tempus benedi, / ctionis nupt. / utrum cum di[?] || header: 
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0646_20260930_090556
+CONTROLS PASSED — answer: [=] Nomen Spons[?e/æ] | [=] Status relig domic. [?a/æ]tas. | torum; pater et mater sponse | utrum soluta an vidua | locus et tempus nativit. | Adsi, stent[?o/es] nupti; arum | testes. | 106  [controls: {'c1': 'Böhm'}]
+target mr396-head-r: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0644_20260930_090557
+CONTROLS PASSED — answer: [top] — — torum 106 / col1: Nomen / Sponsæ ; col2: Status / relig. / domic. / ætas. ; col3: pater et / mater / Sponsæ ; col4: utrum / soluta an / vidua ; col5: locus / et tempus / nativit. ; col6: adsi, / stens / nupti, / arum ; col7: Testes.  [controls: {'c1': 'Böhm.'}]
+target mr396-head-r: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: DISAGREE   fields {'PARTIAL': 2, 'DISAGREE': 1}
+      field 0: PARTIAL
+         [cowork-opus] [=] Nomen Spons[?e/æ] | [=] Status relig domic. [?a/æ]tas. | torum
+         [cowork-fable] [top] — — torum 106 / col1: Nomen / Sponsæ ; col2: Status / relig. / domic. / ætas. ; col3: pater et / mater / Sponsæ ; col4: utrum / soluta an / vidu
+      field 1: PARTIAL
+         [cowork-opus] pater et mater sponse | utrum soluta an vidua | locus et tempus nativit. | Adsi, stent[?o/es] nupti
+         [cowork-fable] / stens / nupti
+      field 2: DISAGREE
+         [cowork-opus] arum | testes. | 106
+         [cowork-fable] / arum ; col7: Testes.
+      *** GENUINE CONFLICT. Record it VERBATIM and claim nothing from it. Never average, never split, never take the closest match.
+  the passing answers verbatim:
+    [cowork-opus] [=] Nomen Spons[?e/æ] | [=] Status relig domic. [?a/æ]tas. | torum; pater et mater sponse | utrum soluta an vidua | locus et tempus nativit. | Adsi, stent[?o/es] nupti; arum | testes. | 106
+    [cowork-fable] [top] — — torum 106 / col1: Nomen / Sponsæ ; col2: Status / relig. / domic. / ætas. ; col3: pater et / mater / Sponsæ ; col4: utrum / soluta an / vidua ; col5: locus / et tempus / nativit. ; col6: adsi, / stens / nupti, 
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090557
+CONTROLS PASSED — answer: 18[1]4 (third digit alternatives: 1 / 4)  [controls: {'c1': 'Böhm.'}]
+target mr396-year: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0644_20260930_090558
+CONTROLS PASSED — answer: 1814  [controls: {'c1': 'Böhm.'}]
+target mr396-year: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 1}
+      field 0: PARTIAL
+         [cowork-opus] 18[1]4
+         [cowork-fable] 1814
+  the passing answers verbatim:
+    [cowork-opus] 18[1]4 (third digit alternatives: 1 / 4)
+    [cowork-fable] 1814
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090558
+CONTROLS PASSED — answer: H[u/e]mprechts-hausen | Jacob Brünner, | Bauer[n?]sohn in H[u/e]mprechts hausen | [cut: c/(]  [controls: {'c1': 'Böhm'}]
+target mr396-g-a: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0644_20260930_090559
+CONTROLS PASSED — answer: col1: Ha[n/m]prachts- / hausen; col2: Jacob Brünner.; col3: Bauernsohn / in Ha[n/m]prachts- / hausen; col4: cut, unresolvable  [controls: {'c1': 'Böhm.'}]
+target mr396-g-a: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 3, 'CONTAINED': 1}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['jacob brünner']
+      field 0: PARTIAL
+         [cowork-opus] H[u/e]mprechts-hausen
+         [cowork-fable] col1: Ha[n/m]prachts-
+      field 1: CONTAINED
+         [cowork-opus] Jacob Brünner,
+         [cowork-fable] hausen; col2: Jacob Brünner.; col3: Bauernsohn
+      field 2: PARTIAL
+         [cowork-opus] Bauer[n?]sohn in H[u/e]mprechts hausen
+         [cowork-fable] in Ha[n/m]prachts-
+      field 3: PARTIAL
+         [cowork-opus] [cut: c/(]
+         [cowork-fable] hausen; col4: cut, unresolvable
+  the passing answers verbatim:
+    [cowork-opus] H[u/e]mprechts-hausen | Jacob Brünner, | Bauer[n?]sohn in H[u/e]mprechts hausen | [cut: c/(]
+    [cowork-fable] col1: Ha[n/m]prachts- / hausen; col2: Jacob Brünner.; col3: Bauernsohn / in Ha[n/m]prachts- / hausen; col4: cut, unresolvable
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090559
+CONTROLS PASSED — answer: Caſpar Brünner / [cut] et[?]i[?][?]na n. Bäun[cut] / lein pp. mm.  [controls: {'c1': 'Böhm'}]
+target mr396-g-par: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0646_20260930_090559
+CONTROLS PASSED — answer: Caſpar Brünne[r?] (cut) / [?] et[?]t[r?]na n. Bäu[n/m] (cut) / lein pp. mm.  [controls: {'c1': 'Böhm.'}]
+target mr396-g-par: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 2, 'AGREE': 1}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['caspar', 'n', 'lein pp mm']
+      field 0: PARTIAL
+         [cowork-opus] Caſpar Brünner
+         [cowork-fable] Caſpar Brünne[r?]
+         -> word 0 agreed by both: 'caspar'
+      field 1: PARTIAL
+         [cowork-opus] [cut] et[?]i[?][?]na n. Bäun[cut]
+         [cowork-fable] [?] et[?]t[r?]na n. Bäu[n/m]
+         -> word 2 agreed by both: 'n'
+  the passing answers verbatim:
+    [cowork-opus] Caſpar Brünner / [cut] et[?]i[?][?]na n. Bäun[cut] / lein pp. mm.
+    [cowork-fable] Caſpar Brünne[r?] (cut) / [?] et[?]t[r?]na n. Bäu[n/m] (cut) / lein pp. mm.
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0644_20260930_090600
+CONTROLS PASSED — answer: col1: ſolut[a/u] ‖ col2: L[d/z][g/y] Haßfur[t?] / [H/G]umprechts / hauſen ‖ col3: d[.] 6ten July / ſine diſpenſ.  [controls: {'c1': 'Böhm.'}]
+target mr396-g-b: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090600
+CONTROLS PASSED — answer: col1: [cut] / ſolutus [us/io] / [cut]; col2: Lud[y/z] Haßfu[r/t] / [H/G]lan[z/y]wahl[s/b] / hauſen; col3: d[?] 6ten July / ſine diſpenſ; col4: [cut, unresolvable]  [controls: {'c1': 'Böhm.'}]
+target mr396-g-b: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 4}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['col1']
+      field 0: PARTIAL
+         [cowork-opus] col1: ſolut[a/u] ‖ col2: L[d/z][g/y] Haßfur[t?]
+         [cowork-fable] col1: [cut] / ſolutus [us/io] / [cut]
+         -> word 0 agreed by both: 'col1'
+      field 1: PARTIAL
+         [cowork-opus] [H/G]umprechts
+         [cowork-fable] col2: Lud[y/z] Haßfu[r/t] / [H/G]lan[z/y]wahl[s/b] / hauſen
+      field 2: PARTIAL
+         [cowork-opus] hauſen ‖ col3: d[.] 6ten July
+         [cowork-fable] col3: d[?] 6ten July / ſine diſpenſ
+      field 3: PARTIAL
+         [cowork-opus] ſine diſpenſ.
+         [cowork-fable] col4: [cut, unresolvable]
+  the passing answers verbatim:
+    [cowork-opus] col1: ſolut[a/u] ‖ col2: L[d/z][g/y] Haßfur[t?] / [H/G]umprechts / hauſen ‖ col3: d[.] 6ten July / ſine diſpenſ.
+    [cowork-fable] col1: [cut] / ſolutus [us/io] / [cut]; col2: Lud[y/z] Haßfu[r/t] / [H/G]lan[z/y]wahl[s/b] / hauſen; col3: d[?] 6ten July / ſine diſpenſ; col4: [cut, unresolvable]
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0646_20260930_090600
+CONTROLS PASSED — answer: Col1: Margar[e?]tha / n. Schmit[t?] ; Col2: Ziegl[e?]st[r?]tter[?] / in [G/K]lumpr[e?]tts. / hausen ; Col3: cut, unresolvable  [controls: {'c1': 'Böhm'}]
+target mr396-b-a: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0644_20260930_090601
+CONTROLS PASSED — answer: col1: Margaretha / n. Schmit[t?]; col2: Ziegle[r?]stochter / in Ha[n/u]po[ll/lt]s. / Zwei[ſſ/ß]en; col3: cut, unresolvable  [controls: {'c1': 'Böhm.'}]
+target mr396-b-a: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 4}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['col1', 'n', 'in']
+      field 0: PARTIAL
+         [cowork-opus] Col1: Margar[e?]tha
+         [cowork-fable] col1: Margaretha
+         -> word 0 agreed by both: 'col1'
+      field 1: PARTIAL
+         [cowork-opus] n. Schmit[t?] ; Col2: Ziegl[e?]st[r?]tter[?]
+         [cowork-fable] n. Schmit[t?]; col2: Ziegle[r?]stochter
+         -> word 0 agreed by both: 'n'
+      field 2: PARTIAL
+         [cowork-opus] in [G/K]lumpr[e?]tts.
+         [cowork-fable] in Ha[n/u]po[ll/lt]s.
+         -> word 0 agreed by both: 'in'
+      field 3: PARTIAL
+         [cowork-opus] hausen ; Col3: cut, unresolvable
+         [cowork-fable] Zwei[ſſ/ß]en; col3: cut, unresolvable
+  the passing answers verbatim:
+    [cowork-opus] Col1: Margar[e?]tha / n. Schmit[t?] ; Col2: Ziegl[e?]st[r?]tter[?] / in [G/K]lumpr[e?]tts. / hausen ; Col3: cut, unresolvable
+    [cowork-fable] col1: Margaretha / n. Schmit[t?]; col2: Ziegle[r?]stochter / in Ha[n/u]po[ll/lt]s. / Zwei[ſſ/ß]en; col3: cut, unresolvable
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090601
+CONTROLS PASSED — answer: Joh. Schmitt / d[?] Wettringen pa[?]. / et Margaretha / v. Glück[?]rt[?]  [controls: {'c1': 'Böhm'}]
+target mr396-b-par: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0646_20260930_090601
+CONTROLS PASSED — answer: Joh. Schmi[dt/tt] / d[e?] Wettringen pm. [cut] / et Margaretha / n. Glücker[t?].  [controls: {'c1': 'Böhm.'}]
+target mr396-b-par: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 3, 'AGREE': 1}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['joh', 'wettringen', 'et margaretha']
+      field 0: PARTIAL
+         [cowork-opus] Joh. Schmitt
+         [cowork-fable] Joh. Schmi[dt/tt]
+         -> word 0 agreed by both: 'joh'
+      field 1: PARTIAL
+         [cowork-opus] d[?] Wettringen pa[?].
+         [cowork-fable] d[e?] Wettringen pm. [cut]
+         -> word 1 agreed by both: 'wettringen'
+      field 3: PARTIAL
+         [cowork-opus] v. Glück[?]rt[?]
+         [cowork-fable] n. Glücker[t?].
+  the passing answers verbatim:
+    [cowork-opus] Joh. Schmitt / d[?] Wettringen pa[?]. / et Margaretha / v. Glück[?]rt[?]
+    [cowork-fable] Joh. Schmi[dt/tt] / d[e?] Wettringen pm. [cut] / et Margaretha / n. Glücker[t?].
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0644_20260930_090602
+CONTROLS PASSED — answer: col1: ſol[u/e]t. / col2: in H[a/u]mpr[a/e]cht[s?] hauſen. / col3: [R/L] D. [J/f]ac[o/e][b/k]. R[e?]u[ß] / col4: in Kl[e?]in… (cut) Johann Schmitt incola in H[u/a]mpr[e/a]cht[s?]h[?] [et] Leonard Brünner incola in Kl[e?]in[s?]t[e?]in[a?]ch  [controls: {'c1': 'Böhm.'}]
+target mr396-b-b: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+=== r0645_20260930_090602
+CONTROLS PASSED — answer: col1: ſo[l/b]ut . | col2: in Humprechts / hauſen . | col3: R D. Jacob. / Ru[ſ/f][t/f] | top-edge cut: [?]n ſchul[?]... | col4: Johann Schmitt incola / in Humprechtsh[au?] (cut) / et Leonard Brü[n/m]ner incola / in Kleinſteinach  [controls: {'c1': 'Böhm.'}]
+target mr396-b-b: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 1}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['col1']
+      field 0: PARTIAL
+         [cowork-opus] col1: ſol[u/e]t. / col2: in H[a/u]mpr[a/e]cht[s?] hauſen. / col3: [R/L] D. [J/f]ac[o/e][b/k]. R[e?]u[ß] / col4: in Kl[e?]in… Johann Schmitt incola in 
+         [cowork-fable] col1: ſo[l/b]ut . | col2: in Humprechts / hauſen . | col3: R D. Jacob. / Ru[ſ/f][t/f] | top-edge cut: [?]n ſchul[?]... | col4: Johann Schmitt incola /
+         -> word 0 agreed by both: 'col1'
+  the passing answers verbatim:
+    [cowork-opus] col1: ſol[u/e]t. / col2: in H[a/u]mpr[a/e]cht[s?] hauſen. / col3: [R/L] D. [J/f]ac[o/e][b/k]. R[e?]u[ß] / col4: in Kl[e?]in… (cut) Johann Schmitt incola in H[u/a]mpr[e/a]cht[s?]h[?] [et] Leonard Brünner incola in Kl[e?]i
+    [cowork-fable] col1: ſo[l/b]ut . | col2: in Humprechts / hauſen . | col3: R D. Jacob. / Ru[ſ/f][t/f] | top-edge cut: [?]n ſchul[?]... | col4: Johann Schmitt incola / in Humprechtsh[au?] (cut) / et Leonard Brü[n/m]ner incola / in Kleinſ
+(engine never writes record/readings.json — register a proposed reading through the house gates)

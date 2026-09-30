@@ -1,0 +1,226 @@
+[
+ {
+  "reviewer": "rereview-fable",
+  "target": "IX226-b1 (text_read)",
+  "severity": "fix",
+  "problem": "The text_read carries ASCII '...' three times, in the registrar's rendering of fable's cut line 8. The house standard says transcriptions must contain no '...'. Integrity check I would not fire (integrity.py line 446 scans only sources[*].transcription), and the elision is honest (the strokes are genuinely cut), but the same file elsewhere marks unread stretches with '[cut]' / '[strokes]' (IX226-b2 line 15, IX226-b3 line 21), so the ellipsis is both a rule breach and an inconsistency.",
+  "evidence": "text_read: \"[line 8 cut by the lower edge: {opus: entry and numbers unreadable, col. 2 'might start 18[?]' | fable: B[?] ... Ca[?] ... Catharina[?] ... 180[2?]}]\"; fable final r0637_20260930_085822: \"(cut line, B[?]… Catharina[?] … 180[2?])\"; integrity.py: \"for _src in sources.values(): _t = _src.get(\\\"transcription\\\") ... if \\\"...\\\" in _t\"",
+  "suggested_fix": "\"fable: B[?] [cut] Ca[?] [cut] Catharina[?] [cut] 180[2?]\" (or '[strokes]'), matching the markers used in IX226-b2 line 15 and IX226-b3 line 21."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C020 update_30sep_2 (settle list)",
+  "severity": "fix",
+  "problem": "The groom's baptism date is written 'Dec 178[7/9]', which drops the month hedge the cited reading carries (De[c/r/z]) and selects one alternative. Round 1 (readings-opus) flagged exactly this dropped hedge on MR396-g-par; g-par and C031 were corrected, C020 was not - v2 introduced the form here.",
+  "evidence": "C020: \"a baptism of the family book's Joh. Jacob (Dec 178[7/9]), which, if found, would name his mother\"; FB395-upper-kids-birth text_read: \"178[7/9] | De[c/r/z] | 17\"; C031 (same sentence, corrected): \"(FB395-upper-kids-birth: '178[7/9] | De[c/r/z] | 17'; FB395-lower-hv: '1787 | De[c/r][.] | 1[7][.]')\"",
+  "suggested_fix": "\"a baptism of the family book's Joh. Jacob (FB395-upper-kids-birth '178[7/9] | De[c/r/z] | 17'; FB395-lower-hv '1787 | De[c/r][.] | 1[7][.]')\"."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C020 update_30sep_2 (second tension)",
+  "severity": "fix",
+  "problem": "The 'not the shape of Anna' clause is labelled as the registrar's comparison of the readers' descriptions in C031 and in MR396-g-par's exhausted block, but in C020 it is stated bare, with only a cross-reference to C031. Read in C020 alone, 'the stroke descriptions in MR396-g-par are not the shape of Anna' reads as a finding about the ink rather than a comparison of two readers' prose.",
+  "evidence": "C020: \"the mother's given name is not resolved as a name (UNRESOLVED by both; the stroke descriptions in MR396-g-par are not the shape of 'Anna' - C031 update_30sep_2, tension 1)\"; C031: \"By the registrar's comparison of the readers' own stroke descriptions (not a read; no name is supplied), both families describe it as ...\"",
+  "suggested_fix": "\"(UNRESOLVED by both; by the registrar's comparison of the readers' stroke descriptions - not a read, and no name is supplied - the run is not the shape of 'Anna': C031 update_30sep_2, tension 1)\"."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C020 update_30sep_2 (entries 8 and 9)",
+  "severity": "fix",
+  "problem": "Two dates of unread cells, '24 May 1814' and '31 May 1814', enter a conflict text from a reviewer's look. They are attributed ('Registrar's eye and a reviewer's look, not reads'), and my own reviewer's look (not a vote) agrees the eighth and ninth date cells carry those dates and clauses - but the record's practice is to withhold the VALUE seen by an eye (C031 update_30sep: 'the lower block's carries a numeral (reviewers' look, not a read)', numeral not given), and the appended '1814' also presumes the year inference. This is the only place in v2 where unread values are written out.",
+  "evidence": "C020: \"Registrar's eye and a reviewer's look, not reads: two other entries on this spread appear to carry dispensation clauses in the same column - entry 8 (24 May 1814) one naming a degree of consanguinity, entry 9 (31 May 1814) one apparently from the banns (proclamations).\"; record precedent C031 update_30sep: \"the lower block's carries a numeral (reviewers' look, not a read) outside every read region\"",
+  "suggested_fix": "\"entries 8 and 9 (registrar's count; their date cells unread), one appearing to name a degree of consanguinity and one a dispensation from the banns\" - keep the dates out until a two-family read, or state explicitly that a reviewer-look value is being recorded as a lead."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "MR396-g-par exhausted.same_hand_search",
+  "severity": "nit",
+  "problem": "The follow-up dispatch is cited as runs r0662-r0663, but the entry-2 batch used r0662, r0663 and r0664 (r0664_20260930_091333 is fable's MR396-e2-b-a run per geometry.json).",
+  "evidence": "\"MADE IN A FOLLOW-UP DISPATCH THIS SESSION (runs r0662-r0663_20260930_0913xx)\"; geometry.json mr396-e2-b-a: \"cowork-fable\": \"r0664_20260930_091333\"",
+  "suggested_fix": "\"(runs r0662-r0664_20260930_0913xx)\"."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "media/396 caption_append; MR396-head-r note",
+  "severity": "nit",
+  "problem": "Column 6 of p.106 is labelled DIVERGENT in the head-r note (fable 'stens' firm; opus 'stent[o/es]'), yet the caption_append and the head-r note's summary sentence present fable's form 'adsi-stens nupti-arum' as the reading, and the caption adds '(an assisting priest)' - an expansion and interpretation of the Latin with no 'registrar's understanding' label. The conclusion 'not a dispensation column' holds on either family's form, so only the attribution is missing.",
+  "evidence": "caption_append: \"p.106's sixth column is 'adsi-stens nupti-arum' (an assisting priest), not a dispensation column\"; head-r note: \"column 6 is 'adsi-stens nupti-arum' (fable's hyphenation), not a dispensation column\"; head-r BY LABEL: \"column 6: DIVERGENT: fable 'adsi, / stens / nupti, / arum' (firm); opus 'Adsi, / stent[?o / es] / nupti; / arum'\"",
+  "suggested_fix": "\"'{opus: Adsi, / stent[o/es] / nupti; / arum | fable: adsi, / stens / nupti, / arum}' - on the registrar's understanding of the Latin, the assisting priest's column, not a dispensation column\"; in the head-r note replace '(fable's hyphenation)' with '(fable's form; opus stent[o/es])'."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C031 update_30sep_2 (tension 1)",
+  "severity": "nit",
+  "problem": "The summary of the two stroke descriptions writes 'i, t, r before -na' as if both families gave those letters firmly; opus hedged the t ('t[?]') and the r ('r/n[?]'). The strings are quoted right after, so nothing false enters, but the paraphrase is firmer than opus's prose.",
+  "evidence": "C031: \"both families describe it as a longer run with a tall letter, then i, t, r before -na (opus 'etlitrna' / 'ettitrna'; fable ...)\"; opus r0645_20260930_090559: \"then a tall looped stroke (`l`/`t`/`h`[?]), then `i`, then `t`[?], then `r`/`n`[?] followed by `n` or `m` minims, then `a`\"",
+  "suggested_fix": "\"a tall letter, then i, then (opus) t[?] and r/n[?], (fable) t, r, before -na\"."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C031 and C019 update_30sep_2 (year inference paragraph)",
+  "severity": "nit",
+  "problem": "Part three of the inference identifies index line 18 with the entry 'by names, folio and year' and then uses that line's year as evidence for the year - the identification should rest on names and folio alone to avoid leaning on the value being inferred (names + 105 suffice: one such line on p.99). Also 'the volume's end in 1822' is stated without saying it comes from the source's repository field, not a read. The three parts themselves (heading CONSISTENT 18[1/4]4 with 4 agreed; registrar's layout: no later heading, date cell day+month only; index 1814 agreed) are each stated accurately against MR396-year, MR396-g-b and IX226-b3.",
+  "evidence": "\"index p.99 line 18 (IX226-b3: '105 | 1814', agreed) - identified with this entry by names, folio and year\"; \"the index's 1815 at p.109, and the volume's end in 1822\"; sources.json repository: \"volume 03160 (Mechenried: Taufen, Ehen, Sterbefälle 1741-1822)\"",
+  "suggested_fix": "\"identified with this entry by names and folio (its year is the value inferred here)\"; \"the volume's end in 1822 (repository field, media/396)\"."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C035 update_30sep_3; media/396 transcription (entry 2 status)",
+  "severity": "nit",
+  "problem": "The quoted form of MR396-e2-b-a's last word drops opus's third alternative (a looped abbreviation mark) that the reading's text_read carries, while the transcription states that its brackets carry every alternative either family gave.",
+  "evidence": "MR396-e2-b-a text_read: \"{opus: prechtshau[ß/s] (or a looped abbreviation mark; 'a stroke rises after it') | fable: prechtshaus[ſ/e]n.}\"; C035 and transcription: \"{opus: prechtshau[ß/s] | fable: prechtshaus[ſ/e]n.}\"; transcription: \"Brackets carry every alternative either family gave\"; opus r0663_20260930_091333: \"(ending: ß, s, or a looped abbreviation mark; a stroke rises after it)\"",
+  "suggested_fix": "\"{opus: prechtshau[ß/s/abbreviation mark] | fable: prechtshaus[ſ/e]n.}\" in both places."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C031, C035, MR396-e2-b-par exhausted.second_instance (E0065/E0069 quote)",
+  "severity": "nit",
+  "problem": "'B[eu]lleinin' is attributed to both E0065 and E0069, but E0069's quote was re-verified and the bracket removed: it reads 'Beulleinin'. Only E0065 still carries 'B[eu]lleinin'.",
+  "evidence": "C031: \"the 1801 entries E0065/E0069 name 'Caspari Brüners incolae' and 'Annae natae B[eu]lleinin'\"; E0069 quote: \"Annae natae Beulleinin conjugum filia legitima\", read_by: \"the bracketed guess [eu] has been removed and replaced with what the ink actually shows\"",
+  "suggested_fix": "\"'Annae natae B[eu]lleinin' (E0065; E0069 re-verified as 'Beulleinin')\"."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "all 16 readings (note)",
+  "severity": "nit",
+  "problem": "Every note still ends with the placeholder '[REVIEW SENTENCE PENDING]' (round-1 skeptic nit); it must be replaced before registration.",
+  "evidence": "\"provenance sidecars show the requested family answered and the other required family did not. [REVIEW SENTENCE PENDING]\" (16 of 16 notes)",
+  "suggested_fix": "Replace with the actual review sentence (rounds, reviewers, results files) before writing to record/readings.json."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "MR396-g-a exhausted.same_hand_search; MR396-g-par exhausted.second_instance; media/226 transcription line 17",
+  "severity": "nit",
+  "problem": "Three small identifications/inexact quotes: (a) g-a's block opens 'The same place in cells read elsewhere' although g-a's own place is BOTH-HEDGED with no shared form (H[u/e/n]mprechts vs Ha[n/m]prachts) - that it is the same place as b-b's 'Humprechts' is the registrar's identification; (b) g-par quotes 'B[ä/e/a]unlein (lines 16 and 17, IX226-b3)', the transcription's compressed form, not IX226-b3's per-family text_read; (c) the transcription gives line 17 'B[ä/e/a]unlein' though fable named the Baunlein alternative only on line 16 (line 17 fable: 'Bäunlein[?]').",
+  "evidence": "g-a: \"The same place in cells read elsewhere on this spread (that one hand wrote both is the registrar's eye)\"; g-a label: \"place (twice): BOTH-HEDGED, no shared form of letters 2-3 or of the vowel after 'pr'\"; IX226-b3 text_read line 17: \"{opus: B[ä/e]unlein | fable: Bäunlein[?]} Michael\"; transcription: \"17 B[ä/e/a]unlein Michael\"",
+  "suggested_fix": "(a) \"The place the registrar identifies with this cell's, in cells read elsewhere\"; (b) quote \"{opus: B[ä/e]unlein | fable: Bäunlein[?] [Bäunlein/Baunlein]}\"; (c) line 17 \"B[ä/e]unlein (fable: Bäunlein[?])\" or note that fable's 'umlaut versus u-bow' uncertainty is being applied to both lines."
+ },
+ {
+  "reviewer": "rereview-fable",
+  "target": "C020 update_30sep_2 (opening citation)",
+  "severity": "nit",
+  "problem": "'identified with ahn 166 only through the family book (C031 update_30sep_2 step i ...)' cites the step that identifies the household with the REGISTER couple; the step that identifies the household with ahn 166 x 167 is C031 update_30sep step (i) (index line E0074, Hausmutter, children's marriage line). Both steps are needed for the chain register entry -> household -> ahn 166.",
+  "evidence": "C020: \"identified with ahn 166 only through the family book (C031 update_30sep_2 step i; media/396 ...)\"; C031 update_30sep: \"(i) the lower household is taken as ahn 166 x 167 on the family-book index line already in the record ('Brünner Joh. Jacob / Margar. Schmitt', E0074) ... an identification, not an identity block\"",
+  "suggested_fix": "\"identified with ahn 166 only through the family book (household = register couple: C031 update_30sep_2 step i; household = ahn 166 x 167: C031 update_30sep step i)\"."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "media/396 verified_against_image and transcription (coverage of entry 2)",
+  "severity": "fix",
+  "problem": "The NOT-asked list is incomplete. Four of entry 2's bride-side columns on p.106 were never asked: soluta, locus et tempus nativit., adsistens and testes. The list does not name them, and the transcription header 'bride's side' implies the whole side was read. The list also says 'entry 2's groom side' was not asked, but entry 2's date cell is on p.105, the groom's page, and it was read (MR396-e2-date). Under R19 (coverage is enumerated, never narrated) the list must be exact.",
+  "evidence": "verified_against_image: \"NOT asked: entries 1 and 3 to 10, entry 2's groom side, and any margin writing.\" Transcription: \"ENTRY 2 (bride's side and date only)\". Geometry: e2-b-a region [1458, 643, 414, 189] and e2-b-par [1838, 638, 219, 199] end near x=2057. Entry 11 needed MR396-b-b [2053, 2413, 834, 214] to cover soluta through testes, and no entry-2 target covers x 2057-2887. e2-date [1148, 638, 314, 134] lies on p.105.",
+  "suggested_fix": "verified_against_image: 'NOT asked: entries 1 and 3 to 10; entry 2's groom-side cells except its date; entry 2's soluta, locus et tempus nativit., adsistens and testes columns; any margin writing.' Transcription: 'ENTRY 2 (date, bride's name and status, and her parents only)'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C031, C019, C035, media/396 transcription, MR396-b-par/-g-a/-e2-date exhausted (quoted forms)",
+  "severity": "fix",
+  "problem": "Several quoted forms drop reader alternatives that the cited reading's text_read carries, so the quote no longer equals the text_read. (1) The MR396-g-b date quote drops fable's two marks. (2) The MR396-b-par token quote drops opus's 'par.' alternative. This one bears directly on C031's tension (2), which rests on fable's 'pm.' being 'a singular of the same abbreviation'. (3) The MR396-e2-b-a place quote drops opus's 'looped abbreviation mark' alternative. With these drops, the media/396 transcription's 'Brackets carry every alternative either family gave' is not true.",
+  "evidence": "C031 and C019: \"'{opus: d[.] | fable: d[n/z/.]} 6ten July / ſine diſpenſ[.]' (MR396-g-b)\". MR396-g-b text_read: \"{opus: d[.] | fable: d[n/z/.]} 6ten (fable: a small mark before July, [?/c]) July / ſine (fable: a small raised mark after it [?]) diſpenſ[.]\". C031, C019 and the transcription: \"Wettringen {opus: pa[?]. | fable: pm.}\"; C031 tension 2: \"stands {opus: pa[?]. | fable: pm.}\". MR396-b-par text_read: \"{opus: pa[?]. (middle letter perhaps r: 'par.') | fable: pm.}\". C035 and the transcription: \"{opus: prechtshau[ß/s] | fable: prechtshaus[ſ/e]n.}\". MR396-e2-b-a text_read: \"{opus: prechtshau[ß/s] (or a looped abbreviation mark; 'a stroke rises after it') | fable: prechtshaus[ſ/e]n.}\"",
+  "suggested_fix": "Quote each cited text_read verbatim. At minimum write '{opus: pa[?]. (or par.) | fable: pm.}' everywhere, including C031 tension (2), and note that opus's alternative does not support a p.m. reading. Write '{opus: prechtshau[ß/s] (or a looped abbreviation mark) | fable: prechtshaus[ſ/e]n.}' and '... 6ten (fable: a mark before July [?/c]) July / ſine (fable: a raised mark after it) diſpenſ[.]'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "IX226-b3 text_read line 17 (and MR396-g-par / MR396-e2-b-par second_instance)",
+  "severity": "fix",
+  "problem": "On line 17 the fable form lacks the Baunlein alternative. The reading's own label, the media/226 transcription and two exhausted blocks all carry it. Fable's general hedge on umlaut versus u-bow is what v2 used to bracket Br[ü/u]nner on lines 18-20. The exhausted blocks quote a merged form 'B[ä/e/a]unlein' and attribute it to IX226-b3, but that form is not IX226-b3's text_read.",
+  "evidence": "IX226-b3 text_read: \"{opus: B[ä/e]unlein | fable: Bäunlein[?]} Michael cum [first name under an ink blot...\". Label: \"lines 16-17: ... surname BOTH-HEDGED (opus B[ä/e]unlein; fable 'Bäunlein / Baunlein, mark above u')\". media/226: \"17 B[ä/e/a]unlein Michael\". MR396-g-par second_instance: \"'B[ä/e/a]unlein' (lines 16 and 17, IX226-b3)\". Fable r0636_20260930_085825: \"Uncertainties: umlaut versus Kurrent u-bow on \"Bäunlein\"/\"Brünner\"\".",
+  "suggested_fix": "Line 17 text_read: '{opus: B[ä/e]unlein | fable: Bäunlein[?] [Bäunlein/Baunlein]}'. In the g-par and e2-b-par second_instance, quote IX226-b3's per-family form, or cite media/226's transcription for 'B[ä/e/a]unlein'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C031 and C019 (the year basis), IX226-b3 note",
+  "severity": "fix",
+  "problem": "The year is inferred partly from index line 18. That line is described as identified with the entry 'by names, folio and year'. The entry's year is exactly what is being inferred, so matching on year cannot also ground the identification: the argument is circular as worded. Names and folio are enough to identify the line. Its 1814 is then a separate, compiled leg of the inference.",
+  "evidence": "C031 and C019: \"and index p.99 line 18 (IX226-b3: '105 | 1814', agreed) - identified with this entry by names, folio and year; the index is a compiled finding aid, not independent of the register for the year.\" IX226-b3: \"is the registrar's identification by names, folio and year, not a reading.\"",
+  "suggested_fix": "'... identified with this entry by names and folio (its year is not used for the identification); its 1814 is consistent with the heading's 18[1/4]4 ...'"
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C020 update_30sep_2 (tension 1 restated)",
+  "severity": "fix",
+  "problem": "C020 states the comparison of the readers' stroke descriptions as a flat fact. C031 and MR396-g-par both attribute it as the registrar's comparison of descriptions, not a read. The house rule is that anything not said by a reader is attributed.",
+  "evidence": "C020: \"the stroke descriptions in MR396-g-par are not the shape of 'Anna' - C031 update_30sep_2, tension 1\". C031: \"By the registrar's comparison of the readers' own stroke descriptions (not a read; no name is supplied)\".",
+  "suggested_fix": "'(UNRESOLVED by both; by the registrar's comparison of the readers' stroke descriptions, not a read, the run is not the shape of 'Anna' - C031 update_30sep_2, tension 1)'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C019 update_30sep_2 vs C031 update_30sep_2",
+  "severity": "nit",
+  "problem": "C019 quotes the family book's ink form and then says it 'is 6 July 1814'. C031 says the register 'does not change what the book's ink says'. Round-1 record-consistency-opus #5 made the same point: the register cannot resolve the book's ink.",
+  "evidence": "C019: \"IF this entry is that household's marriage (an identification), the family book's '181[4/6] | J[u/a][l/n][i] | 6[t?]' (update_30sep) is 6 July 1814.\" C031: \"it does not change what the book's ink says.\"",
+  "suggested_fix": "'IF ... (an identification), the marriage that the family book's cell '181[4/6] | J[u/a][l/n][i] | 6[t?]' records took place on 6 July 1814; the cell's ink stays as read.'"
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C019 ('C031 step i') and C020 ('C031 update_30sep_2 step i')",
+  "severity": "nit",
+  "problem": "C031 now has two different 'step (i)' identifications. In update_30sep, step (i) links the lower household to 166 x 167 through the index and the Michael Wer[b/l/h] line. In update_30sep_2, step (i) links the register couple to the lower household. C019's 'C031 step i' is cited for the Wer[b/l/h] placement, which is only in update_30sep. C020 says 'only through the family book', while C031 says the link to the 1831 parents rests on 'the family book's child line ... and the names'.",
+  "evidence": "C019: \"the family book places a Margaretha who married a Michael Wer[b/l/h] in the household - C031 step i\". C020: \"identified with ahn 166 only through the family book (C031 update_30sep_2 step i; ...)\".",
+  "suggested_fix": "C019: 'C031 update_30sep step (i)'. C020: 'identified with ahn 166 through the family book and the names (C031 update_30sep_2 step i and update_30sep step i)'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C020 settle list; C031 and MR396-g-par independent_route",
+  "severity": "nit",
+  "problem": "C020 still normalises the hedged month to 'Dec', although readings-opus #6 fixed the same drop in g-par. C031 and g-par cite the upper child-4 cell and the lower Hausvater cell as one 'family book's Joh. Jacob'. Joining those two cells is C031 update_30sep step (ii), an identification, and it goes unlabelled here.",
+  "evidence": "C020: \"a baptism of the family book's Joh. Jacob (Dec 178[7/9])\". C031 and g-par: \"a baptism of the family book's Joh. Jacob (FB395-upper-kids-birth: '178[7/9] | De[c/r/z] | 17'; FB395-lower-hv: '1787 | De[c/r][.] | 1[7][.]')\".",
+  "suggested_fix": "C020: '(De[c/r/z] 178[7/9])'. Add '(two cells identified with each other, C031 update_30sep step ii)'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C031 and C020 ('a Humprechtshausen bride')",
+  "severity": "nit",
+  "problem": "The name 'Humprechtshausen' fills in a place both families hedged. Entry 2's status place is BOTH-HEDGED; the only shared form is 'in Hum- / prechtshau', and opus read no '-sen' ending.",
+  "evidence": "C031: \"names a Humprechtshausen bride's parents\". C020: \"as a Humprechtshausen bride's parents\". MR396-e2-b-a label: \"Humprechtshausen: BOTH-HEDGED, shared 'in Hum- / prechtshau': opus then [ß/s] or a looped abbreviation mark, no final n\".",
+  "suggested_fix": "'names the parents of a bride of a place read 'in Hum- / prechtshau' + a hedged ending (MR396-e2-b-a)'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "MR396-g-b note, MR396-e2-date note, media/396 caption_append, C020",
+  "severity": "nit",
+  "problem": "These four places still quote column 7's heading as 'd[unread]' or 'benedi-'. The corrected MR396-head-l text_read carries both families' forms. The caption_append also gives p.106 column 6 in fable's form, which is a DIVERGENT cell, as what 'the read headings show'. It adds the gloss '(an assisting priest)' without attribution.",
+  "evidence": "\"'tempus benedictionis nupt. utrum cum d[unread]'\" (g-b note, e2-date note, caption_append). C020: \"'tempus benedi- / ctionis nupt. / utrum cum'\". head-l text_read: \"tempus benedi[-/,] / ctionis nupt. / utrum cum {opus: d[?ſſ/ſp][?] ... | fable: di[?] ...}\". caption_append: \"p.106's sixth column is 'adsi-stens nupti-arum' (an assisting priest)\". head-r label: \"column 6: DIVERGENT\".",
+  "suggested_fix": "Write 'utrum cum {opus: d[?ſſ/ſp][?] | fable: di[?]}' and 'benedi[-/,]'. In the caption: \"... sixth column is {opus: Adsi-stent[o/es] | fable: adsi-stens} nupti-arum (registrar's gloss: an assisting priest)\"."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "C031, C035, MR396-e2-b-par second_instance (E0065/E0069 quote)",
+  "severity": "nit",
+  "problem": "The quote 'B[eu]lleinin' is attributed to E0065/E0069. E0069's quote was re-verified and its bracket removed.",
+  "evidence": "v2: \"'Annae natae B[eu]lleinin' (E0065/E0069, 1801)\". E0069 quote: \"Annae natae Beulleinin\"; E0069 read_by: \"the bracketed guess [eu] has been removed and replaced with what the ink actually shows\".",
+  "suggested_fix": "Cite E0065 for 'B[eu]lleinin', or give 'Beulleinin' (E0069)."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "MR396-e2-b-a text_read (fable form)",
+  "severity": "nit",
+  "problem": "Fable's answer places the uncertain letter in two different positions. v2 records only 'prechtshaus[ſ/e]n.', taken from fable's final line and prose. Fable's own inline bracket puts the ſ/e directly after 'hau', which would give -hauſn / -hauen, and that form is not recorded or noted.",
+  "evidence": "Fable r0664_20260930_091333: \"Line 4 has a tall letter between \"haus\" and \"n\" that reads as a Kurrent long s or a flourished e: prechtshau[ſ?/e?]n.\" and FINAL \"prechtshaus[?]n.\"",
+  "suggested_fix": "Add to the label: 'fable's inline bracket prechtshau[ſ?/e?]n differs from its final line; recorded as given'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "MR396-head-l, MR396-head-r, MR396-g-par exhausted (neighbouring frames)",
+  "severity": "nit",
+  "problem": "The exhausted blocks say frames 07_0025-07_0030 are 'neither registered nor read'. The existing media/396 caption says 07_0026's page numbers were read and describes how 07_0028 opens.",
+  "evidence": "v2: \"were fetched for navigation only and are neither registered nor read\". media/396 caption: \"07_0026 carries pp.103-104 (1812-1813), read from its own page numbers\"; \"07_0028 (pp.107-108) opens with a different entry\".",
+  "suggested_fix": "'fetched and looked at for navigation only; neither registered nor read by the reader families'."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "IX226-b1 text_read line 8; all 16 notes",
+  "severity": "nit",
+  "problem": "IX226-b1's text_read contains ASCII '...'. Integrity check I scans only source transcriptions, and media/226's transcription is clean, but the house standard bars '...' in transcriptions. All 16 notes also still carry the placeholder '[REVIEW SENTENCE PENDING]', which must not be written as-is.",
+  "evidence": "IX226-b1 text_read: \"fable: B[?] ... Ca[?] ... Catharina[?] ... 180[2?]\". Each note ends: \"[REVIEW SENTENCE PENDING]\".",
+  "suggested_fix": "'fable: B[?] [cut] Ca[?] [cut] Catharina[?] [cut] 180[2?]'. Replace the placeholder before the write."
+ },
+ {
+  "reviewer": "rereview-opus",
+  "target": "IX226-b1 and IX226-b4 prose quotes; C031 tension 2 'nothing after her mother'",
+  "severity": "nit",
+  "problem": "(1) Two quotes are presented as verbatim but drop the reader's inner quotation marks. (2) 'Nothing after her mother' is drawn from the readers' silence and is not attributed.",
+  "evidence": "IX226-b1: \"'possibly Tritscher/Fritsch-like but I will not force it'\" vs fable \"possibly \"Tritscher\"/\"Fritsch\"-like but I will not force it\". IX226-b4: \"'the letter after Buhl could be k or h. I lean towards k'\" vs opus \"the letter after \"Buhl\" could be **k** or **h**. I lean towards k\". C031: \"and nothing after her mother (MR396-b-par)\".",
+  "suggested_fix": "Restore the inner quotation marks. Write 'and, as read, no token after her mother (neither family reports one)'."
+ }
+]

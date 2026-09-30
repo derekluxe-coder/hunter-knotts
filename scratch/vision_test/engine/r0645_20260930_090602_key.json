@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Böhm",
+   "name": "b",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This image holds handwritten writing in several ruled columns. Transcribe every handwritten word and number exactly as written, column by column from left to right, keeping each column separate (label them column 1, column 2, ...) and keeping the line breaks inside each column. Keep abbreviations exactly as written; do not expand them. If writing is cut by an edge of the image, transcribe what is visible and say it is cut. Mark any letter or digit you cannot resolve with [?] and give the alternatives you see in brackets. Do not guess whole words."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,33 @@
+**Control (c1):** The word reads **Getrauten**. The G is a large looped capital, and "trauten" is clear letter by letter.
+
+**Target (t1):** A register index of marriages, each line reading "surname, first name, cum, bride's name".
+
+```
+[cut at top edge — only the lower ends of strokes are visible; nothing legible] | [cut] | [cut]
+Bauer Caspar cum Anna Maria Gehl[?]in[?]g  (ending unclear: "Gehling" / "Gehlring" / "Gehlrig" [?]) | 91 | 1808
+(interlinear, small, above the next line's surname: "h°" or "d°" [?])
+Bayer Michael cum Margaretha Stephan | 101 | 1812
+(interlinear, small: "h°" or "d°" [?])
+B[ä/e]unlein Caspar cum Eva Jacob | 105 | 1814
+(interlinear, small: "h°" or "d°" [?])
+B[ä/e]unlein Michael cum [ink blot covers the first name: a capital that may be "A" or "H" is visible, then "…[?]a"] Bauer | 105 | 1814  (the digits of 1814 are partly smudged but readable)
+(interlinear, small: "h°" or "d°" [?])
+Brünner Jacob cum Margaretha Schmitt | 105 | 1814
+(interlinear, small: "h°" or "d°" [?])
+Brünner Nicolaus cum Catharina Völler | 109 | 1815
+(interlinear, small: "c" above the first name)
+Böhm Con[r/z]ad cum Margaretha Brünner | 105 | 1813
+[struck through:] Br[?]ckner[?] Joh. Georg c. Cath[?]. [?]… [H?]artmann[?] | — | —  (the whole line is crossed out and has no numbers)
+Bu[h/l]lheller[?] Johann cum Anna Schmitt | 111 (written with dotted strokes, "ııı") | 1819
+[cut at bottom edge] B[?]… Michael cum … [rest cut off] | [cut] | [cut]
+```
+
+**Notes:**
+- In every "cum" line, the "cum" is underlined.
+- Next to the entries there are small marks that look like "h°"/"d°". They could be ditto marks or abbreviations, and I can't tell which.
+- The start of the Bäunlein surname has an umlaut-like mark over it. It could also be read "Beunlein".
+- The struck-through line is only partly legible. Its surname and the bride's surname are uncertain.
+
+**Separate issue:** The session showed that the claude.ai Microsoft 365, Otto Travel and Stripe connectors need authorization. You can do that in your claude.ai connector settings. They weren't needed for this task.
+
+FINAL CONTROLS: c1=Getrauten | TARGET: Bauer Caspar cum Anna Maria Gehl[?]ng | 91 | 1808; Bayer Michael cum Margaretha Stephan | 101 | 1812; B[ä/e]unlein Caspar cum Eva Jacob | 105 | 1814; B[ä/e]unlein Michael cum [blot]a Bauer | 105 | 1814; Brünner Jacob cum Margaretha Schmitt | 105 | 1814; Brünner Nicolaus cum Catharina Völler | 109 | 1815; Böhm Con[r/z]ad cum Margaretha Brünner | 105 | 1813; [struck: Br[?]ckner Joh. Georg c. Cath. … [H?]artmann]; Bu[h/l]lheller[?] Johann cum Anna Schmitt | 111 | 1819 | CONFIDENCE: medium

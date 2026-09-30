@@ -1,0 +1,22 @@
+Both images are read. No further tool calls are needed.
+
+**Control c1**
+- Top edge: a word is cut off by the top of the image. Only the bottoms of a few strokes are visible, so it is unresolvable.
+- Main word: `Böhm.` The letters are a Kurrent capital B, an ö with both dots visible, h, m, and a closing period.
+
+**Target t1**
+The image shows one line inside a ruled column cell. It is a four-digit number in dark ink.
+
+```
+1814
+```
+
+Digit by digit:
+- First digit: a tall slanted stroke, clearly `1`.
+- Second digit: a closed double loop, clearly `8`.
+- Third digit: a short stroke with a small hook at the top. It is shorter than the first digit and sits a little high. I read it as `1`. There is a small ink mark just above it, which looks like an ink spot or the flag of the numeral rather than a separate character.
+- Fourth digit: an open-top `4` with the crossbar extending right, clearly `4`.
+
+Nothing else is written in the cell. The ruled lines of the column frame are visible on the left, right, and bottom, and a faint mark at the upper right of the cell is the ruling, not writing. Nothing is cut by an image edge.
+
+FINAL CONTROLS: c1=Böhm. | TARGET: 1814 | CONFIDENCE: high

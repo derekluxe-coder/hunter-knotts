@@ -1,0 +1,25 @@
+{
+ "run_id": "r0646_20260930_090556",
+ "worktree": "C:\\Users\\derek\\wt_r\\w0646-090556",
+ "branch": "w0646-090556",
+ "rc": 0,
+ "seconds": 27,
+ "images": [
+  "c1.jpg",
+  "t1.jpg"
+ ],
+ "model": "opus",
+ "saved": true,
+ "sessions": [
+  {
+   "file": "C:\\Users\\derek\\.claude\\projects\\C--Users-derek-wt-r-w0646-090556-hk-blind-ej16d37a\\1999208a-4ea0-4e60-88a9-608ce3911d4a.jsonl",
+   "cwd": "C:\\Users\\derek\\wt_r\\w0646-090556\\hk_blind_ej16d37a"
+  }
+ ],
+ "isolated": true,
+ "status": "OK",
+ "teardown": {
+  "worktree_remove_rc": 0,
+  "branch_delete_rc": 1
+ }
+}

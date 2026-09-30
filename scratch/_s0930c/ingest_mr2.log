@@ -1,0 +1,58 @@
+CONTROLS PASSED — answer: d 23 Nov: 1813 / ſine diſp.  [controls: {'c1': 'Böhm.'}]
+target mr396-e2-date: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+CONTROLS PASSED — answer: d 23 Nov. 1813 / sine disp.  [controls: {'c1': 'Böhm.'}]
+target mr396-e2-date: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: AGREE   fields {'AGREE': 2}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['d 23 nov 1813', 'sine disp']
+  the passing answers verbatim:
+    [cowork-opus] d 23 Nov: 1813 / ſine diſp.
+    [cowork-fable] d 23 Nov. 1813 / sine disp.
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+CONTROLS PASSED — answer: col1: Margare[?] / tha [v/n]. / Br[ü/u]nner ; col2: Bauern[s?] / tochter / in Hum- / prechtshau[ß/s?] ; col3: cut, unreadable  [controls: {'c1': 'Böhm.'}]
+target mr396-e2-b-a: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+CONTROLS PASSED — answer: col1: Margare- / tha n. / Brünner. ; col2: Bauern- / tochter / in Hum- / prechtshaus[?]n. ; col3: cut, unresolvable  [controls: {'c1': 'Böhm.'}]
+target mr396-e2-b-a: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'PARTIAL': 4, 'AGREE': 2}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['col1', 'tha', 'col2', 'tochter', 'in hum', 'col3', 'cut']
+      field 0: PARTIAL
+         [cowork-opus] col1: Margare[?]
+         [cowork-fable] col1: Margare-
+         -> word 0 agreed by both: 'col1'
+      field 1: PARTIAL
+         [cowork-opus] tha [v/n].
+         [cowork-fable] tha n.
+         -> word 0 agreed by both: 'tha'
+      field 2: PARTIAL
+         [cowork-opus] Br[ü/u]nner ; col2: Bauern[s?]
+         [cowork-fable] Brünner. ; col2: Bauern-
+         -> word 2 agreed by both: 'col2'
+      field 5: PARTIAL
+         [cowork-opus] prechtshau[ß/s?] ; col3: cut, unreadable
+         [cowork-fable] prechtshaus[?]n. ; col3: cut, unresolvable
+         -> word 2 agreed by both: 'col3'
+         -> word 3 agreed by both: 'cut'
+  the passing answers verbatim:
+    [cowork-opus] col1: Margare[?] / tha [v/n]. / Br[ü/u]nner ; col2: Bauern[s?] / tochter / in Hum- / prechtshau[ß/s?] ; col3: cut, unreadable
+    [cowork-fable] col1: Margare- / tha n. / Brünner. ; col2: Bauern- / tochter / in Hum- / prechtshaus[?]n. ; col3: cut, unresolvable
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+CONTROLS PASSED — answer: Caſpar / Brünner et / Anna n. Bänn, / lein  [controls: {'c1': 'Böhm'}]
+target mr396-e2-b-par: 1 passing vote(s) from 1 family(ies); 1 distinct answer(s), largest identical block 1 -> suggested tier SINGLE
+(engine never writes record/readings.json — register a proposed reading through the house gates)
+CONTROLS PASSED — answer: Caſpar / Brünner et / Anna n. Bä[nn/um], / lein  [controls: {'c1': 'Böhm.'}]
+target mr396-e2-b-par: 2 passing vote(s) from 1 family(ies); 2 distinct answer(s), largest identical block 1 -> suggested tier UNCOMPARED
+  *** whole-string comparison found no identical block. Running the FIELD-LEVEL comparator (tools/agree.py) over the passing answers:
+      VERDICT: PARTIAL   fields {'AGREE': 3, 'PARTIAL': 1}
+      BOTH FAMILIES RESOLVED IDENTICALLY: ['caspar', 'brünner et', 'anna', 'n', 'lein']
+      field 2: PARTIAL
+         [cowork-opus] Anna n. Bänn,
+         [cowork-fable] Anna n. Bä[nn/um],
+         -> word 0 agreed by both: 'anna'
+         -> word 1 agreed by both: 'n'
+  the passing answers verbatim:
+    [cowork-opus] Caſpar / Brünner et / Anna n. Bänn, / lein
+    [cowork-fable] Caſpar / Brünner et / Anna n. Bä[nn/um], / lein
+(engine never writes record/readings.json — register a proposed reading through the house gates)

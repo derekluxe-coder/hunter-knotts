@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Getrauten",
+   "name": "g",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This image holds handwritten lines of a name index. Each line has a written entry followed, at the right, by two number columns. Transcribe every handwritten line exactly as written, from top to bottom, one output line per written line, separating the written entry and each number column with ' | '. If small writing sits between two lines, transcribe it on its own output line and mark it (interlinear). If a line is cut by the top or bottom edge of the image, transcribe what is visible and say it is cut. Mark any letter or digit you cannot resolve with [?] and give the alternatives you see in brackets. Do not guess whole words."
+  }
+ },
+ "NOT_FOR_READER": true
+}

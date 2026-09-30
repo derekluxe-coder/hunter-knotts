@@ -21507,5 +21507,1381 @@
   },
   "answer": "1801 | Nov. | 24 | Valentin Wer[b?]. // 1810 | Juli | 16 | Marg. Müller v[n?]. Ke[ß/fs/ss?]tein. // 181[3?] | Nov | 23 | Konrad Böhm",
   "confidence": "medium"
+ },
+ {
+  "run_id": "r0636_20260930_085822",
+  "target_id": "ix226-b1",
+  "reader": "cowork-opus",
+  "ts": "20260930_085822",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    360,
+    1460,
+    530
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Buhl[h/k]eller Johann cum Elisabetha Heinisc[h/k] | 69 | 1799; Baunach Valentin cum M. Catharina Gerhard | 69 | 1799; Brückner Georg cum Anna Schmitt | 70 | 180[1/0]; Buhl[h/k]eller Caspar cum Catharina Klöffel | 72 | 180[1/0]; Buhl[h/k]eller Bernard cum M. Barbara Tri[ß/fs]in | 72 | 1802; Brückner Joh. Georg cum Barbara Heuler | 73 | 1802; Baunach Caspar: cum Catharina Brünner | 74 | 1802; [line 8 cut, unresolvable]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0637_20260930_085822",
+  "target_id": "ix226-b1",
+  "reader": "cowork-fable",
+  "ts": "20260930_085822",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    360,
+    1460,
+    530
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Buhlheller Johann cum Elisabetha Heinisch | 69 | 1799 / Baunach Valentin cum M. Catharina Gerhard | 69 | 1799 / Brückner Georg cum Anna Schmitt. | 70 | 180[1?] / Buhlheller Caspar cum Catharina Klöf[f?]el | 72 | 180[1?] / Buhlheller Bernard cum M. Barbara [T/F]ri[f/s]e[?]r | 72 | 1802 / Brückner Joh. Georg cum Barbara He[u/ss]ler | 73 | 1802 / Baunach Caspar. cum Catharina Brünner | 74 | 1802 / (cut line, B[?]… Catharina[?] … 180[2?])",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0636_20260930_085823",
+  "target_id": "ix226-b2",
+  "reader": "cowork-opus",
+  "ts": "20260930_085823",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    780,
+    1460,
+    540
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Baunach Caspar cum Catharina Brünner | 74 | 1802 / Brückner Johann cum Catharina [T/F]üchert | 76 | 1803 / Brückner Georg cum Elisabetha Kläffel | 78 | 1804 / (interlinear) Brückner Georg cum Elisabetha Kläffel | 79 | 1804 / Blum Andreas cum Eva Christina [N/V]eidhard | 83 | 1805 / Brückner Andreas cum Anna Schir[a/n] | 85 | 1805 / B[ä/a/rä]unlein Michael cum Eva Margaretha Greuling | 87 | 1807 / Bauer Caspar cum Anna Maria Geh[l/lr]ing | 91 | 1808 / (cut) Bauer Michael c[um]… | [cut] | 18[?][?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0637_20260930_085823",
+  "target_id": "ix226-b2",
+  "reader": "cowork-fable",
+  "ts": "20260930_085823",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    780,
+    1460,
+    540
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Baunach Caspar. cum Catharina Brünner — | 74 | 1802 / Brückner Johann cum Catharina T[?]üchert — | 76 | 1803 / Brückner Georg cum Elisabetha Klöffel[?] — | 78 | 1804 / (interlinear) Brückner Georg cum Elisabetha Klöffel[?] — | 79 | 1804 / Blum Andreas cum Eva Xstina Neukar[?]d | 83 | 1805 / Brückner Andreas cum Anna Sch[?]n — | 85 | 1805 / Bäunlein[?] Michael cum Eva Margaretha Greuling — | 87 | 1807 / Bauer Caspar cum Anna Maria Geh[?]ling — | 91 | 1808 / Bayer Michael c[cut] Anna Ma[cut] | 9[?] | 18[?] (top line cut, unresolvable)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0636_20260930_085824",
+  "target_id": "ix226-b3",
+  "reader": "cowork-opus",
+  "ts": "20260930_085824",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    1210,
+    1460,
+    590
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Bauer Caspar cum Anna Maria Gehl[?]ng | 91 | 1808; Bayer Michael cum Margaretha Stephan | 101 | 1812; B[ä/e]unlein Caspar cum Eva Jacob | 105 | 1814; B[ä/e]unlein Michael cum [blot]a Bauer | 105 | 1814; Brünner Jacob cum Margaretha Schmitt | 105 | 1814; Brünner Nicolaus cum Catharina Völler | 109 | 1815; Böhm Con[r/z]ad cum Margaretha Brünner | 105 | 1813; [struck: Br[?]ckner Joh. Georg c. Cath. … [H?]artmann]; Bu[h/l]lheller[?] Johann cum Anna Schmitt | 111 | 1819",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0636_20260930_085825",
+  "target_id": "ix226-b3",
+  "reader": "cowork-fable",
+  "ts": "20260930_085825",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    1210,
+    1460,
+    590
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Bauer Caspar cum Anna Maria Gehling[?] | 91 | 1808 ; Be[?]yer Michael cum Margaretha Stephan | 101 | 1812 ; Bäunlein[?] Caspar cum Eva Jacob | 105 | 1814 ; Bäunlein[?] Michael cum [?] Bauer | 105 | 1814 ; Brünner[?] Jacob cum Margaretha Schmitt | 105 | 1814 ; Brünner[?] Nicolaus cum Catharina [N/V]öller | 109 | 1815 ; Böhm Conrad cum Margaretha Brünner[?] | 105 | 1813 ; (interlinear) B[?]a[?]er Joh. Georg c. Cath. Ost[?] m[?] Hartmann ; Buhlheller[?] Johann cum Anna Schmitt | 11[?] | 1819 ; (cut) Be[?]yer Michael cum Cath[?]…",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0637_20260930_085825",
+  "target_id": "ix226-b4",
+  "reader": "cowork-opus",
+  "ts": "20260930_085825",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    1680,
+    1460,
+    460
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "Buhlkeller Johann cum Anna Schmitt 111 1819 / Bauer Michael cum Catharina Brückner 111 1819 / Buhlkeller Caspar cum Margaretha Geßner 113 1820 / Bäunlein Valentin cum M. Anna Vogel 113 1820 / Buhlkeller Bernard cum Elisabetha [H/K]artl[i/u]ng 115 1820 / Buhlkeller Jacob cum Anna Maria Schi[?] 63 1796 (top line cut, partly unresolvable)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0636_20260930_085826",
+  "target_id": "ix226-b4",
+  "reader": "cowork-fable",
+  "ts": "20260930_085826",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+   "base": null,
+   "region": [
+    130,
+    1680,
+    1460,
+    460
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/226_Mechenried_MARRIAGE_index_p99_Humprechtshausen_B.jpg",
+    "base": null,
+    "region": [
+     848,
+     180,
+     282,
+     140
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Getrauten"
+  },
+  "answer": "[cut] B[r?]ü[?]kner Joh. Georg cu[m] Cath. Ott[?] [m?] Hartmann | [cut digits] | [cut] / Buhlheller Johann cum Anna Schmi[tt?/dt?] | 11[1?] | 1819 / Bauer Michael cum Catharina Brückner | 11[1?] | 1819 / Buhlheller Caspar cum Margaretha He[ß?/f?]ner | 113 | 1820 / Bäu[n?/m?]lein Valentin cu[m] M. Anna Vogel | 113 | 1820 / Buhlheller Bernard cum Elisabetha H[a?/e?]rtl[i?/u?]ng | 115 | 1820 / Buhlheller Jacob cum Anna Maria Schi[e?]r[n?/m?] | 63 | 1796",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0644_20260930_090556",
+  "target_id": "mr396-head-l",
+  "reader": "cowork-opus",
+  "ts": "20260930_090556",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    88,
+    138,
+    1404,
+    284
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "[col1] 10[?5] / 1813. | [col2] Nomen ſponſi | [col3] Status / religio / domicil | [col4] ſponſi (c above) / parentes | [col5] utrum / ſolutus / an viduus | [col6] locus / et tempus / nativit / . et domic | [col7] tempus benedi- / ctionis nupt. / utrum cum d[?ſſ/ſp][?] ; heading: Matricula Conjuga[cut]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0645_20260930_090556",
+  "target_id": "mr396-head-l",
+  "reader": "cowork-fable",
+  "ts": "20260930_090556",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    88,
+    138,
+    1404,
+    284
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "105 / 1813. || Nomen Sponsi || Status / religio / domicil. || Sponsi / parentes. || utrum / solutus / an viduus. || locus / et tempus / nativit. / et domic. || tempus benedi, / ctionis nupt. / utrum cum di[?] || header: Matricula Conjuga",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0646_20260930_090556",
+  "target_id": "mr396-head-r",
+  "reader": "cowork-opus",
+  "ts": "20260930_090556",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1448,
+    138,
+    1464,
+    284
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "[=] Nomen Spons[?e/æ] | [=] Status relig domic. [?a/æ]tas. | torum; pater et mater sponse | utrum soluta an vidua | locus et tempus nativit. | Adsi, stent[?o/es] nupti; arum | testes. | 106",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0644_20260930_090557",
+  "target_id": "mr396-head-r",
+  "reader": "cowork-fable",
+  "ts": "20260930_090557",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1448,
+    138,
+    1464,
+    284
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "[top] — — torum 106 / col1: Nomen / Sponsæ ; col2: Status / relig. / domic. / ætas. ; col3: pater et / mater / Sponsæ ; col4: utrum / soluta an / vidua ; col5: locus / et tempus / nativit. ; col6: adsi, / stens / nupti, / arum ; col7: Testes.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0645_20260930_090557",
+  "target_id": "mr396-year",
+  "reader": "cowork-opus",
+  "ts": "20260930_090557",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    115,
+    785,
+    150,
+    80
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "18[1]4 (third digit alternatives: 1 / 4)",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0644_20260930_090558",
+  "target_id": "mr396-year",
+  "reader": "cowork-fable",
+  "ts": "20260930_090558",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    115,
+    785,
+    150,
+    80
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "1814",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0645_20260930_090558",
+  "target_id": "mr396-g-a",
+  "reader": "cowork-opus",
+  "ts": "20260930_090558",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    78,
+    2413,
+    604,
+    209
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "H[u/e]mprechts-hausen | Jacob Brünner, | Bauer[n?]sohn in H[u/e]mprechts hausen | [cut: c/(]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0644_20260930_090559",
+  "target_id": "mr396-g-a",
+  "reader": "cowork-fable",
+  "ts": "20260930_090559",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    78,
+    2413,
+    604,
+    209
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: Ha[n/m]prachts- / hausen; col2: Jacob Brünner.; col3: Bauernsohn / in Ha[n/m]prachts- / hausen; col4: cut, unresolvable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0645_20260930_090559",
+  "target_id": "mr396-g-par",
+  "reader": "cowork-opus",
+  "ts": "20260930_090559",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    648,
+    2413,
+    244,
+    209
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "Caſpar Brünner / [cut] et[?]i[?][?]na n. Bäun[cut] / lein pp. mm.",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0646_20260930_090559",
+  "target_id": "mr396-g-par",
+  "reader": "cowork-fable",
+  "ts": "20260930_090559",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    648,
+    2413,
+    244,
+    209
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "Caſpar Brünne[r?] (cut) / [?] et[?]t[r?]na n. Bäu[n/m] (cut) / lein pp. mm.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0644_20260930_090600",
+  "target_id": "mr396-g-b",
+  "reader": "cowork-opus",
+  "ts": "20260930_090600",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    858,
+    2413,
+    634,
+    209
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: ſolut[a/u] ‖ col2: L[d/z][g/y] Haßfur[t?] / [H/G]umprechts / hauſen ‖ col3: d[.] 6ten July / ſine diſpenſ.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0645_20260930_090600",
+  "target_id": "mr396-g-b",
+  "reader": "cowork-fable",
+  "ts": "20260930_090600",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    858,
+    2413,
+    634,
+    209
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: [cut] / ſolutus [us/io] / [cut]; col2: Lud[y/z] Haßfu[r/t] / [H/G]lan[z/y]wahl[s/b] / hauſen; col3: d[?] 6ten July / ſine diſpenſ; col4: [cut, unresolvable]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0646_20260930_090600",
+  "target_id": "mr396-b-a",
+  "reader": "cowork-opus",
+  "ts": "20260930_090600",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1458,
+    2413,
+    424,
+    214
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "Col1: Margar[e?]tha / n. Schmit[t?] ; Col2: Ziegl[e?]st[r?]tter[?] / in [G/K]lumpr[e?]tts. / hausen ; Col3: cut, unresolvable",
+  "confidence": "low"
+ },
+ {
+  "run_id": "r0644_20260930_090601",
+  "target_id": "mr396-b-a",
+  "reader": "cowork-fable",
+  "ts": "20260930_090601",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1458,
+    2413,
+    424,
+    214
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: Margaretha / n. Schmit[t?]; col2: Ziegle[r?]stochter / in Ha[n/u]po[ll/lt]s. / Zwei[ſſ/ß]en; col3: cut, unresolvable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0645_20260930_090601",
+  "target_id": "mr396-b-par",
+  "reader": "cowork-opus",
+  "ts": "20260930_090601",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1848,
+    2413,
+    239,
+    214
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "Joh. Schmitt / d[?] Wettringen pa[?]. / et Margaretha / v. Glück[?]rt[?]",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0646_20260930_090601",
+  "target_id": "mr396-b-par",
+  "reader": "cowork-fable",
+  "ts": "20260930_090601",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1848,
+    2413,
+    239,
+    214
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "Joh. Schmi[dt/tt] / d[e?] Wettringen pm. [cut] / et Margaretha / n. Glücker[t?].",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0644_20260930_090602",
+  "target_id": "mr396-b-b",
+  "reader": "cowork-opus",
+  "ts": "20260930_090602",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    2053,
+    2413,
+    834,
+    214
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: ſol[u/e]t. / col2: in H[a/u]mpr[a/e]cht[s?] hauſen. / col3: [R/L] D. [J/f]ac[o/e][b/k]. R[e?]u[ß] / col4: in Kl[e?]in… (cut) Johann Schmitt incola in H[u/a]mpr[e/a]cht[s?]h[?] [et] Leonard Brünner incola in Kl[e?]in[s?]t[e?]in[a?]ch",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0645_20260930_090602",
+  "target_id": "mr396-b-b",
+  "reader": "cowork-fable",
+  "ts": "20260930_090602",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    2053,
+    2413,
+    834,
+    214
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: ſo[l/b]ut . | col2: in Humprechts / hauſen . | col3: R D. Jacob. / Ru[ſ/f][t/f] | top-edge cut: [?]n ſchul[?]... | col4: Johann Schmitt incola / in Humprechtsh[au?] (cut) / et Leonard Brü[n/m]ner incola / in Kleinſteinach",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0662_20260930_091332",
+  "target_id": "mr396-e2-date",
+  "reader": "cowork-opus",
+  "ts": "20260930_091332",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1148,
+    638,
+    314,
+    134
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "d 23 Nov: 1813 / ſine diſp.",
+  "confidence": "high"
+ },
+ {
+  "run_id": "r0662_20260930_091333",
+  "target_id": "mr396-e2-date",
+  "reader": "cowork-fable",
+  "ts": "20260930_091333",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1148,
+    638,
+    314,
+    134
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "d 23 Nov. 1813 / sine disp.",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0663_20260930_091333",
+  "target_id": "mr396-e2-b-a",
+  "reader": "cowork-opus",
+  "ts": "20260930_091333",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1458,
+    643,
+    414,
+    189
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: Margare[?] / tha [v/n]. / Br[ü/u]nner ; col2: Bauern[s?] / tochter / in Hum- / prechtshau[ß/s?] ; col3: cut, unreadable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0664_20260930_091333",
+  "target_id": "mr396-e2-b-a",
+  "reader": "cowork-fable",
+  "ts": "20260930_091333",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1458,
+    643,
+    414,
+    189
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "col1: Margare- / tha n. / Brünner. ; col2: Bauern- / tochter / in Hum- / prechtshaus[?]n. ; col3: cut, unresolvable",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0662_20260930_091334",
+  "target_id": "mr396-e2-b-par",
+  "reader": "cowork-opus",
+  "ts": "20260930_091334",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1838,
+    638,
+    219,
+    199
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm"
+  },
+  "answer": "Caſpar / Brünner et / Anna n. Bänn, / lein",
+  "confidence": "medium"
+ },
+ {
+  "run_id": "r0663_20260930_091334",
+  "target_id": "mr396-e2-b-par",
+  "reader": "cowork-fable",
+  "ts": "20260930_091334",
+  "new_evidence": null,
+  "target_spec": {
+   "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+   "base": null,
+   "region": [
+    1838,
+    638,
+    219,
+    199
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "control_specs": [
+   {
+    "image": "deploy/main/media/396_Mechenried_marriages_pp105-106_1813-1814_frame07_0027.jpg",
+    "base": null,
+    "region": [
+     254,
+     692,
+     181,
+     91
+    ],
+    "scale": 3,
+    "padded": true
+   }
+  ],
+  "status": "OK",
+  "reason": null,
+  "controls_ok": true,
+  "controls_offered": 1,
+  "uncontrolled": false,
+  "control_readings": {
+   "c1": "Böhm."
+  },
+  "answer": "Caſpar / Brünner et / Anna n. Bä[nn/um], / lein",
+  "confidence": "medium"
  }
 ]
