@@ -22,7 +22,9 @@ import vault
 RECIPES = {
     "familysearch": {
         "status": "CALIBRATED 3 Sep (field+submit selectors verified live on ident.familysearch.org; full flow verifies on first vault login)",
-        "login_url": "https://ident.familysearch.org/",
+        # 30 Sep 2026: the bare host now answers "503 Service Unavailable" with
+        # no form; this is the page familysearch.org itself redirects to.
+        "login_url": "https://ident.familysearch.org/en/identity/login/",
         "fields": {"#userName": "user", "#password": "pass"},
         "submit": "#login",
         "signed_in_test": "(function(){var s=Array.prototype.filter.call(document.querySelectorAll('a,button'),function(e){return (e.innerText||'').trim().toUpperCase()==='SIGN IN';}).length;return !!document.querySelector('a[href*=\"signout\"], [href*=\"/signout\"], [aria-label*=\"Account: \"]') || (s===0 && !!document.querySelector('[data-testid*=\"account\" i], .account-menu, .current-user'));})()",
