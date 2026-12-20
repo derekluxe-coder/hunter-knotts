@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Eltern",
+   "name": "a",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every handwritten word in this image exactly as written, line by line, keeping the line breaks. Mark any letter you cannot resolve with [?] and give the alternatives you see in brackets. Do not guess whole words."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,43 @@
+**Note on controls:** the prompt refers to CONTROL images but the list of paths is empty — only `item.jpg` was given to me, and that is the band itself. So there are no control words to calibrate on; I report that rather than invent any.
+
+**Edges:** the band is cut off at the **top** (a partial printed line `(State or country)` with its entry line, plus stray ink, runs off the top edge), at the **left** (two vertical printed lines of marginal instruction text are sliced mid-letter), and at the **right** (a whole second column of printed labels is cut vertically, leaving only word-beginnings). The **bottom** printed line is complete enough to read but the row below it is cut.
+
+---
+
+**Row 0 (partial, top edge — printed only, entry area cut away):**
+LABEL=`(State or country)` ENTRY=cut off at top edge — cannot be read
+
+**Left vertical margin (printed, running bottom-to-top, both lines cut at left/right):**
+- `DEATH in plain terms, tha[t?]…` (line runs off)
+- `home should be given in eve[ry?]…` (line runs off)
+- Bracket label spanning the four rows: `PARENTS`
+
+---
+
+**Row 1:**
+LABEL=`¹⁰[?] NAME OF FATHER` (the small superscript numeral before NAME is a two-digit figure I cannot resolve — reads as `1` followed by `0`/`9`/`6`)
+ENTRY=`U[n?]k[n?]own` — capital U, then a run of undifferentiated arcade strokes; the descender-free loop chain is consistent with *nknown* but the individual n/u minims do not separate. The final letters are `o`,`w`,`n` with a long trailing exit stroke.
+
+**Row 2:**
+LABEL=`¹¹[?] BIRTHPLACE OF FATHER (State or country)`
+ENTRY=`U[n?]k[n?][e?]d[o?][w?]n` — capital U clear; after the k the strokes flatten into a low wavy run. I can see: a loop-back (k), then a short round letter that is either `n` or `e`, then a distinct `d`-like ascender (this is NOT present in the other three rows), then two humps, then a terminal `n`-ish stroke. The `d` ascender may be a pen slip rather than a letter.
+
+**Row 3:**
+LABEL=`¹²[?] MAIDEN NAME OF MOTHER`
+ENTRY=`U[n?]k[n?]ow[n?]` — clearest of the four. Capital U, k with a full upper loop, then `n`/`u` ambiguous minims, `o`, `w`, terminal `n` with a rising exit.
+
+**Row 4:**
+LABEL=`¹³[?] BIRTHPLACE OF MOTHER (State or country)`
+ENTRY=`U[n?]k[n?][o?][a?][o?][w?][n?],` — the latter half degrades into a flat zigzag; I can count roughly five humps but cannot assign them. There is a comma-like mark or ink flick after the final stroke.
+
+---
+
+**Bottom printed line (partial row, overwritten by a diagonal ink stroke):**
+LABEL=`¹⁴[?] THE ABOVE IS TRUE TO THE BEST OF MY KNOWLEDGE` ENTRY=BLANK (no filled entry visible; a heavy diagonal pen stroke crosses `TRUE`, `BEST` and `MY` but is not an entry on this line)
+
+**Right-hand column (cut vertically at the right edge — fragments only, listed for completeness, not rows of this band):**
+`(S…` / `¹⁵[?] LE…` `Re…` / `At pl…` `of de…` / `Wher…` `If not…` / `Form…` `Ugua…`(or `Usua…`) / `¹⁶[?] PL…`
+
+---
+
+FINAL CONTROLS: none supplied (control path list was empty) | TARGET: NAME OF FATHER = U[n?]k[n?]own; BIRTHPLACE OF FATHER = U[n?]k[n?][e?]d[o?][w?]n; MAIDEN NAME OF MOTHER = U[n?]k[n?]ow[n?]; BIRTHPLACE OF MOTHER = U[n?]k[n?][o?][a?][o?][w?][n?], | CONFIDENCE: medium

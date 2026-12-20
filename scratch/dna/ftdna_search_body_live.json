@@ -1,0 +1,7 @@
+[
+ {
+  "url": "/my/familyfinder/matches/search",
+  "method": "POST",
+  "body": "{\"searchRequest\":{\"pageSize\":25,\"searchTerm\":\"\",\"searchFields\":null,\"offset\":0,\"orderBy\":6,\"isAscending\":true,\"filter\":1,\"familyTreeTypes\":[],\"testsTaken\":[],\"startDate\":null,\"endDate\":null,\"topSurnames\":[],\"parentalFilter\":null,\"matchEKit\":null,\"commonFilterType\":null,\"groupId\":null,\"useExactSearch\":false,\"bcgGroup\":\"The Entire Database\",\"currentPage\":0,\"force\":false,\"isDownload\":false,\"kitNum\":null,\"lastName\":null,\"newSinceDate\":null,\"selectedProcedureName\":\"fgs\",\"sortDirection\":\"asc\",\"sortField\":\"mutations\",\"sortProperties\":{\"lastName\":\"lastName\",\"mutations\":\"differences\",\"ancestorName\":\"maternalAncestorName\",\"resultsBackDt\":\"rbDate\",\"haplo\":\"mtHaplo\",\"terminalSnp\":null}}}"
+ }
+]

@@ -1,0 +1,38 @@
+## CONTROL images
+
+No control images were supplied with this task — the control list in the prompt is empty, and only `item.jpg` exists on the path given. Nothing to calibrate against, so I am reading the target uncalibrated. Stating that rather than inventing controls.
+
+## t1.jpg (item.jpg) — band transcription, top to bottom
+
+**Edge damage first:** the band is cut off on the **left** (the printed labels lose their first 1–2 characters, and a dark film edge/sprocket area runs down the left side), cut off at the **top** (row 1's label is sliced through mid-letter), and cut off at the **bottom** (a final printed line is sliced). At the **right** there is a separate vertical column of a *different* part of the form, also cut off mid-word — I transcribe it separately below rather than as part of these rows.
+
+**Row 1** (top edge sliced through the letters)
+LABEL=`…an employed (or employer)` — visible strokes are `[?]an employ[e?]d (or employer)`; the leading word is cut by the top and left edges and will not resolve. Followed by a printed dotted leader.
+ENTRY=BLANK
+
+**Row 2**
+LABEL=`[BI?]RTHPLACE / [O?]F D[E?]CEASED / ([St?]ate or country)` — first letters lost at the left edge; the E in `DECEASED` is broken/filled and reads as `DFCEASED` on the page.
+ENTRY=`Indiana`
+
+**Row 3**
+LABEL=`¹[6?]NAME OF / FATHER` — the superscript numeral is a blurred two-digit mark, second digit unresolvable.
+ENTRY=`Ja[c?e?]ob Hatto[n?]` — the third character is a filled-in loop that could be `c` or `e`; the final character of the surname is a faded stroke, `n` or possibly `u`/`ii`, it will not resolve cleanly. Reading letter by letter: J-a-[c?e?]-o-b / H-a-t-t-o-[n?u?].
+
+**Row 4**
+LABEL=`¹[7?]BIRTHPLACE / OF FATHER / (St[a?]te or country)` — the `a` in the parenthetical is smeared.
+ENTRY=`In[d?o?].` — the third character is a heavily inked bowl with a possible ascender partly lost; it reads as `d` with the ascender clipped, but `o` cannot be excluded. Trailing period present.
+
+**Row 5**
+LABEL=`¹[8?]MA[I?]DEN NAME / [O?]F MOTHER` — the `I` of MAIDEN is broken; the `O` of `OF` is clipped at the left edge.
+ENTRY=`Jan[e?o?] Stanley` — the fourth character is a filled loop, `e` or `o`.
+
+**Row 6**
+LABEL=`¹[9?]BIRTHPLACE / OF MOTHER / (State or country)`
+ENTRY=`In[d?o?].` — same filled-bowl ambiguity as row 4. Trailing period present.
+
+**Bottom (cut)**
+LABEL=`[T?]HE ABOVE IS TRUE TO THE BEST OF MY KNOW[L?]EDGE` — sliced horizontally by the bottom edge; first character lost to the left edge, `KNOWLEDGE` shows as `KNOW[L?]EDGE` with the L filled.
+
+**Right-hand column (separate, cut off mid-word at the right edge)** — fragments only, in order: `(S[e?]…`, `(Si[g?]…`, `Ma[?]…` (a large handwritten/typed capital M followed by strokes that run off the edge — unresolvable), `[?]St[?]…`, `¹[?]LEN[G?]…`, `Re[?]…`, `At p[?]…`, `of d[?]…`, `Wh[e?]r[e?]…`, `If no[t?]…`, `Form[?]…`, `Usua[l?]…`. All of these are truncated by the right edge; I will not extend them.
+
+FINAL CONTROLS:  | TARGET: BIRTHPLACE OF DECEASED=Indiana; NAME OF FATHER=Ja[c?e?]ob Hatto[n?]; BIRTHPLACE OF FATHER=In[d?].; MAIDEN NAME OF MOTHER=Jan[e?] Stanley; BIRTHPLACE OF MOTHER=In[d?]. | CONFIDENCE: medium

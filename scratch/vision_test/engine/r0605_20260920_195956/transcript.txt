@@ -1,0 +1,41 @@
+I read all three crops at full available resolution. I could not run any image enhancement — `Write` and `Bash` were both denied in this sandbox, so contrast-stretch/upsample was unavailable and everything below is from the raw render. Coordinates are in displayed pixels (×1.21 → original).
+
+## Control c1
+
+Two ink rows are present; the descenders at the top (y≈0–140) belong to the row above and I ignored them. The control word sits between the faint rule at y≈360 and the baseline at y≈450.
+
+Stroke sequence, left to right:
+- x≈220–280, y≈370–400 — a faint horizontal entry tick.
+- x≈300–470 — upstroke rising to y≈270, returning to a **heavy dark blob on the baseline** at x≈400–470.
+- x≈470–530 — a second rise to y≈330 and back down. So the initial is **two downstrokes**, not one and not three → capital **N** or **M** (M's third hump is not present, but the ink is blown out at the base blob, so I can't exclude it).
+- x≈560–660 — heavy baseline mass with a faint arch above it; 1–2 short letters, unresolved.
+- x≈700–800 — a clear **ascender**, thin, rising to y≈310 (~1.5× x-height), sloping right. Third or fourth letter position.
+- x≈800–950 — 2–3 minims on a dark baseline; individually unresolved.
+- x≈950–1350 — low lumpy run, no letter separation survives.
+- x≈1380–1510 — a second **ascender/hook** peaking at y≈365–375.
+- Terminates x≈1530, on the baseline. **No descender anywhere in the word.**
+
+Skeleton: two-hump capital · low · ascender · minims · low · ascender · low, ~8 letters, no descenders. *Nebraska* fits that skeleton (N, b at 3, k at 7). So, less well, do several other names. I can read the skeleton; I cannot read the letters. Naming a word off a skeleton is the exact failure this control exists to catch, so I am not naming one.
+
+## Control c2
+
+Almost no ink survives. One strong stroke: a straight diagonal from (270,450) up to (400,230), thickest at its top third — an initial upstroke with no loop and no crossing. Everything right of x≈380 is an unstructured gray smear along the baseline out to x≈1450, with a possible arch near x≈500–800 and lumps near x≈1000–1250; no letter boundaries, no ascenders, no descenders resolve. The heavy black printed rule at y≈480 sits directly under the writing and absorbs the baseline detail. Unresolvable.
+
+## Target t1
+
+**Initial capital — stroke-level:**
+- A short thick stroke at x≈110–180, y≈345–430, detached at the lower left of the letter body.
+- A large **closed oval**: left wall (175,255) → (190,425), turning right along the bottom to (250,440), up the right wall to (305,290).
+- At the top, a stroke from (190,200) running down-right to (245,240), **crossing** the oval's entry near (240,235), continuing to (330,270), then exiting rightward with a slight rise to (365,280) where it fades.
+
+An oval body + crossed entry at the top + a rightward exit stroke is consistent with capital **O** or capital **D** (a D's lower-left base loop would also explain the detached stroke at x≈110–180). I cannot separate O from D: the distinguishing feature — whether the left wall is a single descending stem (D) or a continuous oval curve (O) — is exactly where the ink is faintest, at x≈175–190.
+
+**Body of the word:** x≈360–1580, running along the printed dashed rule at y≈430. The evenly spaced dots on that line are the printed rule, not ink. Above it the ink is a continuous faint gray trace with only two features that rise above x-height: a modest rise at x≈1050–1200 (y≈320) and a peak at x≈1480 (y≈365), ending in a dark terminal at x≈1590 on the rule. No individual minims, bowls, or letter junctions resolve anywhere in the body. Length suggests 7–9 letters after the capital.
+
+I will not convert "capital O-or-D + a long low trace + two rises" into a state or country name — the body carries no letter-level information at this scan quality, and any name I produced would come from the candidate list, not from the strokes.
+
+What would resolve it: the unmagnified original at native scan DPI, or this crop with a contrast stretch and 3–4× upsample (blocked here by sandbox permissions), or the same person's writing of the same word elsewhere on the sheet for hand-calibration.
+
+FINAL CONTROLS: c1=unresolvable c2=unresolvable | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

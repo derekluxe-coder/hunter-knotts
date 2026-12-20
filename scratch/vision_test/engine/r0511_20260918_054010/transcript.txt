@@ -1,0 +1,41 @@
+## CONTROL IMAGES
+
+No control images were provided — the control list in the prompt is empty, and only one path (`item.jpg`) was given. So there are no control words to calibrate on; I read the target directly.
+
+## READING OF t1.jpg (`item.jpg`)
+
+The crop shows a dark microfilm/gutter edge at the far left, then a narrow vertical rule, then the **BOOK** column, then the **PAGE** column, then the start of a further empty column at the right.
+
+Top to bottom, by ruled row:
+
+| # | BOOK cell | PAGE cell |
+|---|---|---|
+| 1 | BLANK (partial row at top edge) | BLANK |
+| 2 | BLANK | BLANK |
+| 3 | **H** — a single typed letter, **upper case**; two vertical strokes joined by a clear horizontal crossbar | **172** |
+| 4 | BLANK | BLANK |
+| 5 | BLANK (row ends at a heavy horizontal rule) | BLANK |
+| 6 | BLANK | BLANK |
+| 7 | **DITTO** (two short vertical strokes, no crossbar) | **263** |
+| 8 | **DITTO** | **347** |
+| 9 | **DITTO** | **347** |
+| 10 | **DITTO** | **353** |
+| 11 | BLANK | BLANK |
+| 12 | BLANK | BLANK |
+| 13 | BLANK (heavy rule below) | BLANK |
+| 14 | BLANK | BLANK |
+| 15 | **DITTO** | **413** |
+| 16 | **DITTO** | **422** |
+| 17 | BLANK | BLANK |
+| 18 | BLANK (heavy rule below) | BLANK |
+| 19 | BLANK (partial row at bottom edge) | BLANK |
+
+### Notes on uncertainty
+
+- **Row 3, the letter:** the strokes resolve as an upper-case **H** — left and right verticals with a distinct connecting bar at mid-height. It is visibly different in shape from the ditto marks below it (which have no crossbar), so I do not read it as a ditto. I cannot fully exclude that the crossbar is ink bleed between two heavily-struck ditto strokes, but on the pixels the bar is as dark and as clean-edged as the verticals, which argues for a typed H.
+- **Ditto marks:** all five are the same glyph — two short vertical/slightly-slanted strokes. Per instruction I report them as DITTO and do not expand them.
+- **Blank-row counts:** the faint horizontal rules in the blank stretches (between rows 4–6, 11–14, and 17–19) are partly washed out by the film exposure. The count of *empty* rows in those stretches is my best reading of the surviving rules and may be off by one in each stretch; the rows carrying typed entries are unambiguous.
+- **Page figures:** 172, 263, 347, 347, 353, 413, 422 — all seven digits groups are clean and fully legible. The two 347s are genuinely identical, not a duplication artifact.
+- No character other than the row-3 letter carries meaningful doubt.
+
+FINAL CONTROLS: (none provided) | TARGET: BOOK=H(upper)/PAGE=172; BOOK=DITTO/PAGE=263; BOOK=DITTO/PAGE=347; BOOK=DITTO/PAGE=347; BOOK=DITTO/PAGE=353; BOOK=DITTO/PAGE=413; BOOK=DITTO/PAGE=422, with interleaved blank rows as tabled above | CONFIDENCE: medium

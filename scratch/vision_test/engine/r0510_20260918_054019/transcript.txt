@@ -1,0 +1,24 @@
+I read the image. No control images were supplied in the prompt (the list was empty), and the crop contains no name column: the left edge begins at a book column, so there is nothing typed for names in this band. Below is what is visible, row by row, using the horizontal rules as row boundaries. Three book/page pairs are visible; a fourth pair of columns to the right is empty in every row.
+
+**Row 1:** name: not visible | BOOK=G (upper) PAGE=25 | BOOK=G (upper) PAGE=213 | BOOK=I (upper) PAGE=25
+**Row 2:** name: not visible | BOOK=BLANK PAGE=BLANK | BOOK=DITTO PAGE=393 | BOOK=DITTO PAGE=26
+**Row 3:** name: not visible | BOOK=DITTO PAGE=156 | BOOK=DITTO PAGE=169 | BOOK=BLANK PAGE=BLANK
+**Row 4:** name: not visible | BOOK=BLANK PAGE=BLANK | BOOK=DITTO PAGE=39 | BOOK=BLANK PAGE=BLANK
+**Row 5:** name: not visible | all cells BLANK
+**Row 6:** name: not visible | BOOK=DITTO PAGE=96 | BOOK=BLANK PAGE=BLANK | BOOK=H (upper) PAGE=415-529
+**Row 7:** name: not visible | BOOK=BLANK PAGE=BLANK | BOOK=DITTO PAGE=217 | BOOK=BLANK PAGE=BLANK
+**Row 8:** name: not visible | BOOK=DITTO PAGE=105 | BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK
+**Row 9:** name: not visible | BOOK=DITTO PAGE=383 | BOOK=I (upper) PAGE=236 | BOOK=H (upper) PAGE=44
+**Row 10:** name: not visible | BOOK=DITTO PAGE=301 | stacked: upper BOOK=J (upper) PAGE=6, lower BOOK=G (upper) PAGE=512 | stacked: upper BOOK=I (upper) PAGE=579-583, lower BOOK=H (upper) PAGE=571
+**Row 11:** name: not visible | BOOK=BLANK PAGE=BLANK | stacked: upper BOOK=BLANK PAGE=443, lower BOOK=DITTO PAGE=368 | BOOK=BLANK PAGE=BLANK
+**Row 12:** name: not visible | BOOK=DITTO PAGE=433 | BOOK=H (upper) PAGE=81 | BOOK=BLANK PAGE=BLANK
+**Row 13:** name: not visible | all cells BLANK
+**Row 14:** name: not visible | BOOK=DITTO PAGE=544 | BOOK=H (upper) PAGE=108-328 | BOOK=BLANK PAGE=BLANK
+**Row 15:** name: not visible | BOOK=H (upper) PAGE=39 | BOOK=DITTO PAGE=623 | BOOK=BLANK PAGE=BLANK
+
+Uncertainties:
+- The digit I read as 8 in 383, 583, 81 and 328 has a slightly malformed upper loop on this typewriter. I read it as 8 in each case, but flag it [?] as 8 versus 3 in 383 and 583.
+- The upper stacked entry "J 6" in row 10 sits close to the rule above it. I assigned it to row 10 because it lies below that rule.
+- The fourth column pair is cut off at the right edge of the crop, so I cannot confirm it is fully blank beyond what is visible.
+
+FINAL CONTROLS: (none supplied) | TARGET: rows as listed above, name column not present in crop; 8s in 383/583/81/328 flagged [?] | CONFIDENCE: medium

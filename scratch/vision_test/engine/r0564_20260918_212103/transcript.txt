@@ -1,0 +1,66 @@
+## Controls
+
+No control images were provided. The instruction says "read the CONTROL images ()" — the parenthesis is empty, and the only path given to me was `item.jpg`. So there are no controls to calibrate on; everything below comes from the single image.
+
+## What is on the strip
+
+The crop shows parts of three rows of the form:
+
+- **Top edge:** the tail end of the row above — a printed rule and, above it, the bottom loops/descenders of a previous handwritten entry. **Cut off at the top.**
+- **Middle (printed, centered):** `(State or Country.)` — this is the caption belonging to the row above, not to our line.
+- **Our line, printed label at far left:** `lother` — the initial letter is sliced off by the left edge. **Cut off at the left.** The intact label is evidently `Mother` but only `…other` plus the right half of the first letter survives in the pixels.
+- **Bottom edge:** the tops of ascenders from the next handwritten line intrude. **Cut off at the bottom.**
+- **Right edge:** a vertical printed rule (the column border) is fully visible at about x≈1900 of 2000, with a sliver of the next column beyond it. The handwritten entry ends well before that rule, so the entry itself is *not* cut off on the right.
+
+## Number of words in the handwritten entry
+
+**Three** separate words: a long first word, a single-letter second word (an initial), and a long third word.
+
+## Letter-by-letter transcription
+
+### Word 1 (x ≈ 310–870)
+
+1. Large capital, huge upper loop + long descender — **J[?F?T]**
+2. small closed round loop — **e[?u]**
+3. narrow pointed stroke — **s[?i]**
+4. tall ascender loop, with a crossing stroke through it — **t[?l+crossbar]**
+5. short minim — **i**
+6. small round/angular stroke — **c[?u?e]**
+7. terminal loop with exit stroke — **e**
+
+Written in the requested form: **J[e?u][s?i][t?l]i[c?u?e]e**
+
+The ink between positions 4 and 7 is a fast, low, largely un-differentiated wave — the minims are not individually separated, so positions 5–6 in particular are soft. A reading of "Justice"/"Jestice" is *compatible* with these strokes but I cannot resolve position 2 as an **e** rather than a **u**, and I am not forcing it.
+
+### Word 2 (x ≈ 950–1075)
+
+1. A single glyph: a rounded bowl with a stroke rising off it, plus a short detached mark above-right — **[A?O?U?]**
+
+One letter only. Almost certainly a middle initial, but which of A / O / U it is does not resolve.
+
+### Word 3 (x ≈ 1150–1780)
+
+1. Large capital: upper loop, bowl, and a descending loop below the baseline — **[G?Y?J?]**
+2. small stroke — **[a?o?u]**
+3. minim — **[r?u?n?i]**
+4. minim — **[r?u?n?i]**
+5. minim — **[n?u?e]**
+6. long trailing exit stroke, rising to the right, possibly containing a final **r** or **s** — **[?]**
+
+Written in the requested form: **[G?Y][a?o?u][r?u?n][r?u?n][n?u?e][?]**
+
+After the capital, this word collapses into a single rapid zig-zag of roughly four to five undifferentiated minims followed by a long rightward flourish. The individual letters genuinely do not resolve at this magnification — the pen never lifts and the strokes are of nearly equal height and spacing. **I will not propose a surname for it.**
+
+## Shape of the first letter of each word (pure stroke description)
+
+**Word 1, first letter.** The stroke begins high and to the right, sweeps up and left into a very large, tall, narrow oval loop that leans right; the loop is *closed* at its top. The pen comes back down through the left side of that oval, crosses its own upstroke roughly two-thirds of the way down, then continues in a long straight-ish descent that passes through the printed baseline rule and well below it, finally hooking left and back up into a shallow tail that terminates below the line pointing left. Net: **one big closed upper loop, self-crossing near the waistline, long descender ending in a leftward hook below the line.** No horizontal crossbar is added to it. It connects forward into the next letter at mid-height.
+
+**Word 2, first (and only) letter.** The stroke starts low, rises in a thin diagonal to a peak, then turns right and down and back left to form a rounded, roughly closed bowl sitting on the baseline; a short stem exits the bowl on the right side and drops to the baseline, finishing with a small tick to the right. There is also a separate, heavy detached blob/hook just above and left of the bowl's top. Net: **a rounded closed bowl with an entering diagonal and a right-hand stem, plus one detached mark above it.** Nothing is crossed.
+
+**Word 3, first letter.** The stroke begins with a rising hook at mid-height, loops up and over to the left to form a tall open loop at the top, descends to form a wide rounded body/bowl on the right, then the pen continues below the baseline into a second loop that swings left and back up, crossing the baseline rule. Net: **an upper loop, a rounded body, and a closed loop descending below the line to the left** — finishing by rising back up into the following letters. Not crossed, not dotted.
+
+## Honest summary
+
+The printed label is `lother` as visible (`Mother`, left-clipped). The entry is three words: a first name I can partially resolve, a one-letter middle initial I cannot pin to a specific letter, and a surname whose body is an unresolvable minim-wave.
+
+FINAL CONTROLS: none supplied | TARGET: `Mother` (printed, left-clipped) + handwritten `J[e?u][s?i]t i[c?u]e` · `[A?O?U]` · `[G?Y][a?o?u][r?u?n][r?u?n][n?u?e][?]` — surname unresolvable | CONFIDENCE: low

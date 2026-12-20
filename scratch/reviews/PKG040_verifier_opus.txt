@@ -1,0 +1,49 @@
+## Verification report
+
+**Tooling limitation, stated up front:** I could not make PIL crops. This session has no Bash/shell tool at all (it isn't in my tool list, and `ToolSearch` is hard-blocked by a launch-folder guard hook: *"WRONG LAUNCH FOLDER … no work may happen from here"*). So I examined both images at the full-frame resolution the Read tool provides — 4189×3131 original, displayed at 2000×1495 (~2.09× downscale). That was sufficient to resolve the typed fields, and I say below exactly where that resolution does and does not support a call.
+
+**Both images are the same document** — `media/item01.jpg` and `media/item02.jpg` are pixel-identical renderings of Indiana State Board of Health certificate no. 10483, Registered No. 61, Madison County, Monroe Township.
+
+### What the document actually says (typed fields)
+
+| Field | Document |
+|---|---|
+| FULL NAME | Eli Hatton |
+| NAME OF HUSBAND OR WIFE | Mattie Ray Hatton |
+| **DATE OF BIRTH** | **Oct. 20th. 1855** |
+| AGE | 63 years / 4 months / 18 days |
+| OCCUPATION | Farmer |
+| BIRTHPLACE OF DECEASED | Indiana |
+| NAME OF FATHER | Jacob Hatton |
+| BIRTHPLACE OF FATHER | Ind. |
+| MAIDEN NAME OF MOTHER | Jane Stanley |
+| BIRTHPLACE OF MOTHER | Ind. |
+| DATE OF DEATH | March 8th. 19[pen]19 |
+| PLACE OF BURIAL OR REMOVAL | Park View Cemetery, Alexandria Ind. |
+
+### E0350 — the birth year is wrong
+
+The quote reads `DATE OF BIRTH: Oct. 20th. 1865`. The document reads **1855**. Three independent checks:
+
+1. **Glyph shape.** The last two characters of the year are *identical to each other* — the same closed-bowl-over-flag form, twice. In `1865` characters 3 and 4 would differ visibly (6 has a closed lower bowl with a descending arc entry; 5 has a flat top bar). Identical-pair is a discriminator that survives the downscale even where I could not certify a single isolated digit.
+2. **Internal arithmetic.** AGE is typed `63 years 4 months 18 days` and DATE OF DEATH is `March 8th. 1919`. By the standard 30-day-month convention: 1919-03-08 − 63y 4m 18d = **1855-10-20**, matching the DOB field exactly. A birth of Oct. 20, **1865** would make him 53, not 63 — the certificate would be internally contradictory.
+3. **The package's own transcription of that same source** (item E0350's `sources[0].transcription`) reads `DATE OF BIRTH [typed] Oct. 20th. 1855` — the quote contradicts its own cited transcription.
+
+Every other field in E0350's quote matches the document letter for letter. The defect is isolated to one digit, but it is a substantive one: it shifts the subject's birth by a decade.
+
+### E0344 — quote and reading both check out
+
+The quote is identical to E0350's except it reads `Oct. 20th. 1855`, which is what the document says. All twelve quoted fields match letter by letter and digit by digit.
+
+**Reading `E0344-parents`:** box `[0.3127, 0.5781, 0.6613, 0.7825]` maps to original px ≈ x 1310–2770, y 1810–2450 (display ≈ x 627–1325, y 865–1172). That rectangle encloses exactly five rows — BIRTHPLACE OF DECEASED, NAME OF FATHER, BIRTHPLACE OF FATHER, MAIDEN NAME OF MOTHER, BIRTHPLACE OF MOTHER — top edge just above the "Indiana" row, bottom edge just past the second "Ind." The `text_read` content corresponds to that box with nothing added from outside it and nothing inside it omitted.
+
+The hedges recorded in `text_read` are consistent with what I see: the terminal **n** of "Hatton" is genuinely faint (weak type strike, partially lost to the page-edge shadow), and the **e** of "Jane" is likewise light. The reading asserts the fuller forms while flagging the uncertainty rather than concealing it, which is the correct handling — and both are corroborated elsewhere on the same page ("Eli Hatton", "Mrs. Eli Hatton", "Mattie Ray Hatton" all show the same n-form). `hand: "typed"` is correct for this block.
+
+Place ("Monroe Township, Madison County, Indiana"), date (1919), and type (parentage — father Jacob Hatton, mother Jane Stanley) are all supported by the document.
+
+---
+
+One note on scope I did not silently narrow: because no shell was available I could not produce magnified crops, so my reading of the DOB rests on full-frame inspection plus the two corroborating checks above rather than on a pixel-level enlargement. If you want the enlargement as an independent confirmation, relaunch from `C:\Users\derek\hunter-knotts` so the harness arms and Bash/PIL become available, and I'll redo the digit check at 4× on the raw pixels.
+
+VERDICT E0350: DISAGREES - Quote says DATE OF BIRTH "Oct. 20th. 1865" but the certificate reads 1855, confirmed by identical final digit-pair, by AGE 63y 4m 18d against death 8 Mar 1919, and by the item's own source transcription.
+VERDICT E0344: AGREES - All twelve quoted fields match the document letter by letter including DATE OF BIRTH "Oct. 20th. 1855", and reading E0344-parents' text_read matches the five rows its box encloses, with its faint-letter hedges accurately reflecting the image.

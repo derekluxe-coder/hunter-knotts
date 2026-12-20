@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Magdalena",
+   "name": "c1",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe the underlined word in this image letter by letter. Count the minim downstrokes explicitly between each pair of taller letters and say how many you can actually see, giving their approximate x positions. State whether any mark sits above any letter and what kind of mark it is. Then transcribe the words either side of it. Mark any stroke that will not resolve as [?]. Do not guess a name, do not normalise spelling, and do not let a familiar-looking word decide an ambiguous stroke."
+  }
+ },
+ "NOT_FOR_READER": true
+}

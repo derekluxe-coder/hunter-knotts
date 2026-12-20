@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "mind",
+   "name": "k1",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Bank",
+   "name": "k2",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe t1.jpg line by line, verbatim, keeping the original spelling, abbreviations and line breaks. Then list every personal name that appears in it, exactly as written, and for each one quote the few words immediately before and after it. If a word or a name will not resolve from the strokes, write it as illegible rather than settling on a familiar-looking word. Finally, say whether the top or the bottom edge of the image cuts through a line of writing."
+  }
+ },
+ "NOT_FOR_READER": true
+}

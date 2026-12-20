@@ -1,0 +1,29 @@
+**Controls:** the prompt's control-image list is empty and only `item.jpg` was on disk, so there were no control words to calibrate on. Reporting that plainly rather than inventing any.
+
+## Reading of the band (item.jpg)
+
+Column structure as I see it: NAME | BOOK1 | PAGE1 | BOOK2 | PAGE2 | BOOK3 | PAGE3 | BOOK4 (its paired page column is cut off at the right edge of the crop).
+
+Note: cell text sits noticeably lower than the name it belongs to, consistently by ~35–40 px, so I have assigned cells to rows on that drift.
+
+1. **Hagar, Wm.** — BOOK1=BLANK PAGE1=BLANK | BOOK2=DITTO PAGE2=114 | BOOK3=DITTO PAGE3=192 | BOOK4=DITTO
+2. **Hoover, Sam'l** — BOOK1=BLANK PAGE1=BLANK | BOOK2=DITTO PAGE2=176 | BOOK3=BLANK PAGE3=BLANK | BOOK4=DITTO
+3. **Hunter, Moses** — BOOK1=I (upper case) PAGE1=192 / 185 (two stacked entries, 192 upper) | BOOK2=DITTO PAGE2=205 | BOOK3=DITTO PAGE3=409 / 210 (stacked, 409 upper) | BOOK4=K (upper case)
+4. **Hiter, Nathan** — BOOK1=BLANK PAGE1=BLANK | BOOK2=BLANK PAGE2=BLANK | BOOK3=BLANK PAGE3=BLANK | BOOK4=I (upper case)
+5. **Hawkins, Thos.** — BOOK1=BLANK PAGE1=BLANK | BOOK2=L / I (two stacked, L upper, both upper case) PAGE2=119 / 327 (stacked, 119 upper) | BOOK3=L / I (stacked, upper case) PAGE3=53 / 329 (stacked, 53 upper) | BOOK4=DITTO
+6. **Harris, Mary** — BOOK1=BLANK PAGE1=BLANK | BOOK2=DITTO PAGE2=374 | BOOK3=DITTO PAGE3=391 | BOOK4=DITTO
+7. **Hill, Jas. D.** — BOOK1=BLANK PAGE1=BLANK | BOOK2=DITTO PAGE2=387 | BOOK3=DITTO PAGE3=390 | BOOK4=DITTO
+8. **Haydon, Thos. C** — BOOK1=DITTO PAGE1=441 | BOOK2=DITTO PAGE2=681 | BOOK3=BLANK PAGE3=BLANK | BOOK4=DITTO
+9. **Hunter, Mary** — BOOK1=DITTO PAGE1=469 | BOOK2=BLANK PAGE2=BLANK | BOOK3=BLANK PAGE3=BLANK | BOOK4=BLANK
+10. **Haydon, David W.** — BOOK1=BLANK PAGE1=BLANK | BOOK2=BLANK PAGE2=BLANK | BOOK3=DITTO PAGE3=495 | BOOK4=DITTO
+11. **Hunter, Jos.** — BOOK1=BLANK PAGE1=BLANK | BOOK2=DITTO PAGE2=511 | BOOK3=DITTO PAGE3=510 | BOOK4=DITTO
+12. **Hughes, Jno. B** — bottom row, sliced by the crop edge: only the tops of the letters and a partial mark in BOOK1 (appears to be a ditto) are visible. The terminal character after "B" and all page cells for this row cannot be resolved.
+
+Characters I cannot resolve:
+- Row 8: a faint mark after "C" in "Haydon, Thos. C" — may be a period or a speck; I cannot resolve it.
+- Row 8, PAGE2: the middle digit of **681** is the least clean glyph on the band; it reads 8 to me but I would not rule out a filled 3.
+- Row 12: everything below the name line is cut off; the final character of "Hughes, Jno. B" is unresolvable.
+
+Non-typed marks: a handwritten check/tick in the left margin beside **Hunter, Mary**, and an underline stroke beneath "Sam'l" in row 2 (these are pen, not typewriter).
+
+FINAL CONTROLS:  | TARGET: 12-row index band, Hagar, Wm. / Hoover, Sam'l / Hunter, Moses / Hiter, Nathan / Hawkins, Thos. / Harris, Mary / Hill, Jas. D. / Haydon, Thos. C / Hunter, Mary / Haydon, David W. / Hunter, Jos. / Hughes, Jno. B, with book letters I, K, L and ditto marks and the page figures listed above | CONFIDENCE: medium

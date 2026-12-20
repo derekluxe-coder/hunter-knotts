@@ -1,0 +1,226 @@
+====================================================================================================
+DNA CROSSCHECK - the FTDNA file against record/, read-only
+====================================================================================================
+  source      : dna/ftdna/matches_20260904.json  (21,748,090 bytes, 8,919 rows parsed, header says 8,919)
+  captured    : 2026-09-04T07:42:37Z
+  file summary: top 424 cM (2nd 80); 1 row(s) >=100 cM, 12 >=50, 862 >=20
+                3,124 publish a Y haplogroup (2 are R-SRY2627); 1,501 publish mt (13 H13*, 1 exactly H13a1a1); 3 X-matches
+                3,473 of 8,919 rows publish any surname list; bucketType non-null on 0; sharedSegments non-zero on 0
+
+----------------------------------------------------------------------------------------------------
+1. CONFLICTS - 8 places the file and the record disagree, or the record cannot be re-derived
+----------------------------------------------------------------------------------------------------
+
+  [X-DNA-01]  CRITICAL  THE PROVENANCE FILE THE RECORD CITES FOR ITS DNA NUMBERS DOES NOT EXIST
+     RECORD SAYS : "Surname-anchor counts and the Bybee-cluster analysis are in dna/ftdna/analysis_20260904.md, computed from the file." ... "No image exists to capture - the analysis file is the durable record."
+     ... located : record/sources.json, the FTDNA Family Finder source (caption, capture_attempted) - its id embeds the kit number and is withheld here per the record's privacy rule; and E0231.read_by in record/events.json + record/persons_joined.json: "computed from the captured JSON (dna/ftdna/analysis_20260904.md)"
+     FILE SAYS   : os.path.exists(dna/ftdna/analysis_20260904.md) == False. dna/ftdna/ holds exactly: matches_20260904.csv, matches_20260904.json. The string 'analysis_20260904.md' occurs in record/events.json x1, record/persons_joined.json x1, record/sources.json x1.
+     THE GAP     : TOTAL. The file named as 'the durable record' of every DNA number the chart publishes has never existed on disk. Three citations point at nothing. E0231.read_by also CONFLATES two artefacts - it says the numbers were 'computed from the captured JSON (analysis_20260904.md)', but the captured JSON is matches_20260904.json; the .md is a different, absent file.
+     BEARS ON    : E0231, the FTDNA Family Finder source in record/sources.json
+
+  [X-DNA-02]  HIGH  THE TOP-MATCH cM FIGURE ON ahn 11 IS NOT 400 cM. IT IS 424 cM.
+     RECORD SAYS : "Corroborated by the 400 cM [surname] match math. Open: the Porter mystery." (the surname stands in record/persons.json; it is masked here because this report pins it to the file's single strongest row, which the note does not)
+     ... located : record/persons.json, record/persons_joined.json, record/prose.json - ahn 11, May Philomena Stephens (notes[0])
+     FILE SAYS   : The single strongest row in the file is 424 cM, longest block 115, range "1st Cousin - 2nd Cousin, Great/Half Uncle/Aunt/Niece/Nephew, Great Grandparent/Grandchild", and its lastName IS the surname that note names. NO row in the file is 400 cM. Only 1 row(s) exceed 100 cM; the second strongest is 80 cM.
+     THE GAP     : 24 cM, 6% understated. Small as a number, load-bearing as provenance: the record publishes a cM figure that cannot be found in the file it was drawn from, and the document that would show the arithmetic ('the match math') is the file missing at X-DNA-01.
+     BEARS ON    : ahn 11, X-DNA-01
+
+  [X-DNA-03]  HIGH  THE 'RAY AND CHAPMAN BOTH AT ~34 cM' PAIR DOES NOT EXIST IN THIS FILE
+     RECORD SAYS : "Remarried a Chapman after Eli died - and a Ray and a Chapman both sit in the DNA match list at ~34 cM. Certificate queued."
+     ... located : record/persons.json - ahn 61, Mattie Ray (notes[0]); same text in record/persons_joined.json
+     FILE SAYS   : RAY: 96 rows mention Ray in any surname field, 14 carry it as lastName. Rows in the 30-38 cM band: 0 -> NONE. Strongest Ray of any kind [49], strongest Ray-as-surname [49]. CHAPMAN: 83 rows mention Chapman, 4 carry it as lastName. Rows in the 30-38 cM band: 1 -> [36], and the one that is there carries Chapman only in its surnames[] list, not as its own surname. Strongest Chapman-as-surname [11].
+     THE GAP     : NOT REPRODUCIBLE. There is no Ray at ~34 cM at all, and the only ~34 cM Chapman is a Chapman mentioned in somebody else's surname list. The claim as written - a Ray AND a Chapman, both at ~34 cM - has no support in the only match list this record holds. Either it was computed from a different list (none is on disk), or from the absent analysis file, or it is wrong.
+     BEARS ON    : ahn 61, ahn 60, X-DNA-01
+
+  [X-DNA-09]  HIGH  THE RECORD PUBLISHES A MITOCHONDRIAL LADDER IT HAS ALREADY RETRACTED - THE TWO STATEMENTS ARE BOTH LIVE
+     RECORD SAYS : "then 13680 = T and 14872 = T (the two coding-region mutations that define H13); then 2259 = T (H13a1); then 4745 = G (H13a1a) ... The chip carries Derek's matriline explicitly up the ladder H -> H13 -> H13a1 -> H13a1a; the final terminal digit (H13a1a1) rests on the fuller external analysis previously filed."
+     ... located : record/persons.json (ahn 1, the maternal-ladder note) - and the same rung labelling in record/events.json E0171
+     FILE SAYS   : record/log.md carries a CORRECTION dated 13 Aug 2026, repeated on 2 record file(s): the earlier assignments were 'misattributed - shifted by roughly one level'. The corrected ladder is 14872 = H13, 2259 = H13a, 4745 = H13a1, 13680 = H13a1a, 7337 = H13a1a1, 13326 = H13a1a1a. Under the CORRECTED labelling this tool re-read all six rungs plus the three H-motif positions straight out of dna/23andme/mt_calls.txt and every one is present, each on two independent probes.
+     THE GAP     : TWO LIVE AND CONTRADICTORY STATEMENTS. log.md retracts a rung labelling that persons.json and E0171 still publish, so the chart currently asserts both. A reader cannot tell which is in force, and the retracted version is the one on the person cards. SECOND-ORDER CONSEQUENCE, flagged not claimed: persons.json says the chip reaches only H13a1a and that H13a1a1 'rests on the fuller external analysis'. Under the corrected labelling, 7337 (H13a1a1) IS on the chip with call A and 13326 (H13a1a1a) with call C. Whether those are the DERIVED alleles needs the rCRS reference read from a source rather than recalled, which this tool does not do - so this is a testable flag, not a finding. If it holds, the caveat on Derek's own terminal label can be dropped and lead #2 strengthens from H13a1a to H13a1a1.
+     BEARS ON    : E0171, E0172, ahn 1, ahn 31, lead #2
+
+  [X-DNA-05]  HIGH  A SURNAME JOIN SPELLED THE WAY THE CHART SPELLS IT RETURNS ZERO
+     RECORD SAYS : The chart spells the family 'Brünner' with an umlaut - 16 chart persons carry it. conflicts.json C019/C020 spell the same family 'Bruenner'. C049 quotes the register 'BREUNER'.
+     ... located : record/persons.json (16 person records; two of them share the identical name 'Joannes Brünner, shepherd of Humprechtshausen'), record/conflicts.json C019, C020, C031, C040, C041, C044, C049
+     FILE SAYS   : Naive exact-string join, each spelling measured against all 8,919 rows: 'Brünner' -> 0 hits, 'Bruenner' -> 0 hits, 'Breuner' -> 0 hits, 'Brunner' -> 12 hits. Under the fold+expand rule of this tool the class resolves to 12 rows, against chart ahns [83, 165, 166, 330, 331, 660, 661, 1320, 1321].
+     THE GAP     : SILENT ZERO. The umlaut alone is the difference between 12 candidate rows and none. Any future surname join in this project that is not umlaut- and variant-aware will report a clean, confident, wrong NOTHING for this family - and for Bäumlein, Bäulein, Glückert, Schäffer and Klöffel with it.
+     BEARS ON    : C019, C020, C031, C044, C049
+
+  [X-DNA-06]  CRITICAL  TWO MATCHES SIT ON DEREK'S OWN Y TERMINAL BRANCH AND THE RECORD HAS NEVER NOTICED THEM
+     RECORD SAYS : "R1b-M269 > L23 > L51 > P312 (inferred) > DF27 (inferred) > M167/SRY2627+ ; U106- U152- L21-" and "THE MOST CONSEQUENTIAL UNRESOLVED FACT IN THIS ENTIRE PROJECT SITS IN DEREK'S OWN CHROMOSOME ... It is genuinely UNCOMMON in men carrying a Scottish or English surname such as Hunter ... Until a Big Y-700 test is run, the documented Hunter line and the biological paternal [line cannot be separated]"
+     ... located : record/events.json E0204 (quote); record/conflicts.json L001, status 'LEGACY - UNTRIAGED' (OPEN)
+     FILE SAYS   : 3124 of 8919 rows publish a yDnaHaplogroup. EXACTLY 2 of them read 'R-SRY2627' - the same terminal branch as Derek's own assignment - at 17 cM and 10 cM. Neither carries the surname Hunter; neither publishes a surname that folds to ANY chart surname (the 17 cM row publishes a 330-entry surname list and not one entry joins; the 10 cM row publishes none). Both took an Autosomal Transfer only - neither has a Big Y result. The wider DF27 neighbourhood in the file: R-ZZ12_1 13, R-Z209 6, R-Z195 5, R-SRY2627 2. The literal string 'R-SRY2627' appears in 0 file(s) under record/.
+     THE GAP     : THE RECORD HAS NEVER LOOKED. L001 says the question waits on a Big Y-700 that has not been bought. Two men already in Derek's own autosomal match list carry his terminal branch, and no event, conflict, note or negative in record/ mentions either. This is the cheapest unexploited datum in the project.
+     BEARS ON    : L001, E0204, slot 128, slot 129
+
+  [X-DNA-07]  HIGH  THIRTEEN MATCHES SIT UNDER DEREK'S mt BRANCH, ONE OF THEM EXACTLY ON IT, AND THE RECORD HAS NEVER NOTICED THEM
+     RECORD SAYS : "H13a1a1 - fifteen differences from the reference, every rung of the ladder present" / "SHE SITS ON THE UNBROKEN MOTHER-TO-DAUGHTER CHAIN, so she carried the mitochondrial signature Derek carries today: H13a1a1."
+     ... located : record/events.json E0172 (ahn 31, Myrtle McDermott) and E0171 (ahn 15, Margaret Hatton)
+     FILE SAYS   : 1501 of 8919 rows publish an mtDnaHaplogroup. 13 of them read H13-something. EXACTLY 1 reads H13a1a1 - Derek's own terminal label - at 22 cM (longest block 22, range '3rd Cousin - 5th Cousin'), and that person has taken the mtFull Sequence test, which is the exact instrument E0171's own note calls for. Her 17 published surnames join nothing on the chart. 'H13a1a1' appears in 6 record file(s), but never in connection with a match.
+     THE GAP     : THE RECORD HAS NEVER LOOKED. Derek's matriline on the chart runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops: slot 511 is empty and carries no logged negative (computed from record/negatives.json, which logs negatives on ahns 8, 16, 23, 25, 47, 64, 254, 255). An exact-terminal-branch mt match who has already paid for a full sequence is a live correspondent sitting on that line.
+     BEARS ON    : E0171, E0172, slot 511, ahn 255
+
+  [X-DNA-08]  HIGH  THE HELD CAPTURE CANNOT PLACE ANY MATCH ON A SIDE - IT CARRIES NO SHARED-MATCH OR BUCKET DATA
+     RECORD SAYS : "The complete match list - 8,919 matches - captured 4 Sep 2026 through the dashboard's own endpoint" ... "every match, cM value and surname field cited is independently checkable within it."
+     ... located : record/sources.json (caption) and record/events.json E0231 (single_source_reason)
+     FILE SAYS   : True for cM and surnames. NOT true for placement: bucketType is null on ALL 8919 rows (0 non-null), surnames[].isInCommon is false on every entry of every row, and sharedSegments is 0 on all 8919 rows (0 non-zero). The only structural side-information present is isXMatch, true on 3 rows.
+     THE GAP     : The file can say HOW MUCH two people share and WHAT SURNAMES they claim. It can never say THROUGH WHOM. Every 'which side is this match on' question needs a second capture (FTDNA's In-Common-With / shared-matrix endpoints), not more analysis of this one. Any reasoning in record/ that assigns a match to a line rests on something outside this file.
+     BEARS ON    : E0231, L018, X-DNA-02
+
+----------------------------------------------------------------------------------------------------
+   WHERE THE RECORD HOLDS UP - 4 re-derivations that PASSED
+----------------------------------------------------------------------------------------------------
+  [A-DNA-04]  record/sources.json's surname counts DO re-derive - and the absent analysis file's counting rule is RECOVERED
+     The published anchors reproduce 18/18 under exactly one of the five candidate rules: case-insensitive, diacritic-folded SUBSTRING tested PER FIELD over lastName + maternalAncestorName + paternalAncestorName + surnames[].surname + surnames[].location, counted once per match, with the display `name` excluded and no punctuation squashing. Bake-off measured this run: whole-word tokens (this tool's rule) 11/18; raw substring over the same fields 11/18; substring including surnames[].location 12/18; lastName+ancestors+surname+location, folded substring 18/18; total mention count, not match count 4/18. Both halves of the hedged 'Stephens/Stephen 133-136' anchor and the 'Bybee/Biby 6/3' pair reproduce exactly, which is strong evidence this is the original rule rather than a rule that happens to fit. THIS CARD REPLACES A WITHDRAWN CONFLICT: the first version of this tool reported that the counts could not be reproduced, scored against an anchor set that had silently dropped half of the one hedged anchor.
+     CAVEAT: THE RULE IS LOOSER THAN IT LOOKS, which is why this tool does not adopt it for the join. It counts surnames[].location, so a match whose surname entry records a PLACE containing the name - a Hunter County, a Walker Township - counts as carrying that surname. That inflates exactly the large anchors and leaves the small ones untouched, which is the pattern the withdrawn card mistook for an error. The published numbers are reproducible AND should not be read as surname counts. The join below keeps the stricter whole-word rule and reports its own numbers.
+  [A-DNA-01]  E0231's Bybee-cluster numbers ALL re-derive from the held file
+     The three Biby-surnamed matches record/sources.json itself publishes - Donna Biby Goble 55 cM / longest block 28, Joyce Biby 33/24, R Biby 31/25 - are each present at exactly the stated cM AND the stated longest block. E0231's three further Bybee-mentioned matches (17 cM, 23 cM, 9 cM) are each present at exactly their stated cM too; their names are NOT repeated here, because sources.json publishes only the Biby three and the record's privacy rule stops at those.
+     CAVEAT: The NUMBERS re-derive. The CONCLUSION E0231 draws from them - that the cluster cannot discriminate L018's two candidate fathers, because they are brothers - is correct reasoning and this tool confirms it changes nothing: a match inherited through the shared grandparents is equally likely under either hypothesis. L018 stays a documents question.
+     checks: 6/6 anchors found at exactly the stated cM
+  [A-DNA-03]  Derek's OWN Y and mt anchors re-derive from his raw 23andMe calls - the premise leads #1 and #2 stand on is checked, not assumed
+     E0204 claims M167/SRY2627 positive with U106, U152 and L21 explicitly negative; record/persons.json (ahn 1) publishes a mutation-by-mutation maternal ladder. Each call was read from dna/23andme/y_calls.txt and mt_calls.txt at the ISOGG position and compared to the ancestral/derived allele. M167/SRY2627 (Derek's terminal branch) pos 2658271 call A -> DERIVED(+); U106/M405 (excluded by E0204) pos 8796078 call C -> ANCESTRAL(-); U152/PF6570 (excluded by E0204) pos 15333149 call C -> ANCESTRAL(-); L21/M529 (excluded by E0204) pos 15654428 call C -> ANCESTRAL(-); mt 7028 (haplogroup H) pos 7028 call C -> MATCHES rCRS-diagnostic allele; mt 2706 (H) pos 2706 call A -> MATCHES rCRS-diagnostic allele; mt 14766 (H) pos 14766 call C -> MATCHES rCRS-diagnostic allele; mt 14872 (H13) pos 14872 call T -> MATCHES rCRS-diagnostic allele; mt 2259 (H13a) pos 2259 call T -> MATCHES rCRS-diagnostic allele; mt 4745 (H13a1) pos 4745 call G -> MATCHES rCRS-diagnostic allele; mt 13680 (H13a1a) pos 13680 call T -> MATCHES rCRS-diagnostic allele; mt 7337 (H13a1a1) pos 7337 call A -> MATCHES rCRS-diagnostic allele; mt 13326 (H13a1a1a) pos 13326 call C -> MATCHES rCRS-diagnostic allele
+     CAVEAT: ONE RUNG IS NOT RE-DERIVABLE AND THE RECORD SAYS SO ITSELF. persons.json (ahn 1) states the chip carries the matriline explicitly only as far as H13a1a, and that 'the final terminal digit (H13a1a1) rests on the fuller external analysis previously filed'. THAT CAVEAT MAY BE UNNECESSARY: under the CORRECTED rung labelling, position 7337 (H13a1a1) is present on the chip with call A and 13326 (H13a1a1a) with call C, each read twice on independent probes. This tool does NOT assert those are the derived alleles - that needs the rCRS reference read from a source, not recalled - so it is logged as a testable flag, not a finding. So Derek's own H13a1a1 label - the thing lead #2's exact-match compares against - is itself one step beyond what the raw file proves. Lead #2 is a lead at H13a1a certainty, not at H13a1a1 certainty, and the match's own mtFull Sequence is the instrument that would settle which.
+     checks: 13/13 genotype calls agree with the record
+  [A-DNA-02]  The file's own header is internally consistent
+     header totalCount 8919 == header match_count 8919 == rows actually parsed 8919. The capture is complete.
+
+----------------------------------------------------------------------------------------------------
+2. LEAD PRIORITY - 7 ranked DNA leads
+   score = 100*D + 40*P + 25*S   (D discriminating power, capped 0.95 - no DNA datum settles
+   a link; P Derek's priority lines via the growth_queue ahnentafel bit-shift; S log-scaled cM)
+----------------------------------------------------------------------------------------------------
+
+  #1  score  140.4   D=0.95 [uniparental_terminal_on_point]  P=1.00 [Thomas Hunter]  S=0.22 [17 cM]
+      DATUM       : The 2 rows where yDnaHaplogroup == 'R-SRY2627' (17 cM, 10 cM), out of 3124 rows publishing any Y result. Same terminal branch as E0204's assignment for Derek.
+      MOVES       : L001 (OPEN, LEGACY - UNTRIAGED) - 'a deep Iberian-origin founder' vs 'a break somewhere in the paper line' vs 'a formal name change'. Also empty slots 128/129, Thomas Hunter's parents, which is priorities.json's standing 60-minute dig.
+      NEXT ACTION : On Derek's own FTDNA dashboard, filter Family Finder by Y-haplogroup 'R-SRY2627' - it returns these 2 - and message both asking for their documented paternal surname and the earliest place it is recorded. Neither has a Big Y result, so also ask whether they would consider one. If either's paper paternal line is a Hunter of Kentucky, that CORROBORATES branch (1) of L001; if both trace to non-Hunter surnames, it BOUNDS nothing on its own but gives L001 its first non-hypothetical content in 13 months.
+      NOTE        : Neither row publishes a surname that joins the chart, so there is no shortcut: the route is contact. And note what this can never do - two men sharing a Y terminal branch share a paternal ancestor at unknown depth; that is a bound, never a CONFIRMED link.
+
+  #2  score  110.0   D=0.95 [uniparental_terminal_on_point]  P=0.20 [Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)]  S=0.28 [22 cM]
+      DATUM       : The 1 row where mtDnaHaplogroup == 'H13a1a1' exactly - Derek's own terminal label per E0171/E0172 - at 22 cM, longest block 22, '3rd Cousin - 5th Cousin', testsTaken includes 'mtFull Sequence'. Plus 13 rows under H13 generally.
+      MOVES       : Empty slot 511 (the mother of Bathsheba Cartwright, ahn 255) - the end of the matriline, which runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops there. Logged negatives on slot 511: NONE. Priority line 5 ('the whole maternal side').
+      NEXT ACTION : Filter the dashboard by mtDNA haplogroup H13a1a1 (1 result) and ask for her direct maternal line: mother, grandmother, great-grandmother, with places. Compare against Bathsheba Cartwright and Matilda Cartwright. She has already paid for the mtFull Sequence, so she can say how many mutations separate her from the rCRS - a comparison Derek cannot make from a 23andMe chip.
+      NOTE        : THE TWO FACTS ARE NOT THE SAME FACT. Sharing H13a1a1 means a common ancestor somewhere on the unbroken female line, possibly a thousand years back. Sharing 22 cM means a common ancestor roughly 4-6 generations back, through ANY line. They can be the same ancestor and they do not have to be. Together they bound; alone neither does; neither confirms.
+
+  #3  score   75.0   D=0.50 [autosomal_close_enough_to_place]  P=0.00 [off Derek’s lines]  S=1.00 [424 cM]
+      DATUM       : The single 424 cM row, longest block 115, range "1st Cousin - 2nd Cousin, Great/Half Uncle/Aunt/Niece/Nephew, Great Grandparent/Grandchild". It is 5.3x the second strongest row in the file and the only row above 100 cM. Its surname is the one record/persons.json names in its ahn 11 note - masked here, and a name record/persons.json already publishes on ahn 11's card, and a name that appears NOWHERE among the chart's own surnames.
+      MOVES       : OPEN CONFLICT X-DNA-02 (raised above) directly - the record publishes a cM figure for this very match that is not in the file. Beyond that the target is NOT an empty slot, and saying so precisely is the point: on FTDNA's own relationship range the common ancestor sits among Derek's grandparents or great-grandparents, ahn 4-15, and that band is FULLY POPULATED (12/12 slots filled: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]); the empty parent slots directly above it number 0. So this match cannot fill anything - it can only TEST what is already there. And exactly one person in that band, ahn 5 (Mary Lou Mehling), carries NO sourced event in record/events.json at all.
+      NEXT ACTION : Two steps, in order. (a) Correct or withdraw the '400 cM' figure on ahn 11. (b) Pull this match's In-Common-With list from FTDNA - a SECOND capture, because the held file has no ICW data at all (X-DNA-08). Whichever known cousins appear in that ICW list place the match on a branch; that is the only instrument that can.
+      NOTE        : The record calls this match 'corroborat[ion]' for ahn 11. Per CONFIDENCE_POLICY.md, corroboration is exactly the most a match can supply, so the WORD is right even though the NUMBER is wrong - but the corroboration currently rests on arithmetic nobody can re-read, because the file holding it (X-DNA-01) does not exist.
+
+  #4  score   72.2   D=0.60 [structural_exclusion]  P=0.20 [Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)]  S=0.17 [14 cM]
+      DATUM       : The 3 rows where isXMatch is true (X totals 29, 28, 10 cM). Derek is male, so his single X chromosome came entirely from his mother - ahn 3. Every X match is therefore on the maternal side and CANNOT be on the Hunter/Mehling paternal side.
+      MOVES       : EXACTLY these empty slots, computed from the X-inheritance rule and nothing else - 106 (beside Louisa Bently), 107 (beside Louisa Bently), 109 (beside Enos Hutson), 111 (beside Malvina Garner), 117 (beside A.J. “Andy” Walker), 118 (beside Anna Duncan), 119 (beside Anna Duncan), 122 (beside Mattie Ray), 123 (beside Mattie Ray), 125 (beside Myra McDermott), 253 (beside Jacob Helms), 509 (beside Thomas Cartwright), 510 (beside Bathsheba Cartwright), 511 (beside Bathsheba Cartwright), 885 (beside Edom Ratcliff), 886 (beside Rachel Cashatt), 887 (beside Rachel Cashatt) - and no others anywhere on the chart. Slot 511 is on this list, which is the same slot lead #2 points at from the mt side. Priority line 5. NOTE WHAT IS *NOT* ON THE LIST: ahn 48/49, the subjects of C066 and C067, are on the maternal side but NOT on the X path (ahn 48 reaches Derek through ahn 12, a man's father, who transmits no X). An X match cannot speak to C066 or C067, however maternal it looks.
+      NEXT ACTION : When working any slot in the list above, these 3 rows are admissible evidence; everywhere else on the chart they are not, and that is arithmetic rather than judgement. Concretely: if a future session ever cites an X match on a paternal card, or on ahn 48/49, that citation is wrong by construction and can be struck without re-reading anything. At least one of the three carries a surname close enough to a chart surname to invite exactly that mistake; which row and which surname are not printed here, because the record publishes no match names beyond the Biby three and the exclusion is categorical anyway.
+      NOTE        : This is the one place in the file where DNA gives a hard EXCLUSION rather than a suggestion, which is why it scores above much larger autosomal matches.
+
+  #5  score   70.7   D=0.35 [surname_anchor_discriminates_conflict]  P=0.60 [Harry Stephens]  S=0.47 [48 cM]
+      DATUM       : 132 rows carry Stephens/Stephen in any surname field (6 as their own lastName), strongest 48 cM, 12 at 20 cM or more.
+      MOVES       : C050 (open) - Rebecca A. Stephens 'disappears from view' after 1900; C061 (OPEN, medium) - was William H. Stephens born in England or Ireland; empty slots 176/177 (Thomas Stephens's parents). Priority line 3, Harry Stephens.
+      NEXT ACTION : Filter the surname list for Stephens/Stephen, then read only the matches whose published surname list ALSO carries a second chart surname (Birkinbine returns 0 rows, so pair it with Graves or Carr instead). A Stephens match with an English or Irish place attached to the surname entry is the cheapest thing that speaks to C061.
+      NOTE        : The record's own transcription hedges this anchor as '133-136', and A-DNA-04 shows why: the published rule counts surnames[].location, so a place name inflates this anchor more than any other. Use this tool's stricter whole-word count, not the published one.
+
+  #6  score   50.2   D=0.35 [surname_anchor_discriminates_conflict]  P=0.20 [Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)]  S=0.29 [23 cM]
+      DATUM       : 10 rows carry Knott/Knotts in any surname field (2 as their own lastName), strongest 23 cM. Chart ahns on this surname: [3, 6, 12, 24, 48, 49].
+      MOVES       : C067 (OPEN, high) - which of five hypotheses explains the Rush County bridge for ahn 48/49, including RV019's 'Joseph married twice' and 'two different Knotts families'; and C066 (OPEN, medium). Empty slots 96/97 (Joseph Knott(s)'s parents) and 98/99 (Susanna's). Priority line 5.
+      NEXT ACTION : Ask both Knotts-surnamed matches for their documented Knott(s) line back to 1900: which county, which Joseph. A match descending from a Rush County Knotts and a match descending from a Madison County Knotts would put C067's hypothesis 3 (two different families) on the board, which the census re-read cannot do - RV021 already showed the planned re-read settles nothing if the cells read the same.
+      NOTE        : BOUNDS ONLY. Even a Knotts match whose tree lands squarely on Joseph cannot CONFIRM ahn 48/49; C067 closes on documents - the 1850/1860 Rush County censuses and the negative search for other Joseph Knott(s) - not on cM.
+
+  #7  score   26.0   D=0.10 [absence]  P=0.40 [Rebecca Birkinbine]  S=0.00 [0 cM]
+      DATUM       : 2 chart surname class(es) on Derek's priority lines have ZERO support in 8,919 rows; the highest-priority is Birkenbine/Birkinbine (chart ahns [23, 46, 47, 92]).
+      MOVES       : Nothing, yet - and that is the point. An absence at this depth is compatible with a correct chart, because only 39% of rows publish any surname list at all.
+      NEXT ACTION : Do NOT act on this. Record it as a measured baseline so that a LATER capture with better surname coverage can be compared against it. Acting on a zero here would be treating absence of evidence as evidence.
+      NOTE        : Listed at the bottom deliberately. It is the weakest band in the scorer (D = 0.10).
+
+----------------------------------------------------------------------------------------------------
+3. SURNAME JOIN - match surnames against chart surnames
+----------------------------------------------------------------------------------------------------
+   1. Unicode NFKD, then drop every combining mark: Brunner <- Brünner, Baumlein <- Bäumlein.
+   2. IN PARALLEL, the German expansion: ü->ue, ö->oe, ä->ae, ß->ss, giving Bruenner.
+      Both keys are indexed. The record itself uses ALL THREE spellings - persons.json writes
+      'Brünner', conflicts C019/C020 write 'Bruenner', C049 quotes a register 'BREUNER' - so a
+      join on any single spelling silently returns nothing.
+   3. Lowercase, then delete every character that is not a-z. Hyphens, apostrophes, periods,
+      spaces and digits are removed: 'Harrison-Long' -> harrisonlong, "O'Brien" -> obrien.
+   4. Tokens shorter than 3 letters are dropped (initials, 'de', 'of').
+   5. A match row's surname evidence is the union of: lastName, the last token of name,
+      maternalAncestorName, paternalAncestorName, and every entry of surnames[].surname,
+      each split on non-letters so 'Goble(JoyceBiby-Contact)' yields goble, joycebiby, contact
+      and 'MULLIN and Newton' yields mullin, newton.
+   6. A match COUNTS ONCE for a surname however many times it carries it. These are match
+      counts, not mention counts.
+   7. Variant classes are NOT guessed. Each is quoted from record/ - see VARIANTS below.
+      A spelling nobody in record/ has written down is reported separately as an unrecorded
+      near-variant with its own count, and is NOT folded into the join.
+
+   145 chart persons read from record/persons.json -> 62 surname classes.
+   COVERAGE: only 3473 of 8919 rows (39%) publish any surnames[] list at all, so a zero count is mostly absence of evidence.
+
+   ! = surname carried by >1.5% of the 8,919 rows: too common to point at one line on its own
+     surname                  chart ahns                       matches  as-lastName  best cM  >=20cM  priority line
+   ! Jones                     [19, 38, 67, 76, 152]               463           48       45      49  
+   ! Johnson                   [45]                                440           66       55      42  Harry Stephens
+   ! Moore                     [21, 42]                            344           35       42      39  Martha 'Mattie' Moore
+   ! James                     [89]                                299            7       35      28  Harry Stephens
+   ! Walker                    [17, 29, 34, 58]                    299           28       45      34  Sally Kay Knotts - the whole
+   ! Wright                    []                                  238           21       48      25  
+     Stephens                  [11, 22, 44, 45, 88]                132            6       48      12  Harry Stephens
+     Reynolds                  [33, 66, 132]                       127            9       40      20  
+     Hunter                    [1, 2, 4, 8, 16, 32, 64]            113            5       28      10  Thomas Hunter
+     Murphey/Murphy            [35, 70, 140]                        99           15       36       9  
+     Ray                       [61]                                 96           14       49      10  Sally Kay Knotts - the whole
+     Willis                    [133]                                94            9       36      13  
+     Black                     [25, 50, 51]                         90            9       31       8  Sally Kay Knotts - the whole
+     Duncan                    [59]                                 90            9       38      13  Sally Kay Knotts - the whole
+     Montgomery                [39, 78, 79]                         83           12       46       8  
+     Graves                    [47, 94, 95]                         82            9       27       2  Rebecca Birkinbine
+     Carr                      [93]                                 81            5       33       9  Rebecca Birkinbine
+     Garner                    [55, 110, 220]                       51            0       34      11  Sally Kay Knotts - the whole
+     Norman                    [155]                                49            1       36       7  
+     Cheney                    [261]                                37            0       27       1  
+     Helm/Helms                [63, 126]                            30            4       21       1  Sally Kay Knotts - the whole
+     Schäffer                  [661]                                23            2       27       4  
+     Casey                     [95]                                 22            2       27       4  Rebecca Birkinbine
+     Cartwright                [127, 254, 255]                      19            0       31       4  Sally Kay Knotts - the whole
+     Schmitt                   [167]                                19            1       22       1  
+   ... 37 more classes (--all)
+
+   MY COUNTS vs THE COUNTS record/sources.json PUBLISHES (I inherit none of them):
+   surname          published   exact  delta   variant class          class n  delta
+   Biby                     3      3     +0   Bybee                       7     +4
+   Birkinbine               0      0     +0   Birkenbine/Birkinbin        0     +0
+   Bouse                    1      1     +0   Bouse                       1     +0
+   Brouse                   0      0     +0   Bouse                       1     +1
+   Brunner                 12     12     +0   Brünner                    12     +0
+   Brunton                  3      3     +0                                       
+   Bybee                    6      6     +0   Bybee                       7     +1
+   Hatton                  14     13     -1                                         <-- DISAGREES
+   Hunter                 119    113     -6                                         <-- DISAGREES
+   Jones                  466    463     -3                                         <-- DISAGREES
+   Kilgore                 16     16     +0                                       
+   Knotts                   2      2     +0   Knott/Knotts               10     +8
+   McDermott                6      6     +0                                       
+   Mehling                  0      0     +0                                       
+   Murphy                  98     96     -2   Murphey/Murphy             99     +1  <-- DISAGREES
+   Stephen                136     56    -80   Stephens                  132     -4  <-- DISAGREES
+   Stephens               133     81    -52   Stephens                  132     -1  <-- DISAGREES
+   Walker                 303    299     -4                                         <-- DISAGREES
+
+   NEAR-VARIANTS DELIBERATELY NOT FOLDED (no spelling in record/ supports them):
+   brenner       5 rows - would have joined 'brunner' - excluded: a different vowel; nowhere in record/
+   bruner       10 rows - would have joined 'brunner' - excluded: a one-n spelling nowhere in record/
+   knot          0 rows - would have joined 'knotts' - excluded: a one-t spelling nowhere in record/
+   stevens      96 rows - would have joined 'stephens' - excluded: prose.json ahn 11 says 'the Stephens/Stevens drift is constant in these books' - but no chart PERSON is spelled Stevens, so folding it would be this tool inventing a variant class
+
+----------------------------------------------------------------------------------------------------
+LIMITS
+----------------------------------------------------------------------------------------------------
+   * A DNA match can BOUND a question or CORROBORATE a documented link. Under record/CONFIDENCE_POLICY.md it can NEVER CONFIRM one: 'A link is CONFIRMED when a document names the relationship for the person themselves ... Not when a name merely matches at the right time and place, however well it fits.' Nothing above closes a slot.
+   * This tool writes nothing. It registers no reading, closes no slot, and changes no policy. Slots close only through tools/queue_ledger.py with a validated id.
+   * ONE capture, ONE day: 2026-09-04T07:42:37Z. FTDNA match lists change as people test and as thresholds move. Every count here is as of that capture.
+   * The file carries NO In-Common-With data, NO parental bucketing and NO segment detail (X-DNA-08). No question of the form 'which side is this match on' is answerable from it.
+   * Surname coverage is partial: 3473 of 8919 rows publish any surname list. Every zero in the join is weak evidence; every count is a floor.
+   * A published yDnaHaplogroup or mtDnaHaplogroup is the MATCH's own uniparental line, and the autosomal segment shared with Derek need not run through that same line. The two facts constrain jointly and neither implies the other.
+   * Haplogroup labels are the testing company's nomenclature at capture time, from tests of differing resolution. 'R-SRY2627' on an Autosomal-Transfer row is a predicted label, not a Big Y call. Treat branch identity as strong evidence of a shared paternal ancestor at unknown depth, not as proof of a close one.
+   * Privacy: no email, eKit, profileUrl or kit number is read out of the match rows at all, and no match's personal name is emitted except the Biby-cluster names record/sources.json already publishes. The 424 cM row's surname is MASKED even though persons.json names it, because pinning it to a unique row identifies a living person more sharply than the note does. Every other match is addressed by a reproducible QUERY, which Derek can run on his own dashboard.
+   * The scoring weights (100/40/25) and the D bands are a judgement, stated in score_lead() so they can be argued with. D is capped at 0.95: there is deliberately no band that means 'settles it', because no DNA datum does.

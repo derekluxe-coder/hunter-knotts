@@ -1,0 +1,29 @@
+**Note on controls:** the prompt's control list was empty (no control image paths were given), and only one file — `item.jpg` — was on disk. So there are no control words to calibrate against; below is the target crop read directly.
+
+---
+
+## Reading of `item.jpg`
+
+**Printed text (typeset, part of the blank form):**
+- Left margin labels, partly clipped by the dark scan edge: `County of` (renders as "Couty of"), `Township of`, `Town of`
+- Header: `Indiana State Board of Health`
+- Subhead, gothic/sans caps: `CERTIFICATE OF DEATH`
+- Lower right: `Registered No.`
+
+**Handwritten / stamped entries:**
+
+| Printed label | What is written in it | Form |
+|---|---|---|
+| `County of` | **Randolph** — flourished capital R, then `a-n-d-o-l-p-h`; terminal stroke sweeps back over the word | handwritten cursive, black ink |
+| `Township of` | **Nettle Creek** — two words, `N-e-t-t-l-e` then `C-r-e-e-k`, with a long looped flourish trailing from the final k and a separate underline-like stroke beneath | handwritten cursive |
+| `Town of` | *(blank in this crop — the line is cut off at the bottom edge of the image; nothing written is visible)* | — |
+| *(no printed label — free position between the township line and the header)* | **20754** — heavy, blotted figures; `2` and `0` clear, the `7` and `5` run together with ink spread, final digit reads `4` | stamped/impressed numerals, over-inked |
+| `Registered No.` | **104** — `1`, `0`, then an open-topped `4` | handwritten, thick pen |
+
+**Uncertainty notes, letter by letter:**
+- `Randolph` — the `d`/`o` junction is thickened by ink bleed but the ascender and the `p` descender are unambiguous; I read the whole word without a marked gap.
+- `Nettle Creek` — the double-t crossbar is a single long stroke covering both; the `C` of Creek is crossed by the descender flourish from above, but the letterforms underneath are intact.
+- `20754` — the middle digits are the weakest point: the third digit is a `7`[?] and the fourth a `5`[?]; both are partly filled in by the stamp's ink. The overall five-digit length is certain.
+- `104` — clear; no marked strokes.
+
+FINAL CONTROLS:  | TARGET: County of **Randolph**; Township of **Nettle Creek**; Town of — blank/cut off; stamped number **20754** (middle digits 7[?]5[?]); Registered No. **104** | CONFIDENCE: medium

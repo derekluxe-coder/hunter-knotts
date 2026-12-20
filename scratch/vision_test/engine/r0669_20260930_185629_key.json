@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "November",
+   "name": "n",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This image is part of a handwritten parish marriage register (Latin text, German names). Transcribe every entry that lies wholly or mostly inside the image, line by line, exactly as written, including any date or place written in the left margin beside it and any heading line above it. Keep the original spelling, capitals and abbreviations; do not expand or normalize names. Mark any letter or digit you cannot resolve with [?] and give the alternatives you see in brackets, e.g. [a/o]. Do not guess whole words. If a line is cut by an edge of the image, transcribe what is visible and say it is cut."
+  }
+ },
+ "NOT_FOR_READER": true
+}

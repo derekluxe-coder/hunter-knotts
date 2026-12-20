@@ -1,0 +1,34 @@
+## Controls
+
+No control images were provided in the prompt (the control list was empty), and only one path was given. So there are no control words to transcribe.
+
+Note on the file: the instructions call the target `t1.jpg`, but the only path supplied was `item.jpg`. I read that file.
+
+## Target — column pair, line by line
+
+The crop shows two typed columns separated by a heavy vertical rule: a narrow left (BOOK) cell and a wider right (PAGE) cell. A third heavy vertical rule at the right edge closes the page column. Horizontal ruling is a mix of heavy band rules and fainter line rules; I have used the faint rules to count blank lines, so the blank counts are as ruled, and I flag below where that is soft.
+
+- Line 1 (partial band at very top, cut by the crop) — BOOK=BLANK PAGE=BLANK
+- Line 2 — BOOK=BLANK PAGE=BLANK
+- Line 3 — BOOK=`H`, upper case PAGE=`410`
+- Line 4 — BOOK=BLANK PAGE=BLANK
+- Line 5 — BOOK=BLANK PAGE=BLANK
+- Line 6 — BOOK=BLANK PAGE=BLANK
+- Line 7 — BOOK=`I`, upper case PAGE=`614`
+- Line 8 — BOOK=BLANK PAGE=BLANK
+- Line 9 — BOOK=DITTO PAGE=`47`
+- Line 10 — BOOK=BLANK PAGE=BLANK
+- Line 11 — BOOK=DITTO PAGE=`95`
+
+Character-level notes:
+
+- Line 3 book cell: two verticals joined by a crossbar, no descender, no lower-case bowl — upper-case `H`. Page `410`: `4` closed-triangle, `1` with a flag serif and no foot serif, `0` a clean oval. Resolves cleanly.
+- Line 7 book cell: a single vertical with a serif bar at top and at bottom — upper-case `I`. It is not a lower-case `l` (no serifs) and not a `1` (no angled flag), on the strokes visible.
+- Line 7 page cell: `614`. There is a stray ink blot and a comma-shaped fleck sitting above and across the top of the `1`/`4` — extraneous ink, not a typed character. Under it the three digits are `6`, `1`, `4`. The `1` is partly overlapped by that blot; I read it as `1` from the visible flag and stem, at slightly lower confidence than the `6` and `4`.
+- Lines 9 and 11 book cells: two short, thick vertical strokes side by side at mid-cell height — a typed ditto mark. Reported as DITTO, not expanded.
+- Lines 9 and 11 page cells: `47` and `95`, both clean. These two are typed further right in the cell than `410` and `614` above them.
+- A single small ink dot sits in the far-right margin near the top of the crop; it is not in either cell and is not a character.
+
+Uncertainty I cannot remove: the number of blank lines depends on reading the faint horizontal rules, several of which fade out across the middle of the crop. The three blank lines between `H 410` and `I 614` are the least certain part of this transcription — that gap could be two or four ruled lines rather than three. The typed content itself is unaffected.
+
+FINAL CONTROLS:  | TARGET: BOOK/PAGE column pair — blank, blank, H/410, blank, blank, blank, I/614, blank, ditto/47, blank, ditto/95 | CONFIDENCE: high on the typed characters, low on the blank-line counts

@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Nebraska",
+   "name": "n",
+   "mode": "word"
+  },
+  "c2": {
+   "role": "control",
+   "expect": "Maryland",
+   "name": "m",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This image is a strip of a printed population schedule filled in by hand. The printed column headings are NOT in the image. Its columns, left to right, are: printed line number; house number; number of dwelling house in order of visitation; number of family in order of visitation; name of each person; relationship to the head of the family; sex; color or race; age at last birthday; whether single, married, widowed or divorced; number of years of present marriage; mother of how many children; number of these children living. Transcribe every handwritten row that lies wholly or mostly inside the image, from top to bottom, one output line per row, giving the cells in the column order above separated by ' | ' and writing '-' for an empty cell. Keep spelling, capitals, abbreviations and ditto marks exactly as written (write a ditto mark as \"). If a small number or word is written above, below or beside a main entry (for example a correction), give it too, in braces {like this}, next to the entry it belongs to. Mark any character you cannot resolve with [?] and give the alternatives you see in brackets, e.g. [3/8]. Never guess a whole word or name: write [illegible] instead. If a row is cut by an edge of the image, transcribe what is visible and say it is cut."
+  }
+ },
+ "NOT_FOR_READER": true
+}

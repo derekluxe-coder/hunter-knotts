@@ -1,0 +1,287 @@
+--- conflicts.json
+{
+ "person_id": "I4670F9FD45",
+ "ahn": 64,
+ "name": "Thomas Hunter",
+ "status": "LEGACY \u2014 UNTRIAGED",
+ "block": 11,
+ "text": "AND BOTH HIS SONS MARRIED IN THE SAME FORTNIGHT. \"Hunter, Thomas | Dec. 11, 1850 | Lear, Nancy\" and \"Hunter, Richmond | Dec. 26, 1850 | Reynolds, Paulina\" \u2014 FIFTEEN DAYS APART. In September 1850 the enumerator found Thomas Jr. (22) and Richmond (25) both living under their father's roof at dwelling 325. By the end of December both were married men. The census and the register, two independent records, describe the same household emptying in the same season. Thomas Jr. is NOT the father of this line; Richmond is. Both are recorded so neither can be mistaken for the other. \u2691 The bride's surname LEAR is noted only as a surname; this project carries an unresolved Kilgore/Leer question on the maternal Indiana side and NO connection between them is claimed or implied. [Jessamine County, Ky. marriage register, KYGenWeb transcription (1812\u20131840 and 1841\u20131880 tables). Transcription, not the origi",
+ "conflict_id": "L011",
+ "resolves_if": "Triage: this was auto-extracted from the old prose cards in the Stage-1 rebuild and has never been read by a person. Read the text, decide whether it is a genuine conflict, a note, or already resolved, then either restate it as a proper conflict with evidence and a route out, or close it and move the text to log.md.",
+ "origin": "Stage-1 extraction from the pre-30-Aug prose cards, 30 Aug 2026"
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C021",
+ "status": "OPEN",
+ "severity": "low",
+ "subject_ahn": 33,
+ "subject_name": "Paulina Reynolds",
+ "question": "PALINA or PAULINA?",
+ "positions": [
+  {
+   "claim": "Palina",
+   "support": "Levi's 1948 death certificate item 14 and his 1948 obituary both read PALINA.",
+   "type": "record"
+  },
+  {
+   "claim": "Paulina",
+   "support": "Chart currently publishes Paulina.",
+   "type": "chart"
+  }
+ ],
+ "evidence": [
+  "media/158_1948_Levi_L_Hunter_death_certificate.jpg",
+  "media/177_Levi_L_Hunter_obituary_KokomoTribune_6Oct1948.jpg"
+ ],
+ "resolves_if": "The 1850 Jessamine marriage bond image or a census entry in her own lifetime is read.",
+ "opened": "2026-08-30"
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C026",
+ "status": "OPEN",
+ "severity": "medium",
+ "subject_ahn": 17,
+ "subject_name": "Martha Ellen Walker",
+ "question": "Was Martha born in Jessamine County or Madison County, Kentucky?",
+ "positions": [
+  {
+   "claim": "Jessamine Co., Ky.",
+   "support": "Her own 1917 death certificate, BIRTHPLACE OF DECEASED.",
+   "type": "record"
+  },
+  {
+   "claim": "Madison Co., Ky.",
+   "support": "Her daughter Clara's 1900 death certificate, Mother's Birthplace.",
+   "type": "record"
+  }
+ ],
+ "evidence": [
+  "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
+  "media/168_1900_Clara_S_Hunter_death_certificate.jpg"
+ ],
+ "note": "Both documents were informed by Levi. He reported Clara's death in 1900 and was the informant on Martha's in 1917, and gave two different counties seventeen years apart. Neither is a birth record; both are hearsay-at-one-remove about a birth sixty years earlier. Not silently reconciled. Madison and Jessamine are adjacent counties and the Hunter and Rentfroe families of this line appear in both.",
+ "resolves_if": "A Kentucky birth or baptism record, or the 1870/1880 census showing Martha in her father William W. Walker's household with a stated birthplace, is read.",
+ "opened": "2026-08-30"
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C028",
+ "status": "OPEN",
+ "severity": "medium",
+ "subject_name": "Clara L. Hunter \u2014 birthplace",
+ "question": "Was Clara born in Franklin County, Kentucky, or is that word a slip for Jessamine?",
+ "positions": [
+  {
+   "claim": "Franklin Co., Ky.",
+   "support": "Written plainly on her 1900 death certificate, informant Levi L. Hunter.",
+   "type": "record"
+  },
+  {
+   "claim": "Slip for Jessamine",
+   "support": "Both parents were Jessamine-born; the family's other Kentucky-born children are recorded as Jessamine-born. A single outlier county on one informant statement.",
+   "type": "inference"
+  }
+ ],
+ "evidence": [
+  "media/168_1900_Clara_S_Hunter_death_certificate.jpg"
+ ],
+ "resolves_if": "A Franklin County, Kentucky birth or church record for a Hunter child c.1886 is searched, or the 1890-era tax/land records place Levi in Franklin County. A negative search in Franklin County is also worth logging.",
+ "opened": "2026-08-30"
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C030",
+ "status": "LEAD \u2014 NOT A CLAIM",
+ "severity": "medium",
+ "subject_name": "Mary 'Polly' Murphy, mother of Martha Ellen Walker (ahn 17)",
+ "question": "Is the Polly Murphy aged 13 in 1850 Jessamine County the Mary 'Polly' Murphy who became Martha Walker's mother?",
+ "observation": "On the SAME SHEET as the two Hunter households, the very next dwelling is a Murphy household: Susanah Murphy 46 f, with James 16, POLLY 13, Harden 10 and William 8, all Kentucky-born. A Polly Murphy aged 13 in 1850 was born about 1837, which is a workable age for the mother of a daughter born in 1860.",
+ "evidence": [
+  "media/146_1850_Jessamine_p_both_Hunter_households.jpg",
+  "media/157_1917_Martha_E_Hunter_death_certificate.jpg",
+  "fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index"
+ ],
+ "note": "THIS IS NOT A CLAIM AND MUST NOT BE PROMOTED TO ONE. Same name is not same person \u2014 the record's own first rule. What is recorded here is only that (a) Martha's 1917 death certificate names her mother as Mary 'Polly' Murphy of Kentucky, and (b) a Polly Murphy of a plausible age lived in the dwelling immediately adjoining the Hunters in Jessamine County in 1850. Adjacency raises a question; it proves nothing. Murphy is a common surname and Jessamine County will hold several. || 3 SEP 2026 UPDATE \u2014 A NEW DISCRIMINATOR: the 1855 marriage index (ark 1:1:Q284-LY8Z) gives Mary Murphy's age as 22 at 28 June 1855 -> born ~1833. If the 1850 Polly-13 of the adjacent Murphy household were the bride, she would have been ~17-18 \u2014 possible but not what the clerk recorded. The marriage age supports a birth ~1831-1833 (beside the chart's 1831), NOT the census Polly's ~1837 and NOT the monument's 1839. The C030 adjacency lead is weakened, not killed: the certificate image (image_pending debt) will state her age again and may name a bondsman.",
+ "resolves_if": "The marriage record of William W. Walker to a Mary/Polly Murphy is located, or Martha appears in the 1870/1880 census in her parents' household with her mother's age and birthplace stated.",
+ "opened": "2026-08-30",
+ "update_1sep": "THE STONE'S DATE WAS MISREAD. It was entered as 1839; at 8x it reads 1829. The gap to this chart's 1831 is therefore TWO YEARS, not eight, which makes the stone far more likely to be hers. STILL NOT ADOPTED \u2014 two years is a real disagreement and the cemetery remains unrecorded, so the stone cannot be revisited.",
+ "subject_ahn": 35
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C032",
+ "status": "RESOLVED",
+ "severity": "high",
+ "subject_ahn": 32,
+ "subject_name": "Richmond Pearson Hunter Sr. (ahn 32)",
+ "question": "Is the Richmond Hunter whose estate was settled at Nicholasville in 1904 the same Richmond Hunter who was Levi's father?",
+ "resolution": "YES \u2014 and it is a cross-lock between two documents forty-four years apart, not an inference from a name. The 1904 estate names NANNIE JOHNS as a child and heir of the late Richmond Hunter of Jessamine County. Levi's 1948 Kokomo obituary names his surviving sisters as 'Mrs. Nannie Johns of Jessamine county, Ky., and Mrs. Ank Beaumont of Nicholasville, Ky.' The same woman, the same county, the same relationship to the same man. Levi's own 1948 death certificate independently names his father as Richmond Hunter, born Kentucky, and his mother as Palina Reynolds.",
+ "evidence": [
+  "media/122_Richmond_Hunter_Estate_1904.jpeg",
+  "media/177_Levi_L_Hunter_obituary_KokomoTribune_6Oct1948.jpg",
+  "media/158_1948_Levi_L_Hunter_death_certificate.jpg",
+  "media/146_1850_Jessamine_p_both_Hunter_households.jpg"
+ ],
+ "note": "This matters because the 1850 census sheet shows THREE Richmond Hunters in two adjoining Jessamine households. The estate file identifies which one is ours by naming a daughter that Levi's own obituary also names. Chain now standing on records at every link: Thomas (1850 census, dwelling 325) -> Richmond, aged 23 in that same dwelling -> Levi (death certificate and obituary naming Richmond and Palina) -> Eldo (1940 obituary naming his father Levi Hunter of Kokomo).",
+ "opened": "2026-08-30",
+ "closed": "2026-08-30"
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C058",
+ "status": "OPEN",
+ "severity": "low",
+ "subject_ahn": 16,
+ "subject_name": "Levi L. Hunter x Martha Ellen Walker - year of marriage",
+ "question": "Were they married on 1 December 1880 (the transcribed Jessamine County register) or in 1881 (both censuses' duration statements and her obituary)?",
+ "positions": [
+  {
+   "claim": "1 Dec 1880",
+   "support": "KYGenWeb transcription of the Jessamine County marriage register, cited in record/log.md (16 Aug 2026): 'Walker, Martha Ellen - daughter of William Walker', m. L. L. Hunter 1 Dec 1880 - a derivative source, no image held",
+   "type": "index"
+  },
+  {
+   "claim": "1881",
+   "support": "1900 census 'M 19' and 1910 census 'M1 29' (E0032); her obituary: 'united in marriage to L. L. Hunter in 1881'",
+   "type": "record"
+  }
+ ],
+ "evidence": [
+  "media/159_1900_census_Levi_Hunter_household_Center_Howard.jpg",
+  "media/161_1910_census_Levi_Hunter_household_Clay_Howard.jpg",
+  "media/269_Hunter_Martha_Ellen_obit_NoblesvilleLedger_19Oct1917.jpg"
+ ],
+ "note": "Opened by the 6 Sep 2026 audit. A December 1880 wedding and '1881' are one month apart and both may be honest; the register image decides.",
+ "resolves_if": "The Jessamine County marriage register / bond, Hunter x Walker, Dec 1880 - FamilySearch 'Kentucky, County Marriages, 1797-1954' (the same series as the standing dig's Hunter x Rentfroe bond) - captured and read.",
+ "opened": "2026-09-06"
+}
+
+--- conflicts.json
+{
+ "conflict_id": "C062",
+ "status": "EXPLAINED",
+ "severity": "low",
+ "subject_ahn": 64,
+ "subject_name": "Thomas Hunter (research context: the Nathan Hunter estate, Jessamine County)",
+ "question": "Was the first settlement of Nathan Hunter's estate made on 13 January 1853 or 13 January 1854? The entry's own heading and the clerk's certificate two pages later do not agree.",
+ "positions": [
+  {
+   "claim": "13 January 1853",
+   "support": "Will Book H 575, the heading of the entry (image 372, reading NH1853-H575-heading): 'January 13 1853'. Four blind readers in two rounds, all controls passed, none uncertain; two of them said explicitly that the final digit is a 3 and is neither a 2 nor a 5, comparing it with the 5 beside it.",
+   "type": "the entry's own date line"
+  },
+  {
+   "claim": "13 January 1854",
+   "support": "Will Book H 576, the clerk's certificate closing the same settlement (image 373, reading NH1854-H576-certificate): 'Jessamine County Court Sct MARCH COURT 1854 ... the foregoing settlement with the adm[r] of Nathan Hunter dec[d] having been returned & laid over ONE COURT for exceptions'. Both round-2 readers give 1854, one at high confidence. A settlement laid over one court and confirmed in March 1854 was returned in January 1854, not January 1853. The debit line of the 1855 settlement on Will Book I 237 refers back to 'balance on settlement January 13th 1854' - but that line is the orchestrator's screen read and has NOT been read blind, so it is named here as a lead and carries no weight until it is.",
+   "type": "the clerk's certificate on the same settlement"
+  }
+ ],
+ "evidence": [
+  "media/372_1853_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_H_p575_Mastin_Hunter_admr_debits.jpg",
+  "media/373_1854_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_H_p576_balance_and_certificate.jpg",
+  "media/374_1855_final_settlement_Nathan_Hunter_estate_Jessamine_KY_Will_Book_I_p237_distributees.jpg"
+ ],
+ "resolves_if": "The debit line at the head of the Will Book I 237 credits - 'To balance on settlement January 13th 18__' - is read blind by two strong readers. It restates the first settlement's date from the clerk's own record and will decide it. That region was not among the seven read this session and is the cheapest next read on this route.",
+ "note": "Nothing on the chart turns on this. It is recorded because the two readings are both from blind readers who were certain, on the same document, and a date carried in prose withou
+
+--- negatives.json
+{
+ "person_id": "IF9EAC749E3",
+ "ahn": 8,
+ "name": "Eldo Kern Hunter",
+ "block": 0,
+ "text": "Married Hazel Bouse 11 Mar 1922 in Tipton at twenty. Dead at 38 in rural Tipton County, 31 May 1940, leaving nine children \u2014 among them William and the newly recovered Willard Thomas Hunter (1923, Miami Co \u2013 1965, Anderson; widow Joyce). A predeceased daughter and the Thurman A. lead remain open. Seven older siblings recovered from the 1900 household; cause of death pending the certificate image. No record of any \u2018Thurman\u2019 Hunter has surfaced in any index \u2014 the documented lost brother is Willard Thomas. Glen\u2019s 2014 obituary closes the Thurman question \u2014 \u2018brothers Thurman, Robert and Willard\u2019: "
+}
+
+--- negatives.json
+{
+ "person_id": "I4670F9FD45",
+ "ahn": 64,
+ "name": "Thomas Hunter",
+ "block": 1,
+ "text": "SMALLER STONES SET: the Madison Will Book A negative was INDEPENDENTLY re-confirmed by a fresh capture (the alphabetic run HAM \u2192 HAMILTON \u2192 HARRIS admits no HUNTER; full A\u2013Z admits no TRAVIS and no RENTFRO-variant); Fayette County, Ohio dates itself correctly (formed 1 Mar 1810 from Highland AND Ross) and its Peter+Mildred+Judith deed stays gated to the free web \u2014 browser and film routes queued; the Old Tryon 2023 \"Ren\" pages remain the one unopened Gen-IX shelf (the 2025 index format was captured for method); Fred Hunter Boyer's interment date stayed negative on the funeral-home route (a Mari"
+}
+
+--- negatives.json
+{
+ "person_id": "I4670F9FD45",
+ "ahn": 64,
+ "name": "Thomas Hunter",
+ "block": 5,
+ "text": "WHAT THE SWEEP CLOSED AND OPENED: (1) The post-1835 Rentfroe settlement/distribution is NOT online anywhere \u2014 Google Books, SAMPUBCO, and the Kentucky appellate digests are all negative \u2014 so the one record that could name \"Polly Hunter, distributee\" lives only at the Madison County courthouse or on the FamilySearch settlements film. It stays the \u21161 Generation-VIII target. One adjacent find, a Knox County deed among the allied Land\u2013Rentfroe families (Cumberland River waters), names Joseph Rentfroe \u00d7 Mildred and Peter Rentfroe Jr \u00d7 Judith \u2014 but NOT Polly; filed as kin-context, LEAD only. (2) The"
+}
+
+--- negatives.json
+{
+ "person_id": "I4670F9FD45",
+ "ahn": 64,
+ "name": "Thomas Hunter",
+ "block": 9,
+ "text": "A CLEAN NEGATIVE THAT POINTS THE RIGHT WAY: the Jessamine County marriage transcription 1785\u20131805 contains exactly THREE Hunter entries (Elizabeth \u00d7 John Boatman 1800; Joseph \u00d7 Sarah Coleman 1800; one further Hunter bride) and NO John Hunter \u00d7 Rachel Travis \u2014 consistent with the 1797 marriage belonging to Madison County, and another brick in the wall separating the unrelated 1779 Jessamine pioneer Hunters (Young's 1898 history, pp. 42\u201344: John, Jacob, Samuel, arrived spring 1779, their father dead at Boonesborough) from this Madison County family."
+}
+
+--- negatives.json
+{
+ "person_id": "I4670F9FD45",
+ "ahn": 64,
+ "name": "Thomas Hunter",
+ "block": 14,
+ "text": "TEAM A, 12 Aug 2026. THE JACOB HUNTER THEORY IS NOW LEANING THE WRONG WAY. The obvious candidate for Thomas\u2019s father has always been JACOB HUNTER, the Jessamine pioneer of 1779 \u2014 a Revolutionary soldier who guarded Boone\u2019s Station, rode with George Rogers Clark, and helped bury the dead after Blue Licks, and who has a Kentucky state historical marker to prove it. But his documented children were all born after 1820, and his marriages are recorded in 1821 and 1831. Thomas was born about 1800. The arithmetic does not work. Not disproven \u2014 an earlier, unrecorded family is possible \u2014 but no longer"
+}
+
+--- negatives.json
+{
+ "negative_id": "N038",
+ "date": "2026-09-04",
+ "searched_for": "Thomas Hunter (ahn 64, b. ~1800, Jessamine Co. farmer by 1840/1850) or any Hunter kin as a land patent grantee in Jessamine or Madison County",
+ "where": "Kentucky Land Office, County Court Orders patent series (web.sos.ky.gov/land/ccorders.aspx), grantee contains 'Hunter' \u2014 all 32 results read",
+ "result": "NOT FOUND as relevant: all 32 Hunter grants in the CCO series (from 1835) are in OTHER counties (Cumberland, Clinton, Adair, Todd, Floyd, Caldwell, Breathitt, Morgan, Clay, Livingston, Perry, Elliott, Russell); NONE in Jessamine or Madison; NO Thomas Hunter at all. Thomas's $1500 farm (1850 census) was private-market land, not a state patent.",
+ "next": "Jessamine deeds (grantee/grantor indexes via FS catalog or the county) remain the land route for Thomas's acquisition chain; the Madison-Co. Hunter wills (John/Harmon) remain the kinship route.",
+ "source_ids": [
+  "media/310_KY_LandOffice_CCO_Hunter_grants_32_results_none_Jessamine.jpg"
+ ],
+ "note": "The 32-result page screenshotted in full (media/310)."
+}
+
+--- negatives.json
+{
+ "negative_id": "N044",
+ "date": "2026-09-08",
+ "searched_for": "A THOMAS HUNTER (ahn 64, b. c. 1800 Jessamine County) among the heirs or distributees named in the settlements of the estate of SAMUEL HUNTER SENIOR (will 29 Nov 1848, image 364): the two settlement references the General Index to Wills gives for 'Hunter, Sam'l' (image 348) - Will Book H page 108 and page 328 - read in full, with the continuation on page 329. This is route RT0016 worked to its own confirm/kill condition.",
+ "where": "Ancestry collection 9066 ('Kentucky, U.S., Wills and Probate Records, 1774-1989'), browse Jessamine County will books H-I, media 004818852: frame 87 (pages 107-108), frame 204 (pages 327-328) and frame 205 (pages 329-330), captured at native resolution 8 Sep 2026 03:31-03:36 ET after RT0016 was written (7 Sep 21:37 ET); bracket frames 86, 88, 89, 203 and 206 were captured to fix the pagination and hold no Hunter entry (not read blind, not claimed). The three registered images are byte-identical copies of the captures the engine runs were made on (scratch/jess_pr_HI_img087/204/205.jpg). Every unit below was read by cowork-opus AND cowork-fable under three same-hand word controls; fourteen runs, fourteen passes.",
+ "result": "[STRONG: 3/3 units read by a strong reader] Page 108 (25 Mar 1850, confirmed May Court 1850) is the administrator's interim account - Samuel R. Hunter, admr - and names only creditors, commissioners and the clerk: no heir, no Thomas. Page 328 (4 Nov 1851, continued on 329, confirmed December Court 1851) is the final settlement and DOES name the distributees: 'By distributed to Daniel Hunter $33.00, Archibald Goin $33.00, Harrison Posey $33.00, Enoch Hunter $33.00, Jessa [Jesse] Hunter $33.00', then fees and commission to a total of $175.75 3/4 against the $170.27 3/4 balance. Both strong readers give the same five names. NO THOMAS HUNTER IS NAMED AMONG THE DISTRIBUTEES OF THE PERSONALTY, and the settlement states that no person interested in the estate was resident in Jessamine County in November 1851. RT0016's kill condition ('both settlement pages captured and read and enumerate the heirs without a Thomas among them') is met on its own terms. WHAT THAT DOES AND DOES NOT ESTABLISH: the will left the personalty 'Equally divided amongst the other Children' after saying that some children had already received more than others and were to be placed on an equality at the final settlement - so a son fully advanced in his father's lifetime could l
+
+--- negatives.json
+{
+ "negative_id": "N045",
+ "date": "2026-09-08",
+ "searched_for": "A THOMAS HUNTER (ahn 64, b. c. 1800 Jessamine County), or any link to SAMUEL HUNTER SENIOR, among the persons named in the two settlements of the estate of JOHN HUNTER decd that the General Index to Wills cites (image 347: Settlements F 290; image 348: Settlements G 217), read in full with their continuations on F 291 and G 218. This is route RT0017 worked to its own confirm/kill condition, the second of the two Jessamine Hunter probate candidates named by the standing dig.",
+ "where": "Ancestry collection 9066, browse Jessamine County will books F-G, media 004818851: frame 184 (pages 289-290) and frame 185 (pages 291-292), captured 8 Sep 2026 05:29-05:31 ET after RT0017 was written (7 Sep 21:37 ET); frame 489 (pages 216-217), captured 6 Sep 2026 02:48 ET under RT0002; frame 490 (pages 218-219), captured 8 Sep 2026 05:31 ET under RT0017. The page numbers were read off the frames. The four registered images are byte-identical copies of the captures the engine runs were made on (scratch/jess_pr_FG_img184/185/489/490.jpg). Every unit below was read by cowork-opus AND cowork-fable under three same-hand word controls; twelve runs, twelve passes.",
+ "result": "[STRONG: 4/4 units read by a strong reader] F 290-291 (settlement made 23 Mar 1840, certified 17 Aug 1840, approved Sept Court 1840) is the account of ANN HUNTER, administratrix of John Hunter decd, made at the instance of HIRAM B. STAFFORD 'one of the heirs', with MOSES HUNTER present as an heir and Henry M. Chrisman acting for Ann under power of attorney; the whole balance, $2456.77, stayed in the administratrix's hands and no distribution is recorded. G 217-218 (17 Jan 1846, confirmed March Court 1846) is the account of MOSES HUNTER, administrator de bonis non, of the hire of the estate's slaves in 1844-45, with two receipts out of the balance: JOHN PORTWOOD $29.44 and JOHN HUNTER $14.72. The persons named in connection with the family across the four pages are Hiram B. Stafford, Ann Hunter (interlined: Jno Portwood - she had become his wife), Moses Hunter, John Portwood and a John Hunter; the money received in 1840 came from H. M. Chrisman and James Soper, whose title is read Comt./Cont. by all four readers of it. NO THOMAS HUNTER IS NAMED ON ANY OF THE FOUR PAGES, AND NOTHING ON THEM CONNECTS THIS JOHN HUNTER TO SAMUEL HUNTER SENIOR. RT0017's kill condition ('both pages are captured and read and name no Thomas and no link to Samuel') i
+
+--- negatives.json
+{
+ "negative_id": "N046",
+ "date": "2026-09-09",
+ "searched_for": "A THOMAS HUNTER (ahn 64, b. c. 1800 Jessamine County) among the persons who took a share of the estate of NATHAN HUNTER decd of Jessamine County, Kentucky - the third and last Jessamine Hunter estate the General Index to Wills letter H (image 349) cites, and the only one of the three whose settlements actually distribute the personalty among named heirs. This is route RT0020 worked to its own confirm/kill condition.",
+ "where": "Ancestry collection 9066, browse Jessamine County will books H-I, media 004818852: frame 330 (pages 574-575) and frame 331 (pages 576-577) for the first settlement, frame 492 (pages 236-237) and frame 493 (pages 238-239) for the final settlement. All four frames were captured 8 Sep 2026 15:23-15:26 ET, after RT0020 was written at 15:18:59 ET (check P). The registered images are byte-identical copies of the captures the engine runs were made on. Each of the seven units below was read BLIND by cowork-opus AND cowork-fable in TWO independent rounds - 28 runs, 84 controls, 84 passed, none void - and each was logged through look.py at twice native resolution.",
+ "result": "[STRONG: 7/7 units read by a strong reader] The estate of Nathan Hunter decd was administered by MASTIN HUNTER and settled twice. The first settlement (Will Book H 575-576, dated 13 January 1853 in its heading and confirmed March Court 1854) charges the administrator with $615.68 and credits him $274.83, leaving $340.85 in his hands and distributing nothing. The final settlement (Will Book I 237-238, 27 September 1855, confirmed November Court 1855) spends that balance, and from voucher 15 the clerk heads the credits 'DISTRIBUTED TO'. The distributees, in the order written, are: R C FAIN, WM GIBNEY, JOHN BURDINE, ATHA HUNTER, MASTIN FAIN, R C FAIN, WM HUNTER, JOHN BURDINE, MASTIN FAIN, JOHN COBB, WM GIBNEY. All four blind readers of that block give the same eleven lines in the same order with the same voucher numbers. ** NO THOMAS HUNTER IS AMONG THE DISTRIBUTEES OF NATHAN HUNTER'S ESTATE, AND NO THOMAS HUNTER IS NAMED ANYWHERE IN THE SEVEN READ UNITS. ** RT0020's kill condition - 'both settlement pages are captured and read and enumerate the distributees without a Thomas among them' - is met on its own terms. WHAT THAT DOES AND DOES NOT ESTABLISH: this closes Nathan Hunter as a candidate father for ahn 64 only so far as a distribution can. A child already advanced in the parent's lifetime, or dead bef
+
+--- negatives.json
+{
+ "negative_id": "N047",
+ "date": "2026-09-17",
+ "searched_for": "A THOMAS HUNTER (ahn 64, b. c. 1800 Kentucky) among the children or legatees named in the LAST WILL AND TESTAMENT OF MOSES HUNTER of Jessamine County, Kentucky (Will Book I p. 185, dated 30 June 1855, proven August Court 1855) - the fifth of the five Hunter estates the county's own General Index to Wills letter H cites before 1860, and the only one of the five that had never been opened. Route RT0019 wrote its kill condition in advance: 'the will is captured and read by two strong readers and names no Thomas Hunter'.",
+ "where": "Ancestry collection 9066 ('Kentucky, U.S., Wills and Probate Records, 1774-1989'), browse Jessamine County will books H-I, media 004818852, frame 466 (pages 184-185), captured 8 Sep 2026 06:53:25 ET at 5186x3925 after RT0019 was written (8 Sep 06:48:43 ET). One region is enumerated in coverage.units; nothing outside it is claimed.",
+ "result": "[STRONG: 1/1 units read by a strong reader]",
+ "what_was_found": "The certified band is the clause enumerating the testator's children. Both required reader families, blind and independently, and then BOTH AGAIN on a 2x re-render, name the same six persons and no others: JAMES A, ROBERT H and RYLA[N?] D. (the three given a hundred dollars extra on condition they never touch intoxicating spirits, to be paid on arriving at maturity); SARAH A PHELPS and KITTY WHITSITE (the two against whose shares advances are charged in the testator's own account book); and MR WHITSITE, named as the testator's son-in-law. NO THOMAS appears. The clause also fixes the GENERATION, which is what makes the absence decisive rather than merely negative: the testator directs that his children 'all receive their share on arriving at maturity', and elsewhere on the same leaf that his estate not be divided until the youngest is twenty one years of age. A man whose youngest child was still under 21 in 1855 cannot be the father of a son born about 1800, so Moses Hunter is excluded on the document's own chronology as well as on its list of names. Recorded as a LEAD and not as evidence, because they were not read blind: page 192 of the same volume carries the widow's relinquishment of this will's provision in favour of her dower, and the executors are named lower on page 185.",
+ "what_this_bounds": "ONLY the legatee clause of this one will, the single region enumerated in coverage.units. It says nothing about the remainder of page 185 (the bequest to the wif
+

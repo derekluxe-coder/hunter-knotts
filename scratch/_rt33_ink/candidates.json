@@ -1,0 +1,56 @@
+[
+ {
+  "name": "rt33ink_L0W0",
+  "native_box": [
+   612,
+   2592,
+   923,
+   2838
+  ],
+  "native_size": [
+   311,
+   246
+  ],
+  "pad": {
+   "x": 8,
+   "top": 18,
+   "bottom": 18
+  },
+  "gap_to_line_above": 40,
+  "gap_to_line_below": 40,
+  "pen_threshold": 110,
+  "edge_ink_fraction": {
+   "top": 0.0,
+   "bottom": 0.0214,
+   "left": 0.1091,
+   "right": 0.0332
+  }
+ },
+ {
+  "name": "rt33ink_L0W1",
+  "native_box": [
+   917,
+   2597,
+   1562,
+   2838
+  ],
+  "native_size": [
+   645,
+   241
+  ],
+  "pad": {
+   "x": 8,
+   "top": 18,
+   "bottom": 18
+  },
+  "gap_to_line_above": 40,
+  "gap_to_line_below": 40,
+  "pen_threshold": 110,
+  "edge_ink_fraction": {
+   "top": 0.5643,
+   "bottom": 0.5026,
+   "left": 0.0339,
+   "right": 0.0401
+  }
+ }
+]

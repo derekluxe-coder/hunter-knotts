@@ -1,0 +1,27 @@
+{
+ "requested_model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+ "answered_by": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+ "endpoint": "https://api.deepinfra.com/v1/openai",
+ "purpose": "draft",
+ "script": null,
+ "images": [
+  {
+   "path": "C:\\Users\\derek\\hunter-knotts\\scratch\\_skeptic_ow\\t1.png",
+   "bytes": 94,
+   "sha1": "515b87d876ebf69b"
+  }
+ ],
+ "prompt_sha1": "f4d3447e84555d46",
+ "prompt_file": null,
+ "http_status": 200,
+ "finish_reason": "stop",
+ "tokens": {
+  "prompt": null,
+  "completion": null,
+  "total": null
+ },
+ "cost_usd": 0.0021,
+ "cost_source": "api.estimated_cost",
+ "read_at": "2026-09-16T21:59:52+00:00",
+ "LANE_NOTE": "OPEN-WEIGHTS LANE (Qwen3-VL via DeepInfra). Derek's order 16 Sep 2026: may DRAFT anything and may take the second-vote seat on EASY material only. Hard German Kurrent certification requires cowork-fable ALWAYS. Never a silent substitute, never a sole certifier."
+}

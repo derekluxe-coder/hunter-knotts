@@ -1,0 +1,140 @@
+{
+ "G.rows_len": 1900,
+ "G.header_rows": 1900,
+ "G.params": "{\"cm_limit\": 7, \"group\": \"A\", \"overlapLimit\": 45000}",
+ "G.min_shared_cm": 20.1,
+ "G.max_shared_cm": 400.5,
+ "G.top_largest": 107.4,
+ "G.rows_below_20": 0,
+ "G.rows_below_7": 0,
+ "G.1900_div_100": 19.0,
+ "G.Y_publishers": 307,
+ "G.MT_publishers": 579,
+ "G.Y_M167_count": 3,
+ "G.Y_M167_cms": [
+  39.2,
+  28.1,
+  20.8
+ ],
+ "G.Y_M167_labels": [
+  "R-M167"
+ ],
+ "G.Y_SRY2627_count": 0,
+ "G.Y_upstream_count": 2,
+ "G.Y_upstream_labels": [
+  [
+   "R-Z198",
+   1
+  ],
+  [
+   "R-Z209",
+   1
+  ]
+ ],
+ "F19.Y_SRY2627_count": 2,
+ "F19.Y_SRY2627_cms": [
+  17,
+  10
+ ],
+ "F19.Y_M167_count": 0,
+ "G.MT_exact_H13a1a1": 0,
+ "G.MT_strictly_inside": 5,
+ "G.MT_inside_cms": [
+  26.8,
+  26.3,
+  23.3,
+  23.0,
+  21.8
+ ],
+ "G.MT_H13star_total": 10,
+ "G.MT_H13star_breakdown": [
+  [
+   "H13a1a",
+   4
+  ],
+  [
+   "H13a1a1a",
+   5
+  ],
+  [
+   "H13a1d",
+   1
+  ]
+ ],
+ "F19.MT_H13star": 13,
+ "F19.MT_exact": 1,
+ "F19.MT_inside": 7,
+ "F19.MT_inside_breakdown": [
+  [
+   "H13a1a1a",
+   6
+  ],
+  [
+   "H13a1a1b",
+   1
+  ]
+ ],
+ "G.X_rows": 2,
+ "G.X_distinct_signatures": 1,
+ "G.X_signature_values": [
+  [
+   293.1,
+   40.7,
+   2.80659,
+   14.0,
+   14.0
+  ]
+ ],
+ "G.X_distinct_kits": 2,
+ "G.X_distinct_names": 2,
+ "F19.X_rows": 11,
+ "F19.max_sharedDna": 424,
+ "F19.top_longestBlock": 115,
+ "TOP.surname_key_equal_G_vs_F": true,
+ "TOP.delta_cM": 23.5,
+ "TOP.delta_pct_of_F": 5.54,
+ "NOTE.400cM_regex_found": true,
+ "NOTE.found_in_file": "record/persons.json",
+ "NOTE.surname_matches_G_top": true,
+ "NOTE.surname_matches_F_top": true,
+ "G.rows_ge_100": 5,
+ "G.rows_ge_100_cms": [
+  400.5,
+  293.1,
+  293.1,
+  251.4,
+  101.3
+ ],
+ "F19.rows_ge_100": 1,
+ "F19.total_reported": 8927,
+ "F19.header_rows": 8842,
+ "F19.len_records": 8842,
+ "F19.shortfall": 85,
+ "F04.totalCount": 8919,
+ "F04.match_count": 8919,
+ "F04.len_matches": 8919,
+ "F04.header_consistent": true,
+ "FT.n": "04=8919 19=8842 MOVED",
+ "FT.ypub": "04=3124 19=3107 MOVED",
+ "FT.mtpub": "04=1501 19=1495 MOVED",
+ "FT.surnlists": "04=3473 19=3447 MOVED",
+ "FT.ge20": "04=862 19=855 MOVED",
+ "FT.h13": "04=13 19=13 unchanged",
+ "FT.top": "04=424 19=424 unchanged",
+ "FT.termy": "04=2 19=2 unchanged",
+ "FT.exacth": "04=1 19=1 unchanged",
+ "FT.x": "04=11 19=11 unchanged",
+ "FT.bucket": "04=0 19=0 unchanged",
+ "FT.segs": "04=0 19=0 unchanged",
+ "FT.net_row_loss": 77,
+ "G.dup_sig_groups": 110,
+ "G.dup_excess_rows": 136,
+ "G.dup_groups_sharing_name_token": 57,
+ "FT.has_generation_field": false,
+ "G.rows_lt2_tokens": 609,
+ "G.rows_0_tokens": 5,
+ "G.rows_with_surnames_field": 0,
+ "G.row_has_lastName_field": false,
+ "G.row_has_maternalAncestorName": false,
+ "record.walk_digest_pathplusbytes": "3e709c834b6b19b3a0585c56b2daae69"
+}

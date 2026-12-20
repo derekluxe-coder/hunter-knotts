@@ -1,0 +1,38 @@
+I read the one path given (`item.jpg`). Two notes before the transcription, so the record is straight:
+
+- **No control images were provided.** The prompt's control list is empty (`First read the CONTROL images ()`), and only `item.jpg` exists at the path supplied. I have nothing to calibrate against.
+- **There is no `t1.jpg`** on disk beside me either; the only file named is `item.jpg`, so I treated it as the target crop. I did not go looking for other files, per your instruction to use Read only.
+
+## What is actually on the pixels
+
+The crop is a badly faded / very low-contrast scan, 2632×848. The printed ruling is itself only a dotted gray trace. I can locate the structure:
+
+- A printed horizontal rule across the top at roughly y≈170 (displayed coords), and a second printed horizontal rule at roughly y≈485. The row band between them is the target row.
+- Printed vertical cell rules at approximately x≈270, 835, 1300, 1620, 1930 — giving about five or six cells across the crop, the leftmost and rightmost both cut off by the crop edge.
+
+### Handwriting, cell by cell, left to right (target row, between the two rules)
+
+1. **Cell 1 (x 0–270, cut by left edge):** one steep diagonal stroke with a short crossing stroke, entering from off-crop. A fragment of a letter, not a whole character. **[?]** — unresolvable.
+2. **Cell 2 (x 270–835):** the only cell with what is clearly a *word*. Very pale gray cursive: a tall looped ascender at the start, a descending loop after it, then two or three low connected letters trailing to the right, ending in a small terminal hook. I can count roughly 4–7 letter-positions but I cannot resolve a single letter with confidence — the stroke density is at or below the scan's noise floor. **[?][?][?][?][?]** — unresolvable. I will not fit a name to it.
+3. **Cell 3 (x 835–1300):** two or three disconnected faint marks in the upper half and a short horizontal dash mid-cell. No letterform closes. **[?]** — unresolvable. **No month abbreviation is legible here or anywhere in the crop.**
+4. **Cell 4 (x 1300–1620):** a single small faint mark near the baseline, roughly "r"- or "c"-shaped. **[?]** — unresolvable.
+5. **Cell 5 (x 1620–1930):** one faint diagonal stroke, upper half of the cell. **[?]** — unresolvable.
+6. **Cell 6 (x 1930+, cut by right edge):** a faint stroke entering from off-crop. **[?]** — unresolvable.
+
+### Numerals
+
+**No numeral in this crop resolves.** I can see that some cells hold marks, but not one of them closes into a digit I can name, and I am not completing any partial stroke into a plausible digit. Every digit position is therefore **[?]**.
+
+### Containment between the two printed rules
+
+**No — the writing is not wholly contained between the two printed rules.** Several strokes cross them:
+- The upper rule (y≈170) is crossed by descenders coming down from the row *above*: a hooked stroke at x≈140, a heavy comma-like descender at x≈820 (the darkest mark in the crop), and further strokes near x≈1400, x≈1760 and x≈1940.
+- The lower rule (y≈485) is crossed by a heavy stroke pair at x≈855–945 that continues below the rule, and by faint ascenders rising from the row *below* around x≈420 and x≈960.
+
+So the band contains ink belonging to the adjacent rows on both sides, and at least one stroke originating in the target band runs through the lower rule.
+
+### Honest bottom line
+
+The scan contrast in this crop is too low for letter-level reading. What I can report is structure (cell count, rule positions, where ink exists) — not content. I am not going to produce a name, a month, or a digit string from these strokes, because anything I wrote would be invention rather than transcription.
+
+FINAL CONTROLS: (none supplied — control list was empty) | TARGET: unresolvable | CONFIDENCE: low

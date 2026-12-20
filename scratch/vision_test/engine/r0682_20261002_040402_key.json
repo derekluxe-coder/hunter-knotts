@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Pennsylvania",
+   "name": "p",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Elizabeth",
+   "name": "e",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "This image is the top of a printed population schedule: printed headings with handwritten entries written on the blank lines and in boxes. Transcribe every HANDWRITTEN entry exactly as written, each one together with the printed words immediately before it that say what it is (for example 'County: <entry>'). Include handwritten numbers in boxes and margins and any signature. Do not transcribe the long printed notes or instructions. Keep spelling, capitals, abbreviations and ditto marks exactly as written (write a ditto mark as \"). If a small number or word is written above, below or beside a main entry (for example a correction), give it too, in braces {like this}, next to the entry it belongs to. Mark any character you cannot resolve with [?] and give the alternatives you see in brackets, e.g. [3/8]. Never guess a whole word or name: write [illegible] instead. If a row is cut by an edge of the image, transcribe what is visible and say it is cut."
+  }
+ },
+ "NOT_FOR_READER": true
+}

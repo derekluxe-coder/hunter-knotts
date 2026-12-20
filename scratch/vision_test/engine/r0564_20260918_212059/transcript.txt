@@ -1,0 +1,38 @@
+No control images were supplied with this task. Only one file was given, item.jpg, so there are no control words to calibrate on. What follows is read from that single image.
+
+**Printed label**
+
+- The crop actually contains parts of two form lines. Above the target line, the tail of a line reads `r` at the far left edge (cut off), a rule, and a handwritten mark that is cut off at the top of the image, so it will not resolve. Below that rule is the printed caption `(State or Country.)`.
+- The target line's own printed label, at the far left, reads `other`. It is cut off at the left edge, so the letters before it are not visible. The full printed word is not determinable from the pixels.
+
+**Handwritten entry, letter by letter**
+
+The entry contains two separate words, with a clear gap between them.
+
+Word 1 (four to five strokes after the capital):
+1. Capital letter: a large closed oval with a downstroke at its right side. I read it as `A`, with `Q`[?] and `O`[?] as visible alternatives because of the tail.
+2. A pair of minims joined together. The tops are rounded and the bottoms are cupped. I read `n`[u?].
+3. A second pair of minims of the same form. I read `n`[u?].
+4. A small closed loop finishing the word, opening to the right. I read `e`.
+
+So word 1 reads `A[n/u][n/u]e`. The minims do not resolve cleanly between arches and cups on this microfilm, so I do not pick between them.
+
+Word 2 (six letter positions):
+1. First letter: a tall stroke with a loop at its top and a horizontal stroke crossing it. I read `T`[F?]. A `C` reading does not match the crossing stroke, so I do not offer it.
+2. A small round closed letter. I read `o`.
+3. Two or three joined minims with pointed tops. I read `rr`[n?][w?].
+4. A small closed bowl. I read `a`.
+5. Final letter: a tall ascender with a narrow loop that finishes high, to the upper right, well above the line. I read `d`[l?].
+
+So word 2 reads `T[F?]o[rr/n/w]a[d/l?]`.
+
+**Shape of the first letter of each word**
+
+- Word 1 first letter: the stroke starts low at the left, rises in a long sweeping curve up and over to the right, comes back down the right side, and closes the oval near where it started. A short tail hangs from the lower right. It is closed, not crossed, and finishes on the baseline.
+- Word 2 first letter: the stroke starts at the upper left with a small loop, drops as a near-vertical stem to the baseline, and is crossed high by a horizontal stroke that extends to the left of the stem. It is crossed, not closed, and finishes at the baseline before joining the next letter.
+
+**Word count:** two.
+
+**Cut edges:** the line is cut off at the left edge, where the printed label is truncated. The image is also cut at the top, where a handwritten mark from the line above is truncated.
+
+FINAL CONTROLS:  | TARGET: A[n/u][n/u]e T[F?]o[rr/n/w]a[d/l?] | CONFIDENCE: low

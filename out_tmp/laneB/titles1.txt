@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\users\derek\hunter-knotts\out_tmp\laneB\nac_titles.py", line 2, in <module>
+    import json, sys, time, urllib.parse, urllib.request
+  File "C:\Users\derek\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 106, in <module>
+    from .decoder import JSONDecoder, JSONDecodeError
+  File "C:\Users\derek\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 3, in <module>
+    import re
+  File "C:\Users\derek\AppData\Local\Programs\Python\Python310\lib\re.py", line 124, in <module>
+    import enum
+  File "C:\users\derek\hunter-knotts\out_tmp\laneB\enum.py", line 1, in <module>
+    import urllib.request, urllib.parse, json, time
+  File "C:\Users\derek\AppData\Local\Programs\Python\Python310\lib\urllib\request.py", line 88, in <module>
+    import http.client
+  File "C:\Users\derek\AppData\Local\Programs\Python\Python310\lib\http\__init__.py", line 1, in <module>
+    from enum import IntEnum
+ImportError: cannot import name 'IntEnum' from partially initialized module 'enum' (most likely due to a circular import) (C:\users\derek\hunter-knotts\out_tmp\laneB\enum.py)

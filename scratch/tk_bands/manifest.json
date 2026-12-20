@@ -1,0 +1,424 @@
+{
+ "determinism_rule": "run 2 = the two bands with the most TextLines in run 1 summed over both models; ties broken by manifest order. Selection is on line production, never on agreement.",
+ "credit_cap_this_run": 15,
+ "items": [
+  {
+   "id": "BND1",
+   "kind": "band",
+   "step": "3",
+   "frame": "scratch/matricula/03168_03_0009R.jpg",
+   "native_box": [
+    0,
+    480,
+    1200,
+    1100
+   ],
+   "scale": 1,
+   "staged": "scratch\\tk_bands\\staged\\BND1.jpg",
+   "staged_px": [
+    1200,
+    620
+   ],
+   "sha1": "4cc8dc207fb87fecabbe7784d2cbc8178ecf6d97",
+   "overlaps_target_band": false,
+   "words": [
+    {
+     "card": "ctrl_20260912_153106_00",
+     "expect": "Nicolaus",
+     "native_box": [
+      264,
+      886,
+      429,
+      1071
+     ],
+     "band_box": [
+      264,
+      406,
+      429,
+      591
+     ],
+     "pool": "transcript-derived"
+    },
+    {
+     "card": "ctrl_20260912_153106_01",
+     "expect": "Hofmann",
+     "native_box": [
+      447,
+      886,
+      636,
+      1051
+     ],
+     "band_box": [
+      447,
+      406,
+      636,
+      571
+     ],
+     "pool": "transcript-derived"
+    },
+    {
+     "card": "ctrl_20260913_220936_03",
+     "expect": "Barbara",
+     "native_box": [
+      875,
+      596,
+      1111,
+      739
+     ],
+     "band_box": [
+      875,
+      116,
+      1111,
+      259
+     ],
+     "pool": "transcript-derived"
+    },
+    {
+     "card": "ctrl_20260913_220936_05",
+     "expect": "Kaspar",
+     "native_box": [
+      914,
+      702,
+      1072,
+      829
+     ],
+     "band_box": [
+      914,
+      222,
+      1072,
+      349
+     ],
+     "pool": "transcript-derived"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.0417,
+    "ink_left": 0.0459,
+    "ink_right": 0.0375
+   },
+   "note": "four control words in one band. Right edge held at x=1200 because x>=1200 is the step-3 target band; two of the four sit on lines that are therefore CLIPPED at the band's right edge, which is reported, not hidden. Nicolaus/Hofmann come from cards whose images were never cut (only their CLAHE witnesses were), so those two expects could not be tested at all on 17 Sep."
+  },
+  {
+   "id": "BND2",
+   "kind": "band",
+   "step": "1",
+   "frame": "scratch/matricula/216_folio97_1777.jpg",
+   "native_box": [
+    0,
+    880,
+    1600,
+    1340
+   ],
+   "scale": 1,
+   "staged": "scratch\\tk_bands\\staged\\BND2.jpg",
+   "staged_px": [
+    1600,
+    460
+   ],
+   "sha1": "90586510904db9eda1c70468af528093f2d48bd4",
+   "overlaps_target_band": false,
+   "words": [
+    {
+     "card": "ctrl_20260913_175857_01",
+     "expect": "Ibidem",
+     "native_box": [
+      246,
+      943,
+      445,
+      1140
+     ],
+     "band_box": [
+      246,
+      63,
+      445,
+      260
+     ],
+     "pool": "transcript-derived"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.2202,
+    "ink_left": 0.2891,
+    "ink_right": 0.1512
+   },
+   "note": "left page of the step-1 folio; the step-1 target band is x1840-2820, so there is no horizontal overlap at all."
+  },
+  {
+   "id": "BND3",
+   "kind": "band",
+   "step": "1",
+   "frame": "scratch/matricula/03160_08_0027.jpg",
+   "native_box": [
+    1450,
+    760,
+    2994,
+    1220
+   ],
+   "scale": 1,
+   "staged": "scratch\\tk_bands\\staged\\BND3.jpg",
+   "staged_px": [
+    1544,
+    460
+   ],
+   "sha1": "a4ee16fab61146db01ec7972cdd93a44f3690707",
+   "overlaps_target_band": null,
+   "words": [
+    {
+     "card": "ctrl_20260914_194511_00",
+     "expect": "Dominico",
+     "native_box": [
+      2229,
+      887,
+      2395,
+      945
+     ],
+     "band_box": [
+      779,
+      127,
+      945,
+      185
+     ],
+     "pool": "ink-only"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.2137,
+    "ink_left": 0.1217,
+    "ink_right": 0.3057
+   },
+   "note": "a DIFFERENT frame from any target band, so outside it trivially. This is one of only two ink-only expects in the whole pool. Re-checked by eye at 5x on 17 Sep before staging: the word carries a clear -ico tail with a dotted i, so 'Dominico' stands."
+  },
+  {
+   "id": "BND4",
+   "kind": "band",
+   "step": "2",
+   "frame": "scratch/matricula/225_folio43_1779.jpg",
+   "native_box": [
+    1000,
+    1080,
+    2700,
+    1540
+   ],
+   "scale": 1,
+   "staged": "scratch\\tk_bands\\staged\\BND4.jpg",
+   "staged_px": [
+    1700,
+    460
+   ],
+   "sha1": "7603c0f145fab672b9140fb4b7a82328cadc562f",
+   "overlaps_target_band": false,
+   "words": [
+    {
+     "card": "ctrl_20260915_013810_00",
+     "expect": "Mechenried",
+     "native_box": [
+      1483,
+      1261,
+      1689,
+      1350
+     ],
+     "band_box": [
+      483,
+      181,
+      689,
+      270
+     ],
+     "pool": "ink-only"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.137,
+    "ink_left": 0.0862,
+    "ink_right": 0.1879
+   },
+   "note": "a LOWER entry on the step-2 frame; the step-2 target band is y560-985 and this band starts at y1080. The other ink-only expect."
+  },
+  {
+   "id": "BND1x3",
+   "kind": "band",
+   "step": "3",
+   "frame": "scratch/matricula/03168_03_0009R.jpg",
+   "native_box": [
+    0,
+    480,
+    1200,
+    1100
+   ],
+   "scale": 3,
+   "staged": "scratch\\tk_bands\\staged\\BND1x3.jpg",
+   "staged_px": [
+    3600,
+    1860
+   ],
+   "sha1": "e51c323b07807d201e5e34fd458556e325f8ab47",
+   "overlaps_target_band": false,
+   "words": [
+    {
+     "card": "ctrl_20260912_153106_00",
+     "expect": "Nicolaus",
+     "native_box": [
+      264,
+      886,
+      429,
+      1071
+     ],
+     "band_box": [
+      792,
+      1218,
+      1287,
+      1773
+     ],
+     "pool": "transcript-derived"
+    },
+    {
+     "card": "ctrl_20260912_153106_01",
+     "expect": "Hofmann",
+     "native_box": [
+      447,
+      886,
+      636,
+      1051
+     ],
+     "band_box": [
+      1341,
+      1218,
+      1908,
+      1713
+     ],
+     "pool": "transcript-derived"
+    },
+    {
+     "card": "ctrl_20260913_220936_03",
+     "expect": "Barbara",
+     "native_box": [
+      875,
+      596,
+      1111,
+      739
+     ],
+     "band_box": [
+      2625,
+      348,
+      3333,
+      777
+     ],
+     "pool": "transcript-derived"
+    },
+    {
+     "card": "ctrl_20260913_220936_05",
+     "expect": "Kaspar",
+     "native_box": [
+      914,
+      702,
+      1072,
+      829
+     ],
+     "band_box": [
+      2742,
+      666,
+      3216,
+      1047
+     ],
+     "pool": "transcript-derived"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.0416,
+    "ink_left": 0.0458,
+    "ink_right": 0.0374
+   },
+   "note": "SCALE CONTRAST ONLY: byte-for-byte the same crop as BND1, resampled x3 (the step's own scale). Never reported as a second reading of the material -- it is one variable against BND1."
+  },
+  {
+   "id": "BND3x3",
+   "kind": "band",
+   "step": "1",
+   "frame": "scratch/matricula/03160_08_0027.jpg",
+   "native_box": [
+    1450,
+    760,
+    2994,
+    1220
+   ],
+   "scale": 3,
+   "staged": "scratch\\tk_bands\\staged\\BND3x3.jpg",
+   "staged_px": [
+    4632,
+    1380
+   ],
+   "sha1": "caa6188c994252359b6acbf6b32e499b854e261e",
+   "overlaps_target_band": null,
+   "words": [
+    {
+     "card": "ctrl_20260914_194511_00",
+     "expect": "Dominico",
+     "native_box": [
+      2229,
+      887,
+      2395,
+      945
+     ],
+     "band_box": [
+      2337,
+      381,
+      2835,
+      555
+     ],
+     "pool": "ink-only"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.2137,
+    "ink_left": 0.1218,
+    "ink_right": 0.3055
+   },
+   "note": "ADAPTIVE: identical crop to BND3, resampled x3. Ink-only expect."
+  },
+  {
+   "id": "BND4x3",
+   "kind": "band",
+   "step": "2",
+   "frame": "scratch/matricula/225_folio43_1779.jpg",
+   "native_box": [
+    1000,
+    1080,
+    2700,
+    1540
+   ],
+   "scale": 3,
+   "staged": "scratch\\tk_bands\\staged\\BND4x3.jpg",
+   "staged_px": [
+    5100,
+    1380
+   ],
+   "sha1": "9e80087e0a557adeca9cbfa06788235d6bbc6138",
+   "overlaps_target_band": false,
+   "words": [
+    {
+     "card": "ctrl_20260915_013810_00",
+     "expect": "Mechenried",
+     "native_box": [
+      1483,
+      1261,
+      1689,
+      1350
+     ],
+     "band_box": [
+      1449,
+      543,
+      2067,
+      810
+     ],
+     "pool": "ink-only"
+    }
+   ],
+   "ink": {
+    "ink_fraction": 0.1372,
+    "ink_left": 0.0863,
+    "ink_right": 0.1881
+   },
+   "note": "ADAPTIVE: identical crop to BND4, resampled x3. Ink-only expect."
+  }
+ ],
+ "refused": []
+}

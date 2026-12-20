@@ -1,0 +1,89 @@
+{
+ "ged": "8014119",
+ "captured": "2026-09-20",
+ "source": "scratch/dna/tree_ckpt/ged_8014119.json",
+ "method": "RECOVERED from the trailing FATHER:/MOTHER: column of the raw checkpoint. The curated build discards that column entirely (every father/mother in TREE_8014119_20260920.json is null), so these names appear in NO published file. The column wraps onto the following raw line; a tail is attributed to the entry numbered one lower in the same result block.",
+ "caveat": "CAPTURED = the parent-name string, and which child id it trails. INFERRED = that the person is the MOTHER — the column is FATHER:/MOTHER: and these are overwhelmingly female given names, while the FATHER half is usually lost to the wrap. THIS IS A MEMBER TREE: it settles nothing, fills no slot, and names documents to order at most.",
+ "entries_parsed": 34,
+ "parent_links_recovered": 14,
+ "named_parent_links": 13,
+ "surnames_recovered": {
+  "Young": 12,
+  "Evison": 1
+ },
+ "surnames_absent_from_curated_people": {
+  "Young": 12,
+  "Evison": 1
+ },
+ "surnames_that_were_never_search_terms": [
+  "Evison",
+  "Young"
+ ],
+ "links": [
+  {
+   "child_id": "P169",
+   "child_name": "Mary Jones",
+   "parent_named": "Mary Evison"
+  },
+  {
+   "child_id": "P317",
+   "child_name": "Margaret James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P318",
+   "child_name": "Jane Martha James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P319",
+   "child_name": "Rebecca Rachel James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P320",
+   "child_name": "Emma Eliza James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P321",
+   "child_name": "George James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P322",
+   "child_name": "Charles Joseph James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P323",
+   "child_name": "Ellen Martha James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P324",
+   "child_name": "Elizabeth Mary Jane James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P325",
+   "child_name": "Joseph James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P326",
+   "child_name": "John Robert James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P327",
+   "child_name": "Sarah Maria James",
+   "parent_named": "Jane Elizabeth Young"
+  },
+  {
+   "child_id": "P33",
+   "child_name": "Mary Ann James",
+   "parent_named": "Jane Elizabeth Young"
+  }
+ ]
+}

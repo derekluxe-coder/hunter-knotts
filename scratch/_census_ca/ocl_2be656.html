@@ -1,0 +1,1640 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-WCH89B3');</script>
+        <!-- End Google Tag Manager -->
+        
+        <!-- Umbraco.Cms.Web.Common.PublishedModels.LibraryPage -->
+        <link rel="icon" type="image/x-icon" href="/media/xy3cmtud/favicon.ico">
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        
+        <title>Local History - Oxford County</title>
+        
+        <script>
+
+
+function findTableAboveScript(scriptEl) {
+    if (!scriptEl) {
+        console.error("No script element provided.");
+        return null;
+    }
+
+    // Get all tables in document order
+    const tables = Array.from(document.querySelectorAll("table"));
+    let tableAbove = null;
+
+    for (const tbl of tables) {
+        // Check if table appears before script in the DOM
+        const relation = tbl.compareDocumentPosition(scriptEl);
+        const isBefore = relation & Node.DOCUMENT_POSITION_FOLLOWING;
+        if (isBefore) tableAbove = tbl;
+    }
+
+    return tableAbove;
+}
+
+// Main function
+function parseInvestmentTableAuto(scriptEl) {
+    const table = findTableAboveScript(scriptEl);
+    if (!table) {
+        console.error("No table found above the script tag.");
+        return;
+    }
+    return parseInvestmentTableInstance(table);
+}
+
+
+// Wrapper using your existing parsing logic
+function parseInvestmentTableAuto() {
+    const table = findTableAboveScript();
+    if (!table) {
+        console.error("No table found above script.");
+        return;
+    }
+    return parseInvestmentTableInstance(table);
+}
+
+// Same logic as before, but takes a direct table element
+function parseInvestmentTableInstance(table) {
+    const rows = Array.from(table.querySelectorAll("tr"));
+
+    const headerCells = Array.from(rows[0].querySelectorAll("td")).slice(1);
+    const years = headerCells.map(c => c.textContent.trim());
+
+    const getRowValues = (rowIndex) => {
+        return Array.from(rows[rowIndex].querySelectorAll("td"))
+            .slice(1)
+            .map(cell => {
+                let val = cell.textContent.trim();
+
+                if (val === "-" || val === "–") return 0;
+
+                if (val.startsWith("(") && val.endsWith(")")) {
+                    val = "-" + val.replace(/[()]/g, "");
+                }
+
+                val = val.replace("$", "");
+
+                return parseFloat(val);
+            });
+    };
+
+    const plannedInvestment     = getRowValues(2);
+    const proposedChange        = getRowValues(3);
+    const unfundedRequirement   = getRowValues(4);
+
+    const output = [
+        ["Budget Year", "Planned Investment Level", "Proposed Investment Change", "Unfunded Requirement", { role: "annotation" }]
+    ];
+
+    years.forEach((year, i) => {
+        output.push([
+            year,
+            plannedInvestment[i] || 0,
+            proposedChange[i] || 0,
+            unfundedRequirement[i] || 0,
+            ""
+        ]);
+    });
+
+    return output;
+}
+
+// Example call
+//const result = parseInvestmentTableAuto();
+//console.log(result);
+            
+        </script>
+        <!-- temperary for compatibility with chaos items -->
+            <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+            <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/14.0.3/nouislider.js"></script>
+            <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/wnumb/1.2.0/wNumb.js"></script>
+        <!-- -->
+        
+        <script src="/scripts/moduleSearch.js?5"></script>
+        <script src="/scripts/moduleAlert.js"></script>
+        <script src="/scripts/moduleCalendar.js"></script>
+        <script src="/scripts/moduleForms.js"></script>
+        <script src="/scripts/layoutScrolltop.js"></script>
+        <script src="/scripts/labelTrigger.js?1"></script>
+        <script src="/scripts/dialogTrigger.js?4"></script>
+        <script src="/scripts/widgetTabs.js"></script>
+        <script src="/scripts/widgetCarousel.js?14"></script>
+        <script src="/scripts/widgetAccordion.js?3"></script>
+        <script src="/scripts/widgetLoader.js"></script>
+        <script src="/scripts/editTrigger.js?1789940569"></script>        
+        <link rel='stylesheet' href="/css/library_minified.css?1789940569" />
+        
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/accounting.js/0.4.1/accounting.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/moment@2.30.1/moment.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/moment-recur@1.0.7/moment-recur.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+        <script src="https://www.gstatic.com/charts/loader.js"></script>
+        
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+        <link rel='stylesheet' href="https://fonts.googleapis.com/css2?family=Material&#x2B;Symbols&#x2B;Outlined:wght@400" />
+        <link rel='stylesheet' type='text/css' href="https://fonts.googleapis.com/css?family=Lato&amp;subset=latin,latin-ext">
+        <link rel='stylesheet' href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+        
+        <style>
+            @media (min-width: 850px) {
+                .Layout.Layout--1\:1 {
+                    align-items: start;
+                }
+            }
+            
+            /*
+             *  these should be absorbed into the style with BEM classes
+             */
+             
+header:has(.Header__Trigger input[type="checkbox"]:checked) {
+    position: relative;
+}
+
+           .ic-form-control {
+                margin-top: .75rem;
+                margin-bottom: .75rem;
+                border-width: 1px;
+                --tw-border-opacity: 1;
+                border-color: rgb(0 0 0 / var(--tw-border-opacity));
+                padding: .5rem
+            }
+            .Panel--filters {
+                background-color: #efefef;
+                padding: 0.75rem;
+                margin-bottom: 1.5rem;
+            }
+            .ocWaterRatesCalculator, .ocWaterRatesCalculator table,  .ocWaterRatesCalculator table tr   {
+            background-color: rgb(242 242 242 / var(--tw-bg-opacity))!important;
+            padding: 1.5rem;border-width:0px!important
+            }
+            .ocwrcForm input, .ocwrcForm select {
+                border: 1px solid black ! important; 
+                padding: 0.25rem;
+            }
+            .ocWaterRatesCalculator hr {
+                    margin: 1.5rem 0;
+            }
+            
+            .emphasis-Primary {
+              border-left: 4px solid var(--primary); /* gray-400 */
+              padding: 0.75rem; /* equivalent to p-3 in Tailwind */
+              background-color: #e5e7eb
+            }
+            .emphasis-Secondary {
+              border-left: 4px solid var(--secondary); /* gray-400 */
+              padding: 0.75rem; /* equivalent to p-3 in Tailwind */
+              background-color: #e5e7eb
+            }
+            
+            #main img[style='float: right;'] {
+                margin-left: 0.75rem;
+            }
+            #main img[style='float: left;'] {
+                margin-right: 0.75rem;
+            }
+            
+            .ic-well {
+                min-height: 20px;
+                padding: 19px;
+                margin-bottom: 20px;
+                background-color: #f5f5f5;
+                border: 1px solid #e3e3e3;
+                border-radius: 4px;
+                box-shadow: inset 0 1px 1px rgba(0,0,0,.05)
+            }
+            .ic-form-control {
+                margin-top: .75rem;
+                margin-bottom: .75rem;
+                border-width: 1px;
+                --tw-border-opacity: 1;
+                border-color: rgb(0 0 0 / var(--tw-border-opacity));
+                padding: .5rem;
+                display: block;
+                width: 50%;
+            }
+            
+            h2>strong { font-weight: inherit!important; }
+            
+            .Panel--custom { margin-bottom: 0.75rem; }
+            .Panel.Panel--custom .Card .Card__Container a  { display: block; text-align: center; }
+            
+            .Layout--homepage .Card.Card--overlay .Card__Container { 
+                color: white;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: end;
+                font-size: 1.25rem;
+                padding: 3rem;
+                background-color: rgba(0,0,0,0.5);
+            }
+            .Layout--homepage .Card.Card--overlay .Card__Container .Card__Header {
+                font-size:2rem!important;
+            }  
+            .Layout--1\:1\:1\:1 .Panel {
+                height: 100%;
+            }
+            
+            .Layout--1\:1\:1 .Panel {
+                height: 100%;
+            }
+            
+            .Layout--1\:1\:1\:1 .Button,
+            .Layout--1\:1\:1\:1 p:only-child
+            {
+                display: block;
+                height: 100%;
+                margin: 0px!important;
+                padding: 0.75rem;
+            }
+            table.Table--bordered td,
+            table:has(td[rowspan]) td {
+                border: 1px solid gray;
+            }
+            main .Card--top {
+                cursor: pointer;
+            }
+            .Layout--1\:1\:1\:1,
+            .Layout--1\:1\:1
+            {
+            margin-bottom: 1.5rem;
+            align-items: start;
+            }
+            
+            *[id] {
+                scroll-margin-top: 90px; /* adjust based on your header height */
+            }
+            
+            .Alert .Alert__Content,
+            .Alert__Message {
+                display: flex!important;
+            }
+            .Alert.Alert--notice .Icon.Icon--info {
+                font-size: 48px;
+            }
+            .Alert__Message {
+                h2 {
+                    font-size: 1.25rem;
+                }
+                gap: 1rem;
+                align-items: center;
+            }
+        </style>
+        
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const elements = document.querySelectorAll('main .Card--overlay,main .Card--top');
+        elements.forEach((element) => {
+            element.addEventListener('click', function (event) {
+                // Find the <a> element inside the clicked element (if it exists)
+                const link = element.querySelector('a');
+    
+                if (link && event.target.tagName !== 'A') {
+                    link.click(); // Trigger the click on the link
+                }
+            });
+        });
+        // get dialogs and if in hash open dialog
+        //
+        var hash = window.location.hash.substring(1);
+        if (hash) {
+            let dialog = document.getElementById(`${hash}`)
+            if(dialog && dialog.tagName.toLowerCase() === 'dialog') {
+                dialog.showModal()
+            }
+        }
+        
+
+document.querySelector('.Header__Trigger').addEventListener('change', e => {
+    if (e.target.checked) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+});
+    
+    });
+</script>        
+
+<!--
+logo
+featuredImage
+-->
+
+        <!--  Essential META Tags -->
+        <meta property="og:title" content="Local History">
+        <meta property="og:type" content="article" />
+
+        <meta property="og:image" content="http://www.oxfordcounty.ca//media/ehvb3022/oxford_county_logo_wh.svg" />
+        <meta property="og:url"   content="http://www.oxfordcounty.ca//">
+        <meta name="twitter:card" content="Oxford County Logo">
+        
+        <!--  Non-Essential, But Recommended -->
+        <meta property="og:description" content="Government website.">
+        <meta property="og:site_name" content="Oxford County">
+        <meta name="twitter:image:alt" content="Oxford County Logo">       
+
+    </head>
+    <body class="Page">
+        <div id="fb-root"></div>
+        <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&amp;version=v22.0&amp;appId=627214614036349"></script>
+            <script>
+                window.addEventListener("load", function () {
+                    document.querySelector('#search .Search button').addEventListener("click",e=>{
+                        if (document.querySelector("#search .Search select").value==="Catalogue") {
+                            e.preventDefault();
+                            window.location=`https://ocl.bibliocommons.com/v2/search?query=${document.querySelector('#search .Search input').value}&searchType=smart`
+                        }
+                    })
+                    document.querySelector('#search .Search input').addEventListener("keydown",e=>{
+                        if (e.key=="Enter" && document.querySelector("#search .Search select").value==="Catalogue") {
+                            e.stopPropagation()
+                            e.preventDefault()
+                            window.location=`https://ocl.bibliocommons.com/v2/search?query=${document.querySelector('#search .Search input').value}&searchType=smart`
+                            return false
+                        }
+                    },true)
+                })
+            </script>
+        
+        
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WCH89B3"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+        
+        <a class="sr-only focus:not-sr-only" href="#main">Skip to main content</a>
+        <header>
+            <div class="Header">
+                <div class="Header__Content peer">
+                    <a href="/" class="Header__Link group">
+                        <img class="Header__Logo" src="/media/srejmyck/logo.svg" alt="">
+                        <span class="Icon Icon--home Icon--small"></span>
+                        <span class="group-hover:underline">
+                            Oxford County
+                        </span>
+                    </a>
+                    <label class="Header__Trigger group ">
+                        <input type="checkbox" class="hidden">
+                        <span class="sr-only">Open navigation</span>
+                        <span class="Icon Icon--menu Icon--medium group-has-[:checked]:hidden block"></span>
+                        <span class="Icon Icon--close Icon--medium group-has-[:checked]:block hidden"></span>
+                    </label>
+                </div>
+                <div class="Header__Navigation peer-has-[:checked]:!flex ">
+                    <div class="Header__TopNavigation">
+                            <nav class="Menu Menu--top line-clamp-1">
+                                <ul class="Menu__List Menu__List--level-0 ">
+                                    <li class="Menu__Item"><a class="Menu__Link flex justify-items-center" href="https://www.oxfordcounty.ca"><span class="Icon Icon--small">west</span> Back to County</a></li>
+                                    <li class="Menu__Item"><a class="Menu__Link" href="https://engagedpatrons.org/EventsCalendar.cfm?SiteID=2048&_mid_=5337">Calendar</a></li>
+                                    <li class="Menu__Item"><a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/">Location and Hours</a></li>
+                                    <li class="Menu__Item"><a class="Menu__Link" href="https://ocl.bibliocommons.com/user/login" rel="noreferrer">Log in/My OCL</a></li>
+                                </ul>
+                            </nav>
+                        <nav class="Menu Menu--dialog">
+                            <ul class="Menu__List Menu__List--level-0">
+                                <li class="Menu__Item">
+                                    <button class="Dialog__Trigger [--dialog-trigger:connect] flex items-center">
+                                        <span class="Icon Icon--small Icon--connect">
+                                            <span class="sr-only">connect</span>
+                                        </span>
+                                        <span class="Dialog__TriggerText">Connect</span>
+                                    </button>
+                                </li>
+                                <li class="Menu__Item">
+                                    <button class="Dialog__Trigger [--dialog-trigger:iwantto] flex items-center">
+                                        <span class="Icon Icon--small Icon--iwantto">
+                                            <span class="sr-only">I Want To</span>
+                                        </span>
+                                        <span class="Dialog__TriggerText">I Want To...</span>
+                                    </button>
+                                </li>
+                                <li class="Menu__Item">
+                                    <button class="Dialog__Trigger [--dialog-trigger:search] flex items-center">
+                                        <span class="Icon Icon--small Icon--search">
+                                            <span class="sr-only">I Want To</span>
+                                        </span>
+                                        <span class="Dialog__TriggerText sr-only">I Want To...</span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </nav>  
+                    </div>
+
+<nav class="Menu Menu--main">
+            <ul class="Menu__List Menu__List--level-0 md:group-hover/level--1:!grid peer-has-[:checked]/level--1:!block md:group-focus-within/level--1:!grid md:group-focus/level--1:!grid">
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/">Borrow and Learn</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1 md:group-hover/level-0:!grid peer-has-[:checked]/level-0:!block md:group-focus-within/level-0:!grid md:group-focus/level-0:!grid">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/all-databases-and-subscriptions/">All Databases and Subscriptions</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/book-clubs/">Book Clubs</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/catalogue/">Catalogue</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/cool-stuff-to-borrow/">Cool Stuff to Borrow</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/discover-diverse-perspectives/">Discover Diverse Perspectives</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/ebooks-and-eaudio/">eBooks and eAudio</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/for-kids-and-teens/">For Kids and Teens</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/kitchen-library/">Kitchen Library</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/learning-and-education/">Learning and Education</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/local-history/">Local History</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/new-books/">New Books</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2 md:group-hover/level-1:!grid peer-has-[:checked]/level-1:!block md:group-focus-within/level-1:!grid md:group-focus/level-1:!grid">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/new-books/award-winners/">Award Winners</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/new-books/oxford-reads/">Oxford Reads</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/magazines-and-newspapers/">Magazines and Newspapers</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/movies-and-music/">Movies and Music</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/oxford-reads/">Oxford Reads</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/borrow-and-learn/quick-picks/">Quick Picks</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="https://www.ocl.net/our-services/">Our Services</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1 md:group-hover/level-0:!grid peer-has-[:checked]/level-0:!block md:group-focus-within/level-0:!grid md:group-focus/level-0:!grid">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/accessibility/">Accessibility</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/adult-literacy-and-language-learning/">Adult Literacy and Language Learning</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/bundles-of-joy/">Bundles of Joy</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/community-resources/">Community Resources</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/conversion-station/">Conversion Station</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/employment-resources/">Employment Resources</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/home-delivery-service/">Home Delivery Service</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/kitchen-library/">Kitchen Library</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/learning-and-education/">Learning and Education</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/local-history/">Local History</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/makerspace/">MakerSpace</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/mobile-printing/">Mobile Printing</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="https://www.ocl.net/our-services/ox-on-the-run/">Ox on the Run</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2 md:group-hover/level-1:!grid peer-has-[:checked]/level-1:!block md:group-focus-within/level-1:!grid md:group-focus/level-1:!grid">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/ox-on-the-run/event-booking/">Event Booking</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="https://www.ocl.net/our-services/readers-advisory/">Readers Advisory</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2 md:group-hover/level-1:!grid peer-has-[:checked]/level-1:!block md:group-focus-within/level-1:!grid md:group-focus/level-1:!grid">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/readers-advisory/ask/">Ask</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/our-services/tech-help/">Tech Help</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="https://www.ocl.net/programs-events/">Programs  Events</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1 md:group-hover/level-0:!grid peer-has-[:checked]/level-0:!block md:group-focus-within/level-0:!grid md:group-focus/level-0:!grid">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/1000-books-before-kindergarten/">1000 Books Before Kindergarten</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/calendar/">Calendar</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/forest-of-reading/">Forest of Reading</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/ox-on-the-run/">Ox on the Run</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/oxford-reads/">Oxford Reads</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/suggest-a-program/">Suggest a Program</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/summer-reading-club/">Summer Reading Club</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/teen-photography-contest/">Teen Photography Contest</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/programs-events/teen-book-boxes/">Teen Book Boxes</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="https://www.ocl.net/your-ocl/">Your OCL</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1 md:group-hover/level-0:!grid peer-has-[:checked]/level-0:!block md:group-focus-within/level-0:!grid md:group-focus/level-0:!grid">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/accessibility/">Accessibility</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/borrowing/">Borrowing and Loan Periods</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/donations/">Donations</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/library-board/">Board Meetings</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/">Locations and Hours</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2 md:group-hover/level-1:!grid peer-has-[:checked]/level-1:!block md:group-focus-within/level-1:!grid md:group-focus/level-1:!grid">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/brownsville/">Brownsville</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/burgessville/">Burgessville</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/embro/">Embro</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/harrington/">Harrington</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/headquarters/">Headquarters</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/ingersoll/">Ingersoll</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/innerkip/">Innerkip</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/mount-elgin/">Mount Elgin</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/norwich/">Norwich</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/otterville/">Otterville</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/plattsville/">Plattsville</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/princeton/">Princeton</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/thamesford/">Thamesford</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/tillsonburg/">Tillsonburg</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/locations-and-hours/tavistock/">Tavistock</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/policies/">Policies</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/strategic-plan/">Strategic Plan</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="https://www.ocl.net/your-ocl/your-account/">Your Account</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2 md:group-hover/level-1:!grid peer-has-[:checked]/level-1:!block md:group-focus-within/level-1:!grid md:group-focus/level-1:!grid">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/your-account/requesting-items/">Requesting Items</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/your-library-story/">Your Library Story</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="https://www.ocl.net/your-ocl/newsletters/">Newsletters</a>
+                        </li>
+            </ul>
+                        </li>
+            </ul>
+</nav>
+                </div>
+            </div>
+        </header>
+           <banner class="Banner Banner--empty"  style="height:250px;"></banner>
+        <main>
+            <div class="Layout Layout--container">
+                <div class="Layout Layout--sidebar">
+                    <div class="Layout__Column">
+    <div id="main">
+        <h1>Local History</h1>
+<div class="Layout Layout--1">
+<!-- useCDN: False -->
+    <!-- START: blocksText -->
+<div>
+    <h5>Oxford County Library maintains a special collection in order to conserve local history and to provide access to unique materials that help researchers and the public better understand Oxford’s past.</h5>
+<p>Oxford County Library collects materials pertaining to the history of Oxford County. Emphasis is given to the acquisition of those items which contribute to the knowledge of the social, civic, religious, economic, and cultural life of the county, both past and present.</p>
+<p>Wherever possible, primary source materials of potentially significant research interest will be digitized and made available on the library website to allow researchers free and accessible use at any time</p>
+<p>Use the interactive map at the bottom of this page to view local history records related to that geographic area.</p>
+<h3>Research Assistance</h3>
+<p>If you require assistance with researching local or family history, you may contact the Oxford County Library's local history specialists at <a href="mailto:localhistory@ocl.net">localhistory@ocl.net</a>.&nbsp;</p>
+<p>Oxford County Library provides free access to&nbsp;<a rel="noopener" href="http://ancestrylibrary.proquest.com/" target="_blank">Ancestry Library Edition</a> at all of our library locations. You may access it on any of our public computers or on your personal device when connected to onsite wi-fi. Note that Ancestry Library Edition is not available remotely.</p>
+<h3>Digitize Your Personal Collections</h3>
+<p>Looking to preserve your family history materials? Our&nbsp;<strong>Conversion Station</strong> provides the tools you need to create high-quality digital copies of VHS tapes, photographs, slides, and documents.</p>
+<p>This is a great option for:</p>
+<ul>
+<li>Family history and genealogy projects</li>
+<li>Preserving fragile or aging materials</li>
+<li>Sharing memories with family members</li>
+</ul>
+<p>Conversion equipment is available at select branches, and staff can assist with getting started. Appointments may be recommended for first-time users or more complex projects.<em>Visit our <a rel="noopener" href="https://www.ocl.net/our-services/conversion-station/" target="_blank" title="Link to Conversion Station information">Conversion Station page</a> to learn more about available equipment.</em></p>
+<p>&nbsp;</p>
+</div>
+<!--
+    text
+-->    <!-- END: blocksText -->
+    <!-- START: historyCardsFeed -->
+
+    <style>
+     a.Panel {
+         text-decoration: none!important;
+         border: 1px solid lightgray;
+         color: inherit;
+         border-radius: 4px;
+         
+     }
+        a.Panel:hover {
+            text-decoration: none!important;
+            background-color: rgb(173,224,238)!important;
+        }
+    </style>
+    <div class="Layout Layout--1:1:1">
+                	<a href="/Blandford-Blenheim" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>Blandford-Blenheim</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/n4jlzesr/blable.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/East-Zorra-Tavistock" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>East Zorra-Tavistock</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/3mofpiw4/ezt.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/Ingersoll" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>Ingersoll</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/v1of2ibo/ingersoll.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/Norwich" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>Norwich</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/5crniufl/norwich.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/South-West-Oxford" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>South West Oxford</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/p2zlgvtt/swox.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/Tillsonburg" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>Tillsonburg</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/yp3du0q4/tillsonburg.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/Woodstock" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>Woodstock</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/gozoafiy/woodstock.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+                	<a href="/Zorra" class="Panel">
+                		<div class="Card Card--top Card--history">
+                		    <div class="Card__Container">
+                    			<h3>Zorra</h3>
+                    			<p></p>
+                		    </div>
+                                    <img src="/media/ju1jhzid/zorra.jpg" class="Card__Image" style="--ImageHeight:150px;"/>
+                		</div>
+                	</a>
+    </div>
+    <!-- END: historyCardsFeed -->
+    <!-- START: blocksText -->
+<div>
+    <p><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/ncxfb2sd/map637151494637427960-resize687x816.png?rmode=max&amp;width=401&amp;height=476" alt="" width="401" height="476"></p>
+</div>
+<!--
+    text
+-->    <!-- END: blocksText -->
+</div>    </div>
+</div>
+<aside><label  tabindex="0"  class="Aside__Trigger peer/aside group/aside">
+    <input type="checkbox" class="hidden">
+    <div class="Icon Icon--medium Icon--menu  group-has-[:checked]/aside:hidden inline-block"  tabindex="0" aria-expanded="true" role="button">
+        <span class="sr-only">Close side menu</span>
+    </div>
+    <div class="Icon Icon--medium Icon--close group-has-[:checked]/aside:inline-block hidden"  tabindex="0" aria-expanded="false" role="button">
+        <span class="sr-only">Close side menu</span>
+    </div>
+</label>        <div class="hidden lg:block peer-has-[:checked]/aside:block">
+
+<nav class="Menu Menu--side Menu--current">
+            <ul class="Menu__List Menu__List--level-0  peer-has-[:checked]/level--1:!block  ">
+            </ul>
+</nav>
+                <label tabindex="0" class="peer/menu group/menu my-6 flex flex-row cursor-pointer">
+                    <input type="checkbox" checked class="hidden" tabindex="-1">
+                    <span class="group-has-[:checked]/menu:hidden block flex-grow">
+                        View Local History Menu
+                    </span>
+                    <span class="group-has-[:checked]/menu:block hidden flex-grow">
+                        Close Local History Menu
+                    </span>
+                    <span class="Icon Icon--small Icon--menu">
+                        <span class="sr-only">menu</span>
+                    </span>
+                </label>
+                <div class="hidden peer-has-[:checked]/menu:block">
+                    
+<nav class="Menu Menu--side">
+            <ul class="Menu__List Menu__List--level-0  peer-has-[:checked]/level--1:!block  ">
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/oxford-county/">Oxford County</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-county/historic-plaques/">Historic Plaques</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-county/historic-hamlets/">Historic Hamlets</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-county/oxford-county-genealogy-index/">Oxford County Genealogy Index </a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/oxford-county/oxford-directories/">Oxford Directories</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/oxford-county/oxford-directories/oxford-directories-1/">oxford directories (1)</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/oxford-county/local-history-books/">Local History Books</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/oxford-county/local-history-books/the-axe-and-the-wheel/">The Axe and the Wheel</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-county/records/">Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-county/oxford-people/">Oxford People</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-county/oxford-county-wills-estate-files-1841-1861/">Oxford County Wills &amp; Estate Files: 1841-1861</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/oxford-land/">Oxford Land</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-land/oxford-county-land-patents/">Oxford County Land Patents</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-land/oxford-land-patent-plan-maps-1820-1851/">Oxford Land Patent Plan Maps 1820-1851</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-land/oxford-county-land-petitions-1763-1865/">Oxford County Land Petitions : 1763-1865</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-land/1857-tremaines-map-of-oxford-county/">1857 Tremaine&#x27;s Map of Oxford County</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/oxford-land/1896-new-map-of-oxford-county-by-l-bolton-son/">1896 New Map of Oxford County by L. Bolton &amp; Son</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/blandford-blenheim/">Blandford-Blenheim</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/blandford-blenheim/blandford-blenheim-local-history-books/">Blandford-Blenheim Local History Books</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/blandford-blenheim/history-of-blandford-blenheim/">History of Blandford-Blenheim</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/blandford-blenheim/blandford-blenheims-people/">Blandford-Blenheim&#x27;s People</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/blandford-blenheim/blandford-blenheim-records/">Blandford-Blenheim Records</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/east-zorra-tavistock/">East Zorra-Tavistock</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/east-zorra-tavistock/history-of-east-zorra-tavistock/">History of East Zorra-Tavistock</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/east-zorra-tavistock/east-zorra-tavistocks-people/">East Zorra-Tavistock&#x27;s People</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/east-zorra-tavistock/east-zorra-tavistock-local-history-books/">East Zorra-Tavistock Local History Books</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/east-zorra-tavistock/east-zorra-tavistock-records/">East Zorra-Tavistock Records</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/ingersoll/">Ingersoll</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/ingersoll/ingersoll-newspaper-indexes/">Ingersoll Newspaper Indexes</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-newspaper-indexes/ingersoll-chronicle-newspaper/">Ingersoll Chronicle Newspaper</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-newspaper-indexes/ingersoll-tribune-newspaper/">Ingersoll Tribune Newspaper </a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-newspaper-indexes/ingersoll-times-newspaper/">Ingersoll Times  Newspaper </a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-directories/">Ingersoll Directories </a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/ingersoll/ingersoll-cemeteries/">Ingersoll Cemeteries</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-cemeteries/ingersoll-and-area-cemetery-index/">Ingersoll and area cemetery index</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-cemeteries/ingersoll-rural-cemetery-burial-register/">Ingersoll Rural Cemetery Burial Register</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/ingersoll/ingersoll-records/">Ingersoll Records</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-records/vital-statistics-database/">Vital Statistics Database</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/">History of Ingersoll </a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/scrapbooks/">Scrapbooks</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/businesses/">Businesses</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                                <div class="Menu__Content peer/level-2">
+                                    <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/schools/">Schools</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-3  peer-has-[:checked]/level-2:!block  ">
+                        <li class="Menu__Item group/level-3 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/schools/ingersoll-district-collegiate-institute/">Ingersoll District Collegiate Institute</a>
+                        </li>
+                        <li class="Menu__Item group/level-3 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/schools/ingersoll-district-collegiate-institute-sports/">Ingersoll District Collegiate Institute Sports</a>
+                        </li>
+                        <li class="Menu__Item group/level-3 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/schools/ingersoll-district-collegiate-institute-football/">Ingersoll District Collegiate Institute Football</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/hospitals/">Hospitals</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/churches/">Churches</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/fire-service/">Fire Service</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/history-of-ingersoll/black-history-in-ingersoll/">Black History in Ingersoll</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/ingersoll/ingersolls-people/">Ingersoll&#x27;s People</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/the-history-of-the-town-of-ingersoll/">the history of the town of ingersoll</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/james-mcintyre-poet/">James McIntyre, poet</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/j-c-herbert/">J. C.  Herbert</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/betty-crawford/">Betty Crawford</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/richard-grigg-poet/">Richard Grigg, poet</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/the-harris-family/">The Harris Family</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/the-hugill-family/">The Hugill Family</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/the-norsworthy-family/">The Norsworthy Family</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/a-hero-lived-here/">A Hero Lived Here</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/the-elliott-family/">The Elliott Family</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersolls-people/charles-eli-chadwick/">Charles Eli Chadwick</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/ingersoll/photographic-ingersoll/">Photographic Ingersoll </a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-memories/">Ingersoll Memories</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-school-yearbooks/">Ingersoll School Yearbooks</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/ingersoll/church-records/">Church Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/ingersoll/ingersoll-local-history-books/">Ingersoll Local History Books</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/norwich/">Norwich</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/norwich/history-of-norwich/">History of Norwich</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/norwich/history-of-norwich/norwich-public-library/">Norwich Public Library </a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/norwich/norwich-local-history-books/">Norwich Local History Books</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/norwich/norwich-records/">Norwich Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/norwich/norwichs-people/">Norwich&#x27;s People</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/norwich/norwichs-people/elizabeth-l-cassie-bigley-chadwick-1857-1907/">Elizabeth L. &#x201C;Cassie&#x201D; Bigley Chadwick, 1857-1907</a>
+                        </li>
+            </ul>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/south-west-oxford/">South-West Oxford</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/south-west-oxford/history-of-south-west-oxford/">History of South-West Oxford</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/south-west-oxford/south-west-oxford-local-history-books/">South West Oxford Local History Books</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/south-west-oxford/south-west-oxfords-people/">South West Oxford&#x27;s People</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/south-west-oxford/south-west-oxford-records/">South West Oxford Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/south-west-oxford/aimee-semple-mcpherson-1890-1944/">Aimee Semple McPherson, 1890-1944</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/south-west-oxford/mervin-cecil-simmons-1886-1964/">Mervin Cecil Simmons, 1886-1964.</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/tillsonburg/">Tillsonburg</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/history-of-tillsonburg/">History of Tillsonburg</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-cemeteries/">Tillsonburg Cemeteries</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-civil-records/">Tillsonburg Civil Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-local-history-books/">Tillsonburg Local History Books</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/tillsonburg/tillsonburg-newspapers/">Tillsonburg Newspapers</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-newspapers/tillsonburg-news-index/">Tillsonburg-News-Index</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-people/">Tillsonburg People</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-records/">Tillsonburg Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/tillsonburg/tillsonburg-yearbooks/">Tillsonburg Yearbooks</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                               <a class="Menu__Link" href="/woodstock/">Woodstock</a>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                                <div class="Menu__Content peer/level-0">
+                                    <a class="Menu__Link" href="/zorra/">Zorra</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-1  peer-has-[:checked]/level-0:!block  ">
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/zorra/history-of-zorra/">History of Zorra</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                                <div class="Menu__Content peer/level-1">
+                                    <a class="Menu__Link" href="/zorra/zorras-people/">Zorra&#x27;s People</a>
+                                    <label class="Menu__Trigger" tabindex="0">
+                                        <input tabindex="-1" type="checkbox" class="hidden" >
+                                        <div class="Icon Icon--small Icon--open" aria-expanded="false" role="button">
+                                            <span class="sr-only">Open menu</span>
+                                        </div>
+                                    </label>
+                                </div>
+            <ul class="Menu__List Menu__List--level-2  peer-has-[:checked]/level-1:!block  ">
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/zorra/zorras-people/george-leslie-mackay/">George Leslie Mackay</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/zorra/zorras-people/the-mccorquodale-campbell-family/">The McCorquodale Campbell Family</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/zorra/zorras-people/charles-w-gordon-1860-1937/">Charles W. Gordon, 1860-1937</a>
+                        </li>
+                        <li class="Menu__Item group/level-2 ">
+                               <a class="Menu__Link" href="/zorra/zorras-people/zorras-people/">Zorra&#x27;s People</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/zorra/zorra-schools/">Zorra Schools</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/zorra/zorra-books/">Zorra Books </a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/zorra/zorra-records/">Zorra Records</a>
+                        </li>
+                        <li class="Menu__Item group/level-1 ">
+                               <a class="Menu__Link" href="/zorra/the-stone-houses-of-zorra-project/">The Stone Houses of Zorra Project</a>
+                        </li>
+            </ul>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                               <a class="Menu__Link" href="/faq/">FAQ</a>
+                        </li>
+                        <li class="Menu__Item group/level-0 ">
+                               <a class="Menu__Link" href="/a-history-of-oxford-countys-library-services/">A History of Oxford County&#x27;s Library Services</a>
+                        </li>
+            </ul>
+</nav>
+
+                </div>
+                <div class="Contact">
+                    <div class="Contact__Header">
+                        <h3 class="Contact__Title">Contact Us</h3>
+                    </div>
+                    <div class="Contact__Content">
+                        <p class='text-left'><strong>Oxford County</strong><br>21 Reeve Street, P.O Box 1614, Woodstock, Ontario, N4S 7Y3</p><p>Tel: <a href='tel:5195399800'>519-539-9800</a><br> Fax: <a href='tel:5195371053'>519-537-1053</a></p>
+                    </div>
+                </div>        
+            
+            <a class="Button Button--subscriptions" style="  display: flex;
+  justify-content: center;
+  align-items: center; min-width: 100%; color:#000; background-color: #f2f2f2;"
+  href="https://www.oxfordcounty.ca/general/manage-subscriptions/">
+    <span class="Icon Icon--small" >send</span> <span >Manage Subscriptions</span>
+</a>
+        </div>
+</aside>
+                </div>
+            </div>
+        </main> 
+        <footer>
+            <div class="container mx-auto Layout Layout--1:1 pt-3 mb-10">
+                <div class="Layout-1">
+                        <img src="/media/glnnw4x0/logo_footer-ocl.png" alt=""><br>
+                    Copyright &copy; 2025 Oxford County
+                </div>
+                <div class="Layout Layout--1:1:1">
+                    <div>
+                        <h3>About</h3>
+                        <nav class="Menu Menu--footer">
+                            <ul class="Menu__List Menu__List--level-0">
+                                    <li class="Menu__Item"><a  href="/borrow-and-learn" class="Menu__Link">Borrow and Learn</a></li>
+                                    <li class="Menu__Item"><a  href="/our-services" class="Menu__Link">Our Services</a></li>
+                                    <li class="Menu__Item"><a  href="/programs-events" class="Menu__Link">Program & Events</a></li>
+                                    <li class="Menu__Item"><a  href="/your-ocl" class="Menu__Link">Your OCL</a></li>                          
+                            </ul>
+                        </nav>
+                    </div>
+                    <div>
+                        <h3>Resources</h3>
+                        <nav class="Menu Menu--footer">
+                            <ul class="Menu__List Menu__List--level-0">
+                                    <li class="Menu__Item"><a href="/our-services/accessibility/" class="Menu__Link">Accessibility Standards</a></li>
+                                    <li class="Menu__Item"><a href="/your-ocl/staff/" class="Menu__Link">Feedback</a></li>
+                                    <li class="Menu__Item"><a href="/your-ocl/policies" class="Menu__Link">OCL Policies & Forms</a></li>
+                                    <li class="Menu__Item"><a href="http://www.oxfordcounty.ca/general/privacy" class="Menu__Link">Privacy</a></li>
+                                    <li class="Menu__Item"><a href="#" class="Menu__Link" onClick="openDialog('feedback','Jotform','250233530064040')">Website Feedback</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div>
+                        <h3>Contact</h3>
+                        <p>
+                            <strong>Oxford County Library</strong><br>
+                            21 Reeve Street, P.O Box <br>
+                            1614, Woodstock, Ontario<br>
+                            N4S 7Y3<br>
+                            Phone : <a href="tel:5195399800">519-539-9800</a><br>
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+        
+<!-- ROOT: Umbraco.Cms.Web.Common.PublishedModels.LibraryPage -->
+
+        
+        <dialog id="search" class="Alert Alert--modal Alert--search">
+                <form method="dialog">
+                <div class="Alert__Header ">
+                    <div class="Alert__Title"><span class="sr-only">Search</span></div>
+                    <button  class="Alert__Trigger Icon Icon--small Icon--close" aria-label="close">
+                        <span class="sr-only">Close</span>
+                    </button>
+                </div>
+                <div class="Alert__Content">
+                    <div class="Search" data-id="011096999385603415265:2rkp0jtugwa" data-url="https://www.ocl.net/search">
+                            <select>
+                                <option value="Catalogue" selected>Catalogue</option>
+                                <option value="Website">Website</option>
+                            </select>
+                        <input class="Search__Text" type="text" placeholder="What can we help you find?">
+                        <button class="Search__Trigger Icon Icon--small Icon--search"></button>
+                    </div>
+                </div><input name="__RequestVerificationToken" type="hidden" value="CfDJ8O6o3ofHQ-xCu0OPBtKTrdLbPIUjMyAhFbOeQbFeU0dWHrQWqSFYxeVCILyZHYDX06HIddzTzTmuCJj-bDJNBGZ-sH77nmYtMrgeWyoj-USE6QiO4yb47Ay45CjGLoVVPL7vKybHPqkV5Wp5GJLTTU8" /></form>
+            </dialog>
+            <dialog id="iwantto" class="Alert Alert--modal Alert--iwantto">
+                <form method="dialog">
+                    <div class="Alert__Header ">
+                        <div class="Alert__Title">I want to...</div>
+                        <button  class="Alert__Trigger Icon Icon--small Icon--close" aria-label="close">
+                            <span class="sr-only">Close</span>
+                        </button>
+                    </div>
+                    <div class="Alert__Content">
+                        <div class="Layout Layout--1:1:1">
+                            <div>
+                                <span class="Icon Icon--large">account_circle</span>
+                                <h3>My OCL</h3>
+                                <ul>
+                                    <li><a title="View our Log in or Register page" href="https://ocl.bibliocommons.com/user/login?destination=https%3A%2F%2Fwww.ocl.net%2F" target="_blank">Log in or Register</a></li>
+                                    <li><a title="View our Borrowing and Loan Periods page" href="https://ocl.bibliocommons.com/dashboard/user_dashboard" target="_blank">My Library Dashboard</a></li>
+                                    <li><a title="View our My Profile page" href="https://ocl.bibliocommons.com/user_profile/me" target="_blank">My Profile</a></li>
+                                    <li><a title="View our My Settings page" href="https://ocl.bibliocommons.com/account" target="_blank">My Settings</a></li>
+                                    <li><a title="Customer Feedback Form" href="http://www.oxfordcounty.ca/forms/customer-service/customer-feedback" target="_blank">Provide feedback on our services</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <span class="Icon Icon--large">import_contacts</span>
+                                <h3>My Library</h3>
+                                <ul><li><a title="View our Locations and Hours page" href="https://www.ocl.net/library/locations-and-hours">Know the library hours</a></li>
+                                    <li><a title="View our Borrowing and Loan Periods page" href="https://www.ocl.net/library/borrowing-and-loan-periods">Borrowing</a></li>
+                                    <li><a title="View our Catalogue page" href="https://ocl.bibliocommons.com/">View the Catalogue</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <span class="Icon Icon--large">laptop_mac</span>
+                                <h3>My Services</h3>
+                                <ul>
+                                    <li><a title="View our Mobile Printing page" href="https://www.ocl.net/library/mobile-printing">Mobile Printing</a></li>
+                                    <li><a title="View our Tech Help page" href="https://www.ocl.net/library/tech-help">Tech Help</a></li>
+                                    <li><a title="View our Local History page" href="https://history.ocl.net">Local History</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="Search" data-id="011096999385603415265:k6hif6mhnms" data-url="/search">
+                            <input class="Search__Text" type="text" placeholder="What can we help you find?">
+                            <button class="Search__Trigger Icon Icon--small Icon--search"></button>
+                        </div>
+                        
+                    </div>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8O6o3ofHQ-xCu0OPBtKTrdLbPIUjMyAhFbOeQbFeU0dWHrQWqSFYxeVCILyZHYDX06HIddzTzTmuCJj-bDJNBGZ-sH77nmYtMrgeWyoj-USE6QiO4yb47Ay45CjGLoVVPL7vKybHPqkV5Wp5GJLTTU8" /></form>
+            </dialog>
+            <dialog id="connect" class="Alert Alert--modal Alert--connect">
+                <form method="dialog">
+                    <div class="Alert__Header ">
+                        <div class="Alert__Title">Connect...</div>
+                        <button  class="Alert__Trigger Icon Icon--small Icon--close" aria-label="close">
+                            <span class="sr-only">Close</span>
+                        </button>
+                    </div>
+                    <div class="Alert__Content">
+                        <div class="Layout Layout--1:1:1">
+                            <div>
+                                <h3>Oxford County Library</h3>
+                                <p><strong>Headquarters</strong><br>21 Reeve Street, P.O. Box 1614,<br>Woodstock, Ontario N4S 7Y3<br>Phone&nbsp;<a title="Open new window to view Phone: 519-539-9800" rel="noopener noreferrer" href="tel:5195399800" target="_blank" aria-label="519-539-9800 opens in new window">519-539-9800</a></p>
+                                <p><a title="Open new window to view See All Library Locations" rel="noopener noreferrer" href="/your-ocl/locations-and-hours/" target="_blank" aria-label="See All Library Locations opens in new window">See All Library Locations</a></p>
+                            </div>
+                            <div>
+                                <h3>Follow us on</h3>
+                                <div class="socialLinks nocontent" role="complementary" aria-label="Social Media Links">
+                                    <a title="" href="https://facebook.com/oxfordcountylibrary" target="_blank">
+                                        <img alt="View our Facebook Page" src="/media/gtjjsdgu/icon-facebook.svg">
+                                    </a>
+                                    <a title="" href="https://twitter.com/_OCL" target="_blank">
+                                        <img alt="View our Twitter Page" src="/media/lzzftsdf/icon-x.svg">
+                                    </a>
+                                    <a title="" href="https://instagram.com/oxfordcountylibrary">
+                                        <img alt="View our Instagram Page" src="/media/dpdnhk5x/icon-instagram.svg">
+                                    </a>
+                                    <a title="" href="https://www.youtube.com/channel/UCza774qri-X3HYUa0gXM5ZQ">
+                                        <img alt="View our YouTube Channel" src="/media/eilhckk2/icon-youtube.svg">
+                                    </a>
+                                </div>
+                                <h3>Mobile App</h3>
+                                <p>
+                                    See all the ways you can learn more, have your say, and shape your city:
+                                    <a title="Open new window to view Get Involved" rel="noopener noreferrer" href="https://www.ocl.net/forms/library/suggest-a-program/" target="_blank" aria-label="Get Involved opens in new window">
+                                        Get Involved
+                                    </a>
+                                </p>
+                                <h3>Newsletter</h3>
+                                <p>
+                                    Looking for good books to read? 
+                                    <a title="Open new window to view Subscription page" rel="noopener noreferrer" href="https://www.ocl.net/library/library-newsletters" target="_blank" aria-label="Sign up for our newsletters opens in new window">
+                                        Sign up for our newsletters
+                                    </a>
+                                    and get great book suggestions by email.
+                                </p>
+                            </div>
+                            <div>
+                                <h3>Locations and Hours</h3>
+                                <p>Oxford County Library has several branches in Ontario. Know more about our location and operation hours.</p>
+                                <p class="Button Button--rounded">
+                                    <a style="color: white;" href="https://www.ocl.net/your-ocl/locations-and-hours/">view Locations and Hours</a>
+                                </p>
+                                <h3>Your OCL</h3>
+                                <p>Oxford County Library provides Oxford’s communities with excellent, responsive services in a welcoming and inclusive environment.</p>
+                                <p class="Button Button--rounded">
+                                    <a style="color:white;" href="https://www.ocl.net/your-ocl/">view Your OCL</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8O6o3ofHQ-xCu0OPBtKTrdLbPIUjMyAhFbOeQbFeU0dWHrQWqSFYxeVCILyZHYDX06HIddzTzTmuCJj-bDJNBGZ-sH77nmYtMrgeWyoj-USE6QiO4yb47Ay45CjGLoVVPL7vKybHPqkV5Wp5GJLTTU8" /></form>
+            </dialog>        
+
+        <dialog id="dialog_template" style="min-width: 60vw;">
+            <button onClick="this.closest('dialog').close()">Close</button>
+        </dialog>
+    
+ <script>window.pageID=8676</script>
+ 
+         <script src="/scripts/chaos.js?72"></script> <!-- ?1789940569 -->
+    </body>
+</html>

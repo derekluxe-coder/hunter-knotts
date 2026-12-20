@@ -1,0 +1,417 @@
+{
+ "pass": "independent eyes-on pass, 17 Sep 2026",
+ "method": "four blind reviewers, disjoint slices by card-id index mod 4, each card viewed at full eye-strip resolution and judged against the project's five control criteria",
+ "counts": {
+  "FLAG": 37,
+  "VOID": 19,
+  "CLEAN": 1,
+  "total": 57
+ },
+ "correction_by_orchestrator": {
+  "card_id": "fcb8a01ea2c3",
+  "expect": "State",
+  "reviewer_said": "the ink does not say the expect; it reads 'Stole'",
+  "orchestrator_finding": "THE KEY IS RIGHT, THE CARD IS STILL VOID. Rendered with page context (scratch/flashcards/_context_fcb8a01ea2c3.jpg) the line reads 'State of Kentuckey' - a Jessamine County court certificate heading, and the long crossbar strikes BOTH t's. record/readings.json SH1851-H329-certificate independently transcribes the same block as 'State of Kentuc[k]ey'. So the two-family key 'State' holds. What the reviewer proved instead is the thing a control card actually has to satisfy: cut this tightly, the word is NOT nameable from its own ink - a strong reader named it 'Stole'. That is a criterion-3 VOID, not a key error, and it is the single clearest demonstration in the deck of why 22.15(a) and 22.15(j) exist."
+ },
+ "verdicts": [
+  {
+   "card_id": "fc04247c7f16",
+   "verdict": "FLAG",
+   "reads_as": "Credits:  (capital C with looped ascender and descending tail, then r-e-d-i-t-s, followed by a colon)",
+   "matches_expect": true,
+   "reason": "The keyed word is complete, unclipped and legible, and it is the only complete word in frame - but it is NOT isolated. An entire line of writing above is sliced by the top edge: the literal top row of the card carries ten separate ink runs spread across the full width (x=26-29, 65-83, 208-233, 344-360, 645-663, 767-788, 899-915, 1239-1272, 1320-1331, 1365-1387). The line below is sliced by the bottom edge (seven runs, including a long drawn ledger rule). One stroke is cut at the left edge (col 0, y=403-426). Usable ONLY if the model under test is told to read the large central word. Here the recorded numbers and the picture agree: text_line_bands=3 is honest, and T0.262 is real ink."
+  },
+  {
+   "card_id": "fc12148829d9",
+   "verdict": "VOID",
+   "reads_as": "Germany (underlined), with the complete word \"Ind\" written above it on its own ruled line",
+   "matches_expect": true,
+   "reason": "Three independent failures. (1) The final y descender of Germany is CUT by the bottom edge - the card's last row carries ink at x=638-681, which is the y tail running off frame. (2) A complete, fully legible neighbouring word - \"Ind\" (Indiana), in the same hand, same size, with its own rule - occupies the top half; a model told to \"read the word\" can legitimately answer Ind, so a wrong answer here is a wrong choice, not a wrong reading. Its own ascenders are clipped too (row 0, x=164-213). (3) A heavy printed column rule runs the full height of the crop on the right, with a second column visible beyond it (col -1 ink at y=21-135 and y=355-374). Fails criteria 1 and 2."
+  },
+  {
+   "card_id": "fc273b67967b",
+   "verdict": "VOID",
+   "reads_as": "Credits (same clerk, same hand as fc04247c7f16: looped capital C, r-e, then d-i-t-s with the i-dot visible)",
+   "matches_expect": true,
+   "reason": "THE DECK'S OWN EYES-ON RECORD IS WRONG ON THIS CARD. deck.json records eyes_on = {verdict: CLEAN, note: \"single word, complete; only verso bleed-through and a small mark in the bottom margin\", reviewed_at: \"full eye-strip resolution, 17 Sep 2026\"}. The word is NOT complete. The capital's ascender is sliced flat by the top edge - the literal top row of the card carries ink at x=376-405, exactly under the ascender, and the zoom shows the stroke entering the frame already cut, apex missing. The \"small mark in the bottom margin\" is ink from the line below crossing the bottom edge (row -1 at x=878-893 and 916-927). Recorded edge-ink T0.024 B0.033 L0.000 R0.000 makes this look like one of the cleanest cards in the deck. The picture wins: a clipped ascender fails criterion 1 outright. This is the 22.22(5) pattern repeating on a card that was already eyeballed and cleared."
+  },
+  {
+   "card_id": "fc4c69a463b1",
+   "verdict": "VOID",
+   "reads_as": "Married (M-a-r-r-i-e-d, heavy pen, on a 1937 Indiana death certificate)",
+   "matches_expect": true,
+   "reason": "Ink is cut on ALL FOUR edges and two of the cuts are in the keyed word itself. The d's ascender is sliced flat by the top edge (row 0 ink at x=1303-1367; the zoom shows the d rising and being shaved off square), plus a descender from the line above cut at x=987-1022. The capital M's opening stroke runs off the LEFT edge (col 0 ink at y=36-67). A whole line of writing below is cut by the bottom edge (row -1 runs at x=51-127, 186-237, 481-532, 552-589). Ink is also cut at the right edge (col -1, y=144-168). On top of that a printed form rule runs horizontally straight through the middle of the word. Fails criteria 1 and 2."
+  },
+  {
+   "card_id": "fc5103055257",
+   "verdict": "CLEAN",
+   "reads_as": "Debits (capital D with looped entry stroke, then e-b-i-t-s, the t's crossbar sweeping right over the s)",
+   "matches_expect": true,
+   "reason": "The one card of my fifteen that survives. One complete isolated word, nothing clipped, no printed rule, no neighbouring line. Verified two ways: the picture shows clear white margin on every side, and the literal outermost row/column on all four edges contains ZERO pixels below grey 110 (edge minima 191/237/230/210). Recorded edge-ink 0.000/0.000/0.000/0.000 is the one place in my set where the metric and the picture actually agree, and the deck's eyes_on CLEAN note is accurate. Two non-blocking blemishes: a grey rectangular scan-tile artifact in the lower right that does not touch the word, and faint verso bleed-through. Weakness of the card as a TEST rather than as a crop: \"Debits\" is probate-account boilerplate, not name-shaped, and highly guessable from context (criterion 4 is satisfied only weakly)."
+  },
+  {
+   "card_id": "fc5fb064f71e",
+   "verdict": "FLAG",
+   "reads_as": "most plausibly \"record\" - a long swash lead-in, then r-e, a pen lift, then c-o-r-d with the d's ascender at the right. I could not have named it confidently from its own ink alone.",
+   "matches_expect": true,
+   "reason": "Criterion 3 is marginal and criterion 1 fails. The middle letters are thin and blurred, and there is a full word-space-width pen lift between \"re\" and \"cord\" that can be read as a word break, so the crop may contain two tokens rather than one. Foreign ink is cut at the LEFT edge - the card's first column carries ink at y=60-83, 154-169 and 192-197, and the zoom shows a dark letter fragment plus a horizontal stroke sliced by the frame. One stroke is also cut at the top edge (row 0, x=732-743). Recorded L0.140 and T0.014 are real ink here and the picture confirms them. Usable only as a hard/low-confidence item, and only with the target word pointed out."
+  },
+  {
+   "card_id": "fc6f68c37591",
+   "verdict": "VOID",
+   "reads_as": "Wife (W-i-f-e, the f with a full descender loop), in a 1910 census relationship column",
+   "matches_expect": true,
+   "reason": "The keyed word itself is intact, but the crop is a chunk of ruled census form, not an isolated word. An entire line of writing above is sliced by the top edge - nine separate ink runs in the card's literal top row (x=34-41, 120-137, 196-219, 255-275, 324-347, 381-392, 433-447, 608-615, 636-642). The right edge carries a NEIGHBOURING COLUMN'S handwritten capital (reads as W or N) plus a heavy printed vertical column rule, both cut: col -1 ink spans y=33-39, 72-87, 139-145 and 154-203 - roughly half the edge. A printed dashed census rule runs along the bottom with a descender cut through it. Printed column rule intruding = criterion 2 fails; clipped neighbour ink on three edges = criterion 1 fails."
+  },
+  {
+   "card_id": "fc8e9bad14c5",
+   "verdict": "VOID",
+   "reads_as": "Male - but honestly \"M?le\": the a is a grey ghost with almost no ink left, so what is actually legible is M, a near-invisible letter, l, e",
+   "matches_expect": true,
+   "reason": "Mutilated, and the deck's own note about HOW it is mutilated is wrong. Confirmed: the M's peaks and the l's ascender are sliced by the top edge - the literal top row carries a 166px-wide ink run at x=342-508 and an 86px run at x=691-777. CORRECTION TO deck.json: its eyes_on says \"the terminal e is cut by the right edge (R 0.659)\". It is not. The terminal e closes and its exit stroke stops about 65px short of the frame; what actually occupies the right edge is a printed vertical form rule and the adjacent box (col -1 ink at y=28-45, 58-84, 124-129). The MUTILATED verdict is right, the attribution is wrong. Separately: this card is recorded MUTILATED by the deck's own reviewer and is still inside the shipped 57."
+  },
+  {
+   "card_id": "fca84403ccb2",
+   "verdict": "VOID",
+   "reads_as": "Balance on the upper line - and, on a second complete line below it, \"By\" and \"John\"",
+   "matches_expect": true,
+   "reason": "The single worst metric-versus-picture disagreement in my set. Recorded edge-ink is T0.017 B0.039 L0.000 R0.023 and text_line_bands=2 - it reads like one of the cleanest cards in the deck. The picture shows THREE legible words. The lower half of the crop contains a complete, fully legible second line - \"By John...\" - and \"John\" is a personal name, i.e. the single most attractive answer on the card for a model asked to read a word from a genealogy document, and more name-shaped than the expect. That line is itself cut at the bottom edge (row -1 ink at x=308-326 and 494-510) and runs off the right edge (col -1, ink down to grey 91). On top of that, the capital B's own ascender is sliced by the top edge (row 0 ink at x=259-273). Picture wins: fails criteria 1 and 4."
+  },
+  {
+   "card_id": "fcb7975ca2aa",
+   "verdict": "FLAG",
+   "reads_as": "authorized (a-u-t-h-o-r-i-z-e-d, the z with a descender loop)",
+   "matches_expect": true,
+   "reason": "The best of my form-document cards and the only near-miss on CLEAN. The keyed word is complete, legible and unclipped: the card's top row, first column and last column contain NO pixels below grey 110 (minima 177/167/152), so T0.000/L0.000/R0.000 are honest. The one defect is real: the TOPS OF THE NEXT LINE DOWN are sliced by the bottom edge - eight ink runs in the literal bottom row (x=148-159, 184-194, 400-408, 415-427, 445-451, 483-493, 593-603, 612-619), visible in the zoom as the upper halves of a row of cursive letters. Fails criterion 1 on one edge only; the fragments are not a complete competing word, so it stays usable with a stated defect. Heavy halftone paper texture is a secondary nuisance."
+  },
+  {
+   "card_id": "fcbc8a80ceea",
+   "verdict": "VOID",
+   "reads_as": "Male (M-a-l-e, 1907 Indiana death certificate, thin pen)",
+   "matches_expect": true,
+   "reason": "TWO findings. (a) The card is genuinely defective: the M's leg and the bottoms of a-l-e run off the BOTTOM edge - the literal bottom row carries ink at x=338-366, 380-432, 885-942, 951-1007, 1167-1345 and 1361-1439, i.e. under the word itself - and descenders from the line above are cut at the top (row 0, x=114-146 and 1230-1250). Keyed word clipped, criterion 1 fails. (b) THE EDGE-INK SCREEN FABRICATED A NUMBER HERE. Recorded left edge-ink is 0.5625 - the highest left value of any card I examined - and the left edge contains NO INK AT ALL. Measured on the card's left 6px band: minimum grey 135, 5th percentile 155, median 189, fraction below 128 = 0.0000 exactly. The picture shows blank paper. The card's median grey is 254 and the ink threshold was set at 194, so a uniform light-grey scan-shading wash along that edge scored 56% \"ink\". Same mechanism, smaller, on fce2db23b384's L0.051."
+  },
+  {
+   "card_id": "fcdc4a0e7b5d",
+   "verdict": "VOID",
+   "reads_as": "Madison in cursive - surrounded by PRINTED form text: \"TY\" (tail of COUNTY) clipped top-left, and a full caption line \"PORATED PLACE OR TOWNS...\" (INCORPORATED PLACE OR TOWNSHIP) across the bottom, clipped at both ends",
+   "matches_expect": true,
+   "reason": "Criterion 2 fails outright, and it takes criterion 4 down with it. The crop is bounded above and below by two heavy printed box rules, and the printed caption words are LARGER, HIGHER-CONTRAST AND MORE LEGIBLE than the handwriting they surround - a model asked to read \"the word\" on this card is more likely to return PLACE or TOWNSHIP than Madison. Ink is cut on all four edges (row 0 at x=41-111 and 193-215; row -1 at x=45-66 and 124-137; col 0 at y=7-16, 37-92, 244-256; col -1 at y=10-22, 252-261, 284-291, 327-335). The printed caption also LEAKS THE ANSWER'S CATEGORY - it tells the reader the field is a place name. Already on the deck's own printed_form_label_in_crop list. Genuinely painful, because the handwritten word is the most name-shaped item in my whole set and would have been the best test on the card if it had been cut cleanly."
+  },
+  {
+   "card_id": "fce2db23b384",
+   "verdict": "VOID",
+   "reads_as": "White (W, then h, then i with its dash, then t with a heavy crossbar, then a closed e)",
+   "matches_expect": true,
+   "reason": "The keyed word is mutilated at the top. The card's literal top row carries ink at x=248-283 (the W's second peak) and a 71px-wide run at x=412-483 - that second run is the h's ascender loop, and the zoom shows the top of the loop simply gone, cut flat by the frame. A printed form rule runs under the word and printed caption ghosting sits below it. NOTE on the numbers: recorded L0.051 is another shading false positive, not ink - the left 6px band has minimum grey 150 and 0.0000 fraction below 128, i.e. no ink whatever at the left edge. Same 1937 certificate as fc4c69a463b1 and fc8e9bad14c5, and all three are cut through their ascenders."
+  },
+  {
+   "card_id": "fcef79c078c1",
+   "verdict": "FLAG",
+   "reads_as": "December (D-e-c-e-m-b-e-r, elegant looped capital D)",
+   "matches_expect": true,
+   "reason": "The keyed word itself is complete, well-formed and clearly legible, and its top is genuinely clear - the card's literal top row contains no ink at all, so T0.000 is honest. But it is not isolated: the tail of the PRECEDING word is cut by the left edge (col 0 ink at y=109-115, 124-150, 248-258), the START OF THE NEXT WORD is cut by the right edge (col -1 ink at y=182-191, 270-275, 417-423), and the tops of the next line down are sliced by the bottom edge (seven runs in row -1, x=412-827). Fails criterion 1 on three edges. No fragment is a complete competing word, so it remains usable if the instruction names the central word."
+  },
+  {
+   "card_id": "fcff6c6df76e",
+   "verdict": "VOID",
+   "reads_as": "Daughter - plus, in the two census columns to its right, two more complete legible handwritten entries: \"E\" and \"W\"",
+   "matches_expect": true,
+   "reason": "Criteria 1 and 2 both fail hard. The right third of the crop is TWO FURTHER CENSUS COLUMNS separated by heavy printed vertical rules, each holding its own complete legible entry; 77% of the right edge is ink (col -1 ink running from y=25 to y=179 of 232) and the W is cut by the frame. A line of writing above is sliced by the top edge (ten ink runs in the card's literal top row). And the keyed word's own capital D is shaved by the LEFT edge - its bowl reaches x=0 with no margin and column 0 carries ink at y=192-200. A card that is three-quarters form furniture and neighbour entries is not a test of reading one word."
+  },
+  {
+   "card_id": "fc1162320a2d",
+   "verdict": "FLAG",
+   "reads_as": "48-84 (four, eight, hyphen, eight, four; matches the source filename n1950_monroe_ed4884)",
+   "matches_expect": true,
+   "reason": "Figure itself complete and unambiguous, but the crop is not isolated: a whole clipped line of cursive runs across the top edge (boundary row 0 is 33% ink, longest run 89px) and an ink blob from the neighbouring column is sliced by the left edge (30%, 65px run). Two heavy printed row rules cross the card; the lower one passes through the tail of the first 4 and the foot of the last 4. Criterion 4 is weak: a 5-glyph numeral is not name-shaped. NOTE ON THE RECORD: the deck lists this card in eyes_on_review.printed_form_label_in_crop (\"contains a printed caption naming the field\") — there is NO printed caption in this picture, only ruled lines, so that flag is unsupported. bands metric says 1; picture shows 2 text lines."
+  },
+  {
+   "card_id": "fc25e849e8c5",
+   "verdict": "FLAG",
+   "reads_as": "Bill — ornate capital B, short minim with a clear dot (i), two tall loops (ll)",
+   "matches_expect": true,
+   "reason": "Keyed word complete and horizontally isolated (left boundary column is 0.000 ink). Defects: a clipped neighbouring word at top-left (reads as \"Res\"/\"Rec\", ascenders sliced by the top edge), and a whole line below cut by the bottom edge (boundary row 21% ink, 90px run). Thin but fair test: 4 letters, two of them identical loops."
+  },
+  {
+   "card_id": "fc4b1f2e0e2e",
+   "verdict": "FLAG",
+   "reads_as": "coffin — ornate c/C, o, two long-f descenders, dotted i, n",
+   "matches_expect": true,
+   "reason": "Keyed word complete (ff descenders fully inside). Defects: a descender from the line above is cut by the top edge (runs at x442-455 and x552-573); an \"r\" ending the preceding word is sliced by the left edge; the next line's ink is clipped along the bottom (29% of the boundary row). The terminal minims are genuinely i/n-ambiguous in isolation and resolve only via the dot's usual rightward displacement plus sense — hard but fair. The initial is ornate enough to be read as capital C."
+  },
+  {
+   "card_id": "fc504273c030",
+   "verdict": "FLAG",
+   "reads_as": "Commission — C-o-m-m-i-ss(long s)-i-o-n",
+   "matches_expect": true,
+   "reason": "Best-looking card of my 14 (bottom boundary row 0.000, one text line, no printed rule, 10-letter capitalised word) and still not clean. At 3x the KEYED WORD'S OWN tall ascender — the long-s of the -ssi- ligature at card x935-959 — is severed by the top edge; the 6px screen called that T 0.014, which reads as nothing. A clipped \"t\" ending the preceding word also sits on the left edge (10%, 21px run). Only 2 reads back this card, the fewest in my subset."
+  },
+  {
+   "card_id": "fc5918886a9c",
+   "verdict": "FLAG",
+   "reads_as": "Laborer — L-a-b-o-r-e-r",
+   "matches_expect": true,
+   "reason": "LOUD DISAGREEMENT WITH THE RECORD. deck eyes_on = CLEAN, \"word complete; the heavy bottom edge (B 0.843) is the printed rule, not mutilation\", reviewed at full eye-strip resolution. The picture says the word is NOT complete: at 2.2x the capital L's upper stroke is cut clean off by the top edge (boundary row run 44px at x233-276), the b's ascender loop is ALSO cut by the top edge (runs at x869-886 and x955-989), and the L's lower flourish runs off the left edge (left boundary column 37.8% ink, 87px run). The reviewer disposed of the one big number (B 0.843, correctly the printed rule) and never accounted for T 0.049 and L 0.383 — which are the letterforms themselves being sliced. Word still reads Laborer, so FLAG not VOID. This is the sixth instance of the project's metric-vs-picture pattern and the first where a recorded CLEAN is the thing contradicted."
+  },
+  {
+   "card_id": "fc6f14d6dcc3",
+   "verdict": "FLAG",
+   "reads_as": "Farmer — F-a-r-m-e-r",
+   "matches_expect": true,
+   "reason": "SECOND DISAGREEMENT WITH A RECORDED CLEAN. deck eyes_on = CLEAN, \"single word, complete; the printed dotted rule runs under the baseline and does not cut the hand\". The rule claim is true, but the note is silent on the top: the capital F's crest is cut by the top edge (boundary row 0 carries a 54px run at x471-524, confirmed at 3x — the stroke ends in a blunt severed tip). Also a printed dotted form rule runs the full width and crosses BOTH side edges (criterion 2), and the F's lower-left flourish touches the left boundary column. Reads Farmer regardless."
+  },
+  {
+   "card_id": "fc8adf6349e0",
+   "verdict": "VOID",
+   "reads_as": "Head - or  (the keyed word \"Head\" — script H, e, a, d — then a hyphen, then a second complete legible word \"or\")",
+   "matches_expect": true,
+   "reason": "This is a census cell fragment, not a word card. Fails criteria 1 and 2 outright: a full-width band of clipped writing from the row above (boundary row 33% ink) whose descenders collide with the d's ascender; the printed row rule along the baseline with the letters merged into it; a SECOND complete legible word (\"or\") inside the crop; a heavy printed vertical COLUMN RULE at card x~753-768; and a fragment of the next column clipped at the right edge (19%). Confirmed at 3x on both halves. bands metric says 1; the picture shows 2 text bands plus two printed rules."
+  },
+  {
+   "card_id": "fca252601adf",
+   "verdict": "VOID",
+   "reads_as": "God — but honestly \"?od\": the initial is a tall narrow loop that in isolation reads as readily as b or L; only \"od\" plus the will-preamble context makes it G",
+   "matches_expect": true,
+   "reason": "Fails 1 and 4. The crop is a two-line band: the line below carries a COMPLETE legible word \"presents\" clipped at the bottom edge (36% of the boundary row), neighbour letters are sliced at the left edge (12.5%, 75px run) and the right edge (19%), and a full-width ruled line passes under the keyed word. On top of that it is a 3-letter token from fixed boilerplate (\"In the name of God Amen\") — a model can answer it from the formula without reading a single letterform, so it is not a fair test under 22.15(b)."
+  },
+  {
+   "card_id": "fcb406bc55bf",
+   "verdict": "FLAG",
+   "reads_as": "Married — M-a-r-r-i-e-d",
+   "matches_expect": true,
+   "reason": "The keyed word's own final letter is mutilated: the d's ascender runs up to the right and is SLICED by the top edge (boundary row run 95px at x1924-2018, verified at 2.2x — the tip and turn are gone). The d survives as a d only because its bowl and the base of the ascender remain. Also a heavy printed rule runs under the word with the lower loops of a/r/r/i/e merged into it, faint clipped ink on the left edge, clipped ink from the line below at bottom-left, and a vertical tonal seam (scan stitch or field boundary) at card x~1922 running the full height."
+  },
+  {
+   "card_id": "fcbc2d57adba",
+   "verdict": "VOID",
+   "reads_as": "Sheriff on the keyed line; a COMPLETE, fully legible \"Thomas\" on the line below; a clipped capital (D/S-shaped) starting the next word at the right edge",
+   "matches_expect": true,
+   "reason": "Fails 1 twice over. At 2x the S and h ascenders of the keyed word are cut by the top edge (boundary-row runs at x387-405 and x462-479). Worse, the crop contains an intact personal NAME, \"Thomas\", on the line below — on a name-shaped test a model told only \"read the word\" can answer Thomas and be wrong by choice rather than wrong by reading. A further word is clipped at the right edge (16%, 48px run). bands metric says 1; the picture shows two full lines plus a third intrusion. Only 2 reads back this card."
+  },
+  {
+   "card_id": "fcd911069dd7",
+   "verdict": "FLAG",
+   "reads_as": "Executor — ornate E, x, e, c, u, t (crossbar drawn back across the whole word), o, r",
+   "matches_expect": true,
+   "reason": "Keyed word complete and legible with no ascender or descender touching the frame. Defects: an ascender from the line above clipped at the top edge (runs at x191-208, x225-242); a neighbouring word sliced by the right edge (12%, 34px run); and a whole mutilated line along the bottom edge (28% of the boundary row, with partly legible letters). Only 2 reads back this card."
+  },
+  {
+   "card_id": "fce0e789a6de",
+   "verdict": "FLAG",
+   "reads_as": "Court — tall looped capital C, o, u, r, t with a long crossbar",
+   "matches_expect": true,
+   "reason": "The only card in my 14 with both side edges genuinely at 0.000 ink, and still not clean: at 3x the initial C's loop is cut at its apex by the top edge — the boundary row shows the loop's two sides as separate runs at x196-215 and x222-233, which is what a severed loop looks like. A large flourish from the line below is clipped at the bottom edge (9.5%). Also by far the lowest-contrast card in the set (median grey 167 vs ~252 elsewhere) on a mottled ground, which is a legibility burden the other cards do not carry."
+  },
+  {
+   "card_id": "fce8b21a0dff",
+   "verdict": "VOID",
+   "reads_as": "Sheriff on the keyed line; \"John\" — a complete legible personal name — on the line below; ditto marks at the left; a clipped word at the right",
+   "matches_expect": true,
+   "reason": "A three-line band, not a card. Boundary row 0 is 19% ink (70px run) from a whole clipped line above; the bottom carries \"John\" (verified at 2.2x), a personal name, clipped only at its baseline; ditto marks are sliced at the left edge; a neighbouring word is cut at the right (14%, 41px run). All four edges contaminated and a competing NAME inside a name-shaped test. The deck already lists this card as a known text_line_bands failure (metric says 1) and my eyes confirm at least three lines."
+  },
+  {
+   "card_id": "fcfc0d0cf709",
+   "verdict": "FLAG",
+   "reads_as": "Certify — C-e-r-t-i-f-y, t crossbar extended, f and y descenders",
+   "matches_expect": true,
+   "reason": "Keyed word complete and the only complete word in the crop, so it stays pointable. But all four boundary edges carry clipped neighbour ink (T 7%, B 19%, L 11%, R 26% — the highest right-edge contamination of my 14), and a long foreign diagonal stroke from the neighbouring line runs down THROUGH the word across its f/y. That last defect is the one that matters for a stroke-level reading test: the contamination is inside the letterforms, not just at the frame."
+  },
+  {
+   "card_id": "fcb8a01ea2c3",
+   "verdict": "VOID",
+   "reads_as": "Stole",
+   "matches_expect": false,
+   "reason": "THE INK DOES NOT SAY THE EXPECT. Stroke by stroke on the card at 6x: (1) capital S with the lower curl; (2) a tall ascender crossed by a long horizontal bar that starts left of it and runs rightward; (3) a fully closed round bowl; (4) a tall ascender WITH A CLEAR OPEN LOOP and NOT crossed - the bar from letter 2 terminates with a visible gap of ~37 card-px before letter 4's stroke ever reaches bar height; (5) e. S-t-o-l-e. I then went to the untouched source, scratch/jess_pr_HI_img205.jpg, and read the whole line at 6x with no crop: 'Stole of Kentuckey / Jessamine County Court Sct: December Court 1851.' The document's SENSE is certainly the formula 'State of Kentucky' - this clerk also writes 'Kentuckey', 'Courrt' and 'Setttlement', and he crosses his t's with long high bars (plainly visible over the 'ntu' of Kentuckey and over the 'tt' of Settlement). But he did not cross letter 4 here, and letter 4 carries an ascender loop. As INK, on the card and on the page, the word spells Stole. The expect 'State' is recovered from the KY county-court formula, not from the ink - and the card shows only the word, so a blind reader has no formula to recover it from. Both reader families scored 'State' exact on every run, which means they reconstructed the boilerplate rather than read the hand: the exact opposite of what this deck is built to measure. Also fails criterion 1 (a letter of the next word clipped at the right edge; the line below clipped at the bottom) and criterion 2 (a ruled gutter line stands inside the crop at the left)."
+  },
+  {
+   "card_id": "fce58ca6ade1",
+   "verdict": "VOID",
+   "reads_as": "Madison",
+   "matches_expect": true,
+   "reason": "Fails criterion 2 and criterion 4 outright. The printed form caption 'COUNTY' sits inside the crop directly above the word and 'INCORPORATED PLACE OR' sits inside it directly below, both in large printed capitals; two printed rules cross the crop, one clipped at the top edge and one running through the word's baseline; a handwritten line above is sliced to its lower halves along the top edge (T=0.647) and another handwritten line is clipped at the bottom. The M's descender runs down into the printed caption. A model that can read print is handed the field class in English before it looks at a single pen stroke, so a correct 'Madison' proves nothing about reading the hand. The deck's own eyes_on already calls this CONTEXT LEAK; I agree and go further - it is not a usable reading test at all. Recorded text_line_bands=1; I count four text bands in the picture."
+  },
+  {
+   "card_id": "fc95b56c414d",
+   "verdict": "VOID",
+   "reads_as": "Indiana",
+   "matches_expect": true,
+   "reason": "Same defect as fce58ca6ade1 and it has never been looked at: eyes_on is null, so it was cleared by nothing. The printed caption 'STATE' is inside the crop immediately above the word - the ascender of the capital I actually overlaps the printed letters - and 'COUNTY' is inside it below, clipped by the bottom edge; a printed double rule is clipped at the top edge and another runs through the word's baseline; a handwritten line below is clipped. The answer's class is printed in English inside the card. Recorded text_line_bands=1; the picture shows at least four bands (printed STATE / the hand / printed COUNTY / the hand below). Ink itself does read 'Indiana', so the expect is right - the card is not."
+  },
+  {
+   "card_id": "fc75f88edda9",
+   "verdict": "FLAG",
+   "reads_as": "Lawyers",
+   "matches_expect": true,
+   "reason": "Keyed word complete and legible: L-a-w-y-e-r-s, the terminal being the small looped r plus a long-s, the same ending this clerk uses on 'vouchers' (fcf03f5b08d2). But the crop is three lines of script, not one word. The preceding word is clipped at the left edge (I can read '...kes'/'...tes'), a following letter is clipped at the right, a loop from the line above is clipped at the top, and THE ENTIRE BOTTOM HALF OF THE CARD IS A SECOND LINE OF WRITING severed along the bottom edge. Recorded text_line_bands=1 and bottom edge-ink 0.040 - both read as a quiet card; the picture shows a bottom edge slicing through a whole line of cursive. I re-measured at a 24px band and got B=0.046, so this is not a 6px sampling fluke, it is the metric being blind to what is obviously there. Usable only if the model under test is told to read the upper-middle word."
+  },
+  {
+   "card_id": "fc4da1ab761c",
+   "verdict": "FLAG",
+   "reads_as": "Kentucky",
+   "matches_expect": true,
+   "reason": "Word confirmed against the untouched source (scratch/jess_pr_HI_img331.jpg, line reads '...te of Kentucky / Jessamine County Court Set:'), so the expect is right. The CARD is not clean. PICTURE VS METRIC, SAID PLAINLY: the deck records edge-ink T0.017 B0.059 L0.000 R0.000 and I reproduce those numbers exactly, and at a widened 24px band L and R are still 0.000 - a screen would call this the cleanest card I hold. The picture shows the opposite: the word's own long t-crossbar flourish is SEVERED BY THE TOP EDGE (two further strokes are cut there too), and the whole next line of the document, 'Jessamine County Court', is clipped along the bottom edge with a large capital loop cut in half at bottom-left. Per criterion 1 this card has both neighbouring ink on an edge and its own ink clipped. The picture wins."
+  },
+  {
+   "card_id": "fc56ee1eb6aa",
+   "verdict": "FLAG",
+   "reads_as": "Daughter",
+   "matches_expect": true,
+   "reason": "THE DECK'S RECORDED VERDICT IS WRONG. eyes_on says 'CLEAN - word complete', reviewed at full eye-strip resolution. At 8x the descender of the 'g' runs down to the bottom border and the stroke is still dark where it meets it - the loop never closes, it is cut off by the crop. Criterion 1 bans exactly this ('not the tail of a descender'), so this card cannot be CLEAN. Other defects: a printed dashed row rule runs through the word's baseline; the printed column rule fills the right edge (R=1.000) and the final r's exit stroke runs into it. Criterion 4 is weak as well - 'Daughter' is one of a closed five-word census relationship set, so length and shape alone nearly give it away. Ink does read D-a-u-g-h-t-e-r."
+  },
+  {
+   "card_id": "fccee67b2401",
+   "verdict": "FLAG",
+   "reads_as": "Kentucky",
+   "matches_expect": true,
+   "reason": "Ink clearly reads K-e-n-t-u-c-k-y. But the deck's eyes_on says 'MINOR ... word complete', and at 5x the word is NOT complete: the long descender of the final y runs into the bottom border and is severed there. The neighbour fragment the deck did note is real (a blob of the next line's ink touching the bottom edge at the right), and there is a further dark mark touching the LEFT edge that the note misses. Recorded edges T0.000 B0.056 L0.073 R0.000: a bottom figure of 5.6% is the whole terminal of the keyed word being amputated, which is not what 5.6% sounds like."
+  },
+  {
+   "card_id": "fcf03f5b08d2",
+   "verdict": "FLAG",
+   "reads_as": "vouchers",
+   "matches_expect": true,
+   "reason": "Keyed word complete and legible (v-o-u-c-h-e-r-s, terminal small-r plus long-s). Crop carries three lines: a word clipped at the left edge, the next word clipped at the right, a large loop from the line above clipped into the top-right corner, and a full second line of script severed along the bottom (B=0.311, 0.341 at a 24px band). Recorded text_line_bands=1 - wrong by inspection, this is at least three bands. Usable only with an explicit instruction naming which word to read; a bare 'read the word' is ambiguous four ways."
+  },
+  {
+   "card_id": "fc15554119ce",
+   "verdict": "FLAG",
+   "reads_as": "notified",
+   "matches_expect": true,
+   "reason": "Ink reads n-o-t-i-f-i-e-d. Four words in one card: the tail of the preceding word is clipped at the left edge, the next word 'by' is clipped at the right edge, and an entire second line, fully legible as 'under our', runs across the bottom and is clipped there. At 5x the keyed word's own 'n' has its lead-in stroke cut by the left border. bands=2 is recorded and is for once honest. Beyond the ambiguity, the surrounding visible text ('notified by ... under our ...') is the standard appraisers'/commissioners' formula, so a model can reach 'notified' by phrase completion rather than by reading - criterion 4 is weak here even though the word is a fair cursive shape."
+  },
+  {
+   "card_id": "fca8a569c034",
+   "verdict": "FLAG",
+   "reads_as": "Balance",
+   "matches_expect": true,
+   "reason": "Ink reads B-a-l-a-n-c-e and the word is complete - at 4x the final e and its exit stroke terminate inside the right border. Defects: the entire line ABOVE is present across the whole top edge, guillotined to the lower halves of its letters (T=0.261, the highest top figure of my fourteen and correctly so); a letter of the line BELOW is clipped at the bottom-right; a tick of the following word touches the right border. Three lines of ink in a card whose expect names one word."
+  },
+  {
+   "card_id": "fc2ee19ac232",
+   "verdict": "FLAG",
+   "reads_as": "of Madison",
+   "matches_expect": true,
+   "reason": "The keyed word is complete ('Madison', the terminal n's exit stroke ends well inside the right border) and it is name-shaped, so it is a fair test in itself. But criterion 1 fails - the preceding word 'of' is fully legible in the crop and its 'o' touches the left border (L=0.149) - and criterion 2 fails: a printed dotted form rule runs along the word's baseline right through the lower half of the letters and is clipped at both left and right edges. A clipped ascender from the line below sits on the bottom edge. bands=2 recorded, correct."
+  },
+  {
+   "card_id": "fcdc90f1f8b2",
+   "verdict": "FLAG",
+   "reads_as": "Father",
+   "matches_expect": true,
+   "reason": "Ink reads F-a-t-h-e-r. The deck's eyes_on ('MINOR ... fragment of the line above at the top left, descenders sit on the printed rule') is one of the few recorded notes that matches the picture. Confirmed at 3x: a clipped fragment of the line above at the top-left, and the printed row rule lies effectively ON the bottom edge (B=0.952) with the feet of a-t-h-e-r and the F's descending stroke merged into it, so the word's baseline is fused with printed ink. Criterion 4 is weak for the same reason as 'Daughter': a closed-set census relationship term, guessable from shape."
+  },
+  {
+   "card_id": "fc0692a3efc8",
+   "verdict": "FLAG",
+   "reads_as": "January",
+   "matches_expect": true,
+   "reason": "The best of my fourteen and still not CLEAN. Ink reads J-a-n-u-a-r-y; the word is complete (the J's ascender tip stops about 9 card-px below the border, the y's descender ends well above the bottom), it is the only word in the crop, and there is no printed rule anywhere. It fails criterion 1 on two counts: a dark mark touches the top edge in the top-left corner, and a stroke enters the top-right corner from the line above and is cut by the top edge - foreign ink, clipped, on an edge. Recorded T=0.035 does correspond to something real here, unlike several of the other cards. 'January' is not name-shaped but is a fair cursive reading test."
+  },
+  {
+   "card_id": "fc60515c3ac1",
+   "verdict": "FLAG",
+   "reads_as": "Baker",
+   "matches_expect": true,
+   "reason": "Closest thing to a clean card in my set and I still will not pass it. Ink reads B-a-k-e-r, a genuine surname, complete: no ascender or descender touches a border, no neighbouring word anywhere in the crop, all four edge-ink figures are small and honest. It fails criterion 2 as written: two printed form lines are inside the crop - a heavy vertical column rule at the left (clear of the word, as the deck's eyes_on says) and a horizontal row rule that runs the full width and, at 3x, is tangent to and merges with the feet of every one of B-a-k-e-r, so the word's baseline is not separable from printed ink. Stated defect, still usable."
+  },
+  {
+   "card_id": "fc0a4ee748f7",
+   "verdict": "VOID",
+   "reads_as": "marriage",
+   "matches_expect": true,
+   "reason": "The ink does say 'marriage' - but it is PRINTED engraved italic body type from the 1871 Rush Co. marriage form, not handwriting. I rendered the source with padding (scratch/rt26/rush_marriage_1871.jpg) and the full line reads '...in marriage as ...' in the form's set type; the two 'r' glyphs are pixel-identical and the stroke contrast is mechanical. Criterion (4) fails: scoring a model on this measures type OCR, not palaeography. Criterion (1) also fails: the descender loop of the final 'g' is severed by the bottom edge - the crop ends at native y=3490 and the g tail runs on to y~3497. METRIC-VS-PICTURE DISAGREEMENT: edge-ink reads T0.000 L0.000 R0.000 B0.047, the second-cleanest profile in my set, and the picture shows a cut descender on type. Picture wins (22.20(5)). The deck's own eyes_on called this WRONG TASK CLASS; I concur and go further to VOID."
+  },
+  {
+   "card_id": "fc6a95d99b89",
+   "verdict": "VOID",
+   "reads_as": "Monroe",
+   "matches_expect": true,
+   "reason": "Reads 'Monroe' (initial written as a large m-form; case is not distinguishable from the ink). VOID because the keyed word's OWN ink is severed by the frame. I traced the source columns: the m's approach stroke first appears at native x=347 and the crop starts at x=366, so ~19 native px (~76 card px at x4) of the letter lie outside the left edge - the picture shows the stroke running off the border, not tapering. Criterion (2) fails badly as well: the printed caption 'INCORPORATED PLACE OR TOWNSHIP' (clipped both sides) sits above the word, printed 'NUMBER' below it, plus the printed baseline rule, and the handwritten ED number '48-84' from the row below is clipped by the bottom edge. Six separate ink elements on one card. eyes_on was null - this card had never been looked at."
+  },
+  {
+   "card_id": "fc2297bfade9",
+   "verdict": "FLAG",
+   "reads_as": "Melvin",
+   "matches_expect": true,
+   "reason": "Ink reads M-e-l-v-i(dotted)-n = 'Melvin'; confirmed against the source with padding (scratch/n11/mary_hunter_will_1857.jpg), where the same hand writes 'County' above and a word beginning with a tall loop after. Keyed word complete and legible. DEFECT (criterion 1): the line above ('...County') is cut through by the top edge and runs the full width of the card, and the 'y' descender of 'County' plunges down the middle of the card right beside the keyed word; the bottom edge nicks the ascenders of the line below. BANDS METRIC IS WRONG HERE: ink.text_line_bands = 1, the picture plainly shows two written lines. This card is not on the deck's own bands-unreliable list. eyes_on was null."
+  },
+  {
+   "card_id": "fc4acf8da36d",
+   "verdict": "FLAG",
+   "reads_as": "16",
+   "matches_expect": true,
+   "reason": "Figures read '1' then '6'. Source context (snap/main/media/157_1917_Martha_E_Hunter_death_certificate.jpg) shows this is the Day box of the birth-date field. Nothing clipped - all four edges measure 0.000 and THE PICTURE AGREES with the metric here, which is worth saying since it is the only card in my set where it does. DEFECT (criterion 2): a ghosted printed caption '(Day)' sits directly beneath the digits inside the crop, plus a faint printed rule along the bottom. Criterion (4) is marginal: a bare two-digit figure whose '1' is a plain slanted stroke is a thin test. Also the weakest card physically - native region is only 60x45 px, the smallest in my set, so the x4 magnification is empty magnification and the card is visibly mushy."
+  },
+  {
+   "card_id": "fc4e3d570e80",
+   "verdict": "FLAG",
+   "reads_as": "Ohio",
+   "matches_expect": true,
+   "reason": "Ink reads O-h-i(dotted)-o = 'Ohio', complete, terminal ends inside the right edge. DEFECTS (criteria 1 and 2): 'Ky' from the birthplace line above is clipped by BOTH the top and the left edges and sits legibly inside the card, and its 'y' descender crosses down to the ruled line beside 'Ohio'; two printed rules cross the card (a light one across the upper third, a heavy one at the baseline); below the heavy rule the next line's ink is clipped by the bottom edge. Practical consequence: a model told only 'read the word' could answer 'Ky' and be marked wrong for a wrong CHOICE, not a wrong reading. eyes_on was null."
+  },
+  {
+   "card_id": "fc57a02bdcf5",
+   "verdict": "FLAG",
+   "reads_as": "Debits",
+   "matches_expect": true,
+   "reason": "Ink reads D-e-b-i(dotted)-t-s with a long paraph flourish over it and a colon after; confirmed against the source (scratch/jess_pr_HI_img204.jpg), where the line above reads 'accounts and'. Keyed word complete. DEFECT (criterion 1): three text bands - the line above clipped by the top edge, the keyed word, and the tops of the line below clipped by the bottom edge, plus the word 'a[nd]' from the line above clipped at the right edge. The bands metric says 3 and is correct on this card. eyes_on was null."
+  },
+  {
+   "card_id": "fc798fee1c37",
+   "verdict": "FLAG",
+   "reads_as": "48-77",
+   "matches_expect": true,
+   "reason": "Figures read 4, 8, hyphen, 7, 7. I checked the last two glyphs specifically because a '1' would be the obvious confusion: both have the same leftward top hook followed by a diagonal downstroke, i.e. both are 7s in this hand, and the second 7's tail runs below the printed rule. Source context confirms the sheet's ED is 48-77. Figures complete, bottom edge 0.000, picture agrees. DEFECT (criterion 2): the printed caption 'NUMBER' is inside the crop and clipped by the top and left edges, and the printed rule crosses the digits at the baseline. eyes_on was null."
+  },
+  {
+   "card_id": "fc9d0bf48a6a",
+   "verdict": "FLAG",
+   "reads_as": "Indiana",
+   "matches_expect": true,
+   "reason": "Ink reads 'Indiana', complete: the capital I's lower loop closes inside the left edge and the terminal 'a' ends inside the right edge. Source context shows it in the printed STATE field. DEFECT (criterion 2): two heavy printed rules cross the card top and bottom; below the lower rule the printed 'Y' (tail of COUNTY) and the top of the handwritten 'Madison' from the next field are clipped by the bottom edge. Note the left-edge metric of 0.204 is almost entirely those two rules meeting the left border, NOT letter mutilation - here the metric looks alarming and the picture exonerates the word. BANDS METRIC IS WRONG HERE: text_line_bands = 1, the picture shows the word plus two rules plus two clipped elements below. eyes_on was null."
+  },
+  {
+   "card_id": "fcad3d269c88",
+   "verdict": "FLAG",
+   "reads_as": "Office",
+   "matches_expect": true,
+   "reason": "Ink reads O-ff-i(dotted)-c-e = 'Office'; the keyed word itself is complete - the ff ascenders and their descenders are both inside the frame. DEFECT (criterion 1): a clipped line of neighbouring writing runs right across the top of the crop with its letter-bottoms severed by the frame (T 0.322). I confirm the deck's own full-resolution eyes_on verdict of NOT CLEAN from the picture; its earlier contact-sheet pass that called this card clean was wrong. BANDS METRIC IS WRONG HERE: text_line_bands = 1, the picture shows two."
+  },
+  {
+   "card_id": "fcb956f266f1",
+   "verdict": "FLAG",
+   "reads_as": "1860",
+   "matches_expect": true,
+   "reason": "Figures read 1, 8, 6, 0. Source context shows this is the Year box of the birth-date field, immediately right of the '16' Day box (card fc4acf8da36d) - the two cards are contiguous cuts of one line. Digits complete. DEFECT (criterion 2): a printed VERTICAL COLUMN RULE stands inside the crop to the right of the digits, and beyond it two printed letters from the next column are legible; a ghosted printed caption '(Year)' sits under the digits and a printed rule runs along the bottom. The right-edge metric of 0.110 is that column rule and its neighbouring print - metric and picture agree. Low native resolution (110x45). BANDS METRIC IS WRONG HERE: text_line_bands = 1. eyes_on was null."
+  },
+  {
+   "card_id": "fcd48601ab86",
+   "verdict": "FLAG",
+   "reads_as": "Witness",
+   "matches_expect": true,
+   "reason": "Ink reads W-i(dotted)-t-n-e-s-s = 'Witness'; complete, the W ascender top is inside and the final s ends inside the right edge (R 0.000). DEFECT (criterion 1): the tail of the preceding word is clipped by the left edge (visible ink fragment on the border, L 0.182), and the next line ('the...' plus a 't' fragment) is clipped by the bottom edge (B 0.114). Both metric readings are corroborated by the picture. eyes_on was null."
+  },
+  {
+   "card_id": "fcde4c1e7b72",
+   "verdict": "FLAG",
+   "reads_as": "White",
+   "matches_expect": true,
+   "reason": "I DISAGREE WITH THE DECK'S RECORDED eyes_on VERDICT OF 'CLEAN'. Ink does read 'White' (W-h-i(dotted)-t with a long crossbar-e); source context shows it under the printed 'COLOR' label of the 1907 DC. But: (2) FAILS - the entire left edge of the card IS a printed vertical column rule (L 0.968), the entire bottom edge IS a printed horizontal rule (B 1.000), and a SECOND vertical column rule stands inside the card at card x~1250 with ghosted print from the next column beyond it. The deck cleared those as 'printed rules, not mutilation'; criterion (2) disqualifies printed rules intruding regardless of whether they mutilate. (1) MARGINALLY FAILS - I traced the source rows: handwritten ink at local x=116-123 is present at y=883 and y=884, ABOVE the crop top at y=885, so the tip of the capital's tall ascender lies outside the frame (~2 native px, ~8 card px). In the picture the two tall strokes meet the top border at full weight with no taper, which is what a cut looks like. The deck's 'word complete' is not quite right."
+  },
+  {
+   "card_id": "fce85fc6207c",
+   "verdict": "FLAG",
+   "reads_as": "Deduct",
+   "matches_expect": true,
+   "reason": "I zoomed this one hardest because the initial capital is a two-part Spencerian D that can be misread. Stroke by stroke: an initial oval bowl, then a tall looped stem (together the capital D), then 'e', then 'd' (bowl plus short ascender), then 'u', then 'c', then 't' with a long crossbar = 'Deduct'. Source context (scratch/jess_pr_HI_img087.jpg) confirms it: the line runs 'Deduct dis[count]...' under 'By Y[ou]r Comm[issio]n a...'. Keyed word complete. DEFECT (criterion 1): the line above is sliced through by the top edge across the full width (T 0.211), the tops of the line below are clipped at the bottom, and words are clipped at both the left and right edges. eyes_on was null."
+  },
+  {
+   "card_id": "fcf1718ef83f",
+   "verdict": "FLAG",
+   "reads_as": "Alexandria",
+   "matches_expect": true,
+   "reason": "Ink reads 'Alexandria', complete - the terminal flourish stops ~10 native px inside the right edge (verified against the source). This is the most crowded card in my set and sits just short of VOID. DEFECTS (criteria 1 and 2): SEVEN ink elements stacked in one crop - the clipped bottom of handwritten 'Madison' at the very top, a printed rule, the printed caption 'e. INCORPORATED PLACE OR TOWNSHI[P]' clipped on both sides, the keyed word, a second printed rule, the printed caption 'd. E. D. NUMBER', and the clipped tops of handwritten '48-77'. Worse for test validity: the printed caption directly above the word tells any reader the answer is a place name, so a lucky guess is indistinguishable from a reading. eyes_on was null."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+**Controls**
+
+- c1: `Nebraska`
+- c2: `Maryland`
+
+**Target t1** (columns: line | house no. | dwelling | family | name | relationship | sex | race | age | marital | yrs married | children born | children living)
+
+```
+39 | 174[2/9] | 127 | 127 | Ste[v/r]en. Grant | Head {something written above, cut by top edge} | M | W | 46 | M' | 21 | - | -
+40 | - | - | - | " Mary | Wife {Wf} | F | W | 45 | M' | 21 | 7 | 7
+41 | - | - | - | " Fanny | Daughter | F | W | 20 | S | - | - | -
+42 | - | - | - | " Grant | Son | M | W | 17 | S | - | - | -
+43 | - | - | - | " Mayme | Daughter | F | W | 14 | S | - | - | -
+44 | - | - | - | " Ollie | Son | M | W | 12 | S | - | - | -
+45 | - | - | - | " Dollie | Daughter | F | W | 10 | S | - | - | -
+46 | - | - | - | " Nellie | Daughter | F | W | 6 | S | - | - | -
+47 | - | - | - | " Anna May | Daughter | F | W | 2 | S | - | - | -
+48 | - | {✓} | {✓} | " William | Father | M | W | 81 | Wd | - | - | -
+49 | 174[?] | [illegible] | [illegible] | [illegible] | H[illegible] | M | W | [?][?] | [?] | - | - | - (cut by bottom edge)
+```
+
+Notes on the uncertain strokes:
+
+- The ditto under the surname in rows 40 to 48 is a horizontal dash line, written here as ".
+- Surname in row 39: the strokes read S-t-e-?-e-n with a terminal dot. The fourth letter has a short loop that could be a v or an r. No clear final s.
+- House number in row 39: the last digit has a tail that reads as 2 or 9.
+- Row 49 is mostly cut off at the bottom edge. Only a house number beginning 174, a capital M in the name column, the start of "Head", and sex M and race W are legible.
+- A fragment of writing from the row above the image sits over the "Head" cell in row 39 and cannot be resolved.
+
+FINAL CONTROLS: c1=Nebraska c2=Maryland | TARGET: Ste[v/r]en. Grant family, lines 39-48 as tabulated above, line 49 cut | CONFIDENCE: medium

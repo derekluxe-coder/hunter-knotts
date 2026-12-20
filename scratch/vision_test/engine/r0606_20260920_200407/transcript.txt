@@ -1,0 +1,66 @@
+## Controls
+
+### c1
+
+Stroke sequence, left to right (baseline ≈ y 330):
+
+- x≈240–330: tall narrow closed loop, top at y≈110 — full capital height, no bowl. Cursive capital **I**.
+- x≈345–450: dark rounded blob on the baseline, two shoulders — **n**.
+- x≈505–640 round dark bowl on the baseline, immediately joined at x≈600–770 by a tall stroke rising to y≈170 — bowl-then-ascender is **d**.
+- x≈690–790, x≈820–930: two low round forms — **i**, **a**.
+- x≈1040–1230: two low shoulders — **n**.
+- x≈1330–1560: low bowl, then a rise to only y≈240 (mid-height, *not* an ascender) and a small hook — **a** plus its exit.
+- x≈1560–1900: long flat terminal flourish.
+
+Two full-height strokes only (the initial, and the *d*), everything else low. That rules out *Illinois* (needs adjacent *l-l*) and *Ireland* (needs *l* **and** final *d* ascenders — the late rise here reaches mid-height only).
+
+**c1 = Indiana**
+
+### c2
+
+This crop is ~80% printed ruling. Above the rule there is:
+
+- x≈250–340: one strong dark diagonal, y≈30 down to y≈250 — a tall initial stem, leaning right.
+- x≈350–1500: an almost invisible low body. I can make out a shallow arch around x≈560–800 and a slightly denser cluster at x≈1040–1260, but no letter form separates cleanly from the paper grain. No second ascender is visible, and any descender would be buried in the ruling line.
+
+The ink here is below the level where I can assign letters. I can report the envelope (tall initial + long low body, roughly 6–9 letters) but not the word, and I'm not going to fit a common state name onto strokes I can't actually see.
+
+**c2 = unresolvable**
+
+## Target (t1)
+
+### The initial capital
+
+- A short thick diagonal at x≈20–100, y≈260–350, slanting down-left to the baseline, **detached** from what follows.
+- A large oval: left wall from ≈(95,180) curving down to ≈(140,355) at the baseline, bottom sweeping right to ≈(230,340), right wall rising ≈(255,300) → ≈(275,200) → ≈(240,150). Full capital height (y 90–360), and the wall is a continuous curve throughout.
+- Over the top: an angular stroke from ≈(115,150) up to an apex ≈(170,100), then down-right through ≈(230,150) and out to ≈(290,185), where it becomes the join into the body.
+
+Reading those strokes against the alternatives:
+
+- **O** — fits. The oval closes at the top with a small crossing loop that then becomes the joining stroke; that apex-over-the-oval-exiting-right is the round-hand capital O signature.
+- **A** — weakened. A's bowl is open at the upper right and its right side comes back **down to the baseline** as a stem. Here the right wall rises and stays up.
+- **Q** — weakened. Q's tail crosses the oval at the bottom *right*; the detached stroke here is bottom *left*.
+- **G** — not seen. No crossbar at mid-right, and the oval is closed on the right.
+- **D** — not seen. D's left side is a straight stem, not a continuous curved wall.
+
+Initial capital: **O**, medium confidence. The detached lower-left diagonal is unexplained by O as well — it may be an entry flourish or bleed, and I'm leaving it marked rather than absorbing it into a letter.
+
+### The body
+
+- x≈290–1000: very faint, uniformly low. Possible bumps at x≈300–370, 430–500, 600–720, 750–900, but none resolves into a letter.
+- x≈1000–1240: a form rising and curling to y≈250.
+- x≈1230–1420: a broad rounded arch, apex y≈265.
+- x≈1430–1660: rise to a sharp point at ≈(1545,285), then descent to a dark baseline blob at ≈(1640,345).
+- x≈1660–1900: baseline dashes only (printed rule).
+
+The x≈290–1000 span is the problem. It is a third of the word and the ink there is at paper level. I see no ascender in it — but at that density, **absence of a visible ascender is not evidence of absence**, so I can't use it to exclude *Ohio* (needs *h*) or admit *Oregon* (needs none). Several readings fit the tail equally well, and I'm not picking one on frequency.
+
+Strokes that will not resolve: the entire x≈290–1000 run; the detached x≈20–100 diagonal; any descender (the dashed ruling at y≈350 masks the zone).
+
+### One thing you should know about how this read was done
+
+I tried to magnify and contrast-stretch the crops before reading them — that step was denied by the permission prompt, so all three readings above come from the images as delivered at native scale. For c1 that's sufficient. For **c2 and the faint span of t1 it is the single change most likely to convert "unresolvable" into a letter**, and I'd want to rerun both with enhancement enabled before either is treated as a settled negative.
+
+FINAL CONTROLS: c1=Indiana c2=unresolvable | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

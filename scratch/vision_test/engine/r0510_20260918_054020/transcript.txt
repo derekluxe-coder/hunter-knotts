@@ -1,0 +1,37 @@
+**Controls:** none were supplied — the control-image list in the instructions is empty and only `item.jpg` exists on the given path, so there are no control words to calibrate on. I read `item.jpg` as the target band.
+
+**Important limitation on this crop:** the wide left-hand NAME column is **not present in this image**. The crop begins inside the ruled book/page columns — the leftmost visible column is a BOOK column whose cells are clipped by the left edge — and the right side runs off into the dark gutter/binding of the film. So I can report no names at all; they are outside the pixels.
+
+**Header strip (top, partly clipped by the curve of the page):**
+`…ge` [clipped "Page"] | `Book` | `Page` | `Book` | `Page` | `Book` | `Page`
+
+So I number the visible pairs as: **P1** = clipped book column + its page column (70/143 etc.); **P2**; **P3**; **P4** (rightmost, entirely empty).
+
+---
+
+**Rows, top to bottom** (NAME = not visible in crop, for every row):
+
+1. P1 BOOK = two stacked letters, upper `K`, lower `J` (both upper case); P1 PAGE = two stacked, upper `70`, lower `143` — P2 BOOK = `J` (upper case), PAGE = `349` — P3 BOOK = `K` (upper case), PAGE = `131` — P4 BOOK = BLANK, PAGE = BLANK
+2. P1 BOOK = BLANK, PAGE = BLANK — P2 BOOK = DITTO, PAGE = `538` — P3 BOOK = DITTO, PAGE = `268` — P4 BOOK = BLANK, PAGE = BLANK
+3. (all cells empty) P1 BLANK/BLANK — P2 BLANK/BLANK — P3 BLANK/BLANK — P4 BLANK/BLANK
+4. P1 BOOK = DITTO, PAGE = `342` — P2 BOOK = DITTO, PAGE = `755` — P3 BLANK/BLANK — P4 BLANK/BLANK
+5. P1 BOOK = DITTO, PAGE = `431` — P2 BOOK = DITTO, PAGE = `654` — P3 BLANK/BLANK — P4 BLANK/BLANK
+6. P1 BOOK = BLANK, PAGE = BLANK — P2 BOOK = `K` (upper case), PAGE = `262` — P3 BLANK/BLANK — P4 BLANK/BLANK
+7. P1 BOOK = DITTO, PAGE = `493` — P2 BOOK = `J` (upper case), PAGE = `751` — P3 BOOK = two stacked, upper `L`, lower `K` (both upper case); P3 PAGE = two stacked, upper `117`, lower `307` — P4 BLANK/BLANK
+8. P1 BOOK = BLANK, PAGE = BLANK — P2 BOOK = DITTO, PAGE = `537` — P3 BLANK/BLANK — P4 BLANK/BLANK
+9. P1 BOOK = DITTO, PAGE = `684` — P2 BOOK = `K` (upper case), PAGE = `324` — P3 BLANK/BLANK — P4 BLANK/BLANK
+10. P1 BOOK = BLANK, PAGE = BLANK — P2 BOOK = DITTO, PAGE = `272` — P3 BLANK/BLANK — P4 BLANK/BLANK
+11. P1 BOOK = DITTO, PAGE = `746` — P2 BLANK/BLANK — P3 BLANK/BLANK — P4 BLANK/BLANK
+12. P1 BOOK = DITTO, PAGE = `794` — P2 BOOK = DITTO, PAGE = `443` — P3 BLANK/BLANK — P4 BLANK/BLANK
+13. P1 BOOK = `K` (upper case, left half of the letter clipped by the image edge), PAGE = `59` — P2 BLANK/BLANK — P3 BLANK/BLANK — P4 BLANK/BLANK
+14. P1 BOOK = `K` (upper case, left half clipped by the edge), PAGE = `338` — P2 BOOK = `K` (upper case), PAGE = `387` — P3 BOOK = `L` (upper case), PAGE = `35` — P4 BLANK/BLANK
+15. (all cells empty) P1 BLANK/BLANK — P2 BLANK/BLANK — P3 BLANK/BLANK — P4 BLANK/BLANK
+
+**Characters I cannot resolve:**
+- Row 1, P1 PAGE upper entry `70`: the second digit is a thin open loop; `0` is my reading, but I cannot rule out a broken `6`. Flagged `7[?]`.
+- Rows 9/11: there is a faint mark in the P1 BOOK cell beside `684` and `746` — on rows 9 and 11 I read a ditto, but the strokes sit low and partly on the rule; the ditto on row 11 in particular will not fully resolve.
+- Row 14, P1 PAGE `338`: middle digit is filled-in; `3` is my reading, `5` is not excluded → `3[?]8`.
+- The ditto marks throughout are typed as a pair of short strokes (`"`); I record them as DITTO without interpreting what they repeat.
+- Everything right of the P4 column, and the entire left NAME column, is off-frame or lost in the dark binding — unreadable, not blank-by-observation.
+
+FINAL CONTROLS:  | TARGET: ruled index band, NAME column absent from crop; 15 rows as listed above — row1 K/J 70/143, J 349, K 131; row2 " 538, " 268; row3 empty; row4 " 342, " 755; row5 " 431, " 654; row6 K 262; row7 " 493, J 751, L/K 117/307; row8 " 537; row9 " 684, K 324; row10 " 272; row11 " 746; row12 " 794, " 443; row13 K 59; row14 K 338, K 387, L 35; row15 empty | CONFIDENCE: medium

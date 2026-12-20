@@ -1,0 +1,2696 @@
+{
+ "generated": "tools/dna_crosscheck.py",
+ "read_only": true,
+ "inputs": {
+  "matches_file": {
+   "path": "dna/ftdna/matches_20260904.json",
+   "exists": true,
+   "bytes": 21748090,
+   "rows_read": 8919,
+   "header_totalCount": 8919,
+   "header_match_count": 8919,
+   "captured_utc": "2026-09-04T07:42:37Z"
+  }
+ },
+ "normalisation": [
+  "1. Unicode NFKD, then drop every combining mark: Brunner <- Brünner, Baumlein <- Bäumlein.",
+  "2. IN PARALLEL, the German expansion: ü->ue, ö->oe, ä->ae, ß->ss, giving Bruenner.",
+  "   Both keys are indexed. The record itself uses ALL THREE spellings - persons.json writes",
+  "   'Brünner', conflicts C019/C020 write 'Bruenner', C049 quotes a register 'BREUNER' - so a",
+  "   join on any single spelling silently returns nothing.",
+  "3. Lowercase, then delete every character that is not a-z. Hyphens, apostrophes, periods,",
+  "   spaces and digits are removed: 'Harrison-Long' -> harrisonlong, \"O'Brien\" -> obrien.",
+  "4. Tokens shorter than 3 letters are dropped (initials, 'de', 'of').",
+  "5. A match row's surname evidence is the union of: lastName, the last token of name,",
+  "   maternalAncestorName, paternalAncestorName, and every entry of surnames[].surname,",
+  "   each split on non-letters so 'Goble(JoyceBiby-Contact)' yields goble, joycebiby, contact",
+  "   and 'MULLIN and Newton' yields mullin, newton.",
+  "6. A match COUNTS ONCE for a surname however many times it carries it. These are match",
+  "   counts, not mention counts.",
+  "7. Variant classes are NOT guessed. Each is quoted from record/ - see VARIANTS below.",
+  "   A spelling nobody in record/ has written down is reported separately as an unrecorded",
+  "   near-variant with its own count, and is NOT folded into the join."
+ ],
+ "conflicts": [
+  {
+   "id": "X-DNA-01",
+   "headline": "THE PROVENANCE FILE THE RECORD CITES FOR ITS DNA NUMBERS DOES NOT EXIST",
+   "severity": "critical",
+   "record_says": {
+    "verbatim": "\"Surname-anchor counts and the Bybee-cluster analysis are in dna/ftdna/analysis_20260904.md, computed from the file.\" ... \"No image exists to capture - the analysis file is the durable record.\"",
+    "where": "record/sources.json, the FTDNA Family Finder source (caption, capture_attempted) - its id embeds the kit number and is withheld here per the record's privacy rule; and E0231.read_by in record/events.json + record/persons_joined.json: \"computed from the captured JSON (dna/ftdna/analysis_20260904.md)\""
+   },
+   "file_says": "os.path.exists(dna/ftdna/analysis_20260904.md) == False. dna/ftdna/ holds exactly: matches_20260904.csv, matches_20260904.json. The string 'analysis_20260904.md' occurs in record/events.json x1, record/persons_joined.json x1, record/sources.json x1.",
+   "gap": "TOTAL. The file named as 'the durable record' of every DNA number the chart publishes has never existed on disk. Three citations point at nothing. E0231.read_by also CONFLATES two artefacts - it says the numbers were 'computed from the captured JSON (analysis_20260904.md)', but the captured JSON is matches_20260904.json; the .md is a different, absent file.",
+   "bears_on": [
+    "E0231",
+    "the FTDNA Family Finder source in record/sources.json"
+   ]
+  },
+  {
+   "id": "X-DNA-02",
+   "headline": "THE 'BARRETT MATCH' IS NOT 400 cM. IT IS 424 cM.",
+   "severity": "high",
+   "record_says": {
+    "verbatim": "\"Corroborated by the 400 cM Barrett match math. Open: the Porter mystery.\"",
+    "where": "record/persons.json, record/persons_joined.json, record/prose.json - ahn 11, May Philomena Stephens (notes[0])"
+   },
+   "file_says": "The single strongest row in the file is 424 cM, longest block 115, range \"1st Cousin - 2nd Cousin, Great/Half Uncle/Aunt/Niece/Nephew, Great Grandparent/Grandchild\", and its lastName IS Barrett. NO row in the file is 400 cM. Only 1 row(s) exceed 100 cM; the second strongest is 80 cM.",
+   "gap": "24 cM, 6% understated. Small as a number, load-bearing as provenance: the record publishes a cM figure that cannot be found in the file it was drawn from, and the document that would show the arithmetic ('the match math') is the file missing at X-DNA-01.",
+   "bears_on": [
+    "ahn 11",
+    "X-DNA-01"
+   ]
+  },
+  {
+   "id": "X-DNA-03",
+   "headline": "THE 'RAY AND CHAPMAN BOTH AT ~34 cM' PAIR DOES NOT EXIST IN THIS FILE",
+   "severity": "high",
+   "record_says": {
+    "verbatim": "\"Remarried a Chapman after Eli died - and a Ray and a Chapman both sit in the DNA match list at ~34 cM. Certificate queued.\"",
+    "where": "record/persons.json - ahn 61, Mattie Ray (notes[0]); same text in record/persons_joined.json"
+   },
+   "file_says": "RAY: 96 rows mention Ray in any surname field, 14 carry it as lastName. Rows in the 30-38 cM band: 0 -> NONE. Strongest Ray of any kind [49], strongest Ray-as-surname [49]. CHAPMAN: 83 rows mention Chapman, 4 carry it as lastName. Rows in the 30-38 cM band: 1 -> [36], and the one that is there carries Chapman only in its surnames[] list, not as its own surname. Strongest Chapman-as-surname [11].",
+   "gap": "NOT REPRODUCIBLE. There is no Ray at ~34 cM at all, and the only ~34 cM Chapman is a Chapman mentioned in somebody else's surname list. The claim as written - a Ray AND a Chapman, both at ~34 cM - has no support in the only match list this record holds. Either it was computed from a different list (none is on disk), or from the absent analysis file, or it is wrong.",
+   "bears_on": [
+    "ahn 61",
+    "ahn 60",
+    "X-DNA-01"
+   ]
+  },
+  {
+   "id": "X-DNA-04",
+   "headline": "record/sources.json's PUBLISHED SURNAME COUNTS CANNOT BE REPRODUCED FROM THE FILE",
+   "severity": "medium",
+   "record_says": {
+    "verbatim": "\"Surname mentions across all 8,919 matches (name + ancestor + surname-list fields): Jones 466 - Walker 303 - Hunter 119 - Stephens/Stephen 133-136 - Murphy 98 - Kilgore 16 - Hatton 14 - Brunner 12 - McDermott 6 - Bybee/Biby 6/3 - Brunton 3 - Knotts 2 - Bouse 1 - Brouse 0 - Mehling 0 - Birkinbine 0.\"",
+    "where": "record/sources.json, the FTDNA Family Finder source, transcription field (id withheld: it embeds the kit number)"
+   },
+   "file_says": "Under the normalisation rule stated above, MY counts for the exact published spelling are: Biby 3, Birkinbine 0, Bouse 1, Brouse 0, Brunner 12, Brunton 3, Bybee 6, Hatton 13, Hunter 113, Jones 463, Kilgore 16, Knotts 2, McDermott 6, Mehling 0, Murphy 96, Stephens 81, Walker 299. 6 of 17 disagree: Hatton 13 vs 14 (-1), Hunter 113 vs 119 (-6), Jones 463 vs 466 (-3), Murphy 96 vs 98 (-2), Stephens 81 vs 133 (-52), Walker 299 vs 303 (-4). Counting the whole recorded variant class instead (which is what sources.json's own hedged 'Stephens/Stephen 133-136' is doing): Biby -> 7 (+4), Birkinbine -> 0 (+0), Bouse -> 1 (+0), Brouse -> 1 (+1), Brunner -> 12 (+0), Bybee -> 7 (+1), Knotts -> 10 (+8), Murphy -> 99 (+1), Stephens -> 132 (-1).",
+   "gap": "Every small anchor (Kilgore, Brunner, McDermott, Bybee, Biby, Brunton, Knotts, Bouse, Brouse, Mehling, Birkinbine) reproduces EXACTLY. Every large one is short by a few. The published rule is not stated anywhere, so this tool RAN A BAKE-OFF of four candidate rules against the published numbers (measured this run, not asserted): whole-word tokens (this tool's rule) reproduces 11/17; raw substring over the same fields reproduces 11/17; substring including surnames[].location reproduces 12/17; total mention count, not match count reproduces 4/17. The best is 'substring including surnames[].location' at 12/17, and NONE reproduces the set. So the published numbers are not re-derivable under any rule tried, which is exactly what the absent analysis file at X-DNA-01 would have settled. Use the counts in this report.",
+   "bears_on": [
+    "X-DNA-01"
+   ]
+  },
+  {
+   "id": "X-DNA-05",
+   "headline": "A SURNAME JOIN SPELLED THE WAY THE CHART SPELLS IT RETURNS ZERO",
+   "severity": "high",
+   "record_says": {
+    "verbatim": "The chart spells the family 'Brünner' with an umlaut - 16 chart persons carry it. conflicts.json C019/C020 spell the same family 'Bruenner'. C049 quotes the register 'BREUNER'.",
+    "where": "record/persons.json (16 person records; two of them share the identical name 'Joannes Brünner, shepherd of Humprechtshausen'), record/conflicts.json C019, C020, C031, C040, C041, C044, C049"
+   },
+   "file_says": "Naive exact-string join, each spelling measured against all 8,919 rows: 'Brünner' -> 0 hits, 'Bruenner' -> 0 hits, 'Breuner' -> 0 hits, 'Brunner' -> 12 hits. Under the fold+expand rule of this tool the class resolves to 12 rows, against chart ahns [83, 165, 166, 330, 331, 660, 661, 1320, 1321].",
+   "gap": "SILENT ZERO. The umlaut alone is the difference between 12 candidate rows and none. Any future surname join in this project that is not umlaut- and variant-aware will report a clean, confident, wrong NOTHING for this family - and for Bäumlein, Bäulein, Glückert, Schäffer and Klöffel with it.",
+   "bears_on": [
+    "C019",
+    "C020",
+    "C031",
+    "C044",
+    "C049"
+   ]
+  },
+  {
+   "id": "X-DNA-06",
+   "headline": "TWO MATCHES SIT ON DEREK'S OWN Y TERMINAL BRANCH AND THE RECORD HAS NEVER NOTICED THEM",
+   "severity": "critical",
+   "record_says": {
+    "verbatim": "\"R1b-M269 > L23 > L51 > P312 (inferred) > DF27 (inferred) > M167/SRY2627+ ; U106- U152- L21-\" and \"THE MOST CONSEQUENTIAL UNRESOLVED FACT IN THIS ENTIRE PROJECT SITS IN DEREK'S OWN CHROMOSOME ... It is genuinely UNCOMMON in men carrying a Scottish or English surname such as Hunter ... Until a Big Y-700 test is run, the documented Hunter line and the biological paternal [line cannot be separated]\"",
+    "where": "record/events.json E0204 (quote); record/conflicts.json L001, status 'LEGACY - UNTRIAGED' (OPEN)"
+   },
+   "file_says": "3124 of 8919 rows publish a yDnaHaplogroup. EXACTLY 2 of them read 'R-SRY2627' - the same terminal branch as Derek's own assignment - at 17 cM and 10 cM. Neither carries the surname Hunter; neither publishes a surname that folds to ANY chart surname (the 17 cM row publishes a 330-entry surname list and not one entry joins; the 10 cM row publishes none). Both took an Autosomal Transfer only - neither has a Big Y result. The wider DF27 neighbourhood in the file: R-ZZ12_1 13, R-Z209 6, R-Z195 5, R-SRY2627 2. The literal string 'R-SRY2627' appears in 0 file(s) under record/.",
+   "gap": "THE RECORD HAS NEVER LOOKED. L001 says the question waits on a Big Y-700 that has not been bought. Two men already in Derek's own autosomal match list carry his terminal branch, and no event, conflict, note or negative in record/ mentions either. This is the cheapest unexploited datum in the project.",
+   "bears_on": [
+    "L001",
+    "E0204",
+    "slot 128",
+    "slot 129"
+   ]
+  },
+  {
+   "id": "X-DNA-07",
+   "headline": "THIRTEEN MATCHES SIT UNDER DEREK'S mt BRANCH, ONE OF THEM EXACTLY ON IT, AND THE RECORD HAS NEVER NOTICED THEM",
+   "severity": "high",
+   "record_says": {
+    "verbatim": "\"H13a1a1 - fifteen differences from the reference, every rung of the ladder present\" / \"SHE SITS ON THE UNBROKEN MOTHER-TO-DAUGHTER CHAIN, so she carried the mitochondrial signature Derek carries today: H13a1a1.\"",
+    "where": "record/events.json E0172 (ahn 31, Myrtle McDermott) and E0171 (ahn 15, Margaret Hatton)"
+   },
+   "file_says": "1501 of 8919 rows publish an mtDnaHaplogroup. 13 of them read H13-something. EXACTLY 1 reads H13a1a1 - Derek's own terminal label - at 22 cM (longest block 22, range '3rd Cousin - 5th Cousin'), and that person has taken the mtFull Sequence test, which is the exact instrument E0171's own note calls for. Her 17 published surnames join nothing on the chart. 'H13a1a1' appears in 6 record file(s), but never in connection with a match.",
+   "gap": "THE RECORD HAS NEVER LOOKED. Derek's matriline on the chart runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops: slot 511 is empty and carries no logged negative (computed from record/negatives.json, which logs negatives on ahns 8, 16, 23, 25, 47, 64, 254, 255). An exact-terminal-branch mt match who has already paid for a full sequence is a live correspondent sitting on that line.",
+   "bears_on": [
+    "E0171",
+    "E0172",
+    "slot 511",
+    "ahn 255"
+   ]
+  },
+  {
+   "id": "X-DNA-08",
+   "headline": "THE HELD CAPTURE CANNOT PLACE ANY MATCH ON A SIDE - IT CARRIES NO SHARED-MATCH OR BUCKET DATA",
+   "severity": "high",
+   "record_says": {
+    "verbatim": "\"The complete match list - 8,919 matches - captured 4 Sep 2026 through the dashboard's own endpoint\" ... \"every match, cM value and surname field cited is independently checkable within it.\"",
+    "where": "record/sources.json (caption) and record/events.json E0231 (single_source_reason)"
+   },
+   "file_says": "True for cM and surnames. NOT true for placement: bucketType is null on ALL 8919 rows (0 non-null), surnames[].isInCommon is false on every entry of every row, and sharedSegments is 0 on all 8919 rows (0 non-zero). The only structural side-information present is isXMatch, true on 3 rows.",
+   "gap": "The file can say HOW MUCH two people share and WHAT SURNAMES they claim. It can never say THROUGH WHOM. Every 'which side is this match on' question needs a second capture (FTDNA's In-Common-With / shared-matrix endpoints), not more analysis of this one. Any reasoning in record/ that assigns a match to a line rests on something outside this file.",
+   "bears_on": [
+    "E0231",
+    "L018",
+    "X-DNA-02"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "score": 140.4,
+   "D": 0.95,
+   "D_band": "uniparental_terminal_on_point",
+   "P": 1.0,
+   "priority_rank": 0,
+   "priority_line": "Thomas Hunter",
+   "S": 0.216,
+   "cM": 17,
+   "anchor_ahn": 64,
+   "datum": "The 2 rows where yDnaHaplogroup == 'R-SRY2627' (17 cM, 10 cM), out of 3124 rows publishing any Y result. Same terminal branch as E0204's assignment for Derek.",
+   "moves": "L001 (OPEN, LEGACY - UNTRIAGED) - 'a deep Iberian-origin founder' vs 'a break somewhere in the paper line' vs 'a formal name change'. Also empty slots 128/129, Thomas Hunter's parents, which is priorities.json's standing 60-minute dig.",
+   "next_action": "On Derek's own FTDNA dashboard, filter Family Finder by Y-haplogroup 'R-SRY2627' - it returns these 2 - and message both asking for their documented paternal surname and the earliest place it is recorded. Neither has a Big Y result, so also ask whether they would consider one. If either's paper paternal line is a Hunter of Kentucky, that CORROBORATES branch (1) of L001; if both trace to non-Hunter surnames, it BOUNDS nothing on its own but gives L001 its first non-hypothetical content in 13 months.",
+   "note": "Neither row publishes a surname that joins the chart, so there is no shortcut: the route is contact. And note what this can never do - two men sharing a Y terminal branch share a paternal ancestor at unknown depth; that is a bound, never a CONFIRMED link.",
+   "rank": 1
+  },
+  {
+   "score": 110.0,
+   "D": 0.95,
+   "D_band": "uniparental_terminal_on_point",
+   "P": 0.2,
+   "priority_rank": 4,
+   "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)",
+   "S": 0.279,
+   "cM": 22,
+   "anchor_ahn": 255,
+   "datum": "The 1 row where mtDnaHaplogroup == 'H13a1a1' exactly - Derek's own terminal label per E0171/E0172 - at 22 cM, longest block 22, '3rd Cousin - 5th Cousin', testsTaken includes 'mtFull Sequence'. Plus 13 rows under H13 generally.",
+   "moves": "Empty slot 511 (the mother of Bathsheba Cartwright, ahn 255) - the end of the matriline, which runs 1 > 3 > 7 > 15 > 31 > 63 > 127 > 255 and stops there. Logged negatives on slot 511: NONE. Priority line 5 ('the whole maternal side').",
+   "next_action": "Filter the dashboard by mtDNA haplogroup H13a1a1 (1 result) and ask for her direct maternal line: mother, grandmother, great-grandmother, with places. Compare against Bathsheba Cartwright and Matilda Cartwright. She has already paid for the mtFull Sequence, so she can say how many mutations separate her from the rCRS - a comparison Derek cannot make from a 23andMe chip.",
+   "note": "THE TWO FACTS ARE NOT THE SAME FACT. Sharing H13a1a1 means a common ancestor somewhere on the unbroken female line, possibly a thousand years back. Sharing 22 cM means a common ancestor roughly 4-6 generations back, through ANY line. They can be the same ancestor and they do not have to be. Together they bound; alone neither does; neither confirms.",
+   "rank": 2
+  },
+  {
+   "score": 75.0,
+   "D": 0.5,
+   "D_band": "autosomal_close_enough_to_place",
+   "P": 0.0,
+   "priority_rank": 5,
+   "priority_line": null,
+   "S": 1.0,
+   "cM": 424,
+   "anchor_ahn": 11,
+   "datum": "The single 424 cM row, longest block 115, range \"1st Cousin - 2nd Cousin, Great/Half Uncle/Aunt/Niece/Nephew, Great Grandparent/Grandchild\". It is 5.3x the second strongest row in the file and the only row above 100 cM. Its surname is Barrett - a name record/persons.json already publishes on ahn 11's card, and a name that appears NOWHERE among the chart's own surnames.",
+   "moves": "OPEN CONFLICT X-DNA-02 (raised above) directly - the record publishes a cM figure for this very match that is not in the file. Beyond that the target is NOT an empty slot, and saying so precisely is the point: on FTDNA's own relationship range the common ancestor sits among Derek's grandparents or great-grandparents, ahn 4-15, and that band is FULLY POPULATED (12/12 slots filled: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]); the empty parent slots directly above it number 0. So this match cannot fill anything - it can only TEST what is already there. And exactly one person in that band, ahn 5 (Mary Lou Mehling), carries NO sourced event in record/events.json at all.",
+   "next_action": "Two steps, in order. (a) Correct or withdraw the '400 cM' figure on ahn 11. (b) Pull this match's In-Common-With list from FTDNA - a SECOND capture, because the held file has no ICW data at all (X-DNA-08). Whichever known cousins appear in that ICW list place the match on a branch; that is the only instrument that can.",
+   "note": "The record calls this match 'corroborat[ion]' for ahn 11. Per CONFIDENCE_POLICY.md, corroboration is exactly the most a match can supply, so the WORD is right even though the NUMBER is wrong - but the corroboration currently rests on arithmetic nobody can re-read, because the file holding it (X-DNA-01) does not exist.",
+   "rank": 3
+  },
+  {
+   "score": 72.2,
+   "D": 0.6,
+   "D_band": "structural_exclusion",
+   "P": 0.2,
+   "priority_rank": 4,
+   "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)",
+   "S": 0.169,
+   "cM": 14,
+   "anchor_ahn": 3,
+   "datum": "The 3 rows where isXMatch is true (X totals 29, 28, 10 cM). Derek is male, so his single X chromosome came entirely from his mother - ahn 3. Every X match is therefore on the maternal side and CANNOT be on the Hunter/Mehling paternal side.",
+   "moves": "EXACTLY these empty slots, computed from the X-inheritance rule and nothing else - 106 (beside Louisa Bently), 107 (beside Louisa Bently), 109 (beside Enos Hutson), 111 (beside Malvina Garner), 117 (beside A.J. “Andy” Walker), 118 (beside Anna Duncan), 119 (beside Anna Duncan), 122 (beside Mattie Ray), 123 (beside Mattie Ray), 125 (beside Myra McDermott), 253 (beside Jacob Helms), 509 (beside Thomas Cartwright), 510 (beside Bathsheba Cartwright), 511 (beside Bathsheba Cartwright), 885 (beside Edom Ratcliff), 886 (beside Rachel Cashatt), 887 (beside Rachel Cashatt) - and no others anywhere on the chart. Slot 511 is on this list, which is the same slot lead #2 points at from the mt side. Priority line 5. NOTE WHAT IS *NOT* ON THE LIST: ahn 48/49, the subjects of C066 and C067, are on the maternal side but NOT on the X path (ahn 48 reaches Derek through ahn 12, a man's father, who transmits no X). An X match cannot speak to C066 or C067, however maternal it looks.",
+   "next_action": "When working any slot in the list above, these 3 rows are admissible evidence; everywhere else on the chart they are not, and that is arithmetic rather than judgement. Concretely: if a future session ever cites an X match on a paternal card, or on ahn 48/49, that citation is wrong by construction and can be struck without re-reading anything. At least one of the three carries a surname close enough to a chart surname to invite exactly that mistake; which row and which surname are not printed here, because the record publishes no match names beyond the Biby three and the exclusion is categorical anyway.",
+   "note": "This is the one place in the file where DNA gives a hard EXCLUSION rather than a suggestion, which is why it scores above much larger autosomal matches.",
+   "rank": 4
+  },
+  {
+   "score": 70.7,
+   "D": 0.35,
+   "D_band": "surname_anchor_discriminates_conflict",
+   "P": 0.6,
+   "priority_rank": 2,
+   "priority_line": "Harry Stephens",
+   "S": 0.469,
+   "cM": 48,
+   "anchor_ahn": 22,
+   "datum": "132 rows carry Stephens/Stephen in any surname field (6 as their own lastName), strongest 48 cM, 12 at 20 cM or more.",
+   "moves": "C050 (open) - Rebecca A. Stephens 'disappears from view' after 1900; C061 (OPEN, medium) - was William H. Stephens born in England or Ireland; empty slots 176/177 (Thomas Stephens's parents). Priority line 3, Harry Stephens.",
+   "next_action": "Filter the surname list for Stephens/Stephen, then read only the matches whose published surname list ALSO carries a second chart surname (Birkinbine returns 0 rows, so pair it with Graves or Carr instead). A Stephens match with an English or Irish place attached to the surname entry is the cheapest thing that speaks to C061.",
+   "note": "The record's own transcription hedges this anchor as '133-136', which is where X-DNA-04 bites hardest: this is the largest anchor whose published count does not reproduce.",
+   "rank": 5
+  },
+  {
+   "score": 50.2,
+   "D": 0.35,
+   "D_band": "surname_anchor_discriminates_conflict",
+   "P": 0.2,
+   "priority_rank": 4,
+   "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)",
+   "S": 0.29,
+   "cM": 23,
+   "anchor_ahn": 48,
+   "datum": "10 rows carry Knott/Knotts in any surname field (2 as their own lastName), strongest 23 cM. Chart ahns on this surname: [3, 6, 12, 24, 48, 49].",
+   "moves": "C067 (OPEN, high) - which of five hypotheses explains the Rush County bridge for ahn 48/49, including RV019's 'Joseph married twice' and 'two different Knotts families'; and C066 (OPEN, medium). Empty slots 96/97 (Joseph Knott(s)'s parents) and 98/99 (Susanna's). Priority line 5.",
+   "next_action": "Ask both Knotts-surnamed matches for their documented Knott(s) line back to 1900: which county, which Joseph. A match descending from a Rush County Knotts and a match descending from a Madison County Knotts would put C067's hypothesis 3 (two different families) on the board, which the census re-read cannot do - RV021 already showed the planned re-read settles nothing if the cells read the same.",
+   "note": "BOUNDS ONLY. Even a Knotts match whose tree lands squarely on Joseph cannot CONFIRM ahn 48/49; C067 closes on documents - the 1850/1860 Rush County censuses and the negative search for other Joseph Knott(s) - not on cM.",
+   "rank": 6
+  },
+  {
+   "score": 26.0,
+   "D": 0.1,
+   "D_band": "absence",
+   "P": 0.4,
+   "priority_rank": 3,
+   "priority_line": "Rebecca Birkinbine",
+   "S": 0.0,
+   "cM": 0,
+   "anchor_ahn": 23,
+   "datum": "2 chart surname class(es) on Derek's priority lines have ZERO support in 8,919 rows; the highest-priority is Birkenbine/Birkinbine (chart ahns [23, 46, 47, 92]).",
+   "moves": "Nothing, yet - and that is the point. An absence at this depth is compatible with a correct chart, because only 39% of rows publish any surname list at all.",
+   "next_action": "Do NOT act on this. Record it as a measured baseline so that a LATER capture with better surname coverage can be compared against it. Acting on a zero here would be treating absence of evidence as evidence.",
+   "note": "Listed at the bottom deliberately. It is the weakest band in the scorer (D = 0.10).",
+   "rank": 7
+  }
+ ],
+ "surname_join": {
+  "rule": [
+   "1. Unicode NFKD, then drop every combining mark: Brunner <- Brünner, Baumlein <- Bäumlein.",
+   "2. IN PARALLEL, the German expansion: ü->ue, ö->oe, ä->ae, ß->ss, giving Bruenner.",
+   "   Both keys are indexed. The record itself uses ALL THREE spellings - persons.json writes",
+   "   'Brünner', conflicts C019/C020 write 'Bruenner', C049 quotes a register 'BREUNER' - so a",
+   "   join on any single spelling silently returns nothing.",
+   "3. Lowercase, then delete every character that is not a-z. Hyphens, apostrophes, periods,",
+   "   spaces and digits are removed: 'Harrison-Long' -> harrisonlong, \"O'Brien\" -> obrien.",
+   "4. Tokens shorter than 3 letters are dropped (initials, 'de', 'of').",
+   "5. A match row's surname evidence is the union of: lastName, the last token of name,",
+   "   maternalAncestorName, paternalAncestorName, and every entry of surnames[].surname,",
+   "   each split on non-letters so 'Goble(JoyceBiby-Contact)' yields goble, joycebiby, contact",
+   "   and 'MULLIN and Newton' yields mullin, newton.",
+   "6. A match COUNTS ONCE for a surname however many times it carries it. These are match",
+   "   counts, not mention counts.",
+   "7. Variant classes are NOT guessed. Each is quoted from record/ - see VARIANTS below.",
+   "   A spelling nobody in record/ has written down is reported separately as an unrecorded",
+   "   near-variant with its own count, and is NOT folded into the join."
+  ],
+  "chart_persons_read": 145,
+  "chart_surname_classes": 62,
+  "rows": [
+   {
+    "surname": "Jones",
+    "class": "jones",
+    "keys": [
+     "jones"
+    ],
+    "chart_ahns": [
+     19,
+     38,
+     67,
+     76,
+     152
+    ],
+    "chart_persons": [
+     "Della Mae Jones",
+     "Mariah Jones",
+     "Matthew Jones",
+     "Thomas Bybee Jones",
+     "Thomas V. Jones"
+    ],
+    "n_chart_persons": 5,
+    "matches_any_field": 463,
+    "matches_as_lastName": 48,
+    "share_of_file_pct": 5.19,
+    "common_surname_low_information": true,
+    "best_cM": 45,
+    "cM_ge_20": 49,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Johnson",
+    "class": "johnson",
+    "keys": [
+     "johnson"
+    ],
+    "chart_ahns": [
+     45
+    ],
+    "chart_persons": [
+     "Felinda 'Filinda' (Johnson) Stephens"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 440,
+    "matches_as_lastName": 66,
+    "share_of_file_pct": 4.93,
+    "common_surname_low_information": true,
+    "best_cM": 55,
+    "cM_ge_20": 42,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 2,
+    "priority_line": "Harry Stephens"
+   },
+   {
+    "surname": "Moore",
+    "class": "moore",
+    "keys": [
+     "moore"
+    ],
+    "chart_ahns": [
+     21,
+     42
+    ],
+    "chart_persons": [
+     "James W. Moore",
+     "Martha \"Mattie\" Moore"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 344,
+    "matches_as_lastName": 35,
+    "share_of_file_pct": 3.86,
+    "common_surname_low_information": true,
+    "best_cM": 42,
+    "cM_ge_20": 39,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 1,
+    "priority_line": "Martha 'Mattie' Moore"
+   },
+   {
+    "surname": "James",
+    "class": "james",
+    "keys": [
+     "james"
+    ],
+    "chart_ahns": [
+     89
+    ],
+    "chart_persons": [
+     "Elizabeth [James]"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 299,
+    "matches_as_lastName": 7,
+    "share_of_file_pct": 3.35,
+    "common_surname_low_information": true,
+    "best_cM": 35,
+    "cM_ge_20": 28,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 2,
+    "priority_line": "Harry Stephens"
+   },
+   {
+    "surname": "Walker",
+    "class": "walker",
+    "keys": [
+     "walker"
+    ],
+    "chart_ahns": [
+     17,
+     29,
+     34,
+     58
+    ],
+    "chart_persons": [
+     "A.J. “Andy” Walker",
+     "Anna Eades (née Walker)",
+     "Hazel M. Walker",
+     "Josephine Waits (née Walker)",
+     "Martha Ellen Walker",
+     "Samuel Walker"
+    ],
+    "n_chart_persons": 7,
+    "matches_any_field": 299,
+    "matches_as_lastName": 28,
+    "share_of_file_pct": 3.35,
+    "common_surname_low_information": true,
+    "best_cM": 45,
+    "cM_ge_20": 34,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Wright",
+    "class": "wright",
+    "keys": [
+     "wright"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Mildred Bybee, née Wright"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 238,
+    "matches_as_lastName": 21,
+    "share_of_file_pct": 2.67,
+    "common_surname_low_information": true,
+    "best_cM": 48,
+    "cM_ge_20": 25,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Stephens",
+    "class": "stephens",
+    "keys": [
+     "stephen",
+     "stephens"
+    ],
+    "chart_ahns": [
+     11,
+     22,
+     44,
+     45,
+     88
+    ],
+    "chart_persons": [
+     "Felinda 'Filinda' (Johnson) Stephens",
+     "Frank Stephens",
+     "Harry N. Stephens",
+     "Harry Stephens",
+     "May Philomena Stephens",
+     "Oliver F. Stephens"
+    ],
+    "n_chart_persons": 8,
+    "matches_any_field": 132,
+    "matches_as_lastName": 6,
+    "share_of_file_pct": 1.48,
+    "common_surname_low_information": false,
+    "best_cM": 48,
+    "cM_ge_20": 12,
+    "variant_cite": "sources.json's own transcription writes the anchor as 'Stephens/Stephen'",
+    "priority_rank": 2,
+    "priority_line": "Harry Stephens"
+   },
+   {
+    "surname": "Reynolds",
+    "class": "reynolds",
+    "keys": [
+     "reynolds"
+    ],
+    "chart_ahns": [
+     33,
+     66,
+     132
+    ],
+    "chart_persons": [
+     "Paulina Reynolds",
+     "Thomas Reynolds",
+     "Willis Reynolds"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 127,
+    "matches_as_lastName": 9,
+    "share_of_file_pct": 1.42,
+    "common_surname_low_information": false,
+    "best_cM": 40,
+    "cM_ge_20": 20,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Hunter",
+    "class": "hunter",
+    "keys": [
+     "hunter"
+    ],
+    "chart_ahns": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "chart_persons": [
+     "Derek Michael Hunter",
+     "Eldo Kern Hunter",
+     "Jeffrey W. Hunter",
+     "Levi L. Hunter",
+     "Richmond Hunter",
+     "Thomas Hunter"
+    ],
+    "n_chart_persons": 7,
+    "matches_any_field": 113,
+    "matches_as_lastName": 5,
+    "share_of_file_pct": 1.27,
+    "common_surname_low_information": false,
+    "best_cM": 28,
+    "cM_ge_20": 10,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 0,
+    "priority_line": "Thomas Hunter"
+   },
+   {
+    "surname": "Murphey/Murphy",
+    "class": "murphy",
+    "keys": [
+     "murphey",
+     "murphy"
+    ],
+    "chart_ahns": [
+     35,
+     70,
+     140
+    ],
+    "chart_persons": [
+     "John Murphey Sr",
+     "John Murphy Jr",
+     "Mary “Polly” Murphy"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 99,
+    "matches_as_lastName": 15,
+    "share_of_file_pct": 1.11,
+    "common_surname_low_information": false,
+    "best_cM": 36,
+    "cM_ge_20": 9,
+    "variant_cite": "persons.json carries both: 'John Murphy Jr' and 'John Murphey Sr'",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Ray",
+    "class": "ray",
+    "keys": [
+     "ray"
+    ],
+    "chart_ahns": [
+     61
+    ],
+    "chart_persons": [
+     "Mattie Ray"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 96,
+    "matches_as_lastName": 14,
+    "share_of_file_pct": 1.08,
+    "common_surname_low_information": false,
+    "best_cM": 49,
+    "cM_ge_20": 10,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Willis",
+    "class": "willis",
+    "keys": [
+     "willis"
+    ],
+    "chart_ahns": [
+     133
+    ],
+    "chart_persons": [
+     "Catherine Willis"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 94,
+    "matches_as_lastName": 9,
+    "share_of_file_pct": 1.05,
+    "common_surname_low_information": false,
+    "best_cM": 36,
+    "cM_ge_20": 13,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Black",
+    "class": "black",
+    "keys": [
+     "black"
+    ],
+    "chart_ahns": [
+     25,
+     50,
+     51
+    ],
+    "chart_persons": [
+     "Emaline Black",
+     "James Black",
+     "Lydia Lenora Black"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 90,
+    "matches_as_lastName": 9,
+    "share_of_file_pct": 1.01,
+    "common_surname_low_information": false,
+    "best_cM": 31,
+    "cM_ge_20": 8,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Duncan",
+    "class": "duncan",
+    "keys": [
+     "duncan"
+    ],
+    "chart_ahns": [
+     59
+    ],
+    "chart_persons": [
+     "Anna Duncan"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 90,
+    "matches_as_lastName": 9,
+    "share_of_file_pct": 1.01,
+    "common_surname_low_information": false,
+    "best_cM": 38,
+    "cM_ge_20": 13,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Montgomery",
+    "class": "montgomery",
+    "keys": [
+     "montgomery"
+    ],
+    "chart_ahns": [
+     39,
+     78,
+     79
+    ],
+    "chart_persons": [
+     "Archibald Montgomery",
+     "Ellen Montgomery",
+     "Synthia Montgomery"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 83,
+    "matches_as_lastName": 12,
+    "share_of_file_pct": 0.93,
+    "common_surname_low_information": false,
+    "best_cM": 46,
+    "cM_ge_20": 8,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Graves",
+    "class": "graves",
+    "keys": [
+     "graves"
+    ],
+    "chart_ahns": [
+     47,
+     94,
+     95
+    ],
+    "chart_persons": [
+     "Jacob Graves",
+     "Margaret E. (Graves) Birkenbine",
+     "Perlina P. (Casey) Graves"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 82,
+    "matches_as_lastName": 9,
+    "share_of_file_pct": 0.92,
+    "common_surname_low_information": false,
+    "best_cM": 27,
+    "cM_ge_20": 2,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 3,
+    "priority_line": "Rebecca Birkinbine"
+   },
+   {
+    "surname": "Carr",
+    "class": "carr",
+    "keys": [
+     "carr"
+    ],
+    "chart_ahns": [
+     93
+    ],
+    "chart_persons": [
+     "Sarah Ann Carr"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 81,
+    "matches_as_lastName": 5,
+    "share_of_file_pct": 0.91,
+    "common_surname_low_information": false,
+    "best_cM": 33,
+    "cM_ge_20": 9,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 3,
+    "priority_line": "Rebecca Birkinbine"
+   },
+   {
+    "surname": "Garner",
+    "class": "garner",
+    "keys": [
+     "garner"
+    ],
+    "chart_ahns": [
+     55,
+     110,
+     220
+    ],
+    "chart_persons": [
+     "Enoch Garner",
+     "Malvina Garner",
+     "Vincent R. Garner"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 51,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.57,
+    "common_surname_low_information": false,
+    "best_cM": 34,
+    "cM_ge_20": 11,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Norman",
+    "class": "norman",
+    "keys": [
+     "norman"
+    ],
+    "chart_ahns": [
+     155
+    ],
+    "chart_persons": [
+     "Mary Lee Norman"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 49,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.55,
+    "common_surname_low_information": false,
+    "best_cM": 36,
+    "cM_ge_20": 7,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Cheney",
+    "class": "cheney",
+    "keys": [
+     "cheney"
+    ],
+    "chart_ahns": [
+     261
+    ],
+    "chart_persons": [
+     "Elizabeth Cheney"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 37,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.41,
+    "common_surname_low_information": false,
+    "best_cM": 27,
+    "cM_ge_20": 1,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Helm/Helms",
+    "class": "helm",
+    "keys": [
+     "helm",
+     "helms"
+    ],
+    "chart_ahns": [
+     63,
+     126
+    ],
+    "chart_persons": [
+     "Jacob Helms",
+     "Lucinda Ellen Helm"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 30,
+    "matches_as_lastName": 4,
+    "share_of_file_pct": 0.34,
+    "common_surname_low_information": false,
+    "best_cM": 21,
+    "cM_ge_20": 1,
+    "variant_cite": "persons.json carries both: 'Lucinda Ellen Helm' (ahn 63) and 'Jacob Helms'",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Schäffer",
+    "class": "schaffer",
+    "keys": [
+     "schaeffer",
+     "schaffer"
+    ],
+    "chart_ahns": [
+     661
+    ],
+    "chart_persons": [
+     "Margaretha Brünner, née Schäffer"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 23,
+    "matches_as_lastName": 2,
+    "share_of_file_pct": 0.26,
+    "common_surname_low_information": false,
+    "best_cM": 27,
+    "cM_ge_20": 4,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Casey",
+    "class": "casey",
+    "keys": [
+     "casey"
+    ],
+    "chart_ahns": [
+     95
+    ],
+    "chart_persons": [
+     "Perlina P. (Casey) Graves"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 22,
+    "matches_as_lastName": 2,
+    "share_of_file_pct": 0.25,
+    "common_surname_low_information": false,
+    "best_cM": 27,
+    "cM_ge_20": 4,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 3,
+    "priority_line": "Rebecca Birkinbine"
+   },
+   {
+    "surname": "Cartwright",
+    "class": "cartwright",
+    "keys": [
+     "cartwright"
+    ],
+    "chart_ahns": [
+     127,
+     254,
+     255
+    ],
+    "chart_persons": [
+     "Bathsheba Cartwright",
+     "Matilda Cartwright",
+     "Thomas Cartwright"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 19,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.21,
+    "common_surname_low_information": false,
+    "best_cM": 31,
+    "cM_ge_20": 4,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Schmitt",
+    "class": "schmitt",
+    "keys": [
+     "schmitt"
+    ],
+    "chart_ahns": [
+     167
+    ],
+    "chart_persons": [
+     "Maria Margaretha Schmitt"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 19,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.21,
+    "common_surname_low_information": false,
+    "best_cM": 22,
+    "cM_ge_20": 1,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Hutson",
+    "class": "hutson",
+    "keys": [
+     "hutson"
+    ],
+    "chart_ahns": [
+     27,
+     54
+    ],
+    "chart_persons": [
+     "Enos Hutson",
+     "Larma Hutson"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 18,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.2,
+    "common_surname_low_information": false,
+    "best_cM": 31,
+    "cM_ge_20": 5,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Dahle/Dolley/Dolly",
+    "class": "dolly",
+    "keys": [
+     "dahle",
+     "dolley",
+     "dolly"
+    ],
+    "chart_ahns": [
+     73,
+     146,
+     292
+    ],
+    "chart_persons": [
+     "Annis Dolley",
+     "Guy Jerome Dolly",
+     "Johann “John Dolly” Dahle"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 16,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.18,
+    "common_surname_low_information": false,
+    "best_cM": 46,
+    "cM_ge_20": 5,
+    "variant_cite": "persons.json: 'Johann “John Dolly” Dahle', 'Annis Dolley', 'Guy Jerome Dolly'",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Kilgore",
+    "class": "kilgore",
+    "keys": [
+     "kilgore"
+    ],
+    "chart_ahns": [
+     7,
+     14,
+     28,
+     56
+    ],
+    "chart_persons": [
+     "Carolyn Sue Kilgore",
+     "Elmer L. Kilgore",
+     "Fred Kilgore",
+     "[G/H]ilbert Kilgore"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 16,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.18,
+    "common_surname_low_information": false,
+    "best_cM": 23,
+    "cM_ge_20": 3,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Hatton",
+    "class": "hatton",
+    "keys": [
+     "hatton"
+    ],
+    "chart_ahns": [
+     15,
+     30,
+     60
+    ],
+    "chart_persons": [
+     "Eli Hatton",
+     "Herman W. Hatton",
+     "Margaret Hatton"
+    ],
+    "n_chart_persons": 3,
+    "matches_any_field": 13,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.15,
+    "common_surname_low_information": false,
+    "best_cM": 28,
+    "cM_ge_20": 2,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Brünner",
+    "class": "brunner",
+    "keys": [
+     "breuner",
+     "bruenner",
+     "brunner"
+    ],
+    "chart_ahns": [
+     83,
+     165,
+     166,
+     330,
+     331,
+     660,
+     661,
+     1320,
+     1321
+    ],
+    "chart_persons": [
+     "Agnes Brünner, née Heinlein",
+     "Anna Brünner, née Bäulein",
+     "Anna Klöffel, née Brünner",
+     "Caspar Brünner",
+     "Dorothea Brünner",
+     "Jacob Brünner"
+    ],
+    "n_chart_persons": 16,
+    "matches_any_field": 12,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.13,
+    "common_surname_low_information": false,
+    "best_cM": 22,
+    "cM_ge_20": 1,
+    "variant_cite": "persons.json 'Brünner'; C019/C020 'Bruenner'; C049 quotes the register 'Joannes BREUNER'",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Ratcliff",
+    "class": "ratcliff",
+    "keys": [
+     "ratcliff"
+    ],
+    "chart_ahns": [
+     221,
+     442
+    ],
+    "chart_persons": [
+     "Edom Ratcliff",
+     "Elizabeth Ratcliff"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 12,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.13,
+    "common_surname_low_information": false,
+    "best_cM": 31,
+    "cM_ge_20": 3,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Ott",
+    "class": "ott",
+    "keys": [
+     "ott"
+    ],
+    "chart_ahns": [
+     329
+    ],
+    "chart_persons": [
+     "Kunigunda Ott"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 11,
+    "matches_as_lastName": 2,
+    "share_of_file_pct": 0.12,
+    "common_surname_low_information": false,
+    "best_cM": 19,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Knott/Knotts",
+    "class": "knotts",
+    "keys": [
+     "knott",
+     "knotts"
+    ],
+    "chart_ahns": [
+     3,
+     6,
+     12,
+     24,
+     48,
+     49
+    ],
+    "chart_persons": [
+     "Cecil Duane Knotts",
+     "Grover C. Knotts",
+     "Henry J. Knotts",
+     "Joseph Knott(s)",
+     "Sally Kay Knotts",
+     "Susanna Knott(s)"
+    ],
+    "n_chart_persons": 8,
+    "matches_any_field": 10,
+    "matches_as_lastName": 2,
+    "share_of_file_pct": 0.11,
+    "common_surname_low_information": false,
+    "best_cM": 23,
+    "cM_ge_20": 1,
+    "variant_cite": "persons.json writes the person 'Joseph Knott(s)' / 'Susanna Knott(s)'; C038, C066, C067 use both",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Renfro/Rentfroe",
+    "class": "rentfroe",
+    "keys": [
+     "renfro",
+     "rentfroe"
+    ],
+    "chart_ahns": [
+     65,
+     130,
+     131,
+     260
+    ],
+    "chart_persons": [
+     "Hester Rentfroe",
+     "Mary “Polly” Rentfroe",
+     "Peter Rentfroe",
+     "William Renfro"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 9,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.1,
+    "common_surname_low_information": false,
+    "best_cM": 18,
+    "cM_ge_20": 0,
+    "variant_cite": "persons.json carries both: 'Peter Rentfroe' (ahn 131 line) and 'William Renfro' (ahn 260)",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Leer",
+    "class": "leer",
+    "keys": [
+     "lear",
+     "leer"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Charles M. Leer"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 8,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.09,
+    "common_surname_low_information": false,
+    "best_cM": 19,
+    "cM_ge_20": 0,
+    "variant_cite": "persons.json 'Mary J. Leer' / 'Charles M. Leer'; L011 quotes the register 'Lear, Nancy'",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Stinnett",
+    "class": "stinnett",
+    "keys": [
+     "stinnett"
+    ],
+    "chart_ahns": [
+     71
+    ],
+    "chart_persons": [
+     "Susannah Stinnett"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 8,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.09,
+    "common_surname_low_information": false,
+    "best_cM": 36,
+    "cM_ge_20": 2,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Yarbrough",
+    "class": "yarbrough",
+    "keys": [
+     "yarbrough"
+    ],
+    "chart_ahns": [
+     141
+    ],
+    "chart_persons": [
+     "Polly Yarbrough"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 8,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.09,
+    "common_surname_low_information": false,
+    "best_cM": 36,
+    "cM_ge_20": 3,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Bybee",
+    "class": "bybee",
+    "keys": [
+     "bibee",
+     "biby",
+     "byba",
+     "bybee"
+    ],
+    "chart_ahns": [
+     77,
+     154,
+     308
+    ],
+    "chart_persons": [
+     "Cornelius “Neilly” Bybee",
+     "DISPUTED — Bybee father",
+     "Frances Bybee",
+     "Mildred Bybee, née Wright"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 7,
+    "matches_as_lastName": 2,
+    "share_of_file_pct": 0.08,
+    "common_surname_low_information": false,
+    "best_cM": 55,
+    "cM_ge_20": 4,
+    "variant_cite": "E0231 quote: \"surname variants Biby/Byba/Bybee/Bibee\"",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "McDermott",
+    "class": "mcdermott",
+    "keys": [
+     "mcdermott"
+    ],
+    "chart_ahns": [
+     31,
+     62
+    ],
+    "chart_persons": [
+     "Myra McDermott",
+     "Myrtle McDermott"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 6,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.07,
+    "common_surname_low_information": false,
+    "best_cM": 22,
+    "cM_ge_20": 2,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Shoulders",
+    "class": "shoulders",
+    "keys": [
+     "shoulders"
+    ],
+    "chart_ahns": [
+     147
+    ],
+    "chart_persons": [
+     "Mary Shoulders"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 5,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.06,
+    "common_surname_low_information": false,
+    "best_cM": 55,
+    "cM_ge_20": 2,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Eades",
+    "class": "eades",
+    "keys": [
+     "eades"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Anna Eades (née Walker)"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 4,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.04,
+    "common_surname_low_information": false,
+    "best_cM": 22,
+    "cM_ge_20": 1,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Waits",
+    "class": "waits",
+    "keys": [
+     "waits"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Josephine Waits (née Walker)"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 4,
+    "matches_as_lastName": 1,
+    "share_of_file_pct": 0.04,
+    "common_surname_low_information": false,
+    "best_cM": 20,
+    "cM_ge_20": 1,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Bently",
+    "class": "bently",
+    "keys": [
+     "bently"
+    ],
+    "chart_ahns": [
+     53
+    ],
+    "chart_persons": [
+     "Louisa Bently"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 3,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.03,
+    "common_surname_low_information": false,
+    "best_cM": 14,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Brunton",
+    "class": "brunton",
+    "keys": [
+     "brunton"
+    ],
+    "chart_ahns": [
+     13,
+     26,
+     52
+    ],
+    "chart_persons": [
+     "Ada M. Brunton",
+     "Evaline Louise Brunton",
+     "Gilbert A. Brunton",
+     "James F. Brunton",
+     "Louisa (—) Brunton",
+     "Noah Brunton"
+    ],
+    "n_chart_persons": 6,
+    "matches_any_field": 3,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.03,
+    "common_surname_low_information": false,
+    "best_cM": 18,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Barnaby",
+    "class": "barnaby",
+    "keys": [
+     "barnaby"
+    ],
+    "chart_ahns": [
+     43
+    ],
+    "chart_persons": [
+     "Harriet Barnaby"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 2,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.02,
+    "common_surname_low_information": false,
+    "best_cM": 12,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 1,
+    "priority_line": "Martha 'Mattie' Moore"
+   },
+   {
+    "surname": "Bouse",
+    "class": "bouse",
+    "keys": [
+     "bouse",
+     "brouse"
+    ],
+    "chart_ahns": [
+     9,
+     18,
+     36,
+     72
+    ],
+    "chart_persons": [
+     "Adam Bouse",
+     "Alexis Asberry Bouse",
+     "Hazel Bell Bouse",
+     "Sylvanus Bouse"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 1,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.01,
+    "common_surname_low_information": false,
+    "best_cM": 14,
+    "cM_ge_20": 0,
+    "variant_cite": "C025 positions: 'BROUSE (as written on the 1936 birth certificate)' vs 'Bouse'",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Cashatt",
+    "class": "cashatt",
+    "keys": [
+     "cashatt"
+    ],
+    "chart_ahns": [
+     443
+    ],
+    "chart_persons": [
+     "Rachel Cashatt"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 1,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.01,
+    "common_surname_low_information": false,
+    "best_cM": 12,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Crumpler",
+    "class": "crumpler",
+    "keys": [
+     "crumpler"
+    ],
+    "chart_ahns": [
+     153
+    ],
+    "chart_persons": [
+     "Mary “Molly” Crumpler"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 1,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.01,
+    "common_surname_low_information": false,
+    "best_cM": 9,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Vandevender",
+    "class": "vandevender",
+    "keys": [
+     "vandevender"
+    ],
+    "chart_ahns": [
+     37
+    ],
+    "chart_persons": [
+     "Elizabeth Vandevender"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 1,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.01,
+    "common_surname_low_information": false,
+    "best_cM": 10,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Birkenbine/Birkinbine",
+    "class": "birkinbine",
+    "keys": [
+     "birkenbine",
+     "birkinbine"
+    ],
+    "chart_ahns": [
+     23,
+     46,
+     47,
+     92
+    ],
+    "chart_persons": [
+     "David Birkinbine",
+     "Margaret E. (Graves) Birkenbine",
+     "Nathaniel Birkenbine",
+     "Rebecca Birkinbine"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "persons.json carries both: 'Rebecca Birkinbine' (ahn 23) and 'Nathaniel Birkenbine'",
+    "priority_rank": 3,
+    "priority_line": "Rebecca Birkinbine"
+   },
+   {
+    "surname": "Bäulein",
+    "class": "baulein",
+    "keys": [
+     "baeulein",
+     "baulein"
+    ],
+    "chart_ahns": [
+     331
+    ],
+    "chart_persons": [
+     "Anna Brünner, née Bäulein",
+     "Kunigunda Brünner, née Bäulein"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Bäumlein",
+    "class": "baumlein",
+    "keys": [
+     "baeumlein",
+     "baumlein"
+    ],
+    "chart_ahns": [
+     662,
+     663
+    ],
+    "chart_persons": [
+     "Agatha Bäumlein, née Schewing",
+     "Anna Bäumlein, née Seel",
+     "Joannes Bäumlein",
+     "Sigismund Bäumlein"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Engelbrecht",
+    "class": "engelbrecht",
+    "keys": [
+     "engelbrecht"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Franz Ignaz Engelbrecht"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Glückert",
+    "class": "gluckert",
+    "keys": [
+     "gluckert",
+     "glueckert"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Dorothea Glückert, née Hochrein",
+     "Joannes Glückert"
+    ],
+    "n_chart_persons": 2,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Heinlein",
+    "class": "heinlein",
+    "keys": [
+     "heinlein"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Agnes Brünner, née Heinlein"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Hochrein",
+    "class": "hochrein",
+    "keys": [
+     "hochrein"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Dorothea Glückert, née Hochrein"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Klöffel",
+    "class": "kloffel",
+    "keys": [
+     "kloeffel",
+     "kloffel"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Anna Klöffel, née Brünner"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Mehling",
+    "class": "mehling",
+    "keys": [
+     "mehling"
+    ],
+    "chart_ahns": [
+     5,
+     10,
+     20,
+     40
+    ],
+    "chart_persons": [
+     "George Dewey Mehling Sr.",
+     "George Mehling",
+     "Mary Lou Mehling",
+     "Michael G. Mehling"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Miser",
+    "class": "miser",
+    "keys": [
+     "miser"
+    ],
+    "chart_ahns": [
+     57
+    ],
+    "chart_persons": [
+     "Mary J. Miser"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 4,
+    "priority_line": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+   },
+   {
+    "surname": "Schewing",
+    "class": "schewing",
+    "keys": [
+     "schewing"
+    ],
+    "chart_ahns": [
+     663
+    ],
+    "chart_persons": [
+     "Agatha Bäumlein, née Schewing"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Seel",
+    "class": "seel",
+    "keys": [
+     "seel"
+    ],
+    "chart_ahns": [],
+    "chart_persons": [
+     "Anna Bäumlein, née Seel"
+    ],
+    "n_chart_persons": 1,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   },
+   {
+    "surname": "Werb",
+    "class": "werb",
+    "keys": [
+     "werb"
+    ],
+    "chart_ahns": [
+     41,
+     82,
+     164,
+     328
+    ],
+    "chart_persons": [
+     "Margaretha Werb",
+     "Michael Werb",
+     "Valentin Werb",
+     "Valentin Werb the elder"
+    ],
+    "n_chart_persons": 4,
+    "matches_any_field": 0,
+    "matches_as_lastName": 0,
+    "share_of_file_pct": 0.0,
+    "common_surname_low_information": false,
+    "best_cM": 0,
+    "cM_ge_20": 0,
+    "variant_cite": "single spelling on the chart",
+    "priority_rank": 5,
+    "priority_line": null
+   }
+  ],
+  "published_vs_mine": [
+   {
+    "surname": "Biby",
+    "published_in_sources_json": 3,
+    "mine_exact_spelling": 3,
+    "delta_exact": 0,
+    "mine_variant_class": 7,
+    "variant_class": "Bybee",
+    "delta_class": 4
+   },
+   {
+    "surname": "Birkinbine",
+    "published_in_sources_json": 0,
+    "mine_exact_spelling": 0,
+    "delta_exact": 0,
+    "mine_variant_class": 0,
+    "variant_class": "Birkenbine/Birkinbine",
+    "delta_class": 0
+   },
+   {
+    "surname": "Bouse",
+    "published_in_sources_json": 1,
+    "mine_exact_spelling": 1,
+    "delta_exact": 0,
+    "mine_variant_class": 1,
+    "variant_class": "Bouse",
+    "delta_class": 0
+   },
+   {
+    "surname": "Brouse",
+    "published_in_sources_json": 0,
+    "mine_exact_spelling": 0,
+    "delta_exact": 0,
+    "mine_variant_class": 1,
+    "variant_class": "Bouse",
+    "delta_class": 1
+   },
+   {
+    "surname": "Brunner",
+    "published_in_sources_json": 12,
+    "mine_exact_spelling": 12,
+    "delta_exact": 0,
+    "mine_variant_class": 12,
+    "variant_class": "Brünner",
+    "delta_class": 0
+   },
+   {
+    "surname": "Brunton",
+    "published_in_sources_json": 3,
+    "mine_exact_spelling": 3,
+    "delta_exact": 0,
+    "mine_variant_class": 3,
+    "variant_class": null,
+    "delta_class": 0
+   },
+   {
+    "surname": "Bybee",
+    "published_in_sources_json": 6,
+    "mine_exact_spelling": 6,
+    "delta_exact": 0,
+    "mine_variant_class": 7,
+    "variant_class": "Bybee",
+    "delta_class": 1
+   },
+   {
+    "surname": "Hatton",
+    "published_in_sources_json": 14,
+    "mine_exact_spelling": 13,
+    "delta_exact": -1,
+    "mine_variant_class": 13,
+    "variant_class": null,
+    "delta_class": -1
+   },
+   {
+    "surname": "Hunter",
+    "published_in_sources_json": 119,
+    "mine_exact_spelling": 113,
+    "delta_exact": -6,
+    "mine_variant_class": 113,
+    "variant_class": null,
+    "delta_class": -6
+   },
+   {
+    "surname": "Jones",
+    "published_in_sources_json": 466,
+    "mine_exact_spelling": 463,
+    "delta_exact": -3,
+    "mine_variant_class": 463,
+    "variant_class": null,
+    "delta_class": -3
+   },
+   {
+    "surname": "Kilgore",
+    "published_in_sources_json": 16,
+    "mine_exact_spelling": 16,
+    "delta_exact": 0,
+    "mine_variant_class": 16,
+    "variant_class": null,
+    "delta_class": 0
+   },
+   {
+    "surname": "Knotts",
+    "published_in_sources_json": 2,
+    "mine_exact_spelling": 2,
+    "delta_exact": 0,
+    "mine_variant_class": 10,
+    "variant_class": "Knott/Knotts",
+    "delta_class": 8
+   },
+   {
+    "surname": "McDermott",
+    "published_in_sources_json": 6,
+    "mine_exact_spelling": 6,
+    "delta_exact": 0,
+    "mine_variant_class": 6,
+    "variant_class": null,
+    "delta_class": 0
+   },
+   {
+    "surname": "Mehling",
+    "published_in_sources_json": 0,
+    "mine_exact_spelling": 0,
+    "delta_exact": 0,
+    "mine_variant_class": 0,
+    "variant_class": null,
+    "delta_class": 0
+   },
+   {
+    "surname": "Murphy",
+    "published_in_sources_json": 98,
+    "mine_exact_spelling": 96,
+    "delta_exact": -2,
+    "mine_variant_class": 99,
+    "variant_class": "Murphey/Murphy",
+    "delta_class": 1
+   },
+   {
+    "surname": "Stephens",
+    "published_in_sources_json": 133,
+    "mine_exact_spelling": 81,
+    "delta_exact": -52,
+    "mine_variant_class": 132,
+    "variant_class": "Stephens",
+    "delta_class": -1
+   },
+   {
+    "surname": "Walker",
+    "published_in_sources_json": 303,
+    "mine_exact_spelling": 299,
+    "delta_exact": -4,
+    "mine_variant_class": 299,
+    "variant_class": null,
+    "delta_class": -4
+   }
+  ],
+  "unrecorded_near_variants_NOT_folded": [
+   {
+    "spelling": "brenner",
+    "would_join_class": "brunner",
+    "matches_any_field": 5,
+    "excluded_because": "a different vowel; nowhere in record/"
+   },
+   {
+    "spelling": "bruner",
+    "would_join_class": "brunner",
+    "matches_any_field": 10,
+    "excluded_because": "a one-n spelling nowhere in record/"
+   },
+   {
+    "spelling": "knot",
+    "would_join_class": "knotts",
+    "matches_any_field": 0,
+    "excluded_because": "a one-t spelling nowhere in record/"
+   },
+   {
+    "spelling": "stevens",
+    "would_join_class": "stephens",
+    "matches_any_field": 96,
+    "excluded_because": "prose.json ahn 11 says 'the Stephens/Stevens drift is constant in these books' - but no chart PERSON is spelled Stevens, so folding it would be this tool inventing a variant class"
+   }
+  ],
+  "coverage_caveat": "only 3473 of 8919 rows (39%) publish any surnames[] list at all, so a zero count is mostly absence of evidence.",
+  "candidate_rule_bakeoff": [
+   {
+    "rule": "whole-word tokens (this tool's rule)",
+    "anchors_reproduced_exactly": 11,
+    "of": 17,
+    "counts": {
+     "Jones": 463,
+     "Walker": 299,
+     "Hunter": 113,
+     "Stephens": 81,
+     "Murphy": 96,
+     "Kilgore": 16,
+     "Hatton": 13,
+     "Brunner": 12,
+     "McDermott": 6,
+     "Bybee": 6,
+     "Biby": 3,
+     "Brunton": 3,
+     "Knotts": 2,
+     "Bouse": 1,
+     "Brouse": 0,
+     "Mehling": 0,
+     "Birkinbine": 0
+    }
+   },
+   {
+    "rule": "raw substring over the same fields",
+    "anchors_reproduced_exactly": 11,
+    "of": 17,
+    "counts": {
+     "Jones": 463,
+     "Walker": 299,
+     "Hunter": 113,
+     "Stephens": 131,
+     "Murphy": 96,
+     "Kilgore": 16,
+     "Hatton": 13,
+     "Brunner": 12,
+     "McDermott": 6,
+     "Bybee": 6,
+     "Biby": 3,
+     "Brunton": 3,
+     "Knotts": 2,
+     "Bouse": 1,
+     "Brouse": 0,
+     "Mehling": 0,
+     "Birkinbine": 0
+    }
+   },
+   {
+    "rule": "substring including surnames[].location",
+    "anchors_reproduced_exactly": 12,
+    "of": 17,
+    "counts": {
+     "Jones": 467,
+     "Walker": 305,
+     "Hunter": 124,
+     "Stephens": 135,
+     "Murphy": 99,
+     "Kilgore": 16,
+     "Hatton": 14,
+     "Brunner": 12,
+     "McDermott": 6,
+     "Bybee": 6,
+     "Biby": 3,
+     "Brunton": 3,
+     "Knotts": 2,
+     "Bouse": 1,
+     "Brouse": 0,
+     "Mehling": 0,
+     "Birkinbine": 0
+    }
+   },
+   {
+    "rule": "total mention count, not match count",
+    "anchors_reproduced_exactly": 4,
+    "of": 17,
+    "counts": {
+     "Jones": 640,
+     "Walker": 400,
+     "Hunter": 131,
+     "Stephens": 172,
+     "Murphy": 141,
+     "Kilgore": 17,
+     "Hatton": 16,
+     "Brunner": 14,
+     "McDermott": 7,
+     "Bybee": 9,
+     "Biby": 10,
+     "Brunton": 5,
+     "Knotts": 3,
+     "Bouse": 1,
+     "Brouse": 0,
+     "Mehling": 0,
+     "Birkinbine": 0
+    }
+   }
+  ]
+ },
+ "agreements": [
+  {
+   "id": "A-DNA-01",
+   "headline": "E0231's Bybee-cluster numbers ALL re-derive from the held file",
+   "detail": "The three Biby-surnamed matches record/sources.json itself publishes - Donna Biby Goble 55 cM / longest block 28, Joyce Biby 33/24, R Biby 31/25 - are each present at exactly the stated cM AND the stated longest block. E0231's three further Bybee-mentioned matches (17 cM, 23 cM, 9 cM) are each present at exactly their stated cM too; their names are NOT repeated here, because sources.json publishes only the Biby three and the record's privacy rule stops at those.",
+   "checks": [
+    {
+     "anchor": "Goble",
+     "record_cM": 55,
+     "record_longest_block": 28,
+     "rows_found": 1,
+     "longest_block_matches": true
+    },
+    {
+     "anchor": "Biby",
+     "record_cM": 33,
+     "record_longest_block": 24,
+     "rows_found": 1,
+     "longest_block_matches": true
+    },
+    {
+     "anchor": "Biby",
+     "record_cM": 31,
+     "record_longest_block": 25,
+     "rows_found": 1,
+     "longest_block_matches": true
+    },
+    {
+     "anchor": "[name withheld] 17 cM",
+     "record_cM": 17,
+     "record_longest_block": 17,
+     "rows_found": 1,
+     "longest_block_matches": true
+    },
+    {
+     "anchor": "[name withheld] 23 cM",
+     "record_cM": 23,
+     "record_longest_block": 23,
+     "rows_found": 1,
+     "longest_block_matches": true
+    },
+    {
+     "anchor": "[name withheld] 9 cM",
+     "record_cM": 9,
+     "record_longest_block": 9,
+     "rows_found": 1,
+     "longest_block_matches": true
+    }
+   ],
+   "caveat": "The NUMBERS re-derive. The CONCLUSION E0231 draws from them - that the cluster cannot discriminate L018's two candidate fathers, because they are brothers - is correct reasoning and this tool confirms it changes nothing: a match inherited through the shared grandparents is equally likely under either hypothesis. L018 stays a documents question."
+  },
+  {
+   "id": "A-DNA-03",
+   "headline": "Derek's OWN Y and mt anchors re-derive from his raw 23andMe calls - the premise leads #1 and #2 stand on is checked, not assumed",
+   "detail": "E0204 claims M167/SRY2627 positive with U106, U152 and L21 explicitly negative; E0171 claims the H > H13 > H13a1 > H13a1a ladder. Each call was read from dna/23andme/y_calls.txt and mt_calls.txt at the ISOGG position and compared to the ancestral/derived allele. M167/SRY2627 (Derek's terminal branch) pos 2658271 call A -> DERIVED(+); U106/M405 (excluded by E0204) pos 8796078 call C -> ANCESTRAL(-); U152/PF6570 (excluded by E0204) pos 15333149 call C -> ANCESTRAL(-); L21/M529 (excluded by E0204) pos 15654428 call C -> ANCESTRAL(-); mt 7028 (haplogroup H) pos 7028 call C -> MATCHES rCRS-diagnostic allele; mt 2706 (H) pos 2706 call A -> MATCHES rCRS-diagnostic allele; mt 14766 (H) pos 14766 call C -> MATCHES rCRS-diagnostic allele; mt 13680 (H13) pos 13680 call T -> MATCHES rCRS-diagnostic allele; mt 14872 (H13) pos 14872 call T -> MATCHES rCRS-diagnostic allele; mt 2259 (H13a1) pos 2259 call T -> MATCHES rCRS-diagnostic allele; mt 4745 (H13a1a) pos 4745 call G -> MATCHES rCRS-diagnostic allele",
+   "checks": [
+    {
+     "marker": "M167/SRY2627 (Derek's terminal branch)",
+     "position": 2658271,
+     "call": "A",
+     "verdict": "DERIVED(+)",
+     "record_expects": "derived expected",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "U106/M405 (excluded by E0204)",
+     "position": 8796078,
+     "call": "C",
+     "verdict": "ANCESTRAL(-)",
+     "record_expects": "ancestral expected",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "U152/PF6570 (excluded by E0204)",
+     "position": 15333149,
+     "call": "C",
+     "verdict": "ANCESTRAL(-)",
+     "record_expects": "ancestral expected",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "L21/M529 (excluded by E0204)",
+     "position": 15654428,
+     "call": "C",
+     "verdict": "ANCESTRAL(-)",
+     "record_expects": "ancestral expected",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 7028 (haplogroup H)",
+     "position": 7028,
+     "call": "C",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "C",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 2706 (H)",
+     "position": 2706,
+     "call": "A",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "A",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 14766 (H)",
+     "position": 14766,
+     "call": "C",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "C",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 13680 (H13)",
+     "position": 13680,
+     "call": "T",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "T",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 14872 (H13)",
+     "position": 14872,
+     "call": "T",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "T",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 2259 (H13a1)",
+     "position": 2259,
+     "call": "T",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "T",
+     "agrees_with_record": true
+    },
+    {
+     "marker": "mt 4745 (H13a1a)",
+     "position": 4745,
+     "call": "G",
+     "verdict": "MATCHES rCRS-diagnostic allele",
+     "record_expects": "G",
+     "agrees_with_record": true
+    }
+   ],
+   "caveat": "ONE RUNG IS NOT RE-DERIVABLE AND THE RECORD SAYS SO ITSELF. persons.json (ahn 1) states the chip carries the matriline explicitly only as far as H13a1a, and that 'the final terminal digit (H13a1a1) rests on the fuller external analysis previously filed'. So Derek's own H13a1a1 label - the thing lead #2's exact-match compares against - is itself one step beyond what the raw file proves. Lead #2 is a lead at H13a1a certainty, not at H13a1a1 certainty, and the match's own mtFull Sequence is the instrument that would settle which."
+  },
+  {
+   "id": "A-DNA-02",
+   "headline": "The file's own header is internally consistent",
+   "detail": "header totalCount 8919 == header match_count 8919 == rows actually parsed 8919. The capture is complete."
+  }
+ ],
+ "limits": [
+  "A DNA match can BOUND a question or CORROBORATE a documented link. Under record/CONFIDENCE_POLICY.md it can NEVER CONFIRM one: 'A link is CONFIRMED when a document names the relationship for the person themselves ... Not when a name merely matches at the right time and place, however well it fits.' Nothing above closes a slot.",
+  "This tool writes nothing. It registers no reading, closes no slot, and changes no policy. Slots close only through tools/queue_ledger.py with a validated id.",
+  "ONE capture, ONE day: 2026-09-04T07:42:37Z. FTDNA match lists change as people test and as thresholds move. Every count here is as of that capture.",
+  "The file carries NO In-Common-With data, NO parental bucketing and NO segment detail (X-DNA-08). No question of the form 'which side is this match on' is answerable from it.",
+  "Surname coverage is partial: 3473 of 8919 rows publish any surname list. Every zero in the join is weak evidence; every count is a floor.",
+  "A published yDnaHaplogroup or mtDnaHaplogroup is the MATCH's own uniparental line, and the autosomal segment shared with Derek need not run through that same line. The two facts constrain jointly and neither implies the other.",
+  "Haplogroup labels are the testing company's nomenclature at capture time, from tests of differing resolution. 'R-SRY2627' on an Autosomal-Transfer row is a predicted label, not a Big Y call. Treat branch identity as strong evidence of a shared paternal ancestor at unknown depth, not as proof of a close one.",
+  "Privacy: no email, eKit, profileUrl or kit number is read out of the match rows at all, and no match's personal name is emitted except the Biby-cluster names record/sources.json already publishes and the surname Barrett record/persons.json already publishes. Every other match is addressed by a reproducible QUERY, which Derek can run on his own dashboard.",
+  "The scoring weights (100/40/25) and the D bands are a judgement, stated in score_lead() so they can be argued with. D is capped at 0.95: there is deliberately no band that means 'settles it', because no DNA datum does."
+ ],
+ "facts": {
+  "rows": 8919,
+  "top_cM": 424,
+  "second_cM": 80,
+  "top_longest_block": 115,
+  "top_relationship_range": "1st Cousin - 2nd Cousin, Great/Half Uncle/Aunt/Niece/Nephew, Great Grandparent/Grandchild",
+  "matches_publishing_y": 3124,
+  "y_R_SRY2627": 2,
+  "y_R_SRY2627_cM": [
+   17,
+   10
+  ],
+  "matches_publishing_mt": 1501,
+  "mt_H13_star": 13,
+  "mt_H13a1a1_exact": 1,
+  "mt_H13a1a1_cM": [
+   22
+  ],
+  "x_matches": 3,
+  "rows_with_any_surname_list": 3473,
+  "rows_with_bucketType": 0,
+  "rows_with_sharedSegments": 0,
+  "cM_ge_100": 1,
+  "cM_ge_50": 12,
+  "cM_ge_20": 862
+ },
+ "x_inheritance_path": {
+  "path_size": 1595,
+  "on_chart": [
+   3,
+   6,
+   7,
+   13,
+   14,
+   15,
+   26,
+   27,
+   29,
+   30,
+   31,
+   53,
+   54,
+   55,
+   58,
+   59,
+   61,
+   62,
+   63,
+   110,
+   126,
+   127,
+   221,
+   254,
+   255,
+   442,
+   443
+  ],
+  "on_chart_named": [
+   [
+    3,
+    "Sally Kay Knotts"
+   ],
+   [
+    6,
+    "Cecil Duane Knotts"
+   ],
+   [
+    7,
+    "Carolyn Sue Kilgore"
+   ],
+   [
+    13,
+    "Evaline Louise Brunton"
+   ],
+   [
+    14,
+    "Fred Kilgore"
+   ],
+   [
+    15,
+    "Margaret Hatton"
+   ],
+   [
+    26,
+    "Gilbert A. Brunton"
+   ],
+   [
+    27,
+    "Larma Hutson"
+   ],
+   [
+    29,
+    "Hazel M. Walker"
+   ],
+   [
+    30,
+    "Herman W. Hatton"
+   ],
+   [
+    31,
+    "Myrtle McDermott"
+   ],
+   [
+    53,
+    "Louisa Bently"
+   ],
+   [
+    54,
+    "Enos Hutson"
+   ],
+   [
+    55,
+    "Malvina Garner"
+   ],
+   [
+    58,
+    "A.J. “Andy” Walker"
+   ],
+   [
+    59,
+    "Anna Duncan"
+   ],
+   [
+    61,
+    "Mattie Ray"
+   ],
+   [
+    62,
+    "Myra McDermott"
+   ],
+   [
+    63,
+    "Lucinda Ellen Helm"
+   ],
+   [
+    110,
+    "Vincent R. Garner"
+   ],
+   [
+    126,
+    "Jacob Helms"
+   ],
+   [
+    127,
+    "Matilda Cartwright"
+   ],
+   [
+    221,
+    "Elizabeth Ratcliff"
+   ],
+   [
+    254,
+    "Thomas Cartwright"
+   ],
+   [
+    255,
+    "Bathsheba Cartwright"
+   ],
+   [
+    442,
+    "Edom Ratcliff"
+   ],
+   [
+    443,
+    "Rachel Cashatt"
+   ]
+  ],
+  "empty_slots_on_path": [
+   106,
+   107,
+   109,
+   111,
+   117,
+   118,
+   119,
+   122,
+   123,
+   125,
+   253,
+   509,
+   510,
+   511,
+   885,
+   886,
+   887
+  ],
+  "empty_slots_named": [
+   [
+    106,
+    "Louisa Bently"
+   ],
+   [
+    107,
+    "Louisa Bently"
+   ],
+   [
+    109,
+    "Enos Hutson"
+   ],
+   [
+    111,
+    "Malvina Garner"
+   ],
+   [
+    117,
+    "A.J. “Andy” Walker"
+   ],
+   [
+    118,
+    "Anna Duncan"
+   ],
+   [
+    119,
+    "Anna Duncan"
+   ],
+   [
+    122,
+    "Mattie Ray"
+   ],
+   [
+    123,
+    "Mattie Ray"
+   ],
+   [
+    125,
+    "Myra McDermott"
+   ],
+   [
+    253,
+    "Jacob Helms"
+   ],
+   [
+    509,
+    "Thomas Cartwright"
+   ],
+   [
+    510,
+    "Bathsheba Cartwright"
+   ],
+   [
+    511,
+    "Bathsheba Cartwright"
+   ],
+   [
+    885,
+    "Edom Ratcliff"
+   ],
+   [
+    886,
+    "Rachel Cashatt"
+   ],
+   [
+    887,
+    "Rachel Cashatt"
+   ]
+  ]
+ },
+ "open_conflicts_referenced": {
+  "C050": {
+   "conflict_id": "C050",
+   "status": "open",
+   "severity": "medium",
+   "ahn": 22,
+   "name": "Harry Stephens (1871-1957) — wives Rebecca, Anna, Margaret: order and overlap",
+   "question": "Rebecca A. (m. 1896; with Harry in the 1900 census; mother of May, Harry N., Frank) disappears from view; the 1930 census gives wife ANNA (23, b. ~1907); the 1957 death certificate's informant is Mrs. MARGARET STEPHENS (wife). Three women, one man, no divorce/death records for any transition yet read."
+  },
+  "C061": {
+   "conflict_id": "C061",
+   "status": "OPEN",
+   "severity": "medium",
+   "ahn": 44,
+   "name": "William H. Stephens",
+   "question": "Was William H. Stephens born in England or in Ireland?"
+  },
+  "C066": {
+   "conflict_id": "C066",
+   "status": "OPEN",
+   "severity": "medium",
+   "ahn": 48,
+   "name": "Joseph Knott(s)",
+   "question": "Is the third person in Joseph Knott(s)'s 1900 household - entered under a ditto surname as 'Pearl W' - his MOTHER, as Ancestry's index says, or his DAUGHTER? If she is his mother the sheet names ahn 97; if she is his daughter it names nobody new."
+  },
+  "C067": {
+   "conflict_id": "C067",
+   "status": "OPEN",
+   "severity": "high",
+   "ahn": 49,
+   "name": "Susanna Knott(s), ahn 49",
+   "question": "Is the Sue Knotts aged 28 of Union Township, Rush County in 1880 the same woman as the Susanna Knott born April 1842 of Monroe Township, Madison County in 1900 - and is the whole Rush County bridge for ahn 48/49 sound?"
+  },
+  "L001": {
+   "conflict_id": "L001",
+   "status": "LEGACY — UNTRIAGED",
+   "severity": null,
+   "ahn": 1,
+   "name": "Derek Michael Hunter",
+   "question": "Y-DNA, 12 Aug 2026. THE MOST CONSEQUENTIAL UNRESOLVED FACT IN THIS ENTIRE PROJECT SITS IN DEREK’S OWN CHROMOSOME. His paternal haplogroup is R-M167, also called SRY2627, a subclade of R1b-DF27. It is a Pyrenean signature: found in roughly 22% of Catalan men and 11–19% of Basques and Navarrese, and traced to Aragon about 3,500 years ago. It is genuinely UNCOMMON in men carrying a Scottish or Englis"
+  }
+ },
+ "empty_slots_referenced": {
+  "128": {
+   "slot": 128,
+   "side": "father",
+   "child_ahn": 64,
+   "child": "Thomas Hunter",
+   "generation": 8
+  },
+  "129": {
+   "slot": 129,
+   "side": "mother",
+   "child_ahn": 64,
+   "child": "Thomas Hunter",
+   "generation": 8
+  },
+  "511": {
+   "slot": 511,
+   "side": "mother",
+   "child_ahn": 255,
+   "child": "Bathsheba Cartwright",
+   "generation": 9
+  },
+  "96": {
+   "slot": 96,
+   "side": "father",
+   "child_ahn": 48,
+   "child": "Joseph Knott(s)",
+   "generation": 7
+  },
+  "97": {
+   "slot": 97,
+   "side": "mother",
+   "child_ahn": 48,
+   "child": "Joseph Knott(s)",
+   "generation": 7
+  },
+  "98": {
+   "slot": 98,
+   "side": "father",
+   "child_ahn": 49,
+   "child": "Susanna Knott(s)",
+   "generation": 7
+  },
+  "99": {
+   "slot": 99,
+   "side": "mother",
+   "child_ahn": 49,
+   "child": "Susanna Knott(s)",
+   "generation": 7
+  },
+  "176": {
+   "slot": 176,
+   "side": "father",
+   "child_ahn": 88,
+   "child": "Thomas Stephens",
+   "generation": 8
+  },
+  "177": {
+   "slot": 177,
+   "side": "mother",
+   "child_ahn": 88,
+   "child": "Thomas Stephens",
+   "generation": 8
+  }
+ }
+}

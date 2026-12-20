@@ -1,0 +1,52 @@
+ow_reader selftest (spends nothing)
+  PASS  draft purpose allowed
+  PASS  calibration purpose allowed
+  PASS  unknown purpose refused
+  PASS  second-vote with no --script refused
+  PASS  second-vote on '18th-century German Kurrent ' refused
+  PASS  second-vote on 'German parish register hand' refused
+  PASS  second-vote on 'Sutterlin' refused
+  PASS  second-vote on EASY material refused while policy has no seat
+  PASS  ...and ALLOWED once policy.json names the lane
+  PASS  Kurrent still refused EVEN WITH a policy seat (the fence is absolute)
+  PASS  pinned model accepted
+  PASS  pinned model accepted case-insensitively
+  PASS  a DIFFERENT model refused (silent swap)
+  PASS  a smaller variant of the same family still refused
+  PASS  no model reported -> refused (unattributable)
+  PASS  non-200 refused
+  PASS  empty reply refused
+  PASS  error body refused: 'Insufficient balance to make the r'
+  PASS  error body refused: '402 Payment Required'
+  PASS  error body refused: 'Rate limit exceeded, try again lat'
+  PASS  error body refused: 'Invalid API key provided'
+  PASS  error body refused: 'model not found'
+  PASS  protocol mismatch refused
+  PASS  TRUNCATED reply refused (finish_reason='length')
+  PASS  a complete reply with finish_reason='stop' is accepted
+  PASS  a real controls-first reading is ACCEPTED
+  PASS  controls named but not attached -> refused
+  PASS  all named controls attached -> accepted
+  PASS  a non-protocol prompt is not policed
+  PASS  answer-bearing prompt refused
+  PASS  clean prompt passes
+  PASS  PROMPT_WORD carries the [?] single-letter rule
+  PASS  PROMPT_TEXT forbids modernizing and translating
+  PASS  system prompt is the blind-reader one
+  PASS  api estimated_cost is used when present
+  PASS  cost source is named
+  PASS  absent cost is UNKNOWN, never invented
+  PASS  24h window excludes older spend, charges unknown cost the ceiling
+  PASS  cap default is $1.00/day unless OW_DAILY_USD_CAP says otherwise
+  PASS  a single call cannot overshoot the cap by more than the ceiling
+  PASS  offsite gate false -> blocked
+  PASS  offsite gate true -> allowed
+  PASS  offsite gate MISSING -> treated as false (fail closed)
+  PASS  a policy that merely DESCRIBES a candidate is not a sanction
+  PASS  a real seat entry IS a sanction
+  PASS  an unrelated reader name is not a sanction
+  PASS  every image is LABELLED with its stem in the text part before it
+  PASS  the prompt is the LAST content part (its closing instruction really is last)
+  PASS  the blind-reader system prompt is actually sent
+  PASS  the pinned model is what is REQUESTED
+SELFTEST PASS

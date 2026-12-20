@@ -1,0 +1,28 @@
+**CONTROLS:** none were supplied — the control-image list in the prompt is empty and only `item.jpg` was on the given path, so there are no control words to calibrate on. I read the target directly.
+
+## t1 (item.jpg) — row by row
+
+Three book/page pairs are visible to the right of the name column.
+
+1. **Hines, Martha** — BOOK=BLANK PAGE=BLANK | BOOK=`G` (upper case) PAGE=`24` | BOOK=`G` (upper case) PAGE=`25`
+ *(a faint stray tick sits in the left margin before the H; not a letter I can resolve)*
+2. **Hines, Alex'd** — BOOK=BLANK PAGE=BLANK | BOOK=DITTO PAGE=`23` | BOOK=BLANK PAGE=BLANK
+ *(final character of the given name: the stroke reads as `d`, but it could be `r`; I cannot resolve it with certainty)*
+3. **Harris, W** — BOOK=`G` (upper case) PAGE=`31` | BOOK=`G` (upper case) PAGE=`154` | BOOK=DITTO PAGE=`156`
+4. **Hopkins, N   (col)** — BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK
+5. **Hughes, Jos. M** — BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK
+ *(the `u` is struck low/subscript relative to the other letters)*
+6. **Hawkins, Jas** — BOOK=`G` (upper case) PAGE=`55` | BOOK=DITTO PAGE=`98` | BOOK=DITTO PAGE=`96`
+7. **Hunter, Jno.** — BOOK=BLANK PAGE=BLANK | BOOK=DITTO PAGE=`98` | BOOK=BLANK PAGE=BLANK
+8. **Harbaugh, Jno** — BOOK=BLANK PAGE=BLANK | BOOK=DITTO PAGE=`103` | BOOK=DITTO PAGE=`105`
+9. **Hiter, Jas** — BOOK=DITTO PAGE=`310` | BOOK=DITTO PAGE=`350` | BOOK=DITTO PAGE=`383`
+10. **Harbaugh, Henry** — BOOK=DITTO PAGE=`274` | BOOK=DITTO PAGE=`298` | BOOK=DITTO PAGE=`301`
+11. **Hawkins, Jno** — BOOK=DITTO PAGE=`273` | BOOK=DITTO PAGE=`267` / `271` (two stacked entries in one page cell: upper `267`, lower `271`) | BOOK=BLANK PAGE=BLANK
+12. **Hicks, Mary** — BOOK=DITTO PAGE=`375` | BOOK=DITTO PAGE=`428` | BOOK=DITTO PAGE=`433`
+13. **Hughes, Jos. T** — BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK | BOOK=BLANK PAGE=BLANK
+14. **Hunter, Sam'l** — BOOK=DITTO PAGE=`526` | BOOK=DITTO PAGE=`529` | BOOK=DITTO PAGE=`544`
+15. **Hopkins, Theodore   (col)** — BOOK=BLANK PAGE=BLANK | BOOK=`H` (upper case) PAGE=`2` | BOOK=`H` (upper case) PAGE=`39`
+
+Unresolvable items: the faint left-margin tick on rows 1, 2 and 11; the last character of "Alex'd" in row 2.
+
+FINAL CONTROLS: none supplied | TARGET: 15-row index band, names Hines, Martha / Hines, Alex'd[?] / Harris, W / Hopkins, N (col) / Hughes, Jos. M / Hawkins, Jas / Hunter, Jno. / Harbaugh, Jno / Hiter, Jas / Harbaugh, Henry / Hawkins, Jno / Hicks, Mary / Hughes, Jos. T / Hunter, Sam'l / Hopkins, Theodore (col), with book/page pairs as listed above | CONFIDENCE: high

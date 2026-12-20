@@ -1,0 +1,23 @@
+No CONTROL images were listed in the prompt (the control list was empty), so there are no control words to calibrate on. Below is the band from `item.jpg`.
+
+**Edges / cropping**
+
+- **Left edge:** a vertical printed instruction column is cut — legible fragments only: "f information should be carefully su…", "plain terms, that it may be proper…", "every instance." and, in larger caps, "E OF DEATH MEANS WH…" (both start and end cut off).
+- **Right edge:** a further column is sliced off vertically; only line-openings survive: "Name of…", "What te…", "²⁴If deat…", "Accide…", "Where…", "Specify…".
+- **Bottom edge:** the last printed label ("PLACE OF BURIAL OR REMOVAL") is present but its entry line is cut off by the bottom of the crop — only the tops of some pen strokes are visible, not enough to read.
+- A vertical printed bracket at the left of rows 13–16 reads "MOTHER" (lower) and "FATHER" (upper), rotated 90°.
+- Heavy bleed-through of mirrored printing from the reverse of the form overlays the whole band.
+
+**Rows, top to bottom**
+
+1. LABEL=`12BIRTHPLACE (State or country)` ENTRY=`Ind.`
+2. LABEL=`13NAME` ENTRY=`James Ray`
+   - given name: J-a-m-e-s, the terminal letters are looped and could be read `Jame[s?]`; surname `R-a-y` with a long trailing flourish.
+3. LABEL=`14BIRTHPLACE (State or country)` ENTRY=`Ire[l?]an[d?]` — written as one heavy word with a crossed/looped ending; the final two strokes are a `d` with a long back-stroke, so `Ireland` is what the strokes support, but the ending will not resolve cleanly.
+4. LABEL=`15MAIDEN NAME` ENTRY=`Un[k?]nown` — reads `U-n-k-n-o-w-n`; the third letter is a single tall loop, `k` or `h`.
+5. LABEL=`16BIRTHPLACE (State or country)` ENTRY=`Un[k?]nown` — same hand, same ambiguity on the tall loop.
+6. LABEL=`17INFORMANT` ENTRY=`[S?H?][h?e?][r?]man Hatton` — the surname is `H-a-t-t-o-n` with a long crossbar over both t's; the last letter could be `n` or a trailing `n`-flourish. The given name is badly broken by a printed rule running through it: it ends in `-man`, and the opening letter is a tall looped capital I can see as either `S` or `H`; the two letters between the capital and `-man` do not resolve. I will not force it to a known name.
+7. LABEL=`(Address)` ENTRY=`Alexan[d?]ria Ind.` — `A-l-e-x-a-n-?-r-i-a`; the letter before `ria` is a single loop consistent with `d`, then `Ind.` with a clear period.
+8. LABEL=`18PLACE OF BURIAL OR REMOVAL` ENTRY=unresolvable — the entry line falls below the crop; stroke-tops only.
+
+FINAL CONTROLS:  | TARGET: 12BIRTHPLACE (State or country)=Ind. / 13NAME=James Ray / 14BIRTHPLACE (State or country)=Ire[l?]an[d?] / 15MAIDEN NAME=Un[k?]nown / 16BIRTHPLACE (State or country)=Un[k?]nown / 17INFORMANT=[S?H?][h?e?][r?]man Hatton / (Address)=Alexan[d?]ria Ind. / 18PLACE OF BURIAL OR REMOVAL=cut off at bottom edge, unresolvable | CONFIDENCE: medium

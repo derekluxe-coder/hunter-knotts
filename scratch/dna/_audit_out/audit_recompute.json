@@ -1,0 +1,342 @@
+[
+ {
+  "label": "1 rows placed (len NEW_vs_FTDNA)",
+  "mine": "1771",
+  "note": ""
+ },
+ {
+  "label": "1b distinct kit_num in NEW",
+  "mine": "1771",
+  "note": ""
+ },
+ {
+  "label": "1c NEW kits a strict subset of the 1900 pool",
+  "mine": "True (new=1771 pool=1900, not-in-pool=0)",
+  "note": ""
+ },
+ {
+  "label": "2 NEW cM range",
+  "mine": "20.1 - 293.1",
+  "note": ""
+ },
+ {
+  "label": "2b POOL(1900) cM range",
+  "mine": "20.1 - 400.5",
+  "note": ""
+ },
+ {
+  "label": "2c rows below 7 cM anywhere in pool",
+  "mine": "0",
+  "note": ""
+ },
+ {
+  "label": "2d rows below 20 cM anywhere in pool",
+  "mine": "0",
+  "note": ""
+ },
+ {
+  "label": "3 rows with x_shared_cm>0 in the 1900 pool",
+  "mine": "2",
+  "note": ""
+ },
+ {
+  "label": "3b of those, in NEW",
+  "mine": "2",
+  "note": ""
+ },
+ {
+  "label": "3c distinct (shared_cm,largest,x_shared_cm,gen) sigs",
+  "mine": "1 -> [(293.1, 40.7, 14, 2.80659)]",
+  "note": ""
+ },
+ {
+  "label": "3d distinct kit_num among X rows",
+  "mine": "2",
+  "note": ""
+ },
+ {
+  "label": "4 chrX segment rows in segments file",
+  "mine": "3",
+  "note": ""
+ },
+ {
+  "label": "4b chrX segs belonging to an x_shared_cm>0 kit",
+  "mine": "2",
+  "note": ""
+ },
+ {
+  "label": "4c their cM / SNPs / span",
+  "mine": "24.9 cM, 1219 SNPs, 42105345-86192003; 24.9 cM, 1236 SNPs, 42105345-86192003",
+  "note": ""
+ },
+ {
+  "label": "4d other chrX segs (kit, cM, SNPs, in 1900 pool?)",
+  "mine": "9.1 cM 145 SNPs in_pool=False",
+  "note": ""
+ },
+ {
+  "label": "SEG distinct kits in segments file",
+  "mine": "958",
+  "note": ""
+ },
+ {
+  "label": "SEG segment kits that are in the 1900 pool",
+  "mine": "793",
+  "note": ""
+ },
+ {
+  "label": "5 SUGGESTION-TIGHT rows @>=5Mb overlap",
+  "mine": "67",
+  "note": "(kits=67)"
+ },
+ {
+  "label": "5b TIGHT rows @>=1bp",
+  "mine": "140",
+  "note": "(kits=140)"
+ },
+ {
+  "label": "5c TIGHT rows @>=10Mb",
+  "mine": "33",
+  "note": "(kits=33)"
+ },
+ {
+  "label": "6 piles containing an X-certified kit",
+  "mine": "12",
+  "note": "indices=[1, 2, 3, 4, 5, 6, 11, 12, 29, 30, 39, 40]"
+ },
+ {
+  "label": "6b NEW-pool kits in any X-anchored pile (excl X kits)",
+  "mine": "353",
+  "note": ""
+ },
+ {
+  "label": "6b2 NEW-pool kits in any X-anchored pile (incl X kits)",
+  "mine": "355",
+  "note": ""
+ },
+ {
+  "label": "6c SUGGESTION-PILE rows (X-pile minus TIGHT)",
+  "mine": "286",
+  "note": "(kits=286)"
+ },
+ {
+  "label": "7 piles tagged FATHER-side candidate",
+  "mine": "2",
+  "note": ""
+ },
+ {
+  "label": "7b piles tagged MOTHER-side",
+  "mine": "11",
+  "note": ""
+ },
+ {
+  "label": "7c MOTHER-tagged piles subset of X-anchored piles",
+  "mine": "True (mother=[2, 3, 4, 5, 6, 11, 12, 29, 30, 39, 40] xanchored=[1, 2, 3, 4, 5, 6, 11, 12, 29, 30, 39, 40])",
+  "note": ""
+ },
+ {
+  "label": "7d father-side-candidate rows (only in father piles)",
+  "mine": "44",
+  "note": "(kits=44)"
+ },
+ {
+  "label": "8 unplaced rows",
+  "mine": "1372",
+  "note": ""
+ },
+ {
+  "label": "8b arithmetic 1771-2-67-286-44",
+  "mine": "1372",
+  "note": ""
+ },
+ {
+  "label": "9 mother-side rows also in a FATHER-side pile",
+  "mine": "23",
+  "note": "(kits=23)"
+ },
+ {
+  "label": "10 X-anchored pile NOT tagged MOTHER",
+  "mine": "cluster index 1: chr 6 1088964-157979923 span 156.9 Mb members 104 tag='mixed/unresolved'",
+  "note": ""
+ },
+ {
+  "label": "11 strength bands >=100 | 50-99 | 20-49 | 7-19",
+  "mine": "4 | 7 | 1760 | 0",
+  "note": ""
+ },
+ {
+  "label": "11b max S = strength(max cM)",
+  "mine": "0.9100",
+  "note": ""
+ },
+ {
+  "label": "12 chart surname classes",
+  "mine": "64",
+  "note": ""
+ },
+ {
+  "label": "12b total normalisation keys over classes",
+  "mine": "84",
+  "note": ""
+ },
+ {
+  "label": "12c keys owned by >1 class",
+  "mine": "none",
+  "note": ""
+ },
+ {
+  "label": "13 last-token surname hits",
+  "mine": "35",
+  "note": ""
+ },
+ {
+  "label": "13b top last-token classes",
+  "mine": "Johnson 6, Moore 5, Murphey/Murphy 4, Ray 3, Jones 2, Stephens 2, Carr 2, Black 1",
+  "note": ""
+ },
+ {
+  "label": "14 AMBIGUOUS (non-final token only) hits",
+  "mine": "23",
+  "note": ""
+ },
+ {
+  "label": "14b of those, class James",
+  "mine": "13",
+  "note": ""
+ },
+ {
+  "label": "15 rows with no 3+-letter token",
+  "mine": "127",
+  "note": ""
+ },
+ {
+  "label": "15b rows with exactly one token",
+  "mine": "599",
+  "note": ""
+ },
+ {
+  "label": "15c rows whose name starts with '*'",
+  "mine": "730",
+  "note": ""
+ },
+ {
+  "label": "16 rows publishing any Y",
+  "mine": "285",
+  "note": ""
+ },
+ {
+  "label": "16b rows publishing any mt",
+  "mine": "551",
+  "note": ""
+ },
+ {
+  "label": "16c Y == R-M167 rows",
+  "mine": "3: [39.2, 28.1, 20.8]",
+  "note": ""
+ },
+ {
+  "label": "16d mt in {H13a1a1,H13a1a1a}",
+  "mine": "4: [26.3, 23.3, 23, 21.8]",
+  "note": ""
+ },
+ {
+  "label": "16d2 mt == H13a1a1a exactly",
+  "mine": "4",
+  "note": ""
+ },
+ {
+  "label": "16d3 mt == H13a1a1 exactly",
+  "mine": "0",
+  "note": ""
+ },
+ {
+  "label": "17 Y == R-Z209 rows",
+  "mine": "1: [23.5]",
+  "note": ""
+ },
+ {
+  "label": "17b mt == H13a1a",
+  "mine": "3: [45.8, 26.5, 20.6]",
+  "note": ""
+ },
+ {
+  "label": "17c mt == H13a1d",
+  "mine": "1: [28.6]",
+  "note": ""
+ },
+ {
+  "label": "17d near-branch total (Z209 + H13a1a + H13a1d)",
+  "mine": "5",
+  "note": ""
+ },
+ {
+  "label": "18 rows with >=1 documented segment",
+  "mine": "737",
+  "note": ""
+ },
+ {
+  "label": "18b rows with none",
+  "mine": "1034",
+  "note": ""
+ },
+ {
+  "label": "19 tree GEDCOM",
+  "mine": "20",
+  "note": ""
+ },
+ {
+  "label": "19b tree WikiTree",
+  "mine": "50",
+  "note": ""
+ },
+ {
+  "label": "19c tree either",
+  "mine": "69 (3.9%)",
+  "note": ""
+ },
+ {
+  "label": "19d rows with BOTH",
+  "mine": "1",
+  "note": ""
+ },
+ {
+  "label": "21 persons in record/persons.json",
+  "mine": "150",
+  "note": ""
+ },
+ {
+  "label": "21b ahn slots filled (distinct ahn)",
+  "mine": "127",
+  "note": ""
+ },
+ {
+  "label": "21c empty slots",
+  "mine": "128",
+  "note": ""
+ },
+ {
+  "label": "21d open conflicts",
+  "mine": "51",
+  "note": ""
+ },
+ {
+  "label": "22 rows sharing a 6-column query with another row",
+  "mine": "2",
+  "note": ""
+ },
+ {
+  "label": "22b rows ambiguous under (shared_cm,largest) only",
+  "mine": "897",
+  "note": ""
+ },
+ {
+  "label": "20 X-path empty slots",
+  "mine": "17: [106, 107, 109, 111, 117, 118, 119, 123, 125, 245, 253, 509, 510, 511, 885, 886, 887]",
+  "note": ""
+ },
+ {
+  "label": "20b ahn 48 on the X path",
+  "mine": "False",
+  "note": ""
+ }
+]

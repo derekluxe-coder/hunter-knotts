@@ -1,0 +1,86 @@
+{
+ "1": {
+  "eye_confirmed": [
+   "ctrl_20260913_175857_01",
+   "ctrl_20260914_194511_00"
+  ],
+  "eye_at": "2026-09-14T19:45:31",
+  "restage_note": "13 Sep evening: region reframed to the single entry [1840,995,980,285] after both readers transcribed three baptisms in the old band; control pool widened to the 191516 batch. The VOID of r0478/r0479 stands in runs.json as evidence; the fable transcript is banked as lead.",
+  "eye_note": "14 Sep: the voided parocho card's eye-confirmation is REMOVED, not left dangling - a stale eye-confirmed name is what let a run stage half its calibration on 13 Sep (22.14(9)). The replacement is eye-confirmed separately via certify.py eye.",
+  "pad_fix_note": "13 Sep night: certify.py now passes --pad (per-step, default 24; step 1 set to 20) - the session-diagnosed defect that doubled the reading band. Region tightened to y1005-1200. All prior VOIDs stand in runs.json as evidence.",
+  "asks": {
+   "1": {
+    "target_id": "s1q1",
+    "geometry": {
+     "frame": "scratch/matricula/216_folio97_1777.jpg",
+     "region": [
+      1840,
+      1015,
+      980,
+      245
+     ],
+     "pad": 0,
+     "scale": 4
+    },
+    "new_evidence": "MEASURED, not a re-roll: the CONTROL POOL changed, not the reader. c2 (parocho) was VOIDED by the 14 Sep eye pass on measurement - re-cut at its full own-ink extent plus 46px clamped headroom it renders 129px tall against the 66px staged and is the identical minim run, so the card was never the fault; the word simply is not identifiable from its own ink, which is the condition a control is read under. Its expect had come from the frame's Transkribus transcript, i.e. a lead-grade machine reading of the same ink. The replacement c2 is cut from a different frame in the same register series and the same scribal hand, is a capitalised eight-letter name-shaped token with 27 percent ascender/descender content, carries no own ink on any card edge and 21px of foreign ink in a single speck, and its expect was assigned from the ink alone - that frame has no local transcript or PAGE XML, so no machine reading of it exists anywhere. The target band, question, pad and scale are unchanged.",
+    "asked_at": "2026-09-14T19:46:09",
+    "runs": {
+     "cowork-opus": "r0484_20260914_194609",
+     "cowork-fable": "r0485_20260914_194609"
+    },
+    "superseded_verdicts": [
+     {
+      "verdict": "VOID",
+      "void_reason": "control failure: {'c1': True, 'c2': False}",
+      "answers": null,
+      "run_ids": null,
+      "asked_at": "2026-09-13T21:59:25"
+     }
+    ],
+    "stale_verdict_note": "14 Sep: the 13 Sep VOID had survived into this re-ask. certify.py ask now archives a stale verdict (tools/certify.py _supersede_verdict, 7 selftests); this entry is the one-time repair of state written before that fix. The VOID is preserved in superseded_verdicts as evidence, not erased.",
+    "verdict": "DISAGREE",
+    "answers": {
+     "cowork-opus": "Ibidem 6 Febr. nata est Anna Dorothea, Kaspari Brünner et Agnetis natae Heinleinin conjugum filia legitima, levante Anna [surname unresolvable]",
+     "cowork-fable": "[?]Kaspar Gerhard ... / b[?]aptisante ut supra[?]. / Ibidem 6 Febr: nata est Anna Dorothea / Kaspari Grünner[?] et Annae natae / Heinleinin[?] cōjugum filiā legitima / Levante Anna Endressin[?] Solutā[?] / [partial: ... Anna ...]"
+    },
+    "run_ids": {
+     "cowork-opus": "r0484_20260914_194609",
+     "cowork-fable": "r0485_20260914_194609"
+    }
+   }
+  }
+ },
+ "2": {
+  "eye_confirmed": [
+   "ctrl_20260913_220934_03",
+   "ctrl_20260913_220934_11",
+   "ctrl_20260915_013810_00"
+  ],
+  "eye_at": "2026-09-15T01:38:59",
+  "asks": {
+   "1": {
+    "target_id": "s2q1",
+    "geometry": {
+     "frame": "scratch/matricula/225_folio43_1779.jpg",
+     "region": [
+      1460,
+      560,
+      1400,
+      425
+     ],
+     "pad": 0,
+     "scale": 3
+    },
+    "asked_at": "2026-09-15T01:39:12",
+    "runs": {
+     "cowork-opus": "r0485_20260915_013913",
+     "cowork-fable": "r0486_20260915_013913"
+    },
+    "superseded_skipped": [
+     "r0484_20260914_015754",
+     "r0484_20260914_015758"
+    ]
+   }
+  }
+ }
+}

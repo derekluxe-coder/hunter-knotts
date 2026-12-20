@@ -42,7 +42,17 @@ for ged, who in TREES:
       % (d["individuals_total"], d["individuals_named"], d["individuals_living_hidden"]))
     w("- chart surnames PRESENT (%d): %s" % (len(hit), ", ".join(sorted(hit))))
     absent = sorted(allt - hit)
-    w("- chart surnames ABSENT from this tree (%d): %s" % (len(absent), ", ".join(absent)))
+    w("- chart surnames genuinely ABSENT — the site answered and said no (%d): %s"
+      % (len(absent), ", ".join(absent)))
+    # A REFUSAL IS NOT AN ABSENCE. terms_searched now carries only HTTP 200 terms, so
+    # `absent` is a real negative; anything refused is named here instead, never silently
+    # folded into the absent list the way 14 terms were on 20 Sep.
+    unans = d.get("terms_unanswered") or {}
+    if unans:
+        w("- **NEVER ANSWERED — a coverage hole, NOT an absence (%d): %s**"
+          % (len(unans), ", ".join("%s (HTTP %s)" % (t, s) for t, s in sorted(unans.items()))))
+        w("  These terms were refused or throttled by the site. Nothing is known about them "
+          "either way, and **no conclusion below may rest on their silence.**")
     w("")
     by = collections.defaultdict(list)
     for p in named:
@@ -78,9 +88,19 @@ w("   Scotland and Connecticut; Phebe Jones runs New York to Aylmer, Ontario. Th
 w("   Moore, Walker and Jones lines are Kentucky/Indiana. A shared surname in a member tree at")
 w("   a different place and time is the 'same name is not same person' trap this record has")
 w("   already been caught by twice. None of these is a lead until a document says otherwise.")
-w("4. **GEDCOM 8014119 is a small English tree** — Bermondsey/Southwark London James family,")
-w("   Shropshire Jones, Devon Norman. No American colonial or Kentucky content at all. Its")
-w("   value to the L001 father-line question is the Y branch its owner carries, not its paper.")
+w("4. **GEDCOM 8014119 — everything the sweep RETURNED is English, and that is a weaker")
+w("   statement than it looks.** The answered terms give a Bermondsey/Southwark London James")
+w("   family, Shropshire Jones and Devon Norman; every place string returned is in England.")
+w("   **This is NOT 'no American content'.** 14 of the 64 terms were never answered (9x HTTP")
+w("   403, 5x HTTP 429) and they are the alphabetical tail from `Schmitt` on — which is")
+w("   disproportionately the record's American core: Stinnett, Vandevender, Yarbrough,")
+w("   Stephens, Walker, Wright, Willis, Shoulders. Five of those same terms DID return people")
+w("   in GEDCOM 6214816, so they are live terms, not dead ones. **The American-content probe")
+w("   is precisely the part that was refused.** What holds: nothing this sweep returned is")
+w("   American, and 47 of 64 chart surnames genuinely returned no matches. Its value to the")
+w("   L001 father-line question is the Y branch its owner carries, not its paper.")
+w("   (An earlier build of this file said 'a small English tree ... No American colonial or")
+w("   Kentucky content at all', drawing that from the 14 refusals. Withdrawn 20 Sep 2026.)")
 w("")
 w("## COVERAGE LIMITS — read before trusting any absence above")
 w("")
@@ -97,6 +117,14 @@ w("  blocked the account site-wide partway through. The 107 two-letter prefixes 
 w("  after the block all returned 403 and were initially banked as `rows: 0` — a refusal")
 w("  recorded as an absence. Those 107 poisoned records were deleted from the checkpoint so a")
 w("  resume re-tries them. Full account: scratch/INFRASTRUCTURE_DEBTS.md, DEBT-09.")
+w("- **THE SAME DEFECT SURVIVED IN THE SURNAME SWEEP AND SHIPPED — DEBT-09(b).** The 107")
+w("  alphabet records were cleaned, but 14 surname terms in `ged_8014119.json` kept their")
+w("  403/429 status and were published as absences in an earlier build of this file, inside")
+w("  an 'ABSENT (61)' list. Two paths did it: `sweep()` skipped them on resume because they")
+w("  were already keys in the checkpoint, and `build()` dumped every key into")
+w("  `terms_searched` with no status filter. Both fixed 20 Sep 2026 — `answered()` now gates")
+w("  resume AND publication, and a coverage hole prints loudly on every build.")
+w("  **Store the HTTP status, or the next sweep launders refusals into negatives again.**")
 w("- **Parent/child links are NOT in this capture.** The search rows carry name, birth and")
 w("  death; FATHER:/MOTHER: survive in only 68 of 624 raw rows because the result table splits")
 w("  them across cells. The proper route is POST /GEDCOM/individual_detail.php with id_family")

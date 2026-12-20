@@ -1,0 +1,60 @@
+## CONTROLS
+
+No control images were supplied with this item (the control list in the prompt is empty, and only `item.jpg` exists on the path given). Nothing to calibrate against — noted, not skipped.
+
+## t1 (item.jpg) — band of 7 rows
+
+Column structure I can see to the right of the name column: four narrow pairs (BOOK, PAGE), the fourth pair cut off by the right edge of the crop.
+
+**Row 1** (top of the row is sliced off by the crop; letter tops missing)
+Name: `Horine, Susan & Betsy Trs.` — the surname reads H-o-r-i-n-e[?]; the ascender tops are cut, so the `H` and the `i` dot are inferred from stems. `Trs.` is clear.
+- Pair 1: BOOK=BLANK PAGE=BLANK
+- Pair 2: BOOK=BLANK PAGE=BLANK
+- Pair 3: BOOK=BLANK PAGE=BLANK
+- Pair 4: BOOK=[a small mark at the extreme right edge, sliced by the crop — cannot resolve] PAGE=[outside the crop]
+
+**Row 2**
+Name: `Hoover, Peter`
+- Pair 1: BOOK=`L` (upper case) PAGE=`229`
+- Pair 2: BOOK=DITTO PAGE=`247`
+- Pair 3: BOOK=BLANK PAGE=BLANK
+- Pair 4: BOOK=[small mark at extreme right edge, sliced by the crop — cannot resolve] PAGE=[outside the crop]
+
+**Row 3**
+Name: `Hawkins, Jerry`
+- Pair 1: BOOK=BLANK PAGE=BLANK
+- Pair 2: BOOK=DITTO PAGE=`330`
+- Pair 3: BOOK=BLANK PAGE=BLANK
+- Pair 4: BOOK=BLANK PAGE=[outside the crop]
+
+**Row 4**
+Name: `Headley, C. W. Trustee` — the mark after `Headley` sits low and light; it reads as a comma[?], it will not fully resolve.
+- Pair 1: BOOK=BLANK PAGE=BLANK
+- Pair 2: BOOK=DITTO PAGE=`337`
+- Pair 3: BOOK=DITTO PAGE=`369`
+- Pair 4: BOOK=BLANK PAGE=[outside the crop]
+
+**Row 5**
+Name: `Hutchison, Achilles`
+- Pair 1: BOOK=BLANK PAGE=BLANK
+- Pair 2: BOOK=DITTO PAGE=`349`
+- Pair 3: BOOK=BLANK PAGE=BLANK
+- Pair 4: BOOK=BLANK PAGE=[outside the crop]
+
+**Row 6**
+Name: `Hunter, Jas.`
+- Pair 1: BOOK=DITTO PAGE=`504`
+- Pair 2: BOOK=BLANK PAGE=BLANK
+- Pair 3: BOOK=BLANK PAGE=BLANK
+- Pair 4: BOOK=BLANK PAGE=[outside the crop]
+
+**Row 7**
+Name: `Hoover, Thos & others` (no period typed after `Thos`)
+- Pair 1: BOOK=BLANK PAGE=BLANK
+- Pair 2: BOOK=BLANK PAGE=BLANK
+- Pair 3: BOOK=BLANK PAGE=BLANK
+- Pair 4: BOOK=BLANK PAGE=[outside the crop]
+
+No cell in this band holds two stacked entries. Only one typed letter appears in any book cell — the upper-case `L` in row 2, pair 1; every other filled book cell holds a ditto mark.
+
+FINAL CONTROLS:  | TARGET: Horine[?], Susan & Betsy Trs. (all blank) / Hoover, Peter — L 229, " 247 / Hawkins, Jerry — " 330 / Headley, C. W. Trustee — " 337, " 369 / Hutchison, Achilles — " 349 / Hunter, Jas. — " 504 / Hoover, Thos & others (all blank) | CONFIDENCE: medium

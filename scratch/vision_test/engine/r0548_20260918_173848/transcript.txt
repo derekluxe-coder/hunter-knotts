@@ -1,0 +1,21 @@
+No control images were supplied in this task. The prompt lists "CONTROL images ()" with an empty set, and the only file on disk is `item.jpg`, so there are no control words to transcribe. I read `item.jpg` as the target band.
+
+**Band description**
+The band is cut from the PARENTS section of a death certificate form. The top edge is cut through a row whose printed sub-label reads "(State or country)" with only the bottom of the letters visible. The bottom edge is cut through the affidavit line and a handwritten signature below it. The left edge shows rotated printed text from the form margin, cut off. The right edge shows the start of another column of printed labels, cut off.
+
+**Rows, top to bottom**
+
+1. LABEL=(State or country) [top row, only bottom halves of letters visible, cut off at top edge] ENTRY=BLANK on the visible portion. A cursive stroke at the far top right belongs to an entry in the neighbouring column, not this row.
+2. LABEL=NAME OF FATHER [preceded by a small item number, unresolvable: [?]] ENTRY=Unknown. Letter by letter: U n k n o w n. The capital U has a large introductory loop. The k is looped. All letters resolve.
+3. LABEL=BIRTHPLACE OF FATHER (State or country) [item number [?]] ENTRY=Unknown. Letter by letter: U n k n o w n. All letters resolve.
+4. LABEL=MAIDEN NAME OF MOTHER [item number [?]] ENTRY=Unknown. Letter by letter: U n k n o w n. All letters resolve.
+5. LABEL=BIRTHPLACE OF MOTHER (State or country) [item number [?]] ENTRY=Unknown, followed by a short trailing mark after the final n, which reads as a comma or a pen flick: Unknown[,?]
+6. LABEL=THE ABOVE IS TRUE TO THE BEST OF MY KNOWLEDGE [preceded by item number [?]; partly overwritten by the descending strokes of a signature; cut off at bottom edge] ENTRY=a cursive signature whose tops only are visible, unresolvable.
+
+**Side-column printed text, vertical at left, rotated, cut off at left edge**
+"DEATH in plain terms, tha[...]" and "home should be given in eve[...]". The vertical section heading "PARENTS" is printed beside rows 2 to 5.
+
+**Right-column printed fragments, cut off at right edge**
+"LE[...]", "R[...]", "At pla[...]", "of de[...]", "Wher[...]", "if no[...]", "Form[...]", "Usua[...]", and at the bottom an item number "1[?]".
+
+FINAL CONTROLS: none supplied | TARGET: NAME OF FATHER=Unknown; BIRTHPLACE OF FATHER (State or country)=Unknown; MAIDEN NAME OF MOTHER=Unknown; BIRTHPLACE OF MOTHER (State or country)=Unknown[,?]; top row "(State or country)" cut off, entry blank; bottom affidavit row cut off, signature unresolvable | CONFIDENCE: high

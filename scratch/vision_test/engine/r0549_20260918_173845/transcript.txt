@@ -1,0 +1,27 @@
+Only one image was supplied on disk (item.jpg). No separate control (c1) image exists at the given path, so there is no control word to calibrate on. Below is the reading of the band in item.jpg, which corresponds to the t1 band described.
+
+**Edge notes.** The top edge is clipped: a partial printed line "(State or Country.)" from the row above is cut through at the top. The right edge is clipped: a vertical rule and fragments of printed labels from the adjacent column ("S", "F", "H", "V", and a large cursive stroke) are cut off. The bottom edge shows a horizontal rule with nothing below it.
+
+**Rows, top to bottom:**
+
+1. LABEL=Place of Death ENTRY=H[u?]r[o?]n T[p?] Del C[y?]
+   - First word: capital H, then u-shaped and r-shaped strokes with a macron-like bar above, then "on" or "ou". Letter by letter: H-u[?]-r-o[?]-n. The bar over the middle letters may be a hurried "u" mark or a stray stroke.
+   - Second word: a cursive capital T followed by a looped "p" or "h"-like tall stroke: T[p/h?].
+   - Third word: D-e-l, with a flourished D.
+   - Fourth word: C followed by a y-like descender: C[y?]. Cursive is heavy and looped, so this whole line is medium-low confidence.
+
+2. LABEL=Name of Father ENTRY=John Hut[s?]o[n?]
+   - "John" is clear.
+   - Surname: capital H (its lower stroke sweeps down into the row below, crossing the label "Father"), then u-t-s-o-n. The final letters could be "son" or "sen"; letter by letter: H-u-t-s-o[?]-n.
+
+3. LABEL=Birthplace of Father ENTRY=O
+   - A single large cursive "O" (or possibly "0" or "6"). Printed sub-label beneath it: "(State or Country.)". The oval loop reads as "O"; alternative "6" if the top tail is counted.
+
+4. LABEL=Maiden Name of Mother ENTRY=An[n?]e Ew[oo?]d
+   - First word: A-n-n-e or A-n-n-a; the last letter is a small loop, e[a?].
+   - Surname: capital E with a long flourish, then w-o-o-d or w-a-a-d shapes: E-w-o[?]-o[?]-d. Could also read "Wood"/"Ewood"; the initial is a distinct flourished E-like stroke.
+
+5. LABEL=Birthplace of Mother ENTRY=6
+   - A single cursive figure that reads as "6" (or a capital "O" with a top tail, like row 3). Printed sub-label beneath it: "(State or Country.)".
+
+FINAL CONTROLS: c1=not supplied (no control image on disk) | TARGET: Place of Death=H[u?]r[o?]n T[p?] Del C[y?]; Name of Father=John Huts[o?]n; Birthplace of Father=O; Maiden Name of Mother=An[n?]e Ew[oo?]d; Birthplace of Mother=6 | CONFIDENCE: low

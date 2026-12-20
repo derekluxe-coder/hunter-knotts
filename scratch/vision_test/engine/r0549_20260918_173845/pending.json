@@ -1,0 +1,33 @@
+{
+ "run_id": "r0549_20260918_173845",
+ "target_id": "HUT386-parents",
+ "reader": "cowork-fable",
+ "ts": "20260918_173845",
+ "new_evidence": null,
+ "target_spec": {
+  "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+  "base": null,
+  "region": [
+   860,
+   1630,
+   1370,
+   660
+  ],
+  "scale": 2,
+  "padded": true
+ },
+ "control_specs": [
+  {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\386_1906_death_certificate_Delaware_Co_Harrison_Twp_rec268.jpg",
+   "base": null,
+   "region": [
+    960,
+    770,
+    360,
+    180
+   ],
+   "scale": 2,
+   "padded": true
+  }
+ ]
+}

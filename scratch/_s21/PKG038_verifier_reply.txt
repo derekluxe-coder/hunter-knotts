@@ -1,0 +1,27 @@
+I opened both page images and the native-resolution tiles covering every field cited. Both `item01.jpg` and `item02.jpg` are the same document — Indiana State Board of Health certificate of death, Randolph Co., Nettle Creek Twp., Registered No. 104, stamped 20754, page 213 — and the corresponding tiles are pixel-for-pixel indistinguishable.
+
+**What the document actually shows (read at native resolution)**
+
+- `item0*_r2c2.jpg` — **FULL NAME: Susan Knotts**, letter by letter: S-u-s-a-n K-n-o-t-t-s (double *t*, terminal *s* with flourish). The husband's line, `r2c1`, independently gives the same surname: **Joseph Knotts**.
+- `item0*_r2c1.jpg` — marital status **widowed**, color/race **W**, **DATE OF BIRTH: April 19,** [year], **AGE: 66 yrs. 3 months 16 days** (digits "66", "3", "16" all clean).
+- Birth **year**, at original x≈1380–1560, y≈1370–1460 (only `r2c2` covers it at native res): a heavy overlapping ink blot. The leading strokes are consistent with "18"; the third and fourth digits do **not** resolve — I can't certify "5" or "1" from the pixels. The quote's `18[5?][1?]` notation correctly flags that, so it does not overclaim.
+- **DATE OF DEATH**, `item0*_r2c3.jpg`: month **June**, day **3**, year printed "19" + handwritten digits reading **1917** (the handwritten "1" overlays the printed rule, then "7"). This is corroborated three times elsewhere on the same page: "attended deceased from April 1 1917 to June 2 1917", "last saw her alive June 2 1917", and the physician's signature line in `item0*_r3c2.jpg`: **"June 3, 1917"**. There is no 1918 anywhere on either image.
+
+**Findings**
+
+1. **E0344's quote states "DATE OF DEATH: June 3, 1918."** The document says **1917**, in four independent places on the page. This is a digit-level error, and the source's own filename (`382_1917_death_certificate…`) contradicts it too. Confirmed on `item02.jpg`, the image E0344 cites.
+
+2. **Both items' transcription renders "DATE OF DEATH (Month) (Day) (Year) ___" as blank.** It is not blank — June 3, 1917 is written in a large hand at the top of the medical column. E0343's quote asserts this value even though its own attached transcription shows the field empty.
+
+3. **Both items' transcription renders "BIRTHPLACE OF DECEASED (State or country) ___" as blank, and both items set `place` to "[birthplace NOT ESTABLISHED]".** The field is **not blank**: `item0*_r3c1.jpg` shows **"Madison Co"** written on the birthplace-of-deceased line — the block between the struck-through occupation entry ("Housekeeping" / "None") and "David Sherry" (NAME OF FATHER), with "Don't know" following for father's birthplace, then "Eliza Sherry", then "Don't know". A conclusion of "not established" may be defensible on the merits (no state is given, and Madison County exists in many states), but the transcription's assertion that the field is empty does not match the document.
+
+**Checks that passed**
+
+- E0343's reading `E0332-identity`, box_fractional → pixels x 430–2470, y 760–1720 on a 3991×3271 image. Every element of its `text_read` — full name, color/race W, widowed, husband Joseph Knotts, April 19 18[?][?], age 66/3/16 — falls inside that rectangle (age digits sit at y≈1590–1670, comfortably above the y=1720 edge). The box is correctly placed and the text within it is accurate.
+- E0343's quote matches the document field for field, including the death year 1917.
+- Minor, non-substantive: the reading is labelled `E0332-identity` inside item `E0343`.
+
+The one place the two items differ is the death year, and the document settles it: 1917.
+
+VERDICT E0344: DISAGREES - Quote says "DATE OF DEATH: June 3, 1918" but item02.jpg reads June 3, 1917 (confirmed four times on the page); its transcription also blanks DATE OF DEATH and BIRTHPLACE OF DECEASED, which reads "Madison Co".
+VERDICT E0343: DISAGREES - Quote itself is accurate letter-for-letter (incl. June 3, 1917), but the item's transcription claims BIRTHPLACE OF DECEASED and DATE OF DEATH are blank when the document shows "Madison Co" and "June 3, 1917".

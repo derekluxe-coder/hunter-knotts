@@ -1,0 +1,23 @@
+I opened the one path given. Note up front: **only `item.jpg` exists here — no separate control image (c1) was provided**, so there is no control word for me to calibrate on. I read the target band directly.
+
+## What the image is
+
+A magnified band from a printed certificate form, five printed labels at left with cursive entries to the right.
+
+**Edges:** the band is **cut off at the top** — a printed "(State or Country.)" sub-label appears at the very top, belonging to a row above that is not in this crop. It is also **cut off at the right** — a vertical rule and the left sliver of an adjacent column run down the right side, with unreadable ink fragments in it. The bottom shows a printed "(State or Country.)" and a heavy horizontal rule.
+
+## Rows, top to bottom
+
+**LABEL=Place of Death ENTRY=** `H[o?]w[e?][s?]` `[J?I?].P. D[e?]l[C?]o` — the first word is a tall looped ascender crossed by a long horizontal stroke (this stroke may be a cancellation line rather than a letter part); the body is compressed to `o-w/m-e-s`. I cannot resolve whether the terminal is `s` or a flourish. The second group: a dotted capital that is `J` or `I`, period, `P`, period, then `D`, `e`, `l`, then `C[o?a?]` with a long trailing tail. The final letter will not resolve.
+
+**LABEL=Name of Father ENTRY=** `V[i?]u[a?e?][n?][s?]` `Gome[s?z?]` — after `V` there is `i`, then a rounded stroke (`u` or `c`), then a vowel I cannot separate (`a` or `e`), then `n`, then a small terminal hook that may be `s`, a comma, or nothing. The surname is clearly `G-o-m-e-` with a final descending stroke that reads as either `s` or `z`; it will not resolve.
+
+**LABEL=Birthplace of Father ENTRY=** `[J?I?Z?]n[d?cl?].` — a single short abbreviation with a heavy initial that could be `J`, `I` or `Z`, then `n`, then a stroke that reads either as `d` or as `c`+`l`, followed by a period. Underneath is the printed sub-label `(State or Country.)`.
+
+**LABEL=Maiden Name of Mother ENTRY=** `J[e?u?]stin[e?]` `A` `G[o?a?]m[e?][s?z?]` — the given name begins with a large `J`, then a vowel I cannot fix (`e` or `u`), `s`, `t`, `i`, `n`, and a final `e`-like loop. Middle initial reads `A`. The surname is heavily compressed and overwritten by the descender from this row; `G`, then a vowel, then `m`, then two strokes I cannot separate — it will not resolve letter by letter.
+
+**LABEL=Birthplace of Mother ENTRY=** `Ky` — capital `K`, then `y` with a very long looping descender that runs off the bottom of the crop. A large separate loop (a `L`- or `V`-shaped stroke) crosses this line from the row above; it belongs to the mother's-name entry, not to this one.
+
+Printed at the bottom of the last row: `(State or Country.)`
+
+FINAL CONTROLS: c1=NOT PROVIDED (no control image on disk) | TARGET: Place of Death=`H[o?]w[e?][s?] [J?I?].P. D[e?]l[C?]o`; Name of Father=`V[i?]u[a?e?][n?] Gome[s?z?]`; Birthplace of Father=`[J?I?Z?]n[d?cl?].`; Maiden Name of Mother=`J[e?u?]stin[e?] A G[o?a?]m[e?][s?z?]`; Birthplace of Mother=`Ky` | CONFIDENCE: low

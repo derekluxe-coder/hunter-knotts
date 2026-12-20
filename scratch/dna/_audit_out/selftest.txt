@@ -1,0 +1,126 @@
+seeded 8 target(s) into C:\Users\derek\AppData\Local\Temp\reply_selftest_ypplgy32\REPLY_TRACKER.json (0 sent, 0 with replies; existing replies preserved)
+seeded 8 target(s) into C:\Users\derek\AppData\Local\Temp\reply_selftest_ypplgy32\REPLY_TRACKER.json (0 sent, 0 with replies; existing replies preserved)
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --fills-slot 511: a reply can never fill an ahn slot. A slot is FILLED only by a registered document naming the relationship for that person.
+  cite: record/CONFIDENCE_POLICY.md:58-61
+  cite: record/policy.json:184 (closures.FILLED)
+  cite: tools/queue_ledger.py:162-180
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --closes-slot 511: a slot is CLOSED only by a logged negative enumerating every unit of a record series, its verdict computed from reads by at least 2 strong readers. A correspondent enumerates nothing.
+  cite: record/policy.json:185 (closures.CLOSED)
+  cite: record/policy.json:163
+  cite: tools/negative.py:2-6 and TEMPLATE lines 27-48
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --as-document/--source-id: a reply is not a registered document. A source needs an image on disk with route_id + captured, and conclude.py rejects a citation that is registered but absent.
+  cite: record/policy.json:65 (required_source_fields)
+  cite: tools/conclude.py:95-123
+  cite: tools/conclude.py:153-169
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --concludes/--conclusion-id: testimony can never be one of the >= 2 registered documents a graded conclusion cites, and queue_ledger.py re-validates the conclusion at close time.
+  cite: tools/conclude.py:63 (MIN_DOCS)
+  cite: tools/conclude.py:153-169
+  cite: tools/queue_ledger.py:122-135
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --grade 'PROBABLE': a reply carries no grade. Grades belong to facts in record/, and a grade may be raised only by a new document.
+  cite: record/CONFIDENCE_POLICY.md:12-23
+  cite: record/CONFIDENCE_POLICY.md:87
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --status FILLED: that word belongs to the ahn ledger, not to a letter. Letter statuses are: DRAFTED_NOT_SENT, SENT, REPLIED, DECLINED, BOUNCED, NO_REPLY, WITHDRAWN.
+  cite: tools/queue_ledger.py:54 (CLOSING_ACTIONS)
+  cite: .claude/PIN.md:17-21
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --bounds says 'confirms': 'confirm' - only a document naming the relationship for the person themselves confirms a link (record/CONFIDENCE_POLICY.md:58-61).
+  cite: record/CONFIDENCE_POLICY.md:58-61
+  cite: record/policy.json:184-187
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --bounds says 'is the father of': a bare relationship claim - state what the correspondent SAID, in reported speech.
+  cite: record/CONFIDENCE_POLICY.md:58-61
+  cite: record/policy.json:184-187
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --aims cites an event id (E0312). A reply is not attached to a document or a closure; log a route (RT...) instead.
+  cite: tools/route.py:2-19
+  cite: tools/conclude.py:153-169
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --note cites a registered media path (media/382_x.jpg). A reply is not attached to a document or a closure; log a route (RT...) instead.
+  cite: tools/route.py:2-19
+  cite: tools/conclude.py:153-169
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.
+recorded RPL-RIC_R-M167-f9a66b98 for RIC_R-M167 (48 chars, no redactions needed)
+  register : TESTIMONY (living correspondent) - a LEAD, never a document
+  status   : REPLIED   disposition: PENDING_TRIAGE
+  it may aim a hunt, exclude an alternative, bound a depth. It fills no slot.
+  next     : python tools/route.py --slot <open slot> --person <ahn> --question ... --record ... --holder ... --hypothesis --confirm-if ... --kill-if ...
+already recorded: RPL-RIC_R-M167-f9a66b98 (idempotent, nothing duplicated)
+recorded RPL-Cogar_H13a1a1a-9ee0648d for Cogar_H13a1a1a (61 chars, redactions: [{'class': 'email', 'count': 1}, {'class': 'kit', 'count': 1}])
+  register : TESTIMONY (living correspondent) - a LEAD, never a document
+  status   : REPLIED   disposition: PENDING_TRIAGE
+  it may aim a hunt, exclude an alternative, bound a depth. It fills no slot.
+  next     : python tools/route.py --slot <open slot> --person <ahn> --question ... --record ... --holder ... --hypothesis --confirm-if ... --kill-if ...
+REFUSED: no target tagged 'NOPE'. Known tags: RIC_R-M167, Cogar_H13a1a1a, Thadeus_R-M167, Cobourg_R-Z209, LE_R-M167, Roy_H13a1a1a, MA_H13a1a1a, Moktanjin_H13a1a1a
+REFUSED: --at must be an ISO timestamp (2026-09-23T18:02:00), got 'last tuesday'
+REFUSED: the reply text is empty.
+REFUSED: --route must be an RT id from tools/route.py, got 'RT-nope'
+LE_R-M167: marked SENT at 2026-09-21T09:00:00
+already recorded: LE_R-M167 sent 2026-09-21T09:00:00 (idempotent)
+REPLY TRACKER  schema 1.0.0  generated 2026-09-20T11:35:04
+register: TESTIMONY (living correspondent) - a LEAD, never a document
+a reply may AIM a hunt, EXCLUDE an alternative, BOUND a depth. It may not FILL, CLOSE, CONCLUDE or BLOCK a slot.
+
+id  tag                   line    bears on              status            sent                  replied               #  
+-------------------------------------------------------------------------------------------------------------------------
+T1  RIC_R-M167            father  L001 / slot 128       REPLIED           -                     2026-09-23T18:02:00   1  
+T2  Cogar_H13a1a1a        mother  - / slot 511          REPLIED           -                     2026-09-24T08:00:00   1  
+T3  Thadeus_R-M167        father  L001 / slot 128       DRAFTED_NOT_SENT  -                     -                     0  
+T4  Cobourg_R-Z209        father  L001 / slot 128       DRAFTED_NOT_SENT  -                     -                     0  
+T5  LE_R-M167             father  L001 / slot 128       SENT              2026-09-21T09:00:00   -                     0  
+T6  Roy_H13a1a1a          mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+T7  MA_H13a1a1a           mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+T8  Moktanjin_H13a1a1a    mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+-------------------------------------------------------------------------------------------------------------------------
+totals: DRAFTED_NOT_SENT 5, REPLIED 2, SENT 1 | replies logged 2 | slots moved by a reply 0 (structurally impossible)
+
+MEASURED MISMATCH between the approved letter and the held 19 Sep pull:
+  Cogar_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+  Cobourg_R-Z209: NOT SUPPORTED BY HELD DATA: the letter tells this correspondent we share R-M167; the held 19 Sep pull records R-Z209 for this row, which is not that branch. This changes what a reply from this person can bound, and the letter should be corrected before it is sent.
+  Roy_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+  MA_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+  Moktanjin_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+
+2 reply/replies PENDING_TRIAGE - run the steps in scratch/dna/REPLY_PROTOCOL.md
+PASS | seed writes eight targets
+PASS | seed is idempotent
+PASS | --fills-slot is a hard failure
+PASS | --closes-slot is a hard failure
+PASS | --as-document is a hard failure
+PASS | --conclusion-id is a hard failure
+PASS | --grade is a hard failure
+PASS | --status FILLED is a hard failure
+PASS | 'confirms' in --bounds is a hard failure
+PASS | 'is the father of' in --bounds is a hard failure
+PASS | an event id in --aims is a hard failure
+PASS | a media path in --note is a hard failure
+PASS | a legitimate reply is recorded
+PASS | status became REPLIED
+PASS | one reply stored
+PASS | re-running the same reply is idempotent
+PASS | still one reply after re-run
+PASS | a reply carrying an email and a kit is accepted
+PASS | no email survives in the file
+PASS | no kit survives in the file
+PASS | the redaction is counted, not silent
+PASS | unknown tag refused
+PASS | bad timestamp refused
+PASS | empty text refused
+PASS | bad route id refused
+PASS | sent is idempotent
+PASS | check runs clean
+DNA REPLY LOG SELFTEST PASS

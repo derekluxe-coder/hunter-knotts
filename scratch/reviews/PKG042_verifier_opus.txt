@@ -1,0 +1,31 @@
+## Tooling limitation — stated up front
+
+I could not make PIL crops. Every `ToolSearch` call from this directory (including `select:Bash`) is rejected by a project guard hook:
+
+> WRONG LAUNCH FOLDER (C:\Users\derek\AppData\Local\Temp\hk_blind_z9sm8kat). This session started outside C:\Users\derek\hunter-knotts … no work may happen from here.
+
+So there is no shell, no Python, no PIL in this session. I verified from full-page `Read` renders of both images instead: original 2567×2427, displayed 2000×1891 (~78% of native). That is enough for **letter-by-letter certainty on the typed fields and on the large year figures**, and enough for **word-level** reading of the handwritten fields, but **not** enough for letter-by-letter certainty on the small cursive given names. I flag below exactly where that limit bites. If you want those resolved, relaunch from `C:\Users\derek\hunter-knotts` with the package path passed in, and I'll crop and re-read.
+
+## What the document says
+
+Both `media/item01.jpg` and `media/item02.jpg` are the same scan of the same document (Indiana SBH Certificate of Death, Local No. 100289, Registered No. 20238, County Delaware, Township Harrison). Both items cite the same source id, so this is one document verified twice.
+
+Legible without ambiguity (typed or large figures):
+- FULL NAME **Mattie Chapman**; Residence **R.R. #3 Gaston, Indiana**
+- **DATE OF DEATH: July 27, 19 33** — the year figure is large and unmistakably two 3s
+- AGE **71** years **6** months **21** days
+- BIRTHPLACE **Ind.**; FATHER NAME **James Ray**; FATHER BIRTHPLACE **Ireland**; MOTHER MAIDEN NAME **Unknown**; MOTHER BIRTHPLACE **Unknown**; Address **Alexandria Ind.**
+- Corroborating 1933s throughout: burial date 7-30-1933, coroner signed 7/28/19 33, filed AUG 4 1933, and the `AUG 4 1933` stamp.
+
+## Findings
+
+**1. E0350's quote misstates the year of death (CONFIRMED).** The quote ends `DATE OF DEATH: July 27, 1932`. The certificate reads **1933**. The year is one of the most legible marks on the page and is corroborated four other places on the same form. The item's own `date` field also says 1933, so the quote contradicts its own record.
+
+**2. E0345 reading `E0345-identity`: the DATE OF BIRTH year is not verifiable as "1864", and the document's own arithmetic points to 1862.** The `text_read` asserts `DATE OF BIRTH = Jan. 6 1864`. At available resolution the final digit sits on a dashed rule and I cannot read it — **reported as unreadable, not as a 4 and not as a 2**. But the same box's AGE field, which I can read cleanly, is 71y 6m 21d; measured against the death date of July 27, 1933 that yields a birth of **Jan 6, 1862** exactly (Jan 6 1862 + 71y = Jan 6 1933, + 6m = July 6, + 21d = July 27). An 1864 birth would give 69y 6m 21d. So `1864` is probably a misread of `1862`. This field is not in either item's quote, so it does not falsify the quote — but it is a defect in the reading. This is the one item a crop would settle, and I could not crop.
+
+**3. Reading boxes check out.** `E0345-identity` [0.039, 0.235, 0.573, 0.515] covers FULL NAME through AGE, including the husband's name, DOB and the "If LESS than 1 day" sub-box — every field it claims is inside it. `E0345-parents` [0.047, 0.597, 0.580, 0.799] covers BIRTHPLACE through INFORMANT/(Address) — likewise all claimed fields inside, with the burial line as harmless overspill. `hand: handwritten` is correct for both (the entries in those boxes are cursive; only the header fields are typed).
+
+**4. Legibility limit on two cursive given names.** The husband's name reads as **Cloud Chapman** and the informant as **Herman Hatton** at word level, consistent with both quotes; the surnames `Chapman` and `Hatton` I read confidently, but I cannot confirm `Cloud` and `Herman` letter-by-letter at 2000px. The readings hedge both given names; the quotes present them unhedged. Nothing contradicts them — I simply cannot certify them to the letter without a crop.
+
+VERDICT E0350: DISAGREES - quote says "DATE OF DEATH: July 27, 1932" but the certificate clearly reads July 27, 1933, corroborated by burial 7-30-1933, signing 7/28/1933 and the AUG 4 1933 filing stamp.
+VERDICT E0345: AGREES - every quoted field matches the document including DATE OF DEATH July 27, 1933, and both reading boxes cover the fields they claim; flagged separately, the reading's "DATE OF BIRTH = Jan. 6 1864" has an unreadable final digit that the certificate's own 71y 6m 21d age computes to 1862.

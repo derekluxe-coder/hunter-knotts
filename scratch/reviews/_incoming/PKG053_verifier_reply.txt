@@ -1,0 +1,20 @@
+I couldn't make the PIL crops you asked for. This session has no shell or Python tool, so I read both images at their native size (about 815 px wide) using the image viewer. That was enough for every field below. `media/item01.jpg` and `media/item02.jpg` look like the same scan of the same 1942 WWII draft registration card.
+
+**What the card shows:**
+- **Name (field 1):** printed in capitals as "CIeRY WILLARD HUNTER". The second letter of the first name is a single upright stroke, which could be a capital I or a lowercase l. Neither reading changes the name, so "Clery" is a fair reading.
+- **Age (field 5):** "59".
+- **Date of birth:** "Nov. 7 1882". The last digit is a 2, the same shape as the 2s in "18F-20" on the same card. It is not a 3.
+- **Place of birth (field 6):** "JESMAN CO. / KETUCKY". The vowel is clearly an "a". The quote's "[a/o?]" hedge is more cautious than it needs to be but doesn't contradict the card. "Ketucky" is misspelled that way on the card, and the quote copies it correctly.
+
+**E0350:**
+- The quote and the reading's `text_read` both match the card field for field.
+- The reading's box is the whole image (0,0 to 1,1), so it does contain every quoted field.
+- The parents "Levi L. and Martha Hunter" don't appear on this card. They aren't part of the quote, so I didn't count that against the item. The card's contact person is "Mrs. Margoret Hunter".
+
+**E0353:**
+- The quote gives the birth date as "Nov. 7, 1883". The card says 1882.
+- The item's own `date` field also says 1882-11-07, so the item contradicts itself.
+- It has no readings, so there is no `text_read` to check.
+
+VERDICT E0350: AGREES - card reads "CIeRY WILLARD HUNTER", age 59, "Nov. 7 1882", "Jesman Co. Ketucky", matching both the quote and text_read (the county vowel is clearly "a").
+VERDICT E0353: DISAGREES - the quote gives the birth year as 1883, but the card clearly reads "1882", as does the item's own date field.

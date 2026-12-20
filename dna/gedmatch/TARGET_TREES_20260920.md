@@ -17,7 +17,7 @@ had to be abandoned — see COVERAGE LIMITS, which is load-bearing.
 
 - individuals returned: **208** (138 named, 70 living/HIDDEN)
 - chart surnames PRESENT (19): Bently, Black, Carr, Graves, Helm, Hunter, James, Jones, Montgomery, Moore, Murphy, Norman, Ray, Reynolds, Seel, Stephens, Walker, Willis, Wright
-- chart surnames ABSENT from this tree (45): Barnaby, Birkenbine, Birkinbine, Bouse, Brunton, Brünner, Bybee, Bäulein, Bäumlein, Cartwright, Cashatt, Cheney, Crumpler, Dahle, Dolley, Dolly, Duncan, Engelbrecht, Garner, Glückert, Hatton, Heinlein, Helms, Hochrein, Hutson, Kilgore, Knotts, Leer, McDermott, Mehling, Miser, Ott, Ratcliff, Renfro, Rentfroe, Schewing, Schmitt, Schäffer, Sherry, Shoulders, Stanley, Stinnett, Vandevender, Werb, Yarbrough
+- chart surnames genuinely ABSENT — the site answered and said no (45): Barnaby, Birkenbine, Birkinbine, Bouse, Brunton, Brünner, Bybee, Bäulein, Bäumlein, Cartwright, Cashatt, Cheney, Crumpler, Dahle, Dolley, Dolly, Duncan, Engelbrecht, Garner, Glückert, Hatton, Heinlein, Helms, Hochrein, Hutson, Kilgore, Knotts, Leer, McDermott, Mehling, Miser, Ott, Ratcliff, Renfro, Rentfroe, Schewing, Schmitt, Schäffer, Sherry, Shoulders, Stanley, Stinnett, Vandevender, Werb, Yarbrough
 
 ### Named (deceased) individuals, by surname
 
@@ -117,7 +117,9 @@ had to be abandoned — see COVERAGE LIMITS, which is load-bearing.
 
 - individuals returned: **17** (17 named, 0 living/HIDDEN)
 - chart surnames PRESENT (3): James, Jones, Norman
-- chart surnames ABSENT from this tree (61): Barnaby, Bently, Birkenbine, Birkinbine, Black, Bouse, Brunton, Brünner, Bybee, Bäulein, Bäumlein, Carr, Cartwright, Cashatt, Cheney, Crumpler, Dahle, Dolley, Dolly, Duncan, Engelbrecht, Garner, Glückert, Graves, Hatton, Heinlein, Helm, Helms, Hochrein, Hunter, Hutson, Kilgore, Knotts, Leer, McDermott, Mehling, Miser, Montgomery, Moore, Murphy, Ott, Ratcliff, Ray, Renfro, Rentfroe, Reynolds, Schewing, Schmitt, Schäffer, Seel, Sherry, Shoulders, Stanley, Stephens, Stinnett, Vandevender, Walker, Werb, Willis, Wright, Yarbrough
+- chart surnames genuinely ABSENT — the site answered and said no (47): Barnaby, Bently, Birkenbine, Birkinbine, Black, Bouse, Brunton, Brünner, Bybee, Bäulein, Bäumlein, Carr, Cartwright, Cashatt, Cheney, Crumpler, Dahle, Dolley, Dolly, Duncan, Engelbrecht, Garner, Glückert, Graves, Hatton, Heinlein, Helm, Helms, Hochrein, Hunter, Hutson, Kilgore, Knotts, Leer, McDermott, Mehling, Miser, Montgomery, Moore, Murphy, Ott, Ratcliff, Ray, Renfro, Rentfroe, Reynolds, Schewing
+- **NEVER ANSWERED — a coverage hole, NOT an absence (14): Schmitt (HTTP 429), Schäffer (HTTP 429), Seel (HTTP 429), Sherry (HTTP 429), Shoulders (HTTP 429), Stanley (HTTP 403), Stephens (HTTP 403), Stinnett (HTTP 403), Vandevender (HTTP 403), Walker (HTTP 403), Werb (HTTP 403), Willis (HTTP 403), Wright (HTTP 403), Yarbrough (HTTP 403)**
+  These terms were refused or throttled by the site. Nothing is known about them either way, and **no conclusion below may rest on their silence.**
 
 ### Named (deceased) individuals, by surname
 
@@ -153,9 +155,19 @@ had to be abandoned — see COVERAGE LIMITS, which is load-bearing.
    Moore, Walker and Jones lines are Kentucky/Indiana. A shared surname in a member tree at
    a different place and time is the 'same name is not same person' trap this record has
    already been caught by twice. None of these is a lead until a document says otherwise.
-4. **GEDCOM 8014119 is a small English tree** — Bermondsey/Southwark London James family,
-   Shropshire Jones, Devon Norman. No American colonial or Kentucky content at all. Its
-   value to the L001 father-line question is the Y branch its owner carries, not its paper.
+4. **GEDCOM 8014119 — everything the sweep RETURNED is English, and that is a weaker
+   statement than it looks.** The answered terms give a Bermondsey/Southwark London James
+   family, Shropshire Jones and Devon Norman; every place string returned is in England.
+   **This is NOT 'no American content'.** 14 of the 64 terms were never answered (9x HTTP
+   403, 5x HTTP 429) and they are the alphabetical tail from `Schmitt` on — which is
+   disproportionately the record's American core: Stinnett, Vandevender, Yarbrough,
+   Stephens, Walker, Wright, Willis, Shoulders. Five of those same terms DID return people
+   in GEDCOM 6214816, so they are live terms, not dead ones. **The American-content probe
+   is precisely the part that was refused.** What holds: nothing this sweep returned is
+   American, and 47 of 64 chart surnames genuinely returned no matches. Its value to the
+   L001 father-line question is the Y branch its owner carries, not its paper.
+   (An earlier build of this file said 'a small English tree ... No American colonial or
+   Kentucky content at all', drawing that from the 14 refusals. Withdrawn 20 Sep 2026.)
 
 ## COVERAGE LIMITS — read before trusting any absence above
 
@@ -172,6 +184,14 @@ had to be abandoned — see COVERAGE LIMITS, which is load-bearing.
   after the block all returned 403 and were initially banked as `rows: 0` — a refusal
   recorded as an absence. Those 107 poisoned records were deleted from the checkpoint so a
   resume re-tries them. Full account: scratch/INFRASTRUCTURE_DEBTS.md, DEBT-09.
+- **THE SAME DEFECT SURVIVED IN THE SURNAME SWEEP AND SHIPPED — DEBT-09(b).** The 107
+  alphabet records were cleaned, but 14 surname terms in `ged_8014119.json` kept their
+  403/429 status and were published as absences in an earlier build of this file, inside
+  an 'ABSENT (61)' list. Two paths did it: `sweep()` skipped them on resume because they
+  were already keys in the checkpoint, and `build()` dumped every key into
+  `terms_searched` with no status filter. Both fixed 20 Sep 2026 — `answered()` now gates
+  resume AND publication, and a coverage hole prints loudly on every build.
+  **Store the HTTP status, or the next sweep launders refusals into negatives again.**
 - **Parent/child links are NOT in this capture.** The search rows carry name, birth and
   death; FATHER:/MOTHER: survive in only 68 of 624 raw rows because the result table splits
   them across cells. The proper route is POST /GEDCOM/individual_detail.php with id_family

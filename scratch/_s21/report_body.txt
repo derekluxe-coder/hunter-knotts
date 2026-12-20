@@ -1,0 +1,115 @@
+
+================================================================================
+WHAT THIS SESSION DID, IN PLAIN WORDS
+================================================================================
+
+NO ANCESTOR SLOT WAS FILLED. That is four days running. The reason is measured
+below, not asserted.
+
+1. THE FIVE INDEX PAGES ARE CERTIFIED, AND THEY HELD FOUR ERRORS.
+   Sixteen sections of the five photographed index pages were each read twice by
+   two different AI readers working separately, neither shown the other's answer
+   and neither told what the record expects. Thirty-two readings. Findings:
+   - The cite already suspected wrong IS wrong. The "ditto" mark (a squiggle
+     meaning "same book as the line above") was resolved to book I. Both readers
+     read the line above as J. It is J. Book I is ruled out. One alternative
+     survives: a lower-case k sits above the J in the same cell, so if a ditto
+     copies the FIRST line rather than the LAST, it would be k. Nothing on the
+     page says which. Both recorded; I killed.
+   - TWO ENTRIES WERE MISSING ALTOGETHER, both on the right-hand page of the
+     spread, which nobody had ever read. One is a guardians' settlement - the
+     kind of paper that names a child AND their dead parent. One is a division
+     and dower - the kind that splits an estate among NAMED HEIRS. These are the
+     two record types this dig most needs and they were sitting unrecorded.
+   - One entry was written as if a book letter were printed there; it is a ditto.
+   - One entry silently dropped a second page number, and the two readers
+     disagree about which line its book letter belongs to. Recorded as a
+     disagreement, not smoothed over.
+   Every cite on the other four pages checked out.
+   NOT certified, so it does not drift: the sections were cut around the entries
+   for this surname, so this is not a read of the whole pages; the claim that no
+   Thomas Hunter appears on these five pages is still one person's read; and
+   nobody has ever opened the NEXT page of the film, so "not in the index"
+   currently means "not on the five pages we photographed".
+
+2. SHE NOW HAS A BIRTH YEAR, AND THE CHECKER FOUND SOMETHING NOBODY SOUGHT.
+   Her card read "? - ?" her whole time on the chart. It could not be fixed
+   before because her death certificate gives an AGE, and an age is not a date
+   until you know the day it was counted back from - and the record held no date
+   of death until yesterday. Three separate routes now land on 1851, and 1850 and
+   1852 are ruled out. Only the YEAR is registered: the certificate contradicts
+   itself about the month and day by two months, and knowing the death date made
+   that gap sharper, not smaller.
+   The independent checker - which is given a deliberately altered copy mixed in
+   and must catch the alteration or its opinion is thrown away - caught the
+   plant, confirmed the quote letter by letter, and then reported that TWO FIELDS
+   THE RECORD DESCRIBED AS BLANK ARE NOT BLANK. It was right. The date of death
+   is written on the sheet (the record was quoting that date FROM this sheet
+   while describing the field as empty), and her BIRTHPLACE is written on it:
+   "Madison Co". The record did not know the document carried a birthplace.
+   A check is not a reading, so the line was put to both readers blind; both read
+   "Madison Co". The document names a county and NO STATE, and the state is
+   deliberately not inferred: the only reason Indiana looks obvious is the 1900
+   census page that is itself the disputed document, and reading the state off
+   the disputed page would close a circle.
+
+3. A FALSE ANCESTOR WAS REMOVED BEFORE ANYONE PICKED IT UP.
+   The record said this man's own MOTHER lived in his 1900 household, naming her
+   "P. Knotts" - a claim about an empty ancestor slot, with a name attached. Its
+   own file said it came from a card narrative and that the document was never
+   photographed. We have the document. Both readers read the household's five
+   relationship cells blind; neither read the word "Mother" anywhere, and both
+   read the "P." as a GIVEN NAME, Pearl - a daughter already on the record from
+   1880. Withdrawn. Not turned into a closure: one of five cells did not resolve.
+
+4. WHY NOTHING CLOSED - MEASURED.
+   - Every parent-naming document we hold is a CHILD's certificate. Every
+     document attached to every reachable empty slot was scanned; eight turned
+     up; all eight name OUR person as someone else's parent. Good confirmation of
+     what is already there, useless for going a generation back.
+   - THE STANDING DIG'S FIRST ROUTE IS LOCKED AT THIS MACHINE. All 542 images of
+     the Madison County, Kentucky court index carry the restricted padlock and
+     the viewer stays blank. The holder's own wording is that such images may
+     need to be viewed at one of its centres or its library. The hour this dig
+     reserves at the top of every session has been aimed at a locked door and
+     nothing said so. Logged as RT0036 with the blocker in its kill condition.
+     The open path, confirmed working the same hour, is the holder's FULL-TEXT
+     search, which returns Madison County deed, will and order volumes.
+   - HIS OWN DEATH CERTIFICATE IS NOT IN THE INDIANA INDEX. Searched under both
+     spellings (8 and 179 results); no primary record matches him. Logged as
+     RT0035. Worth having: several of his CHILDREN's certificates do name him as
+     father, and one names the mother as SARAH rather than Susanna. None
+     captured. And if no certificate exists because he died before 1899, then the
+     1900 household is not his - one of the open theories, now with something
+     behind it.
+   - The 1900 census page has now defeated THREE separate reads, today's at a
+     different framing and magnification; both readers returned the birth year as
+     "18??". Re-photographing that page at full resolution is the single most
+     valuable capture on the board.
+
+5. ERRORS OF MY OWN, NAMED.
+   - I first wrote a correction INSIDE the transcription field, where only the
+     document's own words belong. The gate refused the publish. Correct refusal.
+   - AT CLOSE-OUT I FOUND THE RECORD'S FRONT-PAGE COUNTS STALE ON BOTH LIVE
+     SITES: 331 events published while the record held 336, dated two days
+     behind, after three publishes that day. Cause: the publish tool skips
+     refreshing that block whenever --verify-live is on the command line. That
+     skip is right for a verify-only run and wrong for deploy-then-verify - and
+     deploy-then-verify is exactly what the close-out procedure mandated, so the
+     mandated path was the only one that never refreshed the anchor. Fixed by
+     splitting it into two commands (no gate code touched); procedure updated;
+     the one-line code fix written down for a session with room, because editing
+     a gate at close-out is how a gate was silenced by a syntax error once
+     already. Re-published and checked the LIVE page: it now reads 336.
+   - The reviewer cannot cut its own crops: the machine's guard allows only file
+     reading outside the project, and granting more would let it reach the answer
+     key and defeat the plant silently. Packages now ship with the page tiled
+     completely at full resolution so the reviewer picks its own crops. That is a
+     real weakening and is recorded as one.
+
+SCORECARD: events 335 -> 336. People 164 (unchanged). Documents 259 (unchanged).
+Conflicts 67 (unchanged); the 1851-vs-1842 one carries today's three findings and
+stays open. Readings 195 -> 214. Hard errors from the checks: 0. Withdrawn: the
+mother-in-the-household claim, and two "this field is blank" statements that were
+false. Published, deployed, verified against both live sites, committed, pushed
+and aligned.

@@ -1,0 +1,3311 @@
+[
+ {
+  "pair_id": "bc1908-father-bplace#r1",
+  "target_id": "bc1908-father-bplace",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    470,
+    1110,
+    800,
+    130
+   ],
+   "scale": 3
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Tipton - Co Ind.",
+    "confidence": "high",
+    "run_id": "bc1908-father-bplace__cowork-opus__20260907_073113",
+    "ts": "20260907_073113",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Tipton Co Ind.",
+    "confidence": "medium",
+    "run_id": "bc1908-father-bplace__cowork-fable__20260907_073113",
+    "ts": "20260907_073113",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "bc1908-father-name#r1",
+  "target_id": "bc1908-father-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    445,
+    812,
+    840,
+    130
+   ],
+   "scale": 3
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "El[n|u]er L. Kilgore",
+    "confidence": "medium",
+    "run_id": "bc1908-father-name__cowork-opus__20260907_073111",
+    "ts": "20260907_073111",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Elmer L. Kilyare",
+    "confidence": "low",
+    "run_id": "bc1908-father-name__cowork-fable__20260907_073112",
+    "ts": "20260907_073112",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "bc1908-mother-maiden#r1",
+  "target_id": "bc1908-mother-maiden",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch\\n4_1908_birth_cert_frederick_earle_kilgore.jpg",
+   "base": null,
+   "region": [
+    1490,
+    815,
+    780,
+    125
+   ],
+   "scale": 3
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Hazel Walker",
+    "confidence": "medium",
+    "run_id": "bc1908-mother-maiden__cowork-opus__20260907_073114",
+    "ts": "20260907_073114",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Hazel Walker",
+    "confidence": "high",
+    "run_id": "bc1908-mother-maiden__cowork-fable__20260907_073114",
+    "ts": "20260907_073114",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "cen1910-fredrick-relation#r1",
+  "target_id": "cen1910-fredrick-relation",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+   "base": null,
+   "region": [
+    915,
+    2079,
+    220,
+    59
+   ],
+   "scale": 4
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Son",
+    "confidence": "high",
+    "run_id": "cen1910-fredrick-relation__cowork-opus__20260907_091607",
+    "ts": "20260907_091607",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Son",
+    "confidence": "high",
+    "run_id": "cen1910-fredrick-relation__cowork-fable__20260907_091608",
+    "ts": "20260907_091608",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "cen1910-head-name#r1",
+  "target_id": "cen1910-head-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch\\n4_1910_census_alexandria_w3_madison_kilgore.jpg",
+   "base": null,
+   "region": [
+    430,
+    1918,
+    480,
+    59
+   ],
+   "scale": 4
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Hilg??r, Elmer[+1 looped letter, f or J] — surname letters 5-6 unresolvable",
+    "confidence": "low",
+    "run_id": "cen1910-head-name__cowork-opus__20260907_091606",
+    "ts": "20260907_091606",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Kilgor, Elmer [surname ends in r + exit flick, no e formed; trailing tall mark after Elmer unresolved]",
+    "confidence": "medium",
+    "run_id": "cen1910-head-name__cowork-fable__20260907_091606",
+    "ts": "20260907_091606",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "e0060-mother-given#r1",
+  "target_id": "e0060-mother-given",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Agnes",
+    "confidence": "medium",
+    "run_id": "e0060-mother-given__cowork-fable__20260905_013345",
+    "ts": "20260905_013345",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "unresolvable",
+    "confidence": "low",
+    "run_id": "e0060-mother-given__cowork-opus__20260905_013346",
+    "ts": "20260905_013346",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "e0060-mother-name#r1",
+  "target_id": "e0060-mother-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Ibidem 6 Febr. nata est Anna Dorothea Kaspari Grünner et Anna nata Heinleinin conjugum filia legitima, Levante Anna Endressin soluta, Baptizante ut supra — father Kaspar Grünner (initial G, B not excluded), mother Anna née Heinlein (Heinleinin)",
+    "confidence": "medium",
+    "run_id": "e0060-mother-name__cowork-fable__20260905_011134",
+    "ts": "20260905_011134",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Ibidem 6. Febr: nata est Anna Dorothea, Kaspari [***]ümmer[?] et Agnet[?]æ[?] natæ H[?]einleinin[?] [***] filia baptizata; Levante[?] Anna [***] — lines 4–5 unresolvable",
+    "confidence": "low",
+    "run_id": "e0060-mother-name__cowork-opus__20260905_011136",
+    "ts": "20260905_011136",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "e0060-mother-surname#r1",
+  "target_id": "e0060-mother-surname",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Heinlein",
+    "confidence": "low",
+    "run_id": "e0060-mother-surname__cowork-fable__20260905_013347",
+    "ts": "20260905_013347",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "unresolvable",
+    "confidence": "low",
+    "run_id": "e0060-mother-surname__cowork-opus__20260905_013349",
+    "ts": "20260905_013349",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-dob#r1",
+  "target_id": "h1907-dob",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1005,
+    1050,
+    95
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Mar 14 185[1]",
+    "confidence": "medium",
+    "run_id": "h1907-dob__cowork-opus__20260910_160657",
+    "ts": "20260910_160657",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Mar 14 1852",
+    "confidence": "medium",
+    "run_id": "h1907-dob__cowork-fable__20260910_160658",
+    "ts": "20260910_160658",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-f-bp#r1",
+  "target_id": "h1907-f-bp",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1790,
+    950,
+    95
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Ireland",
+    "confidence": "medium",
+    "run_id": "h1907-f-bp__cowork-opus__20260910_160701",
+    "ts": "20260910_160701",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Ireland",
+    "confidence": "high",
+    "run_id": "h1907-f-bp__cowork-fable__20260910_160702",
+    "ts": "20260910_160702",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-f-name#r1",
+  "target_id": "h1907-f-name",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    1670,
+    950,
+    85
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[?]a[n]ces Moore",
+    "confidence": "low",
+    "run_id": "h1907-f-name__cowork-opus__20260910_160658",
+    "ts": "20260910_160658",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "James Moore",
+    "confidence": "medium",
+    "run_id": "h1907-f-name__cowork-fable__20260910_160659",
+    "ts": "20260910_160659",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-f-name#r2",
+  "target_id": "h1907-f-name",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    860,
+    1620,
+    1040,
+    145
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "James Moore",
+    "confidence": "high",
+    "run_id": "h1907-f-name__cowork-opus__20260910_164936",
+    "ts": "20260910_164936",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "James Moore",
+    "confidence": "high",
+    "run_id": "h1907-f-name__cowork-fable__20260910_164937",
+    "ts": "20260910_164937",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-m-bp#r1",
+  "target_id": "h1907-m-bp",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    880,
+    2030,
+    950,
+    110
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "New York",
+    "confidence": "high",
+    "run_id": "h1907-m-bp__cowork-opus__20260910_160707",
+    "ts": "20260910_160707",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "New York",
+    "confidence": "high",
+    "run_id": "h1907-m-bp__cowork-fable__20260910_160708",
+    "ts": "20260910_160708",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-m-maid#r1",
+  "target_id": "h1907-m-maid",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    875,
+    1920,
+    1100,
+    100
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Harriett Burra[?][?][?]l[y]",
+    "confidence": "low",
+    "run_id": "h1907-m-maid__cowork-opus__20260910_160704",
+    "ts": "20260910_160704",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Harriett Barrass[i]al[y]",
+    "confidence": "low",
+    "run_id": "h1907-m-maid__cowork-fable__20260910_160705",
+    "ts": "20260910_160705",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "h1907-name#r1",
+  "target_id": "h1907-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt25/henry_o_moore_dc1907.jpg",
+   "base": null,
+   "region": [
+    1350,
+    650,
+    950,
+    100
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Henry [C]. Moore",
+    "confidence": "medium",
+    "run_id": "h1907-name__cowork-opus__20260910_160655",
+    "ts": "20260910_160655",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Henry A. Moore",
+    "confidence": "medium",
+    "run_id": "h1907-name__cowork-fable__20260910_160656",
+    "ts": "20260910_160656",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "in1917-cert104-dod#r1",
+  "target_id": "in1917-cert104-dod",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    1640,
+    1000,
+    1120,
+    200
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "unresolvable — month entry is an ink-blotted cursive word (tall looped initial with deep descender, remainder flooded); day figure is a single numeral readable only as `3[?]` or `7[?]`",
+    "confidence": "low",
+    "run_id": "r0495_20260917_211259",
+    "ts": "20260917_211259",
+    "uncontrolled": true
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "June [n/e partly blotted] 3",
+    "confidence": "medium",
+    "run_id": "r0495_20260917_211300",
+    "ts": "20260917_211300",
+    "uncontrolled": true
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "in1917-cert104-header#r1",
+  "target_id": "in1917-cert104-header",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    430,
+    300,
+    2620,
+    320
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "County of **Randolph**; Township of **Nettle Creek**; Town of — blank/cut off; stamped number **20754** (middle digits 7[?]5[?]); Registered No. **104**",
+    "confidence": "medium",
+    "run_id": "r0494_20260917_211259",
+    "ts": "20260917_211259",
+    "uncontrolled": true
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "County of: Randolph [R?]; stamped no. 2[0?]754; Township of: Nettle Creek; Registered No. 104; Town of: cut off/blank",
+    "confidence": "medium",
+    "run_id": "r0494_20260917_211300",
+    "ts": "20260917_211300",
+    "uncontrolled": true
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "in1917-cert104-identity#r1",
+  "target_id": "in1917-cert104-identity",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    430,
+    760,
+    2040,
+    960
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Susan Knotts (surname final letter unresolved: Knotts[?]/Knotte[?])",
+    "confidence": "medium",
+    "run_id": "r0490_20260917_210754",
+    "ts": "20260917_210754",
+    "uncontrolled": true
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Susan Knotts (W; Widowed; husband Joseph Knotts; born April 19 18[5?][1?] overwritten; age 66 yrs 3 mos 16 days; died June [year not in crop]; attended April 1 1917 to J[cut]; cause \"Probable Ca[cut]\")",
+    "confidence": "medium",
+    "run_id": "r0490_20260917_210755",
+    "ts": "20260917_210755",
+    "uncontrolled": true
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "in1917-cert104-parents#r1",
+  "target_id": "in1917-cert104-parents",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "deploy/main/media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg",
+   "base": null,
+   "region": [
+    470,
+    2108,
+    1190,
+    502
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "David Sherry / Sout[?] [illegible] / Eliza Sherry / [?]out[?] [illegible]",
+    "confidence": "medium",
+    "run_id": "r0491_20260917_210754",
+    "ts": "20260917_210754",
+    "uncontrolled": true
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "David Sherry / Dont Know / Eliza Sherry / Dont Know",
+    "confidence": "high",
+    "run_id": "r0491_20260917_210755",
+    "ts": "20260917_210755",
+    "uncontrolled": true
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "jh1840-f290-credits#r1",
+  "target_id": "jh1840-f290-credits",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2272,
+    2162,
+    2916,
+    1886
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "To hire of negroes for the year 1837. — 556|25 / To Interest on $1722,48½ ctt[?] from the 23d day of / August 1838 to this time — 163|63 / To Interest on $556„25cts from the 25th Decr. 1839 / to this time — 8|34 / The Administratrix Cr. / By Jas. Trotter's acct. & Rct. — No 1 — 4|37½ / \" S[?]. William [?]elo[?]kes Lawyers fee — 2 — 20|00 / \" Robt. Youngs acct & Rct. — 3 — 8|00 / \" Cyrus[?] F[?]. Treadaway Rct. — 4 — 1|00 / \" Sheriff Jessamine County Rct tax 1839. — 5 — 10|43 / \" John G. Baxter's Rct. — 6 — 12|00 / \" Isgae[?]. Bryant rect Comr[?]. — 7 — 1|00 / \" Sheriff fee bill — 8 — 4|12½ / \" Berry & Rutherford acct ⟨& Rct struck through⟩. taken by agmt. parties — 9 — 1|00 / \" S[?] & J Waller's acct for coffin — 10 — 25|00 / \" D.B. Price Clk. Jessamine County Ct. — 11 — 2|69 / \" D.B. Price Clk. do Circt. Ct. — 12 — 2|03 / \" D.B. Price Clk. do Jessamine Cty. Ct. — 13 — 1|12½ / \" Dr. W. J. Ballard acct & Rct. — 14 — 3|50 / $2572|65½ $96|27½",
+    "confidence": "medium",
+    "run_id": "jh1840-f290-credits__cowork-opus__20260908_053624",
+    "ts": "20260908_053624",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "To hire of negroes for the year 183[?]. [336?] | [25?] (top edge cut) / To Interest on $1722,48½ cts from the 23d day of / August 1838 to this time 163 | 63 / To Interest on $556„25cts. from the 25th Decr. 1839. / to this time 8 | 34 / The Administratrix Cr. / By Jas. Trotter's acct. & Rect. No 1 — 4 | 37½ / „ William Clarkes Lawyers fee 2 — 20 | 00 / „ Robt Youngs acct & Rect. 3 — 8 | 00 / „ Danl F Treadaway Rect. 4 — 1 | 00 / „ Sheriff Jessamine County Rect tax 1839. 5 — 10 | 43 / „ John G. Ba[x?]ter's Rect. 6 — 12 | 00 / „ Isaac. Bryant rect. Comr. 7 — 1 | 00 / „ Sheriff fee bill 8. — 4 | 12½ / „ Berry & Rutherford acct [& Rect. struck through] taken by ag[m?]t. parties 9 — 1 | 00 / „ S & J Waller's acct for coffin 10 — 25 | 00 / „ D B Price Clk. Jessamine County Ct. 11 — 2 | 69 / „ D B. Price Clk. do Circt. Ct. 12 — 2 | 03 / „ D B. Price Clk. do Jessamine Cty. Ct 13 — 1 | 12½ / „ Dr W. J. Ballard acct. & Rect. 14 — 3 | 50 / $ 2572 | 65½ | 96 | 27½",
+    "confidence": "high",
+    "run_id": "jh1840-f290-credits__cowork-fable__20260908_053626",
+    "ts": "20260908_053626",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "jh1840-f290-debits#r1",
+  "target_id": "jh1840-f290-debits",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2429,
+    1604,
+    2602,
+    1122
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[line 1 clipped by top edge — unresolvable] / Henry M. Chrisman actng under Power of Attorney for sd Ann Hu= / nter and being personally present, also Moses Hunter him being pres= / ent / To amount recieved from H.M. Chrisman & James Soper Co[n?]t. — $ | Cts. | $ | Cts. / of John Hunter as pr Certf. of Cl[k?] Jessamine Cty Court — 1722 | 48½ / To amount of Sale Bill by the administratrix pr Cert — 3[1?]3 | 92 (struck through) / left Jessamine County Court — 313 | 92 / To hire of negroes for the year 1839. — 556 | 25 / To Interest on $1722,48½ Cts from the 23d day of / August 1838 to this time — 163 | 63 / To Interest on $556„25Cts. from the 25th Decr. 1839. / to this time. — 8 | 34 / The Administratrix Cr. / By Jas. Trotter's acct. & Re[c?]t. — No 1 — 4 | 37½ / [line 16 clipped by bottom edge — unresolvable]",
+    "confidence": "medium",
+    "run_id": "jh1840-f290-debits__cowork-opus__20260908_053621",
+    "ts": "20260908_053621",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[top line cut off: ...unter the Administratrix of the Estate of J[?] Hunter [?]...] / Henry M. Chrisman Acting under Power of Attorney for s^d Ann Hu= / nter and being personally present, also Moses Hunter him being pres= / ent / To amount recieved from H M Chrisman & James Soper Comt. [$ | Cts. | $ | Cts.] / of John Hunter as pr certf. of Clk Jeſsamine Cty Court [1722 | 48½] / To amount of Sale Bill by the administratrix pr cert [313 | 92 struck through] / Clk Jeſsamine County Court [313 | 92] / To hire of negroes for the year 1839. [556 | 25] / To Interest on $1722,48½ cts from the 23d. day of / August 1838 to this time [163 | 63] / To Interest on $556„25 Cts. from the 25th Decr. 1839. / to this time. [8 | 34] / The Administratrix Cr. / By. Jas. Trotter's acct. & Rect. No 1 [4 | 37½ in right-hand columns] / [bottom line cut off: By [?] ... No 2[?] ... 2[?] | 1[?] — unresolvable]",
+    "confidence": "high",
+    "run_id": "jh1840-f290-debits__cowork-fable__20260908_053623",
+    "ts": "20260908_053623",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "jh1840-f290-heading#r1",
+  "target_id": "jh1840-f290-heading",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img184.jpg",
+   "base": null,
+   "region": [
+    2496,
+    1256,
+    2408,
+    798
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "The following Settlement was this day made (at the instance of / Hiram B Stafford one of the heirs of John Hunter dec'd) with Ann / Hunter the Administratrix of the Estate of John Hunter dec'd ^ and [interlined above the line at the caret: Jno Portwood] / Henry M. Chrisman ating under Power of Attorney for s'd Ann Hun- / nter and being personally present, also Moses Hunter him being pres- / ent / To amount recieved from H. M. Chrisman & James Soper Cont. [columns:] $ | Cts. | $ | Cts. / of John Hunter, as pr Cert. of M^t[?] Jessamine cty Court 1722 | 48½ / To amount of Sale Bill by the administratrix pr cert 34[?] | 92",
+    "confidence": "medium",
+    "run_id": "jh1840-f290-heading__cowork-opus__20260908_053619",
+    "ts": "20260908_053619",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "The following Settlement was this day made (at the instance of / Hiram B[?] Stafford one of the heirs of John Hunter dec^d) with Ann / Hunter the Administratrix of the Estate of John Hunter dec^d ^[interlined above: Jno Portwood] and / Henry M. Chrisman cting under Power of Attorney for s^d Ann Hu= / nter and being personally present, also Moses Hunter him being pres- / ent / To amount recieved from H M Chrisman & James Soper Comt. [column heads: $ Cts. $ Cts.] / of John Hunte[y?] as pr certf. of Clk Jessamine Cty Court [1722 | 48½] / To amount of Sale Bill by the administratrix pr cert [struck through: 3[1?]5 | 9[?]2]",
+    "confidence": "medium",
+    "run_id": "jh1840-f290-heading__cowork-fable__20260908_053620",
+    "ts": "20260908_053620",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "jh1840-f291-close#r1",
+  "target_id": "jh1840-f291-close",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img185.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    3168,
+    3038
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "291 / [$ | cts | $ | cts] / Amts. Brot over — 2592 | 65½ | 9[?]6[?] | 27½ / The following vouchers presented by H.M. Chrisman towit / D. B Price Clk Jessamine Circt. Ct. fee Bill 15 — 1 | 62 / [a?] Sheriff Jessamine County tax Rect. 16 — 18 | 27 / Thomas F. Marshall Lawyers fee 17 — 10 | 00 / Jno. Portwood p.d Clk for two Certificat[?]s — 25 / 2 Commissioners fees for setling — 3 | 00 / [struck through] 5 pr cent Commission on $[?],,[4?]1cts Amt d[?] — $2592 | 65½ | 129 | 41 / 5 pr cent Commission on $129,,41cts amt disbursed — 6 | 47 / 135 | 88 || $135 | 88 / amount in hand of admrx. $2456,,77 / Jessamine County towit. / We certify that the foregoing is correctly made from the / vouchers exhibitted to us, and said Settlement was made on the / 23d. of March 1840, and held up for the parties to files other vouchers / Given under our hands this 17th day of August 1840 / Wm J Scott / J. B Sparks } Comrs / Jessamine County Sct. Septr. Court 1840. / I certify that the foregoing Settlement by the County Comrs. / with Ann Hunter Admrx. of Jno Hunter dec.d was this day / examined and approved by the Court, and the same having been / returned to the Court and ordered to lie over one Court for excep= / tions and none taken was ordered to be recorded which is done / Att. [Dan?] D B Price Clk / The following Settlement was this day made with Thos. Ash= / ford and America Singleton Administrator and Adminis= / tratrix of the Estate of James Singleton dec.d — Dr — Cr / [$ | cts. | $ | cts.] / To amount of Notes as pr. appraisement & accompts } [42½] / and cash on hand — $110. | 42½ / To amount of Sale Bill pr. Certf. Clk. J.C. — 2725 | 00 / [final line cut off by image edge, illegible]",
+    "confidence": "medium",
+    "run_id": "jh1840-f291-close__cowork-opus__20260908_053627",
+    "ts": "20260908_053627",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "291 / Amts. Brot over [col. heads $ | cts | $ | cts] 2592 | 65½ | $96 | 27½ / The following vouchers presented by H. M. Chrisman towit / D.B Price Clk Jeſsamine Circt. Ct. fee Bill 15 [1 | 62] / Sheriff Jeſsamine County tax Rect. 16 [18 | 27] / Thomas F. Marshall Lawyers fee 17 [10 | 00] / Jno. Portwood pd. Clk for two certificates [25] / 2 Commiſsioners' fees for settling [3 | 00] / [struck through:] 5 pr Cent Commiſsion on $129,41 cts Amt d[?]s [$ 2592 | 65½ | 129 | 41] / 5 pr Cent Commiſsion on $129„41 cts amt disbursed [6 | 47] / [totals] 135 | 88 | $135 | 88 / amount in hand of admrx. $2456„77 / Jeſsamine County Court / We certify that the foregoing is correctly made from the / vouchers exhibitted to us, and said Settlement was made on the / 23d of March 1840, and held up for the parties to files other vouchers. / Given under our hands this 17th day of August 1840 / Wm. J. Scott } / J. B Sparks } Comrs / Jeſsamine County Sct. Septr. Court 1840. / I certify that the foregoing Settlement by the County Comrs. / with Ann Hunter Admrx. of Jno Hunter decd. was this day / examined and approved by the Court, and the same having been / returned to the Court and ordered to lie over one Court for excep= / tions and none taken was ordered to be recorded which is done. / Att. Dan. B Price Clk / [margin: struck scribble, unresolvable; small tick mark] / The following Settlement was this day made with Thos. Ash= / ford and America Singleton Administrator and Adminis= / tratrix of the Estate of James Singleton decd. Dr Cr / [col. heads $ | cts. | $ | cts.] / To amount of Notes as pr. appraisement & accounts } [faint 42½ above rule] / and cash on hands } [3110. | 42½] / To amount of Sale Bill pr. Certf. Clk J.C. [2725 | 00] / [bottom line cut off, unresolvable] / [facing page 292 at right edge, all lines cut off: John Bradford a…, Peter G. Smith's Re…, By Jane Hamil…, Note given to J…, D B Price fee b…, J. Swigert fee bill…, Sheriff Jeſsamin… (x2), Jeſse Stone's accou…, Amounts…, By Jeſse Stones… (x2), Richd Wood…, John Lancast…, George Clevelan… (x2), John McMurtry…, H. C. Huggin…, H. C. Higgins…, Sheriff Jeſsamine…, Wm. C. George's acc…, James Singleton's…, Seth Mgee's a…, James Singleton's…, Francis Lewis a…, Whitfield Hay…, Wm. Reynolds…, James Singleton's…, Elijah Singlet…, Robt. Mosby's a…, John Lancaster…, Hugh's & Camp…, D. B Price fee…, D. B. Price fe…, James Singleto…, David Neal…]",
+    "confidence": "medium",
+    "run_id": "jh1840-f291-close__cowork-fable__20260908_053629",
+    "ts": "20260908_053629",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "jh1846-g217-entry#r1",
+  "target_id": "jh1846-g217-entry",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img489.jpg",
+   "base": null,
+   "region": [
+    2327,
+    2097,
+    2746,
+    2006
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Jessamine County Sa.t May Court 1846 / I certify that the foregoing Settl[?]ment [struck: and appraisement] / was this day ^again produced in Court and having lain over one / for exception And none being taken was approved and ordered / to record Att Dan.l B. Price Clk / The following Settl[?]ment was this day made with Moses / Hunter administrator De bonis nn of the estate of John / Hunter dec.d agreeable to a Summons herewith filed / To hire of negro man Henry for the year 1845 84 00 / To hire of same negro part year 1844 from the 25th / day of October to 25th of December — 16 25 / To hire of negro man Tom and Alsey for 1845 30 00 / Aministrators Contra Cr / By Dan.l B. Price Clk for bill No 1 1 44 / H. Daniel Rect hireing out Daves 2 50 / S. Spragins Rect Const 3 50 / Clarke & Price attys Rect 4 5 00",
+    "confidence": "medium",
+    "run_id": "jh1846-g217-entry__cowork-opus__20260908_053632",
+    "ts": "20260908_053632",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Jessamine County S[a/c]t May Court 1846 / I certify that the foregoing Settlement [struck: and appraisment] / was this day [interlined: again] produced in Court and having lain over one / for exception and none being taken was approved and ordered / to record Att Danl B. Price Clk / The following Settlement was this day made with Moses / Hunter administrator Debonis non of the estate of John / Hunter decd agreeable to a Summons herewith filed / To hire of negro man Henry for the year 1845 84 00 / To hire of same negro part year 1844 from the 25th / day of October to 25th of December 16 25 / To hire of negro man Tom and Al[s]ey for 1845 30 00 / Aministrator Contra Cr / By Danl B. Price clk fee bill No 1 1 44 / H. Daniel Rect hireing out Daves 2 50 / S. Spragins Rect Const 3 50 / Clarke & Price attys Rect 4 5 00",
+    "confidence": "medium",
+    "run_id": "jh1846-g217-entry__cowork-fable__20260908_053634",
+    "ts": "20260908_053634",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "jh1846-g218-close#r1",
+  "target_id": "jh1846-g218-close",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img490.jpg",
+   "base": null,
+   "region": [
+    0,
+    0,
+    3244,
+    2754
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "218 / Moses Hunters. acct Keeping old negro – 1843 | 5 | 15 | 25 / Moses Hunters acct Keeping old negro 1844 | 6 | 17 | 00 / 2 Commissioners fees for Settling | 3 | 00 / Danl B. Price Clk fee bill | 7 | 93 / Henry. M. Chrisman attendance as Witness | 8 | 2 | 00 / Henry. M. Chrisman attendance as Witness | 9 | 1 | 00 / By 5 pr cent commission on $130.25cts the | 130 | 25 | 46 | 62 / amount received and an Extra allowance – | 10 | 00 / Disbursments deducted ——— | 56 | 62 | $56 | 62 / Balance in hands of the Admr – | $73 | 63 / By John Portwoods Receipt.— No 10. $29.44 / John Hunters Receipt – No 11 – 14. 72 | 44 | 16 / Balance in hands admr | $29 | 47 / Jessamine County Set / We certify that the foregoing Settlement is correctly / made from the date and vouchers filed to the best of our / Knowledg &belief – given under our hands this 17th day of / January 1846 W. S. Scott ⎫ / H. C. Huggins ⎬ Comrs / Jessamine County Set march Court 1846 / I certify that the foregoing Settlement was this day ^(again) produced / in Court and having lain over one Court for exceptions / and none being taken was approved and ^(confirmed &) ordered to record / Att Danl B. Price . Clk / Sale Bill of the Estate of Philip G Smith decd / made by H. C. Huggins adm. do bonis non of said Smith / Sept 24th 1845 / Persons | Articles / Wm A Sallee | Small Beadstead &c | 50 / Do | 1 Wheel Reflector &c | 1 | 12½ / D. G. Sisk | 1 Small wheel Reel &c | 31 / Jas. Smith | Carpeting B[?]ox &c | 50 [image cut off]",
+    "confidence": "high",
+    "run_id": "jh1846-g218-close__cowork-opus__20260908_053636",
+    "ts": "20260908_053636",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Moses Hunters acct Keeping old negro – 1843 | 5 | 15 | 25 / Moses Hunters acct Keeping old negro 1844 | 6 | 17 | 00 / 2 Commiſsioners fees for Settling | 3 | 00 / Danl. B. Price Clk fee bill | 7 | | 93 / Henry M. Chrisman attendance as Witness | 8 | 2 | 00 / Henry. M. Chrisman attendance as Witness | 9 | 1 | 00 / By 5 pr cent commiſsion on $130.25cts the | 130 | 25 | 46 | 62 / amount received and an Extra allowance – | 10 | 00 / Disbursments deducted —— | 56 | 62 | $56 | 62 / Balance in hands of the Admr – — | $73 | 63 / By John Portwoods Receipt. — No 10. $29.44 / John Hunters Receipt – No 11 – 14. 72 | 44 | 16 / Balance in hands admr | $29 | 47 / Jeſsamine County Sct / We certify that the foregoing Settlement is correctly / made from the date and vouchers filed to the best of our / Knowledg &belief – given under our hands this 17th day of / January 1846 — Wm. S. Scott } / H. C. Huggins } Coms / Jeſsamine County Sct march Court 1846 / I certify that the foregoing Settlement was this day ^again produced / in Court and having lain over one Court for exceptions / and none being taken was approved and ^co[m?]firmed & ordered to record / Att Danl. B. Price. Clk / [double rule; faint illegible smudge] / Sale Bill of the Estate of Philip G Smith decd / made by H. C. Huggins adm. do bonis non of said Smith / Sept 24th 1845 / Persons | Articles / Wm A Sallee | Small Beadstead &c[?] | 50 / Do | 1 Wheel Reflector &c[?] | 1 | 12½ / D. G. Sisk | 1 Small wheel Reel &c[?] | 31 / Jas. Smith | Carpeting Box &c[?] | 50 / [last line cut off at bottom edge — unresolvable] / [page 219 sliver, all cut at right edge: 219 / Jos. E. Wi[cut] / Peter Kna[cut] / Jas Smith / Wm A. Sallee / Jas S. Long / Do / Jas Smithey / Robt. Mosel[cut] / Lewis. S. C[cut] / Geo Clevela[cut] / Do / Do / Do / Wm. A. S[cut] / Samuel. G[cut] / Wm Wood[cut] / Jas Smit[cut] / Jas. Berry / Jas S. Barkl[cut] / H. C. Hi[cut] / Jasper D R[cut] / Whitfield [cut] / John Wood[cut] / Whitfield [cut] / And. Ha[cut] / Sam Pagu[cut] / Robt. Mos[cut] / H. C. Hug[cut] / Jas S Barkl[cut] / Holeman C[cut] / James Mosel[cut] / Jerry Singlet[cut] / James. J. Lo[cut] / Richard W[cut]]",
+    "confidence": "high",
+    "run_id": "jh1846-g218-close__cowork-fable__20260908_053638",
+    "ts": "20260908_053638",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "kn1950-alx-l20#r1",
+  "target_id": "kn1950-alx-l20",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n4/n1950_alexandria_ed4877_s22.jpg",
+   "base": null,
+   "region": [
+    362,
+    2387,
+    1296,
+    186
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "720 W. Adams (capital could be N) 187- No. [illegible] Kilgore, Frederick E. Head",
+    "confidence": "medium",
+    "run_id": "kn1950-alx-l20__cowork-opus__20260907_184212",
+    "ts": "20260907_184212",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "720 W. Adams; 187-; No.; [illegible scrawl, possibly No]; Kilgore, Frederick E.; Head",
+    "confidence": "medium",
+    "run_id": "kn1950-alx-l20__cowork-fable__20260907_184214",
+    "ts": "20260907_184214",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "kn1950-alx-l2124#r1",
+  "target_id": "kn1950-alx-l2124",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n4/n1950_alexandria_ed4877_s22.jpg",
+   "base": null,
+   "region": [
+    293,
+    2385,
+    1434,
+    519
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "line above 19 illegible (crop cut); 19 Larry J. - Son; 20 Kilgore, Frederick E. - Head; 21 Margaret - Wife; 22 Jerry L. - Son; 23 Sandra A. - Daughter; 24 William D. - Son; 25 Keltner, Shreve B. - Head; 26 Mayme E. - Wife",
+    "confidence": "high",
+    "run_id": "kn1950-alx-l2124__cowork-opus__20260907_184215",
+    "ts": "20260907_184215",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "crop holds eight rows, not four - 19: Larry J. Son; 20: Kilgore, Frederick E. Head; 21: Margaret Wife; 22: Jerry L. Son; 23: Sandra A. Daughter; 24: William D. Son; 25: Keltner, Shreve B. Head; 26: Mayme E. Wife (partial row above 19 cut off, unreadable)",
+    "confidence": "high",
+    "run_id": "kn1950-alx-l2124__cowork-fable__20260907_184216",
+    "ts": "20260907_184216",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "kn1950-mon-l10#r1",
+  "target_id": "kn1950-mon-l10",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n4/n1950_monroe_ed4884_s32.jpg",
+   "base": null,
+   "region": [
+    212,
+    1728,
+    1276,
+    186
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[hand-drawn brace] / \"3.6 mi.\" over \"on left\" / [boxed] 1 / 294 / Yes / [blank] / 83 / Knotts, Duane C. / Head",
+    "confidence": "medium",
+    "run_id": "kn1950-mon-l10__cowork-opus__20260907_184207",
+    "ts": "20260907_184207",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[vertical entry: Ro-illegible, cut off] / 3 1/2 mi on le[y/f]t / [boxed] 1 / 294 / yes / [blank] / 83 / Knotts, / Duane C. / Head / [blank]",
+    "confidence": "medium",
+    "run_id": "kn1950-mon-l10__cowork-fable__20260907_184208",
+    "ts": "20260907_184208",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "kn1950-mon-l11#r1",
+  "target_id": "kn1950-mon-l11",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n4/n1950_monroe_ed4884_s32.jpg",
+   "base": null,
+   "region": [
+    212,
+    1780,
+    1276,
+    186
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "line 11 - surname box: long ditto rule then comma; given name: Carolyn S (S over-inked, possibly L); relationship: wife; all other boxes on the line blank",
+    "confidence": "high",
+    "run_id": "kn1950-mon-l11__cowork-opus__20260907_184210",
+    "ts": "20260907_184210",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "line 11: [brace stroke] ; [blank] ; [blank] ; [vertical ditto stroke] ; [blank] ; [blank] ; [ditto dash], ; Carolyn S ; wife ; [blank]",
+    "confidence": "medium",
+    "run_id": "kn1950-mon-l11__cowork-fable__20260907_184211",
+    "ts": "20260907_184211",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "kywb-i185-band#r1",
+  "target_id": "kywb-i185-band",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img466.jpg",
+   "base": null,
+   "region": [
+    2880,
+    1360,
+    2120,
+    508
+   ],
+   "scale": 1,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "\"ance of the land be rented out anually _ It is my will that my Children share my property equally & that James A, Robert H. and Ryla[?] D. have One hundred Dollars extra, paid to them by my Executors, pro=vided they never touch a drop of Intoxicating Spirits, and that they all receive their share on arriving at maturity, deducting the amount charged to Sarah A Phelps, & Kitty Whitsite from their share (in a Book kept for that purpoze _ I also wish my wife to hand to Mr Whitsite my\"",
+    "confidence": "medium",
+    "run_id": "r0486_20260917_112051",
+    "ts": "20260917_112051",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "ance of the land be rented out anually_ It is my will that my / children share my property equally & that James A, Robert H and Ryla[n?] / D. have One hundred Dollars extra, paid to them by my Executors, pro= / vided they never touch a drop of Intoxicating Spirits, and that they / all receive their share on arriving at maturity, deducting the amount / charged to Sarah A Phelps, & Kitty Whitsite from their share (in a Book / kept for that purpose_ I also wish my wife to hand to Mr Whitsite my",
+    "confidence": "medium",
+    "run_id": "r0486_20260917_112103",
+    "ts": "20260917_112103",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "kywb-i185-band#r2",
+  "target_id": "kywb-i185-band",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img466.jpg",
+   "base": null,
+   "region": [
+    2880,
+    1360,
+    2120,
+    508
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "ance of the land be rented out anually_ It is my will that my Children share my property equally &that James A, Robert HC and Ry[?]la[?] D. have One hundred Dollars extra, paid to them by my Executors, pro=vided they never touch a drop of Intoxicating Spirits, and that they all receive their share on arriving at maturity, deducting the amount charged to Sarah A Phelps, & Kitty Whitsite from their share (in a Book kept for that purpose_ I also wish my wife to hand to Mr Whitsite my",
+    "confidence": "medium",
+    "run_id": "r0488_20260917_113613",
+    "ts": "20260917_113613",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "ance of the land be rented out anually_ It is my will that my / children share my property equally & that James A, Robert H and Rylan[?] / D. have one hundred Dollars extra, paid to them by my Executors, pro= / vided they never touch a drop of Intoxicating Spirits, and that they / all receive their share on arriving at maturity, deducting-the amount / charged to Sarah A Phelps, & Kitty Whitsite[?] from their share (in a Book / kept for that purpose_ I also wish my wife to hand to Mr Whitsite[?] my",
+    "confidence": "high",
+    "run_id": "r0488_20260917_113615",
+    "ts": "20260917_113615",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m157-death-day#r1",
+  "target_id": "m157-death-day",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "snap\\main\\media\\157_1917_Martha_E_Hunter_death_certificate.jpg",
+   "base": null,
+   "region": [
+    1130,
+    385,
+    125,
+    60
+   ],
+   "scale": 6
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "unresolvable",
+    "confidence": "low",
+    "run_id": "m157-death-day__cowork-opus__20260906_004923",
+    "ts": "20260906_004923",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "6",
+    "confidence": "medium",
+    "run_id": "m157-death-day__cowork-fable__20260906_004925",
+    "ts": "20260906_004925",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m1871-index-second-name#r1",
+  "target_id": "m1871-index-second-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    2540,
+    2404,
+    570,
+    104
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Susannah Sherry",
+    "confidence": "medium",
+    "run_id": "m1871-index-second-name__cowork-opus__20260910_202245",
+    "ts": "20260910_202245",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Susannah Sherry (final word possibly \"Sherrey\"; last letter complex is a flourished y)",
+    "confidence": "medium",
+    "run_id": "m1871-index-second-name__cowork-fable__20260910_202246",
+    "ts": "20260910_202246",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m1871-return-date#r1",
+  "target_id": "m1871-return-date",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    3270,
+    3496,
+    1150,
+    88
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "27th September 1871",
+    "confidence": "high",
+    "run_id": "m1871-return-date__cowork-opus__20260910_202248",
+    "ts": "20260910_202248",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "27th day of September 1871",
+    "confidence": "high",
+    "run_id": "m1871-return-date__cowork-fable__20260910_202249",
+    "ts": "20260910_202249",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m1871-return-second-name#r1",
+  "target_id": "m1871-return-second-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt26/rush_marriage_1871.jpg",
+   "base": null,
+   "region": [
+    2565,
+    3492,
+    615,
+    112
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "and Susannah Sherry",
+    "confidence": "medium",
+    "run_id": "m1871-return-second-name__cowork-opus__20260910_202246",
+    "ts": "20260910_202246",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "and Susannah Sherry",
+    "confidence": "medium",
+    "run_id": "m1871-return-second-name__cowork-fable__20260910_202247",
+    "ts": "20260910_202247",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m321-father-name#r1",
+  "target_id": "m321-father-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "James Mom (surname unresolved: M-[o/a]-[m/nn]-[flourish])",
+    "confidence": "low",
+    "run_id": "m321-father-name__cowork-fable__20260905_040359",
+    "ts": "20260905_040359",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "James Mo[--] (given name \"James\" medium confidence; surname unresolvable past initial \"Mo\")",
+    "confidence": "low",
+    "run_id": "m321-father-name__cowork-opus__20260905_040359",
+    "ts": "20260905_040359",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m321-mother-name#r1",
+  "target_id": "m321-mother-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "He[n/u]t Barn[e/a]by (given name unresolved as a name; surname Barneby/Barnaby)",
+    "confidence": "low",
+    "run_id": "m321-mother-name__cowork-fable__20260905_040400",
+    "ts": "20260905_040400",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Hen?t Barney",
+    "confidence": "low",
+    "run_id": "m321-mother-name__cowork-opus__20260905_040400",
+    "ts": "20260905_040400",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m322-father-name-fullres#r1",
+  "target_id": "m322-father-name-fullres",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "David B[a/u][r/n]?[k/h]??[t/d]??[unresolved]",
+    "confidence": "low",
+    "run_id": "m322-father-name-fullres__cowork-fable__20260905_052007",
+    "ts": "20260905_052007",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "David [surname unresolvable]",
+    "confidence": "low",
+    "run_id": "m322-father-name-fullres__cowork-opus__20260905_052008",
+    "ts": "20260905_052008",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m324-hh42-line5#r1",
+  "target_id": "m324-hh42-line5",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "42 | 42 | David Birkinbine | 26 (second digit uncertain, 6 or 0) | M | W | Farmer | [blank] | Ohio",
+    "confidence": "medium",
+    "run_id": "m324-hh42-line5__cowork-fable__20260905_052009",
+    "ts": "20260905_052009",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "42 | 42 | David B-i-r-[k/h]-i-n-b-i-[n/r]-e (best fit \"Birkinbine\") | age 2[0?] | M | W | Farmer | real estate blank | Ohio",
+    "confidence": "medium",
+    "run_id": "m324-hh42-line5__cowork-opus__20260905_052010",
+    "ts": "20260905_052010",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "m324-hh42-lines5-7#r1",
+  "target_id": "m324-hh42-lines5-7",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": null,
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[6] — — Sarah Ann \" 23 F W — — Ind. / [7] — — Nathaniel \" 2 M W — — \" / [8] 43 43 George Hoover(v uncertain) 36(6 probable) M W Farmer 5000 Va",
+    "confidence": "medium",
+    "run_id": "m324-hh42-lines5-7__cowork-fable__20260905_044126",
+    "ts": "20260905_044126",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "line 6: [blank dwelling] [blank family] / Sarah Ann [ditto surname] / 23 [2nd digit 3-or-5] / F / W / [no occupation] / [no value] / Ind — line 7: [blank] [blank] / Nathaniel [ditto surname] / 2 / M / W / [no occupation] / [no value] / [ditto = Ind] — line 8: 43 / 43 / George Hoover [H uncertain; 4th letter v-or-p, i.e. Hoover-or-Hooper] / 36 / M / W / Farmer / 5000 / Va [V uncertain]",
+    "confidence": "medium",
+    "run_id": "m324-hh42-lines5-7__cowork-opus__20260905_044127",
+    "ts": "20260905_044127",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h575-heading#r1",
+  "target_id": "nh1854-h575-heading",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img330.jpg",
+   "base": null,
+   "region": [
+    2400,
+    140,
+    1900,
+    270
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "January 13 1853 / A settlement this day made with Ma[s]tin Hu— [cut off at crop edge] / of Nathan. Hunter as per notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-heading__cowork-opus__20260909_204044",
+    "ts": "20260909_204044",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "January 13 185[3] / [margin] 575 / A settlement this day made with Mas[t]in Hu[...cut off at edge] / of Nathan. Hunter as per notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-heading__cowork-fable__20260909_204045",
+    "ts": "20260909_204045",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h575-heading#r2",
+  "target_id": "nh1854-h575-heading",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img330.jpg",
+   "base": null,
+   "region": [
+    2370,
+    120,
+    2361,
+    290
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[margin 575] January 13 1853 / A settlement this day made with Mastin Hunter adm[r] / of Nathan Hunter as per notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-heading__cowork-opus__20260909_205909",
+    "ts": "20260909_205909",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "January 13 1853 / A settlement this day made with Mastin Hunter admr / of Nathan Hunter as per notice herewith filed",
+    "confidence": "high",
+    "run_id": "nh1854-h575-heading__cowork-fable__20260909_205909",
+    "ts": "20260909_205909",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h575-hunter-debits#r1",
+  "target_id": "nh1854-h575-hunter-debits",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img330.jpg",
+   "base": null,
+   "region": [
+    2500,
+    900,
+    1600,
+    610
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "\" \" hire negro Girl 5½ months / \" \" Rich[d] Hunter / \" Interest on money used by him / \" Do on W[m] [G]ibneys note to this date / \" \" on Chris[in]on & [Cr]osbys Do Do / \" \" on Martin & Pollard [Tamis] \" / \" \" on Nathan Hunter & [S] Lands \" / \" \" on Mildred & Atha Hunters \" / \" \" Emily & Atha Hunters \" / Total",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-hunter-debits__cowork-opus__20260909_204045",
+    "ts": "20260909_204045",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "\" \" hire negro Girl 5½ months / \" \" Richd Hunters / \" Interest on money used by him / \" Do on Wm Gibneys note to this date / \" \" on Chris[in/m]on [H/M]osbys Do Do / \" \" on Ma[r/s]tin & Pollard [F/T]annins \" / \" \" on Nathan Hunter & [S/L] [L/S]ands \" / \" \" on Mildred & Atha Hunters \" / \" \" Emily & Atha Hunters \" / Total",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-hunter-debits__cowork-fable__20260909_204046",
+    "ts": "20260909_204046",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h575-hunter-debits#r2",
+  "target_id": "nh1854-h575-hunter-debits",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img330.jpg",
+   "base": null,
+   "region": [
+    2600,
+    880,
+    2131,
+    660
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "\" \" hire negro girl 5½ months 22,50 / \" \" Rich[d] Hunter 1,00 / \" Interest on money used by him 2,40 / \" Do on W[m] [Sibneys] note to this date 22 / \" \" on [Chrisman] & [C]rosbys Do Do 3,66 / \" \" on Martin & Pollard [Same] \" 53 / \" \" on Nathan Hunter & [S] [L]ands \" 4,27 / \" \" on Mildred & A[t]ha Hunters \" .19 / \" \" Emily & A[t]ha Hunters \" 69 / Total Debits 615|68",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-hunter-debits__cowork-opus__20260909_205910",
+    "ts": "20260909_205910",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[clipped top line, unresolvable] / \" \" hire negro Girl 5½ months 22,50 / \" \" Richd Hunter 1,00 / \" Interest on money used by him 2,40 / \" Do on Wm Gibneys note to this date ,22 / \" \" on Chris[im]on & [H]osbys Do Do 3,66 / \" \" on Martin & Pollard [Tann??] \" ,53 / \" \" on Nathan Hunter & [L] [L]ands \" 4,27 / \" \" on Mildred & Atha Hunters \" ,19 / \" \" Emily & Atha Hunters \" ,69 / Total Debits 615,68",
+    "confidence": "medium",
+    "run_id": "nh1854-h575-hunter-debits__cowork-fable__20260909_205911",
+    "ts": "20260909_205911",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h576-balance#r1",
+  "target_id": "nh1854-h576-balance",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img331.jpg",
+   "base": null,
+   "region": [
+    330,
+    660,
+    2050,
+    250
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Total Credits $ 274.[cut] / Taken Debits $ 615.68, leaves in the hands of the administrators the sum of $ 340[cut]",
+    "confidence": "high",
+    "run_id": "nh1854-h576-balance__cowork-opus__20260909_204047",
+    "ts": "20260909_204047",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[top line clipped, illegible; right column reads 7[5],] / Total Credits $ 274.[right edge cut] / Taken Debits $ 615.68, leaves in the hands / of the administrator the sum of $ 340[right edge cut] / [bottom line clipped, unresolvable flourishes]",
+    "confidence": "medium",
+    "run_id": "nh1854-h576-balance__cowork-fable__20260909_204048",
+    "ts": "20260909_204048",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h576-balance#r2",
+  "target_id": "nh1854-h576-balance",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img331.jpg",
+   "base": null,
+   "region": [
+    520,
+    630,
+    2010,
+    300
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "\"at [5] per cent  13.09 / Total Credits $274.83 / T[a]ken Debits $615.68, leaves in the hands / of the administrator the sum of $340.85 — / A. Wa[k]e P. [unresolvable]\"",
+    "confidence": "high",
+    "run_id": "nh1854-h576-balance__cowork-opus__20260909_205911",
+    "ts": "20260909_205911",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "at [5?] per cent 13,09 / Total Credits $274,83 / Taken Debits $615.68, leaves in the hands / of the administrator the sum of $340,85 / [signature, clipped:] A. Wa[k]e P. [J/S][?]e[?]e",
+    "confidence": "high",
+    "run_id": "nh1854-h576-balance__cowork-fable__20260909_205912",
+    "ts": "20260909_205912",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h576-certificate#r1",
+  "target_id": "nh1854-h576-certificate",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img331.jpg",
+   "base": null,
+   "region": [
+    320,
+    950,
+    2100,
+    560
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "State of Kentucky / Jessamine County Court Sct̄ March Court 185[2] / I certify that the foregoing settlement with the adm[r] of Nathan Hunter dec[d] having been returned & laid ov[er] one Court for exceptions [&] none being taken, was at th[e] present Term, approved [&] confirmed & ordered to record / [—]is with this Certificate duly recorded in my office / M[.] T[.] Lowry [C.J.C.C.]",
+    "confidence": "medium",
+    "run_id": "nh1854-h576-certificate__cowork-opus__20260909_204048",
+    "ts": "20260909_204048",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "State of Kentucky / Jessamine County Court S[c]t March Court 185[2] / I certify that the foregoing settlement with the adm[...] / of Nathan Hunter dec[d] having been returned & laid ov[er] / one Court for exceptions & none being taken, was at th[e] / present Term, approved confirmed & ordered to record / & is with [t]his certificate duly recorded in my office / M. T. Lowry c. j. c. c[.]",
+    "confidence": "medium",
+    "run_id": "nh1854-h576-certificate__cowork-fable__20260909_204049",
+    "ts": "20260909_204049",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1854-h576-certificate#r2",
+  "target_id": "nh1854-h576-certificate",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img331.jpg",
+   "base": null,
+   "region": [
+    500,
+    930,
+    2030,
+    590
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "State of Kentucky / Jessamine County Court Sc[t] March Court 185[4] — I certify that the foregoing settlement with the adm[r] of Nathan Hunter dec[d] having been returned & laid over one Court for Exceptions & none being taken, was at the present Term, approved confirmed & ordered to record & is with this Certificate duly recorded in my Office — M. T. Lowry C.J.C.C.",
+    "confidence": "medium",
+    "run_id": "nh1854-h576-certificate__cowork-opus__20260909_205913",
+    "ts": "20260909_205913",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "State of Kentucky / Jessamine County Court Sct March Court 1854 / I certify that the foregoing settlement with the adm[r] / of Nathan Hunter dec[d] having been returned & laid over / one Court for exceptions & none being taken, was at the / present Term, approved confirmed & ordered to record / & is with this certificate duly recorded in my office / M. T. Lowry c.j.c.c.",
+    "confidence": "high",
+    "run_id": "nh1854-h576-certificate__cowork-fable__20260909_205913",
+    "ts": "20260909_205913",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1855-i237-distribution#r1",
+  "target_id": "nh1855-i237-distribution",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img492.jpg",
+   "base": null,
+   "region": [
+    2660,
+    2290,
+    1560,
+    930
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Al[s]o Do / Distributed to R C Fain / W[m] Gibney / John Burdine / Atha Hunter / Ma[r]tin Fain / R C Fain / W[m] Hunter / John Burdine / Ma[r]tin Fain / John Cobb / W[m] Gibney / Amount of Credits Carried over",
+    "confidence": "medium",
+    "run_id": "nh1855-i237-distribution__cowork-opus__20260909_204051",
+    "ts": "20260909_204051",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[C]l[k]s Do; Distributed to R C Fain; Wm Gibney; John Burdine; Atha Hunter; Mastin Fain; R C Fain; Wm Hunter; John Burdine; Mastin Fain; John Cobb; Wm Gibney; Amount of credits carried over",
+    "confidence": "high",
+    "run_id": "nh1855-i237-distribution__cowork-fable__20260909_204052",
+    "ts": "20260909_204052",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1855-i237-distribution#r2",
+  "target_id": "nh1855-i237-distribution",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img492.jpg",
+   "base": null,
+   "region": [
+    2900,
+    2250,
+    2312,
+    1010
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Clk[s] Do 14 1 90 / Distributed to R. C. Fain 15 8 50 / W[m] [G]ibney 16 7 50 / John Burdine 17 40 00 / A[l]tha Hunter 18 113 00 / Martin Fain 19 30 00 / R. C. Fain 20 3 00 / W[m] Hunter 21 3 00 / John Burdine 22 3 00 / Martin Fain 23 3 00 / John Cobb 24 13 25 / W[m] [G]ibney 25 3 00 / Amount of Credits carried over $196 33 1/2 / Amount [Credits] brought forward [clipped]",
+    "confidence": "medium",
+    "run_id": "nh1855-i237-distribution__cowork-opus__20260909_205916",
+    "ts": "20260909_205916",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Cl[k]s Do 14 1.90 / Distributed to R C Fain 15 8.50 / Wm Gibney 16 7.50 / John Burdine 17 40.00 / Atha Hunter 18 113.00 / Mastin Fain 19 30.00 / R C Fain 20 3.00 / Wm Hunter 21 3.00 / John Burdine 22 3.00 / Mastin Fain 23 3.00 / John Cobb 24 13.25 / Wm Gibney 25 3.00 / Amount of credits carried over $196.33½ / Amount credit[s] brought Forward [clipped, figures unresolvable]",
+    "confidence": "high",
+    "run_id": "nh1855-i237-distribution__cowork-fable__20260909_205916",
+    "ts": "20260909_205916",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1855-i237-heading#r1",
+  "target_id": "nh1855-i237-heading",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img492.jpg",
+   "base": null,
+   "region": [
+    2660,
+    840,
+    2250,
+    260
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "September 27th 1855 / A Settlement this day made with Ma[s/r]tin Hunter Admr of / [N]athan Hunters Decd Estate, agreeably to a notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1855-i237-heading__cowork-opus__20260909_204050",
+    "ts": "20260909_204050",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "September 27th 1855 / A settlement this day made with Ma[r/s]tin Hunter Admr of / Nathen Hunters Decd Estate, agreeably to a notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1855-i237-heading__cowork-fable__20260909_204051",
+    "ts": "20260909_204051",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1855-i237-heading#r2",
+  "target_id": "nh1855-i237-heading",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img492.jpg",
+   "base": null,
+   "region": [
+    2900,
+    830,
+    2312,
+    290
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "September 27th 1855 / A Settlement this day made with Martin Hunter Admr of Nath[e]n Hunters Dec[d] Estate, agreably to a notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1855-i237-heading__cowork-opus__20260909_205914",
+    "ts": "20260909_205914",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "September 27th 1855 / A Settlement this day made with Martin Hunter Admr of / [N]athen Hunters Decd Estate, agreeably to a notice herewith filed",
+    "confidence": "medium",
+    "run_id": "nh1855-i237-heading__cowork-fable__20260909_205915",
+    "ts": "20260909_205915",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1855-i238-certificate#r1",
+  "target_id": "nh1855-i238-certificate",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img493.jpg",
+   "base": null,
+   "region": [
+    320,
+    835,
+    2100,
+    440
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Jessamine County Court Sct November Court 1855~ / I Certify that the foregoing Settlement with [N]athan Hunte[—cut] having been returned noted & laid over one Court for Exceptions t[—cut] taken was at this Term approved and Confirmed by the Court an[—cut] to record and is with this Certificate duly recorded in my Of[—cut] / M. [T]. Lowry[—cut]",
+    "confidence": "medium",
+    "run_id": "nh1855-i238-certificate__cowork-opus__20260909_204053",
+    "ts": "20260909_204053",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Jessamine County Court Sct November Court 1855 ~ / I certify that the foregoing Settlement with Nathan Hunte[r] / having been returned noted & laid over one Court for Exceptions & [cropped] / taken was at this Term approved and Confirmed by the Court an[d] / to record and is with this certificate duly recorded in my Of[fice] / M. [T/J]. Lowry",
+    "confidence": "high",
+    "run_id": "nh1855-i238-certificate__cowork-fable__20260909_204054",
+    "ts": "20260909_204054",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "nh1855-i238-certificate#r2",
+  "target_id": "nh1855-i238-certificate",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img493.jpg",
+   "base": null,
+   "region": [
+    620,
+    700,
+    2080,
+    610
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "State of Kentucky / Jessamine County Court Sct November Court 1855~ / I Certify that the foregoing Settlement with Nathan Hunter Admr having been returned noted & laid over one Court for Exceptions & none being taken was at this Term approved and Confirmed by the Court and ordered to record and is with this Certificate duly recorded in my Office — M. T. Lowry C.J.C.C.",
+    "confidence": "high",
+    "run_id": "nh1855-i238-certificate__cowork-opus__20260909_205917",
+    "ts": "20260909_205917",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "State of Kentucky / Jessamine County Court Sct November Court 1855~ / I certify that the foregoing Settlement with Nathan Hunter Admr / having been returned noted & laid over one Court for Exceptions & none being / taken was at this Term approved and confirmed by the Court and ordered / to record and is with this certificate duly recorded in my Office / M. [T/F]. Lowry C.J.C.C.",
+    "confidence": "high",
+    "run_id": "nh1855-i238-certificate__cowork-fable__20260909_205918",
+    "ts": "20260909_205918",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p100-r42-nameage#r1",
+  "target_id": "p100-r42-nameage",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    880,
+    3862,
+    830,
+    96
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "35 36 Knotts Joseph W M 38",
+    "confidence": "high",
+    "run_id": "p100-r42-nameage__cowork-opus__20260911_020654",
+    "ts": "20260911_020654",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "35 36 Knotts Joseph W M 38",
+    "confidence": "high",
+    "run_id": "p100-r42-nameage__cowork-fable__20260911_020655",
+    "ts": "20260911_020655",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p100-r42-nativ#r1",
+  "target_id": "p100-r42-nativ",
+  "round": 1,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    2990,
+    3862,
+    830,
+    96
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Indiana, unresolvable, unresolvable",
+    "confidence": "low",
+    "run_id": "p100-r42-nativ__cowork-opus__20260911_020653",
+    "ts": "20260911_020653",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Indiana, Del., Del.",
+    "confidence": "medium",
+    "run_id": "p100-r42-nativ__cowork-fable__20260911_020654",
+    "ts": "20260911_020654",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p100-r42-nativ#r2",
+  "target_id": "p100-r42-nativ",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/n11/knotts_1880_rush.jpg",
+   "base": null,
+   "region": [
+    3330,
+    3852,
+    470,
+    108
+   ],
+   "scale": 8,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Del. | Del. (both cells the same word)",
+    "confidence": "medium",
+    "run_id": "p100-r42-nativ__cowork-opus__20260911_031258",
+    "ts": "20260911_031258",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Del. Del. (both cells the same word)",
+    "confidence": "medium",
+    "run_id": "p100-r42-nativ__cowork-fable__20260911_031259",
+    "ts": "20260911_031259",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p469-tA#r1",
+  "target_id": "p469-tA",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n11/mary_hunter_will_1857.jpg",
+   "base": null,
+   "region": [
+    2975,
+    1535,
+    2045,
+    180
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "interest in the land on which I now reside, with my two sis- / -ters Nancy Giboney and Hannah Hunter which is undived, the",
+    "confidence": "medium",
+    "run_id": "p469-tA__cowork-opus__20260911_004101",
+    "ts": "20260911_004101",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "interest in the land on which I now reside, with my two sis- / ters Nancy Giboney and Hannah. Hunter which is undivided [minims compressed; visibly \"undived\"], the",
+    "confidence": "medium",
+    "run_id": "p469-tA__cowork-fable__20260911_004103",
+    "ts": "20260911_004103",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p469-tB#r1",
+  "target_id": "p469-tB",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n11/mary_hunter_will_1857.jpg",
+   "base": null,
+   "region": [
+    3391,
+    1574,
+    195,
+    130
+   ],
+   "scale": 6,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "unresolvable (skeleton: capital G + looped ascender (b/l/h) + two unresolved minim letters + e + y)",
+    "confidence": "low",
+    "run_id": "p469-tB__cowork-opus__20260911_004105",
+    "ts": "20260911_004105",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Giboney",
+    "confidence": "medium",
+    "run_id": "p469-tB__cowork-fable__20260911_004106",
+    "ts": "20260911_004106",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p469-tD#r1",
+  "target_id": "p469-tD",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n11/mary_hunter_will_1857.jpg",
+   "base": null,
+   "region": [
+    2975,
+    1640,
+    2045,
+    130
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "amount is about forty seven acres. my interest is one third of",
+    "confidence": "high",
+    "run_id": "p469-tD__cowork-opus__20260911_004108",
+    "ts": "20260911_004108",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "amount is about forty seven acres. my interest is one third of",
+    "confidence": "high",
+    "run_id": "p469-tD__cowork-fable__20260911_004111",
+    "ts": "20260911_004111",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "p469-tF#r1",
+  "target_id": "p469-tF",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/n11/mary_hunter_will_1857.jpg",
+   "base": null,
+   "region": [
+    2975,
+    1955,
+    2045,
+    180
+   ],
+   "scale": 3,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Gibney. Given under my hand and seal, this 4th day of April 1857. {Seal}",
+    "confidence": "medium",
+    "run_id": "p469-tF__cowork-opus__20260911_004113",
+    "ts": "20260911_004113",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Giboney. Given under my hand and seal, this 4th day of April 1857",
+    "confidence": "high",
+    "run_id": "p469-tF__cowork-fable__20260911_004115",
+    "ts": "20260911_004115",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-age#r1",
+  "target_id": "rt21-age",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    376,
+    1085,
+    1044,
+    105
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "AGE 54 Years / 6 Months / 0 Days (54 under \"Years\", 6 under \"Months\", 0 under \"Days\"; Days figure alternative = 6; \"If LESS than 1 day\" hrs/min blanks empty)",
+    "confidence": "medium",
+    "run_id": "rt21-age__cowork-fable__20260909_234258",
+    "ts": "20260909_234258",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "AGE row - Years: 54 (first digit 5, alt 8); Months: 6; Days: 0 (alt 6); \"If LESS than 1 day ... hrs ... min\" box blank",
+    "confidence": "medium",
+    "run_id": "rt21-age__cowork-opus__20260909_234258",
+    "ts": "20260909_234258",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-birthplace#r1",
+  "target_id": "rt21-birthplace",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    660,
+    1420,
+    780,
+    84
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Windfall, Ind.",
+    "confidence": "high",
+    "run_id": "rt21-birthplace__cowork-fable__20260909_234254",
+    "ts": "20260909_234254",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Windfall, Ind.",
+    "confidence": "high",
+    "run_id": "rt21-birthplace__cowork-opus__20260909_234254",
+    "ts": "20260909_234254",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-burial#r1",
+  "target_id": "rt21-burial",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    335,
+    1898,
+    1165,
+    94
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "alexandria [unresolved] View Cemetery, Date May 29 1937 (\"19\" printed, \"37\" written)",
+    "confidence": "medium",
+    "run_id": "rt21-burial__cowork-opus__20260909_234258",
+    "ts": "20260909_234258",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "alexandria ; [1 word unresolved - capitalised, ~3-4 letters, capital stem visible, P/R/F not separable] View Cemetery ; Date May 29 19 37",
+    "confidence": "medium",
+    "run_id": "rt21-burial__cowork-fable__20260909_234259",
+    "ts": "20260909_234259",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-father-name#r1",
+  "target_id": "rt21-father-name",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    580,
+    1488,
+    840,
+    96
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Gilbert Kilgore",
+    "confidence": "medium",
+    "run_id": "rt21-father-name__cowork-opus__20260909_234252",
+    "ts": "20260909_234252",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Hilbert Kilgore",
+    "confidence": "medium",
+    "run_id": "rt21-father-name__cowork-fable__20260909_234252",
+    "ts": "20260909_234252",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-informant#r1",
+  "target_id": "rt21-informant",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    595,
+    1776,
+    905,
+    96
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Imogene Fleen[e]r",
+    "confidence": "medium",
+    "run_id": "rt21-informant__cowork-opus__20260909_234255",
+    "ts": "20260909_234255",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Imogene Fleenor",
+    "confidence": "medium",
+    "run_id": "rt21-informant__cowork-fable__20260909_234255",
+    "ts": "20260909_234255",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-mother-maiden#r1",
+  "target_id": "rt21-mother-maiden",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    640,
+    1626,
+    780,
+    90
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Mary Miser",
+    "confidence": "medium",
+    "run_id": "rt21-mother-maiden__cowork-fable__20260909_234253",
+    "ts": "20260909_234253",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Mary Miser",
+    "confidence": "high",
+    "run_id": "rt21-mother-maiden__cowork-opus__20260909_234253",
+    "ts": "20260909_234253",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt21-spouse#r1",
+  "target_id": "rt21-spouse",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt21/elmer_dc1937.jpg",
+   "base": null,
+   "region": [
+    600,
+    950,
+    805,
+    112
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Laura Kilgore",
+    "confidence": "medium",
+    "run_id": "rt21-spouse__cowork-fable__20260909_234256",
+    "ts": "20260909_234256",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Laura Kilgore",
+    "confidence": "medium",
+    "run_id": "rt21-spouse__cowork-opus__20260909_234256",
+    "ts": "20260909_234256",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt23-line67-head#r1",
+  "target_id": "rt23-line67-head",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1763,
+    1140,
+    57
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Leer, Charles M — Head — W — M — Oct. — 1848 — 51 — M — [10 in the following column]",
+    "confidence": "high",
+    "run_id": "rt23-line67-head__cowork-opus__20260909_235850",
+    "ts": "20260909_235850",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Leer, Charles M | Head | W | M | Oct | 1848 | 51 | M | 10",
+    "confidence": "medium",
+    "run_id": "rt23-line67-head__cowork-fable__20260909_235851",
+    "ts": "20260909_235851",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt23-line68-wife#r1",
+  "target_id": "rt23-line68-wife",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1816,
+    1140,
+    56
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[ditto rule - surname repeats], Mary J.; Wife; W; F; Aug; 1851; 48; M; 10; 4",
+    "confidence": "high",
+    "run_id": "rt23-line68-wife__cowork-opus__20260909_235851",
+    "ts": "20260909_235851",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "surname=ditto rule, Mary J., Wife, W, F, Aug, 185[1/7] (1851 arithmetically consistent with age), 48, M, 10, 4",
+    "confidence": "medium",
+    "run_id": "rt23-line68-wife__cowork-fable__20260909_235852",
+    "ts": "20260909_235852",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt23-line71-joseph#r1",
+  "target_id": "rt23-line71-joseph",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    1966,
+    1140,
+    56
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Kilg[ore] Joseph / Step-son / W / M / June / 1878 / 21 / S",
+    "confidence": "medium",
+    "run_id": "rt23-line71-joseph__cowork-opus__20260909_235852",
+    "ts": "20260909_235852",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Kil[g/c]ore Joseph; Step-son; W; M; June; 18[9/7]8; 21; S",
+    "confidence": "medium",
+    "run_id": "rt23-line71-joseph__cowork-fable__20260909_235853",
+    "ts": "20260909_235853",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "rt23-line72-elmer#r1",
+  "target_id": "rt23-line72-elmer",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/rt23/cen1900_pipecreek_leer.jpg",
+   "base": null,
+   "region": [
+    440,
+    2018,
+    1140,
+    55
+   ],
+   "scale": 2,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "surname=ditto rule; given name Elmer; Step-son; W; M; Nov.; 1882; 17; S",
+    "confidence": "high",
+    "run_id": "rt23-line72-elmer__cowork-fable__20260909_235854",
+    "ts": "20260909_235854",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[surname = ditto rule, not written] Elmer; Step-son; W; M; Nov.; 1882; 17; S",
+    "confidence": "high",
+    "run_id": "rt23-line72-elmer__cowork-opus__20260909_235854",
+    "ts": "20260909_235854",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "s1q1#r4",
+  "target_id": "s1q1",
+  "round": 4,
+  "rounds_on_target": 4,
+  "target_spec": {
+   "image": "scratch/matricula/216_folio97_1777.jpg",
+   "base": null,
+   "region": [
+    1840,
+    1015,
+    980,
+    245
+   ],
+   "scale": 4,
+   "padded": false
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Ibidem 6 Febr. nata est Anna Dorothea, Kaspari Brünner et Agnetis natae Heinleinin conjugum filia legitima, levante Anna [surname unresolvable]",
+    "confidence": "medium",
+    "run_id": "r0484_20260914_194609",
+    "ts": "20260914_194609",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[?]Kaspar Gerhard ... / b[?]aptisante ut supra[?]. / Ibidem 6 Febr: nata est Anna Dorothea / Kaspari Grünner[?] et Annae natae / Heinleinin[?] cōjugum filiā legitima / Levante Anna Endressin[?] Solutā[?] / [partial: ... Anna ...]",
+    "confidence": "medium",
+    "run_id": "r0485_20260914_194609",
+    "ts": "20260914_194609",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1848-will-daughters#r1",
+  "target_id": "sh1848-will-daughters",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img644.jpg",
+   "base": null,
+   "region": [
+    596,
+    426,
+    1988,
+    263
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "being of sound minde but feble in body do divise this my last Will and Testament, Towit, I wish Nancy [surname unresolved, Gib + vowel + nasal] Mary Hunter and Hannah Hunter to Retain possision of the place during their life time, and at their death the place must be sold and",
+    "confidence": "medium",
+    "run_id": "sh1848-will-daughters__cowork-opus__20260907_194206",
+    "ts": "20260907_194206",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "being of sound minde but feble in body do devise this my / last Will and Testament, Towit, I wish Nancy Gibony Mary / Hunter and Hannah Hunter to retain possission of the place during / their life time, and at their death the place must be sold and",
+    "confidence": "medium",
+    "run_id": "sh1848-will-daughters__cowork-fable__20260907_194207",
+    "ts": "20260907_194207",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1848-will-relword#r1",
+  "target_id": "sh1848-will-relword",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img644.jpg",
+   "base": null,
+   "region": [
+    865,
+    1065,
+    350,
+    170
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "my Law",
+    "confidence": "medium",
+    "run_id": "sh1848-will-relword__cowork-opus__20260907_194212",
+    "ts": "20260907_194212",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "my saw",
+    "confidence": "high",
+    "run_id": "sh1848-will-relword__cowork-fable__20260907_194213",
+    "ts": "20260907_194213",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1848-will-testator#r2",
+  "target_id": "sh1848-will-testator",
+  "round": 2,
+  "rounds_on_target": 2,
+  "target_spec": {
+   "image": "scratch/jess_pr_FG_img644.jpg",
+   "base": null,
+   "region": [
+    624,
+    314,
+    1902,
+    127
+   ],
+   "scale": 3,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Know all men by these presents that I Samuel Hunter Senr",
+    "confidence": "medium",
+    "run_id": "sh1848-will-testator__cowork-opus__20260907_194204",
+    "ts": "20260907_194204",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Know all men by these presents that I Samuel Hunten Senr",
+    "confidence": "medium",
+    "run_id": "sh1848-will-testator__cowork-fable__20260907_194205",
+    "ts": "20260907_194205",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1850-h108-account#r1",
+  "target_id": "sh1850-h108-account",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2314,
+    434,
+    2912,
+    1972
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "The following settlement was this day made with Samuel / R Hunter admr of the estate of Samuel Hunter decd — / Admr [   ] Dr / To amt of sale Bill $271 89¾ / „ amt of Note on A A Millen, 13,,71$ 13 71 / Contra Cr / By John Bryant medical bill No 1 9 00 / „ Saml N[?] Moseley &Co acct Rect 2 3 20 / „ J C Christophen[?] Rect 3 3 00 / „ Isaac Sparks Curding[?] act & Rect 4 3 97 / „ J & J Wallers acct & Rect 5 18 00 / „ Masters & Hendrix acct & Rect 6 1 37 / „ Anthony Phelps acct 7 2 50 / „ Dudlay Portwood acct & Rect 8 5 27 / „ David Arm[?]a rect for note & Int 9 60 53 / „ 2 Comrs fees for this settlement 3 00 / $285 63[?]¾ 109 84 / By 5 per Cent on $109,84 Cts 5 49 / „ Deduct disbursments 115 33 115 33 / Balance in Admr hands — $170 27¾ / Jessamine County Sct / We Certify that the fore going settlement is correctly made to the / best of our Knowledge & belief — Given under our hand this / 25th day of March 1850 — Wm J Scott } / H C Henggin[s?] } Comrs",
+    "confidence": "medium",
+    "run_id": "sh1850-h108-account__cowork-opus__20260908_034415",
+    "ts": "20260908_034415",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "the Guardian of Mary C Cravens, having laid over one term / no exceptions being taken thereto, was at this Court ap= / proved & confirmed & ordered by the Court to be recorded, / which is done —— Att Dan B, Price, c, J,c,c ~ / The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter decd — / Admr Dr. / To amt of sale Bill … $271 89 3/4 / \" amt of Note on A A Miller, 13,71$ … 13 71. / Contra Cr / By John Bryant medical bill … No 1 … 9 00 / \" Saml H Ma[?]sela[?]y & Co acct Rect … 2 … 3 20 / \" J[?] C Christopher Rect … 3 … 3 00 / \" Isaac Sparks Cu[?]rding acct & Rect … 4 … 3 97 / \" P[?] & J[?] Wallers acct & Rect … 5 … 18 00 / \" Masters & He[?]ndrix acct & Rect … 6 … 1 37 / \" Anthony Phelpss acct … 7 … 2 50 / \" Dudla[?]y Portwood acct & Rect … 8 … 5 27 / \" David Am[?]d[?]a Rect for note & Int … 9 … 60 53 / \" 2 Comrs fees for this Settlement … 3 00 / $285 [?]3 3/4 … 109 84 / By 5 pr Comr on $109,84 cts … 5 49 / Deduct disbursments … 115 33 … 115 33 / Balance in Admr hands — … $170 27 3/4 / Jessamine County Sct / We Certify that the foregoing settlement is correctly made to the / best of our Knowledge & belief - Given under our hand this / 25th day of March 1850 — Wm Scott } Comrs / H C Hu[?]ggins } / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afsd / [final line cut off at bottom edge, not legible]",
+    "confidence": "medium",
+    "run_id": "sh1850-h108-account__cowork-fable__20260908_034418",
+    "ts": "20260908_034418",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1850-h108-certificates#r1",
+  "target_id": "sh1850-h108-certificates",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2458,
+    1698,
+    2624,
+    1274
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[top line cut off by image edge — illegible] / [right margin figures] $285.6[3?]¾ [struck] | $109 84 | 5-49 | 115-33 | 115 33 | $170 27¾ / By 5 ᵽr Comˢ on $109,84 Cts / 1 Deduct disbursments / Balance in Admr hands – / Jessamine County Sct / We Certify that the fore going Settlement is Correctly made to the / best of our Knowledged & belief – Given under our hand this / 25ᵗʰ day of March 1850 – [signed] Wm Scott } Comrs / H C Huggins / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afsᵈ / do Certify that the foregoing Settlement with the Admr of / Saml Hunter decᵈ having laid over one Court, and no exceptions / being taken thereto, was at this term approved & Confirmed / and ordered by the Court to be recorded – Which is done – / Att Dan̲ B Price, C J C C / The following Settlement was this day made with Malinda / Burdine admrx [of struck through] and John Burdine Burdine admr of Lindsay / Burdine decᵈ towit – / To amt of the P[?]… $[?]68 1[?] [line cut off at bottom edge]",
+    "confidence": "medium",
+    "run_id": "sh1850-h108-certificates__cowork-opus__20260908_034421",
+    "ts": "20260908_034421",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[top line cut off, unreadable] $285 [6?]3 3/4 // 109 84 / By 5 pr Com^r[?] on $109,84 cts — 5 49 / Deduct disbursments — 115 33 (ticked) 115 33 / Balance in Adm^r hands — $170 27 3/4 / Jessamine County Sct / We Certify that the foregoing settlement is correctly made to the / best of our Knowledged & belief — Given under our hand this / 25th day of March 1850 — Wm Scott } Comrs — / H C Huggins } / Jessamine County Sct May Court 1850 / I Daniel B Price Clerk of the County Court for the County afs^d / do Certify that the foregoing settlement with the Adm^r — of / Sam^l Hunter dec^d having laid over one Court, and no exceptions / being taken thereto, was at this term approved & confirmed / and ordered by the Court to be recorded — Which is done — / Att Dan, B, Price, c, J c c, ~ / [✓] The following settlement was this day made with Malinda / Burdine adm^rx [of, struck through] and John Burdine [Burdine, struck through] adm^r — of Lindsay / Burdine dec^d towit — / [bottom line cut off, upper halves only] To am^t of Sale[?] Bill[?] … $258 13",
+    "confidence": "high",
+    "run_id": "sh1850-h108-certificates__cowork-fable__20260908_034423",
+    "ts": "20260908_034423",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1850-h108-heading#r1",
+  "target_id": "sh1850-h108-heading",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img087.jpg",
+   "base": null,
+   "region": [
+    2659,
+    629,
+    2222,
+    297
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter dec.d",
+    "confidence": "high",
+    "run_id": "sh1850-h108-heading__cowork-opus__20260908_034411",
+    "ts": "20260908_034411",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "The following settlement was this day made with Samuel / R Hunter admrs of the estate of Samuel Hunter decd —",
+    "confidence": "high",
+    "run_id": "sh1850-h108-heading__cowork-fable__20260908_034413",
+    "ts": "20260908_034413",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1851-h328-credits#r1",
+  "target_id": "sh1851-h328-credits",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2299,
+    2709,
+    2582,
+    1172
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "The paid accounts and settled Stated as follows: / Debits; [column headings: $ C $ C] / To Amount of ballanced On Settlement made / by Commiſsioners March 25th 1850. — 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 1[?]. — 33 | 00 / ″ Archibald [G?]oin — 2 — 33 | 00 / ″ Harrison Posey — 3 — 33 | 00 / ″ Enoch Hunter — 4 — 33 | 00 / ″ Jeſsa Hunter — 5 — 33 | 00 / ″ Clerks Fee Bill — 6 — | 89 / My fee for this Settlement.(paid) — 7 — 1 | 50 / [struck through: By 5[?] percent Commiſsioners 167.39] — $167. | 39 / ″ 5 per Cent Commiſsion on $167.39 — 8 | 36 3/4 / [total] $175. | 75 3/4",
+    "confidence": "medium",
+    "run_id": "sh1851-h328-credits__cowork-opus__20260908_034401",
+    "ts": "20260908_034401",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "The said accounts ar[e?] settled Stated as follows: / Debits: [$ c $ c] / To Amount of ballanc[e?] On Settlement made / by Commissioners March 25.th 1850. [170 | 27 3/4] / Credits: / By distributed to Daniel Hunter Vouch N.o 1. [33 | 00] / \" Archibald Go[e?]in 2 [33 | 00] / \" Harrison Posey 3 [33 | 00] / \" Enoch Hunter 4 [33 | 00] / \" Jessa Hunter 5 [33 | 00] / \" Clerks Fee Bill 6 [ | 89] / My fee for this Settlement.(paid) 7 [1 | 50] / [STRUCK THROUGH:] By 5 percent Commissioner[s?] [$?]167.39 [$ 167. | 39] / \" 5 per Cent Commission on $167. 39. [8 | 36 3/4] / [total] [$ 175. | 75 3/4]",
+    "confidence": "medium",
+    "run_id": "sh1851-h328-credits__cowork-fable__20260908_034403",
+    "ts": "20260908_034403",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1851-h328-debits#r1",
+  "target_id": "sh1851-h328-debits",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2446,
+    2596,
+    2288,
+    458
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "[illegible] persons Resident in this County to be Commissioned / are interested in the Estate of the decedant: / . The said accounts and settled &Stated as follows: / Debits: / To Amount of ballanced On Settlement made / by Commissioners March 25th 1850. | 170 | 27 3/4 / Credits: / By distributed to Daniel Hunter Vouchr No 7. | 33 | 00",
+    "confidence": "medium",
+    "run_id": "sh1851-h328-debits__cowork-opus__20260908_034356",
+    "ts": "20260908_034356",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "[?] persons Resident in this County to be summoned / as interested in the Estate of the decedant: / . The said accounts are settled & Stated as follows: / Debits: [column headings: $ c $ c] / To Amount of ballance On Settlement made / by Commissioners March 25.th 1850. [170 | 27 3/4] / Credits: / By distributed to Daniel Hunter Vouchr N.o 7. [33 | 00] [small tick in last column]",
+    "confidence": "high",
+    "run_id": "sh1851-h328-debits__cowork-fable__20260908_034358",
+    "ts": "20260908_034358",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1851-h328-heading#r1",
+  "target_id": "sh1851-h328-heading",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img204.jpg",
+   "base": null,
+   "region": [
+    2418,
+    2238,
+    2344,
+    594
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "Nov.r 4th 1851. = Samuel R[?]. Hunter Admr of Samuel / Hunter dec.d this day made application to Settle / his accounts of the said administration and there being / no person Resident in this County to be Summoned / as interested in the Estate of the decedant: / . The Said accounts and Settled & Stated as follows: / Debits:",
+    "confidence": "high",
+    "run_id": "sh1851-h328-heading__cowork-opus__20260908_034351",
+    "ts": "20260908_034351",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "Nov^r 4^th 1851. = Samuel R. Hunter Adm^r of Samuel / Hunter dec^d. this day made application to settle / his accounts of the said administration and there being / no person resident in this County to be summoned / as interested in the Estate of the decedant: / . The said accounts ard settled & stated as follows: / Debits: / [next line cut off — unresolvable]",
+    "confidence": "high",
+    "run_id": "sh1851-h328-heading__cowork-fable__20260908_034354",
+    "ts": "20260908_034354",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ },
+ {
+  "pair_id": "sh1851-h329-certificate#r1",
+  "target_id": "sh1851-h329-certificate",
+  "round": 1,
+  "rounds_on_target": 1,
+  "target_spec": {
+   "image": "scratch/jess_pr_HI_img205.jpg",
+   "base": null,
+   "region": [
+    128,
+    0,
+    2724,
+    1122
+   ],
+   "scale": 2,
+   "padded": true
+  },
+  "question_declares_fields": null,
+  "answers": [
+   {
+    "reader": "cowork-opus",
+    "family": "opus",
+    "answer": "329. The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P.J.J.C.C, / State of Kentuchey / Jessamine County Court Set: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd, h[?][?]eing laid over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M.T. Lowry C.J.C.C. / [below rule, next entry] Leonard Caſsell & Samuel H Lewis Erecutors of Abram Caſsell Decd. / [clipped line, letter-tops only] ... Summons to attend Settlem[ent] / [facing page number at right edge] 330.",
+    "confidence": "medium",
+    "run_id": "sh1851-h329-certificate__cowork-opus__20260908_034405",
+    "ts": "20260908_034405",
+    "uncontrolled": false
+   },
+   {
+    "reader": "cowork-fable",
+    "family": "fable",
+    "answer": "329. / The Debits deducted from the Credits leaves the ballance of / in favor of the admr. of $5:48 / A. Wake P, J, J, C, C, / State of Kentuckey / Jessamine County Court Sct: December Court 1851. / I certify that the foregoing Settlement with the Admr. of Saml. Hu= / nter decd. having laid Over One Court for exceptions and none being taken / was at this Court approved Confirmed and Ordered to reccord which with / this Certificate is duly recorded in my Office / M. T. Lowry c. J. c. c. / [double rule] / [check-mark] Leonard Capell & Samuel H Lewis Executors of Abram Capell Decd. / [cut off at bottom edge] i[?] [?] [?] Summons to attend Settlement[?] / [right edge, facing page: 330. + unreadable cut-off fragments]",
+    "confidence": "high",
+    "run_id": "sh1851-h329-certificate__cowork-fable__20260908_034408",
+    "ts": "20260908_034408",
+    "uncontrolled": false
+   }
+  ],
+  "hand_verdict": null,
+  "hand_reason": null
+ }
+]

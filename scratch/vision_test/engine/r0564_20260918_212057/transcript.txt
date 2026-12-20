@@ -1,0 +1,48 @@
+## What I actually had to work with
+
+Only one file was named and only one exists at the path I was given: `item.jpg`. There were no CONTROL images (the list in the prompt was empty) and there is no `t1.jpg`. I read `item.jpg` twice and am treating it as the target line. No control calibration was possible — that limits what I can claim below.
+
+## Edges / cropping
+
+- **Top edge: cut.** The upper ~15% of the frame contains the bottoms of a *previous* line of writing (descenders and a few letter bodies), sliced off by the frame. Nothing there is reliably transcribable — I can see a word ending in a looped descender, a small "of"-like pair, and further strokes, but I will not guess at them.
+- **Left edge: cut**, and critically: **no printed label text is visible anywhere in this crop.** The left portion contains only a long diagonal pen stroke rising from the lower-left corner and the two horizontal rule lines. So I cannot give you "the printed label exactly as printed" — it is not in the pixels. That is a finding, not an omission.
+- **Right edge: cut or nearly so.** The final flourish of the second word runs to within a few pixels of the right border, and there is a separate ink mark at the bottom-right that is sliced by the frame.
+- Two horizontal ruled lines cross the image; the entry is written on the lower one and rides above/through it.
+
+## Number of words in the entry
+
+**Two.**
+
+## Letter-by-letter transcription
+
+**Word 1** (positions left to right):
+1. `J[?]` — large capital, see shape notes
+2. `o` — closed, ink-filled oval at x-height; confident
+3. `h` — tall closed ascender loop dropping to a shoulder; confident
+4. `n[?]` / `u[?]` — one or two minim arches; the stroke count here is genuinely ambiguous because the ink blots where the arches meet. If two minims, `n`; if three, this could carry an extra `u`/`i`.
+5. a long flat exit stroke leaving the word at x-height — I cannot tell whether it is a terminal `s`-less flourish or carries a final letter.
+
+So: **J[?]ohn[?u?] + possible unread terminal stroke.**
+
+**Word 2** — this is where I stop being able to deliver letters honestly:
+1. `K[?]/H[?]/N[?]` — large capital, see shape notes; a long horizontal stroke sweeps over the whole word from this letter, and I cannot tell whether that stroke is part of the capital, a `t`-crossbar belonging to a later letter, or a pure flourish. That ambiguity contaminates every reading downstream.
+2. `e[?]/i[?]` — a small tight loop or a pinched `e`
+3. `l[?]/t[?]` — a tall stroke reaching the crossbar height
+4. `t[?]/s[?]` — a narrow wedge with a sharp top
+5. `o[?]/e[?]` — small rounded body, partly filled with ink
+6. `n[?]` — final arch
+7. a long terminal flourish descending well below the baseline and curling left
+
+Rendered in your notation: **`[K?H?N?][e?i?][l?t?][t?s?][o?e?]n`** followed by a flourish. I can count roughly six letter-bodies after the capital, but the microfilm blooming has merged several junctions and I will not pick between them to produce a surname I recognise. Several familiar names would fit these strokes; that is exactly why I'm not choosing one.
+
+## Shape of the first letter of each word (strokes only, no letter claims)
+
+**Word 1, initial:** The stroke begins at the upper left as a broad, almost horizontal loop that travels right, curls back on itself to the left, and closes — a wide open-topped loop lying on its side rather than standing upright. From the right end of that loop the pen drops steeply, crossing the x-height band, passes through the baseline, and continues into a long tail that swings left and down below the line, finishing with a small upward hook to the right at the far lower left. It is **not crossed**; the upper loop is closed at its right end and open toward the left. Total vertical travel is large — roughly from well above x-height to well below the baseline.
+
+**Word 2, initial:** The stroke enters low and to the left, climbs in a long shallow arc that runs rightward *above* the following letters for a considerable distance, then turns down into a tall, heavily inked vertical-ish stem. There is a loop or near-loop where the arc meets the stem. From the base of the stem the pen makes a second, lower movement to the right. The defining feature is that the long high arc extends far past the letter itself and passes over the rest of the word, so the letter is **crossed-looking** — but I cannot determine from the ink whether that horizontal belongs to this letter or is a crossbar reaching back from a later ascender. It finishes at the baseline, joining into the next letter.
+
+---
+
+I can read the first word with reasonable confidence and the second word not at all without guessing.
+
+FINAL CONTROLS: (none provided — no control images existed at the given path) | TARGET: J[?]ohn[?] [K?H?N?][e?i?][l?t?][t?s?][o?e?]n — second word unresolvable | CONFIDENCE: low

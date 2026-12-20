@@ -1,0 +1,6 @@
+REFUSED - this tool records TESTIMONY, and what you asked for is a CLAIM the register does not allow.
+  --fills-slot 511: a reply can never fill an ahn slot. A slot is FILLED only by a registered document naming the relationship for that person.
+  cite: record/CONFIDENCE_POLICY.md:58-61
+  cite: record/policy.json:184 (closures.FILLED)
+  cite: tools/queue_ledger.py:162-180
+  If a document really does say it, register the DOCUMENT and close the slot with tools/queue_ledger.py. A reply is never that document.

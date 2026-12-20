@@ -1,0 +1,56 @@
+## Controls
+
+No control images were supplied with this request — the control list in the prompt is empty (`CONTROL images ()`), and only one path was given to me (`item.jpg`). So there is nothing to calibrate on; I read the target directly.
+
+## Reading of the supplied image (item.jpg)
+
+**Important caveat about the crop:** the wide left-hand NAME column is **not present** in this image. The crop begins part-way through the table — the leftmost visible column is already a narrow BOOK column (only its right-hand portion is in frame), and no name text appears anywhere in the band. So every row below has NAME = *not in frame*.
+
+Columns as I can see them, left to right: **B1 / P1 | B2 / P2 | B3 / P3**, then two or three further empty ruled columns, then the dark film/binding edge.
+
+Rows top to bottom (the ruling is skewed, rising to the right):
+
+**Row 1** — NAME: not in frame
+- B1 = DITTO (a typed double-stroke ditto mark) · P1 = `382`
+- B2 = two stacked letters: upper line `I` (upper case), lower line `H` (upper case) · P2 = two stacked numbers: upper `237`, lower `575`
+- B3 = BLANK · P3 = BLANK
+
+**Row 2** — NAME: not in frame
+- B1 = DITTO · P1 = `404`
+- B2 = DITTO · P2 = `576`
+- B3 = `I` (upper case) · P3 = `194-432` — the connecting stroke sits low between the two groups; I can resolve that a horizontal mark is typed there but I cannot resolve whether it is a hyphen or an underscore-height dash.
+
+**Row 3** — all cells BLANK (empty ruled row).
+
+**Row 4** — all cells BLANK (empty ruled row).
+
+**Row 5** — NAME: not in frame
+- B1 = BLANK · P1 = BLANK (there is a dark smear/scratch at the far left edge of this row; it is film damage, not typed characters — I cannot resolve any letterform in it)
+- B2 = `I` (upper case) · P2 = `238`
+- B3 = `J` (upper case) · P3 = `102`
+
+**Row 6** — NAME: not in frame
+- B1 = `H` (upper case) · P1 = `599`
+- B2 = DITTO · P2 = `195-432` (same low connecting stroke as Row 2; hyphen vs. dash unresolvable)
+- B3 = `I` (upper case) · P3 = `783`
+
+**Row 7** — NAME: not in frame
+- B1 = `I` (upper case) · P1 = `78`
+- B2 = DITTO · P2 = `350`
+- B3 = two stacked letters: upper line `k` — the glyph is short-bodied and sits at x-height, so I read it as **lower case k**; lower line `J` (upper case) · P3 = two stacked numbers: upper `435`, lower `239`
+
+**Row 8** — all cells BLANK (empty ruled row).
+
+**Row 9** — NAME: not in frame
+- B1 = BLANK · P1 = `37`
+- B2 = DITTO · P2 = `534`
+- B3 = DITTO · P3 = `236`
+
+**Row 10** (bottom of frame, characters clipped by the image edge) — NAME: not in frame
+- B1 = a single stroke at the left edge, consistent with the right half of a DITTO mark but clipped — **I cannot resolve it** · P1 = `192`
+- B2 = DITTO · P2 = `535` (the digits are cut off along their lower half by the frame edge; the reading `535` is from the surviving upper portions)
+- B3 = BLANK · P3 = BLANK
+
+All columns to the right of B3/P3 are ruled but empty in every row.
+
+FINAL CONTROLS: none supplied | TARGET: name column absent from crop; rows read as — (1) "/382, I over H/237 over 575; (2) "/404, "/576, I/194-432; (3) blank; (4) blank; (5) —, I/238, J/102; (6) H/599, "/195-432, I/783; (7) I/78, "/350, k over J/435 over 239; (8) blank; (9) —/37, "/534, "/236; (10) [unresolvable]/192, "/535 | CONFIDENCE: medium

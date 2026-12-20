@@ -1,0 +1,28 @@
+{
+ "generated": null,
+ "open_slots": [],
+ "movements": [
+  {
+   "slot": 4096,
+   "action": "CONCLUDED",
+   "via": "GC001",
+   "kind": "conclusion",
+   "ts": "2026-09-17T22:42:47",
+   "ts_epoch": 1789699367.830909,
+   "chain": "f9d1676efe9aa639eed915b6fd4bf0e18437356f85a283d3f83911baec85cacb"
+  },
+  {
+   "slot": 4097,
+   "action": "FILLED",
+   "via": "E0001",
+   "kind": "event",
+   "ts": "2026-09-17T22:43:41",
+   "ts_epoch": 1789699421.696226,
+   "chain": "f6d3080108e999af2aeefd96a503174949bae21096b63b0a467a68759016c506"
+  }
+ ],
+ "closed_slots": [
+  4096,
+  4097
+ ]
+}

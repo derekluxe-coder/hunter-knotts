@@ -1,0 +1,53 @@
+CONTROL (c1)
+
+c1 = Magdalena — M (with the leading flourish), a, g (long descender loop), d, a, l (tall loop), e, n, a. Read at x2-x4 on crops of the whole word and of x 120-600 / 560-1010. No stroke in it fails to resolve. (The dark diagonal over the "e" of -lena descends from the line above the word; it is not a diacritic.)
+
+---
+
+TARGET (t1) — the underlined word on the middle line
+
+All x/y below are pixel positions in t1.jpg (1960 x 635), measured on binarised scanlines (ink threshold ~100) and checked against grey-level profiles, not by eye.
+
+Letter by letter
+ 1. B (capital)  x 556-685 (three components: 556-578, 598-617, 629-685) + descending flourish to y~415 — tall left loop over a lower bowl
+ 2. e            x 712-765 (left side 712-732, right side 745-765) — closed loop with a white eye at ~(735,320); compared side-by-side with the "a" of natus (240-335), which is a triangular bowl + straight right stem — not the same letter; matches the "e" at 1107-1150 in this same word
+ 3. u (marked)   x 777-862 — TWO minims (see count below)
+ 4. n            x 921-983 — TWO minims (see count below)
+ 5. l            x 1040-1062, ascender rising to y~228 — plain tall stroke, small foot turning right
+ 6. e            x 1107-1150 — loop
+ 7. i            x 1197-1220 — single short stroke, no dot of its own
+ 8. n            x 1254-1309 (legs 1254-1280, 1284-1309), long exit tail to x~1350 — apex ink at 1268-1281 (y=334) -> joined at top
+
+MINIM COUNT BETWEEN THE TALLER LETTERS — MEASURED, NOT GLANCED AT
+Between the e (ends x=765) and the l (starts x=1040) I can see FOUR (4) minim downstrokes, in TWO PAIRS, not three-in-a-row:
+  - minim 1: x 777-814, centre ~795, top at y~292
+  - minim 2: x 827-862, centre ~845, top at y~292
+  - (gap 862->921 = 59 px)
+  - minim 3: x 921-944, centre ~932
+  - minim 4: x 960-983, centre ~971
+The pair/letter split is not a judgement call: intra-letter gaps in this word are 4-17 px (813->827 = 14 px; 944->960 = 16 px; 1280->1284 = 4 px), inter-letter gaps are 34-62 px (862->921 = 59; 983->1040 = 57; 1062->1107 = 45). 59 px is an inter-letter gap.
+
+Which way each pair joins (grey-level of the column strip between the two strokes, top->bottom):
+  - pair 1 (strip x 814-828): y280 143, y292 132, y300 107, y312 47, ... y356 28, y368 30 -> light above, dark below = JOINED AT THE BOTTOM -> u
+  - pair 2 (strip x 945-959): y296 151, y308 85, y320 0, y332 14, ... y360 49, y368 125 -> dark above, light below = JOINED AT THE TOP -> n
+
+So: two minims, bottom-joined (u), then two minims, top-joined (n). There is no third minim in either group — no stroke-top exists between them at y=292-298 (only two narrow tops, at x 799-805 and 848-864), and each downstroke is a single 33-35 px shaded stroke, not two fused 20 px strokes. THIS IS A "u", NOT AN "m".
+
+MARKS ABOVE LETTERS
+  - Over the u, x 806-864, y 212-272: TWO SEPARATE SHORT NEAR-VERTICAL STROKES (left ~810-833, right ~838-864, each ~55 px tall, ~25 px apart) joined by a fine diagonal bridge at mid-height (y~240-258). It is NOT two round dots, NOT a horizontal bar, and not a single smooth bow — it is an angular two-stroke superscript.
+  - Above the i: a thick diagonal streak x 1181-1274, y 230-312. It is NOT a diacritic — it is continuous with ink above y=230 and descends from the struck-through line above.
+  - No mark over B, e, l, e or the final n.
+
+DOES THE SAME SCRIBE MARK PLAIN LETTERS THIS WAY ELSEWHERE IN THE IMAGE?
+  - natus (line 1): its plain u (two bottom-joined minims, x~409-515, y~95-205) has NOTHING above it — the space above is blank. So this scribe does leave a plain u unmarked.
+  - Bottom-left word (...c-h-a/e-l): a similar two-stroke mark, x 335-380, y 475-511, joined at the bottom in a V, sits over a vowel there.
+  - The long sloping bar over the minims of the left-hand word is NOT a comparable diacritic: it runs continuously into the tall letter at its right end (that letter's ascender loop).
+So the mark is the scribe's two-stroke superscript, used elsewhere over a vowel, while a plain u went unmarked — but I cannot exclude that here it is a u-hook. That ambiguity affects only the diacritic, never the stroke count.
+
+WORDS EITHER SIDE
+  - Left: runs off the image edge. Visible: a group of ~3 minims (the first leg cut at x=0; legs at 0-9, 12-30, 48-67), then a 2-minim group (110-131, 148-170), then a bowl with a long sloping ascender arc (213-267), then an i (313-330) -> "...[?]undi" — I will not assert the letters lost past the edge.
+  - Right: et (small looped e at ~1440-1500, then a tall hooked stroke with a short crossbar at mid-height), then the next word begins Ag[?]... (capital A + g with descender) and is cut by the right edge.
+
+Nothing in the underlined word fails to resolve as a stroke; the only open question is the function of the superscript (umlaut ü vs u-hook over a plain u), not the letters.
+
+FINAL CONTROLS: c1=Magdalena | TARGET: Beünlein (letters B-e-u-n-l-e-i-n; 2 bottom-joined minims at x~795/845 = u, 2 top-joined minims at x~932/971 = n; two-stroke mark over the u — "Beunlein" if that mark is a u-hook rather than an umlaut) | CONFIDENCE: high

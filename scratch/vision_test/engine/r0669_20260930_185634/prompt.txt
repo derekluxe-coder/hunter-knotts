@@ -1,0 +1,6 @@
+You are reading magnified crops of a late-19th-century American census enumerator's handwriting on a printed form.
+First read the CONTROL images (c1): single words whose readings calibrate you.
+Transcribe each control word. Then read t1.jpg — This image is a strip of a printed census population schedule filled in by hand. It shows several complete handwritten rows. Its columns, left to right, are: name; relationship to head; color or race; sex; month of birth; year of birth; age at last birthday; marital status; number of years married; mother of how many children; number of those children living; place of birth of this person. Transcribe every row from top to bottom, one output line per row, separating the columns with ' | ' and writing '-' for an empty cell. Keep the spelling and abbreviations as written. Mark any character you cannot resolve with [?] and give alternatives in brackets. If a row is cut by the top or bottom edge, say so.
+Letter by letter where uncertain; mark strokes that will not resolve; do not guess and do not
+force a familiar name onto ambiguous strokes. End with exactly this line:
+FINAL CONTROLS: c1=<word> | TARGET: <your reading of t1, or 'unresolvable'> | CONFIDENCE: <low/medium/high>

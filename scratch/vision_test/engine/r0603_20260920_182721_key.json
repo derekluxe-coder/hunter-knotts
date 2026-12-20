@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Mechenried",
+   "name": "c1",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every word in this image exactly as written, left to right. Spell each proper name letter by letter and say which letters are certain. Then state explicitly whether the writing ENDS after the final word you can see, or whether more writing continues to the right-hand edge of the image. Mark any stroke that will not resolve as [?]. Do not guess a name and do not normalise spelling."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,22 @@
+import json, collections, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+d = json.load(open(os.path.join(HERE, "deck.json"), encoding="utf-8"))
+cs = d["cards"]
+print("shipped:", len(cs))
+print("eyes_on reviewed at full res:", sum(1 for c in cs if c["eyes_on"]))
+print("verdicts:", dict(collections.Counter(c["eyes_on"]["verdict"] for c in cs if c["eyes_on"])))
+print("printed form label flagged:", sum(1 for c in cs if c["printed_form_label_in_crop"]))
+print("printed type not hand:", sum(1 for c in cs if c["ink_is_printed_type_not_handwriting"]))
+print("bands greater than 1:", sum(1 for c in cs if c["ink"]["text_line_bands"] > 1))
+print("compare modes:", dict(collections.Counter(c["compare_mode"] for c in cs)))
+print("digit/figure expects:", [c["expect"] for c in cs if c["expect"].replace("-", "").isdigit()])
+print("expects under 5 normalised chars:",
+      [c["expect"] for c in cs if len(c["expect"]) < 5])
+print("total family reads:", sum(c["read_counts"]["total_reads"] for c in cs))
+print("distinct expects:", len(set(c["expect"] for c in cs)))
+print("sources:", len(set(c["source"]["recorded_path"] for c in cs)))
+print("all have deploy twin:", all(c["source"].get("byte_identical_copies") for c in cs))
+prov = sum(c["provenance_check"]["byte_identical"] for c in cs)
+chk = sum(c["provenance_check"]["archived_crops_checked"] for c in cs)
+print("provenance: byte-identical", prov, "of", chk, "archived crops checked")
+print("cards with any provenance mismatch:", sum(1 for c in cs if c["provenance_check"]["mismatched"]))

@@ -1,0 +1,55 @@
+{
+ "event_id": "E0037",
+ "source_ids": [
+  "media/146_1850_Jessamine_p_both_Hunter_households.jpg"
+ ],
+ "confidence": "PROBABLE",
+ "read_by": "direct image read, 3x sharpened, 30 Aug 2026",
+ "type": "birth",
+ "person_ahn": 65,
+ "person_name": "Mary 'Polly' Rentfroe",
+ "date": "1799",
+ "date_precision": "year",
+ "place": "Virginia",
+ "basis": "Age 51 at the 1850 enumeration yields a birth about 1799. Her birthplace column reads VIRGINIA, and she is the only person in either Hunter household not born in Kentucky.",
+ "quote": "Mary Hunter 51 f [blank] Virginia",
+ "note": "HER VIRGINIA BIRTH IS THE ONE HARD FACT ABOUT HER ORIGIN on this sheet, and it is the lead that any Rentfroe search must respect. \u26a0 AUDIT 3 SEP 2026: controlled read audit2-E0037 (controls passed) reads Mary Hunter's age as '?1' \u2014 the TENS DIGIT does not resolve (4 or 5). The quote's '51' carries one resolved digit too many; this is the same census identity question as C030 and stays open there."
+}
+
+{
+ "event_id": "E0136",
+ "type": "household",
+ "person_ahn": 130,
+ "person_name": "Peter Rentfroe",
+ "date": "1820",
+ "date_precision": "year",
+ "place": "Madison County, Kentucky",
+ "source_ids": [
+  "media/151_1820_Madison_Renfrow_block_leaf63.jpg"
+ ],
+ "confidence": "CONFIRMED",
+ "single_source_reason": "A federal census enumeration read from the page.",
+ "basis": "1820 U.S. Census, Madison County, Kentucky, NARA M33 roll 25, leaf 63.",
+ "quote": "SAML RENFROW, PETER RENFROW SR and PETER RENFROW JR \u2014 three consecutive households",
+ "note": "THREE RENFROW HOUSEHOLDS SIDE BY SIDE, two years before Peter Sr stood surety on Polly's marriage bond. THE CLERK'S SPELLING THROUGHOUT IS RENFROW, not Rentfroe as the chart carries. A fourth household, Joseph Renfro, stands on leaf 66.",
+ "read_by": "Re-read at 3x on 1 Sep 2026."
+}
+
+{
+ "event_id": "E0227",
+ "type": "census",
+ "person_ahn": 64,
+ "person_name": "Thomas Hunter",
+ "date": "1840",
+ "date_precision": "year",
+ "place": "Jessamine County, Kentucky",
+ "source_ids": [
+  "media/276_Hunter_Thomas_1840_census_JessamineKY_p237_full.jpg"
+ ],
+ "confidence": "PROBABLE",
+ "basis": "The 1840 federal census (p.237, roll M704-116): Thomas Hunter's household counted 10 free white persons \u2014 males 2 under 5, 1 (5-9), 1 (10-14), 2 (15-19), 1 (40-49 = Thomas himself); females 1 (5-9), 1 (10-14), 1 (40-49 = his wife); 4 in agriculture; 1 over-20 illiterate; no slaves. Transcribed identically by the Ancestry and FamilySearch indexes; the page image is in the record (media/276) \u2014 the row-level tally digits did not resolve at capture zoom (two controlled reads recorded), so the grade is PROBABLE, index-based, image attached.",
+ "quote": "Free White Persons \u2014 Males: Under 5: 2 \u00b7 5-9: 1 \u00b7 10-14: 1 \u00b7 15-19: 2 \u00b7 40-49: 1; Females: 5-9: 1 \u00b7 10-14: 1 \u00b7 40-49: 1; agriculture 4; cannot read/write 1; total 10",
+ "note": "THE BIRTH BRACKET: 40-49 on 1 Jun 1840 = born between mid-1790 and mid-1800 \u2014 E0036's 'abt 1800' now has a census bracket. The 15-19 males include Richmond (ahn 32, b. ~1825, who was 15). Row 23 of the same page: THOMAS RENFRO (decisive read, controls passed) \u2014 Rentfroe kin in the same neighborhood.",
+ "read_by": "two controlled engine reads (name-column scan + row-23 decisive) \u2014 tallies unresolved; indexes agree"
+}
+

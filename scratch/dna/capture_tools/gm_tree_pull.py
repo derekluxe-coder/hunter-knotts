@@ -181,9 +181,37 @@ def save_state(st):
     json.dump(st, open(_ck(st["ged"]), "w", encoding="utf-8"))
 
 
+def answered(v):
+    """A term counts as ANSWERED only if the site really replied 200.
+
+    THE THIRD TIME OF ASKING (20 Sep 2026). sweep() was fixed to stop on
+    401/403/429/503 and bank nothing, but two paths downstream still turned a
+    refusal into an absence:
+
+      (a) RESUME SKIPPED IT FOREVER. `todo` was "terms not in st['terms']", so a
+          term already banked with status 403 was treated as done and never
+          re-tried. That is why the first 107 poisoned records had to be deleted
+          BY HAND; nothing in the tool could recover them.
+      (b) build() PUBLISHED IT AS COVERAGE. `terms_searched` dumped every key in
+          st['terms'] with no status filter, so 14 terms that were refused
+          (9x403, 5x429) were published as searched, and their absence from the
+          results read as "not in the tree". A reader cannot tell "they said no"
+          from "they never answered" once that file is written.
+
+    A transport error (negative status) is likewise not an absence.
+    """
+    return isinstance(v, dict) and v.get("status") == 200
+
+
 def sweep(ged, terms, label):
     st = load_state(ged)
-    todo = [t for t in terms if t not in st["terms"]]
+    # NOT "t not in st['terms']": a term banked with a refusal status is NOT done.
+    # Re-trying it is the whole point — see answered() case (a).
+    todo = [t for t in terms if not answered(st["terms"].get(t))]
+    retries = [t for t in todo if t in st["terms"]]
+    if retries:
+        print(f"  [{ged}] {len(retries)} previously REFUSED term(s) will be re-tried: "
+              f"{', '.join(sorted(retries)[:8])}{' ...' if len(retries) > 8 else ''}")
     print(f"  [{ged}] {label}: {len(todo)} to do ({len(terms)-len(todo)} already done)")
     if len(todo) > MAX_REQUESTS:
         print(f"  [{ged}] CEILING: only the first {MAX_REQUESTS} will run this invocation. "
@@ -240,18 +268,49 @@ def build(ged):
                    "A last name is required and matching is by 2+ character PREFIX "
                    "(measured, see scratch/dna/tree_probe_results.json). Coverage is the "
                    "union of the search terms listed in terms_searched — this is a SEARCH "
-                   "SWEEP, not a GEDCOM export, and completeness is bounded by those terms."),
-        "terms_searched": sorted(st["terms"]),
-        "terms_with_hits": sorted([t for t, v in st["terms"].items() if v.get("rows")]),
+                   "SWEEP, not a GEDCOM export, and completeness is bounded by those terms. "
+                   "terms_searched lists ONLY terms the site actually answered (HTTP 200). "
+                   "Any term in terms_unanswered was REFUSED or errored and was never "
+                   "answered at all: its absence from the results is NOT evidence of "
+                   "absence from the tree, and it must not be read as one."),
+        "terms_searched": sorted(t for t, v in st["terms"].items() if answered(v)),
+        "terms_unanswered": {t: (v or {}).get("status")
+                             for t, v in sorted(st["terms"].items()) if not answered(v)},
+        "terms_with_hits": sorted([t for t, v in st["terms"].items()
+                                   if answered(v) and v.get("rows")]),
         "individuals_total": len(people),
         "individuals_named": len(named),
         "individuals_living_hidden": len(people) - len(named),
         "people": people,
     }
     path = os.path.join(OUTDIR, f"TREE_{ged}_20260920.json")
+    # A REBUILD MUST NOT SILENTLY EAT HAND-WRITTEN ANNOTATION. On 20 Sep a rebuild of
+    # TREE_6214816 deleted a hand-added VOID_NEGATIVE_WARNING block — the note recording
+    # that 'Knotts' could never have matched 'Knott', i.e. the very kind of warning this
+    # tool exists to stop losing. Any top-level key this function does not itself generate
+    # is carried forward and named on stdout.
+    if os.path.exists(path):
+        try:
+            prior = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            prior = {}
+        carried = [k for k in prior if k not in out]
+        for k in carried:
+            out[k] = prior[k]
+        if carried:
+            print(f"  [{ged}] carried forward {len(carried)} hand-added key(s): "
+                  f"{', '.join(sorted(carried))}")
     json.dump(out, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    unanswered = out["terms_unanswered"]
     print(f"  [{ged}] -> {path}  total={len(people)} named={len(named)} "
-          f"hidden={len(people)-len(named)} terms={len(st['terms'])}")
+          f"hidden={len(people)-len(named)} answered={len(out['terms_searched'])} "
+          f"unanswered={len(unanswered)}")
+    if unanswered:
+        # Loud, every build. A silent coverage hole is how this defect shipped twice.
+        print(f"  [{ged}] *** COVERAGE HOLE: {len(unanswered)} term(s) never answered — "
+              f"their absence is NOT evidence of absence. Re-run to re-try them. ***")
+        for t, s in sorted(unanswered.items()):
+            print(f"        {t:<16} HTTP {s}")
     return out
 
 

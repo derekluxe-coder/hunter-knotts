@@ -1,0 +1,32 @@
+No control images were provided (the control list is empty), so there is nothing to calibrate against. Only one file exists, item.jpg, which I treat as the target band.
+
+**CONTROLS:** none supplied.
+
+**TARGET (item.jpg):** a band from a death certificate. The right edge is cut off (the year column and line ends of the medical certificate are truncated), and the bottom edge is cut off mid-row (Occupation on the left, a partial line on the right). Two columns side by side.
+
+Top strip (spanning both columns):
+- LABEL=No. ____, ____ St. ENTRY=BLANK
+- LABEL=Ward. ENTRY=BLANK
+- LABEL=Full Name ENTRY=Eno[s?/c?] H[u]t[t?/l?]son — first name reads E-n-o then a final stroke that is s or c; surname H-u-t-t-s-o-n or H-u-l-t-s-o-n, the third letter is a tall crossed stroke that will not resolve between "tt" and "lt".
+
+Left column, header "PERSONAL AND STATISTICAL PARTICULARS."
+- LABEL=Sex ENTRY=Male
+- LABEL=Color ENTRY=White
+- LABEL=Single, Married, Widowed or Divorced, ENTRY=BLANK — printed "Single" and "Widowed or Divorced" are struck through by pen, leaving "Married"; no separate written entry.
+- LABEL=Name of Husband or Wife, ENTRY=Mel[v?/m?]i[n?]a Hu[t?/l?]s[o?]n — reads M-e-l, then strokes that could be "vina" or "mia"; surname H-u, then a t or l, then s, then a looped o[?] and n. Note the surname here does not visibly show the double crossed stroke seen in the Full Name line.
+- LABEL=Date of Birth (Month. Day. Year.) ENTRY=BLANK — a stray "1" mark sits above "Year."
+- LABEL=Age ENTRY=65 years, 5 months, 24 days.
+- LABEL=Occupation ENTRY=F[a]rmer — cut off at the bottom edge; the top half of the word is visible and reads as Farmer, lower strokes lost.
+
+Right column, header "MEDICAL CERTIFICATE OF DEATH."
+- LABEL=Date of Death ENTRY=March the 16 190[?] — year cut off at right edge. Beneath, over the printed sub-labels Month. / Day., are handwritten "3" (with a small superscript mark, possibly "3rd" [?]) and "24", and at the cut right edge "65[?]".
+- LABEL=I HEREBY CERTIFY, That I attended deceased [cut] ENTRY=November th 10 1905 [?], to March the 15 190[cut] — "th" and "10" run together; first line's year truncated.
+- LABEL=that I last saw h__ alive on ENTRY="im" written in the blank (making "him"), then "March the 15 1906", followed by printed "and" [cut].
+- LABEL=death occurred on the date stated above, at ENTRY=6 o'clock [cut at right edge].
+- LABEL=To the best of my knowledge and belief the cause of death was as fo[cut] ENTRY=none on this line.
+- LABEL=Chief Cause ENTRY=Phthi[z?/s?]i[z?/s?] Pulmonali[z?/s?] — the writer forms each s-like letter as a "2"-shaped stroke; letter by letter P-h-t-h-i-?-i-? P-u-l-m-o-n-a-l-i-?; the ambiguous letters read as z or s. Right end cut off.
+- LABEL=Duration ENTRY=F[e?/o?][w?/a?] years — first word three letters, F then two strokes that will not resolve; could read "Few" or "Foa" [?].
+- LABEL=Immediate Cause ENTRY=Pneumonia[cut] — trailing stroke lost at right edge.
+- A further partial row is visible at the bottom right, cut off; only the tops of letters remain and it is unresolvable.
+
+FINAL CONTROLS: none supplied | TARGET: Full Name Eno[s?] H[u]t[t?/l?]son; Sex Male; Color White; Married (Single/Widowed struck); spouse Mel[v?/m?]i[n?]a Hu[t?/l?]son; Date of Birth BLANK; Age 65 y 5 m 24 d; Occupation Farmer (cut); Date of Death March the 16 190[?] (3 / 24 / 65[?] beneath); attended November th 10 1905 to March the 15 190[?]; last saw him March the 15 1906; 6 o'clock; Chief Cause Phthi[z/s]i[z/s] Pulmonali[z/s]; Duration F[ew?] years; Immediate Cause Pneumonia | CONFIDENCE: medium

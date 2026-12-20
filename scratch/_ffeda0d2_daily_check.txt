@@ -1,0 +1,16 @@
+=== DAILY CHECK — 2026-09-30 ===
+  queue movement today : 0
+  certified of prepped : 0 of 397
+  rules gate           : PASS
+  standing alarms      : breakglass none, deploy alarms 1
+  stranded work        : 671 uncommitted, 0 unpushed, 0 stale pending runs (16 inert, marked discarded/superseded)
+  printers aligned     : YES
+  night probe          : not on record
+WARN:
+  - no slot movement today (certification or a filed NOT-ATTEMPTED is owed)
+FAIL:
+  !! 1 deploy alarm(s) standing — printers diverged and never reconciled
+
+real	0m6.799s
+user	0m0.030s
+sys	0m0.060s

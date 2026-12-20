@@ -1,0 +1,46 @@
+## Controls
+
+No control images were provided in the prompt (the control list was empty), and only one path — `item.jpg` — was given. So there are no control words to transcribe.
+
+## Reading of `item.jpg`
+
+**Important framing note:** this crop does **not** include the wide left-hand name column. The image begins mid-table; its left edge slices through a narrow column, so the leftmost cell of each row is only partially visible. No name is present anywhere in these pixels — I am not going to supply one.
+
+The right side of the frame is the film/book gutter: a dark curved band with white tabs, then blank ruled cells. Rules curve strongly toward the right, and several faint horizontal rules are only partly legible, so my count of blank rows is approximate.
+
+Rows, top to bottom (columns given left → right as they appear in the crop; the first column shown is cut by the frame edge):
+
+**Row 1** (name: not in frame)
+- BOOK = ditto mark (`"`) — clipped by the left edge, but the two short slanted strokes are visible · PAGE = `331`
+- BOOK = `F` (upper case) · PAGE = `166-551` (digits clear; the connector is a short hyphen/dash)
+- remaining pairs: BOOK = BLANK · PAGE = BLANK
+
+**Rows 2–3** — all cells BLANK (two ruled rows; the lower rule of this band is faint, so it may be three)
+
+**Row 4** (name: not in frame)
+- BOOK = ditto mark (`"`), clipped at the left edge · PAGE = `396`
+- all further pairs: BOOK = BLANK · PAGE = BLANK
+
+**Rows 5–9** — all cells BLANK. This is a tall empty band; I count roughly five ruled rows, but two of the rules in the middle are washed out to near-invisible and I cannot resolve the exact number.
+
+**Row 10** (name: not in frame)
+- BOOK = a single upper-case letter, cut vertically by the frame edge. What survives is a vertical stem with a top arm and a mid arm, i.e. it presents as `F`, but with the left half of the glyph missing I cannot resolve it between `F`, `E` and `T`. · PAGE = `116`
+- BOOK = ditto mark (`"`) · PAGE = `290`
+- remaining pairs: BOOK = BLANK · PAGE = BLANK
+
+**Row 11** (name: not in frame)
+- BOOK = ditto mark (`"`), clipped at the left edge · PAGE = `226`
+- BOOK = ditto mark (`"`) · PAGE = `262`
+- BOOK = `H` (upper case) · PAGE = `33` (sits high and right in its cell relative to the other figures)
+- remaining pairs: BOOK = BLANK · PAGE = BLANK
+
+**Row 12** (name: not in frame)
+- BOOK = BLANK · PAGE = BLANK
+- BOOK = `G` (upper case) · PAGE = `43-276` (there are two small specks above the `7`; they read as film dirt, not type)
+- remaining pairs: BOOK = BLANK · PAGE = BLANK
+
+**Row 13** — bottom edge of the frame; all visible cells BLANK, row truncated.
+
+No cell in this crop holds two stacked entries.
+
+FINAL CONTROLS:  | TARGET: right-hand portion of an index band, name column not in frame; rows read — ["=331, F=166-551] / [blank] / ["=396] / [blank] / [F(?)=116, "=290] / ["=226, "=262, H=33] / [G=43-276] | CONFIDENCE: medium

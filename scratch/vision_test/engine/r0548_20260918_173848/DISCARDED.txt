@@ -1,0 +1,20 @@
+DISCARDED 18 Sep 2026 - DO NOT ANSWER THIS RUN.
+
+It is a DUPLICATE. Target MCD388-parents, reader cowork-fable - the same reader, the same
+crop and the same prompt were already staged and dispatched earlier in this same
+session, and that earlier run is the one vote this reader gets on this target.
+
+CAUSE, stated so it cannot recur silently: scratch/_s22/stage_ident.py imported
+scratch/_s22/stage.py to reuse its question text, and stage.py's staging loop is
+at module level rather than behind an `if __name__ == "__main__"` guard, so the
+import re-executed the loop and staged everything a second time.
+
+WHY ANSWERING IT WOULD BE WORSE THAN LOSING IT: two runs of one model on one crop
+are ONE witness, not two. Filing both would present a single reader as a
+corroborating pair and break the one-vote-per-reader-per-target rule that the
+entire two-family method depends on.
+
+The transcript is deliberately left in place. It is used ONLY as a measurement of
+how stable this reader is on these pixels - a fact about the rig, not about the
+document - and it is labelled a consistency probe wherever it is cited. It is
+never a vote and it never resolves a disagreement between the families.

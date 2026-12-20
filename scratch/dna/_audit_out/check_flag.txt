@@ -1,0 +1,23 @@
+REPLY TRACKER  schema 1.0.0  generated 2026-09-20T11:26:06
+register: TESTIMONY (living correspondent) - a LEAD, never a document
+a reply may AIM a hunt, EXCLUDE an alternative, BOUND a depth. It may not FILL, CLOSE, CONCLUDE or BLOCK a slot.
+
+id  tag                   line    bears on              status            sent                  replied               #  
+-------------------------------------------------------------------------------------------------------------------------
+T1  RIC_R-M167            father  L001 / slot 128       DRAFTED_NOT_SENT  -                     -                     0  
+T2  Cogar_H13a1a1a        mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+T3  Thadeus_R-M167        father  L001 / slot 128       DRAFTED_NOT_SENT  -                     -                     0  
+T4  Cobourg_R-Z209        father  L001 / slot 128       DRAFTED_NOT_SENT  -                     -                     0  
+T5  LE_R-M167             father  L001 / slot 128       DRAFTED_NOT_SENT  -                     -                     0  
+T6  Roy_H13a1a1a          mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+T7  MA_H13a1a1a           mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+T8  Moktanjin_H13a1a1a    mother  - / slot 511          DRAFTED_NOT_SENT  -                     -                     0  
+-------------------------------------------------------------------------------------------------------------------------
+totals: DRAFTED_NOT_SENT 8 | replies logged 0 | slots moved by a reply 0 (structurally impossible)
+
+MEASURED MISMATCH between the approved letter and the held 19 Sep pull:
+  Cogar_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+  Cobourg_R-Z209: NOT SUPPORTED BY HELD DATA: the letter tells this correspondent we share R-M167; the held 19 Sep pull records R-Z209 for this row, which is not that branch. This changes what a reply from this person can bound, and the letter should be corrected before it is sent.
+  Roy_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+  MA_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.
+  Moktanjin_H13a1a1a: UNDERSTATED: the letter names H13a1a1; the held 19 Sep pull records the more specific downstream branch H13a1a1a for this row. The letter's claim is true and cautious.

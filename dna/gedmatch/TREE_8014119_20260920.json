@@ -1,7 +1,7 @@
 {
  "ged": "8014119",
  "captured": "2026-09-20",
- "method": "POST /GEDCOM/gen_search2.php through the live authenticated session. A last name is required and matching is by 2+ character PREFIX (measured, see scratch/dna/tree_probe_results.json). Coverage is the union of the search terms listed in terms_searched — this is a SEARCH SWEEP, not a GEDCOM export, and completeness is bounded by those terms.",
+ "method": "POST /GEDCOM/gen_search2.php through the live authenticated session. A last name is required and matching is by 2+ character PREFIX (measured, see scratch/dna/tree_probe_results.json). Coverage is the union of the search terms listed in terms_searched — this is a SEARCH SWEEP, not a GEDCOM export, and completeness is bounded by those terms. terms_searched lists ONLY terms the site actually answered (HTTP 200). Any term in terms_unanswered was REFUSED or errored and was never answered at all: its absence from the results is NOT evidence of absence from the tree, and it must not be read as one.",
  "terms_searched": [
   "Barnaby",
   "Bently",
@@ -52,22 +52,24 @@
   "Renfro",
   "Rentfroe",
   "Reynolds",
-  "Schewing",
-  "Schmitt",
-  "Schäffer",
-  "Seel",
-  "Sherry",
-  "Shoulders",
-  "Stanley",
-  "Stephens",
-  "Stinnett",
-  "Vandevender",
-  "Walker",
-  "Werb",
-  "Willis",
-  "Wright",
-  "Yarbrough"
+  "Schewing"
  ],
+ "terms_unanswered": {
+  "Schmitt": 429,
+  "Schäffer": 429,
+  "Seel": 429,
+  "Sherry": 429,
+  "Shoulders": 429,
+  "Stanley": 403,
+  "Stephens": 403,
+  "Stinnett": 403,
+  "Vandevender": 403,
+  "Walker": 403,
+  "Werb": 403,
+  "Willis": 403,
+  "Wright": 403,
+  "Yarbrough": 403
+ },
  "terms_with_hits": [
   "James",
   "Jones",

@@ -1,0 +1,49 @@
+I read the three crops at full available fidelity. I could not enhance them — both `Write` (to drop an enhancement script) and `python -c` were denied in this sandbox, so everything below comes from the raw renders. Flagging that up front because contrast stretching would materially change what is resolvable here.
+
+## c1.jpg
+
+Extremely faint — the ink is at or near the scan's noise floor for most of the word.
+
+What is actually present, left to right after the printed column rule:
+- x≈110–250: a dark hooked stroke and a tick at x-height, no clear letter form
+- x≈245–400: a long stroke rising to the very top of the crop. **I do not trust this as part of this word** — its upper half is broken/dotted, and the crop's top edge (y≈0–15) carries ink smudges from the row above. This is as likely a descender bleeding down from the line above as it is an ascender belonging here.
+- x≈530–660: a dark bowl (`u`/`e`-like), rising exit stroke to x≈760
+- x≈1040, y≈150: a clean round dot above the line — an **i-dot** (round, not a `t`-bar)
+- x≈950–1520: low arcs at x-height, too faint to separate into letters
+- x≈1580: a short downstroke to the baseline — terminal
+
+Constraints I can state: the word is long (≈1.5× the c2 word), has at least one i-dot roughly two-thirds through, and shows no unambiguous descender. That is not enough to name it. **Unresolvable.**
+
+## c2.jpg
+
+The only crop with usable ink. Segmentation:
+
+| x-range | stroke | reading |
+|---|---|---|
+| 150–330 | entry squiggle + narrow tall loop | capital `I` |
+| 330–500 | baseline blob + arch | `n` |
+| 500–790 | oval at x-height + short **unlooped** ascender, returning to baseline | `d` |
+| 800–870 | short stroke | `i` |
+| 870–960 | baseline blob | `a` |
+| 1000–1140 | arch + blob | `n` |
+| 1150–1280 | blob | `a` |
+| 1300–1900 | long flat trailing stroke, no letter forms | terminal flourish |
+
+The `d` is the load-bearing letter: the ascender is short and straight, not a loop, which separates it from `l`/`b`/`h`. Reading **Indiana**, low-to-medium confidence. The competing candidate I considered and rejected is `Illinois` — it requires two *adjacent* ascenders right after the capital, and the two raised strokes here are separated by a full letter-width of baseline ink.
+
+## t1.jpg
+
+**Initial capital — stroke-level:**
+1. A heavy short diagonal entering at lower left, x≈20–95, y≈265–355, terminating at the baseline.
+2. A large closed oval, x≈105–250, y≈150–360, sitting *on* the baseline — no part of it drops below the line, so `J`, `G`, `Y`, `Z` are out.
+3. A separate stroke crossing over the top of that oval: from x≈115,y≈120 rising right to a dark apex at x≈180,y≈100, then sweeping down-right past the oval to x≈290,y≈190, where it fades into the body.
+
+A closed on-baseline oval with a long rightward top sweep is consistent with several hands' `O`, `T`, `L`, or `D`, and I cannot separate them here. The oval is fully closed (argues against `C`), the crossing stroke is above the oval rather than looping through its base (argues against the Spencerian `L`), and there is no second stem (argues against `P`, `R`, `B`, `N`, `M`). **I cannot name this letter.**
+
+**Body:** x≈300–1660, and the significant fact is that it contains **no ascender and no descender at all** — every letter is x-height. The dotted line running the full width at y≈350 is the printed rule, not ink. Resolvable elements are only: arches around x≈980–1240, a curve x≈1240–1400, then a long rise to a dark apex at x≈1545 falling to a terminal blob at x≈1645. The stretch x≈300–960 is at the noise floor; I can see that ink exists there but cannot assign letters.
+
+That all-short-letter constraint plus the length narrows the field (it excludes Ohio, Ireland, England, Scotland, Kentucky, Arkansas, Nebraska, Minnesota, Virginia, Maryland, Norway — all of which would show an ascender or descender this crop does not have), but narrowing a field is not reading a word. I will not put a name to strokes I cannot see.
+
+FINAL CONTROLS: c1=unresolvable c2=Indiana | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

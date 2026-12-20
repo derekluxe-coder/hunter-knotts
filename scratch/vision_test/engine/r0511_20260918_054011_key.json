@@ -1,0 +1,9 @@
+{
+ "entries": {
+  "t1": {
+   "role": "target",
+   "question": "This is one narrow column-pair cut from a ruled index table: a BOOK column on the left and a PAGE column on the right. Read every line top to bottom, in order, including blank lines. For each line report BOOK=<what is in the left cell> PAGE=<what is in the right cell>. For the book cell write the letter if a letter is typed and say whether it is upper or lower case; write DITTO if a ditto mark is typed; write BLANK if the cell is empty. If one line holds two stacked entries, give both, upper line first. DO NOT resolve, expand or guess what a ditto mark stands for - report it as a ditto. Say plainly of any character you cannot resolve that you cannot resolve it."
+  }
+ },
+ "NOT_FOR_READER": true
+}

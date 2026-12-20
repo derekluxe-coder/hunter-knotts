@@ -1,0 +1,40 @@
+## What was on disk
+
+Only one file was present at the path given: `item.jpg`. There was no separate `c1` control image and no `t1.jpg` — the single image is the band itself. I read it; I have no control words to calibrate on, and I am saying so rather than inventing one.
+
+## The band
+
+Layout: five printed labels down the left, each with a ruled entry line to the right. Two printed sub-labels `(State or Country.)` sit under the ruled lines of the two "Birthplace" rows.
+
+**Edges that are cut off:**
+- **Top edge:** a printed `(State or Country.)` is clipped mid-height at the very top — it belongs to a row *above* this band, which is not included.
+- **Right edge:** a vertical double rule runs down the right, and a second column of the form is sliced through. Only stubs of its printed capitals are visible (an `S`, `F`, `H`, `V`, and a `P`-like form, top to bottom) plus fragments of handwriting at top right and bottom right. Nothing in that column is readable.
+- The tail of the Place-of-Death entry runs right up to that rule and may lose its last stroke.
+- **Bottom edge:** ends in the form's double rule; the handwriting below-right is cut.
+
+## Rows, top to bottom
+
+**LABEL=`Place of Death` ENTRY=`H[u?ū?a?]ron Tp Del C[y?o?]`**
+- Initial: a tall crossed loop, `H` or possibly `K`.
+- Second letter carries a horizontal bar above it — the scribal macron used to mark `u`, so `u` is the best-supported reading, but the letter body itself is just two minims: `[u?a?o?]`.
+- Then `r`, `o`, `n` are clear.
+- `Tp` — first letter a crossed capital `T` (could be `F`), second a clear descending `p`.
+- `Del` — initial is a looped ascender, `D` or `A` or `H`; then `e`, then `l`. Read as `[D?A?H?]el`.
+- Final token: a clear `C` followed by one stroke that terminates in a descending tail — `y` or `o` with a flourish. I cannot separate them: `C[y?o?]`.
+
+**LABEL=`Name of Father` ENTRY=`Joh[n?u?] [W?K?F?]a[t?]s[o?]n`**
+- First word: `J`, `o`, `h`, then a final two-minim stroke, `n` or `u`.
+- Surname initial: a large double-looped ascender — `W`, `K` or `F` are all consistent with the strokes; I will not pick.
+- Then a low `a`, a crossed upstroke `[t?]`, an `s`-like pinch, an `[o?]`, and a terminal `n` running into a long flat exit flourish. The middle of this word genuinely does not resolve stroke-by-stroke; treat `a-t-s-o-n` as my best parse, not a certainty.
+
+**LABEL=`Birthplace of Father` ENTRY=`[O?]`** — one large single looped character sitting above the line, open at the top left, with no following letters and no visible period. It could be a capital `O`, a figure `0`, or a ditto-style mark. One character only. Printed sub-label below: `(State or Country.)`
+
+**LABEL=`Maiden Name of Mother` ENTRY=`An[n?u?][e?a?] [C?L?T?]o[r?w?][r?w?]a[d?]`**
+- First word: clear `A`, then minims I read as `nn` (could be `nu`), then a terminal `[e?a?]`.
+- Second word: initial is a large open loop — `C`, `L` or `T`; then `o`; then two rounded/looped strokes I cannot separate into letters, each `[r?w?]`; then `a`; then a terminal `[d?]` whose ascender sweeps up and to the right off the top of the line. I am not going to force this into a surname — the middle two strokes will not resolve.
+
+**LABEL=`Birthplace of Mother` ENTRY=`[O?]`** — the same single looped character as the father's birthplace row, same form, no following letters. Printed sub-label below: `(State or Country.)`
+
+No row in this band is blank.
+
+FINAL CONTROLS: c1=<none supplied — no control image existed on disk> | TARGET: Place of Death=H[u?ū?a?]ron Tp [D?A?H?]el C[y?o?] / Name of Father=Joh[n?u?] [W?K?F?]a[t?]s[o?]n / Birthplace of Father=[O?] / Maiden Name of Mother=An[n?u?][e?a?] [C?L?T?]o[r?w?][r?w?]a[d?] / Birthplace of Mother=[O?] | CONFIDENCE: low

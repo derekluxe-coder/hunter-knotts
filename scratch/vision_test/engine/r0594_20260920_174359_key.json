@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Kentucky",
+   "name": "w1",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe this passage exactly as written, word for word, keeping the original spelling. Note any place where a signature is made with a mark rather than written out. Then, separately, list every personal name that appears, and for each say what role the passage gives that person."
+  }
+ },
+ "NOT_FOR_READER": true
+}

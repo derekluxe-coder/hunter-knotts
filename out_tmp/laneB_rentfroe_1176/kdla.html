@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-K5H8V1BVBL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-K5H8V1BVBL');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
+    
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="_content/MudBlazor/MudBlazor.min.6x2ajsl5c8.css" />
+    <link rel="stylesheet" href="Microfilm.pqhre03qt5.styles.css" />
+    <script type="importmap">{
+  "imports": {
+    "./Components/Account/Shared/PasskeySubmit.razor.js": "./Components/Account/Shared/PasskeySubmit.qtohqmjr2q.razor.js",
+    "./Components/Layout/ReconnectModal.razor.js": "./Components/Layout/ReconnectModal.9qcgs1yvfe.razor.js",
+    "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.lib.module.js": "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.9nuwt6d5tt.lib.module.js",
+    "./_content/MudBlazor/MudBlazor.min.js": "./_content/MudBlazor/MudBlazor.min.xvsyfqkrg0.js",
+    "./_framework/blazor.server.js": "./_framework/blazor.server.iz83ucvm53.js",
+    "./_framework/blazor.web.js": "./_framework/blazor.web.2i0r6wwb69.js",
+    "./js/openfile.js": "./js/openfile.gkmu4p0a78.js"
+  },
+  "integrity": {
+    "./Components/Account/Shared/PasskeySubmit.qtohqmjr2q.razor.js": "sha256-7vnZ1UmOfDlmcXItFkw/AImOPk8B43Jl6E944T12u/o=",
+    "./Components/Account/Shared/PasskeySubmit.razor.js": "sha256-7vnZ1UmOfDlmcXItFkw/AImOPk8B43Jl6E944T12u/o=",
+    "./Components/Layout/ReconnectModal.9qcgs1yvfe.razor.js": "sha256-jzt7r00ShNvnlgV6wg04NcftjU4UCc4aLcCAsNlwJCI=",
+    "./Components/Layout/ReconnectModal.razor.js": "sha256-jzt7r00ShNvnlgV6wg04NcftjU4UCc4aLcCAsNlwJCI=",
+    "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.9nuwt6d5tt.lib.module.js": "sha256-23e1nMVwWMfdwVOmKjNma5Lt4PA1gwOWbI8DBkZecoo=",
+    "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.lib.module.js": "sha256-23e1nMVwWMfdwVOmKjNma5Lt4PA1gwOWbI8DBkZecoo=",
+    "./_content/MudBlazor/MudBlazor.min.js": "sha256-QyJEGOy3HC29Yjv7g69Y47nRmmlWEWPawp/13qmwlbA=",
+    "./_content/MudBlazor/MudBlazor.min.xvsyfqkrg0.js": "sha256-QyJEGOy3HC29Yjv7g69Y47nRmmlWEWPawp/13qmwlbA=",
+    "./_framework/blazor.server.iz83ucvm53.js": "sha256-wrHv5evrfrCvb72QC1LnEb6fI61mOQsc3okGKrNJHzU=",
+    "./_framework/blazor.server.js": "sha256-wrHv5evrfrCvb72QC1LnEb6fI61mOQsc3okGKrNJHzU=",
+    "./_framework/blazor.web.2i0r6wwb69.js": "sha256-tr6FenuttHLAke0P1CkYvfEJEDXMCEoMbGM6BPu3Sk4=",
+    "./_framework/blazor.web.js": "sha256-tr6FenuttHLAke0P1CkYvfEJEDXMCEoMbGM6BPu3Sk4=",
+    "./js/openfile.gkmu4p0a78.js": "sha256-QCp07Xk5Eo+urF7ABSuZ4She/I3mfTmoFihxzpLCp1A=",
+    "./js/openfile.js": "sha256-QCp07Xk5Eo+urF7ABSuZ4She/I3mfTmoFihxzpLCp1A="
+  }
+}</script>
+    <link rel="icon" type="image/png" href="icons8-film-32.png">
+    <!--Blazor:{"type":"server","prerenderId":"657ca8c47d4a4658b11a8d1b54fb3497","key":{"locationHash":"77D12F14A8105320B1AAED6AE7E689DA0EC4483270A645E84079EAA0FFDF550D:18","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8AnnMv71TfBNoD\u002BtT\u002BZxeQ172Mm/050XlRp8gYIN9ogBLqwafC/feI3hTTevkLL2LRyn9wV1A3hXd4c/gfYYXKo7aq\u002BJiXQ6i28e6Xa92/RsGwnFvkFPPe14NI8ZQ8r3wv8vhIBeICFW6pfFHxbLB76jcO25Fwt9miJ4Q7T6q8HIsZTmaUrnvtomI/nIgfyf9tk8NdtTK0ztBTWBJe37nAtCZEGb0N\u002BoTi\u002BGuwcH1t/zAJXsa970GPOPFP97SXiaxFk5moQrIVXRVM\u002Bz54dm5oQnr\u002BDsqzh77dUKP1rDtAnmpJNgxbuVdECk0i\u002BOEU4\u002BjsnkUXoVMLKUDdcIcw4LhK9oVRmOH57VK9wLOHYeqWKqU/XCAPFoI5Rx41tYYIb2F2xX2ekGT2kH3YaCcHk/rsnoJSh1D1Rns3o5puv\u002BD4/DHahk9NGfs\u002Buu/XNq5FGCMbLh8WcHgmgOVQ34ojlYg/fFyCDAM4GjooBoyhyz3p4bwFB2gwr9kGDUFSNwDCB73fCWkjl5oyblBWKRIG9UIAWMot8s5tHLIcDv2ML2B0Wy686huv3oqzuVqR79OgWF2TDSyxKcKM8VWP7eZXbc2NM="}--><title>Microfilm Guide</title><!--Blazor:{"prerenderId":"657ca8c47d4a4658b11a8d1b54fb3497"}--></head>
+
+<body><!--Blazor:{"type":"server","prerenderId":"8c521ea85266485297296273f1d66517","key":{"locationHash":"2C77F9FD4E9E0E8E64738FCF122C34F63AC095E3317FB40DD643B73E57E487BC:21","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8AnnMv71TfBNoD\u002BtT\u002BZxeQ3Do\u002BLbtDYY8K4DWaO75XeRFOOf9m4rbDecaJd/fMxa79XWbSBpdkUr6wbCaEatlSy97hDW\u002BBgdxAdI/HZPzK25wYIF1Z\u002B1NzKXzbxP8qkLmjlz1Owf9udRTvTmYfQjHBGZ8P2\u002BcSSauIbc0\u002Bl\u002BuuvmN38KQWka0rzWfjM9cJlJccyUs72IrV/ytp1hZWRReWni0YISYptuyM/SqZcR7xG0BRdOz4Elw8Oa9/Rx9PnMFK/oxNoSMmHFUn3cnwnWxYomnYytc2zH5nOdsdbow7IdqbW05YhONfPS9UYJBET7x\u002BspEZa0MAmQG3Jsf7jP1h/OPDlGNE4nOqzJowlbO87pU6E2it1zWvGySEut7cWhn/YJIeUJdaeBUjWTmD/LhO0S3eLVNclUsirAnct\u002BmA5u0ptaY7a0gc8Dl/5zanH9glfeFG8A8mhu8aDFsF\u002BHTIfOV/gZhpkPyxxHfiZodn6f1NwhXEx6GypthV2dJx6JemrpnPr2q7\u002B4l/O66vILX6g="}--><style>
+::-webkit-scrollbar {width: 8px;height: 8px;z-index: 1;}
+::-webkit-scrollbar-track {background: transparent;}
+::-webkit-scrollbar-thumb {background: #c4c4c4;border-radius: 1px;}
+::-webkit-scrollbar-thumb:hover {background: #a6a6a6;}
+html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
+</style>
+<style>
+    .mud-chart-serie:hover {
+        filter: url(#lighten);
+    }
+
+    .mud-chart-serie-hovered 
+    {
+        filter: url(#lighten);
+    }
+</style>
+
+<style class='mud-theme-provider'>
+:root{
+--mud-palette-black: rgba(39,44,52,1);
+--mud-palette-white: rgba(255,255,255,1);
+--mud-palette-primary: rgba(89,74,226,1);
+--mud-palette-primary-rgb: 89,74,226;
+--mud-palette-primary-text: rgba(255,255,255,1);
+--mud-palette-primary-darken: rgb(62,44,221);
+--mud-palette-primary-lighten: rgb(118,106,231);
+--mud-palette-primary-hover: rgba(89,74,226,0.058823529411764705);
+--mud-palette-secondary: rgba(227,31,105,1);
+--mud-palette-secondary-rgb: 227,31,105;
+--mud-palette-secondary-text: rgba(255,255,255,1);
+--mud-palette-secondary-darken: rgb(200,25,92);
+--mud-palette-secondary-lighten: rgb(231,64,128);
+--mud-palette-secondary-hover: rgba(227,31,105,0.058823529411764705);
+--mud-palette-tertiary: rgba(30,200,165,1);
+--mud-palette-tertiary-rgb: 30,200,165;
+--mud-palette-tertiary-text: rgba(255,255,255,1);
+--mud-palette-tertiary-darken: rgb(25,169,140);
+--mud-palette-tertiary-lighten: rgb(42,223,187);
+--mud-palette-tertiary-hover: rgba(30,200,165,0.058823529411764705);
+--mud-palette-info: rgba(24,103,174,1);
+--mud-palette-info-rgb: 24,103,174;
+--mud-palette-info-text: rgba(255,255,255,1);
+--mud-palette-info-darken: rgb(20,86,144);
+--mud-palette-info-lighten: rgb(28,123,206);
+--mud-palette-info-hover: rgba(24,103,174,0.058823529411764705);
+--mud-palette-success: rgba(0,200,83,1);
+--mud-palette-success-rgb: 0,200,83;
+--mud-palette-success-text: rgba(255,255,255,1);
+--mud-palette-success-darken: rgb(0,163,68);
+--mud-palette-success-lighten: rgb(0,235,98);
+--mud-palette-success-hover: rgba(0,200,83,0.058823529411764705);
+--mud-palette-warning: rgba(255,152,0,1);
+--mud-palette-warning-rgb: 255,152,0;
+--mud-palette-warning-text: rgba(255,255,255,1);
+--mud-palette-warning-darken: rgb(214,129,0);
+--mud-palette-warning-lighten: rgb(255,167,36);
+--mud-palette-warning-hover: rgba(255,152,0,0.058823529411764705);
+--mud-palette-error: rgba(244,67,54,1);
+--mud-palette-error-rgb: 244,67,54;
+--mud-palette-error-text: rgba(255,255,255,1);
+--mud-palette-error-darken: rgb(242,28,13);
+--mud-palette-error-lighten: rgb(246,96,85);
+--mud-palette-error-hover: rgba(244,67,54,0.058823529411764705);
+--mud-palette-dark: rgba(66,66,66,1);
+--mud-palette-dark-rgb: 66,66,66;
+--mud-palette-dark-text: rgba(255,255,255,1);
+--mud-palette-dark-darken: rgb(46,46,46);
+--mud-palette-dark-lighten: rgb(87,87,87);
+--mud-palette-dark-hover: rgba(66,66,66,0.058823529411764705);
+--mud-palette-text-primary: rgba(66,66,66,1);
+--mud-palette-text-primary-rgb: 66,66,66;
+--mud-palette-text-secondary: rgba(0,0,0,0.5372549019607843);
+--mud-palette-text-secondary-rgb: 0,0,0;
+--mud-palette-text-disabled: rgba(0,0,0,0.3764705882352941);
+--mud-palette-text-disabled-rgb: 0,0,0;
+--mud-palette-action-default: rgba(0,0,0,0.5372549019607843);
+--mud-palette-action-default-hover: rgba(0,0,0,0.058823529411764705);
+--mud-palette-action-disabled: rgba(139,139,139,1);
+--mud-palette-action-disabled-background: rgba(154,143,143,1);
+--mud-palette-surface: rgba(255,255,255,1);
+--mud-palette-surface-rgb: 255,255,255;
+--mud-palette-background: rgba(255,255,255,1);
+--mud-palette-background-gray: rgba(245,245,245,1);
+--mud-palette-drawer-background: rgba(255,255,255,1);
+--mud-palette-drawer-text: rgba(66,66,66,1);
+--mud-palette-drawer-icon: rgba(97,97,97,1);
+--mud-palette-appbar-background: rgba(89,74,226,1);
+--mud-palette-appbar-text: rgba(255,255,255,1);
+--mud-palette-lines-default: rgba(0,0,0,0.11764705882352941);
+--mud-palette-lines-inputs: rgba(189,189,189,1);
+--mud-palette-table-lines: rgba(224,224,224,1);
+--mud-palette-table-striped: rgba(0,0,0,0.0196078431372549);
+--mud-palette-table-hover: rgba(0,0,0,0.0392156862745098);
+--mud-palette-divider: rgba(224,224,224,1);
+--mud-palette-divider-rgb: 224,224,224;
+--mud-palette-divider-light: rgba(0,0,0,0.8);
+--mud-palette-skeleton: rgba(0,0,0,0.10980392156862745);
+--mud-palette-gray-default: #9E9E9E;
+--mud-palette-gray-light: #BDBDBD;
+--mud-palette-gray-lighter: #E0E0E0;
+--mud-palette-gray-dark: #757575;
+--mud-palette-gray-darker: #616161;
+--mud-palette-overlay-dark: rgba(33,33,33,0.4980392156862745);
+--mud-palette-overlay-light: rgba(255,255,255,0.4980392156862745);
+--mud-palette-border-opacity: 1;
+--mud-ripple-color: var(--mud-palette-text-primary);
+--mud-ripple-opacity: 0.1;
+--mud-ripple-opacity-secondary: 0.2;
+--mud-elevation-0: none;
+--mud-elevation-1: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);
+--mud-elevation-2: 0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);
+--mud-elevation-3: 0px 3px 3px -2px rgba(0,0,0,0.2),0px 3px 4px 0px rgba(0,0,0,0.14),0px 1px 8px 0px rgba(0,0,0,0.12);
+--mud-elevation-4: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);
+--mud-elevation-5: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 5px 8px 0px rgba(0,0,0,0.14),0px 1px 14px 0px rgba(0,0,0,0.12);
+--mud-elevation-6: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);
+--mud-elevation-7: 0px 4px 5px -2px rgba(0,0,0,0.2),0px 7px 10px 1px rgba(0,0,0,0.14),0px 2px 16px 1px rgba(0,0,0,0.12);
+--mud-elevation-8: 0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12);
+--mud-elevation-9: 0px 5px 6px -3px rgba(0,0,0,0.2),0px 9px 12px 1px rgba(0,0,0,0.14),0px 3px 16px 2px rgba(0,0,0,0.12);
+--mud-elevation-10: 0px 6px 6px -3px rgba(0,0,0,0.2),0px 10px 14px 1px rgba(0,0,0,0.14),0px 4px 18px 3px rgba(0,0,0,0.12);
+--mud-elevation-11: 0px 6px 7px -4px rgba(0,0,0,0.2),0px 11px 15px 1px rgba(0,0,0,0.14),0px 4px 20px 3px rgba(0,0,0,0.12);
+--mud-elevation-12: 0px 7px 8px -4px rgba(0,0,0,0.2),0px 12px 17px 2px rgba(0,0,0,0.14),0px 5px 22px 4px rgba(0,0,0,0.12);
+--mud-elevation-13: 0px 7px 8px -4px rgba(0,0,0,0.2),0px 13px 19px 2px rgba(0,0,0,0.14),0px 5px 24px 4px rgba(0,0,0,0.12);
+--mud-elevation-14: 0px 7px 9px -4px rgba(0,0,0,0.2),0px 14px 21px 2px rgba(0,0,0,0.14),0px 5px 26px 4px rgba(0,0,0,0.12);
+--mud-elevation-15: 0px 8px 9px -5px rgba(0,0,0,0.2),0px 15px 22px 2px rgba(0,0,0,0.14),0px 6px 28px 5px rgba(0,0,0,0.12);
+--mud-elevation-16: 0px 8px 10px -5px rgba(0,0,0,0.2),0px 16px 24px 2px rgba(0,0,0,0.14),0px 6px 30px 5px rgba(0,0,0,0.12);
+--mud-elevation-17: 0px 8px 11px -5px rgba(0,0,0,0.2),0px 17px 26px 2px rgba(0,0,0,0.14),0px 6px 32px 5px rgba(0,0,0,0.12);
+--mud-elevation-18: 0px 9px 11px -5px rgba(0,0,0,0.2),0px 18px 28px 2px rgba(0,0,0,0.14),0px 7px 34px 6px rgba(0,0,0,0.12);
+--mud-elevation-19: 0px 9px 12px -6px rgba(0,0,0,0.2),0px 19px 29px 2px rgba(0,0,0,0.14),0px 7px 36px 6px rgba(0,0,0,0.12);
+--mud-elevation-20: 0px 10px 13px -6px rgba(0,0,0,0.2),0px 20px 31px 3px rgba(0,0,0,0.14),0px 8px 38px 7px rgba(0,0,0,0.12);
+--mud-elevation-21: 0px 10px 13px -6px rgba(0,0,0,0.2),0px 21px 33px 3px rgba(0,0,0,0.14),0px 8px 40px 7px rgba(0,0,0,0.12);
+--mud-elevation-22: 0px 10px 14px -6px rgba(0,0,0,0.2),0px 22px 35px 3px rgba(0,0,0,0.14),0px 8px 42px 7px rgba(0,0,0,0.12);
+--mud-elevation-23: 0px 11px 14px -7px rgba(0,0,0,0.2),0px 23px 36px 3px rgba(0,0,0,0.14),0px 9px 44px 8px rgba(0,0,0,0.12);
+--mud-elevation-24: 0px 11px 15px -7px rgba(0,0,0,0.2),0px 24px 38px 3px rgba(0,0,0,0.14),0px 9px 46px 8px rgba(0,0,0,0.12);
+--mud-elevation-25: 0 5px 5px -3px rgba(0,0,0,.06), 0 8px 10px 1px rgba(0,0,0,.042), 0 3px 14px 2px rgba(0,0,0,.036);
+--mud-default-borderradius: 4px;
+--mud-drawer-width-left: 240px;
+--mud-drawer-width-right: 240px;
+--mud-drawer-width-mini-left: 56px;
+--mud-drawer-width-mini-right: 56px;
+--mud-appbar-height: 64px;
+--mud-typography-default-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-default-size: .875rem;
+--mud-typography-default-weight: 400;
+--mud-typography-default-lineheight: 1.43;
+--mud-typography-default-letterspacing: .01071em;
+--mud-typography-default-text-transform: none;
+--mud-typography-h1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h1-size: 6rem;
+--mud-typography-h1-weight: 300;
+--mud-typography-h1-lineheight: 1.167;
+--mud-typography-h1-letterspacing: -.01562em;
+--mud-typography-h1-text-transform: none;
+--mud-typography-h2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h2-size: 3.75rem;
+--mud-typography-h2-weight: 300;
+--mud-typography-h2-lineheight: 1.2;
+--mud-typography-h2-letterspacing: -.00833em;
+--mud-typography-h2-text-transform: none;
+--mud-typography-h3-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h3-size: 3rem;
+--mud-typography-h3-weight: 400;
+--mud-typography-h3-lineheight: 1.167;
+--mud-typography-h3-letterspacing: 0;
+--mud-typography-h3-text-transform: none;
+--mud-typography-h4-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h4-size: 2.125rem;
+--mud-typography-h4-weight: 400;
+--mud-typography-h4-lineheight: 1.235;
+--mud-typography-h4-letterspacing: .00735em;
+--mud-typography-h4-text-transform: none;
+--mud-typography-h5-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h5-size: 1.5rem;
+--mud-typography-h5-weight: 400;
+--mud-typography-h5-lineheight: 1.334;
+--mud-typography-h5-letterspacing: 0;
+--mud-typography-h5-text-transform: none;
+--mud-typography-h6-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h6-size: 1.25rem;
+--mud-typography-h6-weight: 500;
+--mud-typography-h6-lineheight: 1.6;
+--mud-typography-h6-letterspacing: .0075em;
+--mud-typography-h6-text-transform: none;
+--mud-typography-subtitle1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-subtitle1-size: 1rem;
+--mud-typography-subtitle1-weight: 400;
+--mud-typography-subtitle1-lineheight: 1.75;
+--mud-typography-subtitle1-letterspacing: .00938em;
+--mud-typography-subtitle1-text-transform: none;
+--mud-typography-subtitle2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-subtitle2-size: .875rem;
+--mud-typography-subtitle2-weight: 500;
+--mud-typography-subtitle2-lineheight: 1.57;
+--mud-typography-subtitle2-letterspacing: .00714em;
+--mud-typography-subtitle2-text-transform: none;
+--mud-typography-body1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-body1-size: 1rem;
+--mud-typography-body1-weight: 400;
+--mud-typography-body1-lineheight: 1.5;
+--mud-typography-body1-letterspacing: .00938em;
+--mud-typography-body1-text-transform: none;
+--mud-typography-body2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-body2-size: .875rem;
+--mud-typography-body2-weight: 400;
+--mud-typography-body2-lineheight: 1.43;
+--mud-typography-body2-letterspacing: .01071em;
+--mud-typography-body2-text-transform: none;
+--mud-typography-button-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-button-size: .875rem;
+--mud-typography-button-weight: 500;
+--mud-typography-button-lineheight: 1.75;
+--mud-typography-button-letterspacing: .02857em;
+--mud-typography-button-text-transform: uppercase;
+--mud-typography-caption-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-caption-size: .75rem;
+--mud-typography-caption-weight: 400;
+--mud-typography-caption-lineheight: 1.66;
+--mud-typography-caption-letterspacing: .03333em;
+--mud-typography-caption-text-transform: none;
+--mud-typography-overline-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-overline-size: .75rem;
+--mud-typography-overline-weight: 400;
+--mud-typography-overline-lineheight: 2.66;
+--mud-typography-overline-letterspacing: .08333em;
+--mud-typography-overline-text-transform: none;
+--mud-zindex-drawer: 1100;
+--mud-zindex-appbar: 1300;
+--mud-zindex-dialog: 1400;
+--mud-zindex-popover: 1200;
+--mud-zindex-snackbar: 1500;
+--mud-zindex-tooltip: 1600;
+--mud-native-html-color-scheme: light;
+}
+</style>
+
+<div class="mud-popover-provider"></div>
+
+<div id="mud-snackbar-container" class="mud-snackbar-location-top-right"></div>
+
+<div class="mud-layout mud-drawer-open-responsive-md-left mud-drawer-left-clipped-always" style=""><header class="mud-appbar mud-appbar-fixed-top mud-elevation-1" style="height: 60px;"><div role="toolbar" class="mud-toolbar mud-toolbar-gutters mud-toolbar-appbar"><button data-mud-static-type="drawer-toggle" data-mud-static-drawer-toggle="nav-drawer" type="button" class="mud-button-root mud-icon-button mud-inherit-text hover:mud-inherit-hover mud-ripple mud-ripple-icon mud-icon-button-edge-start" __internal_stopPropagation_onclick><span class="mud-icon-button-label"><svg class="mud-icon-root mud-svg-icon mud-icon-size-medium" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></span></button>
+        <h5 class="mud-typography mud-typography-h5 ml-3">Microfilm Guide</h5>
+        <div aria-hidden="true" class="flex-grow-1"></div>
+        <div class="mud-input-control mud-input-control-boolean-input"><div class="mud-input-control-input-container"><label class="mud-switch mud-input-content-placement-end" id="switchyq6k8vkd"><span class="mud-switch-span mud-switch-span-medium"><span class="mud-button-root mud-icon-button mud-switch-base mud-ripple mud-ripple-switch mud-default-text hover:mud-default-hover mud-switch-base-medium"><span class="mud-switch-button"><input tabindex="0" aria-readonly="false" role="switch" aria-checked="false" type="checkbox" class="mud-switch-input" />
+                        <span class="mud-switch-thumb-medium d-flex align-center justify-center"></span></span></span>
+                <span class="mud-switch-track mud-default"></span></span><span class="mud-typography mud-typography-body1 mud-switch mud-input-content-placement-end">Toggle Light/Dark Mode</span></label></div></div></div></header>
+    <aside id="nav-drawer" class="mud-drawer mud-drawer-fixed mud-drawer-pos-left mud-drawer--open mud-drawer--initial mud-drawer-md mud-drawer-clipped-always mud-elevation-2 mud-drawer-responsive" style=""><div class="mud-drawer-content"><nav class="mud-navmenu mud-navmenu-default mud-navmenu-margin-none"><div class="mud-nav-item"><a href="" rel="" tabindex="0" class="mud-nav-link mud-ripple active" aria-current="page"><svg class="mud-icon-root mud-icon-default mud-svg-icon mud-icon-size-medium mud-nav-link-icon mud-nav-link-icon-default" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><div class="mud-nav-link-text">Home</div></a></div>
+    <div class="mud-nav-item" style=""><a href="films" rel="" tabindex="0" class="mud-nav-link mud-ripple"><svg class="mud-icon-root mud-icon-default mud-svg-icon mud-icon-size-medium mud-nav-link-icon mud-nav-link-icon-default" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M18 3v2h-2V3H8v2H6V3H4v18h2v-2h2v2h8v-2h2v2h2V3h-2zM8 17H6v-2h2v2zm0-4H6v-2h2v2zm0-4H6V7h2v2zm10 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V7h2v2z"/></svg><div class="mud-nav-link-text">Microfilm Guide</div></a></div>
+
+    
+
+    <div class="mud-nav-item"><a href="https://kdla.ky.gov/Archives-and-Reference/Pages/Records-Requests.aspx" target="_blank" rel="noopener noreferrer" tabindex="0" class="mud-nav-link mud-ripple"><svg class="mud-icon-root mud-icon-default mud-svg-icon mud-icon-size-medium mud-nav-link-icon mud-nav-link-icon-default" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M19 5v14H5V5h14m1.1-2H3.9c-.5 0-.9.4-.9.9v16.2c0 .4.4.9.9.9h16.2c.4 0 .9-.5.9-.9V3.9c0-.5-.5-.9-.9-.9zM11 7h6v2h-6V7zm0 4h6v2h-6v-2zm0 4h6v2h-6zM7 7h2v2H7zm0 4h2v2H7zm0 4h2v2H7z"/></svg><div class="mud-nav-link-text">Request Records</div></a></div>
+
+    
+
+    </nav></div></aside>
+
+    <div class="mud-main-content pt-16 pa-4">
+
+<div class="mud-grid mud-grid-spacing-xs-1 justify-start mb-5"><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h4 class="mud-typography mud-typography-h4 mud-typography-align-center">Microfilm</h4></div></div><div class="mud-paper mud-elevation-3 pa-8 ma-2" style=""><div class="mud-grid mud-grid-spacing-xs-1 justify-start"><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">About</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">This is an inventory of microfilm held in the Research Room at the Kentucky State Archives. This list does not provide online access to the records. It was created by Archives staff to help researchers determine available records before visiting or submitting a research request. Other copies of some records may also be available at the local clerk’s offices or on Family Search.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">For More Information</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">A simplified list of frequently used record types is available at the <a href="https://kdla.ky.gov/Archives-and-Reference/Documents/County%20Records.pdf" target="_blank" style="font-weight:bold;" class="mud-link mud-primary-text mud-link-underline-hover cursor-pointer;">County Records Inventory</a>. 
+If you have any questions, please speak with Research Room staff either during your visit, or by contacting 502-564-1770 or <a href="mailto:KDLA.Archives@ky.gov" style="font-weight:bold;" class="mud-link mud-primary-text mud-link-underline-hover cursor-pointer;">KDLA.Archives@ky.gov</a>.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">Navigation</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">Select <a href="films" style="font-weight:bold;" class="mud-link mud-primary-text mud-link-underline-hover cursor-pointer;">Microfilm Guide</a> to begin your search.
+Identify the Location, Court/Agency, Record Type, or dates you would like to search. You can choose more than one option or leave 
+some fields blank. You can use the “Filter” to search for specific rolls or items within the list.
+If you would like to request specific records, click <a href="https://kdla.ky.gov/Archives-and-Reference/Pages/Records-Requests.aspx" target="_blank" style="font-weight:bold;" class="mud-link mud-primary-text mud-link-underline-hover cursor-pointer;">Request Records</a> to return to the KDLA website to place an order.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">Tips</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">Click on the headings to sort the results by a specific column, such as record type or date.<br />
+Microfilm rolls can have multiple different items on a single roll. Click on the Roll ID for more details about a specific microfilm roll and its full list of contents. It is important to note the Roll Order for the specific item before pulling the microfilm roll for viewing.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div></div></div></div>
+    <div class="mud-paper mud-elevation-0 d-flex justify-space-between flex-grow-1 gap-2 mx-2 mt-10 pr-10" style=""><div class="mud-paper mud-elevation-0" style="">
+        &nbsp;
+    </div>
+    <div class="mud-paper mud-elevation-0" style=""><p class="mud-typography mud-typography-subtitle2 mud-typography-align-left py-2 flex-1">Copyright © 2026 
+            <a href="https://kdla.ky.gov/Pages/index.aspx" target="_blank" class="mud-typography mud-link mud-primary-text mud-link-underline-hover mud-typography-subtitle2">
+                Kentucky Department for Libraries and Archives
+            </a></p></div></div></div>
+
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span></div>
+        <!--Blazor:{"prerenderId":"8c521ea85266485297296273f1d66517"}--> 
+    <script type="module" src="Components/Layout/ReconnectModal.9qcgs1yvfe.razor.js" b-a7kycwarsd></script>
+
+<dialog id="components-reconnect-modal" data-nosnippet b-a7kycwarsd><div class="components-reconnect-backdrop" b-a7kycwarsd><section class="components-reconnect-surface" aria-live="assertive" aria-atomic="true" b-a7kycwarsd><header class="components-reconnect-header" b-a7kycwarsd><span class="components-reconnect-status-dot" aria-hidden="true" b-a7kycwarsd></span>
+                <h2 b-a7kycwarsd>Connection Interrupted</h2></header>
+
+            <p class="components-reconnect-supporting" b-a7kycwarsd>
+                Your current session is still open. We'll keep trying to restore it.
+            </p>
+
+            <div class="components-rejoin-loader components-reconnect-first-attempt-visible components-reconnect-repeated-attempt-visible" aria-hidden="true" b-a7kycwarsd><div b-a7kycwarsd></div>
+                <div b-a7kycwarsd></div>
+                <div b-a7kycwarsd></div></div>
+
+            <p class="components-reconnect-first-attempt-visible components-reconnect-message" b-a7kycwarsd>
+                Rejoining the server...
+            </p>
+            <p class="components-reconnect-repeated-attempt-visible components-reconnect-message" b-a7kycwarsd>
+                Rejoin failed. Trying again in <span id="components-seconds-to-next-attempt" b-a7kycwarsd></span>s.
+            </p>
+            <p class="components-reconnect-failed-visible components-reconnect-message components-reconnect-danger" b-a7kycwarsd>
+                Failed to rejoin. Retry now or reload the page.
+            </p>
+
+            <p class="components-pause-visible components-reconnect-message" b-a7kycwarsd>
+                The session has been paused by the server.
+            </p>
+            <p class="components-resume-failed-visible components-reconnect-message components-reconnect-danger" b-a7kycwarsd>
+                Failed to resume the session. Retry now or reload the page.
+            </p>
+
+            <div class="components-reconnect-actions" b-a7kycwarsd><button id="components-reconnect-button" class="components-reconnect-failed-visible" type="button" b-a7kycwarsd>
+                    Retry
+                </button>
+                <button id="components-resume-button" class="components-pause-visible components-resume-failed-visible" type="button" b-a7kycwarsd>
+                    Resume
+                </button></div></section></div></dialog>
+    <script src="_framework/blazor.web.2i0r6wwb69.js"></script>
+    <script src="_content/MudBlazor/MudBlazor.min.xvsyfqkrg0.js"></script>
+    <script src="Components/Account/Shared/PasskeySubmit.qtohqmjr2q.razor.js" type="module"></script>
+    
+    <script src="js/openfile.js"></script></body></html><!--Blazor-Web-Initializers:Ww0KICAiX2NvbnRlbnQvRXh0ZW5zaW9ucy5NdWRCbGF6b3IuU3RhdGljSW5wdXQvRXh0ZW5zaW9ucy5NdWRCbGF6b3IuU3RhdGljSW5wdXQuOW51d3Q2ZDV0dC5saWIubW9kdWxlLmpzIg0KXQ==--><!--Blazor-Server-Component-State:CfDJ8AnnMv71TfBNoD+tT+ZxeQ1RIm/Ap610QSGzH9IhjePTf6+5nC/c7pIP/dTLPIlM8SLzCJcReBgyXGCT+Gia9T3IFXwF7AAvBQr+ztJXM4cGHoWQmyy1YY4tNaQf74o6r/lzn79NZFtT+QDNWKliBCqH3m4xaXjpxHlfAxa2BRjsEvYVmAOnigSAR08EmS5V2ZpFQCTgVrg74Y0+j7Dl5H2YQEhNLua16+WUjyO2FWEd9k3uUsCXbEiFS/QqZTZLe2CaeOjqK4NPB73JLUPh2c+4uSe8H9Q067MZVWvkWQkralLU6OVh19FQqXIGrnjQ8bSC5DuLKA8Kbt8teFcI1+fN19xi75ENmJgFdTLlwfe2xWQfkhcEUP9W61srP+Y3JmUT3IbQ6ozhZ42ub9mVd9PTu1JMM6cBtX9pP+zpsekdRXBw+hOZPQAYV/WN6iEZhZz68lKPnNUU1fSt13TUkKiofJwZ4EeOsuF2L9+CMBJRzmYrNvZl+VgQm6McFM0Nyx1iGnJHcHpLzpNbk1TuXb0wC1P5zT/5Uai18vHsNUNzQka2dXxtFQ/ekROEaPOnkPa2Sv/quGMSC8JlsDGHIypTuxA41on6ZOaTkHHun+dS4xD/aTNaobcwVoXGmi2IkH8tqGChaEeYh2v259XlQ79bw+JSF9TFPuvgxZEGrmdjkefeLjd5hXMKB/84KtOxWv7GGSkhcWyfnJ16dZrjmkBrvLO69XRahRkd/5hIPLde4dagaI98GPO9njkSgTr4Z18UrkoJ1irGdpFNL8vKaKIywP8OgSVekNpQw6Z5LN4MQZ8St5GWrAkNSiIuzifAE4hmZoEOqGu15zIKZ4H4D60z4WL+mfZ0skP1vd6oJbzgCjHyo/l/JGOWxZF9dDgj8JENJ+X+qHuPtCZpu+JhcuvUnvY2t0BLwiijOIq99CV8oFQu/YHlFHFMY4/FeJqtnVOc9BJqhMsFYEC345MHirF5YTDpp0P47rhMPlaQ3UD8FYZ0wqdQ9PlgMsqKsUjOVjpfvsqxqtGictAN6O9h3381UsBg9m8aKgwkdUYpIKqIwcDBCLH0QSgSmrwoaGWEsMkUj+NG6qj9R0M5cIrcDfVpVuOSd6jqxwfpPiyKDtbkB7mLdumU0Tqd7743QaGatH+LlHh7LcTMprbAp0MWZ6Wy2fYW69aHc2uys1eYuTZzC0mzTZ3q60y1O8SQPePkxQ==-->

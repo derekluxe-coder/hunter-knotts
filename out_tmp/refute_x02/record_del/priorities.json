@@ -1,0 +1,51 @@
+{
+ "_comment": "Derek's stated line priorities (5 Sep 2026, 03:05 ET: 'I want Thomas Hunter to go farther. Everything after Martha Moore, Harry Stephens, Rebecca Birkinbine has just stopped.'; 5 Sep ~3 PM ET: 'the Knotts side of the family is being neglected, as is my direct paternal line, being stuck at Thomas Hunter'). tools/growth_queue.py works these lines ROUND-ROBIN (the top open slot of each line in turn) before the rest of the chart; a line is a person and every ancestor above them. 'standing' digs get a fixed slice of every run first (record/policy.json -> schedule). Edit only on Derek's word.",
+ "lines": [
+  {
+   "ahn": 64,
+   "name": "Thomas Hunter",
+   "stated": "2026-09-05",
+   "note": "go farther: parents at 128/129"
+  },
+  {
+   "ahn": 21,
+   "name": "Martha 'Mattie' Moore",
+   "stated": "2026-09-05",
+   "note": "undocumented herself; parents 42/43 undocumented; their parents 84-87 empty"
+  },
+  {
+   "ahn": 22,
+   "name": "Harry Stephens",
+   "stated": "2026-09-05",
+   "note": "parents 44/45 on chart but undocumented; their parents 88-91 empty"
+  },
+  {
+   "ahn": 23,
+   "name": "Rebecca Birkinbine",
+   "stated": "2026-09-05",
+   "note": "parents 46/47 documented by one census; their parents 92-95 empty; Margaret's maiden name unknown"
+  },
+  {
+   "ahn": 3,
+   "name": "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)",
+   "stated": "2026-09-05",
+   "note": "Derek, 5 Sep PM: 'the Knotts side of the family is being neglected' - taken as her whole side, equal weight with the Hunter line"
+  }
+ ],
+ "standing": [
+  {
+   "slot": 128,
+   "child_ahn": 64,
+   "name": "Thomas Hunter's parents - the Jessamine County dig",
+   "minutes": 60,
+   "stated": "2026-09-05",
+   "routes": [
+    "Hunter x Rentfroe marriage bond, Jessamine Co. KY c. 1815-1830 (FamilySearch 'Kentucky, County Marriages, 1797-1954', images)",
+    "Hunter estates / wills, Jessamine Co. 1800-1850 naming a son Thomas (FamilySearch 'Kentucky Probate Records, 1727-1990')",
+    "1810 / 1820 census Hunter households, Jessamine Co. (tallies; candidate fathers only)",
+    "deeds and guardianships, Jessamine Co. deed books"
+   ],
+   "note": "the first hour of every run until his parents are found or the county's record series are enumerated as exhausted (negatives with coverage objects)"
+  }
+ ]
+}

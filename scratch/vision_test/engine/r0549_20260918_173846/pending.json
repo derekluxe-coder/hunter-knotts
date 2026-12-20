@@ -1,0 +1,33 @@
+{
+ "run_id": "r0549_20260918_173846",
+ "target_id": "GAR387-parents",
+ "reader": "cowork-fable",
+ "ts": "20260918_173846",
+ "new_evidence": null,
+ "target_spec": {
+  "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+  "base": null,
+  "region": [
+   860,
+   1630,
+   1370,
+   660
+  ],
+  "scale": 2,
+  "padded": true
+ },
+ "control_specs": [
+  {
+   "image": "C:\\users\\derek\\hunter-knotts\\deploy\\main\\media\\387_1906_death_certificate_Delaware_Co_Harrison_Twp_rec269.jpg",
+   "base": null,
+   "region": [
+    940,
+    750,
+    660,
+    205
+   ],
+   "scale": 2,
+   "padded": true
+  }
+ ]
+}

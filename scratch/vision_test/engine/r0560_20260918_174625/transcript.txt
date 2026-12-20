@@ -1,0 +1,47 @@
+Only one file path was given to me and only one exists at that path: `item.jpg`. There were **no CONTROL images** listed (the control list in the prompt was empty), and there is no `t1.jpg` — so I am treating `item.jpg` as the band and transcribing it. No controls were calibrated.
+
+**Edges:** the band is cut off at the **right edge** (every line of the right-hand "MEDICAL CERTIFICATE OF DEATH" column runs off the page) and at the **bottom edge** (the "Occupation" row and the row below "Immediate Cause" are sliced through mid-letter). The left edge is intact.
+
+## LEFT COLUMN (and header)
+
+- LABEL=`No.` ENTRY=BLANK
+- LABEL=`St.` ENTRY=BLANK
+- LABEL=`Ward.` ENTRY=BLANK
+- LABEL=`Full Name` ENTRY=`Eno[s?c?e?] Hu[tt?t?]son`
+ — first word: capital cursive **E**, then **n**, **o**, then a final short letter carrying a tick that I cannot settle between **s**, **c** and **e**. Second word: capital **H** (looped, with a long crossbar running right over the whole word), then **u**, then either one **t** or two **tt** (there are two tall strokes but the crossbar is shared), then **s**, **o**, **n**, ending in a long trailing flourish.
+- (printed section heading, no entry) `PERSONAL AND STATISTICAL PARTICULARS.`
+- (printed section heading, no entry) `MEDICAL CERTIFICATE OF DEATH.`
+- LABEL=`Sex` ENTRY=`Male`
+- LABEL=`Color` ENTRY=`White`
+- LABEL=`Single, Married,` / `Widowed or Divorced,` ENTRY=BLANK
+ — nothing is written on the ruled line. The printed words **Single** and **Widowed or Divorced** are each struck through with a pen line; **Married** is not struck.
+- LABEL=`Name of Husband` / `or Wife,` ENTRY=`M[e?]l[v?n?][i?n?]n[a?] Hu[t?]s[o?]n`
+ — capital **M**, then **e**, then **l**, then a run of undotted, uncrossed minim strokes I cannot separate: I can see roughly four to five humps with no dot and no ascender, so **v/n/i/u** are all live for each. The word ends in an **a**. Surname: capital **H**, **u**, one tall stroke (**t**), **s**, **o**, **n**, with a long horizontal flourish carried over the top; the vowel before the final **n** could be **o** or **u**. I will not force this to a name.
+- LABEL=`Date of Birth` ENTRY=BLANK
+ — sub-labels `Month.` `Day.` `Year.` all blank. There is a small stray `1` sitting just above the right end of the line, over `Year.`; it is not on the ruled line.
+- LABEL=`Age` ENTRY=`65` `years,` `5` `months,` `24` `days.`
+ — the months figure is a single tall looped digit read as **5**; it could be a **J**-like **5** or a **1** with a flag — `[5?1?]`. The days figure reads **24** (the second digit is a **4** written with an open top, so `2[4?9?]` is possible but 4 is much the stronger).
+- LABEL=`Occupation` ENTRY=`F[a?]rm[er?]` — **cut off at the bottom edge**; only the upper half of the letters survives. Capital **F** with a large loop, then a low run of letters and a long trailing stroke. The terminal letters are sliced away.
+
+## RIGHT COLUMN
+
+- LABEL=`Date of Death` ENTRY=`March th[e?] 16` then printed `190` **cut off at the right edge** (the year blank is not visible)
+ — the handwritten month reads **M a r c h**; the word after it is a small superscripted **th** or **the**; the numerals are **1 6**.
+- sub-LABEL=`Month.` ENTRY=`3` (written to the left of the printed word; has a small mark after it, possibly a degree-like tick)
+- sub-LABEL=`Day.` ENTRY=`24`
+- (unlabelled figure at the far right of that rule) ENTRY=`65` — **right edge cuts here**, so I cannot see what column it belongs to.
+- LABEL=`I HEREBY CERTIFY, That I attended deceased` ENTRY= — line runs off the **right edge**; there is a large handwritten flourish/initial at the left of this line before the printed text.
+- LABEL=(continuation of the certify clause) ENTRY=`November th 19 1905` `,  to ` `March th[e?] 15` then printed `190` **cut off at right edge**
+ — the "19" before "1905" appears to be a false start or the printed "19" of the year blank overwritten; I read the digits as **1 9 1 9 0 5** in sequence and cannot separate print from pen there.
+- LABEL=`that I last saw h___ alive on` ENTRY=`March th[e?] 15 1906` `, and` — the printed blank after "h" has a handwritten insertion I read as `im`, giving `h im`; the strokes are faint.
+- LABEL=`death occurred on the date stated above, at` ENTRY=`6` `o'clock` then a letter **cut off at the right edge** (an `A` or `P` with the following letters lost)
+- LABEL=`To the best of my knowledge and belief the cause of death was as fo` — **cut off at right edge** mid-word (`follows`); no entry on this line.
+- LABEL=`Chief Cause` ENTRY=`Phth[i?]z[i?][z?s?] Pulmonal[i?][z?s?]` — **right edge cuts the end of this line**
+ — written in a print-like hand, not cursive. First word: **P h t h**, then a vowel stroke, then **z**, then a vowel stroke, then a final character shaped like **2** / **z** / **s** — it is drawn identically to the earlier **z**. Second word: **P u l m o n a l**, then a vowel stroke, then the same ambiguous **2/z/s** character. I am reading the repeated figure as written, not normalising it.
+- LABEL=`Duration` ENTRY=`[F?][o?e?][4?w?] years` — unresolvable. The entry runs straight into the right edge. What I can see is a capital-height looped letter, one or two low letters, a digit-or-letter shape, then the word **years** (or **yeurs** — the vowels are undotted). I cannot resolve the quantity.
+- LABEL=`Immediate Cause` ENTRY=`Pneumonia` — the terminal letters run toward the **right edge**; I can see **P n e u m o n i a** but the final stroke is at the cut.
+- (partial row below, sliced by the **bottom edge**) LABEL=`D[uration?]` ENTRY=`[F?][i?]n[e?]...` — only the tops of the letters survive; not transcribable.
+
+**Notes on what I refused to force:** the "Name of Husband or Wife" first name is a genuine minim-run with no dots or crossbars, and I have left it as strokes. The "Duration" figure and the bottom two partial rows are lost to the crop, not to my reading.
+
+FINAL CONTROLS:  | TARGET: No t1.jpg was present; from item.jpg — Full Name = `Eno[s?c?e?] Hu[tt?t?]son`; Sex `Male`, Color `White`, Name of Husband or Wife `M[e?]l[vn?][in?]n[a?] Hu[t?]s[o?]n`, Date of Birth BLANK, Age `65` years `[5?1?]` months `24` days, Occupation `F[a?]rm[er?]` (cut), Date of Death `March th[e?] 16` / Month `3` / Day `24`, attended from `November th 19 1905` to `March th[e?] 15`, last saw alive `March th[e?] 15 1906`, death at `6` o'clock, Chief Cause `Phth[i?]z[i?][z?s?] Pulmonal[i?][z?s?]`, Duration unresolvable, Immediate Cause `Pneumonia` | CONFIDENCE: medium

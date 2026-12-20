@@ -1,0 +1,25 @@
+Image. media/item01.jpg and media/item02.jpg are byte-identical (same MD5, 3076x2727, grayscale) - one opening of a Catholic baptism register. Left page carries the year heading 1 7 5 2 (verified digit by digit) and runs Januarius-Februarius; the right page runs Martius -> Aprilis -> Majus -> Junius (both month headings verified by crop). The entry at issue is the last entry under Aprilis, immediately above the Majus heading. Crops written to C:\users\derek\hunter-knotts\scratch\_review_PKG044\.
+
+What the ink actually says (right column, final April line):
+
+  Humbrechtsh: | 26. post 8. Vespert: natus et postridie baptizatus est, [struck word] Joannes Casparus, Petri: Brünner et Margarethae Conj: filius legit: levabat Casparus B[l]unner solut.
+
+Element-by-element:
+
+- Marginal place - magnified 4x: H-u-m-b-r-e-c-h-t-s-h + colon = "Humbrechtsh:". Supported. The same village is written out in full on the left page margin as "Hümprechts-hausen", which supports the expansion "Humprechtshausen / Humbrechtshausen".
+- Day number - magnified 10x. First digit is an unambiguous 2; second digit is an unambiguous 6 - a descending stroke curling into a closed loop at the lower left. A 7 in this hand has a flat top bar and a straight descender with no loop (compare the "7" of "1752"). The digit is 6, not 7. There is no April 27 entry anywhere in this register opening; April entries run 5, 13, 15, 19, 26, then Majus begins.
+- Hour - "post 8." legible, two-loop 8 with following period. Supported.
+- "Vespert:" - the ink abbreviates to Vespert:; the quote's "Vesperti:" is a routine expansion of that abbreviation, not a misread.
+- Struck-through word - magnified 5x: a word of roughly 6-7 letters obliterated by a heavy horizontal bar, opening with a capital of P/B shape. Genuinely unreadable; both items correctly decline to supply it.
+- Child's name - "Joannes Casparus," verified letter by letter at 3-4x: C-a-s-p-a-r-u-s (not Casperus), followed by a comma.
+- Parents - "Petri: Brünner et Margarethae", with the umlaut strokes over the u of Brünner clearly present. Supported.
+- Relationship words - "Conj: filius legit:" verified at 3x. Married couple, legitimate son. Supported; consistent with the masculine "natus ... baptizatus est".
+- Godparent - "levabat Casparus B[l]unner solut." The second letter of the surname reads as a tall looped l rather than r; the bracketed [l] is an honest flag of that uncertainty. Note the ink shows no umlaut marks over this instance, so the quote's "B[l]ünner" adds an umlaut the godparent's own spelling does not carry - trivial, and recorded.
+- Birth vs baptism - the record states birth on the day named at 8pm and baptism postridie (the next day). A type: birth event dated to the day named is the correct reading.
+
+Item E0346 - every element of the quote matches the ink, including the day 26. Its reading E0346-kaspar-1752-parents was rendered from its own box (fractional [0.7477, 0.5006, 0.9590, 0.5262] -> pixels 2300,1365 -> 2950,1435, at scale 3 = 1950px wide). The box frames exactly "Petri: Brünner et Margarethae" with both ends complete; text_read matches what is inside it.
+
+Item E0348 - identical to E0346 in every respect except the day digit, which it gives as "27." The document reads 26. This is not an ambiguous hand: the digit has a closed lower loop. E0348 also contradicts itself - the transcription carried in its own sources[0] says "26. post 8.", as does its date field 1752-04-26. The quote is the outlier and it is wrong.
+
+VERDICT E0348: DISAGREES - day digit in the quote reads "27." but the ink is unambiguously "26." (closed-loop 6 at 10x; the item's own source transcription and date field also say 26, and no April 27 entry exists on this opening)
+VERDICT E0346: AGREES - quote matches the ink element by element (Humbrechtsh:, 26, post 8, Vespert:, illegible struck word, Joannes Casparus, Petri Brünner et Margarethae, Conj: filius legit:, levabat Casparus B[l]unner solut.) and the reading's text_read matches its box

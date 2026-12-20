@@ -1,0 +1,36 @@
+Control words first, then the target strip.
+
+**Controls**
+
+- c1: `Elizabeth` (cursive, capital E with a loop; a partial word above is cut off)
+- c2: `Pennsylvania`
+
+**Target t1** (printed lines 3 to 13 fully visible; line 14 cut at bottom edge)
+
+```
+3 | 472 | 470 | Stephens William H. | 41 | M | W | Superintendent at Rolling {Mill} | 3500 | 800 | England | / | /
+4 | - | - | " Filinda | 39 | F | W | Keeping house | - | - | Ohio | - | -
+5 | - | - | " Catherine D. | 16 | F | W | At home | - | - | Ohio | / | -
+6 | - | - | " William H. | 12 | M | W | - | - | - | Kentucky | / | -
+7 | - | - | " Joseph W. R[R/B]. | 11 | M | W | - | - | - | Kentucky | / | -
+8 | - | - | " Frank A. | 9 | M | W | - | - | - | Kentucky | / | -
+9 | - | - | " U. S. Grant | 5 | M | W | - | - | - | Kentucky | / | -
+10 | - | - | " Oliver P. Morton | 3 | M | W | - | - | - | Indiana | / | -
+11 | - | - | " Bessie W[W/H]. | 10/12 | F | W | - | - | - | Indiana | / | -
+12 | - | - | Gowers, Annie | 13[3/5] | F | W | Adopted | - | - | Kentucky | - | -
+13 | - | - | Steph[e/i]ns Edwin | 43 | M | W | Roller in Rolling Mill | - | - | England | / | /
+14 | cut by bottom edge; only a stray tick mark visible, no text resolvable
+```
+
+Notes on what is written, letter by letter where it matters:
+
+- **Ditto marks in rows 4 to 11** are long horizontal dashes in the surname position, transcribed as `"`.
+- **Row 3 occupation** reads "Superintendent at Rolling" on the line with "Mill" written small above the end, given in braces. The age cell "41" has a tally tick after it, as does "43" on row 13. Real estate "3500" is written with a dot between the 5 and the zeros, so it could be read as "35.00". The personal estate "800" may be "850"; the middle digit is a looped 0 or 5, so read 8[0/5]0.
+- **Row 4 first name** starts with a capital that could be F or T, then "ilinda"; I read Filinda [F/T].
+- **Row 7 initials** are "W." then a letter that looks like R but could be B.
+- **Row 12 surname** reads "Gowers" with a comma; the w could be a v. Age is 13 or possibly 15.
+- **Row 13 surname** is written "Stephins" rather than "Stephens"; the vowel is ambiguous between e and i.
+- **Row 13 occupation** has a small check mark after "Mill" in the real estate column; I treat it as a stray mark, not a value.
+- The sex column letters are written as "Mo"-style M and plain F; color is W throughout.
+
+FINAL CONTROLS: c1=Elizabeth c2=Pennsylvania | TARGET: rows 3-13 as transcribed above (Stephens William H. 41 M W Superintendent at Rolling {Mill} 3500 8[0/5]0 England / /; " Filinda 39 F W Keeping house Ohio; " Catherine D. 16 F W At home Ohio /; " William H. 12 M W Kentucky /; " Joseph W. R[R/B]. 11 M W Kentucky /; " Frank A. 9 M W Kentucky /; " U. S. Grant 5 M W Kentucky /; " Oliver P. Morton 3 M W Indiana /; " Bessie W[W/H]. 10/12 F W Indiana /; Gowers, Annie 13[3/5] F W Adopted Kentucky; Steph[e/i]ns Edwin 43 M W Roller in Rolling Mill England / /; row 14 cut) | CONFIDENCE: medium

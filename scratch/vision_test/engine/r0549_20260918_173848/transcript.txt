@@ -1,0 +1,39 @@
+I was given exactly one path (`item.jpg`) and read it. **No control image (c1) exists at any path I was told to open**, so there is nothing to calibrate on — I am reporting that rather than inventing a control reading.
+
+## What is cut off
+- **Right edge:** truncated. The year digits after "190" on the Date of Death line, the end of the "…to march the 15 190_" line, the end of "at 6 o'clock c…", the end of "…the cause of death was as fo[llows]", and the right end of the Chief Cause / Duration / Immediate Cause entries all run off the edge.
+- **Bottom edge:** truncated mid-row. The "Occupation" row (left) and a "Duration" row (right, below Immediate Cause) are sliced through horizontally.
+- Left edge appears intact.
+
+## Header band
+- LABEL=`No.` ENTRY=BLANK
+- LABEL=`, ________ St.` ENTRY=BLANK
+- LABEL=`Ward.` ENTRY=BLANK
+- LABEL=`Full Name` ENTRY=`E[n?u?]o[s?i?]` `H[u]t[t?]son`
+ — given name: capital E clear, then n-o, final stroke a tall loop with a tail that could be `s` or a flourished `i`; I cannot settle it. Surname: capital H clear, then u-t, a second vertical that may be a doubled `t` or just the t-crossbar overshooting, then s-o-n.
+
+## Left column — printed header `PERSONAL AND STATISTICAL PARTICULARS.`
+- LABEL=`Sex` ENTRY=`Male`
+- LABEL=`Color` ENTRY=`White`
+- LABEL=`Single, Married, Widowed or Divorced,` ENTRY=BLANK
+ — the printed words `Single` and `Widowed or Divorced` are struck through with a pen line; the entry line to the right of the brace is empty.
+- LABEL=`Name of Husband or Wife,` ENTRY=`M[e]l[i?v?]n[u?d?]a` `H[u]t[s?]n` — the fourth and sixth letters of the first word are unresolved humps; the surname here is written with a heavy overbar and the letters between `Hut` and the final `n` will not separate.
+- LABEL=`Date of Birth` ENTRY=BLANK (sub-labels `Month.` `Day.` `Year.`; a single stray mark resembling `1` sits above the `Year.` sub-label)
+- LABEL=`Age` ENTRY=`65` `years,` `5[?]` `months,` `24` `days.` — the months figure is a single tall stroke, most consistent with `5` but could be a long `ſ`-form `1`; unresolved.
+- LABEL=`Occupation` ENTRY=`F[a]r[m?n?]e[r?]` — cut horizontally by the bottom edge; the middle humps do not separate into `rm` vs `nn`.
+
+## Right column — printed header `MEDICAL CERTIFICATE OF DEATH.`
+- LABEL=`Date of Death` ENTRY=`march the 16` then printed `190` (year digit(s) cut off at right)
+- LABEL=`Month.` ENTRY=`3` (written small, preceding the printed word)
+- LABEL=`Day.` ENTRY=`24` (preceding the printed word); a further `65` appears at the right edge on this line, partially cut
+- LABEL=`I HEREBY CERTIFY, That I attended deceased` ENTRY=(continues on next line)
+- LABEL=`19` ENTRY=`November th` … `05` `, to` `march the 15` `19`(0) — the trailing year is cut at the right edge
+- LABEL=`that I last saw h` `im` `alive on` ENTRY=`march th[e?]` `1[5?]` `1906` — the printed `im` has a pen stroke under/through it; the day figure before `1906` is a single ambiguous digit
+- LABEL=`and that death occurred on the date stated above, at` ENTRY=`6` `o'clock` `c`— (the a.m./p.m. letter is cut off at the right edge)
+- LABEL=`To the best of my knowledge and belief the cause of death was as fo`— (printed text cut at right edge) ENTRY=BLANK
+- LABEL=`Chief Cause` ENTRY=`P h [t?] h [i?1?l?] [z?s?] [i?1?l?] [z?s?]` `P u [l?i?] m o n a [l?] [i?1?] [z?s?]` — written in a squared, semi-printed hand; the undotted verticals and the hooked terminal letters do not resolve between `i`/`1`/`l` and `z`/`s`. I am not going to force this into a word.
+- LABEL=`Duration` ENTRY=`[F?5?][e?o?][v?w?4?]` `y[e?][a?u?]rs` — the first token is two or three overlapping strokes I cannot separate; the second reads as `years` / `yeurs`. Partly crowded against the right edge.
+- LABEL=`Immediate Cause` ENTRY=`P n e u m o n i a` (last letters approach the right edge; final `a` legible)
+- LABEL=`D`— (a further `Duration` row, sliced by the bottom edge) ENTRY=(two words visible only as stroke-tops, unresolvable)
+
+FINAL CONTROLS: c1=NOT PROVIDED (no control image existed at the path I was given) | TARGET: Full Name `E[n]o[s?]` `H[u]t[t?]son`; Sex Male; Color White; Wife `M[e]l[i?v?]n[u?d?]a` `H[u]t[s?]n`; Age 65 years 5[?] months 24 days; Occupation `F[a]r[m?]e[r?]`; Date of Death `march the 16`, 190–(cut), Month 3, Day 24; attended `November th 19`05 to `march the 15` 190–(cut); last saw alive `march th[e?] 1[5?] 1906`; death at `6` o'clock; Chief Cause `P h [t?] h [i?1?][z?s?][i?1?][z?s?]  P u [l?] m o n a [l?][i?1?][z?s?]`; Duration `[F?5?][e?o?][v?w?] y[e?][a?u?]rs`; Immediate Cause `Pneumonia` | CONFIDENCE: low

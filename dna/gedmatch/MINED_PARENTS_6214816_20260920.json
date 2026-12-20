@@ -1,0 +1,561 @@
+{
+ "ged": "6214816",
+ "captured": "2026-09-20",
+ "source": "scratch/dna/tree_ckpt/ged_6214816.json",
+ "method": "RECOVERED from the trailing FATHER:/MOTHER: column of the raw checkpoint. The curated build discards that column entirely (every father/mother in TREE_6214816_20260920.json is null), so these names appear in NO published file. The column wraps onto the following raw line; a tail is attributed to the entry numbered one lower in the same result block.",
+ "caveat": "CAPTURED = the parent-name string, and which child id it trails. INFERRED = that the person is the MOTHER — the column is FATHER:/MOTHER: and these are overwhelmingly female given names, while the FATHER half is usually lost to the wrap. THIS IS A MEMBER TREE: it settles nothing, fills no slot, and names documents to order at most.",
+ "entries_parsed": 416,
+ "parent_links_recovered": 189,
+ "named_parent_links": 95,
+ "surnames_recovered": {
+  "Canby": 11,
+  "Hinds": 11,
+  "Phelps": 9,
+  "Stone": 8,
+  "Scroggs": 7,
+  "Gray": 6,
+  "Johnson": 6,
+  "McDonald": 6,
+  "Streit": 6,
+  "Culverhouse": 5,
+  "Mclain": 3,
+  "Willson": 3,
+  "Wilson": 3,
+  "Wood": 2,
+  "Borden": 1,
+  "Bosworth": 1,
+  "Fortune": 1,
+  "Jack": 1,
+  "Littleton": 1,
+  "Normandy": 1,
+  "Parker": 1,
+  "Ramsay": 1,
+  "Star": 1
+ },
+ "surnames_absent_from_curated_people": {
+  "Canby": 11,
+  "Hinds": 11,
+  "Phelps": 9,
+  "Stone": 8,
+  "Scroggs": 7,
+  "Gray": 6,
+  "Johnson": 6,
+  "McDonald": 6,
+  "Streit": 6,
+  "Culverhouse": 5,
+  "Mclain": 3,
+  "Willson": 3,
+  "Wilson": 3,
+  "Wood": 2,
+  "Borden": 1,
+  "Bosworth": 1,
+  "Fortune": 1,
+  "Jack": 1,
+  "Littleton": 1,
+  "Parker": 1,
+  "Ramsay": 1,
+  "Star": 1
+ },
+ "surnames_that_were_never_search_terms": [
+  "Borden",
+  "Bosworth",
+  "Canby",
+  "Culverhouse",
+  "Fortune",
+  "Gray",
+  "Hinds",
+  "Jack",
+  "Johnson",
+  "Littleton",
+  "McDonald",
+  "Mclain",
+  "Normandy",
+  "Parker",
+  "Phelps",
+  "Ramsay",
+  "Scroggs",
+  "Star",
+  "Stone",
+  "Streit",
+  "Willson",
+  "Wilson",
+  "Wood"
+ ],
+ "links": [
+  {
+   "child_id": "I2957",
+   "child_name": "James Moore",
+   "parent_named": "Ann Star"
+  },
+  {
+   "child_id": "I2966",
+   "child_name": "Whitson Canby Moore",
+   "parent_named": "Sarah Ann Willson"
+  },
+  {
+   "child_id": "I385",
+   "child_name": "Adaele Of Normandy",
+   "parent_named": "Poppa Duchess Of Normandy"
+  },
+  {
+   "child_id": "I4219",
+   "child_name": "William Arthur Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4220",
+   "child_name": "Philip Henry Moore",
+   "parent_named": "Catherine Streit"
+  },
+  {
+   "child_id": "I4238",
+   "child_name": "HIDDEN",
+   "parent_named": "Catherine Streit"
+  },
+  {
+   "child_id": "I4239",
+   "child_name": "Hiram Moore",
+   "parent_named": "Catherine Streit"
+  },
+  {
+   "child_id": "I4240",
+   "child_name": "Elizabeth Moore",
+   "parent_named": "Catherine Streit"
+  },
+  {
+   "child_id": "I4241",
+   "child_name": "Catherine Moore",
+   "parent_named": "Catherine Streit"
+  },
+  {
+   "child_id": "I4242",
+   "child_name": "HIDDEN",
+   "parent_named": "Catherine Streit"
+  },
+  {
+   "child_id": "I4244",
+   "child_name": "Philip Henry Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4245",
+   "child_name": "Henry Franklin Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4246",
+   "child_name": "Hiram Douglas Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4247",
+   "child_name": "Charles Stone Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4248",
+   "child_name": "Hannah Eliza Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4249",
+   "child_name": "Harriet Frances Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4250",
+   "child_name": "Philip Collurier Moore",
+   "parent_named": "Harriet A. Stone"
+  },
+  {
+   "child_id": "I4676",
+   "child_name": "Cornelia Walker",
+   "parent_named": "Lydia Parker"
+  },
+  {
+   "child_id": "I4846",
+   "child_name": "Benjamin Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4847",
+   "child_name": "Rebekah Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4848",
+   "child_name": "James Canby Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4849",
+   "child_name": "Jane Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4850",
+   "child_name": "Ann Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4851",
+   "child_name": "Sarah Troutman Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4852",
+   "child_name": "Canby Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4853",
+   "child_name": "Lewis Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4854",
+   "child_name": "John Boyd Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4855",
+   "child_name": "Ellis Passmore Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4856",
+   "child_name": "Henry Canby Moore",
+   "parent_named": "Jane Canby"
+  },
+  {
+   "child_id": "I4868",
+   "child_name": "Jane Wilson Moore",
+   "parent_named": "Ann Wilson"
+  },
+  {
+   "child_id": "I4870",
+   "child_name": "Barbara B. Moore",
+   "parent_named": "Ann Wilson"
+  },
+  {
+   "child_id": "I4872",
+   "child_name": "Benjamin Moore",
+   "parent_named": "Ann Wilson"
+  },
+  {
+   "child_id": "I4880",
+   "child_name": "Eugene L. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4882",
+   "child_name": "Jane A. J. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4883",
+   "child_name": "John H. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4885",
+   "child_name": "Mary L. Moore",
+   "parent_named": "Elizabeth Mclain"
+  },
+  {
+   "child_id": "I4887",
+   "child_name": "Julian L. Moore",
+   "parent_named": "Elizabeth Mclain"
+  },
+  {
+   "child_id": "I4889",
+   "child_name": "Ann H. Moore",
+   "parent_named": "Elizabeth Mclain"
+  },
+  {
+   "child_id": "I4891",
+   "child_name": "James E. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4893",
+   "child_name": "James E. B. Moore",
+   "parent_named": "Anne Bosworth"
+  },
+  {
+   "child_id": "I4895",
+   "child_name": "Abram C. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4897",
+   "child_name": "Lysander R. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4899",
+   "child_name": "John E. Moore",
+   "parent_named": "Beulah S. Johnson"
+  },
+  {
+   "child_id": "I4901",
+   "child_name": "James C. Moore",
+   "parent_named": "Beulah S. Johnson"
+  },
+  {
+   "child_id": "I4903",
+   "child_name": "Susannah E. Moore",
+   "parent_named": "Beulah S. Johnson"
+  },
+  {
+   "child_id": "I4904",
+   "child_name": "Lillie May Moore",
+   "parent_named": "Beulah S. Johnson"
+  },
+  {
+   "child_id": "I4906",
+   "child_name": "George L. Moore",
+   "parent_named": "Beulah S. Johnson"
+  },
+  {
+   "child_id": "I4908",
+   "child_name": "Eugene Guy Moore",
+   "parent_named": "Beulah S. Johnson"
+  },
+  {
+   "child_id": "I4910",
+   "child_name": "Lorenzo W. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4911",
+   "child_name": "Benjamin H. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4913",
+   "child_name": "Hiram U. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4915",
+   "child_name": "Lucinda C. Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4917",
+   "child_name": "Jane Ann Josephine Moore",
+   "parent_named": "Lucinda Hinds"
+  },
+  {
+   "child_id": "I4927",
+   "child_name": "Martha J. Moore",
+   "parent_named": "Jane Gray"
+  },
+  {
+   "child_id": "I4929",
+   "child_name": "Elizabeth A. Moore",
+   "parent_named": "Jane Gray"
+  },
+  {
+   "child_id": "I4930",
+   "child_name": "Joseph B. Moore",
+   "parent_named": "Jane Gray"
+  },
+  {
+   "child_id": "I4931",
+   "child_name": "Mary M. Moore",
+   "parent_named": "Jane Gray"
+  },
+  {
+   "child_id": "I4932",
+   "child_name": "Sarah J. Moore",
+   "parent_named": "Jane Gray"
+  },
+  {
+   "child_id": "I4933",
+   "child_name": "James C. Moore",
+   "parent_named": "Jane Gray"
+  },
+  {
+   "child_id": "I4934",
+   "child_name": "James A. Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4935",
+   "child_name": "Jane C. Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4937",
+   "child_name": "Mary A. Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4939",
+   "child_name": "Henry Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4941",
+   "child_name": "Ellis P. Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4942",
+   "child_name": "James E. Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4943",
+   "child_name": "Sarah A. Moore",
+   "parent_named": "Rebecca Scroggs"
+  },
+  {
+   "child_id": "I4945",
+   "child_name": "HIDDEN",
+   "parent_named": "Sophia Borden"
+  },
+  {
+   "child_id": "I4946",
+   "child_name": "Malinda J. Moore",
+   "parent_named": "Elizabeth Culverhouse"
+  },
+  {
+   "child_id": "I4948",
+   "child_name": "Erasmus J. Moore",
+   "parent_named": "Elizabeth Culverhouse"
+  },
+  {
+   "child_id": "I4949",
+   "child_name": "Cecilia F. Moore",
+   "parent_named": "Elizabeth Culverhouse"
+  },
+  {
+   "child_id": "I4951",
+   "child_name": "Laura M. Moore",
+   "parent_named": "Elizabeth Culverhouse"
+  },
+  {
+   "child_id": "I4953",
+   "child_name": "Lycurgus Passmore Moore",
+   "parent_named": "Elizabeth Culverhouse"
+  },
+  {
+   "child_id": "I4955",
+   "child_name": "Laura Jane Moore",
+   "parent_named": "Elizabeth A. Wood"
+  },
+  {
+   "child_id": "I4957",
+   "child_name": "Sarah Alice Moore",
+   "parent_named": "Elizabeth A. Wood"
+  },
+  {
+   "child_id": "I496",
+   "child_name": "Dorothy James",
+   "parent_named": "Bridget Littleton"
+  },
+  {
+   "child_id": "I4961",
+   "child_name": "Lenora Moore",
+   "parent_named": "Agnes Louise McDonald"
+  },
+  {
+   "child_id": "I4970",
+   "child_name": "Samuel Finney Moore",
+   "parent_named": "Agnes Louise McDonald"
+  },
+  {
+   "child_id": "I4972",
+   "child_name": "Camba Moore",
+   "parent_named": "Agnes Louise McDonald"
+  },
+  {
+   "child_id": "I4974",
+   "child_name": "Laura Moore",
+   "parent_named": "Agnes Louise McDonald"
+  },
+  {
+   "child_id": "I4975",
+   "child_name": "Maude E. Moore",
+   "parent_named": "Agnes Louise McDonald"
+  },
+  {
+   "child_id": "I4980",
+   "child_name": "Cora Eliza Moore",
+   "parent_named": "Agnes Louise McDonald"
+  },
+  {
+   "child_id": "I5505",
+   "child_name": "Phyllis Walker",
+   "parent_named": "Mary Alma Jack"
+  },
+  {
+   "child_id": "I5937",
+   "child_name": "HIDDEN",
+   "parent_named": "Sarah Ann Willson"
+  },
+  {
+   "child_id": "I6069",
+   "child_name": "HIDDEN",
+   "parent_named": "Sarah Ann Willson"
+  },
+  {
+   "child_id": "I7796",
+   "child_name": "Henry James",
+   "parent_named": "Ann Ramsay"
+  },
+  {
+   "child_id": "I801",
+   "child_name": "Sarah Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I802",
+   "child_name": "Andrew Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I803",
+   "child_name": "Deborah Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I804",
+   "child_name": "Jonathan Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I805",
+   "child_name": "Abigail Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I806",
+   "child_name": "William Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I807",
+   "child_name": "Rachel Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I808",
+   "child_name": "Benjamin Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I809",
+   "child_name": "Amos Moore",
+   "parent_named": "Sarah Phelps"
+  },
+  {
+   "child_id": "I918",
+   "child_name": "Margaret Lydia Mary Walker",
+   "parent_named": "Margaret Armstrong Fortune"
+  }
+ ]
+}

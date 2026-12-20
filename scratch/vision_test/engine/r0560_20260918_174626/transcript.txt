@@ -1,0 +1,40 @@
+I was told to read CONTROL images first, but the path list contained only `item.jpg` — no control files were provided, so there are no control words to calibrate on. I read the target image itself.
+
+**Edges:** The band is cut off at the **top** (a printed `(State or Country.)` caption is sliced through mid-height, belonging to a row above that is not in the crop) and at the **right** (a vertical rule plus a sliver of the next column's printed matter/handwriting is clipped). The bottom shows a ruled double line and a descender from the mother's-birthplace entry crossing it.
+
+Rows, top to bottom:
+
+**Row 0 (partial, cut at top edge)**
+LABEL=`(State or Country.)` — caption only, the label and entry line above it are outside the crop. ENTRY=(not visible)
+
+**Row 1**
+LABEL=`Place of Death`
+ENTRY=`[H?L?]o[m?n?]e[r?s?]  J[.]P[.]  Del  C[a?o?q?]`
+- First word: opening loop is a large descending capital, either **H** or **L**; the middle is a flat-topped ligature that could be **m** or **n**; the tail is an unresolved flourish, **r** or **s** (or a mere terminal stroke). Letter by letter: [H?L?]-o-[m?n?]-e-[r?s?—or nothing].
+- Then two clear initials with points: **J . P .** (the first could be a **T** with a looped stem — [J?T?], but the point after it is clear).
+- Then **D-e-l** clearly, space, capital **C**, then a single looped character with a downstroke that will not resolve: **a**, **o** or **q**. No further letters follow it.
+
+**Row 2**
+LABEL=`Name of Father`
+ENTRY=`V[i?]c[e?]n[t?]e[?]  Gome[z?s?]`
+- Opening **V** is clear. Then a run of undifferentiated minims: I can count strokes but not assign them — c-e-n-t-e is a reading of the stroke count, not of distinct letterforms; the segment after `Vic` is honestly ambiguous minim-work.
+- Surname: capital **G** clear, then o-m-e, terminating in a long flourished tail that is either **z** or **s** — the tail runs off flat and does not close.
+
+**Row 3**
+LABEL=`Birthplace of Father`
+ENTRY=`M[e?]x.` — a single short abbreviation with a clear terminal period. The capital is a flattened **M** (could be read as a looped **Ml**/**Me** ligature); the final letter is a crossed **x**-like glyph. Letter by letter: [M?]-[e?c?]-[x?]-`.`
+LABEL (caption under the line)=`(State or Country.)`
+
+**Row 4**
+LABEL=`Maiden Name of Mother`
+ENTRY=`J[e?u?]st[i?]n[e?a?]  A  Gome[z?s?]`
+- Large looping capital **J** with a deep descender. Following vowel is **e** or **u**; the ending is **e** or **a** — the final stroke trails into a flourish.
+- Middle initial: a single capital, **A** (no point visible).
+- Surname repeats the father's form: G-o-m-e-[z?s?], same unresolved flourished tail.
+
+**Row 5**
+LABEL=`Birthplace of Mother`
+ENTRY=`[K?M?][y?e?]` + long descender — a two-or-three stroke abbreviation. I can see a capital built from a stem plus a loop (**K**, or a compressed **M**), then a single letter with a long tail that drops below the rule and through the bottom border (**y**, or the tail of an **x**/**z**). There is no visible period. This entry does **not** resolve for me; I will not force it to match Row 3.
+LABEL (caption under the line)=`(State or Coun`[t]`ry.)` — printed caption, partly broken by the pen descender crossing it.
+
+FINAL CONTROLS: (none supplied — no control images were on the path list) | TARGET: Place of Death=[H?L?]o[m?n?]e[r?s?] J.P. Del C[a?o?q?]; Name of Father=V[i?]c[e?]n[t?]e[?] Gome[z?s?]; Birthplace of Father=M[e?]x.; Maiden Name of Mother=J[e?u?]st[i?]n[e?a?] A Gome[z?s?]; Birthplace of Mother=unresolvable ([K?M?][y?e?] + descender) | CONFIDENCE: low

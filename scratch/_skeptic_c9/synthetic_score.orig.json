@@ -1,0 +1,1102 @@
+{
+ "deck": "C:\\users\\derek\\hunter-knotts\\scratch\\flashcards\\deck.json",
+ "model": "SYNTHETIC-FIXTURE (no model ran; this file is a scorer self-test)",
+ "scored_by": "reading_engine._agrees (imported)",
+ "short_read_chars": 3,
+ "pools": {
+  "ALL CARDS": "n= 57  answered  48  |  engine-agree  36/57   exact  12/57   |  suspect agreements 24  short reads 10",
+  "handwriting": "n= 55  answered  46  |  engine-agree  34/55   exact  11/55   |  suspect agreements 23  short reads  9",
+  "crop contains a printed form caption (context leak)": "n= 10  answered   9  |  engine-agree   4/10   exact   2/10   |  suspect agreements  2  short reads  3",
+  "eyes-on: MINOR": "n=  3  answered   2  |  engine-agree   1/3    exact   0/3    |  suspect agreements  1  short reads  0",
+  "figure card (_agrees is exact by construction)": "n=  4  answered   4  |  engine-agree   0/4    exact   0/4    |  suspect agreements  0  short reads  2",
+  "expect <=4 chars (prefix rule is maximally generous here)": "n= 11  answered  11  |  engine-agree   5/11   exact   3/11   |  suspect agreements  2  short reads  3",
+  "eyes-on: NOT REVIEWED at full resolution": "n= 43  answered  37  |  engine-agree  30/43   exact  12/43   |  suspect agreements 18  short reads  8",
+  "multi-band crop (>1 ink line: ambiguous which word)": "n= 24  answered  19  |  engine-agree  14/24   exact   7/24   |  suspect agreements  7  short reads  4",
+  "printed copperplate (NOT handwriting)": "n=  2  answered   2  |  engine-agree   2/2    exact   1/2    |  suspect agreements  1  short reads  1",
+  "eyes-on: CLEAN": "n=  7  answered   5  |  engine-agree   3/7    exact   0/7    |  suspect agreements  3  short reads  1",
+  "eyes-on: CONTEXT LEAK": "n=  1  answered   1  |  engine-agree   1/1    exact   0/1    |  suspect agreements  1  short reads  0",
+  "eyes-on: MUTILATED": "n=  1  answered   1  |  engine-agree   0/1    exact   0/1    |  suspect agreements  0  short reads  0",
+  "eyes-on: WRONG TASK CLASS": "n=  1  answered   1  |  engine-agree   1/1    exact   0/1    |  suspect agreements  1  short reads  1",
+  "eyes-on: NOT CLEAN": "n=  1  answered   1  |  engine-agree   0/1    exact   0/1    |  suspect agreements  0  short reads  0"
+ },
+ "unknown_card_ids": [
+  "fcDEADBEEF01"
+ ],
+ "rows": [
+  {
+   "card_id": "fc4acf8da36d",
+   "expect": "16",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 2,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: MINOR",
+    "figure card (_agrees is exact by construction)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fcb956f266f1",
+   "expect": "1860",
+   "read": "18",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 2,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "figure card (_agrees is exact by construction)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fc798fee1c37",
+   "expect": "48-77",
+   "read": "48",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 2,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)",
+    "figure card (_agrees is exact by construction)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fc1162320a2d",
+   "expect": "48-84",
+   "read": "48-8x",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "figure card (_agrees is exact by construction)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fcf1718ef83f",
+   "expect": "Alexandria",
+   "read": "Alexandria",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 10,
+   "norm_expect_len": 10,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcb7975ca2aa",
+   "expect": "authorized",
+   "read": "authorized",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 10,
+   "norm_expect_len": 10,
+   "pools": [
+    "ALL CARDS",
+    "printed copperplate (NOT handwriting)",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc60515c3ac1",
+   "expect": "Baker",
+   "read": "Bakex",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 5,
+   "norm_expect_len": 5,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fca84403ccb2",
+   "expect": "Balance",
+   "read": "Ba",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fca8a569c034",
+   "expect": "Balance",
+   "read": "Balancx",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc25e849e8c5",
+   "expect": "Bill",
+   "read": "Bill",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fcfc0d0cf709",
+   "expect": "Certify",
+   "read": "Cert",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc504273c030",
+   "expect": "Commission",
+   "read": "Commissiox",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 10,
+   "norm_expect_len": 10,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc04247c7f16",
+   "expect": "Credits",
+   "read": "Credits",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc273b67967b",
+   "expect": "Credits",
+   "read": "Cr",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fcff6c6df76e",
+   "expect": "Daughter",
+   "read": "Da",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc57a02bdcf5",
+   "expect": "Debits",
+   "read": "Debits",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 6,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc5103055257",
+   "expect": "Debits",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fcef79c078c1",
+   "expect": "December",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fce85fc6207c",
+   "expect": "Deduct",
+   "read": "De",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcd911069dd7",
+   "expect": "Executor",
+   "read": "Exec",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcdc90f1f8b2",
+   "expect": "Father",
+   "read": "Fathex",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 6,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: MINOR"
+   ]
+  },
+  {
+   "card_id": "fc12148829d9",
+   "expect": "Germany",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fca252601adf",
+   "expect": "God",
+   "read": "God",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 3,
+   "norm_expect_len": 3,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fc8adf6349e0",
+   "expect": "Head",
+   "read": "Heax",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "<=2 letter edit tolerance",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fc9d0bf48a6a",
+   "expect": "Indiana",
+   "read": "Indiana",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc0692a3efc8",
+   "expect": "January",
+   "read": "Janu",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc4da1ab761c",
+   "expect": "Kentucky",
+   "read": "Kent",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc5918886a9c",
+   "expect": "Laborer",
+   "read": "Labo",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fc75f88edda9",
+   "expect": "Lawyers",
+   "read": "Lawy",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fce58ca6ade1",
+   "expect": "Madison",
+   "read": "Madi",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: CONTEXT LEAK"
+   ]
+  },
+  {
+   "card_id": "fcdc4a0e7b5d",
+   "expect": "Madison",
+   "read": "Ma",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc2ee19ac232",
+   "expect": "Madison",
+   "read": "Madisox",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc8e9bad14c5",
+   "expect": "Male",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: MUTILATED",
+    "multi-band crop (>1 ink line: ambiguous which word)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fcbc8a80ceea",
+   "expect": "Male",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fc0a4ee748f7",
+   "expect": "marriage",
+   "read": "ma",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "printed copperplate (NOT handwriting)",
+    "eyes-on: WRONG TASK CLASS"
+   ]
+  },
+  {
+   "card_id": "fc4c69a463b1",
+   "expect": "Married",
+   "read": "Married",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc2297bfade9",
+   "expect": "Melvin",
+   "read": "Melvin",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 6,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fc6a95d99b89",
+   "expect": "Monroe",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcad3d269c88",
+   "expect": "Office",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT CLEAN"
+   ]
+  },
+  {
+   "card_id": "fc4e3d570e80",
+   "expect": "Ohio",
+   "read": "Oh",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fc5fb064f71e",
+   "expect": "record",
+   "read": "re",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": true,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 2,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fce8b21a0dff",
+   "expect": "Sheriff",
+   "read": "Sherifx",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fcbc2d57adba",
+   "expect": "Sheriff",
+   "read": "Sherifx",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fcb8a01ea2c3",
+   "expect": "State",
+   "read": "Stat",
+   "answered": true,
+   "agrees": true,
+   "exact": false,
+   "agreement_driver": "4-char prefix",
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": true,
+   "norm_read_len": 4,
+   "norm_expect_len": 5,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fce2db23b384",
+   "expect": "White",
+   "read": "White",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 5,
+   "norm_expect_len": 5,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcde4c1e7b72",
+   "expect": "White",
+   "read": "1742",
+   "answered": true,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 5,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fc6f68c37591",
+   "expect": "Wife",
+   "read": "Wife",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 4,
+   "norm_expect_len": 4,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "expect <=4 chars (prefix rule is maximally generous here)"
+   ]
+  },
+  {
+   "card_id": "fcd48601ab86",
+   "expect": "Witness",
+   "read": "Witness",
+   "answered": true,
+   "agrees": true,
+   "exact": true,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 7,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc4b1f2e0e2e",
+   "expect": "coffin",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fce0e789a6de",
+   "expect": "Court",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 5,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc56ee1eb6aa",
+   "expect": "Daughter",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fc6f14d6dcc3",
+   "expect": "Farmer",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 6,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: CLEAN"
+   ]
+  },
+  {
+   "card_id": "fc95b56c414d",
+   "expect": "Indiana",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "crop contains a printed form caption (context leak)",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  },
+  {
+   "card_id": "fccee67b2401",
+   "expect": "Kentucky",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: MINOR",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcb406bc55bf",
+   "expect": "Married",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 7,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fc15554119ce",
+   "expect": "notified",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution",
+    "multi-band crop (>1 ink line: ambiguous which word)"
+   ]
+  },
+  {
+   "card_id": "fcf03f5b08d2",
+   "expect": "vouchers",
+   "read": null,
+   "answered": false,
+   "agrees": false,
+   "exact": false,
+   "agreement_driver": null,
+   "short_read_flag": false,
+   "SUSPECT_AGREEMENT": false,
+   "norm_read_len": 0,
+   "norm_expect_len": 8,
+   "pools": [
+    "ALL CARDS",
+    "handwriting",
+    "eyes-on: NOT REVIEWED at full resolution"
+   ]
+  }
+ ]
+}

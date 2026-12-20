@@ -1,0 +1,18 @@
+Only one file path was given, so I read that. The control images and a file named t1.jpg were not provided as paths and I could not read them. The image at item.jpg is a band from the ruled index table, but the crop starts partway across the page: the name column is not in frame. The left edge of the crop shows the tail of a book column, then a page column, then two more book/page pairs, then empty columns and the binding.
+
+Rows, top to bottom, as ruled. Columns are labeled by position in the crop: pair A is the cut-off book column at the far left plus the page column beside it, pair B is the next book/page pair, pair C the one after that. All columns to the right of pair C are empty in every row.
+
+1. Row 1: A BOOK=DITTO PAGE=382 | B BOOK=I (upper) over H (upper), stacked | B PAGE=237 over 575, stacked | C BOOK=BLANK PAGE=BLANK
+2. Row 2: A BOOK=DITTO PAGE=404 | B BOOK=DITTO PAGE=576 | C BOOK=I (upper) PAGE=194-432
+3. Row 3: all cells BLANK
+4. Row 4: all cells BLANK. There is a faint smudge at the far left edge, not a typed character.
+5. Row 5: A BOOK=BLANK PAGE=BLANK | B BOOK=I (upper) PAGE=238 | C BOOK=J (upper) PAGE=102
+6. Row 6: A BOOK=H (upper) PAGE=599 | B BOOK=DITTO PAGE=195-432 | C BOOK=I (upper) PAGE=783
+7. Row 7: A BOOK=I (upper) PAGE=78 | B BOOK=DITTO PAGE=350 | C BOOK=k (lower case) over J (upper), stacked | C PAGE=435 over 239, stacked
+8. Row 8: all cells BLANK
+9. Row 9: A BOOK=nothing visible in the cut-off cell PAGE=37 | B BOOK=DITTO PAGE=534 | C BOOK=DITTO PAGE=236
+10. Row 10 (partly cut by the bottom edge): A BOOK=partial mark at the left edge, consistent with a ditto but cut off, so I cannot fully resolve it PAGE=192 | B BOOK=DITTO PAGE=535 | C BOOK=BLANK PAGE=BLANK
+
+Notes on uncertainty. The leftmost book column is clipped by the crop edge, so the blank in row 9 and the partial mark in row 10 may be artifacts of the cut. Names cannot be reported because the name column is outside the image. All digits listed above were legible to me. The lower-case k in row 7 is distinctly smaller and lighter than the upper-case letters around it.
+
+FINAL CONTROLS: none provided | TARGET: name column not in crop; rows as listed above (382; 404; blank; blank; I 238 J 102; H 599 " 195-432 I 783; I 78 " 350 k/J 435/239; blank; 37 " 534 " 236; 192 " 535) | CONFIDENCE: medium

@@ -1,0 +1,34 @@
+**Note on controls:** the prompt says to read CONTROL images first, but the control list in the prompt is empty — only `item.jpg` was supplied. There were no control images on disk to read, so nothing was calibrated against.
+
+**Edges:** the band is cut off on the RIGHT (every line of the right-hand "Medical Certificate of Death" column runs past the frame), at the BOTTOM (the "Occupation" line and the line under "Immediate Cause" are sliced), at the TOP (a line above "No." is clipped, leaving only the tail "number.)" at upper right), and at the LEFT (a rotated printed marginal line, only partly in frame).
+
+---
+
+**Rotated left margin (printed, sideways, partly cut):** "…ports, not later than the 4th of each mon…"
+
+**Top right fragment (printed, clipped):** "number.)"
+
+**Rows, top to bottom:**
+
+LABEL=No.\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_ St. ENTRY=BLANK
+LABEL=\_\_\_\_\_\_\_\_\_\_ Ward. ENTRY=BLANK
+LABEL=Full Name ENTRY=Melvina H[u?]t[t?]son — letter by letter: M-e-l-v-i-n-a, then capital H, then a loop I read as u/n, then t, then a second upright that may be a t or the start of the s, then s-o-n. Readings the strokes actually allow: Huttson / Hutson / Huttion. I will not pick one.
+LABEL=PERSONAL AND STATISTICAL PARTICULARS. *(printed section head)* ENTRY=BLANK
+LABEL=MEDICAL CERTIFICATE OF DEATH. *(printed section head)* ENTRY=BLANK
+LABEL=Sex ENTRY=F[e?]male — the second letter is a blot/loop; strokes allow e or u.
+LABEL=Color ENTRY=W
+LABEL=Single, Married, Widowed or Divorced, { ENTRY=Widow
+LABEL=Name of Husband or Wife, ENTRY=E[n?]os H[u?]tson — first name: E, then a stroke that reads n or m, then o-s (Enos / Emos). Surname written with the same ambiguous H-group as above.
+LABEL=Date of Birth — Month. Day. Year. ENTRY=BLANK (a pen dash/stroke on the Month and Day rules, no digits or word)
+LABEL=Age ENTRY=54 years, — months, — days. (dashes only in the months and days slots)
+LABEL=Occupation ENTRY=— (a dash stroke; the line is cut by the bottom edge)
+LABEL=Date of Death ENTRY=March th[e?] 19 — written "March th" with a small raised suffix; the year would sit past the right edge and is cut. Beneath, the printed sub-labels Month. / Day. A stray "6" appears at the far right below the rule, itself clipped.
+LABEL=I HEREBY CERTIFY, That I attended decease… *(printed, cut at right)* ENTRY=March th[e?] 8 1906, to March th[e?] 1[9?] 19… — the second day is two digits, first is 1, second reads 9 but is overwritten; the closing year is cut off.
+LABEL=that I last saw h— alive on *(printed; the blank is filled "er")* ENTRY=March th[?] 1[?] 1906, an… — the day digits here sit under the raised suffix and will not resolve; I can see a 1 and one further digit I cannot name. Cut at right.
+LABEL=death occurred on the date stated above, at ENTRY=12 o'clock [cut — the A.M./P.M. portion is past the right edge]
+LABEL=To the best of my knowledge and belief the cause of death was as f… *(printed, cut at right)* ENTRY=BLANK
+LABEL=Chief Cause ENTRY=Pneumon[i?]a — P-n-e-u-m-o-n, then a stroke, then a; reads Pneumonia / Pneumonier.
+LABEL=Duration ENTRY=Twelve d[a?]… — "Twelve d" then the word runs off the right edge (cut).
+LABEL=Immediate Cause ENTRY=Heart Produced[?] … — H-e-a-r-t, then a capital P word: P-r-o-d-u-c-e-d is the best fit for the strokes, but the ending is cut at the right edge and a further partial word sits below, sliced by the bottom edge and unresolvable.
+
+FINAL CONTROLS:  | TARGET: Melvina H[u?]t[t?]son — Female, W, Widow; husband E[n?]os H[u?]tson; Age 54 years; died March th[e?] 19 [year cut]; attended March th[e?] 8 1906 to March th[e?] 1[9?]; death at 12 o'clock; Chief Cause Pneumon[i?]a, Duration Twelve d…; Immediate Cause Heart Produced[?] (right and bottom edges cut) | CONFIDENCE: medium

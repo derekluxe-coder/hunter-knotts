@@ -1,0 +1,18 @@
+
+[0] TOOL CHANGES SINCE LAST RUN
+  none
+
+[1] BUILD DATABASE
+  FAIL  C:\Users\derek\AppData\Local\Programs\Python\Python310\python.exe build.py exited 1: nto GEDCOM
+[PASS] no person carries a fact-less confidence grade
+[PASS] rendered page shows document thumbnails on person cards — 387 thumbnails
+[PASS] rendered page has an evidence gallery — 269 figures
+[PASS] rendered page contains every person
+
+people 168 · events 342 · documents 300 · conflicts 68
+people with at least one document: 148
+GEDCOM individuals: 168, families: 66
+CHECKS 17/19 PASSED
+
+
+ABORTING BEFORE SYNC - 1 failure(s) in the build stage. No deploy tree was touched.

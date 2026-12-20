@@ -1,0 +1,48 @@
+I read the three crops at full size. Before reporting, one thing you need to know:
+
+**I could not enhance the images.** I tried to run a contrast-stretch (Python/PIL) over the crops and to check for ImageMagick; both Bash calls were denied by the permission layer and this session is non-interactive, so no approval can arrive. Everything below is read off the **raw** crops as delivered. These crops are badly under-exposed for this magnification — the ink and the printed rule lines sit at nearly the same density — so this is a weaker read than it needed to be.
+
+## Controls
+
+**c1.jpg** — two written lines are in frame (an upper one clipped by the top edge, and a lower one centred in the cell); I took the lower, darker one as the control. Stroke inventory, left to right (displayed coords, ×1.21 → original): a faint entry flourish at x≈230–300; a tall narrow loop x≈300–460 topping y≈290 with a pressed blob at its foot (410–460, 400–440); a small hump 480–560; a heavy baseline blob 560–660; a long rising diagonal 620→800 reaching y≈300; then a run of 4–5 shallow low humps 820–1200 that never leave x-height; a rise 1250–1450 to y≈370; a terminal hook ending ≈1520. Two tall strokes near the front, a flat tail. **I cannot name the letters** — the minims in 820–1200 are a single continuous hairline riding the ruled line, and nothing separates them.
+
+**c2.jpg** — one heavy straight ascender x≈270–400 climbing y≈450→230, weighted at the top; then a hairline run 380→1480 sitting on y≈380–450 with one shallow rise at 700–830 (y≈310) and faint activity around 1000–1250. Everything after the first stroke is below the recoverable density of this scan. **Not transcribable.**
+
+Both controls failing is itself the calibration result: at this exposure the crops do not carry enough ink/paper separation to resolve x-height cursive. That applies directly to how much weight t1 can bear.
+
+## t1.jpg — the initial capital
+
+Strokes I can actually see:
+
+1. A short, heavily pressed entry hook at lower left: ≈(105,430) → (135,360) → (175,350). Detached from the body in this scan.
+2. A hairline flag at the top: ≈(200,215) rising right to ≈(268,180) — the retraced start of a loop.
+3. The body: a **tall, narrow closed oval**. Left side ≈(195,200) → (185,300) → (205,400); a heavier bottom turn ≈(200,435) → (250,442) exiting rightward. Right side ≈(270,190) → (300,300) → (280,380) → (250,420). Oval is ~115 wide × ~262 tall.
+4. A short heavy diagonal crossing the oval's upper right: ≈(230,232) → (320,258), fading on to ≈(370,285) before dropping toward the baseline into the next letter.
+
+Reasoning: it is a **one-oval capital, tall and narrow, closed on the baseline, with a top entry loop and a mid-height bar crossing out to the right.** Nothing breaks below the baseline. That geometry best fits a capital **I**. The alternatives I can't fully exclude: **J** (same figure, but J descends — no descender is present here, which argues against it), and **A** (but A's oval is rounder and carries a separate right-hand stem down to the baseline; stroke 4 is too high and too horizontal for that stem, though its hairline continuation to (370,285) leaves a crack of doubt). **T** is a distant fourth — this writer's left element closes on the baseline, which a T's does not.
+
+**Capital: I, with J and A not formally excluded.**
+
+## t1.jpg — the rest of the word
+
+Body runs x≈370 → 1590 (≈84% of the cell width, so a long word, not a 4-letter one):
+
+- 380–440 — one faint minim topping y≈340
+- 440–700 — hairline indistinguishable from the dashed rule; **2–3 letters lost here**
+- 700–900 — shallow arc topping y≈330
+- 940–1035 — faint upstroke
+- 1035–1200 — the darkest body feature: a small loop to y≈320 at x≈1100 with a cover stroke running up-right to (1180,318)
+- 1200–1360 — curve dropping to y≈385
+- 1360–1440 — **hairline, will not resolve**
+- 1445–1500 — short rise to a pressed dot at (1495,372)
+- 1500–1590 — descent right to a pressed dot at (1588,425) on the baseline; nothing follows
+
+The one solid constraint: **no stroke in the body reaches the capital's height, and no stroke breaks below the baseline.** The tallest body feature is ~120px against a 262px capital. That is either a genuinely ascender-free word, or a small-hand writer whose ascenders are only half-height — and the c1 control (ascenders ~160px over the same baseline) is consistent with the second, so I cannot use it to exclude l/d/h/k. That ambiguity is the read-killer: it leaves both ascender-free and ascender-bearing state/country names live, and the 440–700 and 1360–1440 stretches — where the discriminating letters sit — carry no recoverable ink.
+
+I'm not going to pick a name off this. The candidates I weighed split on evidence I do not have, and choosing would be fitting a familiar word to strokes that aren't there.
+
+**Recommendation:** re-cut t1 from the source scan with a contrast stretch (clip to roughly the 0.5–60th percentile of the grey histogram) before a second reading — the ink is present, it's the crop's exposure that's destroying it. If you can hand me an enhanced t1, the 440–700 span is where the answer lives.
+
+FINAL CONTROLS: c1=unresolvable c2=unresolvable | TARGET: unresolvable | CONFIDENCE: low
+
+--stderr--

@@ -1,0 +1,25 @@
+Only one file was available and readable: item.jpg. No separate control (c1) or t1 image existed at the given location, so there is no control word to calibrate on. I am treating item.jpg as the target band.
+
+**Layout notes**
+- Top edge is cut: a partial printed sublabel "(State or Country.)" from the row above is clipped at the very top.
+- Right edge is cut: a vertical column boundary with fragments of printed letters (S, F, H, V, C) from an adjacent column.
+- Bottom edge shows two heavy horizontal rules; nothing written below them.
+
+**Rows, top to bottom**
+
+1. LABEL=Place of Death ENTRY=H[u?e?]ron [T?F?]p Del C[y?o?]
+   The second letter has a short bar above it, a common cursive mark for u. The two-letter word after is a flourished capital then p. Last word is a capital C followed by a stroke that reads as y with a tail, or possibly o with a flourish.
+
+2. LABEL=Name of Father ENTRY=John [H?F?]utson
+   Surname letter by letter: flourished capital (same form as the capital in row 1), u with bar above, t, s, o, n.
+
+3. LABEL=Birthplace of Father ENTRY=[6?O?]
+   A single looped character, shaped like a numeral 6 or a cursive capital O. Printed sublabel beneath: (State or Country.)
+
+4. LABEN=Maiden Name of Mother ENTRY=A[n?u?]n[e?] Con[r?]ad
+   Given name: capital A, two humps, then a small terminal loop that may be an e. Surname letter by letter: C, o, n, r, a, d.
+
+5. LABEL=Birthplace of Mother ENTRY=[6?O?]
+   Same single looped character as row 3. Printed sublabel beneath: (State or Country.)
+
+FINAL CONTROLS: c1=not provided (no control image on disk) | TARGET: Place of Death=H[u?e?]ron [T?F?]p Del C[y?o?]; Name of Father=John [H?F?]utson; Birthplace of Father=[6?O?]; Maiden Name of Mother=A[n?u?]n[e?] Con[r?]ad; Birthplace of Mother=[6?O?] | CONFIDENCE: medium

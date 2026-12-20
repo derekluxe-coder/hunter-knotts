@@ -1,0 +1,41 @@
+I was given one file path (`item.jpg`) and no separate control image, so there is no `c1` to calibrate on — I'm reporting that honestly rather than inventing one. Below is the band as read from `item.jpg`.
+
+## Edges / cut-offs
+- **Right edge:** cut. The "Date of Death" year, the ends of the "I HEREBY CERTIFY" lines, "Duration", and "Immediate Cause" all run off the right side.
+- **Top edge:** cut — only the fragment `number.)` and the tail of a line above `No.` survive.
+- **Bottom edge:** cut — the "Occupation" row and the line under "Immediate Cause" are sliced.
+- **Left edge:** a vertical printed marginal note, partly cut: `...ports, not later than the 4th of each mon[th]`
+
+## Rows, top to bottom
+
+**Top fragment (printed, cut):** `number.)`
+
+LABEL=`No.______, ______ St.` ENTRY=BLANK
+LABEL=`______ Ward.` ENTRY=BLANK
+LABEL=`Full Name` ENTRY=`Melvina` + surname — first name reads cleanly M‑e‑l‑v‑i‑n‑a. Surname: a large looped capital, then a run of minims that will not separate: `[H?K?]-[u?n?]-[l?t?]-t-s-o-n`. I can see a capital with a crossing flourish, at least two undotted minim strokes, an ascender, then `son`. I will not force it to a name.
+
+**Printed section heads:** `PERSONAL AND STATISTICAL PARTICULARS.` | `MEDICAL CERTIFICATE OF DEATH.`
+
+LABEL=`Sex` ENTRY=`F[e?]m[a?]le` (reads as *Female*; the middle vowels are loops without clear form)
+LABEL=`Color` ENTRY=`W`
+LABEL=`Date of Death` ENTRY=`march th[e?]` … `19` — written under the printed `Month.` / `Day.` sub-labels; the year field is **cut off at the right edge**, with only a fragment of a digit (`6`?) visible below.
+LABEL=`Single, Married, Widowed or Divorced,` ENTRY=`Widow`
+LABEL=`Name of Husband or Wife,` ENTRY=`E[n?w?][n?o?][o?a?]s` + `H[u?]t[s?]on` — the first name is three or four ambiguous minim/loop strokes between `E` and a final `s`; I can see `E…s`, nothing more reliable.
+
+**Printed certificate block (right column), with inserted hand entries:**
+`I HEREBY CERTIFY, That I attended decease[d]` *(cut)*
+`march th[e?] 8` `190[6?]` `, to` `march th[e?] 1[9?]` `19[--]` *(cut)*
+`that I last saw h` `er` `alive on` `march th[e?] 1[9?]` `190[6?]` `, an[d]` *(cut)*
+`death occurred on the date stated above, at` `12` `o'clock` *(the A.M./P.M. is cut)*
+`To the best of my knowledge and belief the cause of death was as` *(cut)*
+
+LABEL=`Date of Birth` ENTRY=BLANK — under `Month.` `Day.` `Year.` there are only short pen dashes, no values.
+LABEL=`Chief Cause` ENTRY=`Pneumonia` (reads `Pneumonia`; the `nm/un` middle is a minim run — `P-n-e-[u?n?]-m-[o?]-n-i-a`)
+LABEL=`Age` ENTRY=`54` `years,` — dash — `months,` — dash — `days.` (months and days struck through with dashes, not filled)
+LABEL=`Duration` ENTRY=`Twelve d…` — **cut at the right edge** after the `d`; likely continues but I can only see `Twelve d`.
+LABEL=`Immediate Cause` ENTRY=`Heart` `[P?]roduced[?]` — second word is doubtful: capital loop, then `roduc`-like strokes and a tail; a further hand line below it is **cut off at the bottom edge** and unreadable.
+LABEL=`Occupation` ENTRY= a dash only — **row is cut at the bottom edge**.
+
+Two things I could not resolve at all: the surname on the "Full Name" line, and the husband's given name — both are minim runs at this resolution, and I won't pick a plausible name over the strokes I can actually see.
+
+FINAL CONTROLS: c1=<no control image was provided — only item.jpg was given> | TARGET: Full Name = `Melvina [H?K?][u?n?][l?t?]tson` (surname unresolvable); Sex Female, Color W, Widow; Husband `E[?][?]s H[u?]t[s?]on`; Date of Death `march th[e?] 19`, year cut off; Age 54 years; Chief Cause `Pneumonia`, Duration `Twelve d…` (cut); Immediate Cause `Heart [P?]roduced[?]` (cut) | CONFIDENCE: low

@@ -1,0 +1,19 @@
+No control images were provided in the prompt (the control list is empty), and the only file on disk is item.jpg, so I am treating item.jpg as the target band t1.
+
+**Controls:** none supplied. Nothing to calibrate against.
+
+**Target band (item.jpg), rows top to bottom:**
+
+1. LABEL=[cut off at top edge; only the bottom of a line is visible, reading approximately] `...ich employed (or employer)` ENTRY=BLANK (dotted rule only)
+2. LABEL=`[?]IRTHPLACE / [?]F DECEASED / [?]tate or country)` — the first letter of each line is lost at the left edge. Should be "BIRTHPLACE OF DECEASED (State or country)"; the second word prints as `D[E?]CEASED`, the E is faint and could read as F. ENTRY=`Indiana`
+3. LABEL=`[superscript 1?6?]NAME OF FATHER` ENTRY=`Jacob Hatto[n?]` — the final letter is weakly struck; the stroke visible is consistent with n but only the left stem and a partial arch print.
+4. LABEL=`[superscript 1?1?]BIRTHPLACE OF FATHER (State or country)` ENTRY=`Ind.`
+5. LABEL=`[superscript 1?8?]MA[I?]DEN NAME OF MOTHER` — the I in MAIDEN is faint; the O in OF is printed as a partial `U`-like form. ENTRY=`Jan[e?] Stanley` — the fourth letter of the first name is an over-inked blob; e is the most consistent shape, a is not excluded. `Stanley` is legible; the S is a lowercase-height typewriter S.
+6. LABEL=`[superscript 1?9?]BIRTHPLACE OF MOTHER (State or country)` ENTRY=`Ind.`
+7. LABEL=[cut off at bottom edge; top halves of capitals only] `...E ABOVE IS TRUE TO THE BEST OF MY KNOWLEDGE` ENTRY=none visible (cut)
+
+**Edges:** The band is cut on all four sides. Left: a dark margin clips the first letter of the birthplace-of-deceased label. Right: a separate column of the form is clipped, showing only fragments `(Si`, `Ma[r?]`, `St`, `(1`, `LENG`, `RE`, `At pl`, `of de`, `Wher`, `if no`, `Form`, `Usual`. Top and bottom: partial rows as noted.
+
+The superscript item numbers before each label are too small and blurred to resolve digit by digit; I have marked them [?] rather than assign values.
+
+FINAL CONTROLS:  | TARGET: Row1 [cut] ...ich employed (or employer) = BLANK; BIRTHPLACE OF DECEASED = Indiana; NAME OF FATHER = Jacob Hatto[n?]; BIRTHPLACE OF FATHER = Ind.; MAIDEN NAME OF MOTHER = Jan[e?] Stanley; BIRTHPLACE OF MOTHER = Ind.; bottom row [cut] ...E ABOVE IS TRUE TO THE BEST OF MY KNOWLEDGE | CONFIDENCE: medium

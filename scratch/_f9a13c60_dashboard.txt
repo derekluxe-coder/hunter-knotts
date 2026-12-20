@@ -1,0 +1,21 @@
+=== HUNTER-KNOTTS STATUS ===
+routing     : env (anthropic-direct) | file (anthropic-direct)
+uncommitted : 669 files
+last commit : 5b5c643e 16 seconds ago — checkpoint: scratch/subagent_log.jsonl
+unpushed    : 0 commit(s)
+scorecard   : {
+ "people": 169,
+ "events": 343,
+ "documents": 269,
+ "conflicts": 68,
+ "negatives": 49
+}
+work ledger : 684 items [397 prepped | 287 registered]  WARNING: 397 prepped/certified unapplied >24h
+tk jobs     : 82
+night task  : NO scheduler at all
+sessions    : 11 transcript(s) modified in the last 15 min
+break glass : not set
+pin         : 93 issued, 92 decay event(s), last 04:53
+subagents   : 1643 lineage entries
+infra debts : 8 open (scratch/INFRASTRUCTURE_DEBTS.md)
+chart note  : persons-on-site and empty-parent-slots are DIFFERENT numbers — never compare them

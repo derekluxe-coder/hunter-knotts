@@ -1,0 +1,83 @@
+
+======================================================================
+SESSION ADDENDUM - written by the session, 20 Sep 2026
+======================================================================
+
+SCOPE. One job, given explicitly: read the 1810 Jessamine County will of
+Henry Hunter and answer whether it names a Thomas Hunter (b. c. 1800) or any
+man who could be his father. Touch nothing else.
+
+NOT MINE, AND THE REPORT ABOVE CANNOT TELL: the line
+"captured media/393_Mechenried_baptisms_folio17_1752_..." under route RT0044
+belongs to ANOTHER SESSION working the German Bruenner line (slot 1322, C041).
+night_report is time-windowed, not session-scoped. This session wrote only
+RT0042 and RT0043 and captured only images 390, 391 and 392.
+
+WHY NO SLOT WAS CLOSED, AND WHY THAT IS THE CORRECT OUTCOME.
+N050 sets closes_slot: null deliberately. The will EXCLUDES its own testator
+as the father of ahn 64 - within a scope it states - but it names four other
+Hunter men (William, Charles, Samuel, Jacob) about whose children it says
+nothing. Slots 128/129 therefore remain OPEN. Closing slot 128 via N050 would
+be exactly the false completion the queue ledger exists to prevent: a route
+died, not a slot. The chart gained no person; ahn 64 remains UNVERIFIED with
+father_id and mother_id null.
+
+WHAT WAS ESTABLISHED.
+  - The two images the record carried as "the will" (130, 131) are a compiled
+    20th-century TYPESCRIPT ABSTRACT, not the register. Both captions corrected.
+    The register copy was then captured and read for the first time.
+  - Will Book A pp. 304-306, native resolution, route written before capture.
+    Registered as images 390, 391, 392, with full transcriptions.
+  - Fourteen blind engine runs over seven enumerated regions, both required
+    reader families on every region, every control passed. Model attribution
+    verified per run: claude-opus-5 and claude-fable-5-1 - two genuinely
+    distinct families, not one model wearing two hats.
+  - NO THOMAS HUNTER appears anywhere in the will.
+  - Five readings recorded with crop coordinates; all regenerate.
+  - N050 computed STRONG, 7/7 units, by tools/negative.py stamp.
+
+ONE WORD LEFT UNRESOLVED, ON PURPOSE. The third witness's given name:
+cowork-opus 'Cleaim[?]', cowork-fable 'Clea[?]n', and the abstract's own
+compiler typed 'Clem?' with his own question mark. Three independent readers
+and the compiler all decline it, so the record declines it. Its exhaustion
+block records the search that was actually run.
+
+MY OWN ERRORS, FOUND BY AN ADVERSARIAL PASS OVER MY OWN WORDING AND CORRECTED
+IN THE SAME SESSION. The finding survived; the way I stated it did not.
+  (1) "Three plus two, with five names given" claimed an arithmetic the page
+      never performs. The will makes two SCOPED counts and never totals them.
+      Rewritten scoped, with its two unreachable cases named.
+  (2) "A friend, not a kinsman" relabelled a SILENCE as the will's wording.
+      It is a stock executor formula. This one had already reached BOTH DEPLOY
+      TREES and was flagged load-bearing for images 364-367. Withdrawn.
+  (3) An age-feasibility claim the will cannot license (majority in Oct 1810
+      permits a birth as late as ~1789, i.e. age eleven in 1800). Withdrawn.
+  (4) "Signed in his own hand" - false. Re-checked at magnification: the whole
+      leaf is ONE hand, the clerk's. Nobody signed this page.
+  (5) Person census short by one (omitted the testator), and the attestation
+      transcribed flat when the leaf is in TWO COLUMNS, which seated the
+      testator's mark as a fourth witness. Both re-verified by eye; the
+      re-reads are logged through look.py rather than amended from memory.
+
+GATES. integrity.py: 0 hard errors. publish.py reached
+"[6] READY. Both trees complete and consistent." Scorecard: documents
+264 -> 267, negatives 48 -> 49, people/events/conflicts unchanged.
+Committed 828156d3.
+
+NOT DONE, AND WHY. THE DEPLOY DID NOT RUN AND --verify-live NEVER RAN.
+A second session began writing record/ mid-session and registered media/393,
+whose people block fails Check S (5 refusals, all on that document, 0 on this
+session's three). night_owner.py reports ACTIVE. Their data was not touched,
+nothing was deployed, and night_owner --close was NOT run, because declaring
+the record quiet while another writer is live would be a false statement.
+To finish: their entry must be completed or withdrawn, then
+`python publish.py --deploy` followed by `python publish.py --verify-live`.
+
+TWO ROUTES DELIBERATELY NOT WORKED (scope was one document), both in N050's
+reopen_when: the SALE BILL at Will Book A p. 345 and the APPRAISEMENT at
+p. 347, both cited for this testator by the General Index (image 346) and
+neither ever captured - a sale bill names purchasers. And the strongest:
+a GUARDIAN APPOINTMENT out of this estate, Jessamine County Court order book
+from the January 1811 term, which enumerates a decedent's infant children as
+a CLASS. A will can never exclude a child, because a testator chooses whom to
+mention; a guardian appointment enumerating this testator's infants can.

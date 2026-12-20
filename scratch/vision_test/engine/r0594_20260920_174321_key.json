@@ -1,0 +1,15 @@
+{
+ "entries": {
+  "c1": {
+   "role": "control",
+   "expect": "Magdalena",
+   "name": "c1",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe every word in this image exactly as written, left to right. For each proper name, spell it out letter by letter. State explicitly which letters you are certain of and which you are not. Mark any stroke that will not resolve as [?]. Do not normalise spelling and do not guess a name."
+  }
+ },
+ "NOT_FOR_READER": true
+}

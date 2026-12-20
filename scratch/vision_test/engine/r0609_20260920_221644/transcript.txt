@@ -1,0 +1,30 @@
+CONTROL c1: Magdalena — M (swash capital), a, g, d, a, l, e, n, a. Note: between the l and the n a separate tall thin stroke (x~785-810, y~110-200) stands over the e; it does not join the l loop (l top is at y~75, this stroke tops out at y~110). Single slanted stroke, not a dot pair, not a bar. Reading unaffected.
+
+TARGET t1 — underlined word, letter by letter (x positions in original t1 pixels; ink measured in 10-20-px row bands, threshold = paper ~60-90, stroke ~250):
+
+1. B — x~543-690. Capital with entry flourish (555-574), stem (602-618), upper bowl (649-674), lower bowl closing at 631-684 (rows 390-410). Reads B.
+2. e — x~704-765. Looped e: top arc 718-765 (rows 310-330), eye at 735-739 (rows 330-350, left side 252 / right side 176 = open eye), base exits low at ~749.
+3. Minim group with the mark above, between e (ends 765) and the tall l (begins 1038). Strokes actually seen:
+   - minim 1: x 781-808 (centre ~795), width 27-36 px, saturated all rows 300-390
+   - paper gap x 814-826 at rows 290-340 (ink 53-74 = paper)
+   - minim 2: x 828-861 (centre ~846), width 31-34 px
+   - rows 350-370: 778-859 continuous -> minims 1+2 are JOINED AT THE BASE, open at the top = u form
+   - x 870-899: paper at rows 290-340; only a thin rising hairline (peak 185 at 893-910, rows 350-370) = connector, not a minim
+   - minim 3: x 920-945 (centre ~932); minim 4: x 957-987 (centre ~970); rows 310-350: 920-976 one continuous 54-57 px block -> JOINED AT THE TOP by an arch, split at rows 350-390 = n form
+   - Total between e and l: FOUR MINIMS, 2 + 2, grouped u then n. Not three. A merged pair would measure >=50 px (the n-arch block is 54-57 px); minim 1 measures 27-36 px, same as the n strokes (26-31 px), so it is one stroke, not two.
+4. l — x~1038-1069, tall looped ascender (ink to y~230).
+5. e — x~1076-1152, looped e (top arc 1110-1152, base 1076-1139).
+6. i — single minim x~1195-1227. A heavy descender from the line above comes down diagonally (1259->1180, rows 240-300) and lands on top of this minim; whether an i-dot exists under it cannot be separated. [dot: ?]
+7. n — x~1253-1317; rows 330-370 one block (arch), rows 370-390 split into 1255-1278 and 1286-1317 = n form. Gap 1227->1253 at rows 330-350 shows i and n are not arched together (not m).
+
+MARK ABOVE: sits at x~804-856, y~205-270, directly over minims 1-2 (the u group, 778-864); not over the e. Single-row scan (every 4 rows, 208-272) shows TWO SEPARATE SLANTED STROKES at every row: stroke A from (824,208) to (813,268), stroke B from (848,212) to (838,248) then hooking right to (846,268); a trough between them (ink 150-230 vs strokes 255) at every row, closest approach ~24 px at rows 244-252. Classification: two separate short strokes (double-tick / double-stroke diacritic), ~60 px tall, slanting. Not a single curved bow, not a horizontal bar, not round dots. Comparison in the same image: the scribe does NOT mark plain u — u in "natus" (line above) and u in "mundi" (same line) carry nothing. He uses a round two-dot mark over the e of the bottom-line word "-ael" (two blobs x 334-382, y 475-510, ~30 px tall) and a round single dot on the i of "mundi" (412-428). The target mark is stroke-shaped and twice as tall as those dots, but it is a deliberate two-element mark placed over the u, in the same ink weight as the word.
+
+WORDS EITHER SIDE:
+- Left: [m]undi — word cut at the left image edge; visible: arched minim pair 13-68 (tail of the cut letter), u 109-171 (joined at base), n 210-274 (arched), d 298-356 with the long backward ascender flourish (192-323, rows 280-320), i 402-423 with round dot. Reads "...mundi".
+- Right: et (e 1429-1484, t 1530-1598 with crossbar), then the start of the next word Ag[...] (capital A ~1700-1800, g with descender loop ~1830-1890), cut at the right edge.
+
+Unresolved marks: i-dot in position 6 [?] (masked by a descender from the line above). Nothing else unresolved.
+
+Reading: B-e-u(two-stroke mark)-n-l-e-i-n -> Beünlein (if the double-stroke mark is read as a u-diacritic; skeleton without the mark: Beunlein).
+
+FINAL CONTROLS: c1=Magdalena | TARGET: Beünlein (B e u[two-stroke mark above] n l e i n; four minims between e and l, 2+2, not three) | CONFIDENCE: high

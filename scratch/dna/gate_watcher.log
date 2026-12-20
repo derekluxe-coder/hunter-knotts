@@ -1,0 +1,23 @@
+2026-09-18T21:58:28.093860 watcher armed; polling every 300s for up to 120 min
+2026-09-18T22:03:28.282700 gate ACTIVE - keep waiting
+2026-09-18T22:08:28.449712 gate ACTIVE - keep waiting
+2026-09-18T22:13:28.617261 gate ACTIVE - keep waiting
+2026-09-18T22:18:28.817747 gate ACTIVE - keep waiting
+2026-09-18T22:23:29.505526 gate ACTIVE - keep waiting
+2026-09-18T22:28:29.957243 gate ACTIVE - keep waiting
+2026-09-18T22:33:30.288559 gate ACTIVE - keep waiting
+2026-09-18T22:38:30.533165 gate ACTIVE - keep waiting
+2026-09-18T22:43:31.086162 gate ACTIVE - keep waiting
+2026-09-18T22:48:31.348241 gate ACTIVE - keep waiting
+2026-09-18T22:53:31.585527 gate ACTIVE - keep waiting
+2026-09-18T22:58:31.807713 gate ACTIVE - keep waiting
+2026-09-18T23:03:32.028583 gate ACTIVE - keep waiting
+2026-09-18T23:08:32.200545 gate ACTIVE - keep waiting
+2026-09-18T23:13:32.349937 gate ACTIVE - keep waiting
+2026-09-18T23:18:32.501463 gate ACTIVE - keep waiting
+2026-09-18T23:23:32.650797 gate QUIET - re-verifying then acting
+2026-09-18T23:23:52.870332 probe: Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'browser_worker'
+2026-09-18T23:23:52.870332 FTDNA session dead - human login needed; watcher cannot type credentials. Standing down after logging. (GEDmatch/FTDNA logins need Derek or a session.)
+2026-09-18T23:23:52.872415 watcher exit: COMPLETED refresh

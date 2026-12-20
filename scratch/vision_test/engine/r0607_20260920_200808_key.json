@@ -1,0 +1,21 @@
+{
+ "entries": {
+  "c2": {
+   "role": "control",
+   "expect": "Indiana",
+   "name": "ind1",
+   "mode": "word"
+  },
+  "c1": {
+   "role": "control",
+   "expect": "Indiana",
+   "name": "own",
+   "mode": "word"
+  },
+  "t1": {
+   "role": "target",
+   "question": "Transcribe this single nativity cell letter by letter. It names a US state or a foreign country. First name the initial capital letter and give your stroke-level reasoning for it, then give the whole word, then state your confidence."
+  }
+ },
+ "NOT_FOR_READER": true
+}

@@ -1,0 +1,2522 @@
+<!DOCTYPE html>
+<!--[if IE 7]>
+<html class="ie ie7" lang="en-CA">
+<![endif]-->
+<!--[if IE 8]>
+<html class="ie ie8" lang="en-CA">
+<![endif]-->
+<!--[if !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-CA" class="no-js">
+<!--<![endif]-->
+<head><meta charset="UTF-8" /><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.v="1.2.4",this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",t=>{this.persisted=t.persisted}),window.addEventListener("DOMContentLoaded",()=>{this._preconnect3rdParties()}),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}_addUserInteractionListener(t){if(document.hidden){t._triggerListener();return}this.triggerEvents.forEach(e=>window.addEventListener(e,t.userEventHandler,{passive:!0})),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler)}_removeUserInteractionListener(){this.triggerEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!0})),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"onclick","rocket-onclick"),this._pendingClickStarted())}_onTouchMove(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this._pendingClickFinished()}_onTouchEnd(){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(t){t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this._pendingClickFinished()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach(t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))})}_waitForPendingClicks(){return new Promise(t=>{this._isClickPending?this._pendingClickFinished=t:t()})}_pendingClickStarted(){this._isClickPending=!0}_pendingClickFinished(){this._isClickPending=!1}_renameDOMAttribute(t,e,r){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(r,event.target.getAttribute(e)),event.target.removeAttribute(e))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let r=e.getAttribute("data-rocket-src");if(r&&0!==r.indexOf("data:")){0===r.indexOf("//")&&(r=location.protocol+r);try{let i=new URL(r).origin;i!==location.origin&&t.push({src:i,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(n){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this._batchInjectResourceHints(t,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._pendingWebpackRequests(this),await this._triggerWindowLoad()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._waitForPendingClicks().then(()=>{this._replayClicks()}),this._emptyTrash()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _transformScript(t){if(await this._littleBreath(),!0===t.noModule&&"noModule"in HTMLScriptElement.prototype){t.setAttribute("data-rocket-status","skipped");return}return new Promise(navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor?e=>{let r=document.createElement("script");[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),r.setAttribute(e,t.nodeValue))}),t.text&&(r.text=t.text),r.hasAttribute("src")?(r.addEventListener("load",e),r.addEventListener("error",e)):(r.text=t.text,e());try{t.parentNode.replaceChild(r,t)}catch(i){e()}}:e=>{function r(){t.setAttribute("data-rocket-status","failed"),e()}try{let i=t.getAttribute("data-rocket-type"),n=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",function r(){t.setAttribute("data-rocket-status","executed"),e()}),t.addEventListener("error",r),n?(t.removeAttribute("data-rocket-src"),t.src=n):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}catch(s){r()}})}async _loadScriptsFromList(t){let e=t.shift();return e&&e.isConnected?(await this._transformScript(e),this._loadScriptsFromList(t)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(t,e){var r=document.createDocumentFragment();t.forEach(t=>{let i=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(i){let n=document.createElement("link");n.href=i,n.rel=e,"preconnect"!==e&&(n.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),r.appendChild(n),this.trash.push(n)}}),document.head.appendChild(r)}_delayEventListeners(){let t={};function e(e,r){!function e(r){!t[r]&&(t[r]={originalFunctions:{add:r.addEventListener,remove:r.removeEventListener},eventsToRewrite:[]},r.addEventListener=function(){arguments[0]=i(arguments[0]),t[r].originalFunctions.add.apply(r,arguments)},r.removeEventListener=function(){arguments[0]=i(arguments[0]),t[r].originalFunctions.remove.apply(r,arguments)});function i(e){return t[r].eventsToRewrite.indexOf(e)>=0?"rocket-"+e:e}}(e),t[e].eventsToRewrite.push(r)}function r(t,e){let r=t[e];Object.defineProperty(t,e,{get:()=>r||function(){},set(i){t["rocket"+e]=r=i}})}e(document,"DOMContentLoaded"),e(window,"DOMContentLoaded"),e(window,"load"),e(window,"pageshow"),e(document,"readystatechange"),r(document,"onreadystatechange"),r(window,"onload"),r(window,"onpageshow")}_delayJQueryReady(t){let e;function r(t){return t.split(" ").map(t=>"load"===t||0===t.indexOf("load.")?"rocket-jquery-load":t).join(" ")}function i(i){if(i&&i.fn&&!t.allJQueries.includes(i)){i.fn.ready=i.fn.init.prototype.ready=function(e){return t.domReadyFired?e.bind(document)(i):document.addEventListener("rocket-DOMContentLoaded",()=>e.bind(document)(i)),i([])};let n=i.fn.on;i.fn.on=i.fn.init.prototype.on=function(){return this[0]===window&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=r(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{let e=arguments[0][t];delete arguments[0][t],arguments[0][r(t)]=e})),n.apply(this,arguments),this},t.allJQueries.push(i)}e=i}i(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){i(t)}})}async _pendingWebpackRequests(t){let e=document.querySelector("script[data-webpack]");async function r(){return new Promise(t=>{e.addEventListener("load",t),e.addEventListener("error",t)})}e&&(await r(),await t._requestAnimFrame(),await t._pendingWebpackRequests(t))}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._littleBreath(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._littleBreath(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._littleBreath(),window.dispatchEvent(new Event("rocket-load")),await this._littleBreath(),window.rocketonload&&window.rocketonload(),await this._littleBreath(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this._littleBreath();let t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this._littleBreath(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}_handleDocumentWrite(){let t=new Map;document.write=document.writeln=function(e){let r=document.currentScript;r||console.error("WPRocket unable to document.write this: "+e);let i=document.createRange(),n=r.parentElement,s=t.get(r);void 0===s&&(s=r.nextSibling,t.set(r,s));let a=document.createDocumentFragment();i.setStart(a,0),a.appendChild(i.createContextualFragment(e)),n.insertBefore(a,s)}}async _littleBreath(){Date.now()-this.lastBreath>45&&(await this._requestAnimFrame(),this.lastBreath=Date.now())}async _requestAnimFrame(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}_emptyTrash(){this.trash.forEach(t=>t.remove())}static run(){let t=new RocketLazyLoadScripts;t._addUserInteractionListener(t)}}RocketLazyLoadScripts.run();</script>
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="profile" href="https://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://elgin.ogs.on.ca/xmlrpc.php" />
+<script type="rocketlazyloadscript">(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<title>Aylmer Express 1907 &#8211; 1909 &#8211; Elgin County Branch, Ontario Genealogical Society</title>
+<meta name="robots" content="max-image-preview:large" />
+<link rel="dns-prefetch" href="//js.stripe.com" />
+<link rel="alternate" type="application/rss+xml" title="Elgin County Branch, Ontario Genealogical Society &raquo; Feed" href="https://elgin.ogs.on.ca/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Elgin County Branch, Ontario Genealogical Society &raquo; Comments Feed" href="https://elgin.ogs.on.ca/comments/feed/" />
+<link rel="stylesheet" id="wgs2-css" href="https://elgin.ogs.on.ca/wp-content/plugins/wp-google-search/wgs2.css?ver=6.4.3" media="all" />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="https://elgin.ogs.on.ca/wp-includes/css/dist/block-library/style.min.css?ver=6.4.3" media="all" />
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css">
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}body .is-layout-grid{display: grid;}body .is-layout-grid > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="events-manager-css" href="https://elgin.ogs.on.ca/wp-content/plugins/events-manager/includes/css/events-manager.min.css?ver=6.4.6.4" media="all" />
+<style id="events-manager-inline-css">
+body .em { --font-family : inherit; --font-weight : inherit; --font-size : 1em; --line-height : inherit; }
+</style>
+<link rel="stylesheet" id="style_login_widget-css" href="https://elgin.ogs.on.ca/wp-content/plugins/login-sidebar-widget/css/style_login_widget.css?ver=6.4.3" media="all" />
+<link rel="stylesheet" id="wpda_wpdp_public-css" href="https://elgin.ogs.on.ca/wp-content/plugins/wp-data-access-premium/public/../assets/css/wpda_public.css?ver=5.4.0" media="all" />
+<link rel="stylesheet" id="wpdapro_inline_editing-css" href="https://elgin.ogs.on.ca/wp-content/plugins/wp-data-access-premium/WPDataAccess/Premium/WPDAPRO_Inline_Editing/../../../assets/premium/css/wpdapro_inline_editing.css?ver=5.4.0" media="all" />
+<link rel="stylesheet" id="pb-accordion-blocks-style-css" href="https://elgin.ogs.on.ca/wp-content/plugins/accordion-blocks/build/index.css?ver=1.5.0" media="all" />
+<link rel="stylesheet" id="wpecpp-css" href="https://elgin.ogs.on.ca/wp-content/plugins/wp-ecommerce-paypal/assets/css/wpecpp.css?ver=1.8.3" media="all" />
+<link rel="stylesheet" id="customizr-main-css" href="https://elgin.ogs.on.ca/wp-content/themes/customizr/assets/front/css/style.min.css?ver=4.4.21" media="all" />
+<style id="customizr-main-inline-css">
+
+.tc-header.border-top { border-top-width: 5px; border-top-style: solid }
+#czr-push-footer { display: none; visibility: hidden; }
+        .czr-sticky-footer #czr-push-footer.sticky-footer-enabled { display: block; }
+        
+</style>
+<link rel="stylesheet" id="tablepress-default-css" href="https://elgin.ogs.on.ca/wp-content/plugins/tablepress/css/build/default.css?ver=2.2.5" media="all" />
+<link rel="stylesheet" id="tablepress-responsive-tables-css" href="https://elgin.ogs.on.ca/wp-content/plugins/tablepress-responsive-tables/css/tablepress-responsive.min.css?ver=1.8" media="all" />
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2" id="jquery-ui-core-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/mouse.min.js?ver=1.13.2" id="jquery-ui-mouse-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/sortable.min.js?ver=1.13.2" id="jquery-ui-sortable-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.13.2" id="jquery-ui-datepicker-js"></script>
+<script id="jquery-ui-datepicker-js-after">
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":1,"isRTL":false});});
+</script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/resizable.min.js?ver=1.13.2" id="jquery-ui-resizable-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/draggable.min.js?ver=1.13.2" id="jquery-ui-draggable-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/controlgroup.min.js?ver=1.13.2" id="jquery-ui-controlgroup-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/checkboxradio.min.js?ver=1.13.2" id="jquery-ui-checkboxradio-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/button.min.js?ver=1.13.2" id="jquery-ui-button-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/jquery/ui/dialog.min.js?ver=1.13.2" id="jquery-ui-dialog-js"></script>
+<script id="events-manager-js-extra">
+var EM = {"ajaxurl":"https:\/\/elgin.ogs.on.ca\/wp-admin\/admin-ajax.php","locationajaxurl":"https:\/\/elgin.ogs.on.ca\/wp-admin\/admin-ajax.php?action=locations_search","firstDay":"1","locale":"en","dateFormat":"yy-mm-dd","ui_css":"https:\/\/elgin.ogs.on.ca\/wp-content\/plugins\/events-manager\/includes\/css\/jquery-ui\/build.min.css","show24hours":"","is_ssl":"1","autocomplete_limit":"10","calendar":{"breakpoints":{"small":560,"medium":908,"large":false}},"phone":"","datepicker":{"format":"d\/m\/Y"},"search":{"breakpoints":{"small":650,"medium":850,"full":false}},"url":"https:\/\/elgin.ogs.on.ca\/wp-content\/plugins\/events-manager","bookingInProgress":"Please wait while the booking is being submitted.","tickets_save":"Save Ticket","bookingajaxurl":"https:\/\/elgin.ogs.on.ca\/wp-admin\/admin-ajax.php","bookings_export_save":"Export Bookings","bookings_settings_save":"Save Settings","booking_delete":"Are you sure you want to delete?","booking_offset":"30","bookings":{"submit_button":{"text":{"default":"Send your booking","free":"Send your booking","payment":"Send your booking","processing":"Processing ..."}},"update_listener":""},"bb_full":"Sold Out","bb_book":"Book Now","bb_booking":"Booking...","bb_booked":"Booking Submitted","bb_error":"Booking Error. Try again?","bb_cancel":"Cancel","bb_canceling":"Cancelling...","bb_cancelled":"Cancelled","bb_cancel_error":"Cancellation Error. Try again?","txt_search":"Search","txt_searching":"Searching...","txt_loading":"Loading...","event_detach_warning":"Are you sure you want to detach this event? By doing so, this event will be independent of the recurring set of events.","delete_recurrence_warning":"Are you sure you want to delete all recurrences of this event? All events will be moved to trash.","disable_bookings_warning":"Are you sure you want to disable bookings? If you do this and save, you will lose all previous bookings. If you wish to prevent further bookings, reduce the number of spaces available to the amount of bookings you currently have","booking_warning_cancel":"Are you sure you want to cancel your booking?"};
+</script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/events-manager/includes/js/events-manager.min.js?ver=6.4.6.4" id="events-manager-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/login-sidebar-widget/js/jquery.validate.min.js?ver=6.4.3" id="jquery.validate.min-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/login-sidebar-widget/js/additional-methods.js?ver=6.4.3" id="additional-methods-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/underscore.min.js?ver=1.13.4" id="underscore-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/backbone.min.js?ver=1.5.0" id="backbone-js"></script>
+<script id="wp-api-request-js-extra">
+var wpApiSettings = {"root":"https:\/\/elgin.ogs.on.ca\/wp-json\/","nonce":"18dfa2be43","versionString":"wp\/v2\/"};
+</script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/api-request.min.js?ver=6.4.3" id="wp-api-request-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/wp-api.min.js?ver=6.4.3" id="wp-api-js"></script>
+<script id="wpda_rest_api-js-extra">
+var wpdaApiSettings = {"path":"wpda"};
+</script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/wp-data-access-premium/public/../assets/js/wpda_rest_api.js?ver=5.4.0" id="wpda_rest_api-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/wp-data-access-premium/WPDataAccess/Premium/WPDAPRO_Inline_Editing/../../../assets/premium/js/wpdapro_inline_editor.js?ver=5.4.0" id="wpdapro_inline_editor-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-content/themes/customizr/assets/front/js/libs/modernizr.min.js?ver=4.4.21" id="modernizr-js"></script>
+<script id="tc-scripts-js-extra">
+var CZRParams = {"assetsPath":"https:\/\/elgin.ogs.on.ca\/wp-content\/themes\/customizr\/assets\/front\/","mainScriptUrl":"https:\/\/elgin.ogs.on.ca\/wp-content\/themes\/customizr\/assets\/front\/js\/tc-scripts.min.js?4.4.21","deferFontAwesome":"1","fontAwesomeUrl":"https:\/\/elgin.ogs.on.ca\/wp-content\/themes\/customizr\/assets\/shared\/fonts\/fa\/css\/fontawesome-all.min.css?4.4.21","_disabled":[],"centerSliderImg":"1","isLightBoxEnabled":"1","SmoothScroll":{"Enabled":true,"Options":{"touchpadSupport":false}},"isAnchorScrollEnabled":"","anchorSmoothScrollExclude":{"simple":["[class*=edd]",".carousel-control","[data-toggle=\"modal\"]","[data-toggle=\"dropdown\"]","[data-toggle=\"czr-dropdown\"]","[data-toggle=\"tooltip\"]","[data-toggle=\"popover\"]","[data-toggle=\"collapse\"]","[data-toggle=\"czr-collapse\"]","[data-toggle=\"tab\"]","[data-toggle=\"pill\"]","[data-toggle=\"czr-pill\"]","[class*=upme]","[class*=um-]"],"deep":{"classes":[],"ids":[]}},"timerOnScrollAllBrowsers":"1","centerAllImg":"1","HasComments":"","LoadModernizr":"1","stickyHeader":"","extLinksStyle":"","extLinksTargetExt":"","extLinksSkipSelectors":{"classes":["btn","button"],"ids":[]},"dropcapEnabled":"","dropcapWhere":{"post":"","page":""},"dropcapMinWords":"","dropcapSkipSelectors":{"tags":["IMG","IFRAME","H1","H2","H3","H4","H5","H6","BLOCKQUOTE","UL","OL"],"classes":["btn"],"id":[]},"imgSmartLoadEnabled":"","imgSmartLoadOpts":{"parentSelectors":["[class*=grid-container], .article-container",".__before_main_wrapper",".widget-front",".post-related-articles",".tc-singular-thumbnail-wrapper",".sek-module-inner"],"opts":{"excludeImg":[".tc-holder-img"]}},"imgSmartLoadsForSliders":"1","pluginCompats":[],"isWPMobile":"","menuStickyUserSettings":{"desktop":"stick_up","mobile":"stick_up"},"adminAjaxUrl":"https:\/\/elgin.ogs.on.ca\/wp-admin\/admin-ajax.php","ajaxUrl":"https:\/\/elgin.ogs.on.ca\/?czrajax=1","frontNonce":{"id":"CZRFrontNonce","handle":"6eb17ebc7f"},"isDevMode":"","isModernStyle":"1","i18n":{"Permanently dismiss":"Permanently dismiss"},"frontNotifications":{"welcome":{"enabled":false,"content":"","dismissAction":"dismiss_welcome_note_front"}},"preloadGfonts":"1","googleFonts":"Source+Sans+Pro","version":"4.4.21"};
+</script>
+<script src="https://elgin.ogs.on.ca/wp-content/themes/customizr/assets/front/js/tc-scripts.min.js?ver=4.4.21" id="tc-scripts-js" defer></script>
+<link rel="https://api.w.org/" href="https://elgin.ogs.on.ca/wp-json/" /><link rel="alternate" type="application/json" href="https://elgin.ogs.on.ca/wp-json/wp/v2/pages/903" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://elgin.ogs.on.ca/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.4.3" />
+<link rel="canonical" href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/aylmer-express-indexes/ae-1907-1909/" />
+<link rel="shortlink" href="https://elgin.ogs.on.ca/?p=903" />
+<link rel="alternate" type="application/json+oembed" href="https://elgin.ogs.on.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felgin.ogs.on.ca%2Fancestor-indexes%2Fnewspaper-indexes%2Faylmer-express-indexes%2Fae-1907-1909%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://elgin.ogs.on.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Felgin.ogs.on.ca%2Fancestor-indexes%2Fnewspaper-indexes%2Faylmer-express-indexes%2Fae-1907-1909%2F&#038;format=xml" />
+<style type="text/css">
+                #wpadminbar .quicklinks #wp-admin-bar-abus_switch_to_user ul li .ab-item {
+                    height: auto;
+                }
+                #abus_search_text {
+                    width: 280px;
+                    margin: 0;
+                    padding: 0 8px;
+                    line-height: 2;
+                    min-height: 30px;
+                    box-shadow: 0 0 0 transparent;
+                    border-radius: 4px;
+                    border: 1px solid #7e8993;
+                    background-color: #ffffff;
+                    color: #32373c;
+                    font-size: 14px;
+                    box-sizing: border-box;
+                    vertical-align: top;
+                }
+                #abus_search_text:focus {
+                    border-color: #007cba;
+                    box-shadow: 0 0 0 1px #007cba;
+                    outline: 2px solid transparent;
+                }
+                #abus_search_submit {
+                    font-size: 13px;
+                    padding: 0 10px;
+                    min-height: 30px;
+                    border-width: 1px;
+                    border-radius: 3px;
+                    color: #0071a1;
+                    border-color: #0071a1;
+                    background-color: #f3f5f6;
+                    line-height: 2;
+                    box-sizing: border-box;
+                    vertical-align: top;
+                 }
+                 #abus_search_submit:hover {
+                    background: #f1f1f1;
+                    border-color: #016087;
+                    color: #016087;
+                 }
+            </style>
+
+<script type="rocketlazyloadscript" async data-rocket-src="https://www.googletagmanager.com/gtag/js?id=G-E5V4LQSSXY"></script>
+<script type="rocketlazyloadscript">
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-E5V4LQSSXY');
+		</script>
+<style></style> <link rel="preload" as="font" type="font/woff2" href="https://elgin.ogs.on.ca/wp-content/themes/customizr/assets/shared/fonts/customizr/customizr.woff2?128396981" crossorigin="anonymous" />
+<link rel="icon" href="https://elgin.ogs.on.ca/wp-content/uploads/sites/9/2017/12/cropped-cropped-Elgin-County-Map-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="https://elgin.ogs.on.ca/wp-content/uploads/sites/9/2017/12/cropped-cropped-Elgin-County-Map-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://elgin.ogs.on.ca/wp-content/uploads/sites/9/2017/12/cropped-cropped-Elgin-County-Map-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://elgin.ogs.on.ca/wp-content/uploads/sites/9/2017/12/cropped-cropped-Elgin-County-Map-270x270.jpg" />
+</head>
+<body class="page-template-default page page-id-903 page-child parent-pageid-893 wp-embed-responsive czr-link-hover-underline header-skin-light footer-skin-dark czr-no-sidebar tc-center-images czr-full-layout customizr-4-4-21 czr-sticky-footer">
+<a class="screen-reader-text skip-link" href="#content">Skip to content</a>
+<div id="tc-page-wrap" class>
+<header class="tpnav-header__header tc-header sl-logo_left sticky-brand-shrink-on sticky-transparent border-top czr-submenu-fade czr-submenu-move">
+<div class="topbar-navbar__wrapper ">
+<div class="container">
+<div class="row flex-row flex-lg-nowrap justify-content-start justify-content-lg-end align-items-center topbar-navbar__row">
+<div class="topbar-nav__container col col-auto d-none d-lg-flex">
+<nav id="topbar-nav" class="topbar-nav__nav">
+<div class="nav__menu-wrapper topbar-nav__menu-wrapper czr-open-on-hover">
+<ul id="topbar-menu" class="topbar-nav__menu regular-nav nav__menu nav"><li id="menu-item-351" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-351"><a target="_blank" rel="noopener" href="https://www.facebook.com/groups/elgincountyogs" class="nav__link"><span class="nav__title">Elgin OGS Facebook Group</span></a></li>
+</ul></div> </nav>
+</div>
+<div class="topbar-nav__socials social-links col col-auto ">
+<ul class="socials ">
+<li><a rel="nofollow noopener noreferrer" class="social-icon icon-facebook" title="Elgin OA Facebook Group" aria-label="Elgin OA Facebook Group" href="https://www.facebook.com/groups/elgincountyogs" target="_blank"><i class="fab fa-facebook"></i></a></li></ul>
+</div>
+</div>
+</div>
+</div> <div class="primary-navbar__wrapper d-none d-lg-block has-horizontal-menu desktop-sticky">
+<div class="container">
+<div class="row align-items-center flex-row primary-navbar__row">
+<div class="branding__container col col-auto">
+<div class="branding align-items-center flex-column ">
+<div class="branding-row d-flex flex-row align-items-center align-self-start">
+<span class="navbar-brand col-auto ">
+<a class="navbar-brand-sitename " href="https://elgin.ogs.on.ca/">
+<span>Elgin County Branch, Ontario Genealogical Society</span>
+</a>
+</span>
+</div>
+<span class="header-tagline ">
+Tracing Ancestors along the Talbot Trail</span>
+</div>
+</div>
+<div class="primary-nav__container justify-content-lg-around col col-lg-auto flex-lg-column">
+<div class="primary-nav__wrapper flex-lg-row align-items-center justify-content-end">
+<nav class="primary-nav__nav col" id="primary-nav">
+<div class="nav__menu-wrapper primary-nav__menu-wrapper justify-content-end czr-open-on-hover">
+<ul id="main-menu" class="primary-nav__menu regular-nav nav__menu nav"><li id="menu-item-118" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children czr-dropdown menu-item-118"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/" class="nav__link"><span class="nav__title">Elgin County Branch Ontario Ancestors</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-8390" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-8390"><a href="https://elgin.ogs.on.ca/calendar/" class="nav__link"><span class="nav__title">Calendar</span></a></li>
+<li id="menu-item-124" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-124"><a href="https://elgin.ogs.on.ca/home/the-talbot-settlement/" class="nav__link"><span class="nav__title">The Talbot Settlement</span></a></li>
+<li id="menu-item-99" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-99"><a href="https://elgin.ogs.on.ca/home/join-the-elgin-ogs/" class="nav__link"><span class="nav__title">Join the Elgin County Branch</span></a></li>
+<li id="menu-item-1385" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1385"><a href="https://elgin.ogs.on.ca/home/elgin-members-only/" class="nav__link"><span class="nav__title">Members Only</span></a></li>
+<li id="menu-item-1432" class="menu-item menu-item-type-custom menu-item-object-custom dropdown-item menu-item-1432"><a target="_blank" rel="noopener" href="https://ogs.on.ca/gdpr-request-personal-data/" class="nav__link"><span class="nav__title">GDPR/Personal Information Protection</span></a></li>
+<li id="menu-item-1433" class="menu-item menu-item-type-custom menu-item-object-custom dropdown-item menu-item-1433"><a target="_blank" rel="noopener" href="https://ogs.on.ca/bylaw-policy-and-procedure/accessibility/" class="nav__link"><span class="nav__title">Accessibility Policy</span></a></li>
+<li id="menu-item-5660" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-5660"><a href="https://elgin.ogs.on.ca/elgin-county-branch-sitemap/" class="nav__link"><span class="nav__title">Elgin County Branch – Sitemap</span></a></li>
+</ul>
+</li>
+<li id="menu-item-130" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-has-children czr-dropdown menu-item-130"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/ancestor-indexes/" class="nav__link"><span class="nav__title">Ancestor Indexes</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-1985" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1985"><a href="https://elgin.ogs.on.ca/ancestor-indexes/assessment-rolls/" class="nav__link"><span class="nav__title">Assessment Rolls</span></a></li>
+<li id="menu-item-1773" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1773"><a href="https://elgin.ogs.on.ca/ancestor-indexes/cemetery-transcriptions/" class="nav__link"><span class="nav__title">Cemetery Transcriptions</span></a></li>
+<li id="menu-item-2031" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2031"><a href="https://elgin.ogs.on.ca/ancestor-indexes/census-indexes/" class="nav__link"><span class="nav__title">Census Indexes</span></a></li>
+<li id="menu-item-2044" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2044"><a href="https://elgin.ogs.on.ca/ancestor-indexes/funeral-home-records/" class="nav__link"><span class="nav__title">Funeral Home Records</span></a></li>
+<li id="menu-item-2045" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2045"><a href="https://elgin.ogs.on.ca/ancestor-indexes/land-records/" class="nav__link"><span class="nav__title">Land Records</span></a></li>
+<li id="menu-item-2024" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown-submenu dropdown-item menu-item-2024"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/" class="nav__link"><span class="nav__title">Military Indexes</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-2439" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2439"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/civil-war-veterans-from-elgin-county/" class="nav__link"><span class="nav__title">Civil War Veterans from Elgin County</span></a></li>
+<li id="menu-item-2023" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2023"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/boer-war-veterans-of-elgin-county/" class="nav__link"><span class="nav__title">Boer War Veterans of Elgin County</span></a></li>
+<li id="menu-item-5700" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-5700"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/age-shall-not-weary-them/" class="nav__link"><span class="nav__title">Age Shall Not Weary Them</span></a></li>
+<li id="menu-item-5699" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-5699"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/we-will-remember-them/" class="nav__link"><span class="nav__title">We Will Remember Them</span></a></li>
+</ul>
+</li>
+<li id="menu-item-1958" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-has-children czr-dropdown-submenu dropdown-item menu-item-1958"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/" class="nav__link"><span class="nav__title">Newspaper Indexes</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-485" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-485"><a href="https://elgin.ogs.on.ca/elgin-ogs-e-store/publications/" class="nav__link"><span class="nav__title">Publications</span></a></li>
+<li id="menu-item-2391" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor dropdown-item menu-item-2391"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/aylmer-express-indexes/" class="nav__link"><span class="nav__title">Aylmer Express Indexes</span></a></li>
+<li id="menu-item-4397" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-4397"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/dutton-advance-indexes/" class="nav__link"><span class="nav__title">Dutton Advance Indexes</span></a></li>
+<li id="menu-item-1959" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1959"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/st-thomas-times-journal-indexes/" class="nav__link"><span class="nav__title">St. Thomas Times-Journal Indexes</span></a></li>
+</ul>
+</li>
+<li id="menu-item-2042" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown-submenu dropdown-item menu-item-2042"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/ancestor-indexes/online-publications/" class="nav__link"><span class="nav__title">Online Publications</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-8978" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-8978"><a href="https://elgin.ogs.on.ca/ancestor-indexes/online-publications/fowler-cousins-exchange-an-1869-letter-and-a-portrait-photo/" class="nav__link"><span class="nav__title">FOWLER cousins exchange an 1869 letter and a portrait photograph</span></a></li>
+<li id="menu-item-8298" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-8298"><a href="https://elgin.ogs.on.ca/ancestor-indexes/online-publications/elgin-county-atlas-index/" class="nav__link"><span class="nav__title">Elgin County Atlas Index</span></a></li>
+</ul>
+</li>
+<li id="menu-item-2041" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2041"><a href="https://elgin.ogs.on.ca/ancestor-indexes/places-of-worship/" class="nav__link"><span class="nav__title">Places of Worship</span></a></li>
+<li id="menu-item-2043" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2043"><a href="https://elgin.ogs.on.ca/ancestor-indexes/vital-records/" class="nav__link"><span class="nav__title">Vital Records</span></a></li>
+<li id="menu-item-1970" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1970"><a href="https://elgin.ogs.on.ca/ancestor-indexes/wills-and-probates/" class="nav__link"><span class="nav__title">Wills and Probates</span></a></li>
+</ul>
+</li>
+<li id="menu-item-68" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown menu-item-68"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/elgin-ogs-lookup-policy/" class="nav__link"><span class="nav__title">Our Lookup Policy</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-370" class="menu-item menu-item-type-custom menu-item-object-custom dropdown-item menu-item-370"><a href="https://elgin.ogs.on.ca/newspaper-lookups-from-elgin-libraries/" class="nav__link"><span class="nav__title">Lookup Example</span></a></li>
+</ul>
+</li>
+<li id="menu-item-262" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-262"><a href="https://elgin.ogs.on.ca/elgin-ogs-e-store/" class="nav__link"><span class="nav__title">Elgin OGS E-Store</span></a></li>
+<li id="menu-item-93" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown menu-item-93"><a data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" href="https://elgin.ogs.on.ca/resources-in-elgin-county/" class="nav__link"><span class="nav__title">Resources in Elgin County</span><span class="caret__dropdown-toggler"><i class="icn-down-small"></i></span></a>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li id="menu-item-249" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-249"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/elginogs-researchguide/" class="nav__link"><span class="nav__title">Elgin OGS Research Guide</span></a></li>
+<li id="menu-item-511" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-511"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/library-finding-aid/" class="nav__link"><span class="nav__title">Library Finding Aid</span></a></li>
+<li id="menu-item-256" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-256"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/elgin-message-board/" class="nav__link"><span class="nav__title">Elgin Message Board</span></a></li>
+<li id="menu-item-1402" class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1402"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/members-research-interests/" class="nav__link"><span class="nav__title">Research Interests</span></a></li>
+</ul>
+</li>
+<li id="menu-item-57" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-57"><a href="https://elgin.ogs.on.ca/newsletters/" class="nav__link"><span class="nav__title">Talbot Times Newsletters</span></a></li>
+<li id="menu-item-267" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-267"><a href="https://elgin.ogs.on.ca/news/" class="nav__link"><span class="nav__title">Elgin Branch News</span></a></li>
+<li id="menu-item-52" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52"><a href="https://elgin.ogs.on.ca/contact-us/" class="nav__link"><span class="nav__title">Contact Us</span></a></li>
+</ul></div> </nav>
+<div class="primary-nav__utils nav__utils col-auto">
+<ul class="nav utils flex-row flex-nowrap regular-nav">
+<li class="nav__search ">
+<a href="#" class="search-toggle_btn icn-search czr-overlay-toggle_btn" aria-expanded="false"><span class="sr-only">Search</span></a>
+<div class="czr-search-expand">
+<div class="czr-search-expand-inner"><div class="search-form__container ">
+<form action="https://elgin.ogs.on.ca/" method="get" class="czr-form search-form">
+<div class="form-group czr-focus">
+<label for="s-65d71c7f6f56f" id="lsearch-65d71c7f6f56f">
+<span class="screen-reader-text">Search</span>
+<input id="s-65d71c7f6f56f" class="form-control czr-search-field" name="s" type="search" value aria-describedby="lsearch-65d71c7f6f56f" placeholder="Search &hellip;">
+</label>
+<button type="submit" class="button"><i class="icn-search"></i><span class="screen-reader-text">Search &hellip;</span></button>
+</div>
+</form>
+</div></div>
+</div>
+</li>
+</ul>
+</div> </div>
+</div>
+</div>
+</div>
+</div> <div class="mobile-navbar__wrapper d-lg-none mobile-sticky">
+<div class="branding__container justify-content-between align-items-center container">
+<div class="branding flex-column">
+<div class="branding-row d-flex align-self-start flex-row align-items-center">
+<span class="navbar-brand col-auto ">
+<a class="navbar-brand-sitename " href="https://elgin.ogs.on.ca/">
+<span>Elgin County Branch, Ontario Genealogical Society</span>
+</a>
+</span>
+</div>
+</div>
+<div class="mobile-utils__wrapper nav__utils regular-nav">
+<ul class="nav utils row flex-row flex-nowrap">
+<li class="nav__search ">
+<a href="#" class="search-toggle_btn icn-search czr-dropdown" data-aria-haspopup="true" aria-expanded="false"><span class="sr-only">Search</span></a>
+<div class="czr-search-expand">
+<div class="czr-search-expand-inner"><div class="search-form__container ">
+<form action="https://elgin.ogs.on.ca/" method="get" class="czr-form search-form">
+<div class="form-group czr-focus">
+<label for="s-65d71c7f6fa0b" id="lsearch-65d71c7f6fa0b">
+<span class="screen-reader-text">Search</span>
+<input id="s-65d71c7f6fa0b" class="form-control czr-search-field" name="s" type="search" value aria-describedby="lsearch-65d71c7f6fa0b" placeholder="Search &hellip;">
+</label>
+<button type="submit" class="button"><i class="icn-search"></i><span class="screen-reader-text">Search &hellip;</span></button>
+</div>
+</form>
+</div></div>
+</div>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="header-search__container container">
+<div class="search-form__container ">
+<form action="https://elgin.ogs.on.ca/" method="get" class="czr-form search-form">
+<div class="form-group czr-focus">
+<label for="s-65d71c7f6fb8e" id="lsearch-65d71c7f6fb8e">
+<span class="screen-reader-text">Search</span>
+<input id="s-65d71c7f6fb8e" class="form-control czr-search-field" name="s" type="search" value aria-describedby="lsearch-65d71c7f6fb8e" placeholder="Search &hellip;">
+</label>
+<button type="submit" class="button"><i class="icn-search"></i><span class="screen-reader-text">Search &hellip;</span></button>
+</div>
+</form>
+</div></li> </ul>
+</li>
+<li class="hamburger-toggler__container ">
+<button class="ham-toggler-menu czr-collapsed" data-toggle="czr-collapse" data-target="#mobile-nav"><span class="ham__toggler-span-wrapper"><span class="line line-1"></span><span class="line line-2"></span><span class="line line-3"></span></span><span class="screen-reader-text">Menu</span></button>
+</li>
+</ul>
+</div>
+</div>
+<div class="mobile-nav__container ">
+<nav class="mobile-nav__nav flex-column czr-collapse" id="mobile-nav">
+<div class="mobile-nav__inner container">
+<div class="nav__menu-wrapper mobile-nav__menu-wrapper czr-open-on-click">
+<ul id="mobile-nav-menu" class="mobile-nav__menu vertical-nav nav__menu flex-column nav"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children czr-dropdown menu-item-118"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/" class="nav__link"><span class="nav__title">Elgin County Branch Ontario Ancestors</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-8390"><a href="https://elgin.ogs.on.ca/calendar/" class="nav__link"><span class="nav__title">Calendar</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-124"><a href="https://elgin.ogs.on.ca/home/the-talbot-settlement/" class="nav__link"><span class="nav__title">The Talbot Settlement</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-99"><a href="https://elgin.ogs.on.ca/home/join-the-elgin-ogs/" class="nav__link"><span class="nav__title">Join the Elgin County Branch</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1385"><a href="https://elgin.ogs.on.ca/home/elgin-members-only/" class="nav__link"><span class="nav__title">Members Only</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom dropdown-item menu-item-1432"><a target="_blank" rel="noopener" href="https://ogs.on.ca/gdpr-request-personal-data/" class="nav__link"><span class="nav__title">GDPR/Personal Information Protection</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom dropdown-item menu-item-1433"><a target="_blank" rel="noopener" href="https://ogs.on.ca/bylaw-policy-and-procedure/accessibility/" class="nav__link"><span class="nav__title">Accessibility Policy</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-5660"><a href="https://elgin.ogs.on.ca/elgin-county-branch-sitemap/" class="nav__link"><span class="nav__title">Elgin County Branch – Sitemap</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-has-children czr-dropdown menu-item-130"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/ancestor-indexes/" class="nav__link"><span class="nav__title">Ancestor Indexes</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1985"><a href="https://elgin.ogs.on.ca/ancestor-indexes/assessment-rolls/" class="nav__link"><span class="nav__title">Assessment Rolls</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1773"><a href="https://elgin.ogs.on.ca/ancestor-indexes/cemetery-transcriptions/" class="nav__link"><span class="nav__title">Cemetery Transcriptions</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2031"><a href="https://elgin.ogs.on.ca/ancestor-indexes/census-indexes/" class="nav__link"><span class="nav__title">Census Indexes</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2044"><a href="https://elgin.ogs.on.ca/ancestor-indexes/funeral-home-records/" class="nav__link"><span class="nav__title">Funeral Home Records</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2045"><a href="https://elgin.ogs.on.ca/ancestor-indexes/land-records/" class="nav__link"><span class="nav__title">Land Records</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown-submenu dropdown-item menu-item-2024"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/" class="nav__link"><span class="nav__title">Military Indexes</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2439"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/civil-war-veterans-from-elgin-county/" class="nav__link"><span class="nav__title">Civil War Veterans from Elgin County</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2023"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/boer-war-veterans-of-elgin-county/" class="nav__link"><span class="nav__title">Boer War Veterans of Elgin County</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-5700"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/age-shall-not-weary-them/" class="nav__link"><span class="nav__title">Age Shall Not Weary Them</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-5699"><a href="https://elgin.ogs.on.ca/ancestor-indexes/military-indexes/we-will-remember-them/" class="nav__link"><span class="nav__title">We Will Remember Them</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-has-children czr-dropdown-submenu dropdown-item menu-item-1958"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/" class="nav__link"><span class="nav__title">Newspaper Indexes</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-485"><a href="https://elgin.ogs.on.ca/elgin-ogs-e-store/publications/" class="nav__link"><span class="nav__title">Publications</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor dropdown-item menu-item-2391"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/aylmer-express-indexes/" class="nav__link"><span class="nav__title">Aylmer Express Indexes</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-4397"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/dutton-advance-indexes/" class="nav__link"><span class="nav__title">Dutton Advance Indexes</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1959"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/st-thomas-times-journal-indexes/" class="nav__link"><span class="nav__title">St. Thomas Times-Journal Indexes</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown-submenu dropdown-item menu-item-2042"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/ancestor-indexes/online-publications/" class="nav__link"><span class="nav__title">Online Publications</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-8978"><a href="https://elgin.ogs.on.ca/ancestor-indexes/online-publications/fowler-cousins-exchange-an-1869-letter-and-a-portrait-photo/" class="nav__link"><span class="nav__title">FOWLER cousins exchange an 1869 letter and a portrait photograph</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-8298"><a href="https://elgin.ogs.on.ca/ancestor-indexes/online-publications/elgin-county-atlas-index/" class="nav__link"><span class="nav__title">Elgin County Atlas Index</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2041"><a href="https://elgin.ogs.on.ca/ancestor-indexes/places-of-worship/" class="nav__link"><span class="nav__title">Places of Worship</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-2043"><a href="https://elgin.ogs.on.ca/ancestor-indexes/vital-records/" class="nav__link"><span class="nav__title">Vital Records</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1970"><a href="https://elgin.ogs.on.ca/ancestor-indexes/wills-and-probates/" class="nav__link"><span class="nav__title">Wills and Probates</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown menu-item-68"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/elgin-ogs-lookup-policy/" class="nav__link"><span class="nav__title">Our Lookup Policy</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-custom menu-item-object-custom dropdown-item menu-item-370"><a href="https://elgin.ogs.on.ca/newspaper-lookups-from-elgin-libraries/" class="nav__link"><span class="nav__title">Lookup Example</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-262"><a href="https://elgin.ogs.on.ca/elgin-ogs-e-store/" class="nav__link"><span class="nav__title">Elgin OGS E-Store</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children czr-dropdown menu-item-93"><span class="display-flex nav__link-wrapper align-items-start"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/" class="nav__link"><span class="nav__title">Resources in Elgin County</span></a><button data-toggle="czr-dropdown" aria-haspopup="true" aria-expanded="false" class="caret__dropdown-toggler czr-btn-link"><i class="icn-down-small"></i></button></span>
+<ul class="dropdown-menu czr-dropdown-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-249"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/elginogs-researchguide/" class="nav__link"><span class="nav__title">Elgin OGS Research Guide</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-511"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/library-finding-aid/" class="nav__link"><span class="nav__title">Library Finding Aid</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-256"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/elgin-message-board/" class="nav__link"><span class="nav__title">Elgin Message Board</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown-item menu-item-1402"><a href="https://elgin.ogs.on.ca/resources-in-elgin-county/members-research-interests/" class="nav__link"><span class="nav__title">Research Interests</span></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-57"><a href="https://elgin.ogs.on.ca/newsletters/" class="nav__link"><span class="nav__title">Talbot Times Newsletters</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-267"><a href="https://elgin.ogs.on.ca/news/" class="nav__link"><span class="nav__title">Elgin Branch News</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52"><a href="https://elgin.ogs.on.ca/contact-us/" class="nav__link"><span class="nav__title">Contact Us</span></a></li>
+</ul></div> </div>
+</nav>
+</div></div></header>
+<div id="main-wrapper" class="section">
+<div class="czr-hot-crumble container page-breadcrumbs" role="navigation">
+<div class="row">
+<nav class="breadcrumbs col-12"><span class="trail-begin"><a href="https://elgin.ogs.on.ca" title="Elgin County Branch, Ontario Genealogical Society" rel="home" class="trail-begin">Home</a></span> <span class="sep">&raquo;</span> <a href="https://elgin.ogs.on.ca/ancestor-indexes/" title="Ancestor Indexes">Ancestor Indexes</a> <span class="sep">&raquo;</span> <a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/" title="Newspaper Indexes">Newspaper Indexes</a> <span class="sep">&raquo;</span> <a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/aylmer-express-indexes/" title="Aylmer Express Indexes">Aylmer Express Indexes</a> <span class="sep">&raquo;</span> <span class="trail-end">Aylmer Express 1907 &#8211; 1909</span></nav> </div>
+</div>
+<div class="container" role="main">
+<div class="flex-row row column-content-wrapper">
+<div id="content" class="col-12 article-container">
+<article id="page-903" class="post-903 page type-page status-publish czr-hentry">
+<header class="entry-header ">
+<div class="entry-header-inner">
+<h1 class="entry-title">Aylmer Express 1907 &#8211; 1909</h1>
+</div>
+</header> <div class="post-entry tc-content-inner">
+<section class="post-content entry-content ">
+<div class="czr-wp-the-content">
+<h2 style="text-align: center"><span style="color: #993300">Index to the<br/>
+</span><span style="color: #993300">Aylmer Express newspaper<br/>
+</span><span style="color: #993300">Aug. 1907 &#8211; 1909</span></h2>
+<p>Formatted for the Internet 3 October 2004 by BCJ</p>
+<p>Copyright by the Ontario Genealogical Society, Elgin County Branch 2004</p>
+<p>All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form, or by any means &#8211; electronic, mechanical, photocopying, microform reproduction, recording, or otherwise &#8211; without prior permission of the publisher.</p>
+<p>To obtain photocopies of the articles from microfilm, see our Lookup Policy</p>
+<p>Use your browser search command &#8220;Control F&#8221; to find names on this page.</p>
+<h5 style="text-align: center"><a href="https://elgin.ogs.on.ca/ancestor-indexes/newspaper-indexes/aylmer-express-indexes/aylmer-express-indexes-introduction/"><span style="color: #993300">Introduction to Aylmer Express indexes</span></a></h5>
+<p><strong><span style="color: #993300">The 1907, 1908 and 1909 Aylmer Express are online in pdf format at the Elgin Archives</span></strong>. <a href="https://heritagecollections.elgin.ca/" target="_blank" rel="noopener">Enter &#8220;Aylmer Express&#8221; and year into the search box.</a></p>
+<p>August 29, 1907</p>
+<p>Page 1</p>
+<p>c4 Died &#8211; Mrs. Stephen H. DAVIS, Watertown, Dakota, Aug. 15</p>
+<p>c5 Born &#8211; son to George ONEIL, London</p>
+<p>Died &#8211; George CHUTE, Springfield, 66th year</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; father of Bruce GRIFFIN, at Griffin Mills</p>
+<p>Page 6</p>
+<p>c1 Canadian Condensed Milk Co. &#8211; new industry for Aylmer</p>
+<p>c3 Sale &#8211; William GLOIN, lot 7 con. 2, Malahide</p>
+<p>Page 8</p>
+<p>c4 Notice to creditors &#8211; Hannah Marilla CORMAN, Vienna, died July 12, 1907</p>
+<p>Page 12</p>
+<p>c3 Born &#8211; dau. to Samuel SMITH, August 24</p>
+<p>Died &#8211; Rev. David MILLER, Toronto, first pastor of Knox Church, Aylmer</p>
+<p>Married &#8211; Rev. McCONACHIE, Aylmer, to Miss COOK, Stratford</p>
+<p>Died &#8211; Mrs. Loder DAVIS, Talbot St., 83rd year</p>
+<p>&nbsp;</p>
+<p>September 5, 1907</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Ernest WILLISON to Elizabeth UNDERHILL</p>
+<p>Died &#8211; Mrs. Elizabeth HILLIS, about 80, widow of John</p>
+<p>c5 Harvey ELWOOD, Yarmouth, 70th birthday</p>
+<p>Cornerstone laid for Methodist Church in N. Bayham, Aug. 30</p>
+<p>Page 12</p>
+<p>c3 Junius BRADLEY, Aylmer, hosts Bradley family reunion</p>
+<p>&nbsp;</p>
+<p>September 12, 1907</p>
+<p>Page 1</p>
+<p>c5 Died &#8211; Alex MCKENZIE, Aylmer, 67th year</p>
+<p>c6 Died &#8211; William CONDON, son Thomas, Invermay, Saskatchewan</p>
+<p>Page 6</p>
+<p>c2 Died &#8211; William E. MISNER, 57th year</p>
+<p>c3 Married &#8211; Maude Alene CHARLTON, dau. of John, to Harry Adelbert CLOES,</p>
+<p>September 4</p>
+<p>&nbsp;</p>
+<p>September 19. 1907</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; J.A. GILLETT to Countess WALDRON, Woodstock</p>
+<p>c2 Louis MAHLER opens new fruit evaporator in Belmont</p>
+<p>Married &#8211; Clarence G. DRESSER to Katharine VAN DYKE, both of Salt Lake City,</p>
+<p>Utah, September 11</p>
+<p>Contract let for construction of Condensed Milk Factory to Jos. DAVIS and Thomas</p>
+<p>WOOSTER, Aylmer</p>
+<p>c3 Born &#8211; son to Lewis CLARKE, September 18</p>
+<p>c4 Born &#8211; Doris Lenore, dau. of Dr. J.L. HUFFMAN, Arkona, Aug. 20.</p>
+<p>Married &#8211; Bert SHEPHERD to Ruby HOLMES</p>
+<p>c5 Died &#8211; Mrs. John B. SWEET, Watertown, Dakota, 84th year</p>
+<p>Died &#8211; Mrs. Susannah CLUNAS, Caledonia, New York, 76th year, August 31</p>
+<p>&nbsp;</p>
+<p>September 26, 1907</p>
+<p>Page 1</p>
+<p>c2 Hebert WESTOVER, Olympia, Washington visits mother, Mrs. George WESTOVER,</p>
+<p>Calton</p>
+<p>c3 Mr. F. GRENDON opens shoe repair shop</p>
+<p>Born &#8211; son to Norman BURDICK</p>
+<p>c6 Married &#8211; Countess Amelia WALDRON, Woodstock to Arthur James GILLETT,Aylmer</p>
+<p>Page 2</p>
+<p>Visit of Rt Rev. Arthur WINNINGTON-INGRAM, Bishop of London</p>
+<p>Page 7</p>
+<p>c1 Married &#8211; James Henry DALEY, Bayham to Florence WINTERMUTE,Bayham,</p>
+<p>September 11</p>
+<p>Married &#8211; Timothy WINEGARDEN, Malahide to Lela LINGORISH, St. Thomas,</p>
+<p>September 13</p>
+<p>c3 Died &#8211; George BRUNDELL, Bayham</p>
+<p>&nbsp;</p>
+<p>October 3, 1907</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Ernest T. BROWN to Fanny ELDRIDGE, September 26</p>
+<p>c6 Mount Salem cider mill moved to farm of S. MAGINNIS</p>
+<p>Married &#8211; James Ross McLACHLAN, Clifford, Ont. to Annie L. RUSSELL, dau. of</p>
+<p>Gilbert</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; John DUNHAM, Winnipeg, former Corinth resident</p>
+<p>&nbsp;</p>
+<p>October 10, 1907</p>
+<p>Page 1</p>
+<p>c4 Born &#8211; dau. to Comely WIDDIFIELD Jr.</p>
+<p>Died &#8211; Mrs. Charles STRINGER, Orwell</p>
+<p>Page 2</p>
+<p>c3 Died &#8211; Thomas MARSHALL, Sparta</p>
+<p>c4 Notice to Creditors &#8211; Donald WEIR, S. Dorchester, died August 8, 1907</p>
+<p>Page 7</p>
+<p>c4 Died &#8211; infant dau. of H.F. WOODRY, age 5 weeks, 2 days</p>
+<p>Married &#8211; William J. ZINN, Blantford, to Ida GRESE, Waterloo, October 3</p>
+<p>&nbsp;</p>
+<p>October 17, 1907</p>
+<p>Page 1</p>
+<p>c5 Born &#8211; son to Melville SHEPHERD, Southwold, October 10</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Warner GARNER, lot 29 Con 2, Malahide</p>
+<p>Sale &#8211; Jas. BROWN, lot 21 con 12, S. Dorchester</p>
+<p>Sale &#8211; H.B. POLLOCK, 127 Talbot St. E.</p>
+<p>Sale &#8211; Robert WINTERMUTE, lot 17, con 9, Malahide</p>
+<p>Sale &#8211; Mrs. George MITTS, lot 30, Con. 6, Malahide</p>
+<p>Page 7</p>
+<p>c3 Married &#8211; Melissa CLOES, New Sarum to Walter KUNE, Harrietsville</p>
+<p>Died &#8211; Mrs. DENNIS, Michigan, mother of John CRANE, Corinth</p>
+<p>Page 13</p>
+<p>c3 Sale &#8211; Andrew HARVEY, lot 28, con 7, Malahide</p>
+<p>Sale &#8211; G.W. YOUNG, lot 6, con 7, Malahide</p>
+<p>Sale &#8211; R. ALLEN, lot 9, con 12, S. Dorchester</p>
+<p>Notice to Creditors &#8211; James Nelson VANAMBURGH, Bayham, died November 1, 1898</p>
+<p>&nbsp;</p>
+<p>October 24, 1907</p>
+<p>Page 1</p>
+<p>c5 Married &#8211; Melissa CLOES, dau. of L.D., New Sarum to Walter KUNTZ</p>
+<p>Dr. MARLATT sells practice to Dr. John LEESON</p>
+<p>c6 John E. RICHARDS sells drug store to Ray LEMON, and his son, A.E. RICHARDS</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; A.P. SMITH</p>
+<p>Sale &#8211; Stephen PIERCE, Aylmer</p>
+<p>Born &#8211; dau. to D. MILLARD, Fairview</p>
+<p>&nbsp;</p>
+<p>October 24, 1907</p>
+<p>Page 7</p>
+<p>c3 Born &#8211; son to Frank LAUR</p>
+<p>c4 Married &#8211; Melissa CLOES, New Sarum to Walter KUNZ, Harrietsville</p>
+<p>Page 12</p>
+<p>c3 Married &#8211; Norma SHERK, dau. of J.C., to Hugh C. McKILLOP, West Lorne</p>
+<p>&nbsp;</p>
+<p>October 31, 1907</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; infant dau. of N. COWLING, 9 months</p>
+<p>c6 W. BUCHANAN opens harness business</p>
+<p>Died &#8211; Mrs. A.A. HARVEY, St. Cloud, Michigan, October 9, aunt of Miss BACKUS, Aylmer</p>
+<p>Page 2</p>
+<p>c2 Born &#8211; son to J. DENNIS, Corinth</p>
+<p>Sale &#8211; Gordon CARTWRIGHT, lot 24, con 6, Malahide</p>
+<p>Sale &#8211; J.W. TODD, lot 117, con 8, Bayham</p>
+<p>c4 Notice to Creditors &#8211; Stephen PIERCE, Aylmer, insolvent</p>
+<p>Notice to Creditors &#8211; Aylmer Cheese &amp; Butter Factory,insolvent</p>
+<p>Page 7</p>
+<p>c4 Sale &#8211; John E. LINDSAY, Springfield</p>
+<p>Sale &#8211; F. BAMBRICK, Springfield</p>
+<p>Sale &#8211; Stephen PIERCE</p>
+<p>&nbsp;</p>
+<p>November 7, 1907</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Myrtle E. FERGUSON, dau. of Donald, Harrietsville, to Charles SMITH,</p>
+<p>October 30</p>
+<p>c4 Died &#8211; brother of Mrs. T. F. YOUNG, in Cleveland</p>
+<p>Page 2</p>
+<p>c2 Born &#8211; dau. to Mr. KENNEDY, Straffordville</p>
+<p>Sale &#8211; Edward POWERS, lot 3, con 4, Malahide</p>
+<p>c3 Orwell school house soon ready for use</p>
+<p>Died &#8211; Mr. MELESH, Corinth</p>
+<p>Page 9</p>
+<p>c2 Died &#8211; William E. MARTIN, S. Dorchester, 65th year</p>
+<p>&nbsp;</p>
+<p>November 14, 1907</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Jabel ROBINSON, ex MP for West Elgin</p>
+<p>c2 Born &#8211; dau. to Frank POWERS</p>
+<p>c3 Died &#8211; Mrs. Olivia VANPATTER, widow of Warren, St. Thomas, 72nd year</p>
+<p>Married &#8211; John BACKUS, St. Thomas to Flossie FINCH, dau. of Henry, August 8</p>
+<p>c5 Died &#8211; Mrs. William, Talbotville</p>
+<p>c6 Molson Bank moving to corner of Talbot and John Streets</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; J. CROSBY, lot 4, con 3, Malahide</p>
+<p>Sale &#8211; George G. McINTYRE, lot 22, con 2, Malahide</p>
+<p>Sale &#8211; Virgil GILLILAND, lot 12, con 4, Bayham</p>
+<p>Born &#8211; son to B. BEARSS</p>
+<p>Page 6</p>
+<p>c2 Died &#8211; Edward C. COPELAND, Courtright, son of E. COPELAND, Aylmer</p>
+<p>c3 Married &#8211; John F. LAMB, Springfield to Eva Maud MOORE, Malahide, November 6</p>
+<p>&nbsp;</p>
+<p>November 21, 1907</p>
+<p>Page 1</p>
+<p>c3 Married &#8211; Horace LEE, Yarmouth to Carrie ASHFORD, Malahide, November 13</p>
+<p>Died &#8211; Miss Sarah A. WIDNER, Mapleton, 70th year</p>
+<p>c4 Married &#8211; James ORTON to Miss FERO</p>
+<p>c5 Fire destorys confectionery store of J.W. MILLARD, Detroit, former Aylmer resident</p>
+<p>c6 Died &#8211; Miss Olive FEAR, age 20</p>
+<p>Married &#8211; G. Oscar HONSINGER, Aylmer, son of Peter, to Eliza LEARMONTH,</p>
+<p>Port Perry, October 31</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 New rural telephone line installed west of Dunboyne in homes of John LITTLE, Edward</p>
+<p>DRYSDALE and George McKAY</p>
+<p>Sale &#8211; G. NUTT, Calton</p>
+<p>Sale &#8211; D.M. HOSSACK, lot 34, con 5, Malahide</p>
+<p>Page 6</p>
+<p>c1 Died &#8211; Capt. Charles E. COPELAND, Courtright, November 11, son of Edmund, Aylmer</p>
+<p>c2 Died &#8211; Edward GEEN, about 80</p>
+<p>Page 12</p>
+<p>c3 Notice to Creditors &#8211; George Wallace STIRTON, Malahide, died July 20, 1907</p>
+<p>Notice to Creditors &#8211; Susannah STRINGER, Malahide, died October 2, 1907</p>
+<p>&nbsp;</p>
+<p>November 28, 1907</p>
+<p>Page 1</p>
+<p>c4 86th birthday of David DAVIS, November 21</p>
+<p>Representatives of Heinz Co. of Pittsburg, PA in Aylmer to discuss opening of</p>
+<p>pickle factory here</p>
+<p>c6 Born &#8211; son to Vincent HUNT, Buffalo</p>
+<p>Married &#8211; Kirk PERRY to Effie WALL, both of Aylmer, Nov. 26</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; John W. JOHNSON, lot 11, con 7, Bayham</p>
+<p>Sale &#8211; Frank &amp; George GARRETT, lot 123, con 7 Bayham</p>
+<p>Sale &#8211; E.V. LEARN, lot 20, con 4, Malahide</p>
+<p>Sale &#8211; L.B. &amp; E.S. HANEY, lot 18, North Gore, Malahide</p>
+<p>c4 Died &#8211; Sarah Ann WIDNER, Mapleton, November 15</p>
+<p>Page 7</p>
+<p>c4 Dissolution of Partnership &#8211; Thomas J. BRADY and John E. BRADY, furniture dealers</p>
+<p>&amp; undertakers, Port Burwell</p>
+<p>&nbsp;</p>
+<p>December 5, 1907 &#8211;</p>
+<p>Page 1</p>
+<p>c3 70th birthday of George F. HOUSE, Malahide, November 25</p>
+<p>Died &#8211; Mrs. Lydia A. COOPER, Cambridge, Mass, 80th year, dau. of Squire TEEPLE, first</p>
+<p>husb. James F. WATERBURY</p>
+<p>c4 Married &#8211; Charles MANN, Aylmer, to Nora ELLSWORTH, Malahide</p>
+<p>c6 Died &#8211; Catharine MATTHEWS, wife of Harvey, Sparta, age 67</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; W.H. SMITH, lot 20, con 9, S. Dorchester</p>
+<p>c3 Died &#8211; Mrs. Ralph HUMPHREY, Straffordville, age 72</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Sale &#8211; Dennis LEESON, lot 7, con 2, Malahide</p>
+<p>Sale &#8211; Mrs. M. WOODWARD, Belmont</p>
+<p>&nbsp;</p>
+<p>Page 9</p>
+<p>Historical Account of Aylmer: articles feature R. CAUGHEY, Aylmer Canning Co, L.J.</p>
+<p>GUNDRY, The Draper Co.</p>
+<p>Photos of: Talbot St. looking east, Collegiate Institute, Electric Light &amp; Waterworks Plant, Can.</p>
+<p>Telegraph &amp; Business College</p>
+<p>&nbsp;</p>
+<p>Page 10</p>
+<p>Historical Account of Aylmer: articles feature H. RENBOLD, J.W. HUTCHINSON,</p>
+<p>Geo. M. SMITH, Frank LAUR, J. Wellington YOUNG, Enoch MILLS &amp; Co.,</p>
+<p>Aylmer Packing Co., H.Z. BALCOM, WHITE Bros., WRIGHT &amp; ALLEN,</p>
+<p>William DEO, C.L. SAXTON, J.E. RICHARDS Drug Store, ROWE Piano &amp;</p>
+<p>Organ Factory</p>
+<p>&nbsp;</p>
+<p>December 5, 1907</p>
+<p>Page 10</p>
+<p>Photos of: Aylmer Town Hall, Aylmer Packing Co., J.E. RICHARDS Drug Store,</p>
+<p>W. RENBOLD Studio, HUTCHINSON Marble Works, SMITH Planing Mills, Mr. &amp;</p>
+<p>Mrs. Frank LAUR, Wellington YOUNG, WRIGHT &amp; ALLEN Hardware Store</p>
+<p>&nbsp;</p>
+<p>Page 11</p>
+<p>Five photos of FARTHING&#8217;S Dry Goods Store</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>Historical Account of Aylmer: articles feature YOUELL &amp; WRONG, The Trader`s Bank,</p>
+<p>Aylmer Roller Rick, S.A. MANN, Aylmer Ironworks, A. POUSTIE, A.A. LESLIE,</p>
+<p>Conn`s Fair, Molson Bank, George TRIM, Central Hotel, J.H. WALKER, J. H.</p>
+<p>STRACHAN, Fred GRENDON, J.E. SCOTT, W.S. CASE, The Big Store, Red Star</p>
+<p>Grocery, J.W. HARRIS, Arthur GILLETT</p>
+<p>Photos of: Molson&#8217;s Bank, Aylmer Fairgrounds, Aylmer Iron Works, Methodist Church</p>
+<p>&nbsp;</p>
+<p>Page 13</p>
+<p>Historical Account of Aylmer: articles feature The Mero House, T.B. NAIRN,</p>
+<p>A.J. ANDERSON, Mansion House, Empire Planing Mill, H.B. HODGKINS,</p>
+<p>I. PURDY, J.A. MATTHEWS, J.B. HAMBIDGE</p>
+<p>Photos of: Trinity Church, Baptist Church, Mennonite Church, Knox Church</p>
+<p>&nbsp;</p>
+<p>Page 14</p>
+<p>Historical Account of Aylmer: articles feature Brandon Shoe Co., David MARSHALL, M.P.</p>
+<p>Photos of: Aylmer Fairgrounds, four Aylmer homes, public school, and kindergarten</p>
+<p>room, Talbot street in 1873, David MARSHALL, M.P., Brandon Shoe Co.</p>
+<p>Factory, view from standpipe, four Aylmer homes, public school playground</p>
+<p>&nbsp;</p>
+<p>Page 15</p>
+<p>Historical Account of Aylmer: articles feature Aylmer Condensed Milk Co., Mayor KILMER,</p>
+<p>A.E. MUMA, V.S.</p>
+<p>Photos of: H.W. KNIGHT, Aylmer Fairgrounds, A.E. MUMA, V.S., Disciples Church, Mayor</p>
+<p>KILMER, CHRISTIE &amp; CARON Clothing Store</p>
+<p>&nbsp;</p>
+<p>Page 16</p>
+<p>Historical Account of Aylmer: photos of David MARSHALL, M.P., and his residence,</p>
+<p>Hamilton Branch of Aylmer Canning Co., partial view of Aylmer Canning Co., Aylmer</p>
+<p>Condensed Milk Co.</p>
+<p>&nbsp;</p>
+<p>December 12, 1907</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Bertha Mae YOUNGS, dau. of John, Aylmer, to A. SNELGROVE, Orwell</p>
+<p>c3 Died &#8211; S.W. LAND, Aylmer, 80th year</p>
+<p>c5 Died &#8211; Richard SNOOKS, Aylmer, age 55</p>
+<p>c6 Died &#8211; Samuel B. HATHAWAY, Yarmouth, age 74</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Mrs. M. WOODWARD, lot 21, con 9, S. Dorchester</p>
+<p>c3 Sale &#8211; Susannah STRINGER, lot 1, con 7, Malahide</p>
+<p>Died &#8211; Andrew MURRAY, Sparta, age 82</p>
+<p>&nbsp;</p>
+<p>December 19, 1907</p>
+<p>Page 1</p>
+<p>c2 Fire destroys stave and heading mill of D.R. McGARVIN, Springfield</p>
+<p>c3 Married &#8211; Claude STEVENS, London, to Edna HOLMES, Aylmer, December 7</p>
+<p>Married &#8211; George PRICE, Aylmer, to Etta BERDAN, Paynes Mills, December 18</p>
+<p>c4 60th anniversary of Mr. &amp; Mrs. George GORDON, Aylmer</p>
+<p>Page 2</p>
+<p>c3 Sale &#8211; the Misses HALL, con 9, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; George A. EMMETT, lot 26, con 2, Yarmouth</p>
+<p>Page 7</p>
+<p>c2 64th anniversary of Ephraim T. MARTIN and Mary C. SPARE, Straffordville</p>
+<p>&nbsp;</p>
+<p>December 26, 1907</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Annie B. BURNS, Aylmer to Ernest STEWART, St. Thomas, December 18</p>
+<p>c2 Married &#8211; Luella E. POWERS, dau. of Leonard, Aylmer to T. RATRAY, Killam,</p>
+<p>Alberta, December 2</p>
+<p>c3 Died &#8211; Elijah N. DRAPER, Aylmer, 48th year</p>
+<p>Married &#8211; May HONSBURGER, dau. of Isaac, Aylmer to Charles VANSICKLE,</p>
+<p>Norwich, December 25</p>
+<p>c4 Died &#8211; John COSTICK, Aylmer, age 80, December 19</p>
+<p>c6 Died &#8211; Jane LITTLE, Kingsmill, widow of William</p>
+<p>70th birthday of John H. HARP, Aylmer</p>
+<p>&nbsp;</p>
+<p>January 2, 1908</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Myrtle WARDEN to W. HOTCHKISS, Springfield, December 23</p>
+<p>Married &#8211; Alice MARSHALL to Percy ADLINGTON, both of Corinth, December 25</p>
+<p>Married &#8211; Grace DRAPER, Aylmer to Fred ANGUISH, Black Rock</p>
+<p>Married &#8211; Marguerite SINCLAIR, dau. of John, Copenhagen, to James CORLESS, Avon,</p>
+<p>December 25</p>
+<p>c2 Died &#8211; Mr. C. THORNWAITE, Vienna</p>
+<p>Family reunion of Mr. and Mrs. Oliver BAKER, Aylmer</p>
+<p>Page 2</p>
+<p>c2 50th anniversary of Mr. &amp; Mrs. I. TURRELL, Sparta, Dec. 23</p>
+<p>Paqe 6</p>
+<p>c1 Condensed Milk Factory begins operation</p>
+<p>c3 Sale &#8211; Mrs. Katherine KNIGHT, John St.</p>
+<p>Sale &#8211; T. W. BENNER, lot 32, Con. 6, Malahide</p>
+<p>Sale &#8211; Leonard POWERS, lot 3, con 3</p>
+<p>50th anniversary of Mr. &amp; Mrs. Charles BROOKS, Springfield</p>
+<p>Page 12</p>
+<p>c3 Sale &#8211; Edwin GEEN, lot 15, con 2, Malahide</p>
+<p>Notice to Creditors &#8211; Edwin GEEN, died Nov. 19, 1907</p>
+<p>&nbsp;</p>
+<p>January 9,1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mildrid, infant dau. of Wilbert DOAN</p>
+<p>c3 Family reunion of Mr. &amp; Mrs. Eugene GUNN, Sparta</p>
+<p>c5 Died &#8211; Mrs. Grace HATHAWAY, Yarmouth, age 83</p>
+<p>c4 Married &#8211; Martha SUMMERS, dau. of Francis, Bayham to Russell HATTRICK, Galt,</p>
+<p>December 31</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; infant dau. of Charles KENNEDY, Bayham</p>
+<p>Page 6</p>
+<p>c2 Samuel HARPER, early blacksmith in Aylmer, article</p>
+<p>Born &#8211; son to John Herbert GLOVER, Aylmer, Dec. 31</p>
+<p>Died &#8211; son of John Herbert GLOVER, Aylmer, Dec. 31</p>
+<p>&nbsp;</p>
+<p>January 16, 1908</p>
+<p>Page 1</p>
+<p>c2 John PORTER, 84, article</p>
+<p>Married &#8211; Frank MAGINNIS to Edith CHARLTON, dau. of Amos, Aylmer, January 15</p>
+<p>Died &#8211; Vanetta, dau. of Henry MILLER, January 9, age 1 yr. 4 mos.</p>
+<p>Died &#8211; Miss Betsy CURRIE, Yarmouth, age 72</p>
+<p>c3 Died &#8211; Thomas Floyd, son of G.H. TEEPLE, Cobalt, age 1 yr. 5 mos. 9 days.</p>
+<p>Died &#8211; Ganes PRICHARD, Luton, January 12, age 85</p>
+<p>c4 Died &#8211; James J. TEEPLE, age 87, January 15</p>
+<p>c5 Dr. R. W. SHAW, Springfield, sells practice, moves to New York City</p>
+<p>Died &#8211; Margaret NEWELL, wife of Joseph, Springfield, age 58</p>
+<p>Article about Enos SCOTT, age 84, Philadelphia, former resident</p>
+<p>c6 Married &#8211; Henry PERRY, St. Thomas, to Alma POWERS, Aylmer, January 9</p>
+<p>40th anniversary of Mr. &amp; Mrs. George WEGG, St. Thomas</p>
+<p>Page 6</p>
+<p>c3 Notice to Creditors &#8211; John NICHOL, Port Bruce</p>
+<p>&nbsp;</p>
+<p>January 23, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Jennie SUMMERS, 17, dau. of Francis, Bayham.</p>
+<p>Fire destroys storage building of J.B. HAMBIDGE, and NEWELL &amp; HOWSE buggy and</p>
+<p>implement dealers</p>
+<p>c3 Married &#8211; Florence Jessie HODGES to Joseph BENSON</p>
+<p>c5 Died &#8211; George BUTTERWICK, Aylmer, age 53</p>
+<p>c6 Died &#8211; James TEEPLE</p>
+<p>Died &#8211; Jacob STIMERS, Corinth, age 87</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Thomas, of Colorado, brother of Mrs. William YEANDLE, Bayham</p>
+<p>76th birthday of Henry KILMER, Jaffa</p>
+<p>c3 Died &#8211; Mrs. John HUFFMAN, St. Thomas, Jan. 14, 44th year</p>
+<p>Married &#8211; C. E. AMOS, Corinth, to Flossie McFARLANE, Toronto, January 13</p>
+<p>Died &#8211; Mrs. Henry LITTLE, Verschoyle, age 57</p>
+<p>Sale &#8211; STIRTON &amp; YORK, lot 24, con 9, Malahide</p>
+<p>Sale &#8211; J.G. CLARKE, lot 23, con 3, Malahide</p>
+<p>c4 Sale &#8211; W.J. WRIGHT, lot 18, con 8, S. Dorchester</p>
+<p>Page 6</p>
+<p>c3 Married &#8211; Edward TURNER to Theresa M., dau. of E.T. MARTIN</p>
+<p>&nbsp;</p>
+<p>January 30, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mrs. Almeda ANDERSON, Cairo, Michigan</p>
+<p>c3 Married &#8211; Ernest JONES to Carrie WILLIAMS, Mapleton</p>
+<p>Married &#8211; Sarah MILLER, Aylmer to John GLENN, London, July 2, 1907 at</p>
+<p>Mt.Clemens, Michigan</p>
+<p>James BROWN, Kingsmill, moving to Alberta</p>
+<p>c5 Died &#8211; infant son of T.J. KILEY, London, age 6 mos.</p>
+<p>Married &#8211; Shirley, dau. of Harry FISHER, Aylmer, to W.H. CHUTE, Aylmer, January 22</p>
+<p>Died &#8211; Ephraim HARRIS, Aylmer, age 79, January 22</p>
+<p>c6 Died &#8211; Dr. O.W. KENNEDY, Aylmer, 60th year</p>
+<p>Died &#8211; Mr. HALL, Calton, January 19</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; J.J. TEEPLE, Kingsmill</p>
+<p>Sale &#8211; Allan SMITH, lot 21, con 6, Malahide</p>
+<p>c4 Notice to Creditors &#8211; James J. TEEPLE, Yarmouth, died January 15, 1908</p>
+<p>Page 6</p>
+<p>c3 Notice to Creditors &#8211; Isaac ATKIN, Aylmer, implement agent, insolvent</p>
+<p>Sale &#8211; Eber BUCK, lot 18, con 2, Malahide</p>
+<p>&nbsp;</p>
+<p>February 6, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; brother of Rev. Joseph PHILLIP, in Toronto</p>
+<p>c3 Died &#8211; Minerva CARTER, Aylmer, dau. of Nicholas, February 5, 63rd year</p>
+<p>Married &#8211; Dr. Frederic C. FREEMANTEL, Philadelphia, to Eleanor B. ROBINSON,</p>
+<p>dau. of Jacob, January 22</p>
+<p>c5 Fire at cider mill of CAUGHELL &amp; GILLETT, Aylmer</p>
+<p>Died &#8211; Martha WARD, wife of James, Kingsmill, January 29, 23rd year, dau. of Thomas</p>
+<p>WILEY</p>
+<p>Died &#8211; Mrs. Thomas MATTHEWS, Kinglake, sister of late Thomas KENNEDY, Aylmer</p>
+<p>Engagement &#8211; Albert BRADFORD to Mary J. COTT, both of Aylmer</p>
+<p>c6 Died &#8211; Mrs. COLBORN, Tillsonburg, age 90</p>
+<p>Died &#8211; William Harvey CHUTE, Calton, age 55</p>
+<p>Died &#8211; Richard C. WRIGHT, Aylmer, January 29, age 85</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; J.D. POUND, lot 30, con 8, Malahide</p>
+<p>Sale &#8211; Thomas W. BROWN, lot 12, con 10, Bayham</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Notice to Creditors &#8211; SCANLAN &amp; ATKIN, Aylmer, machine agents, insolvent</p>
+<p>Notice to Creditors &#8211; Virgil SCANLAN, Aylmer, insolvent</p>
+<p>&nbsp;</p>
+<p>February 12, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Daniel VANWAGGONER, Aylmer, age 48</p>
+<p>c3 Died &#8211; James Arthur McNEIL, S. Dorchester, 89th year</p>
+<p>c4 Died &#8211; David CROPP, Aylmer, age 66</p>
+<p>c5 Died &#8211; William MARSHALL, age 45</p>
+<p>c6 Aylmer Condensed Milk Co., plant opens next Tuesday</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Fred H. BENNER, lot 27, con 5, Malahide</p>
+<p>Sale &#8211; Charles A. PARKER, lot 25, con 4, Malahide</p>
+<p>Sale &#8211; Omer CHALK, lot 1 &amp; 2, con 8, Bayham</p>
+<p>Sale &#8211; Aleck CONNOR, lot 28, con 9, Malahide</p>
+<p>Sale &#8211; E. W. KILMER, lot 25, con 3 &amp; 4, Malahide</p>
+<p>&nbsp;</p>
+<p>February 20, 1908</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Maude McINTOSH, dau. of William to John W. WILSON, Muskegon,</p>
+<p>Michigan, February 4</p>
+<p>c2 Died &#8211; Samuel POUND, Glencolin, age 72</p>
+<p>Died &#8211; Mrs. S. J. MOORE, Vienna, age 65</p>
+<p>c3 Died &#8211; Mrs. Fred SARGOTZ, Marlette, Michigan, nee Mabel WINTERS</p>
+<p>c6 Died &#8211; William F. Douglas FANSHER, son of Fenton &amp; Eva, age 1 year, 3 months</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; H.F. WISMER, lot 21, con 12, S. Dorchester</p>
+<p>Sale &#8211; W.A. MITCHELL, lot 118, con 7, Bayham</p>
+<p>Sale &#8211; Isaac ATKIN, Aylmer</p>
+<p>Sale &#8211; W. H. RALPH, lot 6, con 6, Malahide</p>
+<p>Official opening of Aylmer Condensed Milk Factory</p>
+<p>&nbsp;</p>
+<p>February 27, 1908</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Harry CASCADDEN, London, age 20</p>
+<p>c3 Married &#8211; Mamie WINTER, dau. of G. Winter, Aylmer to William ANDERSON, Moore</p>
+<p>Twp., February 19</p>
+<p>c5 Married &#8211; Berkley J. HOWIE to Maggie Jane LAND, both of Aylmer, February 19</p>
+<p>Died &#8211; Mrs. Hannah HONEYWELL, age 74</p>
+<p>Died &#8211; Nelson CLINE, Lyons, 84th year</p>
+<p>c6 Died &#8211; Arthur HARRIS, Aylmer, February 25, age 42</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Ed POWERS, lot 3, con 4, Malahide</p>
+<p>Sale &#8211; WILLIAMS &amp; PIERCE, Aylmer</p>
+<p>c3 Died &#8211; Elmore CLINE, Toronto, February 17, age 74</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Mr. T. WILLIAMS, Essex, brother of Mrs. C. TANSLEY, Sparta</p>
+<p>&nbsp;</p>
+<p>March 5, 1908</p>
+<p>Page 1</p>
+<p>c2 Article on invention of Charles HERENDEN, Chicago, former resident</p>
+<p>Died &#8211; Ella OBRIEN, wife of Alva, age 23, dau. of M.E. MATTHEWS</p>
+<p>c3 Died &#8211; Margaret Jane TANSLEY, wife of Wm., Yarmouth, age 53</p>
+<p>c4 Married &#8211; Wilson ROCKEY to Ethel May HOLMES, Aylmer, February 26</p>
+<p>c6 Died &#8211; Ann YORKE, widow of Stephen, Aylmer, February 27, age 72</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Alex DOUGLAS, lot 17, con 8, Yarmouth</p>
+<p>Sale &#8211; Heman RUSLING, lot 6, con 5, Bayham</p>
+<p>Sale &#8211; Harry JOHNSON, lot 14, con 9, Malahide</p>
+<p>Sale &#8211; David STIRTON, Springfield</p>
+<p>Sale &#8211; Wilson POUND, lot 28, con 5, Malahide</p>
+<p>Sale &#8211; J. M. CLINE</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; A.D. BOWEN, lot 12, con 9, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>March 12, 1908 &#8211; Page 1</p>
+<p>c2 Married &#8211; Laura Lenentine WHITE, dau. of D. White, Mapleton, to Paul R. LEATHERS,</p>
+<p>Indianapolis</p>
+<p>Died &#8211; George GORDON, Aylmer, 84th year</p>
+<p>c3 Married &#8211; Lorne MURRAY, Alberta, to Miss FREELAND</p>
+<p>Died &#8211; mother of Mrs. Harry GOOSTRY, Feb. 9, in England</p>
+<p>34th anniversary of Mr. &amp; Mrs. John HAMBLY, Grovesend</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Daniel MILLARD, lot 30, con 5, Malahide</p>
+<p>Sale &#8211; E. A. SMITH, Sparta</p>
+<p>c3 Sale &#8211; Alex FULLER, lot 19, con 9, Malahide</p>
+<p>Page 6</p>
+<p>c2 Spingfield &#8211; Postmaster CHANDLER moves into new post office building</p>
+<p>c3 Sale &#8211; Frank HEFFER, lot 32, con 3, Malahide</p>
+<p>Sale &#8211; William HEWBANK, lot 5, con 1, Malahide</p>
+<p>Mortgage sale- Aylmer Iron Works Co. Ltd, Aylmer</p>
+<p>Notice to creditors &#8211; George BUTTERWICK, d. Jan 19, 1908</p>
+<p>Sale &#8211; George BUTTERWICK</p>
+<p>&nbsp;</p>
+<p>March 19, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; William TILLEY, Toronto</p>
+<p>Died &#8211; Cora Myrtle BURDICK, dau. of C.H. Burdick, 26th yr</p>
+<p>c3 Married &#8211; Humphrey JOHNSON to Mrs. E. A. NEVILLS, Springfield, March 11</p>
+<p>Died &#8211; Mrs. S.J. HAMILTON, Toronto, nee Clara HUTCHINSON</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; BEEMER homestead, Talbot St.</p>
+<p>Sale &#8211; MEYER Bros. lot 9, con 1, Bayham</p>
+<p>Sale &#8211; GABLE Bros, lot 19, S. Edgeware Rd., Yarmouth</p>
+<p>Page 7</p>
+<p>c1 Notice to creditors &#8211; Ephraim Meachem HARRIS, d. Jan 2, 1908</p>
+<p>&nbsp;</p>
+<p>March 26, 1908</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Maude McCURDY, Conora, Sask., to John GILLESPIE</p>
+<p>c2 Married &#8211; Elma LOUNSBERRY, dau. of Adam, Mt. Salem, to George W. McKIBBON, London</p>
+<p>c3 Post Office established in Fairview; named Malahide; postmaster is John DAVIS</p>
+<p>Post Office opened west of Belmont named Adrian, postmaster is John H. PORTER</p>
+<p>c4 Aylmer Pump &amp; Scale Co. commences operation</p>
+<p>Married &#8211; Ethelene TISDALE, Aylmer to Harry Claude HILL, son of E.B., Luton</p>
+<p>c5 Born &#8211; dau. to D. LIDDLE</p>
+<p>Died &#8211; Gilbert TAYLOR, Yarmouth, age 73</p>
+<p>c6 Died &#8211; John McCONNELL, Grovesend, 74th year</p>
+<p>Gospel Mission Building sold to Idle Hour Co. of Dunnville; will enlarge and open with moving</p>
+<p>pictures</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Notice to creditors &#8211; Arthur HARRIS, Malahide, died Feb. 25, 1908</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Notice to creditors &#8211; Nelson CLINE, S. Dorchester, died February 26, 1908</p>
+<p>&nbsp;</p>
+<p>Page 8</p>
+<p>c2 Sale &#8211; Mrs. M. A. SIMPSON, lot 2, con 6, Malahide</p>
+<p>Sale &#8211; Nelson BINGHAM, lots 2 &amp; 3, con 5, Bayham</p>
+<p>Sale &#8211; Wilson H. MILLS, lot 22, con 5, Yarmouth</p>
+<p>&nbsp;</p>
+<p>April 2, 1908</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Charles RUSSELL to Edyth ROFFEY, Aylmer,Mar. 25</p>
+<p>c3 Died &#8211; Peter David BENDT, Corinth, age 40</p>
+<p>c5 Mr. W. JONES opens blacksmith shop at Summers Corners</p>
+<p>c6 Disappearance of Benjamin DANCEY &#8211; court ruling</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c1 Sale &#8211; Thomas RAMSAY</p>
+<p>Sale &#8211; W. H. MILLS, lot 21, con 5, Yarmouth</p>
+<p>Sale &#8211; Jas. CORNELL, lot 22, con 3, Bayham</p>
+<p>c2 E. McTAGGART&#8217;s sawmill nearing completion &#8211; Copenhagen</p>
+<p>Born &#8211; dau. to Fred SAUNDERS, Carberry, Manitoba, Mar. 24</p>
+<p>c3 New school at Sparta to be built</p>
+<p>c4 Died &#8211; Agnes LAIDLAW, widow of John, Sparta, March 25, age 73, dau. of Archibald</p>
+<p>McTAGGART</p>
+<p>c5 Dissolution of partnership &#8211; BAKER &amp; WAGONER, Aylmer</p>
+<p>April 9, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mrs. HUNTER, St. Thomas, 78th year</p>
+<p>Born &#8211; dau. to Charles GORE, Buffalo, April 1, nee Eva BAXTER, Aylmer</p>
+<p>Died &#8211; Bishop FOWLER, New York, cousin of Mrs. FARTHINGS, Aylmer</p>
+<p>c4 Married &#8211; Alice Maud MOORE, Bayham to W. H. McPHERSON, Winnipeg</p>
+<p>c6 Married &#8211; Evalene E. FERGUSON, Harrietsville to Lee R. CHARLTON, Springfield</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; William FRANCIS, 167 Talbot St., E., Aylmer</p>
+<p>c5 Dissolution of Partnership &#8211; George H. CAUGHELL, Southwold and Cecil H. CAUGHELL</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Died &#8211; Mr. T.W. DOBBIE, Tillsonburg, April 1, 79th year</p>
+<p>Died &#8211; Mary Eveyln BRYCE, dau. of James, age 6 months</p>
+<p>c3 Notice to creditors &#8211; Martha BOWEN, Malahide, died February 27, 1908</p>
+<p>Married &#8211; Walter R. LAND, Aylmer, to Agnes DALLEN, Aylmer, April 6</p>
+<p>Married &#8211; John CHUTE, Aylmer to Edith SHAKLETON, Aylmer, April 3</p>
+<p>c2 Died &#8211; Florence Herendeen COLLETT, wife of George R., St. Louis, Missourie, March 30, dau.</p>
+<p>of Charles HERENDEEN, Chicago</p>
+<p>&nbsp;</p>
+<p>April 16, 1908</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; John FOTHERGILL to Annie FULKERSON, March 26</p>
+<p>c3 Died &#8211; Mrs. S.W. LAND, Aylmer, 84th year</p>
+<p>c4 Died &#8211; Mrs. Fred GARNER, 44th year</p>
+<p>c5 Died &#8211; Leslie REID, age 20</p>
+<p>Fire at Iroquois Hotel, Port Burwell</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; F. W. FAY, Port Burwell</p>
+<p>Sale &#8211; J.W. TODD, Corinth</p>
+<p>c4 Died &#8211; Mrs. Robert REDDING, March 26, aunt of Mrs. Randall CLINE, Mapleton; article about</p>
+<p>apparent murder</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Born &#8211; dau. to Newton LEACH</p>
+<p>c4 Sale &#8211; John B. CUDNEY, estate</p>
+<p>Died &#8211; Mrs. Robert SHEPHERD, Aylmer, 58th year</p>
+<p>&nbsp;</p>
+<p>April 23, 1908</p>
+<p>Page 1</p>
+<p>c6 Died &#8211; Frank MORRISON, Ypsilanti, Michigan</p>
+<p>c3 Mr. M.C. KETCHAM opens dry cleaning business in Charlton Block</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Married &#8211; Bertha KNOTT, dau. of Robert, Bayham to Harry GODWIN, Bayham, April 15</p>
+<p>Article about death of late Mrs. REDDING</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Died &#8211; John E. BLACK, Detroit, age 55</p>
+<p>&nbsp;</p>
+<p>April 30, 1908</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Ross H. LINDSAY, Carberry, Manitoba, to Bessie EATON, dau. of Dr. J. M.,</p>
+<p>April 22</p>
+<p>c5 Grand opening planned for Lyric Theatre, former roller rink</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Mrs. Rebecca McLAIN, widow of John, Cherry Valley, 87th year</p>
+<p>c4 W.R. JOHNSON opens grocery store in old post office, Springfield</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Isaac BLISS, 54th year</p>
+<p>&nbsp;</p>
+<p>May 7, 1908</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Edward McCRONE, St. Thomas, 81st year</p>
+<p>c3 Died &#8211; Egbert OWEN, Delhi, 64th year, wife is dau. of Mrs. CULVER, Aylmer</p>
+<p>c5 Died &#8211; George BRADY, Tillsonburg, 83rd year</p>
+<p>Died &#8211; Mrs. William McDONALD, Tillsonburg, 86th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; James BIRD, Corinth</p>
+<p>Married &#8211; Hattie MILLS to James HARVEY, Sparta</p>
+<p>Died &#8211; Henry MOORE, Sparta, 76th year</p>
+<p>Died &#8211; Frank MORRISON, Ypsilanti, Mich. April 19, age 50</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Editorial about possibility of new Post Office for Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Died &#8211; Mrs. O. CALDWELL, Tillsonburg, niece of Mrs. John A. MATTHEWS</p>
+<p>&nbsp;</p>
+<p>May 14, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mrs. William KNIGHT, Aylmer, 30th year</p>
+<p>c3 Mr. &amp; Mrs. Ed POTTS leave to reside in Calgary</p>
+<p>c5 Married &#8211; Charles J. ELLIOTT, son of A.J., Aylmer, to Tillie MANLEY, dau. of Samuel,</p>
+<p>formerly of Aylmer, at Toledo, Ohio</p>
+<p>c6 Died &#8211; Stephen POUND, 68th year</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Sale &#8211; Jas. A. McCAULLEY, Kingsmill</p>
+<p>&nbsp;</p>
+<p>May 21, 1908</p>
+<p>Page 1</p>
+<p>c2 Born &#8211; dau. to E. H. SMITH</p>
+<p>c5 Born &#8211; son to Mrs. W. H. MEEK, Port Rowan</p>
+<p>c6 Born &#8211; son to C. W. FOULGER, Niagara Falls</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 60th anniversary of Mr. &amp; Mrs. O. THOMPSON, Toronto, parents of Mrs. A. E. HAINES,</p>
+<p>Aylmer, May 9</p>
+<p>Died &#8211; Miss Jennie GIBSON, niece of Capt. THOMPSON, Port Bruce</p>
+<p>&nbsp;</p>
+<p>May 28, 1908</p>
+<p>Page 1</p>
+<p>c3 Married &#8211; Effie MARSHALL, dau. of D. Marshall, M.P. to John DEWAR, Toronto, June 9</p>
+<p>c4 Mr. Norman BURDICK moves to Chippewa</p>
+<p>c5 Died &#8211; infant dau. of J. M. BORBRIDGE, St. Thomas</p>
+<p>Died &#8211; Alexander SUMMERS, 81st year</p>
+<p>c6 Died &#8211; Mrs. Samuel WESTOVER, Bayham, 83rd year</p>
+<p>&nbsp;</p>
+<p>June 4, 1908</p>
+<p>Page 1</p>
+<p>c2 75th birthday of Mrs. U. BARBER, Kenwood, California, Feb. 16</p>
+<p>c4 Mr. L. F. CLARK purchases photograph gallery from H. RENHOLD</p>
+<p>c4 Died &#8211; William Andrus DAVIS, Minneapolis, Minn., 58th year, May 28, son of Warren</p>
+<p>c5 Died &#8211; Gertrude ADCOCK, dau. of George</p>
+<p>Engagement &#8211; Pearl Grayce HUNT, dau. of Henry E., Buffalo, to Martyn H. BAHR, Chicago</p>
+<p>Fire at DRAPER and McCREADIE barber shop</p>
+<p>c6 Died &#8211; brother of Mr. DALEY, in Brown City,Michigan</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Born &#8211; son to T. KELLY, Copenhagen</p>
+<p>Married &#8211; Julia HOWSE, Copenhagen to D. SQUIRES, St. Thomas</p>
+<p>&nbsp;</p>
+<p>June 11, 1908 &#8211;</p>
+<p>Page 1</p>
+<p>c2 74th birthday of James WISEMAN, Mt. Salem, June 2</p>
+<p>Married &#8211; Neva COOK, St. Thomas, to Frederick FAIRBROTHER, Traverse City, Michigan</p>
+<p>c3 Clifford LAMB, former resident, opens barber shop in Dana, Saskatchewan</p>
+<p>Married &#8211; Lulu B. HAYDEN, dau. of Henry, Aylmer, to Percival T. KING, Aylmer, June 10</p>
+<p>c5 Died &#8211; Robert GILLESPIE, Toronto, 94th year</p>
+<p>Married &#8211; dau. of John MOORE, Richmond, to Mr. McPHERSON, Winnipeg</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Born &#8211; dau. to Mr. FYFE, Orwell</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Asa VANBUSKIRK, Toronto</p>
+<p>Married &#8211; Francis MOORE, Swanscombe, England to Frederic WILSON, Gravesend, England,</p>
+<p>in Aylmer</p>
+<p>Married &#8211; Myrtle Eva SWALES, dau. of B., Aylmer, to Dave McLEAN, June 10</p>
+<p>Married &#8211; Alice DOWNS, dau. of Mrs. S., Aylmer, to John A. SPOONER</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Married &#8211; Effie A. MARSHALL, dau. of David, M.P., to John G. DEWAR</p>
+<p>&nbsp;</p>
+<p>June 18, 1908</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Samuel YOUNG, Glencolin, 81st year</p>
+<p>Died &#8211; J. BROWN, Tillsonburg</p>
+<p>c2 Died &#8211; Mrs. Olive Wood STURGES, London, June 16, wife of Chester, dau. of Nathan WOOD</p>
+<p>&amp; Catherine McINTYRE, born Feb. 20,1838</p>
+<p>c3 Married &#8211; Jimmie MANN, son of Samuel, Aylmer, to Miss STEVENSON, Red Deer</p>
+<p>c4 Died &#8211; Harry LUPTON, drowned in Lake Whittaker</p>
+<p>c6 Married &#8211; Bessie WOOSTER, dau. of Thomas, Aylmer, to Fred MORSE, Hagersville, June 11</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Born &#8211; son to Jerry LINTOLT, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c4 Notice to Creditors &#8211; Sarah Ann WIDNER, Aylmer, died November 15, 1907</p>
+<p>&nbsp;</p>
+<p>June 25, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; William SMITH, S. Dorchester, 89th year</p>
+<p>c3 Born &#8211; dau. to W. A. MILLARD</p>
+<p>c6 Died &#8211; Percy YOUNG, son of George, Port Bruce, drowned</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Married &#8211; Bernard H. WIDDIFIELD, Williamson, West Virginia, son of Hiram, Aylmer to</p>
+<p>Bessie</p>
+<p>CARSON, dau. of W. E.</p>
+<p>Married &#8211; William J. WERELEY to Clara Ethel KYTE, Summers Corners, June 24</p>
+<p>Married &#8211; Kathleen ELLSWORTH, dau. of Abram, Malahide to George E. TOPPING, London</p>
+<p>c3 Visit of Hon. George WOOD, Great Falls, Montana, former resident</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Sale &#8211; J. A. LEARN, lot 23, con 12, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>July 2, 1908</p>
+<p>Page 1</p>
+<p>c3 Mr. A. J. ANDERSON buys stock of W. S. CASE bankrupt clothing store</p>
+<p>c4 Married &#8211; Fredda Josephine HOWSE, dau. of Frederick R., Jaffa to Joseph ELGIE, Chatham,</p>
+<p>June 30</p>
+<p>c5 Died &#8211; Henry E. BONSER, Malahide, 79th year</p>
+<p>c6 Died &#8211; Mary A. SKINNER, wife of John C., Malahide, 76th year, nee HAYDEN</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Married &#8211; Edna CASCADDEN, dau. of Charles, to Harry MATTHEWS, June 24</p>
+<p>c2 Married &#8211; Mary Isabelle VEALE, dau. of Rev. J., Kirkton, to Rev. W. L. HILES, Bayfield</p>
+<p>Benjamin E. DANCEY who disappeard 9 years ago, declared dead</p>
+<p>c3 Married &#8211; Thurzia Maud PRESSEY, dau. of George W., Fairview, to Roland E. MILLS, Aylmer,</p>
+<p>June 30</p>
+<p>&nbsp;</p>
+<p>July 9, 1908</p>
+<p>Page 1</p>
+<p>c4 Married &#8211; Maude McKENNEY, dau. of A., to Charles MINER, Detroit</p>
+<p>c6 Angus MOORE hosts Moore family reunion, Springfield</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Married &#8211; Isabell S. GRAHAM to John C. DAVEY, both Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Married &#8211; Charles A. HARP, Malahide, to Lizzie CHRISTIE, Sandwich, Burra Isle, Shetland</p>
+<p>&nbsp;</p>
+<p>July 16, 1908</p>
+<p>Page 1</p>
+<p>c2 87th birthday of Oliver BAKER</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Mr. H. BENNETT opens blacksmith shop at Copenhagen</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Notice to Creditors &#8211; Frederick William ARKELL, St. Thomas, died May 21, 1908</p>
+<p>&nbsp;</p>
+<p>July 23, 1908</p>
+<p>Page 1</p>
+<p>c3 Married Lyola S. BAXTER, dau. of W.H., Malahide, to Thomas E. SMITH, Moosejaw,</p>
+<p>Saskatchewan</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Born &#8211; son to George LIGHTFOOT, Mt. Salem</p>
+<p>c4 Died &#8211; Mrs. William BOWS, Straffordville, age 87</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c4 Sale &#8211; estate of Tillman WEBBER</p>
+<p>&nbsp;</p>
+<p>July 30, 1908</p>
+<p>Page 1</p>
+<p>c1 Born &#8211; dau. to Ernest G. BROWN, Lakeview, July 23</p>
+<p>c4 Died &#8211; Mrs. Amelia Richmond THOMAS, Chattanooga, Tenn., July 20, mother of Mrs. Alex. S.</p>
+<p>GLOVER</p>
+<p>Died &#8211; Victor ROSS, son of William, St. Thomas, age 15</p>
+<p>80th birthday for both Mr. &amp; Mrs. John H. BROWN, Vienna</p>
+<p>c6 Married &#8211; James MANN, Red Deer, to Helen STEPHENSON, Red Deer</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to Creditors &#8211; Andrew SHERK, Aylmer, died Mar.16,1907</p>
+<p>Notice to Creditors &#8211; Henry Emerson BONSER, Malahide, died June 28, 1908</p>
+<p>&nbsp;</p>
+<p>August 6, 1908</p>
+<p>Page1</p>
+<p>c3 Died &#8211; Calvin M. LYONS, Port Burwell, 75th year</p>
+<p>Died &#8211; Frank TREADWELL, Earlton, Florida, July 19</p>
+<p>c6 Died &#8211; Mrs. Edwin MORTON, Port Rowan, cousin of D.H. PRICE</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c4 81st birthday of Andrew MURRAY</p>
+<p>c7 20th anniversary of Mr. &amp; Mrs. Henry LAIDLAW, Kingsmill</p>
+<p>&nbsp;</p>
+<p>August 13, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mrs. Parmelia MAW, Aylmer, 70th year</p>
+<p>Married &#8211; John WILSON to Jennie PECKHAM, Springfield</p>
+<p>c3 Died &#8211; Isaac H. CHASE, Sparta, 89th year</p>
+<p>Died &#8211; Mr. T. H. METCRAFT, Yarmouth</p>
+<p>c4 Married &#8211; Gordon NEWELL, Springfield, to Louise CADY, Watford</p>
+<p>c5 Died &#8211; Thomas Creighton McNAB, uncle of Mrs. Robert McGARVIN, Springfield</p>
+<p>c6 Married &#8211; Charles G. HUNTER to Maud BOYD, London</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Married &#8211; Florence INGRAM, dau. of John, to Owen S. CUTLER, Bayham</p>
+<p>c3 Married &#8211; Elizabeth M. WRIGHT, dau. of H.H., to Rev. Clark TIMPANY</p>
+<p>&nbsp;</p>
+<p>Page 8</p>
+<p>c2 Married &#8211; Leota CLOES, dau. of Lorenzo, to Dr. G. SMITH, West Salem, July 29</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Died &#8211; Sarah Jane DOOLITTLE, Luton, 88th year</p>
+<p>Died &#8211; Ralph FEAR, Aylmer, 21st year</p>
+<p>&nbsp;</p>
+<p>August 20, 1908</p>
+<p>Page 1</p>
+<p>c3 Mr. VARDEN erecting a grocery store on John St. N.</p>
+<p>c4 Born &#8211; dau. to W. M. LOGAN, Hamilton, August 8</p>
+<p>c6 Born &#8211; son to Dr. McARTHUR, Stayner, August 11</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Thomas MEDCRAFT, Sparta</p>
+<p>Died &#8211; Isaac U. CHASE, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Charles DAVENPORT, 64th year</p>
+<p>&nbsp;</p>
+<p>August 27, 1908</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Frank MARLATT, Moose Jaw, to Jennet NICOL, Moose Jaw</p>
+<p>c3 Died &#8211; Mrs. William BRASHER, Vienna, 74th year</p>
+<p>c4 Married &#8211; Mary LAMB to John HODGES, Saskatoon, Sept. 1</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Died &#8211; John LEARN, Fairview</p>
+<p>Died &#8211; Jane MILLARD, wife of John FERGUSON, age 74</p>
+<p>Married &#8211; Eva TILLSON, dau. of T.B., to Robert BAIRD, Tillsonburg</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Died &#8211; Nathaniel COHOON, Malahide, August 19, age 90</p>
+<p>c3 Died &#8211; Isabella COPELAND, widow of William, Aylmer, age 95, nee McDONALD</p>
+<p>c3 Died &#8211; Sarah Jane DOOLITTLE, Malahide, August 11, age 88, nee WESTOVER</p>
+<p>c3 Died &#8211; Sarah Ann CARTER, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Sale &#8211; Arthur BALDERSON, lot 24, con 9, Malahide</p>
+<p>Sale &#8211; Edward POWERS, lot 7, con 4, Malahide</p>
+<p>Notice to Creditors &#8211; Edward POWERS, Malahide, insolvent</p>
+<p>Notice to Creditors &#8211; Franklin LAUR, Aylmer, confectioner, insolvent</p>
+<p>Notice to creditors &#8211; Pamelia A. MAW, Aylmer, died Aug. 5, 1908</p>
+<p>&nbsp;</p>
+<p>September 2, 1908</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Annie DAY, Port Burwell</p>
+<p>c6 Born &#8211; Jean Elizabeth LEWIS, dau. of F., Buffalo, NY Aug 23</p>
+<p>Married &#8211; Willa L. HUNTER, dau. of James, to Edward W. HOAG, Mackay, Idaho, August 23</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Died &#8211; Frank HUNTER, Dorchester</p>
+<p>c3 Died &#8211; Charles L. FOSTER, Tillsonburg, August 23</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Married &#8211; Beecher MANN, Swift Current, to Gertrude MATTHEWS</p>
+<p>c2 Married &#8211; Ella POUND, Malahide, to J. W. HOLCOMB, Sept 1</p>
+<p>Married &#8211; Iva May TISDALE, dau. of Ephraim, Carholm, to Reginald C. FEEMAN, Caledonia</p>
+<p>&nbsp;</p>
+<p>September 10, 1908</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Ossman LINDSAY, Springfield, to Susie RICKWOOD, Corinth, September 2</p>
+<p>c2 Died &#8211; Sylvia LESTER, dau. of Alex, Eden, age 10</p>
+<p>c4 Married &#8211; Edith Mildred HARDY, dau. of Joseph, Aylmer to John E. FERGUSON, Thornbury,</p>
+<p>August 26</p>
+<p>Died &#8211; Mrs. McKenney SMITH, Ridgetown, age 60, sister of Mrs. Marwood ASHTON</p>
+<p>c5 Married &#8211; Kate TAYLOR, dau. of John, S. Dorchester, to Daniel CURRIE</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Married &#8211; Edna Gunelda BARBER, Corinth, to Alexander DUFF, of Dobbinton, September 2</p>
+<p>c3 Married &#8211; M. Lenentine WHITE, dau. of D.O., Mapleton, to Robert R. WOLFER, Jamestown,</p>
+<p>NY</p>
+<p>Married &#8211; Charles William PECKHAM to Lalah Veda BROWN, both of St. Thomas</p>
+<p>&nbsp;</p>
+<p>September 17, 1908</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; Emma CORLESS, dau. of Lyman, S. Dorchester, to Lorne SHAIN, Belmont,</p>
+<p>September 2</p>
+<p>c2 Died &#8211; Mrs. Charles BROOKS, Aylmer</p>
+<p>Married &#8211; Harry FLOWERS, Aylmer, to C. MYERS, Stratford</p>
+<p>c3 Aylmer Feather &amp; Mattress Cleaning Co. locates in Aylmer</p>
+<p>c4 Died &#8211; Mr. W. H. GOFF, London, September 8</p>
+<p>c5 Died &#8211; Mrs. Mahlon D. CARTER, 74th year, nee MARTIN</p>
+<p>Died &#8211; Homer A., infant son of Arthur LAIDLAW</p>
+<p>c6 Married &#8211; Margaret Pearl JAMIESON, dau. of W.H., Brantford, to Ernest HARPER, Brantford</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Died &#8211; Mrs. Eliza Ann PHILLIPS, Yarmouth, 74th year</p>
+<p>Married &#8211; Ethel RAMMAGE to George O. HUBBARD, Tillsonburg</p>
+<p>Fire destroys grist mill of C.A. WILSON, Union</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; John DENTON, lot 20, con 8, Malahide</p>
+<p>Sale &#8211; Lisgard KOYLE, lot 2, con 12, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>September 24, 1908</p>
+<p>Page 1</p>
+<p>c4 Born &#8211; dau. to William ROY</p>
+<p>c5 Married &#8211; Clara E. STIRTON, granddaughter of Mrs. Joseph NESBITT, Springfield, to Clinton</p>
+<p>C. CHARLTON, S. Dorchester, September 16</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Sale &#8211; Jacob HOFFMAN, lot 16, con 9, Malahide</p>
+<p>Sale &#8211; Charles C. PETTIT, lot 26, Con J, Yarmouth</p>
+<p>Sale &#8211; A. L. CAVERLY, lot 6, con 5, Malahide</p>
+<p>Sale &#8211; Robert WRIGHT, lot 9, con 10, Bayham</p>
+<p>Sale &#8211; Sarah Ann WIDNER, Forest St., Aylmer</p>
+<p>Sale &#8211; L. STEVENS, lot 15, con 5, Bayham</p>
+<p>Sale &#8211; D.D. YORK, lot 12, con 5, N. Dorchester</p>
+<p>Sale &#8211; I. R. PRICHARD, Springfield</p>
+<p>Sale &#8211; John HAWLEY, lot 22, con 2, Malahide</p>
+<p>Sale &#8211; Hanvey CHUTE, lot 31, con 3, Malahiade</p>
+<p>c2 50th anniversary of Mr. &amp; Mrs. C. O. LEARN</p>
+<p>c3 Notice to Creditors &#8211; William DICKIE, Malahide, insolvent</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Married &#8211; Minnie C. CORNER, dau. of Freeman, Hamilton, to Samuel C. MAY, Barrie</p>
+<p>c4 Partnership formed &#8211; Fred DRAPER and Mac McLEAN, barbershop</p>
+<p>&nbsp;</p>
+<p>October 1, 1908</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; John CLOES, lot 21 &amp; 22, con 8, Yarmouth</p>
+<p>Sale &#8211; Dr. MILLER, Aylmer</p>
+<p>Sale &#8211; D. S. APPLEFORD, lot 19, con 11, S. Dorchester</p>
+<p>Sale &#8211; Lewis CRAIG, lot 22, con 9, S. Dorchester</p>
+<p>Sale &#8211; Alex CRAWFORD, lot 18, con 7, S. Dorchester</p>
+<p>Sale &#8211; J. BINGHAM, lot 30, con 5, Malahide</p>
+<p>Sale &#8211; Mahlon BOUGHNER, lot 28, con 8, Yarmouth</p>
+<p>&nbsp;</p>
+<p>October 8, 1908</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Mabel Benore CLARK, dau. of Dr. G.F., to Ralph BELLAMY, of Edmonton</p>
+<p>Died &#8211; Frank HAIGHT, Tillsonburg</p>
+<p>c4 Married &#8211; Jane HILLIKER, Luton, to William PROSSER, Aylmer</p>
+<p>Died &#8211; William ROSE, Sparta</p>
+<p>c6 Fire at Temperance Hotel, Orwell</p>
+<p>Born &#8211; son to Joseph BENSON, Aylmer, September 20</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; John &amp; James KINGWELL, lot 13, con 8, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Notice to Creditors &#8211; Charles C. RIBBELL, Bayham, died September 18, 1908</p>
+<p>c3 Sale &#8211; H. SAWYER, lot 14, con 10, Dereham</p>
+<p>Sale &#8211; Wilfred ANGER, lot 35, con 8, Malahide</p>
+<p>Sale &#8211; Dan CAMPBELL, Harrietsville</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Sale &#8211; William DICKIE, lot 10, con 12, S. Dorchester</p>
+<p>Sale &#8211; Mrs. Arthur HARRIS, Aylmer</p>
+<p>Sale &#8211; Burley AITKEN, lot 7, con 3, Malahide</p>
+<p>Sale &#8211; Horace LEE, lot 23, con 10, Yarmouth</p>
+<p>&nbsp;</p>
+<p>October 15, 1908</p>
+<p>Page 1</p>
+<p>c3 Born &#8211; dau. to Melvin HUNTER</p>
+<p>c4 J.W. YOUNG, undertaker &amp; furniture, sells to Mr. BALL, of Listowel</p>
+<p>c5 Dissolution of Partnership &#8211; CHARLTON &amp; FLOWERS, tailors</p>
+<p>c6 Died &#8211; John CAMP, Copenhagen, 85th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Married &#8211; Carrie Maud CHIVERTON, dau. of A. A., Calton, to J. H. GRAY, St. Thomas,</p>
+<p>September 23</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Sale &#8211; Joseph C. WHITE, lot 2, con 2, Malahide</p>
+<p>Sale &#8211; L. MARTIN, lot 2, Malahide-Bayham townline</p>
+<p>&nbsp;</p>
+<p>October 22, 1908</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; E. W. McCLENNAN, Orillia, to Hazel Irene CARSS, Orillia, October 21</p>
+<p>c5 Married &#8211; Mrs. Elida PULLEN, Aylmer to Henry LITTLE, Verschoyle</p>
+<p>c6 Died &#8211; James E. BRYCE, Aylmer, 28th year</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 75th birthday of Sewell BOYD, Malahide</p>
+<p>c3 Married &#8211; Harry RAYMOND, Tillsonburg to Nellie PHAIR, Stratford, October 11</p>
+<p>Married &#8211; George PARKER, Ohio to Hannah H. NEFF, Bayham, October 8</p>
+<p>Notice to Creditors &#8211; John Wesley McCOLLOM, Aylmer, insolvent</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Sale &#8211; William KNIGHT, Pine St. E., Aylmer</p>
+<p>Sale &#8211; W. H. COOK, Corinth</p>
+<p>&nbsp;</p>
+<p>October 29, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; William BISHOP, New Hamburg, 47th year, former proprietor of Brown House, Aylmer</p>
+<p>c3 Dr. O. J. NEWELL sets up practice at Jarvis</p>
+<p>c5 Fire at Columbia Hotel Stables</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; KENNEDY &amp; POUND, lot 9, con 7, Bayham</p>
+<p>Sale &#8211; H. CLARK, Orwell</p>
+<p>Sale &#8211; James E. KILMER, lot 34, con 8, Malahide</p>
+<p>Sale &#8211; Martin L. SMITH, lot 21, con 4, Yarmouth</p>
+<p>c4 Married &#8211; Ethel MOSS, dau. of D.A. to James D. CRAWFORD, Belmont, October 22</p>
+<p>Died &#8211; Mrs. Catharine BARNES, wife of Jonas, St. Thomas</p>
+<p>&nbsp;</p>
+<p>November 5, 1908</p>
+<p>Page 1</p>
+<p>c3 Married &#8211; Iva WOOLLEY, dau. of L.B., S. Dorchester, to Dugall FERGUSON, Harrietsville</p>
+<p>c4 Died &#8211; Mrs. James CROSSETT, dau. of Noble KERR, Bayham, October 25, 33rd year</p>
+<p>Married &#8211; Mabel Louise COLBURN, dau. of George, Tillsonburg, to Clarence L. THAYER, son</p>
+<p>of G.E., Tillsonburg</p>
+<p>c6 Died &#8211; Mrs. Mary Elizabeth TREDON, widow of John, Sparta, 70th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Clarence DICKHOUT, lot 19, con 6, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Married &#8211; Atwood B. KIPP, Delmer, to Ada PRITCHARD, Newark</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Guardianship notice for Flossie and Iva BIRD, infant children of James and Margaret BIRD,</p>
+<p>Bayham, deceased</p>
+<p>&nbsp;</p>
+<p>November 12, 1908</p>
+<p>Page 1</p>
+<p>c2 Fire destroys GTR Station at Corinth</p>
+<p>c2 Died &#8211; Thelma Gertrude BACKUS, infant dau. of J. Backus</p>
+<p>c3 Married &#8211; Cora Opal EDLINGTON to Albert A. BALL, Dereham</p>
+<p>c3 85th birthday of Mrs. GRANT, mother of Mrs. Walter MITCHELL</p>
+<p>&nbsp;</p>
+<p>c4 Died &#8211; William S. WAGGONER, Bayham</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; A. FOLLICK, lot 5, con 2, Malahide</p>
+<p>&nbsp;</p>
+<p>November 12, 1908</p>
+<p>Page 6</p>
+<p>c1 Died &#8211; Joseph HARDY, Aylmer</p>
+<p>c3 Died &#8211; infant child of Arthur GRIGGS</p>
+<p>c3 Born &#8211; dau. to A. HOUSE</p>
+<p>c4 William CHARLTON purchased tailoring business of Harry FLOWERS</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Sale &#8211; Joseph VINCENT, lot 25 &amp; 26, con 4, Yarmouth</p>
+<p>&nbsp;</p>
+<p>November 19, 1908</p>
+<p>Page 1</p>
+<p>c4 Died &#8211; Mabel GRASS, dau. of Robert, Vienna, age 21</p>
+<p>15th anniversary of Mr. &amp; Mrs. Charles CRANE, New Sarum</p>
+<p>HIGH family reunion</p>
+<p>c5 Died &#8211; Jeremiah HUFFMAN, Aylmer, 66th year</p>
+<p>c6 Died &#8211; Daniel G. BRADLEY, Aylmer, age 52</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; G. W. LINDSAY, lot 12, &amp; 13, Con 8, Bayham</p>
+<p>Sale &#8211; J. H. CHALK, Calton</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Died &#8211; George HARRIS, 77th year, father of Stephen HARRIS, Bayham</p>
+<p>Died &#8211; Mrs. Harriet ATKINSON, Malahide, Nov. 7, age 70</p>
+<p>Died &#8211; Eliza BOSSETT, wife of John, Sparta, age 64</p>
+<p>c2 Died &#8211; Mrs. R.C. WELLS, Carrol, Manitoba, November 15, nee Minnie LEESON</p>
+<p>c3 Married &#8211; Anna D. TAPSELL, dau.of William, Lyons, to James S. KINGSWELL, Harrietsville,</p>
+<p>November 11</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Notice to Creditors &#8211; Eliza Ann PHILLIPS, Yarmouth, died September 13, 1908</p>
+<p>c2 Born &#8211; son to H. NORTON, New Sarum</p>
+<p>c4 Sale &#8211; Talmage BROOKS, lot 25, con 10, Malahide</p>
+<p>c4 Sale &#8211; Mrs. C. H. ST. CLARE, John St. N., Aylmer</p>
+<p>&nbsp;</p>
+<p>November 26, 1908</p>
+<p>Page 1</p>
+<p>c4 Born &#8211; dau. to J. L. CRAWFORD, Red Deer, Alberta, Oct. 26</p>
+<p>Died &#8211; Dr. Argo RAYMOND, Aylmer, 40th year</p>
+<p>Died &#8211; Mrs. Annie YOUNG, widow of Isaac, St. Thomas, 79th year</p>
+<p>c5 Died &#8211; James O. NORMAN, St. Thomas</p>
+<p>c6 Died &#8211; Mrs. Elizabeth VANSYCKLE, Union, age 70</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Stephen HARRIS</p>
+<p>Sale &#8211; W. CARTER &amp; O. McKENNEY, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Sale &#8211; R. D. STIRTON, lot 16, con 6, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Died &#8211; Mrs. William KING, Sparta</p>
+<p>Explosion destroys office of Port Burwell News</p>
+<p>&nbsp;</p>
+<p>December 3, 1908</p>
+<p>Page 1</p>
+<p>c3 60th birthday of Mr. PHILMORE</p>
+<p>c6 Died &#8211; Dr. J. B. LEESON, Brandon, Manitoba, brother of Mrs. J. C. DANCE</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; J. A. McKIBBON, Kingsmill</p>
+<p>Died &#8211; Miss Caroline VANWICKLIN, Copenhagen, 64th year</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Married &#8211; Clara HAMBLY, dau. of John, Grovesend, to John HARPER, Toronto, November 19</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Died &#8211; John CLOES, Yarmouth, 75th year</p>
+<p>&nbsp;</p>
+<p>December 10, 1908</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; John WEESE, Detroit, November 30</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Sale &#8211; Louis H. CLARK</p>
+<p>Sale &#8211; Roualyn WOOD, Sparta</p>
+<p>&nbsp;</p>
+<p>December 17, 1908</p>
+<p>Page 1</p>
+<p>c3 Mr. F. H. TRUMPER sells business to Mr. BUCKNELL, Sarnia</p>
+<p>c4 Married &#8211; Sylvia Beatrice ANGER, dau. of Thomas, Corinth, to Lewis Edwin ABBOTT, son of</p>
+<p>Phillip, Aylmer, December 9</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Mrs. Martha SHOTWELL, widow of William, Cushing, Oklahoma, dau. of Amos</p>
+<p>CANBY, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Married &#8211; Clark LIDDLE, Dunboyne, to Pearl VANSLYKE, July 23</p>
+<p>c3 20th anniversary of Mr. &amp; Mrs. John O&#8217;BRIEN</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Died &#8211; Mrs. Elizabeth MURRAY, 78th year, mother of Mrs. A. McCONNELL</p>
+<p>Died &#8211; Mrs. Joshua DOTY, London, age 93</p>
+<p>&nbsp;</p>
+<p>December 24, 1908</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Joseph MILLARD, Aylmer, 84th year</p>
+<p>c3 65th anniversary of Mr. &amp; Mrs. E. T. MARTIN, Straffordville</p>
+<p>Died &#8211; George YOUNG, London</p>
+<p>c4 Died &#8211; Alex LANE, Arkona, December 13, 86th year</p>
+<p>c5 Died &#8211; Robert FERGUSON, Kingsmill, 82nd year</p>
+<p>c6 Died &#8211; Jesse HOOVER, Kingsmill, 76th year</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Born &#8211; dau. to Morley CAREW, Grand Rapids, Mich, Dec. 10</p>
+<p>25th anniversary of Mr. &amp; Mrs. D.D. FINCH, December 19</p>
+<p>c3 Notcie to Creditors &#8211; Daniel BRADLEY, Malahide, died November 15, 1908</p>
+<p>Died &#8211; Mrs. Robert LEACH, Bayham</p>
+<p>&nbsp;</p>
+<p>December 31, 1908</p>
+<p>Page 1</p>
+<p>c2 Born &#8211; son to Harry GRAHAM, December 23</p>
+<p>D. HOSSACK opens blacksmith shop, Talbot St. E., formerly occupied by Fred KING</p>
+<p>Died &#8211; Stewart McCONNELL, son of Roger, Lakeview</p>
+<p>c3 Died &#8211; John DAVIDSON, Union</p>
+<p>&nbsp;</p>
+<p>January 7, 1909</p>
+<p>Page 1</p>
+<p>c3 Married &#8211; Alberta V. BALLAH, dau. of Albert, Harrietsville, to Gordon V. BARONS, N.</p>
+<p>Dorchester, December 30</p>
+<p>c5 Married &#8211; Arlie MITCHELL, dau.of John F., to Percy CRAWFORD, December 23</p>
+<p>c6 Married &#8211; Mr. WAGNER to Mrs. McCRIMMON, January 1</p>
+<p>c6 Married &#8211; Flossie May NESBITT, dau. of Joseph, to Albert WOODWORTH, Glencolin</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Charles TIMPANY, Aylmer</p>
+<p>Sale &#8211; Jas. A. GUNSTONE, Richmond</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Henry HONEY, 98th year</p>
+<p>&nbsp;</p>
+<p>January 14, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; James WALL, Aylmer, 89th year</p>
+<p>c6 Married &#8211; Lottie DAVENPORT, Sparta, to Mr. McGUIRE, Saskatchewan</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Mrs. AVERY, brother of W. COLE, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Married &#8211; Mysta Belle PRICHARD, dau. of Erastus, Calton, to Robert E. HERRIES, Bayham,</p>
+<p>January 6</p>
+<p>c3 Born &#8211; son to H. T. BUCHLER, Gary, Indiana, January 6</p>
+<p>Married &#8211; Clara PAUPST to Otto MARTIN, Vienna, Dec. 26</p>
+<p>Died &#8211; Malcolm LEITCH, Dutton</p>
+<p>Married &#8211; Mable LINDSAY, dau. of R.H., to Blake Scott EATON, son of Dr. Eaton, Carberry,</p>
+<p>Manitoba, January 1</p>
+<p>&nbsp;</p>
+<p>January 21, 1909</p>
+<p>Page 1</p>
+<p>c4 Married &#8211; Claude ORTON, in the west</p>
+<p>c6 Engagement &#8211; Helen Kirby, dau. of John D. FERGUSON, Robson, BC, to Stuart S.</p>
+<p>McDIARMID, Vancouver</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Married &#8211; Lottie DAVENPORT, dau. of E.M. to S. W. McGUIRE, Windhorst, Saskatchewan</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; A.F.H. JONES, Ottawa</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c4 Notice to Creditors &#8211; Jemima ROBERTS, Vienna, died November 15, 1908</p>
+<p>Notice to Creditors &#8211; John GRANTHAM, Bridgeburg, Ontario, not responsible for debts of wife</p>
+<p>&nbsp;</p>
+<p>January 28, 1909</p>
+<p>Page 1</p>
+<p>c2 Charles DAVEY opens blacksmith shop on Talbot St. W.</p>
+<p>c3 Married &#8211; Dr. CHAMBERLAIN to Belle PIERCE</p>
+<p>c4 Died &#8211; John FERGUSON, London</p>
+<p>c5 Mr. W. BUCKNELL takes possession of tailoring business of Mr. F. TRUMPER</p>
+<p>Died &#8211; Richard HEYDON, Yarmouth, 80th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Miss GREEN, Norval, former teacher at Richmond</p>
+<p>c4 Married &#8211; Harry WILSON, in Saskatchewan, formerly Sparta</p>
+<p>Married &#8211; George LEVERTON, formerly Sparta to Mary DYON, Antler, Sasakatchewan</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Born &#8211; son to J. HOLMES, January 23</p>
+<p>c3 Married &#8211; Mrs. Eli CAVERLY to Arthur COX</p>
+<p>c3 Died &#8211; James F. BLASHILL, Woodstock, 84th year</p>
+<p>&nbsp;</p>
+<p>February 4, 1909</p>
+<p>Page 1</p>
+<p>c2 Born &#8211; dau. to Rev. McCONACHIE</p>
+<p>79th birthday of Charles STRONG</p>
+<p>c3 Died &#8211; Clark ROZEL, Straffordville, sawmill accident</p>
+<p>c4 Married &#8211; Sadie DONALDSON, dau. of A., Hammond, to John H. FISHER, Esterhazy,</p>
+<p>December 23</p>
+<p>c5 T. LESTER, late of Belleville will commence manufacture of Jenkins&#8217; acetylene gas machines</p>
+<p>here</p>
+<p>c6 Died &#8211; Levi HAWN, Sherkston, January 26, 48th year</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Married &#8211; Stuart Stanley McDIARMID, Vancouver to Helen Kirby FERGUSON</p>
+<p>c3 Notice to Creditors &#8211; Henry HONEY, Aylmer, died January 2, 1909</p>
+<p>&nbsp;</p>
+<p>February 11, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Miss Margaret TAYLOR, dau. of late Peter, age 50</p>
+<p>c4 Died &#8211; Lorne L. HANKINSON, Grovesend, 25th year</p>
+<p>c6 Married &#8211; Myrne KINGSWELL, dau. of Phillip, Harrietsville, to Robert A. CRAIK, Crampton,</p>
+<p>February 3</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Died &#8211; Mrs. Emily Jane SNOOKS, Aylmer, 53rd year, dau. of Lewis BRUSH</p>
+<p>c3 Married &#8211; Myrtle CROSBY, dau. of John, to Charles LANYAN, Aylmer, February 4</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Sale &#8211; R. CRAIG &amp; Son</p>
+<p>Sale &#8211; William &amp; John HOLTBY, Corinth</p>
+<p>Sale &#8211; James McNEIL, lot 14, con 12, S. Dorchester</p>
+<p>Sale &#8211; Harry BATE, Aylmer</p>
+<p>c3 Married &#8211; Myrle WRIGHT, dau. of Robert, Copenhagen, to Ray WILMINE, Bayham,</p>
+<p>February 3</p>
+<p>&nbsp;</p>
+<p>February 18, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; William MARTIN, Chicago, brother of Mrs. Jas. WRIGHT</p>
+<p>c6 Married &#8211; A.N. OSTRANDER, Aylmer, to Annie GRISWOLD, St. Thomas, February 9</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Sale &#8211; Albert COHOON, Calton</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Died &#8211; W.E. STEVENS, mayor of Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Sale &#8211; W.F. LUTON, lot 18, Yarmouth</p>
+<p>Sale &#8211; James BRACKENBURY, Grovesend</p>
+<p>Sale &#8211; Gable P. WINTER, Aylmer</p>
+<p>Sale &#8211; Daniel BRADLEY</p>
+<p>Married &#8211; Harry DAVIDSON, Richmond to _____ GUNSTONE, Feb.3</p>
+<p>&nbsp;</p>
+<p>February 25, 1909</p>
+<p>Page 1</p>
+<p>c2 25th anniversary of Mr. &amp; Mrs. Charles LEGG, Dorchester</p>
+<p>c4 Died &#8211; Jack SILCOX, February 17, age 24</p>
+<p>c5 Died &#8211; W.E. STEVENS, funeral</p>
+<p>c6 52nd birthday of Thomas SNIDER</p>
+<p>c6 Married &#8211; Birdie Eva TRIM, dau. of F.H., to Foster COOK, son of John, St. Thomas</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Louis CRAIG, lot 15, con 9, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Married &#8211; Helen Eliza DAVENPORT to Arthur Ray LEMON, son of George, February 18</p>
+<p>c2 71st birthday of Mrs. Jas. W. SMITH, St. Thomas</p>
+<p>c3 Died &#8211; James DICKIE, St. Thomas, age 50</p>
+<p>Harold BARNUM of Dutton purchases law practice of late W.E. STEVENS</p>
+<p>&nbsp;</p>
+<p>March 4, 1909</p>
+<p>Page 1</p>
+<p>c1 Married &#8211; A.J. LEWIS, S. Dorchester to May A. McKELVEY, Aylmer, February 20</p>
+<p>c2 Born &#8211; dau. to John CARTER, Malahide, February 18</p>
+<p>c3 Died &#8211; Miss BRIGGS, Bay City, Michigan</p>
+<p>Died &#8211; John PENHALE, St. Thomas</p>
+<p>c5 Married &#8211; Adam LAIDLAW, age 88, to Mrs. Martha MANN</p>
+<p>c6 Died &#8211; George R. THOMSON, Aylmer, 60th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 Married &#8211; Martha Lorene WOODRY, Brownsville, to J. W. McKINLEY, Wataskwin, Alberta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 79th birthday of John A. McCAUSLAND, Aylmer</p>
+<p>c2 Died &#8211; Kenneth McLean CAMERON, 19, son of W.K. Cameron, K.C., St. Thomas</p>
+<p>Died &#8211; Sergt. DONALDSON, of New Mounted Police, at Fullerton, Hudson Bay, formerly of</p>
+<p>Orwell</p>
+<p>c3 Sale &#8211; Charles PINEO, lot 1, con 1, Malahide</p>
+<p>Sale &#8211; George F. BEST, Griffin&#8217;s Corners</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to Creditors &#8211; Adonijah WILLIAMS, Bayham, died February 8, 1909</p>
+<p>Notice to Creditors &#8211; Sarah Jane BRASHER, Bayham, died February 23, 1909</p>
+<p>&nbsp;</p>
+<p>March 11, 1909</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Mrs. James LIGHT, Bay City, Michigan, February 28, nee Annie BRIGGS</p>
+<p>c2 Died &#8211; Daniel GILLET, Sparta, age 64</p>
+<p>c3 Died &#8211; Mrs. William MAY, London, March 8, 29th year, nee Ilma BRADLEY</p>
+<p>c4 Married &#8211; William Thomas DAVENPORT, formerly Aylmer, to Annie Louise Mary</p>
+<p>BURROUGHS, formerly Toronto, in St. Marys, Acton, England, February 3</p>
+<p>c4 Died &#8211; Dr. A.E. LUTON, Grand Rapids, Michigan, age 58</p>
+<p>c5 Died &#8211; Countess Amelia WALROND, wife of J. Arthur GILLETT, 25th year</p>
+<p>W. J. DERBYSHIRE leases blacksmith shop at Jaffa, formerly M. DOHERTY&#8217;s</p>
+<p>c6 Died &#8211; Mrs. Frederick A. THOMAS, Athenia, New Jersey, March 3, 30th year, nee Ada</p>
+<p>HOPKINS, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 Walter James BROWN, formerly Aylmer, appointed to command 9th Battery Cdn. Field</p>
+<p>Artillery,</p>
+<p>Toronto</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Community decides to rebuild Dunboyne Union Church</p>
+<p>c2 Died &#8211; Richard MINHINNICK, St. Thomas, age 30</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Married &#8211; Osbourne Charles STAFFORD to Mabel LEONARD, dau. of John, both Malahide</p>
+<p>Died &#8211; Martha Ruth BIRDSELL, wife of Nicholas C. BROWN, Dunboyne, March 8</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Sale &#8211; Emily J. SNOOKS, Aylmer</p>
+<p>Sale &#8211; D.A. JAMES, lot 22, Con A, N. Dorchester</p>
+<p>Sale &#8211; Stephen POUND &amp; Wilson POUND, lot 25, con 7, Malahide</p>
+<p>c3 Notice to Creditors &#8211; William E. STEVENS, Aylmer, died February 15, 1909</p>
+<p>&nbsp;</p>
+<p>March 18, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Nelson LEARN, Glanworth, 86th year</p>
+<p>Died &#8211; Jack LOGAN, son of W.W., age 14</p>
+<p>c3 Died &#8211; Mrs. S-ORE, Cleveland, sister of Lee CASCADDEN</p>
+<p>c5 Born &#8211; son to Bert STEVENS, Aultsville</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Died &#8211; Daniel ENSLEY, Copenhagen, 61st year</p>
+<p>c4 Born &#8211; son to L. CHIVERTON, Fairview</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Sale &#8211; A. CONN, No. 66, Talbot St. W.</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Died &#8211; Mrs. Albert TIFFANY, Delaware, age 88</p>
+<p>&nbsp;</p>
+<p>March 25, 1909</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Mrs. Ira BENTLEY, Bentley, Michigan, age 66, nee Lorina WHITESELL</p>
+<p>c2 Died &#8211; Mrs. H.M. WEAVER, St. Thomas, March 17, age 76</p>
+<p>c2 Born &#8211; triplets (one dau., two sons) to Layfayette WILSON, Harrietsville</p>
+<p>c2 Died &#8211; George G. McINTYRE, Lakeview</p>
+<p>c3 Died &#8211; Mrs. Lucretia HOWE, wife of James, Malahide, 85th year</p>
+<p>c6 Died &#8211; James LEE, Aylmer, 74th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Jacob W. KEESLER, lot 9, con 9, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Died &#8211; Mrs. William FRANCIS</p>
+<p>Married &#8211; Belle Kate ELLIS, dau. of George, Aylmer, to Lorne KILMER, St. Thomas, March 24</p>
+<p>c3 Tenders called for new Baptist church at Lakeview</p>
+<p>Died &#8211; Robert MANN, Orwell, 36th year</p>
+<p>c4 Notice to creditors &#8211; Martha R. BROWN, Malahide, died March 6, 1909</p>
+<p>Notice to Creditors &#8211; George R. THOMSON, Aylmer, died February 28, 1909</p>
+<p>&nbsp;</p>
+<p>April 1, 1909</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Bobby GIBSON, London</p>
+<p>c2 Died &#8211; Margaret Jane CRONK, wife of John Henry, St. Thomas, March 29, 78th year</p>
+<p>c3 20th anniversary of Mr. &amp; Mrs. William GILBERT, Orwell</p>
+<p>c4 Died &#8211; Manley JOHNSTON, Muskegon, Mich., March 21</p>
+<p>Died &#8211; William HARVEY, Eden, age 93</p>
+<p>c5 Died &#8211; Mrs. Jessie Morse HAZARD, wife of Earle, age 27</p>
+<p>Died &#8211; Charlotte Lee BURTON, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Notice to creditors &#8211; Margaret Ann YORK, Aylmer, died March 22, 1909</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Died &#8211; Margaret A. YORK, relict of Samuel, 82nd year, nee Margaret DAVIS</p>
+<p>&nbsp;</p>
+<p>April 8, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Kate Amelia Hodges, wife of James V. BENTLEY, Dutton, 41st year</p>
+<p>c5 Died &#8211; Enos MARLOW, Mayville, Mich., 59th year, father of Mrs. Charels EMMETT, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Died &#8211; infant child of Mr. DALLEMORE, Maplegrove</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Sale &#8211; George G. McINTYRE, lot 33, con 1, Malahide</p>
+<p>&nbsp;</p>
+<p>April 15, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mrs. Priscilla STRACHAN, Belmont, April 11, age 78</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 50th birthday of William GORVETT, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Died &#8211; Reuben KENNEDY, Toronto, 72nd year</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Died &#8211; Gilbert VANWICKLIN, age 83, uncle of Mrs. R. VANSLYKE</p>
+<p>&nbsp;</p>
+<p>April 22, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Mrs. Locie DENTON, North Hall, April 14, 85th year, nee Mary SUMMERS</p>
+<p>c4 Died &#8211; Miss Alexandria McLeod McKINNON, Aylmer, April 18</p>
+<p>c6 Died &#8211; George BARTON, Aylmer, age 82</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; W.E. HUGHES, lot 9, con 5, Malahide</p>
+<p>Sale &#8211; C. A. SPARLING, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Died &#8211; Nancy KENT, relict of B.R. BROWN, M.D., Cleveland, April 13</p>
+<p>April 29, 1909</p>
+<p>Page 1</p>
+<p>c4 Died &#8211; H.S. PRIOR, Sparta, April 21, age 66</p>
+<p>Married &#8211; Mrs. Hattie BOUGHNER to Alfred WILLIAMS, St. Thomas</p>
+<p>c5 Died &#8211; Robert CRAIG, Copenhagen</p>
+<p>Died &#8211; George FOLLICK, Jaffa, age 72</p>
+<p>c6 Died &#8211; Miss Cecelia Elizabeth GREIG, Aylmer, April 23</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Capt. Alfred NICKERSON, age 84</p>
+<p>c4 Born &#8211; son to J.H. MANNELL, Springfield, April 25</p>
+<p>Died &#8211; Mr. J.C. LAUR, Avon</p>
+<p>Died &#8211; adopted son of Mrs. Jos. PEARSON, Springfield, age 14</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Post office at Seville re-opens May 1, Mrs. Martha PHELPS, postmistres</p>
+<p>c3 Died &#8211; Samuel SULLIVAN, Niobrara, Nebraska, April 9, 78th year</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Guardianship of Lou Gordon THOMSON, infant child of late George R. THOMSON and Louisa</p>
+<p>Ender THOMSON</p>
+<p>&nbsp;</p>
+<p>May 6, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Darius APPLEFORD, S. Dorchester, 66th year</p>
+<p>c4 Died &#8211; mother of Rev. PHILP, at Nestleton, April 28, age 89</p>
+<p>c5 Born &#8211; son to Dr. BROWN, Alberta, mother nee DANCE</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 funeral of Mr. H.S. PRIOR</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Ira J. HAMBLETON, age 74</p>
+<p>3 Burial in Aylmer of Mrs. J.H. ARKELL, who died 18 years ago, remains brought by son Fred,</p>
+<p>of Great Falls, Montana</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Sale &#8211; Joseph S. KING, lot 9, con 3, Malahide</p>
+<p>Sale &#8211; G. H. CAUGHELL</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Guardianship of infant children of Argo RAYMOND, deceased: Rhea Agnes, Cecil Andrew,</p>
+<p>Lorain William and George</p>
+<p>Notice to creditors &#8211; John WINTERMUTE, Bayham, died April 8, 1904</p>
+<p>&nbsp;</p>
+<p>May 13, 1909</p>
+<p>Page 1</p>
+<p>c5 Died &#8211; Harry B. TRAVERSE, St. Thomas</p>
+<p>Born &#8211; son to George GRASS</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 IOOF Lodge in Springfield to be inaugurated on June 2</p>
+<p>Died &#8211; Mrs. Thomas CLUNAS, 78th year</p>
+<p>&nbsp;</p>
+<p>May 20, 1909</p>
+<p>Page 1</p>
+<p>c4 Married &#8211; Mrs. Ella CORNELIUS to Alonzo BENNER, Aylmer</p>
+<p>c5 Married &#8211; John MITCHELL to Lena DURDELL, Sparta</p>
+<p>c6 Engagement &#8211; Kenneth Grey VANWAGONER, Walkerville, to Frances Maud NASH, dau. of</p>
+<p>William, Sarnia, June 2</p>
+<p>c6 Rural mail delivery at Mapleton, first in area</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Notice to Creditors &#8211; John C. LAUR, S. Dorchester, died April 24, 1909</p>
+<p>c2 Notice to Creditors &#8211; Jane GRIER, Yarmouth, died April 30, 1909</p>
+<p>c3 Notice to Creditors &#8211; George Gillett MCINTYRE, Malahide, died March 17, 1909</p>
+<p>&nbsp;</p>
+<p>May 27, 1909</p>
+<p>Page 1</p>
+<p>c5 R. KOYLE, of Garry, Indiana, formerly Aylmer, opens blacksmith shop at Kingsmill</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 Died &#8211; Mrs. Frank VAIL, Fairview, 47th year, May 23</p>
+<p>&nbsp;</p>
+<p>June 3, 1909</p>
+<p>Page 1</p>
+<p>c1 telephone office for South Malahide Co. being built</p>
+<p>Died &#8211; Mrs. Mary VALE, Fairview, age 46</p>
+<p>c3 Married &#8211; Herbert BLASHILL to Mrs. WHITCROFT, both Aylmer</p>
+<p>Married &#8211; Chester ALGER to Annie GRIFFIN, May 26</p>
+<p>c5 Born &#8211; baby to Walter H. KNIGHT</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Died &#8211; George LESLIE, 85th year</p>
+<p>c3 Married &#8211; J.A. JONES to Susan A. HUNTER</p>
+<p>Died &#8211; Daniel RICE, Aylmer, age 76</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to creditors &#8211; Robert CRAIG, Malahide, died April 24, 1909</p>
+<p>Notice to creditors &#8211; Clark ROSZEL, Bayham, died January 28, 1909</p>
+<p>Notice to creditors &#8211; Lewis J. GUNDRY, Aylmer, insolvent</p>
+<p>&nbsp;</p>
+<p>June 10, 1909</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Dr. John R. BALLAH, Regina, Sask., brother of Mrs. Frank KENT, Dunboyne</p>
+<p>c2 Died &#8211; Mrs. Elizabeth WINCHESTER, Yarmouth, age 84</p>
+<p>c4 Died &#8211; Thomas WOOD, Aylmer, age 78</p>
+<p>c6 Died &#8211; George SEERS, Aylmer, 76th year</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to creditors &#8211; John PEARSON Sr., Port Burwell, died June 2, 1909</p>
+<p>&nbsp;</p>
+<p>June 17, 1909</p>
+<p>Page 1</p>
+<p>c2 78th birthday of William MONTEITH, Aylmer</p>
+<p>c3 Born &#8211; son to Norman LAUR, June 14</p>
+<p>c4 Married &#8211; Carrie LOOP, dau. of Samuel, to Joseph HOLMES, Toronto, June 16</p>
+<p>c6 Married &#8211; C. Lorne LAING, Bayham, to Myrtle BAILEY, dau. of Edward, Yarmouth</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Joshua GUNN, Brown City, Michigan</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Born &#8211; dau. to Fred WILSON</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 92nd birthday of Mrs. John HARPER, nee SAGER</p>
+<p>&nbsp;</p>
+<p>June 24, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Willard RICE, Duluth, son of late Daniel Rice, Aylmer</p>
+<p>c4 Died &#8211; Mary EATON, wife of James, Harrietsville, 71 yrs. 7 mos., June 18, nee MOORE</p>
+<p>c5 Family picnic, descendents of Andrew MOORE, Burgessville</p>
+<p>c6 Married &#8211; Grace Lillian TRELEAVEN, Hamilton, to Hugh MURRAY, Hamilton, June 10</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 Born &#8211; son to George PROCUNIER, Bayham, June 8</p>
+<p>Married &#8211; Peter STALEY to Alice RUTLEDGE, Bayham</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 New steel bridge to be built on Myrtle Street</p>
+<p>&nbsp;</p>
+<p>July 1, 1909</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Robert B. BURGER, St. Thomas, to Nettie HILLBORN, Copenhagen, June 29</p>
+<p>c4 Married &#8211; Elizabeth CANN to T.R. TAYLOR, St. Thomas</p>
+<p>c5 Married &#8211; Ethel HAINS, dau. of A.E., Aylmer, to Dr. Willis S. LEMON, La Grange, Illinois</p>
+<p>c6 Dr. F.H. MILLER sells practice to Dr. L.R. GRAHAM of Toronto and leaves for Chicago</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Married &#8211; Mary MILLARD, Sparta, to Mr. WILCOX, St. Thomas, June 23</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Married &#8211; George LOUKS, St. Thomas, to Ethel GRAVES, St. Thomas, June 21</p>
+<p>&nbsp;</p>
+<p>July 8, 1909</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Norman D. HALL, Aylmer to Mabel SANDERSON, Grand Valley, July 7</p>
+<p>c4 Born &#8211; dau. to Charles KAISER, Elko, Nevada, June 28</p>
+<p>Died &#8211; Willard RICE, Duluth, son of Daniel, June 17</p>
+<p>&nbsp;</p>
+<p>July 15, 1909</p>
+<p>Page 1</p>
+<p>c3 Married &#8211; Mrs. Mary BEAMAN to Ernest WILLISON, both Aylmer</p>
+<p>c5 Born &#8211; son to John DEWAR, Toronto, July 4</p>
+<p>c6 Died &#8211; Mr. McNISH, Boston, brother-in-law of Mr. A.S. SAVAGE, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Died &#8211; Mrs. Thomas McGUIRE, Houghton Center, grandmother of Mrs. A.R. CHRISTIE,</p>
+<p>Aylmer</p>
+<p>&nbsp;</p>
+<p>July 22, 1909</p>
+<p>Page 1</p>
+<p>c3 Doble KING hosts family reunion</p>
+<p>c4 88th birthday of Oliver BAKER, July 12</p>
+<p>c5 Died &#8211; dau. of George NEWBY, age 3</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Article re History of Aylmer Baptist Church</p>
+<p>&nbsp;</p>
+<p>July 29, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Stephen WESTOVER, Aylmer, 40th year</p>
+<p>Died &#8211; son, age 12, and dau. age 14, of John MARLATT, drowned in Otter Creek at Vienna</p>
+<p>c5 Married &#8211; Cornelia BRETT, Mattewan, NY, to Dr. Samuel Lyon WEISBROD, formerly Aylmer</p>
+<p>c6 Died &#8211; Mrs. Catharine ACKARD, widow of William, Malahide, 91st year</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Born &#8211; dau. to Rev. J.W. CLARK, July 21</p>
+<p>Died &#8211; Miss Eliza E. CARTER, Talbot St., 70th year</p>
+<p>c3 Notice to creditors &#8211; Frederick PRONG, Bayham, died June 11, 1909</p>
+<p>&nbsp;</p>
+<p>August 5, 1909 &#8211;</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Charles MANN, St. Thomas, 85th year</p>
+<p>c4 First birthday of twins Harold &amp; Grace, children of Orlando CHARLTON</p>
+<p>c5 Married &#8211; Effie Olevia TURRILL, dau. of M.F., Aylmer, to William Hutchins ESTANO,</p>
+<p>Moncton, NB</p>
+<p>c6 Died &#8211; Elizabeth THODY, widow of Elijah, Aylmer, 79th year</p>
+<p>&nbsp;</p>
+<p>August 12, 1909</p>
+<p>Page 1</p>
+<p>c4 Died &#8211; Mary Ann THOMPSON, wife of Wellington LIGHTFOOT, Malahide, 65th year</p>
+<p>c5 Died &#8211; Earl GILLETT, son of Orlando, Sparta, 25th year</p>
+<p>&nbsp;</p>
+<p>August 19, 1909</p>
+<p>Page 1</p>
+<p>c6 Died &#8211; Mary Ann LIGHTFOOT, wife of Wellington, Malahide, August 8, age 65</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 Sale &#8211; Mrs. John B. McDIARMID, Aylmer</p>
+<p>Sale &#8211; Joseph C. WHITE, lot 20, con 2, Malahide</p>
+<p>Sale &#8211; Robert CRAIG, Copenhagen</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Died &#8211; Edward RAYMOND, Mt. Salem, 72nd year</p>
+<p>Married &#8211; Emma L. BARNECOTT, dau. of Thomas, Aylmer, to Frank SANDY, Peterborough,</p>
+<p>August 17</p>
+<p>&nbsp;</p>
+<p>August 26, 1909</p>
+<p>Page 1</p>
+<p>c5 25th anniversary of Mr.&amp; Mrs. Phineas L. PRESSEY, Bayham, August 19</p>
+<p>c6 Married &#8211; Coll Claude SINCLAIR, son of Dr. Sinclair, Aylmer to Edith BELLAMY, dau. of</p>
+<p>Thomas, Edmonton, August 18</p>
+<p>Married &#8211; Annie MORTON, B.C. to John TILTON, of Lula Island, B.C., August 9</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c5 Sale &#8211; Everett CROSBY, lot 20, con 5, Malahide</p>
+<p>Sale &#8211; Mrs. A. BOYES, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Married &#8211; Elsie M. RUSLING, dau. of Henry, to Walter SNIDER, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Notice to creditors &#8211; Eliza E. CARTER, Malahide, died July 26, 1909</p>
+<p>Notice to creditors &#8211; William McQUIGGAN, Bayham, died July 12, 1909</p>
+<p>&nbsp;</p>
+<p>September 2, 1909</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Anne GRANT, widow of Alex, Straffordville, 85th yr</p>
+<p>c5 Died &#8211; Lewis BRUSH, Aylmer, August 26, 81st year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Died &#8211; Mrs. William McCONNELL, Brooklyn, NY, age 84</p>
+<p>&nbsp;</p>
+<p>September 9, 1909</p>
+<p>Page 1</p>
+<p>c2 Died -infant son of F.S. FANSHER, August 29</p>
+<p>c3 Died &#8211; Sarah J. WILSON, wife of James, Malahide, September 2, 66th year</p>
+<p>c4 Died &#8211; Max PROCUNIER, dau. of Rev. C.A., Revelstoke, BC, age 11, August 22</p>
+<p>Died &#8211; Charles Duncombe OAKES, Yarmouth, 71st year</p>
+<p>c5 Died &#8211; Mack ADAMS, son of W.L., Malahide, age 13</p>
+<p>c6 Married &#8211; Thomas H. BALL to Leha M. HARVEY, both Port Stanley, September 1</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Married &#8211; Agnes C. BUTCHART, dau. of John, Clinton, to H.C. LEGG, Lyons, Setpember 1</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Notice to creditors &#8211; William Emery RAYMOND, Malahide, insolvent</p>
+<p>&nbsp;</p>
+<p>September 16, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Mrs. Robert HAUGH, Guelph, nee Musie NEWELL</p>
+<p>c4 Died &#8211; Isaac W. MATTHEWS, Aylmer, 68th year</p>
+<p>c5 Died &#8211; Alexander LOVE, Aylmer, age 64</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c4 Married &#8211; Ethel May BROWN, dau. of J.L., Corinth, to Howard Carter ROBERTS, Morristown,</p>
+<p>Penn.</p>
+<p>c3 Sale &#8211; Ed IRWIN, lot 21, con 1, Malahide</p>
+<p>Sale &#8211; Rev. W.N. ARNOLD, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Sale &#8211; Beecher NOELS, lot 7, con 8, Bayham</p>
+<p>&nbsp;</p>
+<p>September 23, 1909</p>
+<p>Page 1</p>
+<p>c1 Died &#8211; Wilbur DOAN, Malahide, 44th year</p>
+<p>c4 Died &#8211; Mrs. T. J. BURWELL, widow of Leonidas, Port Burwell, age 87, dau. of Gilbert</p>
+<p>WRONG</p>
+<p>c5 Born &#8211; dau. to Otto MARTIN, Vienna</p>
+<p>c6 Died &#8211; Mrs. Charles SHELIAS, Montreal, dau. of W.H. DRAPER</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; William STAFFORD, lot 28, con 6, Yarmouth</p>
+<p>Sale &#8211; John K. POUND, lot 8, con 3, Malahide</p>
+<p>Sale &#8211; Mrs. Thomas LESTER, Aylmer</p>
+<p>c4 Married &#8211; Jennie SOWLER, dau. of Taylor, to A. Earl BURTON, Sparta</p>
+<p>80th birthday of Henry CAULFIELD, New Sarum</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Sale &#8211; H.M. BROWN, lot 22, con 12, S. Dorchester</p>
+<p>c2 Married &#8211; Stella Alma LEARN, dau. of Philip, Malahide, to William Bruce HARPER, Malahide</p>
+<p>&nbsp;</p>
+<p>September 30 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; infant dau. of Frank LUCAS</p>
+<p>c5 Died &#8211; Joseph H. RADFORD, Aylmer, age 34</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Sale &#8211; Avery KILMER, lot 20, con 1, Malahide</p>
+<p>Sale &#8211; Mrs. C. DODDS, lot 18, con 3, Malahide</p>
+<p>c4 Born &#8211; dau. to Mr. OSTERHOUT, Bayham</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; William PORTER, lot 24, con 5, Yarmouth</p>
+<p>Sale &#8211; Lorne L. MILLER, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to creditors &#8211; John ALEXANDER, Yarmouth, died September 7, 1909</p>
+<p>Notice to creditors &#8211; Edward RAYMOND, Malahide, died August 19, 1909</p>
+<p>&nbsp;</p>
+<p>October 7, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Merton WONNACOTT, Port Bruce</p>
+<p>c3 Died &#8211; mother of William CLENDENNING, Aylmer, at Blenheim, age 84</p>
+<p>Married &#8211; George B. BENTLEY, Yale, Mich., to Mary E. LUTON, Aylmer, October 5</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; John MITCHELL, con 9, Dereham</p>
+<p>Sale &#8211; H.E. FREEMAN, Aylmer</p>
+<p>c3 Sale &#8211; Alfred CHIVERS, lot 20, con 2, Bayham</p>
+<p>Sale &#8211; John ALEXANDER, lot 27, con 4, Yarmouth</p>
+<p>Sale &#8211; Neil SCOTT, lot 16, con 7, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Dissolution of Partnership &#8211; Charlotte E. WALKER and Fred. W. LOVE, of Walker &amp; Love,</p>
+<p>boot and shoe merchants</p>
+<p>Sale &#8211; W.H. ODELL, lot 15, con 3, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to creditors &#8211; Thomas WOOD, Aylmer, died June 4, 1909</p>
+<p>&nbsp;</p>
+<p>October 14, 1909</p>
+<p>Page 1</p>
+<p>c3 Died &#8211; Jesse KINSEY, Aylmer, age 95</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; John E. MILLARD, lot 31, con 5, Malahide</p>
+<p>Sale &#8211; J.C. DANCE</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Harry FISHER, in explosion of boiler at Electric Light Plant, Aylmer</p>
+<p>Meeting re rebuilding of Dunboyne Union Church</p>
+<p>c4 Notice to creditors &#8211; Thomas STEINHOOF, Bayham, died September 8, 1909</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Sale &#8211; Mrs. B. BRANDON, Orwell</p>
+<p>&nbsp;</p>
+<p>October 21, 1909</p>
+<p>Page 1</p>
+<p>c2 Married &#8211; Sarah DAVIS, to Arthur HARP, Lethbridge, Alberta, October 12</p>
+<p>c3 Trustees of new Methodist church at Dunboyne decide to erect new church of red brick on</p>
+<p>cement block foundation</p>
+<p>c4 Died &#8211; Mrs. Mary FELKER, Rodney, widow of John</p>
+<p>c5 Married &#8211; John M. ENNIS, Toronto, to Olive GERMAN, Aylmer, October 13</p>
+<p>c6 Article on boiler fire at Electric Light Plant</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; John WALL, lot 25, con 4, Bayham</p>
+<p>Sale &#8211; James L. MOORE, lot 35, con 8, Malahide</p>
+<p>Sale &#8211; Sydney MOORE, lot 29, North Gore</p>
+<p>Sale &#8211; J. HOFFMAN, lot 16, con 9, Malahide</p>
+<p>c3 Sale &#8211; Thomas SILVERTHORN, lot 11, con 5, Bayham</p>
+<p>Sale &#8211; R.A. JONES, V.S., lot 11, con 2, Bayham</p>
+<p>Sale &#8211; Joseph WATTERSON, lot 11, con 3, Bayham</p>
+<p>Sale &#8211; Cecil BEEMER, lot 9, con 10, Bayham</p>
+<p>Sale &#8211; J.E. BAGNALL, lot 31, con 2, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>Picture of boiler explosion `&#8217;after the explosion&#8221;</p>
+<p>&nbsp;</p>
+<p>Page7</p>
+<p>c3 Sale &#8211; Miss N. HARRIS, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to creditors &#8211; Harry FISHER, Aylmer, died October 12, 1909</p>
+<p>&nbsp;</p>
+<p>October 28, 1909</p>
+<p>Page 1</p>
+<p>c4 old Pork Factory sold to Aylmer Pump &amp; Scale Co.</p>
+<p>c5 Married &#8211; Violet KENNEDY, dau. of Mrs. A., Aylmer to C. RYCKMAN, St. Thomas,</p>
+<p>October 25</p>
+<p>c5 Died &#8211; Mrs. Robert LAIDLAW, Aylmer, 68th year</p>
+<p>c6 Married &#8211; Adeline STEVENSON, dau. of William, Listowel, to Walter S. DOWNS, Clinton,</p>
+<p>October 21</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c3 Sale &#8211; Thomas HARVEY, lot 28, con 1, Yarmouth</p>
+<p>Sale &#8211; A.F. THOMAS, lot 27, con 8, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Sale &#8211; Thomas WOOD, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Married &#8211; Meaford JOHNSON, Malahide to Bertha POLLICK, Bayham, October 20</p>
+<p>c4 Died &#8211; Mrs. Hiram KETCHABAW, Bayham</p>
+<p>Died &#8211; Gale ALEXANDER, Detroit, brother of Mrs. F.A. ASHBAUGH, Aylmer</p>
+<p>Died &#8211; Mary Matilda MAGINNIS, widow of Thomas, Malahide, 76th year</p>
+<p>Died &#8211; William Bird CHAMBERLAIN, Aylmer, 68th year</p>
+<p>&nbsp;</p>
+<p>November 4, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Mrs. Duncan CAMPBELL, S. Dorchester, 40th year, nee MITCHELL</p>
+<p>Married &#8211; Frank SMALE, Port Bruce, to Lizzie COCKERILL, Springfield</p>
+<p>c3 15th anniversary of Mr. &amp; Mrs. Hanford SHAW, New Sarum</p>
+<p>c4 Died &#8211; Mrs. J. MOREWOOD, Alvinston, nee CASCADDEN</p>
+<p>c5 Born &#8211; dau. to Grant SUMMERS, Talbot St.</p>
+<p>William TAYLOR closes fruit store</p>
+<p>Died &#8211; Mary Matilda MAGINNIS, widow of Thomas, October 22, 76th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Stanley B. MITCHELL, lot 118, con 7, Bayham</p>
+<p>Sale &#8211; James BUTTERWICK, Yarmouth</p>
+<p>c4 Died &#8211; William HERRINGTON, Sparta, age 56</p>
+<p>&nbsp;</p>
+<p>November 11, 1909</p>
+<p>Page 1</p>
+<p>c3 Born &#8211; dau. to Edward TURNER, Talbot St. W.</p>
+<p>Born &#8211; son to Mr. EWENER, Walkertown</p>
+<p>Married &#8211; Olive L. NEAL to Dr. J.F. SIMISON, Romney, Indiana, October 24; sister of Mrs. E.</p>
+<p>DOOLITTLE</p>
+<p>c5 Married &#8211; Henry Romain WESTOVER, Silver Creek, NY, son of D. Westover, Calton, to Mable</p>
+<p>EBLING, Silver Creek, NY, November 3</p>
+<p>c6 Died &#8211; Erastus PRICHARD, Malahide, 68th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; George N. COCHRAN, con 2, Bayham</p>
+<p>Sale &#8211; Fred GABLE, lot 16, con 12, S. Dorchester</p>
+<p>Sale &#8211; T.S. HARE, Aylmer</p>
+<p>Sale &#8211; Archie &amp; Verne GUNSTONE, Bayham</p>
+<p>Sale &#8211; W.J. HILL, lot 28, con 4, Malahide</p>
+<p>Married &#8211; John Nelson STEPHEN to Ina Pearl SEBURN, Yarmouth</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Trader&#8217;s Bank moves into new building, north side of Talbot facing King Street</p>
+<p>c2 Born &#8211; dau. to John HILLIKER, Mt. Salem, November 5</p>
+<p>c3 Died &#8211; dau. of Dr. Cecil LEARN, Clausholm, Alberta, age 3 mos.</p>
+<p>Died &#8211; Mrs. Philip LEARN, Vassar, Michigan</p>
+<p>Page 12</p>
+<p>c1 Notice to creditors &#8211; Solomon MOORE, Bayham, died June 17, 1909</p>
+<p>c2 Notice to creditors &#8211; Wesley C. WILEY, Malahide, insolvent</p>
+<p>&nbsp;</p>
+<p>November 18, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Edmund CHANDLER, Springfield, age 69</p>
+<p>c3 Died &#8211; Henry WILSON, Dunnville</p>
+<p>c5 Died &#8211; Mrs. Ann HAWLEY, widow of Daniel, Yarmouth, November 11, 78th year</p>
+<p>Died &#8211; Reuben THORLEY, Malahide, age 31</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; James WILSON, lot 13, con 1, Malahide</p>
+<p>c3 Sale &#8211; Solomon MOORE, lot 35, con 7, Malahide</p>
+<p>c3 Sale &#8211; Clark ROZELL, lot 9, con 4, Bayham</p>
+<p>c2 Sale &#8211; Alexander RUSS, lot 20, con 6, Yarmouth</p>
+<p>c2 Sale &#8211; Salem McKIBBON, Grovesend</p>
+<p>c2 Sale &#8211; D.M. BENTLEY, lot 26, con 6, Yarmouth</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c1 Married &#8211; Grace Eleanor HOAG, dau. of W.C., to C. O. WILLIAMS, Norfolk, Nebraska</p>
+<p>c2 Died &#8211; Mrs. Martha Jane SUMMERS, Malahide, 77th year</p>
+<p>c3 Died &#8211; Mrs. Elizabeth BARRETT, Southwold, November 2, age 74</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Sale &#8211; Harry BAGNALL, lot 30, con 2, Malahide</p>
+<p>&nbsp;</p>
+<p>November 25, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; G. W. BENTLEY, 60th year</p>
+<p>c4 Married &#8211; Dr. Samuel L. WEISBROD, Milford, Michigan to Cornella B. DAVIS, Fishkill,</p>
+<p>Michigan</p>
+<p>c5 77th birthday of Mr. E.V. LEARN</p>
+<p>Died &#8211; John McINTYRE, Yarmouth, 70th year</p>
+<p>c6 Married &#8211; Laura May HAGGAN, dau. of James C., to M.L. PETTIT, Belmont, November 10</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; R.R. JONES &amp; L. McCONNELL, lot 15, con 1, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c2 Brandon Shoe Co. leaving Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c1 Married &#8211; Flora RUTHERFORD, dau. of W.W., to Thomas Harding DREDGE, son of T., Port</p>
+<p>Stanley</p>
+<p>c2 Died &#8211; Milton BROWN, Tillsonburg, train accident</p>
+<p>&nbsp;</p>
+<p>December 2, 1909</p>
+<p>Page 1</p>
+<p>c5 Died &#8211; Mrs. Lloyd UDELL, St. Thomas, nee Erie SHEPPARD, Aylmer, 23rd year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Oscar A. CHASE, lot 22, con 4, Yarmouth</p>
+<p>c3 Married &#8211; Nina WHITE, dau. of Albert Edward, Dutton, to Arthur James MOORE, Hamilton</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Died- Mrs. Emma FINCH, wife of G.C., Mapleton, 51st year, dau. of Andrew VENNING</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Notice to creditors &#8211; William B. CHAMBERLAIN, died October 22, 1909</p>
+<p>&nbsp;</p>
+<p>December 9, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; John EVELY, Yarmouth, age 62</p>
+<p>c4 Married &#8211; Francis Augusta KENNEDY, dau. of E.R., Aylmer to Herman E. TACCKER,</p>
+<p>Watertown, South Dakota</p>
+<p>c6 Married &#8211; Vona KENNEDY, dau. of Mrs. Amy, Aylmer to J.E. ADAMS</p>
+<p>Died &#8211; George A. PEPPER, Malahide, December 4, 68th year</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Leonard POWERS, lot 25, con 4, Yarmouth</p>
+<p>Sale &#8211; C. BEEMER &amp; W.G. LINDSAY, lot 9, con 10, Bayham</p>
+<p>Sale &#8211; Geo. N. COCHRAN, lot 12, con 2, Bayham</p>
+<p>Sale &#8211; H.A. BROWN, lot 33, con 5, Malahide</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c4 Sale &#8211; I.R. PRITCHARD, lot 7, con 12, S. Dorchester</p>
+<p>&nbsp;</p>
+<p>December 16, 1909</p>
+<p>Page 1</p>
+<p>c1 Born &#8211; son to Ray LEMON</p>
+<p>Died &#8211; John H. WILLISON, St. Thomas, age 68</p>
+<p>Died &#8211; Harvey VANPATTER, St. Thomas, 78th year</p>
+<p>c6 Died &#8211; Thomas WHITE, Sparta, sawmill accident</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Clarke MARLATT</p>
+<p>c3 Sale &#8211; H. F. WOODRY, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c4 Married &#8211; Roland PARKER, Dexter, to Rose SHEPHERD, Aylmer, December 4</p>
+<p>c5 Married &#8211; Nellie MITTS, dau. of Benjamin, Aylmer to Walter C. CROWE, Aylmer</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Died &#8211; Peter MARR, Walsingham, November 29</p>
+<p>c4 Died &#8211; Edward HARVEY, son of Andrew, Aylmer, age 18</p>
+<p>&nbsp;</p>
+<p>December 23, 1909</p>
+<p>Page 1</p>
+<p>c2 Died &#8211; Fred EDISON, son of Oscar, Vienna</p>
+<p>c3 J.E. BAGNALL, Lakeview purchases Jeffrey farm at Copenhagen; intends to erect an evaporator</p>
+<p>with Derwin G. HOUSE</p>
+<p>c4 Died &#8211; Elgin PHILLIPS, Courtright, age 60</p>
+<p>c5 Died &#8211; John R.H. PRITCHARD, London</p>
+<p>c6 Died &#8211; George BETTERLEY, son of George, Mapleton, 21st year</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c5 F.L. WAGNER sells grocery business to Mr. FILBY, Woodstock</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c3 Picture of Edward HARVEY who went down with the Bessemer; body not recovered</p>
+<p>&nbsp;</p>
+<p>Page 12</p>
+<p>c3 Died &#8211; brother of Earl CAMPBELL, Fairview, at Orier, Michigan</p>
+<p>&nbsp;</p>
+<p>December 30, 1909</p>
+<p>Page 1</p>
+<p>c4 Died &#8211; Mrs. William Nelson TYRELL, 73rd year</p>
+<p>c6 Married &#8211; Agnes FRENCH, Tillsonburg, to Gordon Henry HILLIS, Middleton, December 23</p>
+<p>15th anniversary of Mr. &amp; Mrs. John ROBERT, Aylmer</p>
+<p>Born &#8211; son to Wyn CHRISTIE, December 25</p>
+<p>Married &#8211; Della Mae NEWELL, dau. of Andrew S., Springfield, to Dr. Leonard H. DOUGLAS</p>
+<p>&nbsp;</p>
+<p>Page 2</p>
+<p>c2 Sale &#8211; Horton DRAPER, Aylmer</p>
+<p>c4 Died &#8211; Richard ROBINS, Sparta</p>
+<p>&nbsp;</p>
+<p>Page 6</p>
+<p>c3 Died &#8211; Squire William Thomas NUGENT, Belmont</p>
+<p>Fire destroys cooper shop of John KAISER</p>
+<p>c6 Married &#8211; Alma PRICE, dau. of Albert, to Earl Elwood HOSSACK, son of David, Aylmer,</p>
+<p>December 29</p>
+<p>&nbsp;</p>
+<p>Page 7</p>
+<p>c2 Married &#8211; Leone KENNA, dau. of James, to Dr. Herbert WHITE, son of Albert, Springwater,</p>
+<p>December 29</p>
+</div>
+<footer class="post-footer clearfix">
+</footer>
+</section>
+</div>
+</article> </div>
+</div>
+</div>
+<div id="czr-push-footer"></div>
+</div>
+<footer id="footer" class="footer__wrapper">
+<div id="footer-widget-area" class="widget__wrapper" role="complementary">
+<div class="container widget__container">
+<div class="row">
+<div id="footer_one" class="col-md-4 col-12">
+<aside id="wgs_widget-5" class="widget widget_wgs_widget"><div class="wgs_wrapper"><div class="gcse-searchbox-only" data-resultsUrl="https://elgin.ogs.on.ca/search_gcse/"></div></div></aside> </div>
+<div id="footer_two" class="col-md-4 col-12">
+</div>
+<div id="footer_three" class="col-md-4 col-12">
+</div>
+</div>
+</div>
+</div>
+<div id="colophon" class="colophon ">
+<div class="container">
+<div class="colophon__row row flex-row justify-content-between">
+<div class="col-12 col-sm-auto">
+<div id="footer__credits" class="footer__credits">
+<p class="czr-copyright">
+<span class="czr-copyright-text">&copy;&nbsp;2024&nbsp;</span><a class="czr-copyright-link" href="https://elgin.ogs.on.ca" title="Elgin County Branch, Ontario Genealogical Society">Elgin County Branch, Ontario Genealogical Society</a><span class="czr-rights-text">&nbsp;&ndash;&nbsp;All rights reserved</span>
+</p>
+<p class="czr-credits">
+<span class="czr-designer">
+<span class="czr-wp-powered"><span class="czr-wp-powered-text">Powered by&nbsp;</span><a class="czr-wp-powered-link" title="Powered by WordPress" href="https://en-gb.wordpress.org/" target="_blank" rel="noopener noreferrer">WP</a></span><span class="czr-designer-text">&nbsp;&ndash;&nbsp;Designed with the <a class="czr-designer-link" href="https://presscustomizr.com/customizr" title="Customizr Theme">Customizr Theme</a></span>
+</span>
+</p>
+</div>
+</div>
+<div class="col-12 col-sm-auto">
+<div class="social-links">
+<ul class="socials ">
+<li><a rel="nofollow noopener noreferrer" class="social-icon icon-facebook" title="Elgin OA Facebook Group" aria-label="Elgin OA Facebook Group" href="https://www.facebook.com/groups/elgincountyogs" target="_blank"><i class="fab fa-facebook"></i></a></li></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<button class="btn czr-btt czr-btta right"><i class="icn-up-small"></i></button>
+<script id="google_cse_v2-js-extra">
+var scriptParams = {"google_search_engine_id":"465c8c295cbda5c11"};
+</script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/wp-google-search/assets/js/google_cse_v2.js?ver=1" id="google_cse_v2-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/accordion-blocks/js/accordion-blocks.min.js?ver=1.5.0" id="pb-accordion-blocks-frontend-script-js"></script>
+<script type="rocketlazyloadscript" data-rocket-src="https://js.stripe.com/v3/" id="stripe-js-js"></script>
+<script id="wpecpp-js-extra">
+var wpecpp = {"ajaxUrl":"https:\/\/elgin.ogs.on.ca\/wp-admin\/admin-ajax.php","nonce":"07c9e92b98","opens":"2","cancel":"","return":""};
+</script>
+<script src="https://elgin.ogs.on.ca/wp-content/plugins/wp-ecommerce-paypal/assets/js/wpecpp.js?ver=1.8.3" id="wpecpp-js"></script>
+<script src="https://elgin.ogs.on.ca/wp-includes/js/comment-reply.min.js?ver=6.4.3" id="comment-reply-js" async data-wp-strategy="async"></script>
+<script>(function(){var js = "window['__CF$cv$params']={r:'8598d35e9e6d6892',t:'MTcwODYyMTY1MC4zMTYwMDA='};_cpo=document.createElement('script');_cpo.nonce='',_cpo.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js',document.getElementsByTagName('head')[0].appendChild(_cpo);";var _0xh = document.createElement('iframe');_0xh.height = 1;_0xh.width = 1;_0xh.style.position = 'absolute';_0xh.style.top = 0;_0xh.style.left = 0;_0xh.style.border = 'none';_0xh.style.visibility = 'hidden';document.body.appendChild(_0xh);function handler() {var _0xi = _0xh.contentDocument || _0xh.contentWindow.document;if (_0xi) {var _0xj = _0xi.createElement('script');_0xj.innerHTML = js;_0xi.getElementsByTagName('head')[0].appendChild(_0xj);}}if (document.readyState !== 'loading') {handler();} else if (window.addEventListener) {document.addEventListener('DOMContentLoaded', handler);} else {var prev = document.onreadystatechange || function () {};document.onreadystatechange = function (e) {prev(e);if (document.readyState !== 'loading') {document.onreadystatechange = prev;handler();}};}})();</script></body>
+</html>

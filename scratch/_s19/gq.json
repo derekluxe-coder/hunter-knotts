@@ -1,0 +1,2376 @@
+{
+ "chart_persons": 124,
+ "empty_slots": [
+  {
+   "slot": 128,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 64,
+   "child": "Thomas Hunter",
+   "child_events": [
+    "birth",
+    "census",
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [
+    "N044[STRONG]",
+    "N045[STRONG]",
+    "N046[STRONG]",
+    "N047[STRONG]"
+   ],
+   "child_open_conflicts": [],
+   "priority_rank": 0,
+   "priority_line": true,
+   "round": 1
+  },
+  {
+   "slot": 84,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 42,
+   "child": "James W. Moore",
+   "child_events": [
+    "attribute"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C051"
+   ],
+   "priority_rank": 1,
+   "priority_line": true,
+   "round": 1
+  },
+  {
+   "slot": 90,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 45,
+   "child": "Felinda 'Filinda' (Johnson) Stephens",
+   "child_events": [
+    "burial_index",
+    "death",
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C059",
+    "C060"
+   ],
+   "priority_rank": 2,
+   "priority_line": true,
+   "round": 1
+  },
+  {
+   "slot": 184,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 92,
+   "child": "David Birkinbine",
+   "child_events": [
+    "attribute",
+    "birth"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 1
+  },
+  {
+   "slot": 96,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 48,
+   "child": "Joseph Knott(s)",
+   "child_events": [
+    "attribute",
+    "household",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C066"
+   ],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 1
+  },
+  {
+   "slot": 129,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 64,
+   "child": "Thomas Hunter",
+   "child_events": [
+    "birth",
+    "census",
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 0,
+   "priority_line": true,
+   "round": 2
+  },
+  {
+   "slot": 85,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 42,
+   "child": "James W. Moore",
+   "child_events": [
+    "attribute"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C051"
+   ],
+   "priority_rank": 1,
+   "priority_line": true,
+   "round": 2
+  },
+  {
+   "slot": 91,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 45,
+   "child": "Felinda 'Filinda' (Johnson) Stephens",
+   "child_events": [
+    "burial_index",
+    "death",
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C059",
+    "C060"
+   ],
+   "priority_rank": 2,
+   "priority_line": true,
+   "round": 2
+  },
+  {
+   "slot": 185,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 92,
+   "child": "David Birkinbine",
+   "child_events": [
+    "attribute",
+    "birth"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 2
+  },
+  {
+   "slot": 97,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 48,
+   "child": "Joseph Knott(s)",
+   "child_events": [
+    "attribute",
+    "household",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C066"
+   ],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 2
+  },
+  {
+   "slot": 86,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 43,
+   "child": "Harriet Barnaby",
+   "child_events": [
+    "attribute",
+    "burial_index"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 1,
+   "priority_line": true,
+   "round": 3
+  },
+  {
+   "slot": 176,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 88,
+   "child": "Thomas Stephens",
+   "child_events": [
+    "attribute"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 2,
+   "priority_line": true,
+   "round": 3
+  },
+  {
+   "slot": 186,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 93,
+   "child": "Sarah Ann Carr",
+   "child_events": [
+    "attribute",
+    "birth"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 3
+  },
+  {
+   "slot": 100,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 50,
+   "child": "James Black",
+   "child_events": [
+    "birth",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 3
+  },
+  {
+   "slot": 87,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 43,
+   "child": "Harriet Barnaby",
+   "child_events": [
+    "attribute",
+    "burial_index"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 1,
+   "priority_line": true,
+   "round": 4
+  },
+  {
+   "slot": 177,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 88,
+   "child": "Thomas Stephens",
+   "child_events": [
+    "attribute"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 2,
+   "priority_line": true,
+   "round": 4
+  },
+  {
+   "slot": 187,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 93,
+   "child": "Sarah Ann Carr",
+   "child_events": [
+    "attribute",
+    "birth"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 4
+  },
+  {
+   "slot": 101,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 50,
+   "child": "James Black",
+   "child_events": [
+    "birth",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 4
+  },
+  {
+   "slot": 178,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 89,
+   "child": "Elizabeth [James]",
+   "child_events": [
+    "attribute"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 2,
+   "priority_line": true,
+   "round": 5
+  },
+  {
+   "slot": 188,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 94,
+   "child": "Jacob Graves",
+   "child_events": [
+    "attribute",
+    "birth",
+    "household",
+    "marriage_bond"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 5
+  },
+  {
+   "slot": 102,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 51,
+   "child": "Emaline Black",
+   "child_events": [
+    "birth"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 5
+  },
+  {
+   "slot": 179,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 89,
+   "child": "Elizabeth [James]",
+   "child_events": [
+    "attribute"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 2,
+   "priority_line": true,
+   "round": 6
+  },
+  {
+   "slot": 189,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 94,
+   "child": "Jacob Graves",
+   "child_events": [
+    "attribute",
+    "birth",
+    "household",
+    "marriage_bond"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 6
+  },
+  {
+   "slot": 103,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 51,
+   "child": "Emaline Black",
+   "child_events": [
+    "birth"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 6
+  },
+  {
+   "slot": 190,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 95,
+   "child": "Perlina P. (Casey) Graves",
+   "child_events": [
+    "attribute",
+    "birth",
+    "marriage_bond"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C055"
+   ],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 7
+  },
+  {
+   "slot": 104,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 52,
+   "child": "Noah Brunton",
+   "child_events": [
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 7
+  },
+  {
+   "slot": 191,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 95,
+   "child": "Perlina P. (Casey) Graves",
+   "child_events": [
+    "attribute",
+    "birth",
+    "marriage_bond"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C055"
+   ],
+   "priority_rank": 3,
+   "priority_line": true,
+   "round": 8
+  },
+  {
+   "slot": 105,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 52,
+   "child": "Noah Brunton",
+   "child_events": [
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 8
+  },
+  {
+   "slot": 106,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 53,
+   "child": "Louisa Bently",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 9
+  },
+  {
+   "slot": 107,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 53,
+   "child": "Louisa Bently",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 10
+  },
+  {
+   "slot": 108,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 54,
+   "child": "Enos Hutson",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 11
+  },
+  {
+   "slot": 109,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 54,
+   "child": "Enos Hutson",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 12
+  },
+  {
+   "slot": 111,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 55,
+   "child": "Malvina Garner",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 13
+  },
+  {
+   "slot": 112,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 56,
+   "child": "[G/H]ilbert Kilgore",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C063"
+   ],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 14
+  },
+  {
+   "slot": 113,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 56,
+   "child": "[G/H]ilbert Kilgore",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C063"
+   ],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 15
+  },
+  {
+   "slot": 114,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 57,
+   "child": "Mary J. Miser",
+   "child_events": [
+    "household",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C065"
+   ],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 16
+  },
+  {
+   "slot": 115,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 57,
+   "child": "Mary J. Miser",
+   "child_events": [
+    "household",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C065"
+   ],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 17
+  },
+  {
+   "slot": 116,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 58,
+   "child": "A.J. “Andy” Walker",
+   "child_events": [
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 18
+  },
+  {
+   "slot": 117,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 58,
+   "child": "A.J. “Andy” Walker",
+   "child_events": [
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 19
+  },
+  {
+   "slot": 118,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 59,
+   "child": "Anna Duncan",
+   "child_events": [
+    "lead"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 20
+  },
+  {
+   "slot": 119,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 59,
+   "child": "Anna Duncan",
+   "child_events": [
+    "lead"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 21
+  },
+  {
+   "slot": 120,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 60,
+   "child": "Eli Hatton",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 22
+  },
+  {
+   "slot": 121,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 60,
+   "child": "Eli Hatton",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 23
+  },
+  {
+   "slot": 122,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 61,
+   "child": "Mattie Ray",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 24
+  },
+  {
+   "slot": 123,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 61,
+   "child": "Mattie Ray",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 25
+  },
+  {
+   "slot": 124,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 62,
+   "child": "Myra McDermott",
+   "child_events": [
+    "burial"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 26
+  },
+  {
+   "slot": 125,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 62,
+   "child": "Myra McDermott",
+   "child_events": [
+    "burial"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 27
+  },
+  {
+   "slot": 196,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 98,
+   "child": "David Sherry",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 28
+  },
+  {
+   "slot": 197,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 98,
+   "child": "David Sherry",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 29
+  },
+  {
+   "slot": 198,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 99,
+   "child": "Eliza [Sherry?]",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 30
+  },
+  {
+   "slot": 199,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 99,
+   "child": "Eliza [Sherry?]",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 31
+  },
+  {
+   "slot": 252,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 126,
+   "child": "Jacob Helms",
+   "child_events": [
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 32
+  },
+  {
+   "slot": 253,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 126,
+   "child": "Jacob Helms",
+   "child_events": [
+    "household"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 33
+  },
+  {
+   "slot": 440,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 220,
+   "child": "Enoch Garner",
+   "child_events": [
+    "military_service"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 34
+  },
+  {
+   "slot": 441,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 220,
+   "child": "Enoch Garner",
+   "child_events": [
+    "military_service"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 35
+  },
+  {
+   "slot": 508,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 254,
+   "child": "Thomas Cartwright",
+   "child_events": [
+    "migration"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 36
+  },
+  {
+   "slot": 509,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 254,
+   "child": "Thomas Cartwright",
+   "child_events": [
+    "migration"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 37
+  },
+  {
+   "slot": 510,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 255,
+   "child": "Bathsheba Cartwright",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 38
+  },
+  {
+   "slot": 511,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 255,
+   "child": "Bathsheba Cartwright",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 39
+  },
+  {
+   "slot": 884,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 442,
+   "child": "Edom Ratcliff",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 40
+  },
+  {
+   "slot": 885,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 442,
+   "child": "Edom Ratcliff",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 41
+  },
+  {
+   "slot": 886,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 443,
+   "child": "Rachel Cashatt",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 42
+  },
+  {
+   "slot": 887,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 443,
+   "child": "Rachel Cashatt",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 4,
+   "priority_line": true,
+   "round": 43
+  },
+  {
+   "slot": 68,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 34,
+   "child": "William W. Walker",
+   "child_events": [
+    "birth",
+    "death",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 69,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 34,
+   "child": "William W. Walker",
+   "child_events": [
+    "birth",
+    "death",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 74,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 37,
+   "child": "Elizabeth Vandevender",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 75,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 37,
+   "child": "Elizabeth Vandevender",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 80,
+   "generation": 7,
+   "side": "father",
+   "child_ahn": 40,
+   "child": "George Mehling",
+   "child_events": [
+    "burial",
+    "death",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 81,
+   "generation": 7,
+   "side": "mother",
+   "child_ahn": 40,
+   "child": "George Mehling",
+   "child_events": [
+    "burial",
+    "death",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 134,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 67,
+   "child": "Mariah Jones",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 135,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 67,
+   "child": "Mariah Jones",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 142,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 71,
+   "child": "Susannah Stinnett",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 143,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 71,
+   "child": "Susannah Stinnett",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 144,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 72,
+   "child": "Adam Bouse",
+   "child_events": [
+    "published_account"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 145,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 72,
+   "child": "Adam Bouse",
+   "child_events": [
+    "published_account"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 156,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 78,
+   "child": "Archibald Montgomery",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 157,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 78,
+   "child": "Archibald Montgomery",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 158,
+   "generation": 8,
+   "side": "father",
+   "child_ahn": 79,
+   "child": "Synthia Montgomery",
+   "child_events": [
+    "burial"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 159,
+   "generation": 8,
+   "side": "mother",
+   "child_ahn": 79,
+   "child": "Synthia Montgomery",
+   "child_events": [
+    "burial"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 262,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 131,
+   "child": "Hester Rentfroe",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 263,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 131,
+   "child": "Hester Rentfroe",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 264,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 132,
+   "child": "Thomas Reynolds",
+   "child_events": [
+    "burial",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 265,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 132,
+   "child": "Thomas Reynolds",
+   "child_events": [
+    "burial",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 266,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 133,
+   "child": "Catherine Willis",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 267,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 133,
+   "child": "Catherine Willis",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 280,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 140,
+   "child": "John Murphey Sr",
+   "child_events": [
+    "attribute",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 281,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 140,
+   "child": "John Murphey Sr",
+   "child_events": [
+    "attribute",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 282,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 141,
+   "child": "Polly Yarbrough",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 283,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 141,
+   "child": "Polly Yarbrough",
+   "child_events": [
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 293,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 146,
+   "child": "Johann “John Dolly” Dahle",
+   "child_events": [
+    "correction",
+    "military_service"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 294,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 147,
+   "child": "Mary Shoulders",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 295,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 147,
+   "child": "Mary Shoulders",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 304,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 152,
+   "child": "Matthew Jones",
+   "child_events": [
+    "birth",
+    "burial",
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 305,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 152,
+   "child": "Matthew Jones",
+   "child_events": [
+    "birth",
+    "burial",
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 306,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 153,
+   "child": "Mary “Molly” Crumpler",
+   "child_events": [
+    "birth",
+    "burial",
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 307,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 153,
+   "child": "Mary “Molly” Crumpler",
+   "child_events": [
+    "birth",
+    "burial",
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 309,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 154,
+   "child": "Cornelius “Neilly” Bybee",
+   "child_events": [
+    "archival_finding",
+    "attribute",
+    "birth",
+    "court_finding",
+    "court_record",
+    "death",
+    "dna",
+    "identity_resolution",
+    "marriage",
+    "migration",
+    "military_service",
+    "pension_award",
+    "pension_claim",
+    "published_account",
+    "residence",
+    "supporting_evidence"
+   ],
+   "child_has_events": true,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 310,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 155,
+   "child": "Mary Lee Norman",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 311,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 155,
+   "child": "Mary Lee Norman",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 332,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 166,
+   "child": "Jacob Brünner",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C031"
+   ],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 333,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 166,
+   "child": "Jacob Brünner",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C031"
+   ],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 334,
+   "generation": 9,
+   "side": "father",
+   "child_ahn": 167,
+   "child": "Maria Margaretha Schmitt",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 335,
+   "generation": 9,
+   "side": "mother",
+   "child_ahn": 167,
+   "child": "Maria Margaretha Schmitt",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 520,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 260,
+   "child": "William Renfro",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 521,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 260,
+   "child": "William Renfro",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 522,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 261,
+   "child": "Elizabeth Cheney",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 523,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 261,
+   "child": "Elizabeth Cheney",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 584,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 292,
+   "child": "Guy Jerome Dolly",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 585,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 292,
+   "child": "Guy Jerome Dolly",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 616,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 308,
+   "child": "DISPUTED — Bybee father",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 617,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 308,
+   "child": "DISPUTED — Bybee father",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 656,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 328,
+   "child": "Valentin Werb the elder",
+   "child_events": [
+    "occupation",
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 657,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 328,
+   "child": "Valentin Werb the elder",
+   "child_events": [
+    "occupation",
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 658,
+   "generation": 10,
+   "side": "father",
+   "child_ahn": 329,
+   "child": "Kunigunda Ott",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 659,
+   "generation": 10,
+   "side": "mother",
+   "child_ahn": 329,
+   "child": "Kunigunda Ott",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 1322,
+   "generation": 11,
+   "side": "father",
+   "child_ahn": 661,
+   "child": "Margaretha Brünner, née Schäffer",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C041"
+   ],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 1323,
+   "generation": 11,
+   "side": "mother",
+   "child_ahn": 661,
+   "child": "Margaretha Brünner, née Schäffer",
+   "child_events": [
+    "death"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C041"
+   ],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 1324,
+   "generation": 11,
+   "side": "father",
+   "child_ahn": 662,
+   "child": "Sigismund Bäumlein",
+   "child_events": [
+    "lead",
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 1325,
+   "generation": 11,
+   "side": "mother",
+   "child_ahn": 662,
+   "child": "Sigismund Bäumlein",
+   "child_events": [
+    "lead",
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 1326,
+   "generation": 11,
+   "side": "father",
+   "child_ahn": 663,
+   "child": "Agatha Bäumlein, née Schewing",
+   "child_events": [
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 1327,
+   "generation": 11,
+   "side": "mother",
+   "child_ahn": 663,
+   "child": "Agatha Bäumlein, née Schewing",
+   "child_events": [
+    "residence"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 2640,
+   "generation": 12,
+   "side": "father",
+   "child_ahn": 1320,
+   "child": "Joannes Brünner, shepherd of Humprechtshausen",
+   "child_events": [
+    "index_entry",
+    "lead",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C044",
+    "C049"
+   ],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 2641,
+   "generation": 12,
+   "side": "mother",
+   "child_ahn": 1320,
+   "child": "Joannes Brünner, shepherd of Humprechtshausen",
+   "child_events": [
+    "index_entry",
+    "lead",
+    "marriage"
+   ],
+   "child_has_events": true,
+   "route_hint": "German (Matricula)",
+   "negatives_logged": [],
+   "child_open_conflicts": [
+    "C044",
+    "C049"
+   ],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 2642,
+   "generation": 12,
+   "side": "father",
+   "child_ahn": 1321,
+   "child": "Maria Brünner",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  },
+  {
+   "slot": 2643,
+   "generation": 12,
+   "side": "mother",
+   "child_ahn": 1321,
+   "child": "Maria Brünner",
+   "child_events": [],
+   "child_has_events": false,
+   "route_hint": "American (FamilySearch/NARA/county)",
+   "negatives_logged": [],
+   "child_open_conflicts": [],
+   "priority_rank": 5,
+   "priority_line": false
+  }
+ ],
+ "undocumented_chart_persons": [
+  {
+   "ahn": 3,
+   "name": "Sally Kay Knotts",
+   "generation": 2,
+   "living": true,
+   "priority_line": true
+  },
+  {
+   "ahn": 27,
+   "name": "Larma Hutson",
+   "generation": 5,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 30,
+   "name": "Herman W. Hatton",
+   "generation": 5,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 53,
+   "name": "Louisa Bently",
+   "generation": 6,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 56,
+   "name": "[G/H]ilbert Kilgore",
+   "generation": 6,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 60,
+   "name": "Eli Hatton",
+   "generation": 6,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 61,
+   "name": "Mattie Ray",
+   "generation": 6,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 98,
+   "name": "David Sherry",
+   "generation": 7,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 99,
+   "name": "Eliza [Sherry?]",
+   "generation": 7,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 442,
+   "name": "Edom Ratcliff",
+   "generation": 9,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 443,
+   "name": "Rachel Cashatt",
+   "generation": 9,
+   "living": false,
+   "priority_line": true
+  },
+  {
+   "ahn": 2,
+   "name": "Jeffrey W. Hunter",
+   "generation": 2,
+   "living": true,
+   "priority_line": false
+  },
+  {
+   "ahn": 5,
+   "name": "Mary Lou Mehling",
+   "generation": 3,
+   "living": true,
+   "priority_line": false
+  },
+  {
+   "ahn": 18,
+   "name": "Alexis Asberry Bouse",
+   "generation": 5,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 19,
+   "name": "Della Mae Jones",
+   "generation": 5,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 20,
+   "name": "Michael G. Mehling",
+   "generation": 5,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 33,
+   "name": "Paulina Reynolds",
+   "generation": 6,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 71,
+   "name": "Susannah Stinnett",
+   "generation": 7,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 73,
+   "name": "Annis Dolley",
+   "generation": 7,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 77,
+   "name": "Frances Bybee",
+   "generation": 7,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 78,
+   "name": "Archibald Montgomery",
+   "generation": 7,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 131,
+   "name": "Hester Rentfroe",
+   "generation": 8,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 147,
+   "name": "Mary Shoulders",
+   "generation": 8,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 155,
+   "name": "Mary Lee Norman",
+   "generation": 8,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 166,
+   "name": "Jacob Brünner",
+   "generation": 8,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 167,
+   "name": "Maria Margaretha Schmitt",
+   "generation": 8,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 260,
+   "name": "William Renfro",
+   "generation": 9,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 261,
+   "name": "Elizabeth Cheney",
+   "generation": 9,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 292,
+   "name": "Guy Jerome Dolly",
+   "generation": 9,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 308,
+   "name": "DISPUTED — Bybee father",
+   "generation": 9,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 329,
+   "name": "Kunigunda Ott",
+   "generation": 9,
+   "living": false,
+   "priority_line": false
+  },
+  {
+   "ahn": 1321,
+   "name": "Maria Brünner",
+   "generation": 11,
+   "living": false,
+   "priority_line": false
+  }
+ ],
+ "standing": [
+  {
+   "slot": 128,
+   "child_ahn": 64,
+   "name": "Thomas Hunter's parents - the MADISON COUNTY dig (re-aimed 17 Sep 2026)",
+   "minutes": 60,
+   "stated": "2026-09-05",
+   "routes": [
+    "Madison Co. KY county court index 1787-1852 (FamilySearch DGS 7857240 / film 1534019), letter H, then Order Books c.1805-1821: a GUARDIAN APPOINTMENT for a minor Thomas Hunter. This is the one record class that names the child AND the deceased parent in words, and it is the most discriminating item on the list.",
+    "Madison Co. KY loose probate and estate papers 1800-1835, and the post-1813 order books - Madison Will Book A (1787-1813) contains NO HUNTER OF ANY KIND (testator index read verbatim, re-confirmed by a fresh capture), so if a document naming his children exists it is in these series.",
+    "Jessamine Co. KY 'INDEX TO ESTATES, 1799--' (1940 WPA inventory entry 243) - the General Index to Wills indexes ONLY the Will Book series, so an intestate man leaves no line there but does leave an Estates packet. Never pulled.",
+    "Jessamine Co. KY: the two remaining unopened Hunter units - Henry Hunter's will/appraisement/sale bill (Will Book A 304/347/345, 1810-11; the original has never been captured, only a typewritten abstract) and the guardians' settlement indexed as 'Hunter, Henry's Children' (H 422).",
+    "1810 / 1820 census Hunter households, Madison and Garrard Cos. (tallies; candidate fathers only, never determinate)."
+   ],
+   "note": "the first hour of every run until his parents are found or the county's record series are enumerated as exhausted (negatives with coverage objects). RE-AIMED 17 Sep 2026 ON DEREK'S WORD, from Jessamine to MADISON. Why, all of it already in the record: the marriage bond this dig used to hunt in Jessamine is ALREADY HELD as media/113 and reads 'both of Madison Cty', 10 Apr 1822; Madison Will Book A admits no Hunter; four STRONG Jessamine negatives (N044-N047) say no; and routes_log.jsonl held not one Madison order-book route. The retired route 1 ('Hunter x Rentfroe marriage bond, Jessamine Co. KY c. 1815-1830') is STRUCTURALLY DEAD, not merely unworked: the bond has exactly two obligors, 'Tho.s [his mark] Hunter' and 'Peter Rentfroe', and no consent clause for a groom of about 22, so it cannot name his parents at any resolution.",
+   "routes_retired_17sep": [
+    "Hunter x Rentfroe marriage bond, Jessamine Co. KY c. 1815-1830 (FamilySearch 'Kentucky, County Marriages, 1797-1954', images)",
+    "Hunter estates / wills, Jessamine Co. 1800-1850 naming a son Thomas (FamilySearch 'Kentucky Probate Records, 1727-1990')",
+    "1810 / 1820 census Hunter households, Jessamine Co. (tallies; candidate fathers only)",
+    "deeds and guardianships, Jessamine Co. deed books"
+   ]
+  }
+ ],
+ "open_veins": [],
+ "line_names": [
+  "Thomas Hunter",
+  "Martha 'Mattie' Moore",
+  "Harry Stephens",
+  "Rebecca Birkinbine",
+  "Sally Kay Knotts - the whole maternal side (Knotts, Black, Brunton, Bently, Hutson, Garner ...)"
+ ],
+ "negatives_by_strength": {
+  "UNSTRUCTURED": 23,
+  "WEAK": 2,
+  "NONE": 4,
+  "PARTIAL": 4,
+  "STRONG": 5
+ },
+ "legacy_overclaims": [
+  "N019",
+  "N020",
+  "N034",
+  "N035",
+  "N037"
+ ]
+}
