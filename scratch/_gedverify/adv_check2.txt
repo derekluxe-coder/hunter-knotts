@@ -1,0 +1,26 @@
+2 SOUR lines total 115 -> distinct (person,source) pairs 81
+INDI with >=1 citation: 50 of 167
+uncited-with-docs: 96 | on ahn chart: 60 | collateral: 36
+of those, with NO BIRT/DEAT/BURI fact at all: 96
+their source_ids not present in sources.json: 0
+
+EXAMPLE P0032 Richmond Hunter ahn [32] docs 4
+   ged: 1 NAME Richmond /Hunter/
+   ged: 1 SEX M
+   ged: 1 FAMC @F0032@
+   ged: 1 FAMS @F0016@
+   DB doc: media/122_Richmond_Hunter_Estate_1904.jpeg @S15@ | READ · 122 Richmond Hunter
+   DB doc: media/146_1850_Jessamine_p_both_Hunter_households.jpg @S33@ | READ 15 Aug &#183; The whole sheet: dwelling 324 RICHMOND P. HUNTER and dwelling
+   DB doc: media/155_1850_Jessamine_Thomas_Hunter_dw325.jpg @S42@ | READ 15 Aug &#183; 1850 census, Jessamine Co., FIRST DIVISION, dwelling 325 &#82
+   DB doc: media/158_1948_Levi_L_Hunter_death_certificate.jpg @S45@ | CAPTURED 22 Aug &#183; LEVI L. HUNTER&#8217;S 1948 INDIANA DEATH CERTIFICATE (Re
+
+EXAMPLE P0035 Mary “Polly” Murphy ahn [35] docs 5
+   ged: 1 NAME Mary “Polly” /Murphy/
+   ged: 1 SEX F
+   ged: 1 FAMC @F0034@
+   ged: 1 FAMS @F0017@
+   DB doc: fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index @S171@ | INDEX, IMAGE PENDING (DEBT) &#183; THE 1855 MARRIAGE OF WILLIAM W. WALKER AND MA
+   DB doc: media/121_Walker_gravestone_WilliamW_MaryM.jpg @S14@ | WALKER monument, read at 3x and 8x on 1 Sep 2026. MOTHER · MARY M. · JULY 15, 18
+   DB doc: media/157_1917_Martha_E_Hunter_death_certificate.jpg @S44@ | CAPTURED 22 Aug &#183; Martha E. Hunter&#8217;s 1917 Indiana death certificate (
+   DB doc: media/267_Walker_Samuel_1944_Kentucky_death_certificate.jpg @S170@ | READ 3 Sep (controlled engine read, controls passed) &#183; SAMUEL WALKER&#8217;
+   DB doc: prose:card-narrative @S133@ | THE CARD NARRATIVES THEMSELVES. Facts written into the research prose of a card 

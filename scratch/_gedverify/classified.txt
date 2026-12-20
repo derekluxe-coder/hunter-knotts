@@ -1,0 +1,66 @@
+==== 1_SLASH_IN_NAME  (1) ====
+   L953   P0194  JSON='[G/H]ilbert Kilgore'  GED='[G/H]ilbert /Kilgore/'  # literal / breaks the delimiter pair
+
+==== 2_NEE  (11) ====
+   L712   P0140  JSON='Kunigunda Brünner, née Bäulein'  GED='Kunigunda Brünner, née /Bäulein/'  # née form; surname slot='Bäulein'
+   L718   P0142  JSON='Dorothea Glückert, née Hochrein'  GED='Dorothea Glückert, née /Hochrein/'  # née form; surname slot='Hochrein'
+   L721   P0143  JSON='Anna Bäumlein, née Seel'  GED='Anna Bäumlein, née /Seel/'  # née form; surname slot='Seel'
+   L724   P0144  JSON='Agnes Brünner, née Heinlein'  GED='Agnes Brünner, née /Heinlein/'  # née form; surname slot='Heinlein'
+   L793   P0152  JSON='Margaretha Brünner, née Schäffer'  GED='Margaretha Brünner, née /Schäffer/'  # née form; surname slot='Schäffer'
+   L801   P0135  JSON='Anna Brünner, née Bäulein'  GED='Anna Brünner, née /Bäulein/'  # née form; surname slot='Bäulein'
+   L810   P0154  JSON='Agatha Bäumlein, née Schewing'  GED='Agatha Bäumlein, née /Schewing/'  # née form; surname slot='Schewing'
+   L820   P0157  JSON='Anna Klöffel, née Brünner'  GED='Anna Klöffel, née /Brünner/'  # née form; surname slot='Brünner'
+   L831   P0163  JSON='Mildred Bybee, née Wright'  GED='Mildred Bybee, née /Wright/'  # née form; surname slot='Wright'
+   L864   P0175  JSON='Josephine Waits (née Walker)'  GED='Josephine Waits (née /Walker)/'  # née form; surname slot='Walker)'
+   L868   P0176  JSON='Anna Eades (née Walker)'  GED='Anna Eades (née /Walker)/'  # née form; surname slot='Walker)'
+
+==== 3_SUFFIX_AS_SURNAME  (3) ====
+   L74    P0010  JSON='George Dewey Mehling Sr.'  GED='George Dewey Mehling /Sr./'  # suffix 'Sr.' in surname slot
+   L486   P0060  JSON='John Murphy Jr'  GED='John Murphy /Jr/'  # suffix 'Jr' in surname slot
+   L571   P0077  JSON='John Murphey Sr'  GED='John Murphey /Sr/'  # suffix 'Sr' in surname slot
+
+==== 4_NOT_A_PERSON  (6) ====
+   L680   P0096  JSON='DISPUTED — Bybee father'  GED='DISPUTED — Bybee /father/'  # record-note title emitted as a personal name
+   L1005  P0127  JSON='Richmond Hunter, 44, of dwelling 324'  GED='Richmond Hunter, 44, of dwelling /324/'  # record-note title emitted as a personal name
+   L1036  P0170  JSON='The lost fifteen months of the Sterbebuch'  GED='The lost fifteen months of the /Sterbebuch/'  # record-note title emitted as a personal name
+   L1038  P0166  JSON='How the 03161 death index is built — and where its Brüner rows sit'  GED='How the 03161 death index is built — and where its Brüner rows /sit/'  # record-note title emitted as a personal name
+   L1040  P0167  JSON='The volume did not end at fiche 08 — fiches 09-12 identified'  GED='The volume did not end at fiche 08 — fiches 09-12 /identified/'  # record-note title emitted as a personal name
+   L1042  P0168  JSON='1703 marriage — machine re-read challenges one surname'  GED='1703 marriage — machine re-read challenges one /surname/'  # record-note title emitted as a personal name
+
+==== 5_DESCRIPTOR_AS_SURNAME  (5) ====
+   L692   P0115  JSON='Valentin Werb the elder'  GED='Valentin Werb the /elder/'  # descriptor tail; surname slot='elder'
+   L814   P0155  JSON='Joannes Brünner, shepherd of Humprechtshausen'  GED='Joannes Brünner, shepherd of /Humprechtshausen/'  # descriptor tail; surname slot='Humprechtshausen'
+   L817   P0156  JSON='Margaretha Brünner, wife of Joannes the shepherd'  GED='Margaretha Brünner, wife of Joannes the /shepherd/'  # descriptor tail; surname slot='shepherd'
+   L823   P0160  JSON='Joannes Brünner, shepherd of Humprechtshausen'  GED='Joannes Brünner, shepherd of /Humprechtshausen/'  # descriptor tail; surname slot='Humprechtshausen'
+   L834   P0164  JSON='Nicolaus Brünner, shepherd of Humprechtshausen'  GED='Nicolaus Brünner, shepherd of /Humprechtshausen/'  # descriptor tail; surname slot='Humprechtshausen'
+
+==== 6_PUNCT_IN_SURNAME  (6) ====
+   L384   P0044  JSON='Joseph Knott(s)'  GED='Joseph /Knott(s)/'  # surname slot='Knott(s)'
+   L388   P0045  JSON='Susanna Knott(s)'  GED='Susanna /Knott(s)/'  # surname slot='Knott(s)'
+   L864   P0175  JSON='Josephine Waits (née Walker)'  GED='Josephine Waits (née /Walker)/'  # surname slot='Walker)'
+   L868   P0176  JSON='Anna Eades (née Walker)'  GED='Anna Eades (née /Walker)/'  # surname slot='Walker)'
+   L949   P0193  JSON='Elizabeth [James]'  GED='Elizabeth /[James]/'  # surname slot='[James]'
+   L961   P0196  JSON='Eliza [Sherry?]'  GED='Eliza /[Sherry?]/'  # surname slot='[Sherry?]'
+
+==== 7_PAREN_MAIDEN_IN_GIVEN  (4) ====
+   L749   P0148  JSON='Margaret E. (Graves) Birkenbine'  GED='Margaret E. (Graves) /Birkenbine/'  # given slot='Margaret E. (Graves)'
+   L875   P0181  JSON="Felinda 'Filinda' (Johnson) Stephens"  GED="Felinda 'Filinda' (Johnson) /Stephens/"  # given slot="Felinda 'Filinda' (Johnson)"
+   L885   P0182  JSON='Louisa (—) Brunton'  GED='Louisa (—) /Brunton/'  # given slot='Louisa (—)'
+   L936   P0191  JSON='Perlina P. (Casey) Graves'  GED='Perlina P. (Casey) /Graves/'  # given slot='Perlina P. (Casey)'
+
+==== 8_NICKNAME_IN_GIVEN  (8) ====
+   L177   P0021  JSON='Martha "Mattie" Moore'  GED='Martha "Mattie" /Moore/'  # given slot='Martha "Mattie"'
+   L312   P0035  JSON='Mary “Polly” Murphy'  GED='Mary “Polly” /Murphy/'  # given slot='Mary “Polly”'
+   L424   P0050  JSON='A.J. “Andy” Walker'  GED='A.J. “Andy” /Walker/'  # given slot='A.J. “Andy”'
+   L468   P0057  JSON='Mary “Polly” Rentfroe'  GED='Mary “Polly” /Rentfroe/'  # given slot='Mary “Polly”'
+   L579   P0079  JSON='Johann “John Dolly” Dahle'  GED='Johann “John Dolly” /Dahle/'  # given slot='Johann “John Dolly”'
+   L598   P0082  JSON='Mary “Molly” Crumpler'  GED='Mary “Molly” /Crumpler/'  # given slot='Mary “Molly”'
+   L608   P0083  JSON='Cornelius “Neilly” Bybee'  GED='Cornelius “Neilly” /Bybee/'  # given slot='Cornelius “Neilly”'
+   L875   P0181  JSON="Felinda 'Filinda' (Johnson) Stephens"  GED="Felinda 'Filinda' (Johnson) /Stephens/"  # given slot="Felinda 'Filinda' (Johnson)"
+
+PERSONS WITH A WRONG SURNAME SLOT: 30
+['P0010', 'P0044', 'P0045', 'P0060', 'P0077', 'P0096', 'P0115', 'P0127', 'P0135', 'P0140', 'P0142', 'P0143', 'P0144', 'P0152', 'P0154', 'P0155', 'P0156', 'P0157', 'P0160', 'P0163', 'P0164', 'P0166', 'P0167', 'P0168', 'P0170', 'P0175', 'P0176', 'P0193', 'P0194', 'P0196']
+ADDITIONAL: surname right but given-name slot polluted: 11
+['P0021', 'P0035', 'P0050', 'P0057', 'P0079', 'P0082', 'P0083', 'P0148', 'P0181', 'P0182', 'P0191']
+TOTAL non-living: 163
+UNION misrepresented: 41

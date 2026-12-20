@@ -1,0 +1,31 @@
+=== [A] what the finding quotes (spec L2575-2577) ===
+2575: MULTIMEDIA_FILE_REFERENCE:=
+2576: {Size=1:30}
+2577: A complete local or remote file reference to the auxiliary data to be linked to the GEDCOM context. 
+2578: Remote reference would include a network address where the multimedia data may be obtained.
+
+=== [B] the ONLY gloss of {Size=} in the whole spec -- first para of the SAME section (L1905-1908) ===
+1905: Primitive Elements of the Lineage-Linked Form
+1906: The field sizes show the minimum recommended field length within a database that is constrained to fixed
+1907: length fields. The field sizes are in addition to the GEDCOM level and tag overhead. GEDCOM lines are
+1908: limited to 255 characters. However, the CONCatenation or CONTinuation tags can be used to expand a
+
+=== [C] grammar-components notation table: {braces} = OCCURRENCES, not size (L549-552) ===
+549: {braces}
+550: Indicates the minimum to maximum occurrences allowed for this structure or
+551: line— {Minimum:Maximum}. Note that minimum and maximum occurrence limits are defined
+552: relative to the enclosing superior line. This means that a required line (minimum = 1) is not
+553: required if the optional enclosing superior line is not present. Similarly, a line occurring only
+
+=== [D] the spec's actual NORMATIVE length caps ('must not exceed') (L258-263) ===
+258: !
+259: The length of the GEDCOM TAG is a maximum of 31 characters, with the first 15 characters
+260: being unique.
+261: !
+262: The total length of a GEDCOM line, including level number, cross-reference number, tag, value,
+263: delimiters, and terminator, must not exceed 255 (wide) characters.
+264: !
+
+=== [E] every occurrence of the phrase 'field size' in the spec ===
+1906: The field sizes show the minimum recommended field length within a database that is constrained to fixed
+1907: length fields. The field sizes are in addition to the GEDCOM level and tag overhead. GEDCOM lines are

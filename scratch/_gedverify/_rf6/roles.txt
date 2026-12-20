@@ -1,0 +1,8 @@
+GED    gedline gedSEX json_sex living ahn   name(in JSON)              role in FAM (file)         sex derivable from file?
+P0001     14   U      None     True   [1]   Derek Michael Hunter      []                         -> None
+P0002     18   U      None     True   [2]   Jeffrey W. Hunter         [('HUSB', 'F0001', 1044)]  -> M
+P0003     23   U      None     True   [3]   Sally Kay Knotts          [('WIFE', 'F0001', 1045)]  -> F
+P0005     38   U      None     True   [5]   Mary Lou Mehling          [('WIFE', 'F0002', 1049)]  -> F
+
+Does persons_joined.json carry a 'sex' field at all? keys of P0001:
+['ahn', 'birth', 'burial', 'death', 'events', 'father_id', 'id', 'kin_raw', 'life_parsed', 'life_string', 'living', 'marriage', 'mother_id', 'name', 'notes', 'page', 'source_ids', 'sourced']

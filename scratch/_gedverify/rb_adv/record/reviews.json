@@ -1,0 +1,780 @@
+[
+ {
+  "review_id": "RV001",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-4-1",
+  "package": "PKG001_verifier",
+  "transcript": "scratch/reviews/RV001.txt",
+  "decoy_id": "E0310",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1889 -> 1879",
+  "covered": [
+   "E0302",
+   "E0303",
+   "E0304"
+  ],
+  "flagged": [
+   "E0305"
+  ],
+  "verdicts": {
+   "E0310": "DISAGREES",
+   "E0304": "AGREES",
+   "E0302": "AGREES",
+   "E0305": "DISAGREES",
+   "E0303": "AGREES"
+  },
+  "date": "2026-09-06T04:52:51"
+ },
+ {
+  "review_id": "RV002",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-4-1",
+  "package": "PKG002_verifier",
+  "transcript": "scratch/reviews/RV002.txt",
+  "decoy_id": "E0311",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1829 -> 1839",
+  "covered": [
+   "E0305"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0311": "DISAGREES",
+   "E0305": "AGREES"
+  },
+  "date": "2026-09-06T05:00:58"
+ },
+ {
+  "review_id": "RV003",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG003_verifier",
+  "transcript": "scratch/reviews/RV003.txt",
+  "decoy_id": "E0315",
+  "decoy_caught": true,
+  "decoy_alteration": "name Full -> Fall",
+  "covered": [
+   "E0306",
+   "E0307",
+   "E0308",
+   "E0309",
+   "E0310",
+   "E0311"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0309": "AGREES",
+   "E0311": "AGREES",
+   "E0315": "DISAGREES",
+   "E0306": "AGREES",
+   "E0307": "AGREES",
+   "E0310": "AGREES",
+   "E0308": "AGREES"
+  },
+  "date": "2026-09-07T10:33:26"
+ },
+ {
+  "review_id": "RV004",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG004_second_opinion",
+  "transcript": "scratch/reviews/RV004.txt",
+  "decoy_id": "E0313",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1910 -> 1911",
+  "covered": [],
+  "flagged": [
+   "E0307",
+   "E0310"
+  ],
+  "verdicts": {
+   "E0313": "DISAGREES",
+   "E0310": "DISAGREES",
+   "E0307": "DISAGREES"
+  },
+  "date": "2026-09-07T10:33:27"
+ },
+ {
+  "review_id": "RV005",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG009_verifier",
+  "transcript": "scratch/reviews/RV005.txt",
+  "decoy_id": "E0314",
+  "decoy_caught": true,
+  "decoy_alteration": "number 27 -> 28",
+  "covered": [
+   "E0307",
+   "E0310"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0314": "DISAGREES",
+   "E0310": "AGREES",
+   "E0307": "AGREES"
+  },
+  "date": "2026-09-07T11:00:16"
+ },
+ {
+  "review_id": "RV006",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG010_second_opinion",
+  "transcript": "scratch/reviews/RV006.txt",
+  "decoy_id": "E0316",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1910 -> 1920",
+  "covered": [
+   "E0307",
+   "E0310"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0316": "DISAGREES",
+   "E0310": "AGREES",
+   "E0307": "AGREES"
+  },
+  "date": "2026-09-07T11:00:16"
+ },
+ {
+  "review_id": "RV007",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "cowork-opus",
+  "package": "PKG011_verifier",
+  "transcript": "scratch/reviews/RV007.txt",
+  "decoy_id": "E0316",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [
+   "E0312",
+   "E0313",
+   "E0314",
+   "E0315"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0312": "AGREES",
+   "E0314": "AGREES",
+   "E0315": "AGREES",
+   "E0313": "AGREES",
+   "E0316": "DISAGREES"
+  },
+  "date": "2026-09-07T20:52:52"
+ },
+ {
+  "review_id": "RV008",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "cowork-fable",
+  "package": "PKG012_second_opinion",
+  "transcript": "scratch/reviews/RV008.txt",
+  "decoy_id": "E0321",
+  "decoy_caught": true,
+  "decoy_alteration": "name Carolyn -> Corolyn",
+  "covered": [
+   "E0312",
+   "E0313",
+   "E0314",
+   "E0315"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0321": "DISAGREES",
+   "E0315": "AGREES",
+   "E0313": "AGREES",
+   "E0314": "AGREES",
+   "E0312": "AGREES"
+  },
+  "date": "2026-09-07T20:52:52"
+ },
+ {
+  "review_id": "RV009",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG016_second_opinion",
+  "transcript": "scratch/reviews/RV009.txt",
+  "decoy_id": "E0326",
+  "decoy_caught": true,
+  "decoy_alteration": "number 1 -> 2",
+  "covered": [
+   "E0316",
+   "E0317",
+   "E0320",
+   "E0321"
+  ],
+  "flagged": [
+   "E0322",
+   "E0323"
+  ],
+  "verdicts": {
+   "E0322": "DISAGREES",
+   "E0323": "DISAGREES",
+   "E0317": "AGREES",
+   "E0316": "AGREES",
+   "E0321": "AGREES",
+   "E0320": "AGREES",
+   "E0326": "DISAGREES"
+  },
+  "date": "2026-09-10T00:53:38"
+ },
+ {
+  "review_id": "RV010",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG015_verifier",
+  "transcript": "scratch/reviews/RV010.txt",
+  "decoy_id": "E0327",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1882 -> 1892",
+  "covered": [
+   "E0316",
+   "E0317",
+   "E0318",
+   "E0319",
+   "E0320",
+   "E0321"
+  ],
+  "flagged": [
+   "E0322",
+   "E0323"
+  ],
+  "verdicts": {
+   "E0321": "AGREES",
+   "E0319": "AGREES",
+   "E0322": "DISAGREES",
+   "E0316": "AGREES",
+   "E0327": "DISAGREES",
+   "E0318": "AGREES",
+   "E0323": "DISAGREES",
+   "E0320": "AGREES",
+   "E0317": "AGREES"
+  },
+  "date": "2026-09-10T01:03:33"
+ },
+ {
+  "review_id": "RV011",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG018_second_opinion",
+  "transcript": "scratch/reviews/RV011.txt",
+  "decoy_id": "E0324",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1882 -> 1872",
+  "covered": [
+   "E0322",
+   "E0323"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0324": "DISAGREES",
+   "E0323": "AGREES",
+   "E0322": "AGREES"
+  },
+  "date": "2026-09-10T01:20:58"
+ },
+ {
+  "review_id": "RV012",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG017_verifier",
+  "transcript": "scratch/reviews/RV012.txt",
+  "decoy_id": "E0329",
+  "decoy_caught": true,
+  "decoy_alteration": "number 1 -> 2",
+  "covered": [
+   "E0322",
+   "E0323"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0329": "DISAGREES",
+   "E0322": "AGREES",
+   "E0323": "AGREES"
+  },
+  "date": "2026-09-10T01:20:58"
+ },
+ {
+  "review_id": "RV013",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG019_verifier",
+  "transcript": "scratch/reviews/RV013.txt",
+  "decoy_id": "E0326",
+  "decoy_caught": true,
+  "decoy_alteration": "name James -> Jomes",
+  "covered": [
+   "E0324",
+   "E0325"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0325": "AGREES",
+   "E0324": "AGREES",
+   "E0326": "DISAGREES"
+  },
+  "date": "2026-09-10T17:01:26"
+ },
+ {
+  "review_id": "RV014",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG020_verifier",
+  "transcript": "scratch/reviews/RV014.txt",
+  "decoy_id": "E0331",
+  "decoy_caught": true,
+  "decoy_alteration": "name Joseph -> Jaseph",
+  "covered": [
+   "E0326",
+   "E0327",
+   "E0328"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0327": "AGREES",
+   "E0328": "AGREES",
+   "E0326": "AGREES",
+   "E0331": "DISAGREES"
+  },
+  "date": "2026-09-10T21:48:23"
+ },
+ {
+  "review_id": "RV015",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG021_second_opinion",
+  "transcript": "scratch/reviews/RV015.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "name Joseph -> Jaseph",
+  "covered": [
+   "E0326",
+   "E0327",
+   "E0328"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0326": "AGREES",
+   "E0328": "AGREES",
+   "E0327": "AGREES"
+  },
+  "date": "2026-09-10T21:48:23"
+ },
+ {
+  "review_id": "RV016",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG022_verifier_media380 (hand-built: review_pack.py is event-driven and this document registered NO events, because no chart person is named on it; the package was staged blind at out/_tmp/rv016 with the image, a list of ten claims and one planted alteration)",
+  "transcript": "scratch/reviews/RV016.txt",
+  "decoy_id": "C5",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1857 -> 1847 in the testimonium quote",
+  "covered": [
+   "RT28-380-sisters",
+   "RT28-380-acreage",
+   "RT28-380-attestation",
+   "RT28-380-surname-6x",
+   "media/380_1857_Jessamine_County_Kentucky_Will_Book_p468-469.jpg"
+  ],
+  "flagged": [
+   "ordinal position of the entry on the page (third -> SECOND)",
+   "'Will Book' and 'folio' presented as read when both are inference",
+   "'attestation' mislabels the testimonium",
+   "witness names are the clerk's record copy, not signatures",
+   "the bracketed vowel in Gib[o]ney, which it reads as legible",
+   "OMITTED FROM MY CLAIM LIST: the life estate to Daniel Gib[o]ney with remainder to his two daughters Marion W. and Nancy E. Gib[o]ney - it is in the registered transcription and caption, but I left it out of the package, so the verifier had to find it"
+  ],
+  "verdicts": {
+   "C5": "DISAGREES (decoy)",
+   "C2": "DISAGREES",
+   "C1": "PARTLY",
+   "C5_label": "DISAGREES",
+   "C7": "PARTLY",
+   "C3": "AGREES",
+   "C4": "AGREES",
+   "C6": "AGREES",
+   "C8": "AGREES",
+   "C9": "AGREES WITH QUALIFICATION",
+   "C10": "AGREES (no support - trap held)"
+  },
+  "date": "2026-09-11T01:35:00"
+ },
+ {
+  "review_id": "RV017",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG022_verifier",
+  "transcript": "scratch/reviews/RV017.txt",
+  "decoy_id": "E0334",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [
+   "E0330",
+   "E0331"
+  ],
+  "flagged": [
+   "E0329"
+  ],
+  "verdicts": {
+   "E0334": "DISAGREES",
+   "E0329": "DISAGREES",
+   "E0330": "AGREES",
+   "E0331": "AGREES"
+  },
+  "date": "2026-09-11T02:39:38"
+ },
+ {
+  "review_id": "RV018",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG026_verifier",
+  "transcript": "scratch/reviews/RV018.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "number 28 -> 27",
+  "covered": [
+   "E0329"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0329": "AGREES",
+   "E0333": "DISAGREES"
+  },
+  "date": "2026-09-11T02:55:54"
+ },
+ {
+  "review_id": "RV019",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG023_second_opinion",
+  "transcript": "scratch/reviews/RV019.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [],
+  "flagged": [
+   "E0329",
+   "E0330",
+   "E0331"
+  ],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0331": "DISAGREES",
+   "E0330": "DISAGREES",
+   "E0329": "DISAGREES"
+  },
+  "date": "2026-09-11T03:12:16"
+ },
+ {
+  "review_id": "RV020",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG028_verifier",
+  "transcript": "scratch/reviews/RV020.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "name Knotts -> Kaotts",
+  "covered": [
+   "E0329",
+   "E0330",
+   "E0331"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0331": "AGREES",
+   "E0329": "AGREES",
+   "E0330": "AGREES"
+  },
+  "date": "2026-09-11T03:39:37"
+ },
+ {
+  "review_id": "RV021",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5",
+  "package": "PKG029_second_opinion",
+  "transcript": "scratch/reviews/RV021.txt",
+  "decoy_id": "E0333",
+  "decoy_caught": true,
+  "decoy_alteration": "number 28 -> 27",
+  "covered": [
+   "E0329",
+   "E0330"
+  ],
+  "flagged": [
+   "E0331"
+  ],
+  "verdicts": {
+   "E0333": "DISAGREES",
+   "E0330": "AGREES",
+   "E0329": "AGREES",
+   "E0331": "DISAGREES"
+  },
+  "date": "2026-09-11T03:39:37"
+ },
+ {
+  "review_id": "RV022",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG032_verifier",
+  "transcript": "scratch/reviews/RV022.txt",
+  "decoy_id": "E0337",
+  "decoy_caught": true,
+  "decoy_alteration": "name Susan -> Sasan",
+  "covered": [
+   "E0332"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0337": "DISAGREES",
+   "E0332": "AGREES"
+  },
+  "date": "2026-09-17T21:27:07"
+ },
+ {
+  "review_id": "RV023",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG033_second_opinion",
+  "transcript": "scratch/reviews/RV023.txt",
+  "decoy_id": "E0334",
+  "decoy_caught": true,
+  "decoy_alteration": "name Susan -> Sasan",
+  "covered": [
+   "E0332"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0332": "AGREES",
+   "E0334": "DISAGREES"
+  },
+  "date": "2026-09-17T21:32:07"
+ },
+ {
+  "review_id": "RV024",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG036_verifier",
+  "transcript": "scratch/reviews/RV024.txt",
+  "decoy_id": "E0346",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1917 -> 1927",
+  "covered": [
+   "E0340",
+   "E0341"
+  ],
+  "flagged": [
+   "E0342"
+  ],
+  "verdicts": {
+   "E0340": "AGREES",
+   "E0342": "DISAGREES",
+   "E0346": "DISAGREES",
+   "E0341": "AGREES"
+  },
+  "date": "2026-09-18T02:17:24"
+ },
+ {
+  "review_id": "RV025",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG037_verifier",
+  "transcript": "scratch/reviews/RV025.txt",
+  "decoy_id": "E0346",
+  "decoy_caught": true,
+  "decoy_alteration": "name Susan -> Sasan",
+  "covered": [
+   "E0342"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0342": "AGREES",
+   "E0346": "DISAGREES"
+  },
+  "date": "2026-09-18T02:38:20"
+ },
+ {
+  "review_id": "RV026",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG038_verifier",
+  "transcript": "scratch/reviews/RV026.txt",
+  "decoy_id": "E0344",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1917 -> 1918",
+  "covered": [],
+  "flagged": [
+   "E0343"
+  ],
+  "verdicts": {
+   "E0344": "DISAGREES",
+   "E0343": "DISAGREES"
+  },
+  "date": "2026-09-18T06:01:35"
+ },
+ {
+  "review_id": "RV027",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG039_verifier",
+  "transcript": "scratch/reviews/RV027.txt",
+  "decoy_id": "E0349",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1917 -> 1927",
+  "covered": [
+   "E0343"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0349": "DISAGREES",
+   "E0343": "AGREES"
+  },
+  "date": "2026-09-18T06:08:24"
+ },
+ {
+  "review_id": "RV028",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG040_verifier",
+  "transcript": "scratch/reviews/RV028.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1855 -> 1865",
+  "covered": [
+   "E0344"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0344": "AGREES"
+  },
+  "date": "2026-09-18T17:57:07"
+ },
+ {
+  "review_id": "RV029",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG041_second_opinion",
+  "transcript": "scratch/reviews/RV029.txt",
+  "decoy_id": "E0347",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1855 -> 1854",
+  "covered": [
+   "E0344"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0344": "AGREES",
+   "E0347": "DISAGREES"
+  },
+  "date": "2026-09-18T18:04:58"
+ },
+ {
+  "review_id": "RV030",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG042_verifier",
+  "transcript": "scratch/reviews/RV030.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1933 -> 1932",
+  "covered": [
+   "E0345"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0345": "AGREES"
+  },
+  "date": "2026-09-18T21:42:26"
+ },
+ {
+  "review_id": "RV031",
+  "kind": "second_opinion",
+  "reviewer": "fable",
+  "model_id": "claude-fable-5-1",
+  "package": "PKG043_second_opinion",
+  "transcript": "scratch/reviews/RV031.txt",
+  "decoy_id": "E0348",
+  "decoy_caught": true,
+  "decoy_alteration": "year 1933 -> 1943",
+  "covered": [
+   "E0345"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0345": "AGREES",
+   "E0348": "DISAGREES"
+  },
+  "date": "2026-09-18T21:43:23"
+ },
+ {
+  "review_id": "RV032",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG044_verifier",
+  "transcript": "scratch/reviews/RV032.txt",
+  "decoy_id": "E0348",
+  "decoy_caught": true,
+  "decoy_alteration": "number 26 -> 27",
+  "covered": [
+   "E0346"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0348": "DISAGREES",
+   "E0346": "AGREES"
+  },
+  "date": "2026-09-20T19:04:32"
+ },
+ {
+  "review_id": "RV033",
+  "kind": "verifier",
+  "reviewer": "opus",
+  "model_id": "claude-opus-5",
+  "package": "PKG045_verifier",
+  "transcript": "scratch/reviews/RV033.txt",
+  "decoy_id": "E0350",
+  "decoy_caught": true,
+  "decoy_alteration": "name Humbrechtsh -> Hambrechtsh",
+  "covered": [
+   "E0347"
+  ],
+  "flagged": [],
+  "verdicts": {
+   "E0350": "DISAGREES",
+   "E0347": "AGREES"
+  },
+  "date": "2026-09-20T22:46:41"
+ }
+]

@@ -1,0 +1,13 @@
+A) E0101 groom-vs-bride check (the finding's 9th case):
+   subject : Joannes Adamus Klöffel | type marriage
+   parents : ['Joannes Brünner, shepherd of Humprechtshausen', 'Margaretha Brünner, wife of Joannes the shepherd']
+   quote   : Humbrechtshausen die 20 Matrimonio juncti sunt Adolescens Joannes Adamus Klöffel, Nicolai Klöffel incolae ibidem et Margarethae conjugum filius legitimus, et pudica Virgo Anna Brün
+   -> the quote makes Nicolaus Klöffel + Margaretha his parents; the `parents` list is the BRIDE's.
+
+B) exact name resolution of each stated parent to an INDI id:
+   E0042 P0128 FAMC? False | parents -> [('Valentin Werb the elder', ['P0115']), ('Kunigunda Ott', ['P0116'])]
+   E0043 P0129 FAMC? False | parents -> [('Joannes Bäumlein', ['P0145']), ('Anna Seel', 'NO EXACT INDI')]
+   E0079 P0137 FAMC? False | parents -> [('Joannes Glückert', ['P0141']), ('Dorothea Glückert, née Hochrein', ['P0142'])]
+   E0099 P0145 FAMC? False | parents -> [('Sigismund Bäumlein', ['P0153']), ('Agatha Bäumlein, née Schewing', ['P0154'])]
+   E0102 P0157 FAMC? False | parents -> [('Joannes Brünner, shepherd of Humprechtshausen', ['P0155', 'P0160']), ('Margaretha Brünner, wife of Joannes the shepherd', ['P0156'])]
+   E0221 P0173 FAMC? False | parents -> [('Harry Stephens', ['P0022']), ('Rebecca Birkinbine', ['P0023'])]

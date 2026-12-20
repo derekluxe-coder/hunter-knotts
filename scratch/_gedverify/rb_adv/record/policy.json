@@ -1,0 +1,191 @@
+{
+  "_comment": "MACHINE-READ POLICY (5 Sep 2026, Derek: 'wherever there's prose, hard code it'). Every number and list here is read by a check in rules/checks/ and by integrity.py; NEXT_SESSION.md points at this file instead of restating it. Edit only on Derek's word, and only through a publish that stays READY.",
+  "cutoffs": {
+    "_comment": "The new gates apply to work registered AFTER these ids. Everything at or before them is grandfathered (it was written before the gates existed) and is listed as debt by tools/build_ledger.py. Set at integration; never moved forward to skip a gate.",
+    "event_id_after": "E0301",
+    "media_number_after": 341,
+    "negative_id_after": "N042",
+    "set_on": "2026-09-06T00:29:32",
+    "set_by": "tools/set_gate_cutoffs.py --confirm (integration; gates not yet in use)",
+    "history": [
+      {
+        "event_id_after": "E0266",
+        "media_number_after": 327,
+        "negative_id_after": "N040",
+        "set_on": "2026-09-05"
+      }
+    ]
+  },
+  "identity": {
+    "_comment": "Check N (rules/checks/check_identity.py). A CONFIRMED event after the cutoff that cites a document about a chart person needs an identity block in record/identities.json for that (person, document) pair: the facts that make THIS record about THIS person, each traceable to a cited source. 'Same name is not same person' is the non-name requirement.",
+    "min_facts": 3,
+    "min_non_name_facts": 1,
+    "fact_types": [
+      "name",
+      "date",
+      "place",
+      "relationship",
+      "occupation",
+      "other"
+    ],
+    "thin_below_facts": 4,
+    "thin_below_non_name_facts": 2,
+    "exempt_event_types": [
+      "method_finding",
+      "date_correction",
+      "CORRECTION",
+      "identity_statement"
+    ]
+  },
+  "review": {
+    "_comment": "Check O (rules/checks/check_review.py). A second, fresh model reviews before a publish. REQUIRED for every CONFIRMED event after the cutoff whose type is a link, or that meets any escalation condition below; and every new event with a quote must be covered by a verifier review. The reviewer proves itself on a planted decoy (a deliberately altered item in its package): a review that misses the decoy is VOID, exactly as a reader that fails a control word is.",
+    "link_types": [
+      "parentage",
+      "marriage",
+      "identity_statement",
+      "index_entry"
+    ],
+    "escalate_when": {
+      "identity_thin": true,
+      "reading_has_unresolved_letters": true,
+      "single_source": true,
+      "open_conflict_on_person": true
+    },
+    "reviewer_models_allowed": [
+      "opus",
+      "fable"
+    ],
+    "verifier_model": "opus",
+    "second_opinion_model": "fable",
+    "transcript_dir": "scratch/reviews"
+  },
+  "routes": {
+    "_comment": "Check P (rules/checks/check_route_log.py). RESUME rule 10b as data: every document registered after the cutoff carries route_id + captured (ISO time); the route entry in record/routes_log.jsonl must be timestamped BEFORE the capture and must say which record, held by whom, and why it can answer the question (or declare itself a hypothesis with confirm_if / kill_if).",
+    "log": "record/routes_log.jsonl",
+    "required_source_fields": [
+      "route_id",
+      "captured"
+    ]
+  },
+  "readers": {
+    "_comment": "Check Q (rules/checks/check_reader_policy.py). A reading of HANDWRITING registered after the cutoff names its engine targets; the engine ledger (scratch/vision_test/engine/runs.json) must show passing runs by every required reader for each target. Forbidden readers' votes do not count. Typed and printed text is read by the orchestrator at magnification with the OCR cross-check and needs no engine target.",
+    "required_readers_handwriting": [
+      "cowork-opus",
+      "cowork-fable"
+    ],
+    "forbidden_readers_decisive": [
+      "claude-sonnet",
+      "cowork-sonnet"
+    ],
+    "bulk_scan_readers": [],
+    "hand_values": [
+      "handwritten",
+      "typed",
+      "printed",
+      "mixed"
+    ],
+    "external_reader_candidates": {
+      "zcode-glm": {
+        "what": "z.ai ZCode desktop app as an external blind reader (family glm) - a second model family for tier A; earns votes on control words like any reader; never a writer; never on a schedule.",
+        "mode": "COURIER ONLY: reading_engine.py ask --reader zcode-glm writes courier_paste.txt; Derek pastes it into the ZCode desktop app, saves the whole reply as transcript.txt, runs answer. The reply must carry a SEEN BY line or the run is VOID.",
+        "facts_from_zcode_report_2026-09-05": [
+          "zcode 0.16.5; CLI engine is node \"C:\\Program Files\\ZCode\\resources\\glm\\zcode.cjs\" with --prompt/-p, --attach, --cwd, --mode, --max-turns, --allowed-tools, --json; no --model flag",
+          "every headless run fails before the prompt executes: 'Model config is missing. Create C:\\Users\\derek\\.zcode\\cli\\config.json with an explicit model provider' - schema unknown; adding a model key did not help",
+          "core model GLM-5.3 (zai-coding-plan endpoint) is TEXT-ONLY per the on-disk catalog; images never inline (Read uploads to a z.ai CDN and returns a URL; inline cap 200 KiB)",
+          "the app's analyze_image tool (a GLM-V vision model, remote-URL input) read a clean printed test JPG letter-perfectly; 18th-century handwriting UNTESTED",
+          "ZCode edited C:\\Users\\derek\\.zcode\\cli\\config.json (backup config.json.bak-20260905-visiontest) and left a test JPG in %TEMP%; nothing in the repo touched"
+        ],
+        "proven_on_handwriting": false,
+        "headless_invocation": null,
+        "facts_verified_on_laptop_2026-09-05": [
+          "C:\\Users\\derek\\.zcode\\v2\\tasks-index.sqlite table automations holds ONE row: 'Oct 1 - Transkribus credit reset check', cron 0 9 1 10 * (2026-10-01 13:00Z), enabled, never run; its prompt says to work in C:\\Users\\derek\\hunter-knotts and run python publish.py - i.e. ZCode on a timer running the pipeline; to be deleted through ZCode's own UI at the integration window and verified gone",
+          "table automation_runs: the retired 6-hourly automation fired 2026-09-04 12:00Z, 18:00Z, 2026-09-05 00:00Z, 06:00Z, 12:00Z, 18:00Z (all 'succeeded'); its automations row no longer exists, so nothing fires again",
+          "cli\\config.json restored from config.json.bak-20260905-visiontest (md5 991065c6a24c38408df311089d7bb44b, 842 bytes) on 5 Sep 2026 20:27Z; the only difference had been the added model.main block"
+        ]
+      }
+    },
+    "offsite_upload_ok": true,
+    "_offsite_upload_ok": "Derek's decision, not a session's: may a crop of a record image be uploaded to a third-party server so a reader there can see it? ZCode's vision path (below) does exactly that. false = reading_engine.py refuses to build a zcode-glm run. Set true only on Derek's word, in this file (the tool ledger reports the change).",
+    "_offsite_upload_ok_set_true_2026-09-16": "Set TRUE on Derek's word, 16 Sep 2026, asked and answered explicitly in session. Reason: his 16 Sep lane order stands up an open-weights reader lane (Qwen3-VL via DeepInfra, tools/ow_reader.py) whose every read is by definition an offsite upload, and part 5 of that order requires a calibration over control-card crops before the policy may trust the lane. He was offered a narrower control-cards-only flag and chose the existing full-scope flag instead. NOTE THE SIDE EFFECT, which he was told before choosing: this same flag also un-gates the zcode-glm COURIER reader in reading_engine.py, so that path is now buildable too - it remains courier-only and 'never a required reader' under roles.zcode, which is unchanged. ALSO RECORDED: the 16 Sep Qwen tryout had already uploaded 50 record crops while this flag was false. reading_engine.py enforces the gate; the tryout script ran outside it, so the gate existed and only one tool honoured it. Closed the same session - tools/offsite_gate.py is now the single shared check every image-sending tool calls.",
+    "banned_readers": [
+      "claude-sonnet",
+      "cowork-sonnet"
+    ],
+    "banned_on": "2026-09-05T16:45:00",
+    "_banned_readers": "Derek, 5 Sep 2026 ~16:45 ET: 'Yes, let's remove Sonnet.' reading_engine.py refuses to ask a banned reader; its past votes count for nothing in the consensus tally; check Q treats a banned reader like a forbidden one; any run by a banned reader dated after banned_on is reported (a session that did not know) and may never be cited. No bulk tier exists any more: index sweeps run at a strong reader or they do not run.",
+    "_bulk_scan_readers": "empty since 5 Sep 2026: Sonnet removed on Derek's word; there is no cheap tier",
+    "control_cards": {
+      "status": "OPTIONAL since 17 Sep 2026, on Derek's word",
+      "why": "They are unobtainable on whole classes of document, which was measured rather than argued: on a printed form a clearance sweep systematically selects the printed TYPOGRAPHY, because form type is well spaced while the handwriting is crammed between ruled lines - so the metric works and the candidate pool is wrong. Two Indiana death certificates in two different registrars' hands failed this way (media/382 sheet-wide, media/384 across six rejected candidates), and on a Kentucky will book the clerk's lines interleave so a rectangle cannot isolate a word. The requirement had become the single largest source of halts: 397 work-ledger items sat prepped and 0 certified for six days behind it. 22.14(1) also found the control gate REWARDS GUESSING - a reader that honestly refuses to guess voids the run while one that commits to a plausible error passes.",
+      "what_is_unchanged": "The two required reader families for handwriting, blind folders with neutral filenames, one vote per reader per target, a --new-evidence reason to re-ask, disagreements recorded VERBATIM and never averaged, and an eye on the image as tiebreak. Those are what make a reading trustworthy and none of them is relaxed.",
+      "how_it_is_kept_honest": "A run with no control card is recorded with uncontrolled=true and controls_offered=0, the engine prints UNCONTROLLED READ instead of CONTROLS PASSED, and check_reader_policy surfaces it on every passing line. Accepted, never invisible. Before this change all({}) was silently True, so control-free runs already passed while claiming their controls had passed.",
+      "still_use_them_when": "the document offers a clean same-hand isolated word - a calibrated read is better than an uncalibrated one. This makes them a tool, not a gate.",
+      "where_agreement_is_weaker": "THE RISK THIS CHANGE ACCEPTS, NAMED SO NO SESSION HAS TO REDISCOVER IT. A control card was the only mechanism that tested whether a reader could read a given hand AT ALL. Without one, the whole weight falls on the two families AGREEING - and two readers can agree on the same plausible-but-wrong word. Agreement is therefore WEAKEST, and a control should still be cut if the page can supply one, when: (a) the script is not English cursive - 18th-century German Kurrent above all, where the corpus's own history is of readers converging on familiar names; (b) the two families have previously DISPUTED this same hand, which is evidence the hand defeats at least one of them; (c) the target is a NAME with no printed label fixing its role, so context cannot corroborate the reading; (d) the reading would carry a CONFIRMED link on a single source. WHAT MAKES AN UNCONTROLLED READ SAFE ENOUGH, and it is not nothing: the printed form labels fix what each value MEANS, the two families must agree with disagreements recorded verbatim, and check O independently requires BOTH a verifier and a second-opinion review for any CONFIRMED link - each carrying a planted decoy that a reviewer must catch or be voided. On 17 Sep those two reviews caught three real defects the blind reads had not, so that backstop is doing work, not decorating."
+    }
+  },
+  "roles": {
+    "_comment": "Who does what. The orchestrator's own model is chosen by Derek (session picker / scheduled-task setting) and is never changed by a session.",
+    "orchestrator": "chosen by Derek",
+    "blind_reader_handwriting": "one cowork-opus + one cowork-fable per target (two votes)",
+    "bulk_scan_finding_aid": "NONE - Sonnet removed on Derek's word, 5 Sep 2026 (a cheap 'nothing here' can never be allowed to close a lead); sweeps run at opus/fable with controls or not at all",
+    "verifier_before_publish": "opus (fresh subagent, blind to the drafting)",
+    "second_opinion_on_links_and_grey_calls": "fable (fresh subagent)",
+    "route_designer_for_stuck_slots": "fable",
+    "lane_b_free_archive_research": "opus",
+    "zcode": "external COURIER reader only (desktop app; Derek pastes courier_paste.txt, brings the reply back) - third vote from a second model family, never a required reader, refused while readers.offsite_upload_ok is false; never writes record/, never runs publish.py or git, never on a timer"
+  },
+  "schedule": {
+    "_comment": "tools/growth_queue.py orders the work: ROUND-ROBIN across Derek's priority lines (the top open slot of each line in turn, then the second of each, ...), then the rest of the chart nearest generation first. STANDING digs get a fixed slice of every run before the queue. VEINS (record/veins.json) are resources to exhaust; their open units print with the queue. tools/night_report.py shows, per line, what was attempted and what came of it.",
+    "round_robin": true,
+    "standing_minutes_first": true,
+    "night_hours_et": [
+      1,
+      7
+    ],
+    "publish_every_minutes": 90,
+    "target_slots_per_run": 5,
+    "one_night_owner": "before scheduling a night run a session lists existing triggers and runner activity (tools/night_owner.py); if any night owner exists it does not schedule another; at 1 AM the run stands down if the runner shows activity in the last 45 minutes."
+  },
+  "negatives": {
+    "_comment": "Check R (5 Sep 2026, Derek: a wrong 'nothing here' from a cheap model must never close a lead). A negative's verdict is COMPUTED from controlled strong reads on every unit; the result text must begin with that header; categorical phrases are refused unless STRONG; every negative lists what would reopen it. Sonnet and OCR passes make a unit 'scanned', never 'read'.",
+    "strong_readers": [
+      "claude-opus",
+      "cowork-opus",
+      "cowork-fable"
+    ],
+    "scan_only_readers": [
+      "ocr",
+      "text-titan",
+      "claude-sonnet (banned 5 Sep 2026)",
+      "cowork-sonnet (banned 5 Sep 2026)"
+    ],
+    "min_strong_readers_per_unit": 1,
+    "min_strong_readers_closing": 2,
+    "min_area_fraction": 0.98,
+    "categorical_phrases": [
+      "^\\s*NEGATIVE\\b",
+      "\\bno \\w+ (?:cell|entry|record|row|notice|mention) exists\\b",
+      "\\bdoes not exist\\b",
+      "\\bnowhere\\b",
+      "\\bexhausted\\b",
+      "\\bnone exists\\b",
+      "\\bnot anywhere\\b",
+      "\\bno such\\b",
+      "\\bconclusively\\b",
+      "\\bdefinitively\\b",
+      "\\bruled out\\b",
+      "\\bcannot be (?:in|there|here)\\b",
+      "\\bclosed\\b"
+    ],
+    "reopen_when_required": true
+  },
+  "closures": {
+    "_comment": "The four ways an ahn slot may close. Added 17 Sep 2026 on Derek's word, after measurement showed the chart had not gained a person since 10 Sep or an event since 11 Sep, with ZERO queue-ledger movements in the project's life.",
+    "FILLED": "a registered document names the relationship for that person (event id, E....)",
+    "CLOSED": "a logged negative enumerates every unit of a record series (N...)",
+    "BLOCKED": "an identity/blocker record names what stops it (ID...)",
+    "CONCLUDED": "a GRADED CONCLUSION (GC...) - a written argument citing at least two registered documents, naming at least one excluded alternative with its reason, and stating what would overturn it. Graded PROBABLE, never CONFIRMED; withdrawable. tools/conclude.py owns the definition and refuses every thin path; tools/queue_ledger.py re-validates it at the moment of closing so a conclusion cannot be weakened after the slot has shut. A PROBABLE person IS rendered distinctly on both sites: tier code 'p' carries the stamp classes st-p / tt-p, styled ochre (#E4B45E) against CONFIRMED's green (#8FD0AF), with a matching entry in the chart legend - so a reasoned conclusion can never be mistaken on the page for a documented fact.",
+    "probable_may_now_extend_the_chart": "ONLY when backed by a valid GC. The old rule 'PROBABLE links never extend the chart' is superseded to exactly that extent and no further: an ungrounded PROBABLE still extends nothing, and a member tree or a plausible name still extends nothing, ever.",
+    "CONCLUDED_status": "STATUS AS OF 17 SEP, all of it measured: the close path HAS been exercised end to end on a throwaway COPY of record/, so the real hash-chained ledger was never written (scratch/_s18/test_gc_endtoend.py) - a well-formed conclusion is accepted with action word CONCLUDED, an intact chain and the slot removed from open_slots, and a one-document conclusion is REFUSED at close time. Ten refusal paths in conclude.py and eight close-time cases are separately break-tested. Rendering is confirmed distinct (see above). A CORRECTION TO MY OWN CORRECTION, recorded because the sequence matters more than the conclusion: earlier today I wrote into this policy that the 'rendered distinctly' promise was WITHDRAWN AS UNVERIFIED, after grepping the published page for a CSS class named '.probable' and finding none. The classes are st-p and tt-p. The promise was true and I had put a false statement into the record while trying to be careful about an unverified one. Caught by checking the actual stylesheet instead of guessing the selector. THE LESSON IS THE PROJECT'S OWN: a check that looks for the wrong thing reports absence, and absence of evidence got written down as evidence of absence."
+  }
+}

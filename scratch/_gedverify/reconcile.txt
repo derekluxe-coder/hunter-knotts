@@ -1,0 +1,26 @@
+=== where the 130 birth/death/burial source references go ===
+   115  EMITTED as 2 SOUR
+     7  event lost to best() - a rival event won
+     7  no fact emitted (best() returned None - event has no date)
+     1  event has no resolvable person
+  total 130
+
+events lost to best():
+    ('P0008', 'Eldo Kern Hunter', 'death', 'E0014', '1940', ['media/167_Eldo_K_Hunter_gravestone_Salem.jpg'])
+    ('P0126', 'Ada Zoner Hunter', 'death', 'E0022', '1918', ['media/166_Ada_Z_Hunter_gravestone_Salem.jpg'])
+    ('P0125', 'Clara L. Hunter', 'death', 'E0023', '1900', ['media/164_Clara_L_Hunter_gravestone_Salem.jpg'])
+    ('P0010', 'George Dewey Mehling Sr.', 'birth', 'E0085', '1898-03-02', ['familysearch:1918-Mehling-Stephens-marriage'])
+    ('P0147', 'Nathaniel Birkenbine', 'birth', 'E0114', '1848/1849', ['media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg'])
+    ('P0148', 'Margaret E. (Graves) Birkenbine', 'birth', 'E0116', '1856', ['media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg'])
+    ('P0083', 'Cornelius “Neilly” Bybee', 'death', 'E0186', '1837/1855', ['media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg'])
+
+events with no fact (no date):
+    ('P0008', 'Eldo Kern Hunter', 'burial', 'E0015')
+    ('P0038', 'Thomas Bybee Jones', 'burial', 'E0131')
+    ('P0029', 'Hazel M. Walker', 'death', 'E0141')
+    ('P0075', 'Thomas Reynolds', 'burial', 'E0148')
+    ('P0081', 'Matthew Jones', 'burial', 'E0151')
+    ('P0082', 'Mary “Molly” Crumpler', 'burial', 'E0152')
+    ('P0054', 'Myra McDermott', 'burial', 'E0153')
+
+b/d/bur events with no resolvable person: 1 ['E0208']

@@ -1,0 +1,16 @@
+1) structural MARR lines: 0
+   total lines containing "MARR": 14
+   of those, on a "1 TITL" line: 11
+   of those, on a "2 FILE" line: 3
+2) tags inside FAM records: {'HUSB': 65, 'WIFE': 61, 'CHIL': 72}
+3) person marriage objects: 34 with date: 34 distinct (date,prec): 29
+   precision: Counter({'day': 30, 'year': 3, 'month': 1})
+   claimed five: [('P0010', '1918-02-02', 'day'), ('P0012', '1929-07-14', 'day'), ('P0022', '1896-01-27', 'day'), ('P0024', '1904-08-10', 'day'), ('P0034', '1855-06-28', 'day')]
+   any of these people suppressed as living? []
+4) events type=marriage: 38 with date: 38
+5) distinct marriage dates emitted as a DATE line anywhere: 0 / absent: 29
+6) FAM records parsed: 65
+   marriage facts whose couple is an existing FAM (by spouse_id): 0
+   sample marriage object: {"date": "1918-02-02", "precision": "day", "place": "Anderson, Madison County, Indiana", "confidence": "CONFIRMED", "sources": ["familysearch:1918-Mehling-Stephens-marriage"], "event_id": "E0083"}
+7) NOTE lines: 0
+   SOUR pointers inside FAM records: 0

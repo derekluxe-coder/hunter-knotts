@@ -1,0 +1,16 @@
+persons_joined 167 sources 300
+record links via persons_joined.source_ids: 441
+record links via sources.json .people: 441
+ged INDI records: 167  FAM: 65
+ged distinct person<->doc links: 81
+ged SOUR pointer lines total: 115
+INDI with >=1 SOUR: 50 of 167 -> WITHOUT: 117
+SOUR ptr lines inside FAM: 0
+SOUR records referenced by nothing: 233 of 300
+sourced=true persons: 147 ; of those with NO SOUR in ged: 97
+sample: [('P0001', 1), ('P0006', 2), ('P0012', 1), ('P0015', 2), ('P0019', 1), ('P0024', 2)]
+DROPPED links (record - ged): 360
+ged links not present in record links: [] 0
+living/suppressed: 4 ['P0001', 'P0002', 'P0003', 'P0005']
+missing that are living: ['P0001']
+level-2 SOUR by parent tag: {'BIRT': 43, 'DEAT': 52, 'BURI': 20}

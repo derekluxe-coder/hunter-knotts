@@ -1,0 +1,24 @@
+TITL lines: 299
+TITL ending in U+2026 ellipsis (truncated): 268
+TITL containing U+2026 anywhere: 268
+sources whose collapsed caption >200 chars: 268
+total caption characters discarded by truncation: 150360
+mean chars lost per truncated caption: 561.0
+longest original caption: 8187
+
+=== captions containing newline/tab (collapsed) ===
+count: 0
+
+=== sources with NO caption (TITL falls back to the id) ===
+count: 0 []
+
+=== duplicate TITL text across different @S@ ids ===
+distinct TITL strings: 297 | TITL strings used more than once: 2 | SOUR records sharing a TITL with another: 4
+
+  x2  CAPTURED 5 Sep 2026 (night shift, lane A; FamilySearch viewer screenshot) · 1850 U.S. CENSUS, Jefferson Township, Henry County, Indiana, sheet stamped
+        @S231@ -> media/323_1850_census_Jefferson_Twp_Henry_IN_p386_full.jpg
+        @S232@ -> media/324_1850_census_Jefferson_Twp_Henry_IN_lines1-25_Birkinbine_hh42_detail.jpg
+
+  x2  CAPTURED 8 Sep 2026 03:35 ET at native resolution (research browser, tile capture, scratch/night2/rb_batch.py) from Ancestry collection 9066 browse, J
+        @S272@ -> media/366_1851_final_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p328_distributees.jpg
+        @S273@ -> media/367_1851_settlement_Samuel_Hunter_estate_Jessamine_KY_Will_Book_H_p329_certificate.jpg

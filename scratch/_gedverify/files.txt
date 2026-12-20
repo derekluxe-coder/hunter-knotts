@@ -1,0 +1,30 @@
+   0/299  resolving "2 FILE <id>" against record/ (dir of the .ged itself)
+   0/299  resolving "2 FILE <id>" against out/ (dir of out/hunter-knotts.ged)
+   0/299  resolving "2 FILE <id>" against deploy/main/record/ (dir of that copy)
+ 266/299  resolving "2 FILE <id>" against deploy/main/ (one level up)
+ 266/299  resolving "2 FILE <id>" against deploy/share/
+   0/299  resolving "2 FILE <id>" against repo root
+
+misses under deploy/main: 33 ['media/census_1950_ed3442_sh24.jpg', 'familysearch:ark:/61903/1:1:MH9K-1Z8', 'familysearch:ark:/61903/1:1:XFWW-2T1', 'familysearch:1918-Mehling-Stephens-marriage', 'familysearch:1900-census-Lydia-Black-Harrison-Delaware', 'familysearch:1904-Knotts-Black-marriage', 'familysearch:findagrave-Lydia-Lenora-Black-Knotts', 'familysearch:1929-Knotts-Brunton-marriage', 'familysearch:1910-census-Brunton-Harrison-Delaware', 'familysearch:findagrave-Evaline-Louise-Brunton-Knotts']
+
+sources flagged on_server: 269
+sources flagged image_pending: 22
+sources with id==IMAGE_NOT_YET_CAPTURED-ish / no media prefix: ['familysearch:ark:/61903/1:1:MH9K-1Z8', 'familysearch:ark:/61903/1:1:XFWW-2T1', 'familysearch:1918-Mehling-Stephens-marriage', 'familysearch:1900-census-Lydia-Black-Harrison-Delaware', 'familysearch:1904-Knotts-Black-marriage', 'familysearch:findagrave-Lydia-Lenora-Black-Knotts', 'familysearch:1929-Knotts-Brunton-marriage', 'familysearch:1910-census-Brunton-Harrison-Delaware', 'familysearch:findagrave-Evaline-Louise-Brunton-Knotts', 'familysearch:1951-Grover-Knotts-Smith-marriage', 'prose:card-narrative', 'prose:Jessamine-KYGenWeb-marriage-transcription', 'derek:23andMe-raw-mitochondrial-calls', 'nara:RW-pension-W8184-Neilly-Bybee', 'matricula:03159-marriage-f04_0031', 'matricula:03159-marriage-f04_0011', 'derek:23andMe-raw-y-calls', 'matricula:03160-deaths-08_0025-08_0026-tt2', 'fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index', 'derek:ftdna-familyfinder-B1292028']
+count not starting with media/: 27
+
+emitted FILE whose source is NOT on_server: 31
+    media/census_1950_ed3442_sh24.jpg | image_pending= True | captured= None
+    familysearch:ark:/61903/1:1:MH9K-1Z8 | image_pending= False | captured= None
+    familysearch:ark:/61903/1:1:XFWW-2T1 | image_pending= True | captured= None
+    familysearch:1918-Mehling-Stephens-marriage | image_pending= True | captured= None
+    familysearch:1900-census-Lydia-Black-Harrison-Delaware | image_pending= False | captured= None
+    familysearch:1904-Knotts-Black-marriage | image_pending= True | captured= None
+    familysearch:findagrave-Lydia-Lenora-Black-Knotts | image_pending= True | captured= None
+    familysearch:1929-Knotts-Brunton-marriage | image_pending= True | captured= None
+    familysearch:1910-census-Brunton-Harrison-Delaware | image_pending= False | captured= None
+    familysearch:findagrave-Evaline-Louise-Brunton-Knotts | image_pending= True | captured= None
+    familysearch:1951-Grover-Knotts-Smith-marriage | image_pending= True | captured= None
+    prose:card-narrative | image_pending= True | captured= None
+    prose:Jessamine-KYGenWeb-marriage-transcription | image_pending= True | captured= None
+    derek:23andMe-raw-mitochondrial-calls | image_pending= True | captured= None
+    nara:RW-pension-W8184-Neilly-Bybee | image_pending= False | captured= None

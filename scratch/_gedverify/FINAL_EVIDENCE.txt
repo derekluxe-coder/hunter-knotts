@@ -1,0 +1,17 @@
+$ md5sum record/hunter-knotts.ged; wc -l -c record/hunter-knotts.ged
+dfe4d0f8df7eb7f7c65782da2d132d3f *record/hunter-knotts.ged
+  2506 109785 record/hunter-knotts.ged
+
+$ grep -c RESN record/hunter-knotts.ged
+0
+  (grep exit 1)
+
+$ grep -n "Living /Living/" record/hunter-knotts.ged
+13:1 NAME Living /Living/
+17:1 NAME Living /Living/
+22:1 NAME Living /Living/
+37:1 NAME Living /Living/
+
+$ sed -n 10,11p  (SUBM record)
+0 @SUB1@ SUBM
+1 NAME Derek Michael Hunter

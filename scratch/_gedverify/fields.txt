@@ -1,0 +1,62 @@
+ 300/300  non-empty "caption"
+ 195/300  non-empty "repository"
+ 195/300  non-empty "citation"
+ 126/300  non-empty "transcription"
+  17/300  non-empty "hand"
+ 241/300  non-empty "people"
+  49/300  non-empty "route_id"
+   6/300  non-empty "superseded_by"
+ 138/300  non-empty "verified_against_image"
+ 229/300  non-empty "thumb"
+ 275/300  non-empty "image"
+
+=== bibliographic fields present in record but ABSENT from the .ged ===
+  1 AUTH: 0 occurrences
+  1 PUBL: 0 occurrences
+  1 REPO: 0 occurrences
+  1 TEXT: 0 occurrences
+  1 ABBR: 0 occurrences
+  2 PAGE: 0 occurrences
+  2 QUAY: 0 occurrences
+  2 DATA: 0 occurrences
+  1 NOTE: 0 occurrences
+  2 NOTE: 0 occurrences
+  3 FORM: 0 occurrences
+  1 RIN: 0 occurrences
+  1 REFN: 0 occurrences
+  1 CHAN: 0 occurrences
+
+=== examples: citation field that never reached the GEDCOM ===
+  id : media/130_Henry_Hunter_will_1810_JessamineA304.jpg
+  cit: "Jessamine County, Kentucky wills, Books A-C (typescript abstract), printed p. 14, entry 'HUNTER, HENRY (A-304)'; Internet Archive item jessaminecountyk17991826slsn. The register copy this entry abstracts is Jessamine County Will Book A pp. 304-306 (images 390
+
+  id : media/131_Jessamine_WillBookA_p33_full.jpg
+  cit: "Jessamine County, Kentucky wills, Books A-C (typescript abstract), printed p. 14, entry 'HUNTER, HENRY (A-304)'; Internet Archive item jessaminecountyk17991826slsn. The register copy this entry abstracts is Jessamine County Will Book A pp. 304-306 (images 390
+
+  id : media/211_Familienbuch_Humprechtshausen_p155-156_house32half.jpg
+  cit: 'Familienbuch Humprechtshausen, pp.155-156, Pfarrei Mechenried Bd. C2; digitised as Matricula 03168, frame 04_0009.'
+
+  id : media/212_Familienbuch_Humprechtshausen_p157-158_Engelbrecht_Werb.jpg
+  cit: 'Familienbuch Humprechtshausen, pp.157-158, Pfarrei Mechenried Bd. C2; digitised as Matricula 03168, frame 04_0010.'
+
+  id : media/213_Familienbuch_index_p45_W_section.jpg
+  cit: 'Familienbuch Humprechtshausen, index p.45; Matricula 03168, frame 01_0035.'
+
+=== examples: repository field dropped ===
+   media/130_Henry_Hunter_will_1810_JessamineA304.jpg -> "Internet Archive, item jessaminecountyk17991826slsn - 'Jessamine County, Kentucky wills: Book A - 1799 to June 1813; Book B - 1813 to Mar. 1818; Book C - 1813 
+   media/131_Jessamine_WillBookA_p33_full.jpg -> "Internet Archive, item jessaminecountyk17991826slsn - 'Jessamine County, Kentucky wills: Book A - 1799 to June 1813; Book B - 1813 to Mar. 1818; Book C - 1813 
+   media/211_Familienbuch_Humprechtshausen_p155-156_house32half.jpg -> 'Diözesanarchiv Würzburg via Matricula Online, volume 03168 Mechenried (Bd. C2, Filiale), Familienbuch ca. 1720-1885, microfiche frame 04_0009'
+   media/212_Familienbuch_Humprechtshausen_p157-158_Engelbrecht_Werb.jpg -> 'Diözesanarchiv Würzburg via Matricula Online, volume 03168 Mechenried (Bd. C2, Filiale), Familienbuch ca. 1720-1885, microfiche frame 04_0010'
+   media/213_Familienbuch_index_p45_W_section.jpg -> 'Diözesanarchiv Würzburg via Matricula Online, volume 03168 Mechenried (Bd. C2, Filiale), microfiche frame 01_0035'
+   media/214_Familienbuch_index_p46_WERB_entries.jpg -> 'Diözesanarchiv Würzburg via Matricula Online, volume 03168 Mechenried (Bd. C2, Filiale), microfiche frame 02_0001'
+   media/215_Mechenried_baptism_register_BRUENNER_folios.jpg -> 'Diözesanarchiv Würzburg via Matricula Online, volume 03161 Mechenried, Registerband Taufen-Ehen-Sterbefälle (1747-1820), microfiche frame 01_0010'
+   media/216_Mechenried_baptisms_folio97_AnnaDorothea_Bruenner_1777.jpg -> 'Diözesanarchiv Würzburg via Matricula Online, volume 03160 Mechenried, Taufen 1741-1822, microfiche frame 02_0023'
+
+=== superseded sources still emitted as live SOUR records ===
+count: 6
+    familysearch:ark:/61903/1:1:MH9K-1Z8 superseded_by -> media/227_1880_census_Pipe_Creek_Madison_IN_Birkinbine_household.jpg
+    familysearch:1900-census-Lydia-Black-Harrison-Delaware superseded_by -> media/229_1900_census_Harrison_Twp_Delaware_IN_James_Black_household.jpg
+    familysearch:1910-census-Brunton-Harrison-Delaware superseded_by -> media/230_1910_census_Harrison_Twp_Delaware_IN_Gilbert_Brunton_household.jpg
+    nara:RW-pension-W8184-Neilly-Bybee superseded_by -> media/236_NARA_W8184_Neilly_Bybee_pension_236.jpg
+    fs:1804888-Q284-LY8Z-walker-murphy-1855-marriage-index superseded_by -> media/298_Jessamine_1855_marriage_register_WmWalker_MaryMurphy_FS_G9XF_img99.jpg
+    ancestry:60716-harry-stephens-1957-death superseded_by -> media/305_Stephens_Harry_1957_Indiana_death_certificate.jpg

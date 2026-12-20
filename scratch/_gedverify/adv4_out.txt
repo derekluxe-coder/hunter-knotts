@@ -1,0 +1,21 @@
+FAM records built: 65
+persons with marriage fact: 34
+marriage facts on a person who IS a spouse in some FAM: 28
+marriage facts on a person in NO FAM as spouse: 6
+
+--- orphans (cannot be placed) ---
+  P0145 Joannes Bäumlein | date 1776-02-05 | fam-as-child? False
+  P0128 Joannes Georgius Werb | date 1800-05-05 | fam-as-child? False
+  P0105 Nicolaus Klöffel | date 1749-01-20 | fam-as-child? False
+  P0109 Michael Engelbrecht | date 1857-05-25 | fam-as-child? False
+  P0137 Caspar Glückert | date 1779-02-06 | fam-as-child? False
+  P0158 Joannes Adamus Klöffel | date 1749-01-20 | fam-as-child? False
+
+distinct FAM records that would receive >=1 MARR: 24
+FAMs where BOTH spouses carry a marriage fact: 4
+    F0024 ['P0044', 'P0045'] [('1871-09-27', 'Rush County, Indiana'), ('1871-09-27', 'Rush County, Indiana')] AGREE
+    F0033 ['P0058', 'P0059'] [('1828-01-09', 'Jessamine County, Kentucky'), ('1828-01-09', 'Jessamine County, Kentucky')] AGREE
+    F0045 ['P0075', 'P0076'] [('1800-10-21', 'Garrard County, Kentucky'), ('1800-10-21', 'Garrard County, Kentucky')] AGREE
+    F0046 ['P0077', 'P0078'] [('1796-07-19', 'Kentucky'), ('1796-07-19', 'Kentucky')] AGREE
+
+persons whose marriage fact is ambiguous (spouse in >1 FAM): 0 []

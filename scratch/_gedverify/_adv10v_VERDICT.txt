@@ -1,0 +1,10 @@
+REFUTED: HEAD order is not a 5.5.1 violation.
+
+Lineage-Linked Form Usage Conventions
+!
+The order in which GEDCOM lines are written to a GEDCOM file is controlled by the context
+and level number.  When the lines are of equal level number but have a different tag name then
+the order is not significant.  The occurrence of equal level numbers and equal tags within the
+same context imply that multiple opinions or multiple values of the data exist. The significance of
+the order in these cases is interpreted as the submitter's preference.  The most preferred value
+bei

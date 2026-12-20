@@ -1,0 +1,37 @@
+0 HEAD
+1 SOUR TestKit
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @SUB1@
+0 @SUB1@ SUBM
+1 NAME Test Submitter
+0 @I1@ INDI
+1 NAME John Lee /Smith/
+1 SEX M
+1 BIRT
+2 DATE 1 JAN 1900
+2 PLAC Kokomo, Indiana
+2 SOUR @S1@
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Mary /Jones/
+1 SEX F
+1 DEAT
+2 DATE BEF 1776
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Baby /Smith/
+1 SEX U
+1 FAMC @F1@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+0 @S1@ SOUR
+1 TITL A title
+1 OBJE
+2 FILE media/x.jpg
+3 FORM jpg
+0 TRLR

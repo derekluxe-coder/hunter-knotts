@@ -1,0 +1,13 @@
+distinct source documents actually cited in .ged: 67 of 300 in sources.json
+distinct source ids referenced anywhere in record (persons+events): 247
+  of those, NEVER cited in .ged: 180
+  referenced ids not present in sources.json at all (would hit the guard): []
+
+=== marriage facts: computed by build, never emitted ===
+persons with a marriage fact: 34
+citation refs carried on marriage facts: 50 distinct 39
+MARR tags in .ged: 0
+
+=== event types and their sourcing ===
+Counter({'parentage': 42, 'death': 41, 'marriage': 38, 'household': 37, 'birth': 34, 'attribute': 24, 'burial': 21, 'method_finding': 12, 'residence': 7, 'index_entry': 7, 'military_service': 6, 'occupation': 5, 'cause_of_death': 4, 'migration': 4, 'marital_history': 4, 'burial_index': 4, 'published_account': 4, 'lead': 4, 'dna': 4, 'marital_status': 3, 'family_roster': 3, 'baptism': 3, 'negative_search_result': 2, 'conflict_note': 2, 'correction': 2, 'pension_claim': 2, 'pension_award': 2, 'marriage_bond': 2, 'name_recovery': 1, 'household_member': 1, 'probate': 1, 'marriage_index': 1, 'finding_aid': 1, 'identity_statement': 1, 'CORRECTION': 1, 'date_correction': 1, 'archival_finding': 1, 'identity_resolution': 1, 'court_record': 1, 'court_finding': 1, 'supporting_evidence': 1, 'census': 1, 'bounty_land_award': 1, 'obituary': 1})
+source refs by event type: {'birth': 46, 'death': 58, 'cause_of_death': 4, 'burial': 26, 'parentage': 56, 'marital_status': 3, 'family_roster': 3, 'marriage': 54, 'name_recovery': 1, 'household': 42, 'migration': 6, 'household_member': 1, 'occupation': 6, 'probate': 1, 'baptism': 3, 'residence': 8, 'marriage_index': 1, 'index_entry': 9, 'finding_aid': 1, 'identity_statement': 3, 'CORRECTION': 1, 'date_correction': 2, 'marital_history': 7, 'burial_index': 6, 'negative_search_result': 2, 'method_finding': 15, 'published_account': 5, 'military_service': 6, 'attribute': 37, 'lead': 4, 'conflict_note': 2, 'correction': 2, 'dna': 4, 'archival_finding': 1, 'pension_claim': 4, 'identity_resolution': 2, 'pension_award': 3, 'court_record': 1, 'court_finding': 1, 'supporting_evidence': 1, 'census': 1, 'bounty_land_award': 2, 'obituary': 1, 'marriage_bond': 4}

@@ -1,0 +1,87 @@
+==============================================================================
+STRICT 5.5.1 VALIDATOR (hand-written, not a third-party library)
+file: record/hunter-knotts.ged
+level-0 records: 535  lines: 2506
+ERRORS  : 335
+WARNINGS: 567
+==============================================================================
+--- ERRORS (first 40 verbatim) ---
+  line   177: NAME_PERSONAL 'Martha "Mattie" /Moore/': NAME_TEXT piece 'Martha "Mattie" ' contains '"', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   384: NAME_PERSONAL 'Joseph /Knott(s)/': NAME_TEXT piece 'Knott(s)' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   388: NAME_PERSONAL 'Susanna /Knott(s)/': NAME_TEXT piece 'Knott(s)' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   712: NAME_PERSONAL 'Kunigunda Brünner, née /Bäulein/': NAME_TEXT piece 'Kunigunda Brünner, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   718: NAME_PERSONAL 'Dorothea Glückert, née /Hochrein/': NAME_TEXT piece 'Dorothea Glückert, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   721: NAME_PERSONAL 'Anna Bäumlein, née /Seel/': NAME_TEXT piece 'Anna Bäumlein, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   724: NAME_PERSONAL 'Agnes Brünner, née /Heinlein/': NAME_TEXT piece 'Agnes Brünner, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   749: NAME_PERSONAL 'Margaret E. (Graves) /Birkenbine/': NAME_TEXT piece 'Margaret E. (Graves) ' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   787: INDI/DEAT/DATE DATE value '/1776' does not match the 5.5.1 DATE_VALUE grammar
+  line   793: NAME_PERSONAL 'Margaretha Brünner, née /Schäffer/': NAME_TEXT piece 'Margaretha Brünner, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   796: INDI/DEAT/DATE DATE value '/1776' does not match the 5.5.1 DATE_VALUE grammar
+  line   801: NAME_PERSONAL 'Anna Brünner, née /Bäulein/': NAME_TEXT piece 'Anna Brünner, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   810: NAME_PERSONAL 'Agatha Bäumlein, née /Schewing/': NAME_TEXT piece 'Agatha Bäumlein, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   814: NAME_PERSONAL 'Joannes Brünner, shepherd of /Humprechtshausen/': NAME_TEXT piece 'Joannes Brünner, shepherd of ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   817: NAME_PERSONAL 'Margaretha Brünner, wife of Joannes the /shepherd/': NAME_TEXT piece 'Margaretha Brünner, wife of Joannes the ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   820: NAME_PERSONAL 'Anna Klöffel, née /Brünner/': NAME_TEXT piece 'Anna Klöffel, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   823: NAME_PERSONAL 'Joannes Brünner, shepherd of /Humprechtshausen/': NAME_TEXT piece 'Joannes Brünner, shepherd of ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   831: NAME_PERSONAL 'Mildred Bybee, née /Wright/': NAME_TEXT piece 'Mildred Bybee, née ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   834: NAME_PERSONAL 'Nicolaus Brünner, shepherd of /Humprechtshausen/': NAME_TEXT piece 'Nicolaus Brünner, shepherd of ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   864: NAME_PERSONAL 'Josephine Waits (née /Walker)/': NAME_TEXT piece 'Josephine Waits (née ' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   864: NAME_PERSONAL 'Josephine Waits (née /Walker)/': NAME_TEXT piece 'Walker)' contains ')', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   868: NAME_PERSONAL 'Anna Eades (née /Walker)/': NAME_TEXT piece 'Anna Eades (née ' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   868: NAME_PERSONAL 'Anna Eades (née /Walker)/': NAME_TEXT piece 'Walker)' contains ')', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   875: NAME_PERSONAL "Felinda 'Filinda' (Johnson) /Stephens/": NAME_TEXT piece "Felinda 'Filinda' (Johnson) " contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   885: NAME_PERSONAL 'Louisa (—) /Brunton/': NAME_TEXT piece 'Louisa (—) ' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   936: NAME_PERSONAL 'Perlina P. (Casey) /Graves/': NAME_TEXT piece 'Perlina P. (Casey) ' contains '(', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   949: NAME_PERSONAL 'Elizabeth /[James]/': NAME_TEXT piece '[James]' contains '[', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   953: NAME_PERSONAL '[G/H]ilbert /Kilgore/' has 3 '/' characters; 5.5.1 allows exactly 0 or 2 (the pair that delimits the surname) and NAME_TEXT excludes slashes
+  line   953: NAME_PERSONAL '[G/H]ilbert /Kilgore/': NAME_TEXT piece '[G/H]ilbert /Kilgore/' contains '[', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line   961: NAME_PERSONAL 'Eliza /[Sherry?]/': NAME_TEXT piece '[Sherry?]' contains '[', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line  1005: NAME_PERSONAL 'Richmond Hunter, 44, of dwelling /324/': NAME_TEXT piece 'Richmond Hunter, 44, of dwelling ' contains ',', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line  1005: NAME_PERSONAL 'Richmond Hunter, 44, of dwelling /324/': NAME_TEXT piece '324' contains '3', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line  1038: NAME_PERSONAL 'How the 03161 death index is built — and where its Brüner rows /sit/': NAME_TEXT piece 'How the 03161 death index is built — and where its Brüner rows ' contains '0', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line  1040: NAME_PERSONAL 'The volume did not end at fiche 08 — fiches 09-12 /identified/': NAME_TEXT piece 'The volume did not end at fiche 08 — fiches 09-12 ' contains '0', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line  1042: NAME_PERSONAL '1703 marriage — machine re-read challenges one /surname/': NAME_TEXT piece '1703 marriage — machine re-read challenges one ' contains '1', which 5.5.1 excludes from NAME_TEXT (commas, numbers, special characters, slashes)
+  line  1309: SOUR/OBJE/FILE (OBJE/FILE) is missing required subtag FORM {1:1} (found 0)
+  line  1313: SOUR/OBJE/FILE (OBJE/FILE) is missing required subtag FORM {1:1} (found 0)
+  line  1317: SOUR/OBJE/FILE (OBJE/FILE) is missing required subtag FORM {1:1} (found 0)
+  line  1321: SOUR/OBJE/FILE (OBJE/FILE) is missing required subtag FORM {1:1} (found 0)
+  line  1325: SOUR/OBJE/FILE (OBJE/FILE) is missing required subtag FORM {1:1} (found 0)
+  ... 295 more
+--- error classes ---
+    300  SOUR/OBJE/FILE (OBJE/FILE) is missing required subtag FORM {1:1} (found 0)
+     31  NAME_PERSONAL '..': NAME_TEXT piece '..' contains '..', which 5.5.1 excludes from NAME_TEXT (commas, numbers, 
+      2  INDI/DEAT/DATE DATE value '..' does not match the 5.5.1 DATE_VALUE grammar
+      1  NAME_PERSONAL "Felinda '..' (Johnson) /Stephens/": NAME_TEXT piece "Felinda '..' (Johnson) " contains '..', wh
+      1  NAME_PERSONAL '..' has 3 '..' characters; 5.5.1 allows exactly 0 or 2 (the pair that delimits the surname) and
+--- WARNINGS (first 25 verbatim) ---
+  line     0: line terminator is bare LF (0x0A) for all 2506 lines; no CRLF anywhere. GEDCOM 5.5.1 permits CR|LF|CRLF|LFCR, but many Windows importers (and the 5.5.1 sample files) use CRLF
+  line   417: xref @P0048@ is defined but never referenced
+  line   708: xref @P0139@ is defined but never referenced
+  line   711: xref @P0140@ is defined but never referenced
+  line   714: xref @P0141@ is defined but never referenced
+  line   717: xref @P0142@ is defined but never referenced
+  line   720: xref @P0143@ is defined but never referenced
+  line   723: xref @P0144@ is defined but never referenced
+  line   726: xref @P0145@ is defined but never referenced
+  line   729: xref @P0146@ is defined but never referenced
+  line   813: xref @P0155@ is defined but never referenced
+  line   816: xref @P0156@ is defined but never referenced
+  line   819: xref @P0157@ is defined but never referenced
+  line   830: xref @P0163@ is defined but never referenced
+  line   833: xref @P0164@ is defined but never referenced
+  line   844: xref @P0173@ is defined but never referenced
+  line   884: xref @P0182@ is defined but never referenced
+  line   886: xref @P0183@ is defined but never referenced
+  line   888: xref @P0184@ is defined but never referenced
+  line  1004: xref @P0127@ is defined but never referenced
+  line  1006: xref @P0128@ is defined but never referenced
+  line  1009: xref @P0129@ is defined but never referenced
+  line  1012: xref @P0105@ is defined but never referenced
+  line  1015: xref @P0130@ is defined but never referenced
+  line  1018: xref @P0131@ is defined but never referenced
+  ... 542 more
+--- warning classes ---
+    300  OBJE>FILE '..' does not exist relative to the .ged
+    266  xref @X@ is defined but never referenced
+      1  line terminator is bare LF (0x0A) for all 2506 lines; no CRLF anywhere. GEDCOM 5.5.1 permits CR|LF|CRLF|LFCR, 
+missing media files: 300

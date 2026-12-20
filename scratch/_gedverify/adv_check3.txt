@@ -1,0 +1,12 @@
+declared 300 cited now 67 orphan now 233
+would be cited if person-level source_ids emitted: 240 -> orphans drop to 60
+
+uncited-with-docs people: 96
+their doc links by source-id prefix: {'media': 158, 'prose': 14, 'familysearch': 4, 'derek': 2, 'fs': 1, 'matricula': 6, 'nara': 1}
+of the uncited people, how many have >=1 NON-prose (real captured) doc: 86
+uncited people whose ONLY docs are prose pseudo-sources: 10
+    ('P0046', 'Enos Hutson', ['prose:card-narrative'])
+    ('P0050', 'A.J. “Andy” Walker', ['prose:card-narrative'])
+    ('P0058', 'Willis Reynolds', ['prose:Jessamine-KYGenWeb-marriage-transcription'])
+    ('P0059', 'Mariah Jones', ['prose:Jessamine-KYGenWeb-marriage-transcription'])
+    ('P0060', 'John Murphy Jr', ['prose:card-narrative'])

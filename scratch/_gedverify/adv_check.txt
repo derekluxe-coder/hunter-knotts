@@ -1,0 +1,21 @@
+sources.json count 300
+INDI blocks in ged 167
+persons_joined total 167 nonliving 163 living 4
+nonliving WITH source_ids 146
+all persons (incl living) with source_ids 147
+nonliving with docs but ZERO 2 SOUR lines: 96  covering docs: 186
+total person->doc links in DB (nonliving): 440  represented: 81  unrepresented: 359
+
+sample of uncited-but-documented people:
+   ('P0006', 'Cecil Duane Knotts', 2)
+   ('P0012', 'Henry J. Knotts', 1)
+   ('P0015', 'Margaret Hatton', 2)
+   ('P0019', 'Della Mae Jones', 1)
+   ('P0024', 'Grover C. Knotts', 2)
+   ('P0029', 'Hazel M. Walker', 2)
+   ('P0031', 'Myrtle McDermott', 1)
+   ('P0032', 'Richmond Hunter', 4)
+   ('P0033', 'Paulina Reynolds', 1)
+   ('P0035', 'Mary “Polly” Murphy', 5)
+   ('P0038', 'Thomas Bybee Jones', 1)
+   ('P0042', 'James W. Moore', 5)

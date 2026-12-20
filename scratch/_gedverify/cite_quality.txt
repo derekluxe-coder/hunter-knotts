@@ -1,0 +1,24 @@
+BIRT/DEAT/BURI facts in .ged: 81
+facts with >=1 2 SOUR: 81
+facts with ZERO citation: 0
+total 2 SOUR lines attached to facts: 115
+facts with duplicate pointer repeated: 0
+
+distinct sources cited: 67
+citations pointing at a SUPERSEDED source: 0
+
+cited sources whose FILE does not exist even under deploy/main: 6
+    @S251@ -> familysearch:ark:/61903/1:1:VZ7V-MCJ
+    @S122@ -> familysearch:findagrave-Evaline-Louise-Brunton-Knotts
+    @S212@ -> ancestry:60901-harry-stephens-ss5
+    @S119@ -> familysearch:findagrave-Lydia-Lenora-Black-Knotts
+    @S133@ -> prose:card-narrative
+    @S246@ -> familysearch:ark:/61903/1:1:XF7P-D1Y
+
+=== 2 SOUR lines whose 2 FILE is an opaque non-path ===
+count of such citation lines: 13
+
+=== worked example: the p328/p329 truncation collision ===
+A[170:260]: ' books H-I (media 004818852), frame 204 - under route RT0016, written 7 Sep 2026 21:37 ET,'
+B[170:260]: ' books H-I (media 004818852), frame 205 - under route RT0016, written 7 Sep 2026 21:37 ET,'
+cut point (rsplit of first 200): 'County will books H-I (media 004818852),'
