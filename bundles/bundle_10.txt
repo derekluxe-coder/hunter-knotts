@@ -1,0 +1,1049 @@
+BUNDLE 10 of 29 | branch gemini-core of github.com/derekluxe-coder/hunter-knotts | index: https://raw.githubusercontent.com/derekluxe-coder/hunter-knotts/gemini-core/bundles/00a_INDEX_AND_MANIFEST.txt
+
+=== FILE: record/events.json (597363 bytes) - PART 2/2 ===
+    "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "Quote corrected after the verifier pass (the last numeral of the undertaker's licence is illegible, first read as 4; the burial date is secure); re-verified on the image. Undertaker re-read as [L]ottich Bros with the cemetery register as the key (6 Sep 2026); re-verified on the image."
+  },
+  {
+    "event_id": "E0294",
+    "type": "household",
+    "person_ahn": 44,
+    "person_name": "William H. Stephens",
+    "date": "1880-06",
+    "date_precision": "month",
+    "place": "New Albany, Floyd County, Indiana (Lower Seventh Street, dwelling 91, family 108)",
+    "source_ids": [
+      "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household.",
+    "basis": "1880 census, New Albany, Lower Seventh Street, dwelling 91, family 108: 'W. H. Sr', head, male, 50, superintendent of a rolling mill, born England, parents born England; wife Filinda 47 keeping house; children W. S. [U. S. Grant] 16, C. [P.] 13, Bessie 10, Harry 8. The household lines were engine-read in full-width bands on 4 Sep 2026 (E0240, controls passed); this event registers them on his own card, which carried no event of its own until today.",
+    "quote": "Stephen[s] 21/108 - W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House; W. S. Son M 16 Man R. Mill; C. J. 12; Bessie Dau F 10; Harry M 8",
+    "read_by": "Engine band reads of the 1880 page (targets s1880-band4 sonnet and s1880-band4-decisive opus, controls passed, 4 Sep 2026; recorded on E0240): the household lines read at native resolution in full-width horizontal bands; the same crop re-registered here for these persons' own events. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified."
+  },
+  {
+    "event_id": "E0295",
+    "type": "household",
+    "person_ahn": 45,
+    "person_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+    "date": "1880-06",
+    "date_precision": "month",
+    "place": "New Albany, Floyd County, Indiana (Lower Seventh Street, dwelling 91, family 108)",
+    "source_ids": [
+      "media/296_Stephens_1880_census_WmH_Filinda_Harry_NewAlbany.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself.",
+    "basis": "1880 census, New Albany, dwelling 91, family 108: 'Filinda', wife, female, 47, keeping house, in W. H. Stephens Sr's household with Harry 8 (E0240 band reads, controls passed). Her only enumeration by name in this record; her card carried no event of its own until today. Born Ohio per the 1880 index read (E0245 basis); the birthplace column is read from the same band.",
+    "quote": "Stephen[s] 21/108 - W. H. Sr M 50 Supt Roll Mill Eng/Eng/Eng; Filinda Wife F 47 Keeping House",
+    "read_by": "Engine band reads of the 1880 page (targets s1880-band4 sonnet and s1880-band4-decisive opus, controls passed, 4 Sep 2026; recorded on E0240): the household lines read at native resolution in full-width horizontal bands; the same crop re-registered here for these persons' own events. Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified."
+  },
+  {
+    "event_id": "E0296",
+    "type": "death",
+    "person_ahn": 45,
+    "person_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+    "date": "1888-01-15",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+      "familysearch:ark:/61903/1:1:VZ7V-MCJ",
+      "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg",
+      "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "FamilySearch's Indiana Death Index, 1882-1920 (the WPA index of the New Albany City Health Office register, book CH-15 p. 90): Felinda Stephens, female, white, 55, died 15 Jan 1888, New Albany. Identity: Felinda, 47 in June 1880 (image 296), is 55 in Jan 1888 within the usual year; the given name is rare and the city is hers; her husband is 'Widowed' on his 1910 certificate (image 338). PROBABLE: the register page itself is not imaged online (the source is image-pending) and the index carries no parents or informant. Find a Grave's index (compiled) has 'Filinda Jones Stephens, 1832-1888, Fairview Cemetery, New Albany'. SECOND RECORD 6 Sep 2026: the Fairview Cemetery register (SIGS transcription, image 354, E0303) has her aged 55, born Penn., buried 24 May 1888 in her husband's lot, with the editors' note 'died 16 Jan 1888' - a day later than this index (C060); her birthplace is in conflict too (C059). The date here stays the index's 15 Jan 1888.",
+    "quote": "Indiana Death Index: Felinda Stephens | Female | 55 yr | W | Death | 15 Jan 1888 | New Albany, Indiana | book CH-15 page 90 | City Health Office, New Albany  ||  1910 certificate: Widowed · NAME OF HUSBAND OR WIFE Phelinda Stephens",
+    "read_by": "Index transcription (FamilySearch VZ7V-MCJ), NO MAGNIFICATION POSSIBLE - the register is not imaged online. Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified."
+  },
+  {
+    "event_id": "E0297",
+    "type": "attribute",
+    "person_ahn": 88,
+    "person_name": "Thomas Stephens",
+    "date": "1910-10",
+    "date_precision": "month",
+    "place": "England (birthplace as stated on his son's certificate)",
+    "source_ids": [
+      "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "NAME OF FATHER 'Thomas Stephens' (no middle initial: the verifier compared the disputed stroke with the clerk's S), BIRTHPLACE OF FATHER 'England' on his son William H. Stephens's 1910 death certificate, informant the grandson Grant Stephens - an informant's statement about a parent: PROBABLE. It is the only record of him.",
+    "quote": "NAME OF FATHER Thomas Stephens · BIRTHPLACE OF FATHER England",
+    "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified."
+  },
+  {
+    "event_id": "E0298",
+    "type": "attribute",
+    "person_ahn": 89,
+    "person_name": "Elizabeth [James]",
+    "date": "1910-10",
+    "date_precision": "month",
+    "place": "England (birthplace as stated on her son's certificate)",
+    "source_ids": [
+      "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "MAIDEN NAME OF MOTHER 'Elizabeth [surname illegible]', BIRTHPLACE OF MOTHER 'England' on her son William H. Stephens's 1910 death certificate, informant the grandson Grant Stephens. The surname is written at x-height with no letter legible but a terminal s: the orchestrator first read '[J]ames', Ancestry's indexer 'James', the blind reader who passed controls left it unresolvable, the verifier found no J and no A. 'James' is therefore the INDEXER'S reading of an illegible word and is carried in brackets - PROBABLE at best; the given name Elizabeth and the birthplace England are the informant's statements (PROBABLE). It is the only record of her.",
+    "quote": "MAIDEN NAME OF MOTHER Elizabeth [surname illegible; 'James' per Ancestry's index] · BIRTHPLACE OF MOTHER England",
+    "read_by": "Orchestrator read at 1.2x-3x from the full-resolution Ancestry tile capture (4417x2953; handwritten entries on a typed form); the parents' names, the full name, the date of birth, the wife's name and the occupation controlled-read blind (engine targets m338-father-name, m338-mother-name, m338-fullname, m338-dob, m338-wife-name, m338-occupation; the verdicts are recorded in the source's verified_against_image). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "Quote corrected after the verifier pass (surname illegible); re-verified on the image."
+  },
+  {
+    "event_id": "E0299",
+    "type": "marriage_bond",
+    "person_ahn": 94,
+    "person_name": "Jacob Graves",
+    "date": "1850-09-07",
+    "date_precision": "day",
+    "place": "Davie County, North Carolina",
+    "source_ids": [
+      "media/340_1850_Davie_NC_male_marriage_register_index_Graves_Casey.jpg",
+      "media/341_1850_Davie_NC_marriage_record_Graves_Casey_b.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "spouse": "Perlina P. (Casey) Graves",
+    "spouse_ahn": 95,
+    "spouse_name": "Patience Casey",
+    "single_source_reason": "The male and female indexed registers are two sheets of one county index compiled from the marriage bonds - one witness. The bond itself (FamilySearch, North Carolina County Marriages 1762-1979) is the corroboration owed.",
+    "basis": "Davie County's typed Male Indexed Register of Marriages: '9 7 1850 [DATE ISSUED] | Graves Jacob | Casey Patience', the DATE MARRIED line blank (image 340); the Female Indexed Register, sheet 13: '9 7 1850 | Casey Patience | Graves Jacob (X) | Witnesses Nathan Graves (X), C Harbin' (image 341) - Jacob and the bondsman Nathan Graves signed by mark; C. Harbin was the clerk. Identity: the Jacob Graves of ahn 94 is the Jacob, 22, enumerated two days earlier (5 Sep 1850) in George W. Graves's Davie County household (image 339), and the Jacob, 32, of the 1860 Chinquepin household with Perlina P and the children (image 330) - the marriage falls where the first child George W (9 in 1860) requires. The bride's given name here, Patience, against Perlina P. on the 1860 sheet and the 1913 index, is conflict C055.",
+    "quote": "9 7 1850 Graves Jacob / Casey Patience  ||  9 7 1850 Casey Patience / Graves Jacob (X) · Witnesses Nathan Graves (X) / C Harbin",
+    "read_by": "Orchestrator read at 1x-2x from the full-resolution Ancestry tile capture (typed county index sheets; every letter legible). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "The bondsman Nathan Graves (married Rebecca Booe 27 Nov 1844, same sheet) is a probable brother - a lead for 188/189, not a link. TYPE CORRECTED after the verifier pass: on both register sheets 7 Sep 1850 is typed on the first line of the two-line entry, which the printed header designates '1. DATE ISSUED'; the '2. DATE MARRIED' line is blank (neighbouring entries on the female sheet carry both dates). So the sheets record the BOND/LICENCE ISSUED on 7 Sep 1850 and no date of marriage and no officiant; the marriage followed the bond. Carried as a marriage-bond event dated by the issue."
+  },
+  {
+    "event_id": "E0300",
+    "type": "marriage_bond",
+    "person_ahn": 95,
+    "person_name": "Perlina P. (Casey) Graves (Patience Casey in the county register)",
+    "date": "1850-09-07",
+    "date_precision": "day",
+    "place": "Davie County, North Carolina",
+    "source_ids": [
+      "media/341_1850_Davie_NC_marriage_record_Graves_Casey_b.jpg",
+      "media/340_1850_Davie_NC_male_marriage_register_index_Graves_Casey.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "spouse": "Jacob Graves",
+    "spouse_ahn": 94,
+    "spouse_name": "Jacob Graves",
+    "single_source_reason": "The two register sheets are one county index compiled from the bonds - one witness; the bond is the corroboration owed.",
+    "basis": "Female Indexed Register of Marriages, Davie County, sheet 13: 'Casey Patience / Graves Jacob (X)', bond issued 7 Sep 1850 (the DATE MARRIED line blank), witnesses Nathan Graves (X) and C Harbin (image 341); Male register: 'Graves Jacob / Casey Patience' (image 340). Identity: the wife of Jacob Graves, mother of Margaret E (E0269) - the same marriage the 1860 household implies (first child born c. 1851). Her given name is PATIENCE on the register and PERLINA P. on the 1860 census and her daughter's 1913 marriage record: conflict C055; the surname CASEY, until now on the 1913 index alone (E0287), is now on the county register as well.",
+    "quote": "9 7 1850 Casey Patience / Graves Jacob (X) · Witnesses Nathan Graves (X) / C Harbin  ||  9 7 1850 Graves Jacob / Casey Patience",
+    "read_by": "Orchestrator read at 1x-2x from the full-resolution Ancestry tile capture (typed county index sheets; every letter legible). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "TYPE CORRECTED after the verifier pass: on both register sheets 7 Sep 1850 is typed on the first line of the two-line entry, which the printed header designates '1. DATE ISSUED'; the '2. DATE MARRIED' line is blank (neighbouring entries on the female sheet carry both dates). So the sheets record the BOND/LICENCE ISSUED on 7 Sep 1850 and no date of marriage and no officiant; the marriage followed the bond. Carried as a marriage-bond event dated by the issue."
+  },
+  {
+    "event_id": "E0301",
+    "type": "household",
+    "person_ahn": 94,
+    "person_name": "Jacob Graves",
+    "date": "1850-09-05",
+    "date_precision": "day",
+    "place": "Davie County, North Carolina (dwelling 555, family 555)",
+    "source_ids": [
+      "media/339_1850_census_Davie_NC_p82_Graves_hh555.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household.",
+    "basis": "1850 census, Davie County, N.C., enumerated 5 Sep 1850, dwelling 555, family 555, line 18: Jacob [Graves], 22, male, farmer [ditto], born Davie County [ditto], in the household of George W. Graves, 50, farmer, real estate 250, born Davie County, and Margaret, 56, born Davie County. Identity: aged 22 in Sep 1850 and 32 in Jun 1860 (image 330) - one man; married two days later (E0299). George W. and Margaret Graves are of his parents' generation and Jacob named his first son George W.; a census states no relationship, so they are a LEAD for slots 188/189 (PROBABLE, not extended) - George W. Graves's estate or will is the determinate record.",
+    "quote": "555 555 George W. Graves 50 M Farmer 250 Davie County / Margaret 56 F [ditto] [cols. 12 and 13 marked] / Jacob 22 M [ditto] [ditto]",
+    "read_by": "Orchestrator read at 1x-3x from the full-resolution Ancestry tile capture (3618x4262); not yet controlled-read blind (a household lead, not a link). Independent verifier pass (fresh opus subagent, 5 Sep 2026, blind to the drafting): re-read every field at 4x-14x against same-page exemplars; its findings are folded into the source's verified_against_image and into this event; re-verified.",
+    "note": "LEAD, NOT A LINK: George W. Graves (b. ~1800) and Margaret (b. ~1794), candidates for 188/189. Quote corrected after the verifier pass (Margaret's line carries marks in columns 12 and 13); re-verified on the image."
+  },
+  {
+    "event_id": "E0302",
+    "type": "burial_index",
+    "person_ahn": 44,
+    "person_name": "William H. Stephens",
+    "date": "1910-10-07",
+    "date_precision": "day",
+    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana (plat 7, range 6, lot 6, grave 1)",
+    "source_ids": [
+      "media/353_Fairview_register_SIGS_vol6_p112_Stephens_WmH_1910_UGrant_1917.jpg",
+      "media/338_Stephens_William_H_1910_Indiana_death_certificate.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "STEPHENS, Wm. H.; 14917; 81 yrs; bur 7 Oct 1910; p 7 r 6 lot 6 grave 1; William H. Stephens trans. to Wm. H. Stephens, Jr. N 12' 20 Jun 1907; Catarrhal pneumonia; Dr. Wm. Moore; Lottich Bros.",
+    "basis": "The Fairview Cemetery burial register, in the Southern Indiana Genealogical Society's typed transcription (image 353): William H. Stephens, burial number 14917, aged 81, buried 7 October 1910 in plat 7 range 6 lot 6 grave 1, cause 'Catarrhal pneumonia', physician Dr. Wm. Moore, undertaker Lottich Bros.; the lot 'William H. Stephens trans. to Wm. H. Stephens, Jr. N 12' 20 Jun 1907'. IT AGREES WITH HIS CERTIFICATE (image 338; E0293, E0288) on the date of burial (Oct 7 1910), the age (81), the cemetery (Fairview) and the cause ([C/K]atarrhal Pneumonia), and it supplied the two names the certificate's hand had defeated: re-read with 'Moore' and 'Lottich' as the key, the signature is 'Wm. Moore M.D.' (first read '[?]ilgore') and the undertaker '[L]ottich Bros' (first read '[S]ellick'). A transcription, so PROBABLE: the register itself is at the cemetery office. IDENTITY: the same lot holds 'Stephens, Felindia/Filindea' (1888, image 354, lot owner William H. Stephens) and 'Ulysisis Grant' Stephens (1917, same page) - the wife and the son-informant of the certificate.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
+    "route_id": "RT0007",
+    "note": "Second record of his burial; the family lot P7 R6 L6 ties the three Stephens entries of the register together."
+  },
+  {
+    "event_id": "E0303",
+    "type": "burial_index",
+    "person_ahn": 45,
+    "person_name": "Felinda 'Filinda' (Johnson) Stephens (Phelinda on her husband's certificate)",
+    "date": "1888-05-24",
+    "date_precision": "day",
+    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana (plat 7, range 6, lot 6)",
+    "source_ids": [
+      "media/354_Fairview_register_SIGS_vol3_p83_Stephens_Felindia_1888.jpg",
+      "familysearch:ark:/61903/1:1:VZ7V-MCJ"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "Stephens, Felindia/Filindea; 9457; born Penn.; 55; 24 May 1888; P7 R6 L6 (William H. Stephens); Consumption; Dr. Cook ** died 16 Jan 1888",
+    "basis": "The Fairview Cemetery burial register, SIGS transcription vol. III (image 354): 'Felindia/Filindea' Stephens, burial number 9457, born Penn., aged 55, the date-of-burial field 24 May 1888, in plat 7 range 6 lot 6 (lot owner, added by the editors: William H. Stephens), consumption, Dr. Cook, and the editors' note '** died 16 Jan 1888'. IDENTITY: the lot is her husband's (image 353: his own 1910 burial in P7 R6 L6 G1), the age 55 is the Indiana Death Index's 55 (E0296), the year is 1888, and the given name is the Filinda/Felinda/Phelinda of the 1880 census, the SS-5 and her husband's certificate. WHAT IS NEW AND CONFLICTS: birthplace 'Penn.' against 'Ohio' on the 1880 census (E0295) - C059 (her son Harry's 1900 census gives his mother's birthplace as Pennsylvania on the image, Indiana in the index); 'died 16 Jan 1888' against the index's 15 Jan 1888 (E0296) - C060; the burial date, 24 May 1888, four months after the death - recorded as the register gives it, with no explanation supplied (the volume names vault holdings in other entries and not in hers). A transcription, so PROBABLE; the register book and the city health office's 1888 death register are the images owed.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
+    "route_id": "RT0006",
+    "note": "Her second record; it opens C059 (birthplace) and C060 (day of death) and gives the burial date."
+  },
+  {
+    "event_id": "E0304",
+    "type": "burial_index",
+    "person_ahn": 43,
+    "person_name": "Harriet Barnaby",
+    "date": "1889-07-24",
+    "date_precision": "day",
+    "place": "Fairview Cemetery, New Albany, Floyd County, Indiana (plat 10, range 2, north half of lot 15, grave 2)",
+    "source_ids": [
+      "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "Moore, Harriet; 9770; born New York; 63; 24 Jul 1889; P10 R2 N1/2 of L15 G2 (Henry O. Moore); Typhoid Fever; Needham",
+    "basis": "The Fairview Cemetery burial register, SIGS transcription vol. III (image 355): Harriet Moore, burial number 9770, born New York, aged 63, buried 24 July 1889 in plat 10 range 2, the north half of lot 15, grave 2, lot owner (the editors' addition) Henry O. Moore, typhoid fever, 'Needham' in the physician's field. IDENTITY with the chart's ahn 43: the card carried Harriet (Barnaby) Moore as born 1826 and died 1889 in New Albany (legacy prose) and her daughter Mattie's own 1922 certificate names the mother 'Hen[?]t B[a/o]rn[e/a][?]y', born N.Y. (image 321, E0254); this entry has a Harriet Moore of New York, 63 in July 1889 (born about 1826), buried at New Albany in July 1889. Name, birthplace, year of death and age all agree; the entry names no husband and no maiden name, and the register holds two other Moore widows' lots (Mary A. Moore, Nat Moore) - the match rests on the four agreements. Her first document of her own. A transcription, so PROBABLE. LEAD: the lot owner Henry O. Moore (buried in the same lot 26 Apr 1907, aged 55, per the OCR text of volume 5, not captured) - a son born about 1852? not assumed.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q).",
+    "route_id": "RT0009",
+    "note": "First record of her own; the family lot's owner Henry O. Moore is a route for the Moore line (84-87)."
+  },
+  {
+    "event_id": "E0305",
+    "type": "published_account",
+    "person_ahn": 44,
+    "person_name": "William H. Stephens",
+    "date": "1882",
+    "date_precision": "year",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+      "media/358_Ohio_Falls_Cities_1882_vII_p557_Stephens_William_H_sketch.jpg",
+      "media/359_Ohio_Falls_Cities_1882_vII_p159_New_Albany_council_Stephens.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "William H. Stephens was born in Ireland January 11, 1829, and located in New Albany, Floyd county, Indiana, January 2, 1865. He is an enterprising citizen and a member of the city council, and looks well to the interests of his ward and city. He is general superintendent of the New Albany Rail-mill. He was raised to the iron business and has been employed in some of the largest rolling-mills in this country.  ||  SIXTH WARD. ... William H. Stephens, Sr 1878-81",
+    "basis": "History of the Ohio Falls Cities and Their Counties, vol. II (L. A. Williams & Co., 1882), p. 557 (image 358) and p. 159 (image 359). IDENTITY: the birth date is exactly his certificate's (11 Jan 1829, E0289); the trade is the 1880 census's 'Supt Roll Mill' (E0294) and the certificate's 'Iron [...]' (E0292); the council seat 1878-81 is listed under the Sixth Ward with the suffix 'Sr', as the 1880 census wrote him ('W. H. Sr'). One man. WHAT IT SAYS THAT THE RECORD DID NOT HAVE: he 'located in New Albany ... January 2, 1865' (no record on the card places him before 1880); he sat on the city council 1878-81. WHAT IT CONTRADICTS: born in IRELAND, where the 1880 census (E0294) and his own 1910 certificate (E0289, with both parents 'England') say England - C061, OPEN. A published subscription history written in his lifetime, informant unnamed: under rule NN-1 a narrative proves nothing; PROBABLE as an account, a lead for the origin route (slot 176/177) and a conflict on the record.",
+    "read_by": "Orchestrator read at native resolution (printed, typed transcription; the OCR cross-check applies; no blind handwriting read is owed under check Q). Printed book page; two page images. Image 358 replaced after the PKG001 verifier finding (page 556 -> 557); re-verified.",
+    "route_id": "RT0008",
+    "note": "The first account of his origin; it splits England/Ireland (C061) and dates his arrival in New Albany to 2 Jan 1865. IMAGE CORRECTED 6 Sep 2026: the verifier (PKG001) found page 556 registered as image 358; replaced by page 557, the page the quote comes from; re-verified on the image and sent back to a fresh verifier."
+  },
+  {
+    "event_id": "E0306",
+    "type": "birth",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Alexandria, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+      "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "Registered No. 27970 | FULL NAME OF CHILD Frederick Earle Kilgore | County of Madison | Township of Monroe | City of Alexandria | Date of Birth Feb 14 1908  ||  1910: Fredrick - Son - M W 2 S",
+    "basis": "His own Indiana birth certificate, image 360, captured at native resolution. The name, the county, the township, the city and the date are on the certificate's face. Fred Kilgore (ahn 14) had no document of his own before this. CORROBORATION: the 1910 census (image 361) enters him aged 2 in April 1910, which is exactly consistent with a birth on 14 February 1908 and is an independent witness to the year. The DAY and the month rest on the certificate alone - a state birth certificate filed three weeks after the birth is the primary record of the event and nothing of equal rank exists to set beside it.",
+    "read_by": "Printed form text and the child's name read by the orchestrator at magnification; the handwritten parent fields carry two strong blind readers each (check Q)."
+  },
+  {
+    "event_id": "E0307",
+    "type": "parentage",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Alexandria, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg",
+      "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "FATHER Full Name El[?]er [Elmer or Elener] L. Kilgore [given name disputed on this document] | MOTHER Full Maiden Name Hazel Walker  ||  1910: Kilgore, Elmer - Head; Hazel - Wife; Fredrick - Son",
+    "basis": "TWO documents name the relationship for Fred himself. (1) His own 1908 birth certificate (image 360) names the father and the mother by full maiden name. (2) The 1910 census (image 361), whose schedule states, in the printed column header, 'Relationship of this person to the head of the family', enters him as SON in the household of the head Elmer Kilgore, with Hazel as Wife - 'Son' agreed by both strong readers. So the link 14 -> 28 and 14 -> 29 is CONFIRMED under CONFIDENCE_POLICY on a record that names the relationship for the person themselves, and it is corroborated by a second independent document rather than resting on one. NAME DISPUTE, carried openly: on the certificate the two strong readers split on the father's given name (cowork-opus 'El[n|u]er', matching Ancestry's index 'Elener'; cowork-fable 'Elmer'); on the census BOTH read 'Elmer'. ELMER is adopted on that agreement. The surname is disputed letter by letter in single reads (Kilgore / Kilyare / Hilg??r / Kilgor) and rests on the two documents together with both indexes. CORRECTED after review: the quote had presented the adopted reading as the certificate's own text. It does not read that way to everyone. Four independent looks at the certificate's father line split two and two - cowork-opus (blind) and the second-opinion reviewer RV004 read 'El[n|u]er' / 'Elener', both counting an e and a two-peak letter after the l, which is also how Ancestry's index renders it; cowork-fable (blind) and the verifier RV003 read 'Elmer', both counting three arcade humps. The certificate does NOT settle the given name. The 1910 census does: there the given name is read 'Elmer' by both blind readers AND by both reviewers, unanimously. ELMER therefore stands on the census, not on this certificate, and the certificate's line is carried as disputed.",
+    "read_by": "Blind engine reads: bc1908-father-name, bc1908-mother-maiden, cen1910-head-name, cen1910-fredrick-relation - each with a passing cowork-opus and cowork-fable run.",
+    "parents": [
+      "Elmer L. Kilgore",
+      "Hazel Walker"
+    ]
+  },
+  {
+    "event_id": "E0308",
+    "type": "attribute",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Tipton County, Indiana (birthplace as stated)",
+    "source_ids": [
+      "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FATHER ... Birthplace Tipton Co Ind.",
+    "basis": "His son's 1908 birth certificate (image 360) gives the father's birthplace as TIPTON CO. IND. - read blind by cowork-opus and cowork-fable, both controls passed, both agreeing (bc1908-father-bplace). PROBABLE and not CONFIRMED because a birthplace on a child's certificate is an informant statement about a third person, not that person's own record. This is the first statement of any kind about where Elmer L. Kilgore was born, and it points at the county the chart's Charles Kilgore (ahn 56) sits in. NOT blind-read, and so named as the orchestrator's own magnified read: the same line gives his age as 25 and his occupation as Butcher, which would put his birth about 1882-83; the 1910 census (image 361) gives his age as 27, agreeing.",
+    "read_by": "Blind engine read bc1908-father-bplace: cowork-opus and cowork-fable, controls passed, agreed."
+  },
+  {
+    "event_id": "E0309",
+    "type": "attribute",
+    "person_ahn": 29,
+    "person_name": "Hazel M. Walker",
+    "date": "1908-02-14",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "MOTHER Full Maiden Name Hazel Walker",
+    "basis": "Her son's 1908 birth certificate (image 360) gives the mother's full maiden name as HAZEL WALKER - read blind by cowork-opus and cowork-fable, both controls passed, both agreeing (bc1908-mother-maiden). The chart carried her as Hazel M. Walker on family prose with no document; this is her first. The middle initial M is NOT on this certificate. OWED, and deliberately not registered as a reading: the mother's BIRTHPLACE field on the same certificate reads 'Howard Co Ind.' to cowork-fable, but the cowork-opus run was VOID because a control crop clipped a capital, so it has one strong reader only and is a LEAD, not a fact. Re-ask with a re-cut control. NOT blind-read: her age 22 and occupation House Keeper are the orchestrator's magnified read; the 1910 census gives her age as 25. NOTED by the verifier: the chart carries her as 'Hazel M. Walker'; the MIDDLE INITIAL M is on neither document and comes from family prose. Only 'Hazel Walker' is documented.",
+    "read_by": "Blind engine read bc1908-mother-maiden: cowork-opus and cowork-fable, controls passed, agreed."
+  },
+  {
+    "event_id": "E0310",
+    "type": "household",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1910-04",
+    "date_precision": "month",
+    "place": "Alexandria Ward 3, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "Kilgore, Elmer - Head - M W 27 M1 7 | Hazel - Wife - F W 25 M1 7 - 4 - 4 | Imogene - Daughter - F W 5 S | Russel - Son - M W 4 S | Fredrick - Son - M W 2 S | Ah[?]nah - Daughter - F W [6?]/12 S",
+    "basis": "1910 census, Alexandria Ward 3, E.D. 0114, sheet 9A, West Washington Street, house 808, dwelling 286, family 292 (image 361). The head's given name ELMER was read blind by cowork-opus and cowork-fable and both read it the same; the surname is disputed between them and rests on the two documents together. Three children beside Fred - Imogene, Russel and Ahwanah - each of whom has records of their own naming the same parents: the cheapest corroboration route for ahn 28 and 29. NOT blind-read: the ages, the marriage year and the child counts are the orchestrator's magnified read. CORRECTED after review: the youngest child's line was written up by the orchestrator from an unblind read as 'Ahwanah ... 3/12'. Neither reviewer supports that. The verifier (RV003) resolves the given name only as 'Ah[?]nah' and calls the age numerator unreadable at this resolution; the second opinion (RV004) reads the numerator as 6, matching that enumerator's 6 in '62', '65' and '26' and unlike his 3. The orchestrator's '3/12' is WITHDRAWN; the name and the numerator are carried as unresolved and owe a blind read. IDENTITY, added by the second-opinion reviewer: the census gives the head's occupation as 'Salesman, Butcher shop' - the certificate two years earlier gives the father's occupation as 'Butcher'. Same trade, same street, same wife, same son. DISCREPANCY, recorded: the 1908 certificate calls Frederick the 4th child of this mother with 3 then living; the 1910 census gives her 4 children born and 4 living after a fifth child, Ah[?]nah, appears in the household. The two counts cannot both be complete. Not resolved here. AFTER RE-REVIEW (RV005, RV006 - both AGREED): the surname's capital on the census is itself contested by the reviewers - the verifier matches it to this enumerator's H (as in Head, Hazel, Herron), the second opinion to his kick-leg K - so KILGORE on this sheet rests on the birth certificate, where the capital is unambiguously K, and not on the census hand. The verifier also reads the youngest child's given name as about seven letters (Ah...anah), longer than the bracket allows, and reports the dwelling and family numbers as struck through by tally marks and unverifiable from this image - the caption's 286 and 292 come from the index, not from the page.",
+    "read_by": "Blind engine read cen1910-head-name: cowork-opus and cowork-fable, controls passed; given name agreed, surname disputed.",
+    "single_source_reason": "One census sheet: a single witness, the enumeration itself, which is the record of the household. The father-mother-child triad inside it is independently corroborated by the 1908 birth certificate (image 360); the other three children, the ages and the marriage year are on this sheet alone and each child's own records are the named corroboration route."
+  },
+  {
+    "event_id": "E0311",
+    "type": "household",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1910-04",
+    "date_precision": "month",
+    "place": "Alexandria Ward 3, Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/361_1910_census_Alexandria_Ward3_Madison_IN_ED0114_sheet9A_Kilgore_household.jpg",
+      "media/360_1908_birth_certificate_Frederick_Earle_Kilgore_Alexandria_Madison_IN.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "Fredrick - Son - M W 2 S  ||  FATHER Full Name El[?]er [Elmer or Elener] L. Kilgore [given name disputed on that document] | MOTHER Full Maiden Name Hazel Walker",
+    "basis": "The 1910 schedule states, in the printed column header, 'Relationship of this person to the head of the family'. Fredrick, aged 2, is entered as SON of the head Elmer Kilgore (image 361). 'Son' was read blind by cowork-opus and cowork-fable, controls passed, both agreeing. Aged 2 in April 1910 agrees with his birth on 14 Feb 1908 (image 360). CORROBORATION: his own 1908 birth certificate (image 360) names the same two people as his parents, so the relationship is stated for him on two independent records two years apart.",
+    "read_by": "Blind engine read cen1910-fredrick-relation: cowork-opus and cowork-fable, controls passed, agreed."
+  },
+  {
+    "event_id": "E0312",
+    "type": "household",
+    "person_ahn": 6,
+    "person_name": "Cecil Duane Knotts",
+    "date": "1950-04",
+    "date_precision": "month",
+    "place": "Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/362_1950_census_Monroe_Twp_Madison_IN_ED48-84_sheet32_Knotts_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "294 | Yes | 83 | Knotts, Duane C. | Head",
+    "basis": "1950 census, Monroe Township, Madison County, Indiana, E.D. 48-84, sheet 32, line 10 (image 362). The surname, the given name and initial, and the relationship word HEAD were read blind by cowork-opus and cowork-fable with padded controls; both passed all four controls and agreed. The verifier (RV007) independently confirmed the serial 294 against the neighbouring 293 and 295. His wife on line 11 is Carolyn S (E0313). This is his first record of any kind: E0140 rests on the family card narrative. THE PAGE NEVER WRITES 'CECIL' - the second-opinion reviewer (RV008) is explicit that the earlier basis's remark that the inversion of Cecil Duane to Duane C. is 'ordinary' was an assertion about naming habits, not a fact of this document; it is WITHDRAWN. The identification as ahn 6 rests on the name pair, the county and the year set beside the family card's 1950 marriage. NOT blind-read, and supplied by the reviewers from columns outside the read crop: W M 19, married, born Indiana, farmer on his own farm, 48 hours.",
+    "read_by": "Blind engine read kn1950-mon-l10: cowork-opus and cowork-fable, controls passed, agreed.",
+    "single_source_reason": "A federal population schedule is a primary, government-created record and the relationship it states is on its face; this event claims only that Duane C. Knotts headed this household in April 1950. Corroboration is OWED and named as a route: his own marriage record of 1950 and the Alexandria papers. Until one of those is captured this stands on the census alone, and it is still the first document of any kind for him - E0140 rests on the family card narrative."
+  },
+  {
+    "event_id": "E0313",
+    "type": "household",
+    "person_ahn": 7,
+    "person_name": "Carolyn Sue Kilgore",
+    "date": "1950-04",
+    "date_precision": "month",
+    "place": "Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/362_1950_census_Monroe_Twp_Madison_IN_ED48-84_sheet32_Knotts_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "[ditto rule], Carolyn S | wife",
+    "basis": "1950 census, Monroe Township, Madison County, Indiana, E.D. 48-84, sheet 32, line 11 (image 362), the line below Duane C. Knotts, with the surname carried down as a ditto rule. The given name Carolyn, the middle initial and the relationship word wife were read blind by cowork-opus and cowork-fable; both passed all four controls and agreed on Carolyn and on wife. THE MIDDLE INITIAL IS OVER-INKED: both readers read S, and one records that a blotted L cannot be excluded from the strokes; the second-opinion reviewer (RV008) examined it at 8x and concurred that S is the better fit and L cannot be excluded - carried as read, not smoothed. WHAT THE PAGE DOES NOT SAY, added on RV008's insistence: 'Kilgore' and 'Sue' appear nowhere on it. She is a Carolyn S, 18, wife of Duane C. Knotts. Her equation with ahn 7 rests on the name pair, the county and the year beside the family card's 1950 marriage, exactly as E0315's does for Margaret; her absence from her father's Alexandria household on image 363 is consistent with a marriage that year but identifies nobody by itself. This is her first record of any kind: E0157 rests on the family card narrative. NOT blind-read, supplied by the reviewers: W F 18, married, born Indiana, office work at a tire and accessory store.",
+    "read_by": "Blind engine read kn1950-mon-l11: cowork-opus and cowork-fable, controls passed, agreed.",
+    "single_source_reason": "Same schedule, the line below. She is named only by a given name and an over-inked middle initial with the surname carried as a ditto rule, so the identification rests on her being the wife of Duane C. Knotts in this county in this year. Corroboration is OWED: the 1950 marriage record and her May 1998 obituary, both named as routes."
+  },
+  {
+    "event_id": "E0314",
+    "type": "household",
+    "person_ahn": 14,
+    "person_name": "Fred Kilgore",
+    "date": "1950-04",
+    "date_precision": "month",
+    "place": "720 W. Adams, Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/363_1950_census_Alexandria_Madison_IN_ED48-77_sheet22_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "720 W. Adams | 187- | No. | Kilgore, Frederick E. | Head // [ditto], Margaret | Wife // [ditto], Jerry L. | Son // [ditto], Sandra A. | Daughter // [ditto], William D. | Son",
+    "basis": "1950 census, Alexandria, Madison County, Indiana, E.D. 48-77, sheet 22, lines 20-24 (image 363). Read blind by cowork-opus and cowork-fable; both passed every control, both recorded CONFIDENCE high, and both reported unprompted that the crop held eight rows rather than the four the orchestrator had intended - they read all eight and agree row for row. The household is bounded by the serial numbers: 187 at line 20 and 188 at line 25 (Keltner). THE STREET INITIAL: the glyph before 'Adams' is blotted and was carried disputed by the blind readers (W or N for one, W or a looped H for the other). The verifier (RV007) settled it from the sheet itself - its skeleton matches this enumerator's capital W in the race column and every other address she wrote on the page (W. Jefferson, 716 and 724 W. Adams) - so W stands on the enumerator's own hand elsewhere, not on this glyph alone. WITHDRAWN after review: the earlier basis said this sheet and image 362 'corroborate each other' and 'independently confirm the sibling set (Jerry Lee, Sandra Ann, William Dale)'. Both reviewers rejected that and they are right - neither sheet names the other's people, the census gives middle INITIALS only and never the full middle names, and Carolyn is not on this sheet at all. What the page carries is that this Frederick E. Kilgore was the husband of Margaret and the father of Jerry L., Sandra A. and William D. in April 1950; that those three are the siblings of ahn 7 is an inference from name matching against a memorial page. The tie to image 360 (his own 1908 birth certificate) is stated in ID005 and was NOT checkable inside this review package, which did not carry that image; his age of 42 here is consistent with a birth in February 1908 and no more than consistent. NOT blind-read, supplied by the reviewers: Frederick E. 42, Margaret 38, Jerry L. 16, Sandra A. 13, William D. 12, all born Indiana.",
+    "read_by": "Blind engine reads kn1950-alx-l20 and kn1950-alx-l2124: cowork-opus and cowork-fable, controls passed, agreed.",
+    "single_source_reason": "The household event rests on this schedule alone, but the man does not: image 360, his own 1908 Indiana birth certificate, is already in the record and gives the same name, the same city and a birth date consistent with his age here. The three children named beside him match, independently, the sibling set attributed to his daughter. Corroboration of the household itself is OWED: a city directory for 720 W. Adams, or his 1979 obituary."
+  },
+  {
+    "event_id": "E0315",
+    "type": "household",
+    "person_ahn": 15,
+    "person_name": "Margaret Hatton",
+    "date": "1950-04",
+    "date_precision": "month",
+    "place": "720 W. Adams, Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/363_1950_census_Alexandria_Madison_IN_ED48-77_sheet22_Kilgore_household.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "[ditto], Margaret | Wife",
+    "basis": "1950 census, Alexandria, Madison County, Indiana, E.D. 48-77, sheet 22, line 21 (image 363), the line below Frederick E. Kilgore, surname carried as a ditto rule. Read blind by cowork-opus and cowork-fable, both controls passed, both CONFIDENCE high, agreed; both reviewers confirmed the line verbatim. THE SHEET GIVES NO MAIDEN NAME AND NO INITIAL, and the second-opinion reviewer notes that a second Margaret (Magee, entered as 'Mother') sits on the same sheet at line 12, so the given name alone locates nobody. What the document carries is the marriage link: she was the wife of Frederick E. Kilgore at Alexandria in April 1950. That she is ahn 15 Margaret Hatton is the chart's claim, resting on the marriage, and is not on this page - both reviewers made the point unprompted and ID006 states it. NOT blind-read, supplied by the reviewers: W F 38, married, born Indiana.",
+    "read_by": "Blind engine read kn1950-alx-l2124: cowork-opus and cowork-fable, controls passed, agreed.",
+    "single_source_reason": "She is named by a given name only, with the surname carried as a ditto rule and no maiden name anywhere on the sheet. The event claims only that a Margaret was the wife in this household in April 1950; the identification as ahn 15 rests on the marriage and is stated as such in ID006. Corroboration is OWED and is the route that would settle it: the Kilgore x Hatton marriage record, and her own 1980 death record."
+  },
+  {
+    "event_id": "E0316",
+    "type": "death",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "R.R. #1, Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "PLACE OF DEATH County Madison  Incorporated R.R. #1  Town or City Alexandria | AGE 54 Years 6 Months 0 Days | DATE OF DEATH May 26 1937 | Registered No. 16925",
+    "basis": "His own death certificate. The AGE row is a blind engine reading (RT21-376-age) by both strong readers, controls passed, agreed. THE DAY OF DEATH IS NOT AN ENGINE READING and is marked so: the blind runs on the DATE OF DEATH row were quarantined because their whole answer - 'd. 26 May 1937' - was inside the commit message the Claude Code harness injects into every subagent's start-up context. The day here rests on Ancestry's own index of this certificate and on the orchestrator's read of the row at magnification, and a clean re-ask is owed and named in NEXT_SESSION.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "One certificate, but the death is corroborated in kind by the burial three days later on the same page (E0321) and by his absence from the whole Indiana 1950 census index (section 12).",
+    "note": "54 years 6 months before 26 May 1937 puts his birth about 26 November 1882, which the 1900 census states outright as Nov 1882 (E0322). || AFTER THE BLIND REVIEWS: 'Monroe Township' is REMOVED from the place. The verifier is right that the certificate has no township blank at all - PLACE OF DEATH offers county, incorporated town or city, and street - and I had supplied the township from his other records. Both reviewers also disclosed that the day of death was in their own injected context and both said their confirmation of it should be discounted for that reason; that is why the clean re-ask is owed.",
+    "reading_id": "RT21-376-age"
+  },
+  {
+    "event_id": "E0317",
+    "type": "parentage",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+      "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "parents": [
+      "[G/H]ilbert Kilgore",
+      "Mary Miser"
+    ],
+    "quote": "FATHER NAME [G/H]ilbert Kilgore · FATHER BIRTHPLACE (State or country) Indiana · MOTHER MAIDEN NAME Mary Miser · MOTHER BIRTHPLACE (State or country) Indiana",
+    "basis": "HIS OWN DEATH CERTIFICATE NAMES BOTH PARENTS, which is the CONFIDENCE_POLICY standard already used for ahn 88/89 on William H. Stephens's own certificate. Both name fields were read blind by cowork-opus and cowork-fable with three same-hand controls each, all passing. The mother's maiden name MARY MISER is exact agreement between the two readers, each arguing every letter and neither having the token in its context. The father's given name is DISPUTED on its capital - opus 'Gilbert', fable 'Hilbert', both reading the body '-ilbert' identically - and is carried bracketed; Ancestry's index of this certificate gives Gilbert. THE SURNAME OF THE FATHER IS NOT IN DOUBT AND NEITHER IS THE FACT THAT HE IS A KILGORE AND NOT A LEER: the 1900 census (image 377) enters Elmer as STEP-SON of the head Charles M. Leer, so the schedule states for Elmer himself that the man of that house was not his father. The informant on the certificate is Imogene Fleen[e/o]r, Elmer's own daughter (aged 5 in his 1910 household, image 361), which is a child reporting her grandparents.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial. Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "single_source_reason": "The parents' names come from one certificate, but the LINK is corroborated by a second independent document: the 1900 census makes Elmer a step-son in the household of the man his mother married in 1889, which is only possible if his father was a different man, a Kilgore.",
+    "note": "THIS EVENT REPLACES THE PEOPLE THE CHART CARRIED AT ahn 56 AND ahn 57 - see C063 and C064. || AFTER THE BLIND REVIEWS, both of which AGREE with this event: the verifier notes that image 377 carries none of the parentage text and bears on it only through the 'Step-son' relation. That is exactly what it is cited for and the basis now says so. Both reviewers independently endorsed the [G/H] bracket and one wrote: 'do not let anyone quietly resolve it to Gilbert without a better image.'",
+    "reading_id": "RT21-376-father-name"
+  },
+  {
+    "event_id": "E0318",
+    "type": "birth",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1882-11",
+    "date_precision": "month",
+    "place": "Windfall, Tipton County, Indiana",
+    "source_ids": [
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg",
+      "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "BIRTHPLACE (State or country) Windfall, Ind. | AGE 54 Years 6 Months 0 Days  [image 376]  ||  [ditto rule for the surname] Elmer - Step-son - w m Nov. 1882 17 S  [image 377]",
+    "basis": "TWO INDEPENDENT DOCUMENTS, thirty-seven years apart, by different clerks. The 1900 census states the month and year of birth outright: Nov. 1882, age 17, read blind by both strong readers at high confidence. The 1937 certificate gives the place - Windfall, Ind., exact agreement between both blind readers including the comma and the abbreviation point - and an age of 54 years 6 months 0 days at death on 26 May 1937, which computes to about 26 November 1882 and agrees with the census to the month. WINDFALL IS IN TIPTON COUNTY, and Tipton County is what his son Fred's 1908 birth certificate (image 360) gives as Elmer's birthplace - a third document, read at another sitting. The DAY is not claimed: the certificate's day-count is a computed figure and the census gives no day.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial. Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "note": "The chart carried '1882' as prose with no document of any kind behind it (section 12: 'the 1882 is prose'). It is now on two records and refined to a month. This is also what makes the 1889 Tipton marriage impossible as his parents' marriage: a couple who married in September 1889 did not produce a son in November 1882. || AFTER THE BLIND REVIEWS: the certificate's ink says 'Windfall, Ind.' and nothing more. TIPTON COUNTY IS SUPPLIED - Windfall town lies in Tipton County - and is independently what his son Fred's 1908 birth certificate (image 360) gives as Elmer's birthplace. It is not read off this document and is not claimed to be. Both reviewers verified the date lock itself: 54 y 6 m 0 d back from 26 May 1937 is 26 Nov 1882 and the census says Nov. 1882.",
+    "reading_id": "RT21-376-birthplace"
+  },
+  {
+    "event_id": "E0319",
+    "type": "occupation",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "R.R. #1, Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "OCCUPATION  Trade, profession, or particular kind of work done, as spinner, sawyer, bookkeeper, etc.: Farmer",
+    "basis": "His own death certificate. 'Farmer' was one of the four same-hand single-word controls used on this document, so it was transcribed by both strong readers on every run that used it and passed every time - eight independent passing transcriptions of that one word.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "One certificate. In 1910 he was a salesman in a butcher shop (image 361) and in 1900 a delivery wagon driver (image 377), so the farming is late in life and is not corroborated elsewhere yet.",
+    "note": "PROBABLE, not CONFIRMED, and the reason is a rule and not a doubt: the word 'Farmer' was used as one of the four same-hand single-word CONTROLS on this document, so eight independent strong readers transcribed it and all eight passed - but a control is not a target. It was never put as a question, so there is no reading to cite, and the record does not count a control as a reading. A two-reader target read of the occupation line is owed and is cheap. || His son Fred's 1908 birth certificate gives Elmer's occupation as Butcher; the 1916 Madison County rural directory has a Kilgore farming on RFD 17 out of Alexandria (section 12). Not the same claim, not merged. || THE VERIFIER SAYS THIS UNDERSTATES THE EVIDENCE: 'Farmer' is written large, clean and unbroken and nothing about it is merely probable. It stays PROBABLE anyway, because the reason is a rule and not a doubt - the word was a CONTROL on this document, never a target, and a control is not a reading. The target read that would raise it is owed and is one crop."
+  },
+  {
+    "event_id": "E0320",
+    "type": "marital_status",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-26",
+    "date_precision": "day",
+    "place": "Alexandria, Madison County, Indiana",
+    "source_ids": [
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "spouse_name": "Laura Kilgore",
+    "quote": "Single, Married, Widowed or Divorced (write the word): Married | HUSBAND of (or) WIFE of  Laura Kilgore",
+    "basis": "His own death certificate, both fields. 'Married' was one of the four same-hand controls and passed on every run that used it; 'Laura Kilgore' is a blind reading by both strong readers, controls passed, agreed. NO SPOUSE AHN IS CARRIED: Laura is not the chart's ahn 29. Hazel M. Walker (ahn 29) died in 1920 and check M forbids linking an event of 1937 to a person dead since then; Laura is a later wife and is not on the chart.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "The second marriage is stated on this certificate alone. Laura Kilgore is not on the chart and has not been researched; the marriage record that would corroborate her has not been looked for, so this is a gap in the work rather than a searched-and-empty result.",
+    "reading_id": "RT21-376-spouse"
+  },
+  {
+    "event_id": "E0321",
+    "type": "burial",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1937-05-29",
+    "date_precision": "day",
+    "place": "a cemetery at Alexandria, Madison County, Indiana whose name is unresolved on the image",
+    "source_ids": [
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "PLACE OF BURIAL OR REMOVAL  alexandria ; [unresolved] View Cemetery  Date May 29 19[37]",
+    "basis": "His own death certificate. Read blind by both strong readers, controls passed, agreed on the town and the date - AND BOTH REFUSED THE CEMETERY'S FIRST WORD, whose ascender zone lies under the printed label so that ink cannot be separated from type. One reader pushed the crop to 8x and reported the limit is the scan, not the magnification; the other said several familiar cemetery names would fit and it would not choose. THE NAME IS THEREFORE NOT CLAIMED. Find a Grave has this family at Park View Cemetery, Alexandria - a lead for the next session, not a reading, and it is not written into the place.",
+    "read_by": "Blind engine readings on image 376, cowork-opus AND cowork-fable, all controls passed: RT21-376-father-name, RT21-376-mother-maiden, RT21-376-birthplace, RT21-376-spouse, RT21-376-informant, RT21-376-age, RT21-376-burial.",
+    "single_source_reason": "One certificate; the cemetery's own register has not been consulted and would also settle the unresolved word.",
+    "reading_id": "RT21-376-burial"
+  },
+  {
+    "event_id": "E0322",
+    "type": "household",
+    "person_ahn": 28,
+    "person_name": "Elmer L. Kilgore",
+    "date": "1900-06-11",
+    "date_precision": "day",
+    "place": "2316 East [South/North] B Street, Elwood City ward 2, Pipe Creek Township, Madison County, Indiana",
+    "source_ids": [
+      "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "[ditto rule for the surname] Elmer - Step-son - w m Nov. 1882 17 S  [line 72; the head of the family on line 67 is 'Leer, Charles M - Head - w m Oct 1848 51 M 10'. The dwelling and family are numbered TWICE on this sheet: the enumerator's ink gives dwelling 275, family 308, and a lighter clerk's pencil over it gives 80 and 311, which is what the index carries.]",
+    "basis": "THE DOCUMENT THAT SETTLES WHOSE SON HE IS NOT. The 1900 schedule's printed column header is 'Relationship of each person to the head of the family', so the entry STEP-SON is a statement about Elmer himself. Read blind by cowork-opus and cowork-fable, controls passed, both at high confidence, both reporting independently that the surname position is a DITTO RULE and both declining to write any surname into it. The head, Charles M. Leer, is entered as married TEN YEARS - i.e. about 1890, which matches the Tipton index entry of 9 Sept 1889 (images 140/141) reading 'LEER, Charles M. x KILGORE, Mary J.' exactly as printed. So the index was never transposed: Mary J. had been married to a Kilgore before she married Charles Leer, and the Kilgore boys in the house are hers.",
+    "read_by": "Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "single_source_reason": "One census page, but its statement is corroborated by the 1889 marriage index (images 140/141) and by the 1937 certificate's naming of a Kilgore father (image 376).",
+    "note": "A SECOND KILGORE STEP-SON is on line 71, Joseph, born June 1878 - read blind by both strong readers, controls passed, agreed (RT23-377-line71-joseph). Elmer is not an only child of that first marriage. || CORRECTED AFTER TWO BLIND REVIEWS (RV009 second opinion, RV010 verifier; both caught their decoy). THE ORCHESTRATOR'S ERRORS, NAMED: (a) THE STREET CARRIES A LETTER I NEVER SAW. Both reviewers rotated the margin label and read a B - 'East South B Street' (fable) and 'East North B Street' (opus) - the next block of lines being the C street either way. They DISAGREE on the compass word and Ancestry's index gives 'East South Street' with no letter at all, so it is carried as East [South/North] B Street and opened as C065 rather than settled by picking one. (b) DWELLING 80 AND FAMILY 311 ARE A CLERK'S PENCIL RENUMBERING, not the enumerator's ink, which reads dwelling 275 and family 308; both reviewers found this independently and the verifier fixed the pencil family number from its neighbours in the same series. My quote presented the pencil figures as read off the schedule. Both numbering systems are now stated. (c) 'the Kilgore boys are hers' and 'a Kilgore widow' are INFERENCES: the schedule says step-sons OF THE HEAD, which is a statement about their relation to Charles M. Leer, and no document here says widow. The words are withdrawn from the basis text and the inference is labelled as one.",
+    "reading_id": "RT23-377-line72-elmer"
+  },
+  {
+    "event_id": "E0323",
+    "type": "household",
+    "person_ahn": 57,
+    "person_name": "Mary J. Miser",
+    "date": "1900-06-11",
+    "date_precision": "day",
+    "place": "2316 East [South/North] B Street, Elwood City ward 2, Pipe Creek Township, Madison County, Indiana",
+    "source_ids": [
+      "media/377_1900_census_Pipe_Creek_Madison_IN_ED106_sheet13_Leer_household_Kilgore_stepsons.jpg",
+      "media/376_1937_Indiana_death_certificate_16925_Elmer_La_Fayette_Kilgore_Alexandria_Madison.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "quote": "[ditto rule for the surname], Mary J. - Wife - w f Aug 185[1/7] 48 M 10 - 4 [children born] - 2 [of these children living]",
+    "basis": "Her own line in the 1900 census, read blind by both strong readers with controls passed. She is the wife of the head, married ten years, born August 1851 (the final digit of the year is bracketed by one reader, and the age 48 against a 1 June 1900 census day requires 1). SHE IS THE MOTHER OF FOUR CHILDREN BORN - the figure in that column - and the only children in the house who are not the head's own sons are the two Kilgore step-sons. Her identification as ahn 57 is in ID009.",
+    "read_by": "Blind engine readings on image 377, cowork-opus AND cowork-fable, all controls passed: RT23-377-line67-head, RT23-377-line68-wife, RT23-377-line72-elmer.",
+    "note": "The chart carried her as 'Mary J. Leer' - Leer being her SECOND husband's surname, taken by the old cards for her own. Her maiden name is MISER, from her son's own death certificate. See C064. || CORRECTED AFTER TWO BLIND REVIEWS (RV009 second opinion, RV010 verifier; both caught their decoy). THE ORCHESTRATOR'S ERRORS, NAMED: (a) THE STREET CARRIES A LETTER I NEVER SAW. Both reviewers rotated the margin label and read a B - 'East South B Street' (fable) and 'East North B Street' (opus) - the next block of lines being the C street either way. They DISAGREE on the compass word and Ancestry's index gives 'East South Street' with no letter at all, so it is carried as East [South/North] B Street and opened as C065 rather than settled by picking one. (b) DWELLING 80 AND FAMILY 311 ARE A CLERK'S PENCIL RENUMBERING, not the enumerator's ink, which reads dwelling 275 and family 308; both reviewers found this independently and the verifier fixed the pencil family number from its neighbours in the same series. My quote presented the pencil figures as read off the schedule. Both numbering systems are now stated. (c) 'the Kilgore boys are hers' and 'a Kilgore widow' are INFERENCES: the schedule says step-sons OF THE HEAD, which is a statement about their relation to Charles M. Leer, and no document here says widow. The words are withdrawn from the basis text and the inference is labelled as one. (d) the quote carried '4 children born' and dropped '2 LIVING'; the second figure is restored and it is the one doing half the identifying work, because the two children in this house who are not the head's own sons are the two Kilgore boys. (e) THE VERIFIER READS THE YEAR AS 1857 OUTRIGHT, against one blind reader's 1851 and the other's bracketed [1/7]; the age 48 on the same line requires 1851 and 1857 would give 42. The disagreement is on the page and is recorded as C065, not resolved into whichever digit makes the arithmetic work. (f) the verifier is right that this event named her 'Mary J. Miser' while citing only a sheet that calls her by a ditto rule for Leer; her son's death certificate, which is where MISER comes from, is added to its sources.",
+    "reading_id": "RT23-377-line68-wife"
+  },
+  {
+    "event_id": "E0324",
+    "type": "attribute",
+    "person_ahn": 42,
+    "person_name": "James W. Moore",
+    "date": "1907-04-24",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+      "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "NAME OF FATHER James Moore · BIRTHPLACE OF FATHER (State or Country) Ireland",
+    "basis": "A THIRD COUNTRY FOR HIS BIRTHPLACE, and the reason this event is PROBABLE rather than CONFIRMED is that the record now holds three answers and no means of choosing. His son Henry's 1907 certificate says IRELAND - read blind by cowork-opus and cowork-fable, controls passed, both agreeing, cowork-fable at high confidence and excluding Iceland and Cleveland by letter count before it would accept a familiar word. His daughter Mattie's 1922 certificate (image 321) says ENGLAND. The family prose says Prince Edward Island. Two children, two informants, fifteen years apart, two countries. Recorded as a position in C051, not adopted.",
+    "read_by": "Blind engine readings h1907-f-bp (both strong readers, controls passed, agreed) and h1907-f-name on image 378.",
+    "single_source_reason": "One certificate for this statement, and it is deliberately not corroborated - the other record of the same fact says something else, which is the whole point of the event.",
+    "note": "The same England/Ireland split sits on WILLIAM H. STEPHENS of the same town and the same years (C061): his own 1910 certificate says England, the 1882 Ohio Falls history says Ireland. Two New Albany families, the same ambiguity. Worth one look at whether the two records share an informant or a clerk. || AFTER THE BLIND VERIFIER (RV013, decoy 'Jomes Moore' caught): (a) THE CONFIDENCE WAS TOO HIGH AND IS LOWERED. The reviewer's words: 'Nothing in this package is a record of Harriet's birth ... three consistent second-hand or derivative statements of New York are good corroboration; they are not confirmation of a birthplace.' All three sources are informant statements made 18, 33 and 0 years after her death, the last of them a typed 1990s transcription rather than the register itself. PROBABLE, and it matches what the record already does with the same field on image 321 (E0253/E0254). (b) the person_name on these events carries a middle initial ('James W.') and a surname ('Barnaby') that THIS certificate does not supply - the initial comes from the chart and the surname from image 321; image 378's maiden-name field is illegible and the readers refused it. Said here so the card is not read as though the certificate supplied them. (c) THE REVIEW PACKAGE SHIPPED WITH EMPTY READINGS ARRAYS because these events carried no reading_id, so the verifier could not check one box against its text and said so. That is a defect in how I built the package. The reading_ids are set now.",
+    "reading_id": "RT25-378-f-bp"
+  },
+  {
+    "event_id": "E0325",
+    "type": "attribute",
+    "person_ahn": 43,
+    "person_name": "Harriet Barnaby",
+    "date": "1907-04-24",
+    "date_precision": "day",
+    "place": "New Albany, Floyd County, Indiana",
+    "source_ids": [
+      "media/378_1907_Indiana_death_certificate_3536_Henry_O_Moore_New_Albany_Floyd.jpg",
+      "media/321_Word_Mattie_Elyza_1922_Indiana_death_certificate_35934.jpg",
+      "media/355_Fairview_register_SIGS_vol3_p59_Moore_Harriet_1889.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "MAIDEN NAME OF MOTHER Harriett B[urra/arrass]..l[y] · BIRTHPLACE OF MOTHER (State or Country) New York  [image 378]  ||  BIRTHPLACE OF MOTHER N.Y.  [image 321]  ||  Moore, Harriet; born New York  [image 355]",
+    "basis": "THREE INDEPENDENT RECORDS, THREE INFORMANTS, THREE DECADES, ONE ANSWER: she was born in NEW YORK. Her son Henry's 1907 certificate (image 378, read blind by both strong readers, controls passed, both agreeing, both at high confidence and each arguing the capital Y from its below-line tail); her daughter Mattie's 1922 certificate (image 321); and the Fairview burial register of 1889 (image 355), which is the earliest and closest to her. THE BLIND VERIFIER REFUSED 'CONFIRMED' FOR IT AND WAS RIGHT: every one of the three is an informant statement or a derivative transcription, none is a record of her birth, and three agreeing second-hand statements are corroboration and not confirmation. Carried PROBABLE. THE SURNAME IS A DIFFERENT MATTER AND IS NOT CLAIMED HERE: both readers refused it, and see the reading's note.",
+    "read_by": "Blind engine readings h1907-m-bp and h1907-m-maid on image 378, both with cowork-opus and cowork-fable passing.",
+    "note": "The certificate ALSO makes Henry O. Moore her son - which is why he owned the Fairview lot she was buried in (image 355 names him as its owner). The record had carried that lot ownership as 'the lead for the Moore family' since 6 Sep; it is now explained. || AFTER THE BLIND VERIFIER (RV013, decoy 'Jomes Moore' caught): (a) THE CONFIDENCE WAS TOO HIGH AND IS LOWERED. The reviewer's words: 'Nothing in this package is a record of Harriet's birth ... three consistent second-hand or derivative statements of New York are good corroboration; they are not confirmation of a birthplace.' All three sources are informant statements made 18, 33 and 0 years after her death, the last of them a typed 1990s transcription rather than the register itself. PROBABLE, and it matches what the record already does with the same field on image 321 (E0253/E0254). (b) the person_name on these events carries a middle initial ('James W.') and a surname ('Barnaby') that THIS certificate does not supply - the initial comes from the chart and the surname from image 321; image 378's maiden-name field is illegible and the readers refused it. Said here so the card is not read as though the certificate supplied them. (c) THE REVIEW PACKAGE SHIPPED WITH EMPTY READINGS ARRAYS because these events carried no reading_id, so the verifier could not check one box against its text and said so. That is a defect in how I built the package. The reading_ids are set now.",
+    "reading_id": "RT25-378-m-bp"
+  },
+  {
+    "event_id": "E0326",
+    "type": "marriage",
+    "person_ahn": 48,
+    "person_name": "Joseph Knott(s)",
+    "date": "1871-09-27",
+    "date_precision": "day",
+    "place": "Rush County, Indiana",
+    "source_ids": [
+      "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+      "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+      "familysearch:1951-Grover-Knotts-Smith-marriage"
+    ],
+    "spouse_ahn": 49,
+    "confidence": "CONFIRMED",
+    "reading_id": "RT29-379-return-date",
+    "identity_id": "ID012",
+    "quote": "This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871. Samue[l] [D/L]. Harlan",
+    "basis": "HIS OWN MARRIAGE, on the county's own record of it. The minister's return states the marriage FOR HIM BY NAME, which is the CONFIDENCE_POLICY standard, and the identity of this Joseph Knotts as ahn 48 is argued in ID012 on his son's 1951 statement of his parents and on the 1900 census's marriage duration, which is not a name and which computes to this record's own year. The licence was issued 25 September 1871 and the return filed 30 September; the marriage itself is the 27th.",
+    "read_by": "Blind engine reading m1871-return-date (cowork-opus and cowork-fable, controls passed, both agreeing on 27 September). THE GROOM'S NAME IS NOT AN ENGINE READING - see ID012: it was already in the readers' injected context and was deliberately not asked.",
+    "note": "Section 20 named this record as the route for slots 96/97. It does NOT fill them: an 1871 Indiana marriage record names no parents. What it fills is a different gap - the couple's own marriage had never been on a document. CORRECTION, RV014 (verifier): THE PLACE IS AN INFERENCE, NOT A READING. The return does not say where the ceremony happened. 'Rush County, Indiana' is the county that ISSUED the licence and in which the return was FILED - the return sits under the printed heading 'Indiana, to-wit, Rush County:', which is the jurisdiction of the filing. The inference is conventional and almost certainly right; it is an inference all the same and is labelled one here. CORRECTION, RV014: the quote first gave the signature flatly as 'Samuel D. Harlan'. THE MIDDLE INITIAL IS NOT READ. Its target was put to both strong readers and only one vote survives: cowork-opus VOIDED on a control and reported, unprompted, that the crop CLIPPED THE TOPS OF ALL THREE CAPITALS - the orchestrator's crop, proved by eye and still wrong, the fourth session running in which a blind reader has caught a clipped crop of mine. On the part it could see it read L where cowork-fable read D. The verifier, looking at the full page, said the two are not separable in this hand at this resolution and that there is no second specimen of this signer's capitals on the opening to calibrate against. The initial is carried as [D/L] and the reading is NOT registered (check Q: one passing reader is not two). A re-ask on a re-cut crop is owed. CHECK S, and the gate was right twice: Grover Knotts's 1951 licence names BOTH his parents, and ID012 leans on it for the groom's identity, so it belongs among this event's sources and not only in the identity block. It is an INDEX entry with no image, as RV014 and RV015 both insisted be said."
+  },
+  {
+    "event_id": "E0327",
+    "type": "marriage",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1871-09-27",
+    "date_precision": "day",
+    "place": "Rush County, Indiana",
+    "source_ids": [
+      "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+      "media/351_1900_census_Monroe_Twp_Madison_IN_sheet8B_Knotts_hh160.jpg",
+      "familysearch:1951-Grover-Knotts-Smith-marriage"
+    ],
+    "spouse_ahn": 48,
+    "confidence": "CONFIRMED",
+    "reading_id": "RT29-379-return-bride",
+    "identity_id": "ID011",
+    "quote": "[margin] Joseph Knotts TO Susannah Sherry  ||  This Certifies, That I joined in marriage as Husband and Wife, Joseph Knotts and Susannah Sherry, on the 27th day of September 1871.",
+    "basis": "THE FIRST DOCUMENT OF HER LIFE. ahn 49 has stood on the chart with no event of her own, no birth or death, no confidence value and no maiden name - one of the 31 chart persons with nothing sourced. Her marriage is now on the county's own record of it, which names her personally as one of the two parties joined. Her name appears three times in the entry in the clerk's hand; two of the three were cut as separate crops and read blind by cowork-opus and cowork-fable, all four readings agreeing. The identification of this bride as ahn 49 is argued in ID011.",
+    "read_by": "Blind engine readings m1871-index-second-name and m1871-return-second-name, each with cowork-opus and cowork-fable passing their controls - four independent readings of her name on two separate crops, all four agreeing.",
+    "note": "HER MAIDEN NAME IS SHERRY, and that is what this record adds to the chart. The readers' own reservations are kept on the readings and are not smoothed away: cowork-fable offered 'Sherrey' as a live alternative on the terminal letter, cowork-opus named 'rr' versus 'nr' as a distinction this scan does not deliver, and both said the interior minims of the given name will not separate, so Susanah and Susanna cannot be excluded from the strokes alone. CORRECTION, RV014 (verifier): THE PLACE IS AN INFERENCE, NOT A READING. The return does not say where the ceremony happened. 'Rush County, Indiana' is the county that ISSUED the licence and in which the return was FILED - the return sits under the printed heading 'Indiana, to-wit, Rush County:', which is the jurisdiction of the filing. The inference is conventional and almost certainly right; it is an inference all the same and is labelled one here."
+  },
+  {
+    "event_id": "E0328",
+    "type": "attribute",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1871-09-27",
+    "date_precision": "day",
+    "place": "Rush County, Indiana",
+    "source_ids": [
+      "media/379_1871_Rush_County_Indiana_marriage_record_Knotts_Sherry.jpg",
+      "familysearch:1951-Grover-Knotts-Smith-marriage"
+    ],
+    "confidence": "CONFIRMED",
+    "reading_id": "RT29-379-index-bride",
+    "identity_id": "ID011",
+    "quote": "[margin] Joseph Knotts TO Susannah Sherry",
+    "basis": "HER MAIDEN NAME, stated at the moment it mattered most - on her own marriage record, before she was a Knotts. Two independent sources now give it: this record, and her son Grover's own 1951 marriage licence naming his parents as Joseph Knotts and Susanna Sherry. C038, open since 31 August, asked whether she was SUSANNA SHERRY or SARAH SHEERY and named finding this very record as its resolution; it is settled in her favour on the given name and on the spelling SHERRY.",
+    "read_by": "Blind engine readings m1871-index-second-name and m1871-return-second-name, four passing readings across two crops, all agreeing on Sherry.",
+    "note": "The person's NAME FIELD on the chart is not rewritten by this event. persons.json still reads 'Susanna Knott(s)'; a name change to the chart is a separate act and is left for a session that wants to make it deliberately. CORRECTION, RV014 (verifier): THE PLACE IS AN INFERENCE, NOT A READING. The return does not say where the ceremony happened. 'Rush County, Indiana' is the county that ISSUED the licence and in which the return was FILED - the return sits under the printed heading 'Indiana, to-wit, Rush County:', which is the jurisdiction of the filing. The inference is conventional and almost certainly right; it is an inference all the same and is labelled one here."
+  },
+  {
+    "event_id": "E0329",
+    "type": "household",
+    "person_ahn": 48,
+    "person_name": "Joseph Knott(s)",
+    "date": "1880-06-01",
+    "date_precision": "day",
+    "place": "Union Township, Rush County, Indiana",
+    "source_ids": [
+      "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "reading_id": "RT31-381-r42-nameage",
+    "identity_id": "ID013",
+    "quote": "35 36 Knotts Joseph W M 38 [relationship cell BLANK] Farmer Indiana | Sue W F 28 Wife Keeping House Indiana | Lela F. W F 8 Daug | Cora W F 7 Daug | Flora W F 7 Daug | Pearl W F 3 Daug",
+    "basis": "HIS OWN HOUSEHOLD, on the first federal census that states each person's relationship to the head IN THEIR OWN ROW. The head's row was read blind by cowork-opus and cowork-fable, both controls passed, both agreeing character for character at high confidence. The census day is 1 June 1880; the enumerator visited on 4 June. The identification of this Joseph Knotts as ahn 48 is argued in ID013 and is NOT settled - two tensions against the 1900 household are named there and opened as C067.",
+    "read_by": "Blind engine reading p100-r42-nameage (cowork-opus and cowork-fable, controls passed, both agreeing). The SURNAME was in both readers' injected context via the repository path and both disclosed it unprompted; it is recorded as primed-and-corroborated on the reading.",
+    "note": "IT DOES NOT FILL SLOTS 96/97. The schedule's two parents'-birthplace columns are the only thing on this page that speaks to ahn 96 and 97 at all, and both cells are DISPUTED between the two strong readers - see reading RT31-381-r42-parents-birthplace. No state is entered for either parent anywhere in the record from this page. || CONFIDENCE LOWERED FROM CONFIRMED TO PROBABLE ON THE BLIND VERIFIER'S OWN REASONING (RV017), NOT TO GET PAST A GATE. Its words: 'the only things actually linking this household to the record's Joseph and Susanna are a common surname, a common given name, a common state and an adjacent county. That supports candidate, not probable.' It further refused to let CONFIRMED stand: 'It must not be read as confirming that this Joseph Knotts is the Joseph the record is about. Nothing on this sheet does that.' Two hard contradictions stand against the identification and RV017 declined to call them tensions - the wife is nine to ten years out against the 1900 sheet, and a daughter aged 3 in June 1880 cannot be a child born December 1880. Under CONFIDENCE_POLICY a PROBABLE link never extends the chart, and this one is not asked to. AND THE SECOND OPINION IS STILL OWED. Policy requires a fable second opinion on a CONFIRMED single-source event with an open conflict on the person; the package PKG023_second_opinion was built and dispatched and the reviewer DIED MID-RUN because the Fable 5 account is out of usage credits. Lowering the grade removes the gate's demand; it does not remove the obligation. The package is on disk and the review is owed the moment credits return. || RV017 CORRECTION, FOLDED IN: FLORA IS 7, NOT 5. My transcription said 5. The blind verifier proved 7 against same-page controls - every 5 on this sheet is written with a bowl (including the 5 of dwelling number 35 on the Knotts line itself), while line 46 carries a flag, a top bar and a long left-leaning diagonal to the writing line, which is this hand's 7 and matches the known 7s of '27' on line 16 and '17' on line 20. I re-opened the cell at 5x native and the verifier is right. THE ERROR WAS MINE AND ITS CAUSE IS NAMED: the daughters' ages were read off a ONE-THIRD-SCALE OVERVIEW, not at native resolution - the exact thing RESUME rule 23 forbids. Only line 42 went to the blind readers; the daughters' rows were never put to one, so no controlled reading is contradicted by this, and none is claimed for them. The ladder now reads Lela F. 8, Cora 7, Flora 7, Pearl 3.",
+    "single_source_reason": "A CENSUS HOUSEHOLD IS A SINGLE DOCUMENT BY NATURE: no second record states who was living under one roof on 1 June 1880, so there is nothing for this fact to be corroborated BY. What IS corroborated, on a second and independent document, is the man himself: the 1900 census of Monroe Township (image 351) gives ahn 48 born about 1841 where this page gives him 38 on 1 June 1880, and the 1871 Rush County marriage record (image 379) puts a Joseph Knotts in this county nine years before this enumeration. The identification is argued in ID013 and its two open tensions are named there and opened as C067. The HOUSEHOLD ITSELF rests on this page alone and the record says so rather than implying more."
+  },
+  {
+    "event_id": "E0330",
+    "type": "attribute",
+    "person_ahn": 48,
+    "person_name": "Joseph Knott(s)",
+    "date": "1880-06-01",
+    "date_precision": "day",
+    "place": "Union Township, Rush County, Indiana",
+    "source_ids": [
+      "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "reading_id": "RT31-381-r42-nameage",
+    "identity_id": "ID013",
+    "quote": "35 36 Knotts Joseph W M 38 [relationship cell BLANK] Farmer Indiana",
+    "basis": "HIS OWN AGE AND BIRTHPLACE, in his own row: 38 at last birthday on the census day of 1 June 1880, so born about June 1841 - June 1842, and born in Indiana. Both strong readers agree on the figure 38. This is the earliest record of ahn 48's own age and it is consistent with the 1900 census of Monroe Township, which gives him born about 1841.",
+    "read_by": "Blind engine reading p100-r42-nameage, two strong readers, controls passed.",
+    "note": "The BIRTHPLACE cell of his own row - the first of the three nativity cells - is the one cell of that group both readers agreed on: Indiana. The father's and mother's cells beside it are disputed and are not used. || CONFIDENCE LOWERED FROM CONFIRMED TO PROBABLE ON THE BLIND VERIFIER'S OWN REASONING (RV017), NOT TO GET PAST A GATE. Its words: 'the only things actually linking this household to the record's Joseph and Susanna are a common surname, a common given name, a common state and an adjacent county. That supports candidate, not probable.' It further refused to let CONFIRMED stand: 'It must not be read as confirming that this Joseph Knotts is the Joseph the record is about. Nothing on this sheet does that.' Two hard contradictions stand against the identification and RV017 declined to call them tensions - the wife is nine to ten years out against the 1900 sheet, and a daughter aged 3 in June 1880 cannot be a child born December 1880. Under CONFIDENCE_POLICY a PROBABLE link never extends the chart, and this one is not asked to. AND THE SECOND OPINION IS STILL OWED. Policy requires a fable second opinion on a CONFIRMED single-source event with an open conflict on the person; the package PKG023_second_opinion was built and dispatched and the reviewer DIED MID-RUN because the Fable 5 account is out of usage credits. Lowering the grade removes the gate's demand; it does not remove the obligation. The package is on disk and the review is owed the moment credits return. || THE PARENTS' BIRTHPLACE CELLS OF THIS ROW ARE NOW READ: both strong readers, on an 8x re-ask, give Del. in both. That is the first documented content for slots 96/97 and it is a STATE, NOT A NAME - neither slot is filled and no person is entered at either. See reading RT31-381-r42-parents-birthplace. || RV021 CORRECTED HOW THIS IS PHRASED and the correction is adopted throughout: the page states the birth state of both parents OF THE HEAD OF DWELLING 35. Calling them ahn 48's parents, or naming slots 96 and 97, presupposes the identification C067 has open. The finding stands; the wording that attached it to a chart position does not.",
+    "single_source_reason": "A CENSUS HOUSEHOLD IS A SINGLE DOCUMENT BY NATURE: no second record states who was living under one roof on 1 June 1880, so there is nothing for this fact to be corroborated BY. What IS corroborated, on a second and independent document, is the man himself: the 1900 census of Monroe Township (image 351) gives ahn 48 born about 1841 where this page gives him 38 on 1 June 1880, and the 1871 Rush County marriage record (image 379) puts a Joseph Knotts in this county nine years before this enumeration. The identification is argued in ID013 and its two open tensions are named there and opened as C067. The HOUSEHOLD ITSELF rests on this page alone and the record says so rather than implying more."
+  },
+  {
+    "event_id": "E0331",
+    "type": "household",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1880-06-01",
+    "date_precision": "day",
+    "place": "Union Township, Rush County, Indiana",
+    "source_ids": [
+      "media/381_1880_census_Union_Twp_Rush_Co_Indiana_ED84_page5_dwelling35.jpg"
+    ],
+    "confidence": "UNVERIFIED",
+    "reading_id": "RT31-381-r42-nameage",
+    "identity_id": "ID013",
+    "quote": "Sue W F 28 Wife Keeping House Indiana Ind Ind",
+    "basis": "The wife in the household above, named in her own row as SUE, aged 28, relationship WIFE, born Indiana. It is PROBABLE and not CONFIRMED, and the reason is on the face of it: an age of 28 on 1 June 1880 puts her birth about 1851-52, where the 1900 census of Monroe Township gives ahn 49 born April 1842 - ten years apart. CONFIDENCE_POLICY: a PROBABLE link never extends the chart, and this one is not asked to. The event is registered because the tension is itself a finding and because a later session must be able to see the row that produced it.",
+    "read_by": "The head's row carries the dwelling and family numbers that bind this row to it and was read blind by both strong readers. HER OWN ROW WAS NOT PUT TO A BLIND READER this session - it is the orchestrator's read at magnification, marked as such, and a controlled read of her age cell is owed.",
+    "note": "C067 is opened on the ten-year split. The cheap route to settling it is two crops and two readers on image 351, which the record already holds. || CONFIDENCE LOWERED FROM CONFIRMED TO PROBABLE ON THE BLIND VERIFIER'S OWN REASONING (RV017), NOT TO GET PAST A GATE. Its words: 'the only things actually linking this household to the record's Joseph and Susanna are a common surname, a common given name, a common state and an adjacent county. That supports candidate, not probable.' It further refused to let CONFIRMED stand: 'It must not be read as confirming that this Joseph Knotts is the Joseph the record is about. Nothing on this sheet does that.' Two hard contradictions stand against the identification and RV017 declined to call them tensions - the wife is nine to ten years out against the 1900 sheet, and a daughter aged 3 in June 1880 cannot be a child born December 1880. Under CONFIDENCE_POLICY a PROBABLE link never extends the chart, and this one is not asked to. AND THE SECOND OPINION IS STILL OWED. Policy requires a fable second opinion on a CONFIRMED single-source event with an open conflict on the person; the package PKG023_second_opinion was built and dispatched and the reviewer DIED MID-RUN because the Fable 5 account is out of usage credits. Lowering the grade removes the gate's demand; it does not remove the obligation. The package is on disk and the review is owed the moment credits return. || RV017 OBJECTS THAT EVEN PROBABLE OVERSTATES THIS ONE, and the objection is carried rather than argued away: the row names only 'Sue', nothing on the page says Susanna, and her age of 28 in June 1880 is the harder of the two contradictions. It is kept at PROBABLE so the row that produced the contradiction stays visible and regenerable; nothing in the chart rests on it. || LOWERED AGAIN, FROM PROBABLE, ON RV021's REASONING. Its words: 'only one of the three named hypotheses keeps her as ahn 49, and that one needs two unverified errors in the same 1900 household' - the wife's birth year wrong by a decade AND Pearl's birth date wrong by about four years, neither cell re-read. 'A hypothesis that needs two independent unverified errors to hold is not the odds-on one.' RV021 asked for POSSIBLE; THIS RECORD HAS NO SUCH TIER - its ladder is CONFIRMED / PROBABLE / UNVERIFIED - and a tier is not invented to fit a review, so the nearest honest rung below PROBABLE is used and the reviewer's actual word is recorded here. RV021 ALSO OBJECTED TO THE NAME: this event is headed 'Susanna Knott(s)' where the page says SUE, three letters, with the surname supplied only by a ditto dash. The quote is exact; the header is an identification, and it is the identification that is now graded UNVERIFIED."
+  },
+  {
+    "event_id": "E0332",
+    "type": "parentage",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917",
+    "date_precision": "year",
+    "place": "Nettle Creek Township, Randolph County, Indiana",
+    "source_ids": [
+      "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "identity_id": "ID014",
+    "reading_id": "E0332-parents",
+    "engine_targets": [
+      "in1917-cert104-parents",
+      "in1917-cert104-identity",
+      "in1917-cert104-header"
+    ],
+    "quote": "FULL NAME: Susan Knotts | SINGLE, MARRIED, WIDOWED OR DIVORCED: Widowed | NAME OF HUSBAND OR WIFE: Joseph Knotts | NAME OF FATHER: David Sherry | MAIDEN NAME OF MOTHER: Eliza Sherry",
+    "basis": "Indiana has required statewide death certificates since 1899 and this form devotes fixed rows of the decedent's own Personal and Statistical Particulars to the father's name and the mother's maiden name, so the document names both parents FOR THE DECEDENT HERSELF - which is what CONFIDENCE_POLICY requires for a CONFIRMED link and what a census or an index can never give. PRECISION FORCED BY THE SECOND-OPINION REVIEW, and it is a correction to this basis as first written: on THIS bitonal scan the printed row labels for NAME OF FATHER and MAIDEN NAME OF MOTHER are ILLEGIBLE - the reviewer tried several gray windows at 6-8x and recovered nothing word-legible. The row assignment therefore rests on the form's LAYOUT relative to printed anchors that ARE legible (FULL NAME, PERSONAL AND STATISTICAL PARTICULARS, COLOR OR RACE, the SINGLE/MARRIED/WIDOWED label, the informant certification line, Registered No.), not on reading those two labels. The reviewer judged that the layout admits no alternative reading and did not treat it as a blocker; that judgement is accepted and the overstatement is withdrawn. Saying the labels were read would have been the kind of claim this project exists to refuse. Both reader families required by policy read the parentage band blind and independently and agree on both names: r0491_20260917_210754 (cowork-opus) and r0491_20260917_210755 (cowork-fable). The identity of the decedent as ahn 49 rests on ID014, whose facts come from two further bands also read by both families (name, marital status, husband's name, age; and the county/township/registration header). NO CONTROL CARD was offered on any band. This sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day; all six runs are recorded uncontrolled=true and the engine labelled each one UNCONTROLLED READ. The rigour that remains is the two independent families, the blind folders, and the verbatim disagreements below. RECORDED DISAGREEMENTS, none of them on the two names: the parents' BIRTHPLACE lines (fable 'Dont Know', opus refuses to resolve) and the DATE OF DEATH (fable 'June 3', opus 'unresolvable - month ink-blotted, day only 3[?] or 7[?]'). No date of death is claimed. THE MOTHER'S MAIDEN SURNAME IS NOT ESTABLISHED: the maiden-name field carries the father's surname, a common informant error, so she is recorded as 'Eliza [Sherry?]'. *** CORRECTED 18 Sep 2026: 'opus unresolved/refuses to resolve' is WRONG and is withdrawn. cowork-opus read 'Sout[?] [illegible]' (father's box) and '[?]out[?] [illegible]' (mother's) - an attempted PLACE NAME consistent with 'South'; cowork-fable read the informant's written words 'Dont Know'. ONE WITNESS EACH WAY, UNSETTLED, nothing claimed. See the full correction on readings.json E0332-parents.note. *** THE OWED THIRD READ WAS DONE, 18 Sep 2026, AND THE SOUTH CAROLINA HYPOTHESIS IS REFUTED. Both required families read the two birthplace boxes blind at scale 4 on a tight band (reading E0332-parent-birthplaces, targets in1917-cert104-parent-birthplaces). WHAT REFUTES IT IS THE SECOND WORD: cowork-opus reads it 'k[?] n[?] o[?] w', four letters ending in an unhedged w; cowork-fable resolves it 'Know'. 'Carolina' is eight letters and ends in a. No reader read a place name in either box, so the phrase cannot be South Carolina and NEITHER BOX NAMES A PLACE. WHAT IS STILL NOT SETTLED, stated so this is not read as more than it is: WORD 1 REMAINS UNRESOLVED. At scale 4 cowork-opus offers the SAME alternatives it offered at scale 2 - the capital D-or-S and the third letter n-or-u, which is the very letter separating 'Dont' from 'Sout'. It has NOT withdrawn 'Sout'. The magnification settled word 2, not word 1. CONSEQUENCE: slots 196 and 197 gain nothing from this certificate and the lead is closed. The live route to either parent's origin is the one already recorded here - the 1860 Jackson Township, Rush County Sherry household, still never captured.",
+    "note": "Closes slots 98 and 99. Also settles C067 in favour of a birth about 1851 rather than 1842. The document's own arithmetic does not reconcile (April 19 1851 to early June 1917 is 66y 1m, not the 66y 3m 16d written); the YEAR is what both readings agree on.",
+    "single_source_reason": "An Indiana State Board of Health certificate of death IS the determinate record class for parentage, and only one of them exists per death. Since 1899 the form carries PRINTED fields for the father's name and the mother's maiden name, completed from an informant at the time of death, so a single certificate names both parents FOR THE DECEDENT HERSELF - which is exactly what CONFIDENCE_POLICY asks for and what no census or index can supply. There is no second document of this class to corroborate it with. WHAT *IS* CORROBORATED INDEPENDENTLY is the identity of the decedent as ahn 49, which is the part a wrong answer would turn on: media/381, the 1880 Union Twp Rush Co. sheet, gives Joseph's wife as aged 28 in June 1880 (born about 1851-52), independently matching this certificate's age of 66 years in 1917, and E0327 (CONFIRMED) has ahn 49 marrying Joseph Knott(s) in Rush Co. in 1871. Identity block ID014 rests on those. THE CORROBORATION STILL OWED, stated rather than glossed: the 1860 Jackson Twp, Rush Co. SHERRY household already named in the growth queue (an Eliza Sherry born about 1814 with children Francis M, Miller, Sarah E and Amanda) has NOT been captured or read. Reading it would corroborate the parentage itself and would also test the mother's maiden surname, which this document does not establish.",
+    "review_corrections": [
+      {
+        "date": "2026-09-17",
+        "from": "RV023 second opinion (PKG033), cowork-fable",
+        "withdrawn": "the claim that the father/mother row labels are PRINTED AND READ on this scan",
+        "stands": "the row assignment, on layout relative to legible printed anchors"
+      }
+    ],
+    "parents": [
+      "David Sherry",
+      "Eliza [Sherry?]"
+    ],
+    "reading_ids": [
+      "E0332-parents",
+      "E0332-identity",
+      "E0332-header",
+      "E0332-dod-disputed"
+    ]
+  },
+  {
+    "event_id": "E0340",
+    "type": "death",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917-06-03",
+    "date_precision": "day",
+    "place": "Nettle Creek Township, Randolph County, Indiana",
+    "source_ids": [
+      "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FULL NAME: Susan Knotts | DATE OF DEATH: June 3, 1917 | I HEREBY CERTIFY, that I attended deceased from April 1, 1917 to June 2, 1917 | that I last saw her alive on June 2, 1917 | Signed F. E. Keith, M.D. | June 3, 1917 | Address: Modoc",
+    "basis": "THE DATE OF DEATH, WHICH THIS RECORD HAS NEVER HELD. Before today ahn 49 carried no death event at all - the certificate was registered, her parents were read from it and slots 98 and 99 closed on it, but the date band had come back DISPUTED so no date was claimed. Both required reader families have now read Month 'June', Day '3', Year '1917' without hedging, independently and blind, on target in1917-cert104-physician. THE DOCUMENT CORROBORATES ITSELF, which is the check this record trusts on a single source: the attending physician writes four further dates in his own hand on the same sheet - attended from April 1 to June 2, last saw her alive June 2, signed June 3 - and the undertaker's block, read as a separate target from a separate crop, gives burial June 5. A death on 3 June 1917 is the only date consistent with all six. WHY PROBABLE AND NOT CONFIRMED, stated so no later session has to guess. (1) ONE SOURCE: there is exactly one Indiana State Board of Health certificate per death and no second document of this class exists to corroborate it. (2) THE SAME FIELD WAS DISPUTED YESTERDAY: reading E0332-dod-disputed records cowork-fable reading 'June [blotted] 3' and cowork-opus calling the month unresolvable on the narrow crop [1640,1000,1120,200]. That dispute STANDS and is not edited. (3) THE TWO NEW READINGS ARE NOT CONTEXT-INDEPENDENT: the band read today covers the whole medical-certificate column, so each reader saw the month beside four further dates in the same pen. That is how a paleographer reads a blotted word and it is legitimate, but it is weaker than two families resolving the word in isolation, and the difference is not recoverable later by adding confidence. WHAT WOULD RAISE THIS TO CONFIRMED: a second, independent document giving the date - the Indiana death index entry for Randolph County 1917 registered no. 104, or a cemetery or memorial record.",
+    "note": "NOT CLAIMED FROM THIS READING: the TIME of death. cowork-fable reads '3 [a/p?] m'; cowork-opus calls it unresolvable because an oversized '4' and '0' are written across that line. The two families disagree and nothing is recorded. THIS EVENT ADDS NO PERSON AND FILLS NO SLOT. It puts a date on a person already on the chart. *** ADDED 18 Sep 2026 after an adversarial re-read of both transcripts. TWO VALUES IN THIS QUOTE ARE HEDGED BY THE READERS AND THE QUOTE DOES NOT SHOW IT. The physician's SIGNATURE: cowork-opus wrote 'F. E. Keith [?]' and added that the 'ei' could be 'ie'; cowork-fable wrote '[F/L?] E Keith'. The two families hedge DIFFERENT parts of the name, so neither the initial nor the surname has two resolving witnesses. The ADDRESS: cowork-opus wrote 'Modoc [?]' and offered 'Modoe'; cowork-fable wrote 'Modoc' unhedged. The quote stands as written because a blind verifier (RV024, decoy caught) read both from the ink and AGREED - but a review is not a reading and does not vote, so these two values rest on one blind family plus one reviewer. NOTHING ON THE CHART DEPENDS ON EITHER: the load-bearing value of this event is the DATE, which both families resolved with no hedge at all. See reading E0332-physician, where every hedge is recorded verbatim.",
+    "read_by": "Blind two-family engine read, 18 Sep 2026, through tools/reader_isolation.py: cowork-opus and cowork-fable, one vote each, no control card offered (uncontrolled=true; this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day). The two answers were compared MECHANICALLY by tools/agree.py per field and per word, not by eye.",
+    "single_source_reason": "An Indiana State Board of Health certificate of death is the determinate record class for a date of death after 1899, and only one exists per death, so there is no second document of this class to corroborate it with. What stands in for corroboration here is INTERNAL: six dates written by two different hands on the one sheet (the physician's five, the undertaker's one), read as three separate blind targets from three separate crops, all consistent with 3 June 1917. The grade is PROBABLE rather than CONFIRMED precisely because internal consistency is not an independent source.",
+    "reading_ids": [
+      "E0332-physician",
+      "E0332-burial",
+      "E0332-identity"
+    ],
+    "engine_targets": [
+      "in1917-cert104-physician"
+    ],
+    "supersedes_dispute": "E0332-dod-disputed is NOT withdrawn and NOT re-graded. It records what the narrow crop produced and remains true of that crop."
+  },
+  {
+    "event_id": "E0341",
+    "type": "burial",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917-06-05",
+    "date_precision": "day",
+    "place": "[place of burial NOT ESTABLISHED - the cemetery name is disputed]",
+    "source_ids": [
+      "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FULL NAME: Susan Knotts | DATE OF BURIAL: June 5, 1917 | WAS THE BODY EMBALMED? No | EMBALMER'S LICENSE NO.: 37",
+    "basis": "THE DATE OF BURIAL, from the undertaker's block, read blind as its own target (in1917-cert104-burial) from its own crop. Both required reader families read June 5 1917, that the body was not embalmed, and licence number 37. Two days after the death date read from the physician's band, and consistent with it. WHY PROBABLE AND NOT CONFIRMED, stated so no later session has to guess. (1) ONE SOURCE: there is exactly one Indiana State Board of Health certificate per death and no second document of this class exists to corroborate it. (2) THE SAME FIELD WAS DISPUTED YESTERDAY: reading E0332-dod-disputed records cowork-fable reading 'June [blotted] 3' and cowork-opus calling the month unresolvable on the narrow crop [1640,1000,1120,200]. That dispute STANDS and is not edited. (3) THE TWO NEW READINGS ARE NOT CONTEXT-INDEPENDENT: the band read today covers the whole medical-certificate column, so each reader saw the month beside four further dates in the same pen. That is how a paleographer reads a blotted word and it is legitimate, but it is weaker than two families resolving the word in isolation, and the difference is not recoverable later by adding confidence. WHAT WOULD RAISE THIS TO CONFIRMED: a second, independent document giving the date - the Indiana death index entry for Randolph County 1917 registered no. 104, or a cemetery or memorial record.",
+    "note": "THE PLACE OF BURIAL IS NOT ESTABLISHED AND IS NOT GUESSED. The two families disagree on the cemetery name - cowork-fable reads 'Pisgah[?] Cemetry[?]', cowork-opus 'P[?]s[?]p[?]e Cemetery' - and agree only on the word 'Cemetery'. Both readings are recorded verbatim on E0332-burial and NEITHER is registered. THE UNDERTAKER'S NAME IS ALSO DISPUTED ('Davis Merker[?]' against 'N[?]ovis M[?]e[?]ker') and is not registered. A WARNING FOR WHOEVER RESOLVES THIS: the address in the undertaker's block reads 'Alexandria, Ind', which is in MADISON county, while the certificate is filed in RANDOLPH county. That is the undertaker's own address, NOT the place of burial, and it must not be used to place the grave. BOTH READERS HEDGED THE DAY FIGURE with a [?], so under the house rule this is a hedged agreement and wants an eye before anything leans on it. *** SHARPENED 18 Sep 2026 after an adversarial re-read. The hedge on the day is not a formality and the alternative has a name: BOTH families read 5 AND BOTH NAMED 6 as the reading they could not exclude. cowork-opus: 'it is 5, though 6 cannot be fully excluded - call it 5[?]'. cowork-fable: 'most likely 5. A 6 is possible but less consistent with the stroke.' WHY 5 IS CARRIED: a blind verifier (RV024, decoy caught) compared the glyph with the two 6s elsewhere on the same page - in '66 years' and '16 days' - and found they are continuous strokes closing into a bottom loop while this glyph is not. That argument is checkable, and it is the eye the hedged-agreement rule asks for. A REVIEW IS NOT A VOTE, so 6 June is not excluded. AND THE DEATH DATE CANNOT DECIDE IT: a burial three days after death is as ordinary as one two days after, so the consistency noted above supports neither 5 nor 6 over the other and must not be offered as if it did.",
+    "read_by": "Blind two-family engine read, 18 Sep 2026, through tools/reader_isolation.py: cowork-opus and cowork-fable, one vote each, no control card offered (uncontrolled=true; this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day). The two answers were compared MECHANICALLY by tools/agree.py per field and per word, not by eye.",
+    "single_source_reason": "The same certificate; see E0340. The burial block was read as a separate blind target from a separate crop, so it is a second independent READING, which is not the same thing as a second independent SOURCE and is not treated as one.",
+    "reading_ids": [
+      "E0332-burial",
+      "E0332-identity"
+    ],
+    "engine_targets": [
+      "in1917-cert104-burial"
+    ]
+  },
+  {
+    "event_id": "E0342",
+    "type": "cause_of_death",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1917-06-03",
+    "date_precision": "day",
+    "place": "Nettle Creek Township, Randolph County, Indiana",
+    "source_ids": [
+      "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "quote": "FULL NAME: Susan Knotts | The CAUSE OF DEATH was as follows: Probabl[e/y] Carcinoma of Stomach with Secondary | Contributory (SECONDARY): Involvement of Liver | Signed F. E. Keith, M.D.",
+    "basis": "THE ATTENDING PHYSICIAN'S OWN, EXPLICITLY HEDGED, CAUSE OF DEATH. He wrote a qualifier before the diagnosis: this certificate does not assert carcinoma, it records the certifying doctor's probable opinion. That distinction is the substance of this event and is why the qualifier is inside the quote rather than described beside it. Read blind by both required reader families on target in1917-cert104-physician - cowork-opus and cowork-fable - who agree on the diagnosis 'Carcinoma of Stomach' and the contributory 'Involvement of Liver', and who differ only on the qualifier's final letters (opus 'Probable', fable 'Probably'). A third, independent reader - the RV024 verifier, working blind from a neutral package and catching its planted decoy - read 'Probably' from the ink letter by letter. GRADED PROBABLE. One source; and here the source itself is hedged, so a higher grade would claim more certainty than the document contains. WHAT WOULD RAISE IT: nothing on this certificate can. Only another record of the illness - a physician's or hospital record - could, and none is held.",
+    "note": "REWORKED 18 Sep 2026 ON A VERIFIER'S DISAGREEMENT, in the session that registered it. RV024 found the quote had dropped the physician's qualifier and turned a hedged diagnosis into an asserted one. The reviewer was right and the event was reworked rather than argued with; the original quote read 'The CAUSE OF DEATH was as follows: Carcinoma of Stomach'. THE QUALIFIER'S FINAL LETTERS ARE NOT SETTLED and are shown as [e/y] rather than picked: cowork-opus reads 'Probable', cowork-fable and the RV024 verifier read 'Probably'. Nothing turns on which it is - the hedge is the same either way - and the divergence is recorded rather than averaged. ALSO NOT REGISTERED: the word after 'Stomach with'. cowork-fable and the verifier read 'Secondary'; cowork-opus will not resolve it. It is inside the quote as the document's text because two of three readers resolve it, and nothing is claimed FROM it. NO DURATION IS REGISTERED: both families report the duration boxes empty or illegible.",
+    "read_by": "Blind two-family engine read, 18 Sep 2026, through tools/reader_isolation.py: cowork-opus and cowork-fable, one vote each, no control card offered (uncontrolled=true; this sheet was measured sheet-wide on 17 Sep as unable to supply a control-grade single word, and control cards became optional on Derek's word the same day). The two answers were compared MECHANICALLY by tools/agree.py per field and per word, not by eye.",
+    "single_source_reason": "The same certificate; see E0340. A cause of death is stated once, by the attending physician, on the one certificate.",
+    "reading_ids": [
+      "E0332-physician"
+    ],
+    "engine_targets": [
+      "in1917-cert104-physician"
+    ],
+    "review_corrections": [
+      {
+        "date": "2026-09-18",
+        "from": "RV024 verifier (PKG036_verifier), opus, decoy E0346 caught",
+        "withdrawn": "the quote 'The CAUSE OF DEATH was as follows: Carcinoma of Stomach', which omitted the physician's own qualifier",
+        "stands": "the diagnosis itself, the contributory cause, the certifying physician, and the PROBABLE grade"
+      }
+    ]
+  },
+  {
+    "event_id": "E0343",
+    "type": "birth",
+    "person_ahn": 49,
+    "person_name": "Susanna Knott(s)",
+    "date": "1851",
+    "date_precision": "year",
+    "place": "Madison Co. [as written; the document names no state]",
+    "source_ids": [
+      "media/382_1917_death_certificate_Randolph_Co_Nettle_Creek_Twp_reg104.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "identity_id": "ID014",
+    "reading_id": "E0332-identity",
+    "reading_ids": [
+      "E0332-identity",
+      "E0332-physician",
+      "E0343-birthplace"
+    ],
+    "engine_targets": [
+      "in1917-cert104-identity",
+      "in1917-cert104-physician",
+      "in1917-cert104-birthplace-decedent"
+    ],
+    "quote": "FULL NAME: Susan Knotts | DATE OF BIRTH: April 19, 18[5?][1?] | AGE: 66 years 3 months 16 days | BIRTHPLACE OF DECEASED: Madison Co | DATE OF DEATH: June 3, 1917",
+    "basis": "THE BIRTH EVENT ahn 49 HAS NEVER HAD. Her card has read '? - ?' for her whole time on the chart, and until 18 Sep 2026 this could not be fixed from the document the record already held, for a reason worth stating: her death certificate gives her AGE at death (66 years 3 months 16 days) and an age is not a date until you know the day it was counted back from. The record held no date of death at all. E0340 now carries 3 June 1917, so the age is finally checkable. THREE ROADS, ALL LANDING IN 1851. (a) 66 years 3 months 16 days before 3 June 1917 is 15 February 1851. (b) 66 COMPLETED YEARS at 3 June 1917 means she was born after 3 June 1850 and on or before 3 June 1851; the birth month and day stated on the same certificate, 19 April, fall inside that window only in 1851. (c) the date-of-birth field's own year figure was read '18[5?][1?]' by cowork-fable, which is 1851 if the bracketed digits are what they appear to be, and which is recorded as NOT committed to. Two further documents agree with the year without being part of the calculation: media/381, the 1880 Union Township sheet, gives Joseph's wife as 28 at her last birthday on 1 June 1880 (born about 1851-52), and E0327 has ahn 49 marrying in Rush County in 1871, which fits a woman born about 1851 and fits a woman born 1842 far less well. 1850 AND 1852 ARE NOW EXCLUDED, and that exclusion is the thing today's death date bought: 19 April 1850 would have made her 67 at death, not 66, and 19 April 1852 would have made her 65. Before 18 Sep the age excluded nothing because there was no day to count back from. THE YEAR ONLY IS REGISTERED, AND THE MONTH AND DAY ARE NOT. The certificate contradicts itself: road (a) lands on 15 February 1851 and road (b) on 19 April 1851, two months and one day apart. Both blind reviewers of E0332 confirmed that discrepancy independently. It is the YEAR the two fields agree on and the year is what is claimed here. The quote below carries 'April 19' because that is what the document says; the registered date does not, because one field stating it while another field on the same sheet contradicts it is not an established day. WHY PROBABLE AND NOT CONFIRMED, stated so no later session has to guess. (1) ONE SOURCE: there is exactly one Indiana State Board of Health certificate per death, and both statements this rests on - the age and the date-of-birth field - are on that one sheet. media/381 and E0327 agree with the year but neither states a birth date, so neither is a second document OF THIS FACT. (2) IT CANNOT BE GRADED ABOVE WHAT IT RESTS ON: the whole calculation counts back from E0340, the date of death, which is itself PROBABLE and whose own earlier narrow-crop dispute (E0332-dod-disputed) still stands unwithdrawn. A conclusion drawn from a PROBABLE date cannot be CONFIRMED. If the month of death were wrong the year computed here would move: 66y 3m 16d before 3 APRIL 1917 would land in December 1850. (3) THE TWO STATEMENTS CONTRADICT EACH OTHER on the month and day, so the sheet is demonstrably not internally reliable about this person's birth, and that has to count against the year as well as against the day. WHAT WOULD RAISE THIS TO CONFIRMED, or overturn it: a third independent age or date. Her 1871 Rush County marriage record (E0327, media/379) may carry the bride's age and has not been read for it. The 1860 and 1870 censuses of the Sherry household would each give one, and the 1860 Jackson Township, Rush County SHERRY household is already named in the queue and has never been captured. A cemetery or memorial record would give a birth year directly. *** REWORKED 18 Sep 2026 AFTER ITS VERIFIER REVIEW DISAGREED, which is what the house rule requires - a DISAGREES is reworked, not argued with. RV026 caught its decoy, confirmed this event's quote letter for letter and confirmed that reading E0332-identity's box really contains what it claims, and then found that the record's transcription of this certificate showed two filled fields as blank. Both are corrected on the source. One of them, BIRTHPLACE OF DECEASED, is new evidence about this very person and is now read and registered.",
+    "note": "THIS EVENT ADDS NO PERSON AND FILLS NO SLOT. ahn 49 is already on the chart; this puts a year on a card that has read '? - ?'. IT DOES NOT CLOSE C067, and must not be read as doing so. C067 is an IDENTITY question with five named hypotheses - including that Joseph married twice and the woman in the 1880 Rush County household is not ahn 49 at all - and a birth year does not decide between them. What it does is narrow the date leg of that conflict by excluding 1850 and 1852. THE MONTH AND DAY ARE NOT REGISTERED and 19 April must not be copied out of the quote into the chart by a later session. If a third document gives a birth date, read this event's basis before reconciling anything: the two candidate days already on the table are 19 April (stated) and 15 February (computed from the stated age), and a third document agreeing with either one is a real result. THE BIRTHPLACE WAS ADDED AFTER THIS EVENT WAS FIRST REGISTERED, AND THE STORY OF HOW IS THE POINT. This event was registered saying the certificate carries no birthplace for her. The blind verifier review that check O demanded (RV026) caught its planted decoy and then said the sheet's BIRTHPLACE OF DECEASED line is not blank at all. It was right. The line was put to both required reader families on its own crop and both read 'Madison Co' (reading E0343-birthplace). A REVIEW IS NOT A VOTE and was not treated as one - it pointed at a band and the band was read. WHAT IS NOT CLAIMED: THE STATE. The document writes a county and stops. Madison County exists in Indiana, Kentucky, Ohio, Illinois, New York and elsewhere. INDIANA IS THE OBVIOUS CANDIDATE and is deliberately NOT registered, because the reason it looks obvious is the 1900 census household in Monroe Township, MADISON COUNTY, INDIANA - which is the very document C067 disputes. Using the disputed page to read the undisputed one is how a circle gets closed and called a corroboration.",
+    "read_by": "No new pixels were read for this event. It rests on two readings already registered and already read blind by both required reader families, one vote each, uncontrolled: E0332-identity (the decedent's own particulars, carrying DATE OF BIRTH April 19, 18[5?][1?] and AGE 66 years 3 months 16 days; cowork-opus r0490_20260917_210754 and cowork-fable r0490_20260917_210755) and E0332-physician (the date of death, read by both families on 18 Sep and registered as E0340). What is new here is ARITHMETIC over those two readings, not a reading, and it is labelled as such rather than dressed as a third witness.",
+    "single_source_reason": "Both statements the year is computed from - the age at death and the date-of-birth field - are on one sheet, her own Indiana death certificate, and only one such certificate exists per death. The two documents that agree with the year, media/381 (wife aged 28 in June 1880) and E0327 (a Rush County marriage in 1871), corroborate the DECADE and neither states a birth date, so neither is a second source of this fact and neither is presented as one. The grade is PROBABLE rather than CONFIRMED for that reason among the three given in the basis.",
+    "derived_from": [
+      "E0340",
+      "E0332"
+    ]
+  },
+  {
+    "event_id": "E0344",
+    "type": "parentage",
+    "person_ahn": 60,
+    "person_name": "Eli Hatton",
+    "date": "1919",
+    "date_precision": "year",
+    "place": "Monroe Township, Madison County, Indiana",
+    "source_ids": [
+      "media/385_1919_death_certificate_Madison_Co_Monroe_Twp_reg61_no10483.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "identity_id": "ID015",
+    "reading_id": "E0344-parents",
+    "reading_ids": [
+      "E0344-parents"
+    ],
+    "engine_targets": [
+      "HAT385-parents"
+    ],
+    "parents": [
+      "Jacob Hatton",
+      "Jane Stanley"
+    ],
+    "quote": "FULL NAME: Eli Hatton | NAME OF HUSBAND OR WIFE: Mattie Ray Hatton | DATE OF BIRTH: Oct. 20th. 1855 | AGE: 63 years 4 months 18 days | OCCUPATION: Farmer | BIRTHPLACE OF DECEASED: Indiana | NAME OF FATHER: Jacob Hatton | BIRTHPLACE OF FATHER: Ind. | MAIDEN NAME OF MOTHER: Jane Stanley | BIRTHPLACE OF MOTHER: Ind. | DATE OF DEATH: March 8th. 1919 | PLACE OF BURIAL OR REMOVAL: Park View Cemetery Alexandria Ind.",
+    "basis": "Indiana has required statewide death certificates since 1899, and this form devotes fixed printed rows of the decedent's own Personal and Statistical Particulars to NAME OF FATHER and MAIDEN NAME OF MOTHER. The document therefore names both parents FOR THE DECEASED HIMSELF - which is what CONFIDENCE_POLICY requires for a link, and what a census, an index or a contributor-built memorial can never give. || THE READING. Every entry on this certificate is TYPEWRITER TYPE. record/policy.json readers says typed and printed text is read by the orchestrator at magnification with the OCR cross-check and needs no engine target. It was given all three supports anyway, because this reading extends the chart by two people: (a) the orchestrator cut and looked at both name cells at 5x; (b) tesseract was proven on a known-answer control IN THE SAME RUN (rule 24) - the printed header returned 'indiana State Board of Hea' - and then returned 'Jane Stanley' exactly at psm 6 and 'Jaeob Hatton' at psm 13; (c) both required reader families read the band blind, one vote each, uncontrolled, and neither contradicts the other on any row. || THE IDENTIFICATION does not rest on the name. The certificate names the wife the record already carries at ahn 61; it places the death in the township and county the record already places the family; it gives the burial place the record already carries; and its stated age reconciles exactly with its stated birth and death dates under the 30-day-month convention. Identity block ID015 sets that out fact by fact, including the one weakness - that three of those matches are against chart claims which are themselves unsourced.",
+    "read_by": "TYPED ENTRIES. Orchestrator at 5x magnification (record/policy.json readers permits this for typed and printed text), plus an OCR cross-check whose control passed in the same run, plus BOTH required reader families blind, one vote each: cowork-opus r0548_20260918_173805 and cowork-fable r0548_20260918_173806, both recorded uncontrolled=true, both status OK. VERBATIM, WITH HEDGES: cowork-opus 'NAME OF FATHER ENTRY=Ja[c?e?]ob Hatto[n?]' / 'MAIDEN NAME OF MOTHER ENTRY=Jan[e?] Stanley' (CONFIDENCE medium); cowork-fable 'NAME OF FATHER=Jacob Hatto[n?]' / 'MAIDEN NAME OF MOTHER=Jane Stanley' (CONFIDENCE high). Both families hedge the surname's final n. Neither offers a competing letter anywhere; the only difference between them is resolving versus declining to resolve. Reading E0344-parents carries the crop coordinates so the exact pixels can be regenerated with crop.py --check.",
+    "note": "CLOSES SLOTS 120 AND 121 - the first slots closed since 17 Sep 2026, and the first ever filled from a document captured in the same session. || IT ALSO SOURCES SOMETHING THAT WAS NEVER SOURCED: ahn 60's birth and death dates have been on the chart with an empty source_ids, attributed in prose to a gravestone photograph nobody registered. This certificate is the first registered document to carry either, and it agrees with both to the day. || WHAT IS NOT CLAIMED. No dates, no birthplaces beyond the stated 'Ind.', and no parents are claimed for either new person. The mother's given name was hedged by one family and is recorded as such. The informant was the decedent's WIFE, which is one step removed from the woman whose maiden name she supplied - noted on ahn 121 as the weakest link in the document.",
+    "single_source_reason": "An Indiana State Board of Health certificate of death IS the determinate record class for parentage, and only one exists per death. Since 1899 the form carries PRINTED fields for the father's name and the mother's maiden name, completed from an informant at the time of death, so a single certificate names both parents FOR THE DECEASED HIMSELF. There is no second document of this class to corroborate it with. || WHAT IS INDEPENDENTLY CORROBORATED is the part a wrong answer would turn on - that this is ahn 60. The wife named on the certificate, Mattie Ray Hatton, is already on the chart at ahn 61 and is already named in the record as the mother of ahn 30; the certificate's birth and death dates match the dates the chart has carried for him; and the burial place matches. || THE CORROBORATION STILL OWED, stated rather than glossed: neither new person has been searched for in any other record. A census household of Jacob Hatton with a wife Jane and a son Eli born about 1855, or an Indiana marriage record joining Jacob Hatton to Jane Stanley, would corroborate the couple independently. Neither has been attempted."
+  },
+  {
+    "event_id": "E0345",
+    "type": "parentage",
+    "person_ahn": 61,
+    "person_name": "Mattie Ray",
+    "date": "1933",
+    "date_precision": "year",
+    "place": "Harrison Township, Delaware County, Indiana",
+    "source_ids": [
+      "media/389_1933_death_certificate_Delaware_Co_Harrison_Twp_reg20238.jpg"
+    ],
+    "confidence": "CONFIRMED",
+    "identity_id": "ID016",
+    "reading_id": "E0345-parents",
+    "reading_ids": [
+      "E0345-parents",
+      "E0345-identity"
+    ],
+    "engine_targets": [
+      "RAY389-parents",
+      "RAY389-ident"
+    ],
+    "parents": [
+      "James Ray",
+      ""
+    ],
+    "quote": "FULL NAME: Mattie Chapman | NAME OF HUSBAND OR WIFE: Cloud Chapman | AGE: 71 years 6 months 21 days | BIRTHPLACE: Ind. | FATHER NAME: James Ray | FATHER BIRTHPLACE: Ireland | MOTHER MAIDEN NAME: Unknown | MOTHER BIRTHPLACE: Unknown | INFORMANT: Herman Hatton, Alexandria Ind. | DATE OF DEATH: July 27, 1933",
+    "basis": "An Indiana death certificate after 1899 devotes printed rows of the decedent's own particulars to the father's name and the mother's maiden name, so it names a parent FOR THE DECEASED HERSELF. Here it names ONE: the father's row reads James Ray and both mother's rows read Unknown. Both required reader families read the band blind, one vote each, and agree without hedging on both outcomes. || THE IDENTIFICATION DOES NOT REST ON THE NAME. The informant is Herman Hatton of Alexandria - ahn 30, her son by her first husband. The husband named is Cloud Chapman, matching a note the record wrote before this document existed. Her father's surname, Ray, is the maiden surname the chart already carried.",
+    "read_by": "Both required reader families, blind, one vote each, uncontrolled: cowork-opus and cowork-fable on RAY389-parents and on RAY389-ident. Neither contradicts the other anywhere on either band.",
+    "note": "CLOSES SLOT 122 ONLY. Slot 123 is NOT closed and is NOT filled: this certificate's mother rows say Unknown, which kills this route to her and is logged as negative N049. || NO BIRTH DATE IS REGISTERED. The sheet's own date of birth (Jan. 6 1864) and its own age (71y 6m 21d, which implies 6 Jan 1862) disagree by two years, and the chart's 1861 agrees with neither. A later session must not lift 1864 out of the quote as settled.",
+    "single_source_reason": "An Indiana death certificate IS the determinate record class for parentage and only one exists per death; there is no second document of this class to corroborate it with. What IS independently corroborated is the part a wrong answer would turn on - that this is ahn 61: the informant is her son, already on the chart at ahn 30 from earlier work, and the second husband's surname matches a note the record wrote before this document was located. THE CORROBORATION STILL OWED: her marriage record to her first husband, and a census household containing a James Ray with a daughter born in the early 1860s. Neither has been searched."
+  },
+  {
+    "event_id": "E0346",
+    "type": "birth",
+    "person_ahn": 330,
+    "person_name": "Joannes Casparus Brünner (chart: Caspar Brünner, ahn 330)",
+    "date": "1752-04-26",
+    "date_precision": "day",
+    "place": "Humbrechtshausen (Humprechtshausen), parish of Mechenried",
+    "source_ids": [
+      "media/393_Mechenried_baptisms_folio17_1752_KASPAR_BRUENNER_baptism.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "reading_id": "E0346-kaspar-1752-parents",
+    "reading_ids": [
+      "E0346-kaspar-1752-parents"
+    ],
+    "engine_targets": [
+      "E0347-kaspar-1752-parents"
+    ],
+    "quote": "Humbrechtsh: 26. post 8. Vesperti: natus et postridie baptizatus est, [one word struck through, ILLEGIBLE, not supplied] Joannes Casparus, Petri Brünner et Margarethae Conj: filius legit: levabat Casparus B[l]ünner solut[us].",
+    "basis": "THE BIRTH EVENT ahn 330 HAS NEVER HAD. Born after 8 in the evening of 26 April 1752 and baptised the following day at Humbrechtshausen; the legitimate son of Petrus Brünner and Margaretha. The parents' clause was read blind by BOTH required reader families with the same-page control 'Mechenried'; both controls passed and the engine's comparator reports both families resolved 'petri', 'brünner' and 'et' identically. See reading E0346-kaspar-1752-parents.",
+    "note": "WHY THIS IS ahn 330, AND WHY THE GRADE IS PROBABLE AND NOT CONFIRMED. The document does not say this child is the man who married in 1776; the identification is drawn across documents and is therefore a reasoned one. (1) SEQUENCE: his parents married at Humbrechtshausen in August 1751 (media/232) and this is their first child, born eight months later. (2) AGE: media/228 calls Kaspar 'Adolescens' at his marriage of February 1776; born April 1752 he is 23. (3) NAMES AND PLACE: father Petrus Brünner, mother Margaretha, village Humbrechtshausen - all three match media/228. WHAT THE DOCUMENT DOES NOT SAY, stated because it is the point of capturing it: THE MOTHER IS NAMED ONLY 'Margarethae', WITH NO MAIDEN SURNAME. CORRECTED 20 Sep after an adversarial check, because the first wording overstated what was measured. WHAT THE TWO CONTROLLED FAMILIES ACTUALLY MEASURED is that LINE 1 ENDS after 'Margarethae' (opus: blank paper x 1890-1925 before the gutter shadow; fable: columns 1880-1920 hold nothing darker than 80). Their crop did NOT include the START of the following line, so a maiden name that wrapped to line 2 would have been outside their image. That line begins 'Conj: filius legit:' - read by the orchestrator at 1.25x-2x, by the frame scanner at 4x-7x, and by the verifier of RV032 at 3x, all uncontrolled for that clause. So the ABSENCE OF A MAIDEN SURNAME IS WELL SUPPORTED BUT IT IS NOT A CONTROLLED TWO-FAMILY MEASUREMENT, and it must not be cited as one. Either way this entry does NOT resolve C041 by naming her, and a bare 'Margaretha' is what BOTH C041 positions predict. SAME NAME IS NOT SAME PERSON, and the trap is live on this page: the godfather of this very child is ANOTHER adult Casparus Brünner, unmarried in 1752. He cannot be ahn 330 - ahn 330 is the newborn, and a man already adult in 1752 would not be called 'Adolescens' in 1776 - but his existence is why this grade is PROBABLE. A separate contemporary Laurentius Brünner household is documented on folios 13, 25 and 38. WHAT WOULD RAISE OR OVERTURN THIS: a Humbrechtshausen burial for an infant Joannes Casparus Brünner between 1752 and 1776 would overturn it outright; a family-book household sheet naming Kaspar with his birth date would confirm it. PRIOR ART CORRECTED: the parish baptism index (media/215) carries the line 'Brüner Joh. Caspar - 64'. Folio 64 was opened this session and is the year 1766 and the surname BRÜCKNER (media/222). An index is a finding aid, never the finding; this entry is on folio 17, fourteen years earlier. ADDED 20 Sep, from the adversarial pass: the village holds several adult Bruenner men in this exact window, and at least three besides the newborn are called Caspar - 'Casparus B[l]uenner solutus' the godfather at this very baptism, 'Caspar Brunner upilio in Ballingshausen' (folio 29, May 1756), and 'Caspar Brunner filius Laurentij' (folio 26, Aug 1755). A separate Laurentius Bruenner + Susanna household runs on folios 25, 30 and 38, and a Nicolaus Bruenner 'pastor' stands godfather on folio 30. THE GRADE STAYS PROBABLE FOR THIS REASON and the identification of this newborn with the groom of 1776 is explicitly NOT claimed as established.",
+    "read_by": "Blind controlled crop at 3x native (region 2300,1365,650,70 on a 3076x2727 image) delivered to BOTH required reader families, 20 Sep 2026; both controls passed on the same-page word 'Mechenried'. Runs r0602_20260920_182721 (cowork-opus, confidence high) and r0603_20260920_182721 (cowork-fable). Each family magnified further within the crop - opus to 4.5x-16x, fable to 8x - and both counted the minims by stroke position rather than by gestalt. The orchestrator also read the whole entry at 1.25x and the parents' clause at 2x on the native frame before dispatch. Reading E0346-kaspar-1752-parents regenerates from its stored coordinates via crop.py --check."
+  },
+  {
+    "event_id": "E0347",
+    "type": "marital_history",
+    "person_ahn": 662,
+    "person_name": "Sigismund Bäumlein (chart, ahn 662); this entry writes the surname Beünlein",
+    "date": "1752-10",
+    "date_precision": "month",
+    "place": "Humbrechtshausen (Humprechtshausen); the folio is a combined register and does not itself name the parish",
+    "source_ids": [
+      "media/394_Mechenried_baptisms_folio18-19_1752_SIGISMUND_BAEUMLEIN_baptism.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "reading_id": "E0347-baeumlein-1752-surname",
+    "reading_ids": [
+      "E0347-baeumlein-1752-surname"
+    ],
+    "engine_targets": [
+      "E0347-baeumlein-1752-surname"
+    ],
+    "quote": "Humbrechtsh: [one word heavily struck through] 7ma [interlined above: circa 6tam Vespert: et altera die e] natus et [one word struck through, illegible] baptizatus e Joannes Michaël, Sigismundi Beünlein et Agatha Conj. filius legit: levabat J. Michaël, Joannis Hochrein [praetoris/pastoris] filius.",
+    "basis": "SIGISMUND AND AGATHA ATTESTED AS A MARRIED COUPLE IN THE PRIEST'S OWN UNBRACKETED INK, twenty-four years before the entry the chart has relied on. 'Conj.' states the marriage; 'filius legit:' states the child is legitimate. The surname was read blind by BOTH required reader families at 5x with a passing same-page control - see reading E0347-baeumlein-1752-surname.",
+    "read_by": "Blind controlled crop at 5x native (region 780,2425,340,75 on a 3096x2727 image) delivered to both required families 20 Sep 2026; both controls passed on the same-page word 'Magdalena'. Runs r0608_20260920_221644 (cowork-opus, HIGH) and r0609_20260920_221644 (cowork-fable, HIGH). Each family magnified within the crop and counted minims by measured stroke position; their four minim centres agree to within one pixel. The orchestrator read the whole entry at 2x on the native frame before dispatch.",
+    "note": "WHY THIS EVENT EXISTS. E0098 grades the Bäumlein parent link CONFIRMED on ONE document, media/228, where the two names sit INSIDE EDITORIAL BRACKETS in the bride's own clause and appear unbracketed only in a DIFFERENT entry (her brother's marriage) and in a later German marginal hand. That was the thinnest evidence on this branch. This entry is independent of all three: a different year, a different register, the officiating priest's own running text. WHY PROBABLE AND NOT CONFIRMED. The document names a Sigismund and an Agatha as a married couple at Humbrechtshausen; it does not say they are the parents of the Anna who married in 1776. The identification rests on the pairing of both given names, the village, and the period. Same name is not same person, and on 20 Sep an adversarial check refused a conclusion on this very branch for assuming exactly this kind of identity. THE SURNAME, AND THE TENSION IT EXPOSES. Both families read B-e-u-n-l-e-i-n with FOUR minims in two pairs and NO m, excluding a fused pair by measured stroke width. The chart carries ahn 331 as 'née BÄULEIN' and her parents ahn 662/663 as 'BÄUMLEIN'. This entry supports the form without the m. NOBODY IS RENAMED HERE: E0096 records this record's standing policy for this family - the chart spelling is retained and the ink is transcribed as written - and one entry does not settle a parish's orthography. The open question is only whether the two-stroke mark over the u is an umlaut or a u-hook; both families flagged it and neither would decide it. WHAT WOULD OVERTURN OR STRENGTHEN THIS: the Humprechtshausen Familienbuch household sheet for this family, which names a householder's own parents and wife; or the further entries for the same couple this sweep located on folios 14/15, 31 and 43, which are captured and unread. A SECOND SON OF THE SAME NAME: a J. Michael of this couple is baptised again on folio 31 in May 1754. Two sons of one couple carrying one name usually means the first died. WHICH OF THE TWO MARRIED IN FEBRUARY 1776 IS NOT DETERMINED and is not claimed. A DISAGREEMENT LEFT STANDING, from the earlier downscaled pass on this same entry: cowork-opus read the godfather's father as 'praetoris' (the mayor's son), cowork-fable as 'pastoris' (the SHEPHERD's son), with 'pistoris' also offered. In this family that difference is loaded, because the line above ahn 660 is a shepherd. It is recorded verbatim, never averaged, and NOTHING is claimed from it.",
+    "quote_amended_20sep": "THE QUOTE WAS WIDENED AFTER ITS VERIFIER REVIEW, ON THE REVIEWER'S OWN OBSERVATION, AND THE RE-READ IS THAT REVIEW. RV033 (cowork-opus, decoy caught) recorded as a minor finding that the first version silently condensed the ink: the document reads 'natus et [struck word] baptizatus' and the quote ran 'natus baptizatus'. The struck word is illegible, so no readable element had been misreported, but a condensed quote is still a quote that does not match the page. The second strikethrough and the interlined clause are now both shown. NOTHING WAS ADDED THAT THE REVIEWER HAD NOT READ: every word now in the quote appears in RV033's own independent transcription, made before it compared against the package. THE PLACE FIELD WAS ALSO NARROWED, same review, same reason. It read 'parish of Mechenried'. The reviewer pointed out that this opening is a combined register carrying Mechenried, Kleinmünster, Kleinsteinach and Humbrechtshausen entries, and that no title page was in the package, so the parish is not provable FROM THIS FOLIO. It is provable from the volume, and the repository field carries it; the event's own place field now claims only what its own leaf shows."
+  },
+  {
+    "event_id": "E0348",
+    "type": "parentage",
+    "person_ahn": null,
+    "person_name": "Dea McClelland Hunter",
+    "date": null,
+    "place": null,
+    "source_ids": [
+      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+      "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "The obituary explicitly identifies Dea McClelland Hunter as a son of Levi and Martha Hunter. The death certificate appears to give his mother as Martha S. Walker; its father-name cell cannot be certified at this scan resolution. The parentage claim is grounded in the obituary, not a claimed legible father field on the certificate.",
+    "quote": "Obituary: \"the son of Levi and Martha Hunter\". Certificate: mother appears \"Martha S. Walker\"; father-name cell unreadable at this resolution.",
+    "read_by": "Source recheck 25 Sep 2026: obituary print inspected at native resolution; certificate parents block enlarged; father-name cell remains unreadable. Fresh blind review pending.",
+    "parents": [],
+    "note": "Obituary names Dea's parents, not Clery's. The apparent S on Dea's certificate is distinct from Martha Ellen Walker's documented name; the certificate father-name cell remains unresolved."
+  },
+  {
+    "event_id": "E0349",
+    "type": "death",
+    "person_ahn": null,
+    "person_name": "Dea McClelland Hunter",
+    "date": "1955-12-29",
+    "date_precision": "day",
+    "place": "Howard County, Indiana (death certificate and obituary)",
+    "source_ids": [
+      "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+      "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Dea's obituary prints that he died at 6 a.m. Thursday, age 65, and a handwritten annotation dates it 29 Dec 1955. Thursday was 29 Dec 1955. The death certificate supports December 1955, birth 28 Nov 1890 and age 65, but some date digits are faint; the handwritten annotation must not be presented as printed obituary text.",
+    "quote": "Certificate: Dea McClelland Hunter, born 28 Nov 1890, age 65, died Dec [29?] 1955. Obituary print: \"Dea M. Hunter, 65\" and \"died at 6 a.m. Thursday\"; handwritten annotation: \"29 Dec 1955\".",
+    "read_by": "Source recheck 25 Sep 2026: certificate full image and obituary print/handwritten annotation inspected separately. Fresh blind review pending.",
+    "parents": [],
+    "note": "Old October 1955/age 55 reading was false. Obituary annotation gives 29 Dec 1955, consistent with printed Thursday and certificate burial 1 Jan 1956; date attribution distinguishes printed and handwritten layers."
+  },
+  {
+    "event_id": "E0350",
+    "type": "birth",
+    "person_ahn": null,
+    "person_name": "Clery Willard Hunter (son of Levi L. and Martha Hunter)",
+    "date": "1882-11-07",
+    "date_precision": "day",
+    "place": "Kentucky (county handwriting partly unreadable)",
+    "source_ids": [
+      "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "His 1942 draft registration writes age 59 and date of birth 7 Nov 1882; state of birth is written \"Ketucky\". The county is written \"Jesm[a/o?]n Co.\": two blind readers, one from each required family, agree on J-e-s-m, the sixth letter n and the following \"Co.\"; the fifth letter is read a by one reader and a-or-o by the other, so it stays unresolved. The string is recorded as written and is not matched to any county here. The separate 1900 census says Nov 1881, so birth-year conflict C057 stays open.",
+    "quote": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Place of birth: \"Jesm[a/o?]n Co., Ketucky\"",
+    "read_by": "Source recheck 25 Sep 2026: native 815x520 image, full field 6 and birth-date line magnified; county letters between Jes and Co. unresolved. 27 Sep 2026: blind engine reads of the whole card at 2x by both required reader families, no control card offered (both UNCONTROLLED), engine target e0350-draftcard-county: cowork-opus run r0610_20260927_020333 read 'Jesman'; cowork-fable run r0610_20260927_020337 read 'Jesman (a/o at position 5 uncertain) Co.'. Registered as reading E0350-draftcard-163.",
+    "reading_ids": [
+      "E0350-draftcard-163"
+    ],
+    "parents": [],
+    "note": "Draft card says 7 Nov 1882 and Kentucky, not 1908/Indiana; C057 preserves the 1900 census's November 1881 conflict. County spelling in field 6: the fifth letter remains uncertain (a or o)."
+  }
+]
+=== END FILE: record/events.json - PART 2/2 ===
+

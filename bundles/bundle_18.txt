@@ -1,0 +1,328 @@
+BUNDLE 18 of 29 | branch gemini-core of github.com/derekluxe-coder/hunter-knotts | index: https://raw.githubusercontent.com/derekluxe-coder/hunter-knotts/gemini-core/bundles/00a_INDEX_AND_MANIFEST.txt
+
+=== FILE: record/persons_joined.json (915880 bytes) - PART 3/3 ===
+    "quote": "Humbrechtshausen die 20 Matrimonio juncti sunt Adolescens Joannes Adamus Klöffel, Nicolai Klöffel incolae ibidem et Margarethae conjugum filius legitimus, et pudica Virgo Anna Brünnerin, Joannis Brünner pastoris ovium ibidem et Margarethae conjugum filia legitima",
+    "note": "TWO ROUTES WORKED AND THEY AGREE, per rule 11. The family-book sheet for house 86 was captured on 30 Aug and reads 'Nicolaus Klöffel u. Margaretha … Johannes Brünner u. Margaretha | Copulation: 1749 Jan. 20'. The register entry read today names the same four parents and the same date. The sheet is a compilation; the register is the event itself.",
+    "parents": [
+     "Joannes Brünner, shepherd of Humprechtshausen",
+     "Margaretha Brünner, wife of Joannes the shepherd"
+    ],
+    "read_by": "direct image read, Matricula 03160 frame 06_0008, 31 Aug 2026",
+    "person_id": "P0158"
+   }
+  ],
+  "birth": null,
+  "death": null,
+  "marriage": {
+   "date": "1749-01-20",
+   "precision": "day",
+   "place": "Humprechtshausen",
+   "confidence": "CONFIRMED",
+   "sources": [
+    "media/231_Mechenried_marriages_folio3_1749_Kloeffel_Bruenner_shepherd.jpg",
+    "media/208_HOUSE_86_Bruenner_household_sheet.jpg"
+   ],
+   "event_id": "E0101"
+  },
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0170",
+  "ahn": [],
+  "name": "The lost fifteen months of the Sterbebuch",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": null,
+  "events": [
+   {
+    "event_id": "E0205",
+    "type": "method_finding",
+    "person_ahn": null,
+    "person_name": "The lost fifteen months of the Sterbebuch",
+    "date": "2026-09-02",
+    "date_precision": "day",
+    "place": "Mechenried",
+    "source_ids": [
+     "matricula:03160-deaths-08_0025-08_0026-tt2"
+    ],
+    "confidence": "PROBABLE",
+    "single_source_reason": "The boundary is read on the two frames that carry it; whether the months were lost, never recorded, or sit elsewhere in the volume is not yet known.",
+    "basis": "Machine transcripts of frames 08_0025 and 08_0026 (folio numbers and year headings read directly from the pages). Folio 45 ends in early March 1776; folio 46 begins in June 1777. The death index volumes are being read to locate any deaths of the missing window wherever they were recorded.",
+    "quote": "folio 45: Anno Domini MDCCLXXVI ... 2. Marti || folio 46: Anno MDCCLXXVII ... 10 Juny",
+    "note": "THIS IS THE AGNES HEINLEIN WINDOW. Her death (Feb 1777 - Jan 1780 by the record's own logic) either falls inside the missing months or in an index block not yet located. The search is NOT a failure and NOT complete; it is precisely bounded.",
+    "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md.",
+    "person_id": "P0170"
+   }
+  ],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0166",
+  "ahn": [],
+  "name": "How the 03161 death index is built — and where its Brüner rows sit",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": null,
+  "events": [
+   {
+    "event_id": "E0206",
+    "type": "method_finding",
+    "person_ahn": null,
+    "person_name": "How the 03161 death index is built — and where its Brüner rows sit",
+    "date": "2026-09-02",
+    "date_precision": "day",
+    "place": null,
+    "source_ids": [
+     "matricula:03160-deaths-08_0025-08_0026-tt2"
+    ],
+    "confidence": "PROBABLE",
+    "single_source_reason": "Structure established from the printed page numbers and surname runs of nine index frames read the same night.",
+    "basis": "Volume 03161 fiche 03 carries the death index as CHRONOLOGICAL BLOCKS, each with its own A-to-Z run. The run on pages 129-160 (frames 03_0010-03_0025) is the later era (years 1799-1816 visible); its Brüner/Brückner rows sit on pages 129-134. An earlier run begins at fiche start (frames 03_0000-03_0009, read: A and B sections) and is the likely home of the 1770-1783 block.",
+    "quote": "Bruner | Kunigunde | Mich. — bruner | Ana Maria — Truner | Susana — brune | Kisper — bruner | Johannes | Im p. N14 — beuner | Margarethe — bruner | Maria Merz. — bruner | Peter — Brunch | Kasper",
+    "note": "The index rows above are MACHINE READINGS, provisional in spelling, listed to bound the search; none is accepted as a record fact until read at magnification. The recurring house number N14 (Humprechtshausen) beside bruner rows is a lead for the house-book volume that is not digitised.",
+    "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md.",
+    "person_id": "P0166"
+   }
+  ],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0167",
+  "ahn": [],
+  "name": "The volume did not end at fiche 08 — fiches 09-12 identified",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": null,
+  "events": [
+   {
+    "event_id": "E0207",
+    "type": "method_finding",
+    "person_ahn": null,
+    "person_name": "The volume did not end at fiche 08 — fiches 09-12 identified",
+    "date": "2026-09-02",
+    "date_precision": "day",
+    "place": "Mechenried",
+    "source_ids": [
+     "matricula:03160-deaths-08_0025-08_0026-tt2"
+    ],
+    "confidence": "CONFIRMED",
+    "single_source_reason": "Page-level year and folio headings read directly from the frames.",
+    "basis": "Volume 03160 carries TWELVE fiches, not eight. Fiche 09 opens a SECOND DEATH BOOK at the year 1783 with its own foliation (folio 54 at 09_0001, reaching 1797 by 09_0012). Fiche 10 opens as a tabular register of a different kind (271 dense lines, column headers incl. Nomen). Fiches 11-12 remain uncharacterised. The record's calibration table stopped at fiche 08 and must be extended before any negative search of 1783+ deaths is claimed.",
+    "quote": "09_0001 heading: \"1783 54\" · 09_0012 heading: \"76 / 1797.\"",
+    "note": "Found by probing the frame map beyond the calibrated range on 2 Sep 2026.",
+    "read_by": "Machine read at 1x (full native-resolution frame, ~3076px wide, page scale) by Text Titan II, 2 Sep 2026. Finding-aid grade by measured honesty (~48% words): names provisional; magnified human verification owed and queued in NEXT_SESSION.md.",
+    "person_id": "P0167"
+   }
+  ],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0168",
+  "ahn": [],
+  "name": "1703 marriage — machine re-read challenges one surname",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "matricula:03160-deaths-08_0025-08_0026-tt2"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": null,
+  "events": [
+   {
+    "event_id": "E0209",
+    "type": "method_finding",
+    "person_ahn": null,
+    "person_name": "1703 marriage — machine re-read challenges one surname",
+    "date": "2026-09-02",
+    "date_precision": "day",
+    "place": null,
+    "source_ids": [
+     "matricula:03160-deaths-08_0025-08_0026-tt2"
+    ],
+    "confidence": "UNVERIFIED",
+    "single_source_reason": "Readings of the same word disagree; the standing read is preferred on stated grounds until the image is re-opened at magnification.",
+    "basis": "Vol. 03159 marriage p.16 was read at 5x on 1 Sep 2026 as \"vidua Eva Bäumleinin\" (E0203). Machine re-reads of the same frame returned \"Eva Grünlein\" (full page) and \"Eva Brunlein\" (2x entry crop) — one pen-stroke apart in Kurrent. RESOLUTION: the prior magnified read (BAUDEMLEIN) STANDS on two stated grounds: (1) the record hierarchy — a direct 5x read outranks a machine pass; (2) corroboration — Bäumlein is an attested Humprechtshausen family in this record (Sigismund Bäumlein, E0098/E0107-108), while Grünlein and Brunlein are unattested anywhere in the parish materials read so far. Final confirmation remains a 5x image re-read.",
+    "quote": "machine full-page: \"com praedica vidua Eva Grünlein de Hamb.\" || machine 2x entry crop: \"com podica vidua Eva Brunlein de Homb\" || prior 5x human read: \"cum pudica vidua Eva Bäumeinin de Hembr[echtshausen]\"",
+    "note": "A variance flag with a stated resolution, not a correction. E0203 remains as filed. Next machine help owed: 4x upscale + adaptive binarization of the name region, a Kurrent-specialist model, and the same surname in Eva's children's baptisms (03159, 1703-1710) where the word repeats.",
+    "read_by": "Machine arbitration: full page + 2x enlarged entry crop (Text Titan II), 2 Sep 2026; decision per CONFIDENCE_POLICY hierarchy.",
+    "update_3sep": "3 Sep 2026 (late 2 Sep session). SECOND READER SETTLES THE B/G FORK THE MACHINE OPENED. Blind controlled read via Claude Code (Opus, max effort) under RESUME rule 26: the reader received ONLY magnified IIIF crops — the disputed line in two halves, a 4x zoom of the surname (z1), and two same-page same-scribe exemplar words whose identity it was not told (s1/s2, order randomized). CONTROLS PASSED: it read the G-exemplar blind as 'Georgij' (high confidence; known: Georgi/Georgii) and the B-exemplar's capital as a solid Kurrent B (body honestly unresolvable; known: Barth). VERDICT on the disputed surname: initial capital = B — 'spine + left knot + one belly, no descender, no crossbar' — structurally MATCHING the scribe's capital B exemplar and explicitly NOT his G ('single sweeping bowl with below-baseline tail, no left knot'); P recorded as a live alternative the reader could not exclude. Umlaut dots clearly present; feminine -in ending secure; middle letters unresolvable (fused minims). Full line as read: 'cum pudica vidua Eva [B]äu[…]erin de H[e]mb[?]'. Standing split after this: human 5x Bäumlein · Kurrent specialist B-form (Bcönleim) · blind second reader B-initial and B-match — against Titan full-page 'Grünlein' alone (Titan's own 2x crop said 'Brunlein', also a B-initial). The prior 5x read STANDS, now corroborated on its decisive letter by a controlled blind reader. Bounded per rule 26(d): a verification aid, never an override; the owed human 5x re-read beside these exemplars remains the final word. Transcript: scratch/vision_test/runs_3sep/runC_1703_e0209.txt; crops and manifest: scratch/vision_test/runC/, scratch/vision_test/blind_3sep_manifest.json.",
+    "person_id": "P0168"
+   }
+  ],
+  "birth": null,
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0200",
+  "ahn": [],
+  "name": "Dea McClelland Hunter",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+   "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": null,
+  "events": [
+   {
+    "event_id": "E0349",
+    "type": "death",
+    "person_ahn": null,
+    "person_name": "Dea McClelland Hunter",
+    "date": "1955-12-29",
+    "date_precision": "day",
+    "place": "Howard County, Indiana (death certificate and obituary)",
+    "source_ids": [
+     "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+     "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "Dea's obituary prints that he died at 6 a.m. Thursday, age 65, and a handwritten annotation dates it 29 Dec 1955. Thursday was 29 Dec 1955. The death certificate supports December 1955, birth 28 Nov 1890 and age 65, but some date digits are faint; the handwritten annotation must not be presented as printed obituary text.",
+    "quote": "Certificate: Dea McClelland Hunter, born 28 Nov 1890, age 65, died Dec [29?] 1955. Obituary print: \"Dea M. Hunter, 65\" and \"died at 6 a.m. Thursday\"; handwritten annotation: \"29 Dec 1955\".",
+    "read_by": "Source recheck 25 Sep 2026: certificate full image and obituary print/handwritten annotation inspected separately. Fresh blind review pending.",
+    "parents": [],
+    "note": "Old October 1955/age 55 reading was false. Obituary annotation gives 29 Dec 1955, consistent with printed Thursday and certificate burial 1 Jan 1956; date attribution distinguishes printed and handwritten layers.",
+    "person_id": "P0200"
+   },
+   {
+    "event_id": "E0348",
+    "type": "parentage",
+    "person_ahn": null,
+    "person_name": "Dea McClelland Hunter",
+    "date": null,
+    "place": null,
+    "source_ids": [
+     "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+     "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "The obituary explicitly identifies Dea McClelland Hunter as a son of Levi and Martha Hunter. The death certificate appears to give his mother as Martha S. Walker; its father-name cell cannot be certified at this scan resolution. The parentage claim is grounded in the obituary, not a claimed legible father field on the certificate.",
+    "quote": "Obituary: \"the son of Levi and Martha Hunter\". Certificate: mother appears \"Martha S. Walker\"; father-name cell unreadable at this resolution.",
+    "read_by": "Source recheck 25 Sep 2026: obituary print inspected at native resolution; certificate parents block enlarged; father-name cell remains unreadable. Fresh blind review pending.",
+    "parents": [],
+    "note": "Obituary names Dea's parents, not Clery's. The apparent S on Dea's certificate is distinct from Martha Ellen Walker's documented name; the certificate father-name cell remains unresolved.",
+    "person_id": "P0200"
+   }
+  ],
+  "birth": null,
+  "death": {
+   "date": "1955-12-29",
+   "precision": "day",
+   "place": "Howard County, Indiana (death certificate and obituary)",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/160_1955_Dea_McClelland_Hunter_death_certificate.jpg",
+    "media/171_1955_Dea_M_Hunter_obituary_Kokomo_Tribune.jpg"
+   ],
+   "event_id": "E0349"
+  },
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ },
+ {
+  "id": "P0201",
+  "ahn": [],
+  "name": "Clery Willard Hunter",
+  "living": false,
+  "life_string": "",
+  "life_parsed": null,
+  "father_id": null,
+  "mother_id": null,
+  "source_ids": [
+   "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+  ],
+  "notes": [],
+  "kin_raw": null,
+  "role": "son of Levi L. and Martha Hunter",
+  "events": [
+   {
+    "event_id": "E0350",
+    "type": "birth",
+    "person_ahn": null,
+    "person_name": "Clery Willard Hunter (son of Levi L. and Martha Hunter)",
+    "date": "1882-11-07",
+    "date_precision": "day",
+    "place": "Kentucky (county handwriting partly unreadable)",
+    "source_ids": [
+     "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+    ],
+    "confidence": "PROBABLE",
+    "basis": "His 1942 draft registration writes age 59 and date of birth 7 Nov 1882; state of birth is written \"Ketucky\". The county is written \"Jesm[a/o?]n Co.\": two blind readers, one from each required family, agree on J-e-s-m, the sixth letter n and the following \"Co.\"; the fifth letter is read a by one reader and a-or-o by the other, so it stays unresolved. The string is recorded as written and is not matched to any county here. The separate 1900 census says Nov 1881, so birth-year conflict C057 stays open.",
+    "quote": "Clery Willard Hunter | Age 59 | Date of birth: Nov. 7, 1882 | Place of birth: \"Jesm[a/o?]n Co., Ketucky\"",
+    "read_by": "Source recheck 25 Sep 2026: native 815x520 image, full field 6 and birth-date line magnified; county letters between Jes and Co. unresolved. 27 Sep 2026: blind engine reads of the whole card at 2x by both required reader families, no control card offered (both UNCONTROLLED), engine target e0350-draftcard-county: cowork-opus run r0610_20260927_020333 read 'Jesman'; cowork-fable run r0610_20260927_020337 read 'Jesman (a/o at position 5 uncertain) Co.'. Registered as reading E0350-draftcard-163.",
+    "reading_ids": [
+     "E0350-draftcard-163"
+    ],
+    "parents": [],
+    "note": "Draft card says 7 Nov 1882 and Kentucky, not 1908/Indiana; C057 preserves the 1900 census's November 1881 conflict. County spelling in field 6: the fifth letter remains uncertain (a or o).",
+    "person_id": "P0201"
+   }
+  ],
+  "birth": {
+   "date": "1882-11-07",
+   "precision": "day",
+   "place": "Kentucky (county handwriting partly unreadable)",
+   "confidence": "PROBABLE",
+   "sources": [
+    "media/163_1942_Clery_Willard_Hunter_WWII_draft_card.jpg"
+   ],
+   "event_id": "E0350"
+  },
+  "death": null,
+  "marriage": null,
+  "burial": null,
+  "sourced": true
+ }
+]
+=== END FILE: record/persons_joined.json - PART 3/3 ===
+
