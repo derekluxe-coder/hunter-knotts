@@ -1,0 +1,65 @@
+### containerSeriesEntityName:"Vital Records Section"          numFound=199
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=containerSeriesEntityName%3A%22Vital+Records+Section%22&rows=25&wt=json&facet=false&hl=off
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {"containerSeriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy", "containerSeriesLocalId": "81-237_1", "containerId": "23", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy", "containerSeriesLocalId": "81-237_1", "containerId": "21", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy", "containerSeriesLocalId": "81-237_1", "containerId": "22", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "7", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "16", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "6", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "15", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "9", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "2", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "8", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "6", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "1", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "4", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "8", "containerMediaKey": "Paper"}
+    {"containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy", "containerSeriesLocalId": "89-204_1", "containerId": "8", "containerMediaKey": "Paper"}
+
+### "Vital Records Section"                                    numFound=199
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=%22Vital+Records+Section%22&rows=15&wt=json&facet=false&hl=off
+    {"recordType": "Entity"}
+    {"recordType": "Series", "seriesTitle": "CORRESPONDENCE - BIRTH AND DEATH"}
+    {"recordType": "Series", "seriesTitle": "DEATH INDEX"}
+    {"recordType": "Series", "seriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Electronic Records"}
+    {"recordType": "Series", "seriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Microfilm - Archives"}
+    {"recordType": "Series", "seriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Microfilm - Archives"}
+    {"recordType": "Series", "seriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT"}
+    {"recordType": "Series", "seriesTitle": "RECORD OF MARRIAGE, (SF 27553)"}
+    {"recordType": "Series", "seriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy"}
+    {"recordType": "Series", "seriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy"}
+    {"recordType": "Container", "containerSeriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy"}
+    {"recordType": "Container", "containerSeriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy"}
+    {"recordType": "Container", "containerSeriesTitle": "MARRIAGE INDEX - MASTER ANNUAL PRINTOUT -- Hard Copy"}
+    {"recordType": "Container", "containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy"}
+    {"recordType": "Container", "containerSeriesTitle": "RECORD OF MARRIAGE, (SF 27553) -- Hard Copy"}
+
+### Floyd AND (death OR "death record")                        numFound=0
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=Floyd+AND+%28death+OR+%22death+record%22%29&rows=8&wt=json&facet=false&hl=off&fq=recordType%3AContainer
+
+### Madison AND (death OR "death record")                      numFound=0
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=Madison+AND+%28death+OR+%22death+record%22%29&rows=8&wt=json&facet=false&hl=off&fq=recordType%3AContainer
+
+### Tipton AND (death OR "death record")                       numFound=0
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=Tipton+AND+%28death+OR+%22death+record%22%29&rows=8&wt=json&facet=false&hl=off&fq=recordType%3AContainer
+
+### Howard AND (death OR "death record")                       numFound=0
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=Howard+AND+%28death+OR+%22death+record%22%29&rows=8&wt=json&facet=false&hl=off&fq=recordType%3AContainer
+
+### Randolph AND (death OR "death record")                     numFound=0
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=Randolph+AND+%28death+OR+%22death+record%22%29&rows=8&wt=json&facet=false&hl=off&fq=recordType%3AContainer
+
+### Rush AND (death OR "death record")                         numFound=1
+    https://researchindiana.iara.in.gov/solr/axaem/Search/?q=Rush+AND+%28death+OR+%22death+record%22%29&rows=8&wt=json&facet=false&hl=off&fq=recordType%3AContainer
+    {"containerSeriesTitle": "HISTORICAL AND ARCHIVAL AGENCY RECORDS -- INACTIVE"}
+

@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Floyd County Library" />
+            <link href="https://cdn2.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/612f848be70fb1.58260271.jpg/full/!96,96/0/default.jpg" type="image/x-icon" rel="icon"><link href="https://cdn2.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/612f848be70fb1.58260271.jpg/full/!96,96/0/default.jpg" type="image/x-icon" rel="shortcut icon">    <title>
+        Advanced Search    </title>
+    <style type="text/css">
+    /* <![CDATA[ */
+        :root {
+            --body-color: #000000;
+            --body-font-family: 'PT Sans', sans-serif;
+            --body-font-size: 14px;
+            --body-font-weight: 400;
+            --body-font-style: inherit;
+            --body-link-color: #9b6ba5;
+            --hero-subtext-family: 'null', sans-serif;
+            --hero-subtext-size: 16px;
+            --hero-subtext-color: #fff;
+            --hero-subtext-weight: inherit;
+            --h1-color: #225378;
+            --h1-font-family: 'Open Sans', sans-serif;
+            --h1-font-weight: 600;
+            --h1-font-style: inherit;
+            --h1-font-size: initial;
+            --h1-link-color: #9969a4;
+            --h2-color: #225378;
+            --h2-font-family: 'Open Sans', sans-serif;
+            --h2-font-weight: 400;
+            --h2-font-style: inherit;
+            --h2-font-size: initial;
+            --h2-link-color: #000000;
+            --h3-color: #225378;
+            --h3-font-family: 'Open Sans', sans-serif;
+            --h3-font-weight: 400;
+            --h3-font-style: inherit;
+            --h3-font-size: initial;
+            --h3-link-color: #000000;
+            --h4-color: #225378;
+            --h4-font-family: 'Open Sans', sans-serif;
+            --h4-font-weight: 400;
+            --h4-font-style: inherit;
+            --h4-font-size: initial;
+            --h4-link-color: #000000;
+            --h5-color: #000000;
+            --h5-font-family: 'null', sans-serif;
+            --h5-font-weight: inherit;
+            --h5-font-style: inherit;
+            --h5-font-size: initial;
+            --h5-link-color: #000000;
+            --h6-color: #000000;
+            --h6-font-family: 'null', sans-serif;
+            --h6-font-weight: inherit;
+            --h6-font-style: inherit;
+            --h6-font-size: initial;
+            --h6-link-color: #000000;
+            --interior-page-background-color: #fff;
+            --header-background-color: #ffffff;
+            --header-nav-color: #333333;
+            --header-nav-link-color: '#333333';
+            --header-nav-font-family: 'Raleway', sans-serif;
+            --header-nav-font-weight: 400;
+            --header-nav-font-size: initial;
+            --header-nav-font-style: inherit;
+            --header-nav-hover-color: #94619f;
+            --home-background-color: #808080;
+                        --home-background-image: linear-gradient(to bottom, rgba(14, 14, 14, 0.43), rgba(128, 128, 128, 0.69)), url(https://cdn2.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/60818998cd2f28.76587846.jpg/full/full/0/default.jpg);
+                        --extended-content-button-color: #0047ba;
+            --timeline-filter-button-color: #0047ba;
+            --hero-outer-h1-first-child-top-margin: 75px;
+            --mobile-tray-background-color: #d29f13;
+            --explore-hover-color: #000000;
+            --timeline-checkbox-color: #0047ba;
+            --timeline-marker-content: inherit;
+            --timeline-marker-display: inherit;
+            --timeline-marker-position: inherit;
+            --timeline-marker-top: inherit;
+            --timeline-marker-left: inherit;
+            --timeline-marker-width: inherit;
+            --timeline-marker-transition: inherit;
+            --biography-checkbox-color: #0047ba;
+            --biography-related-items-theme-color: #0047ba;
+            --featured-collection-hover-color: #000000;
+            --mobile-button-text-color: #fff;
+            --mobile-button-background-color: #d29f13;
+            --close-toggle-color: red;
+            --search-button-text-color: #ffffff;
+            --search-button-background-color: #0047ba;
+            --contact-button-text-color: #ffffff;
+            --contact-button-background-color: #2b5c9a;
+            --accent-color: #000000 !important;
+            --notebook-accent-color: #ffffff;
+            --ecommerce-button-color: #000000;
+            --ecommerce-button-background-color: #ffffff;
+        }
+
+        /**
+        * Additional user-defined styles
+        */
+
+        /* Homepage Advanced Search Text Size */
+
+.hero-outer a.advancedsearchlink {
+    color: #fff;
+    margin: 30px 0;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 24px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #fff;
+}
+
+.hero-outer img.main-logo {
+    max-width: 239px;
+    padding-top: 75px;
+    width: 100%;
+}
+
+.pubs div.prow {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    display:none !important;
+}
+
+.abovepubdeets .morein {
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 2px;
+    font-size: 11px;
+    visibility: hidden !important;
+}
+
+.div.prow {
+    visibility: hidden !important;
+}    /* ]]> */
+</style>
+    
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+	<link rel="stylesheet" href="https://code.historyit.com/css/simplekey.css?652239b">
+	<link rel="stylesheet" href="https://code.historyit.com/css/Element/PublicSites/touchscreen_navigation.css?652239b">
+	<link rel="stylesheet" href="https://code.historyit.com/css/bmb.css?652239b">
+<link rel="stylesheet" href="https://code.historyit.com/css/Element/pagination.css?652239b"><link rel="stylesheet" href="https://code.historyit.com/DataTables-1.11.3/css/dataTables.bootstrap5.min.css?652239b"><link rel="stylesheet" href="https://code.historyit.com/css/tkxel/plugins/custom-datatable/custom-datatable.css?652239b"><link rel="stylesheet" href="https://code.historyit.com/css/Element/list_grid_combo.css?652239b"><link rel="stylesheet" href="https://code.historyit.com/css/Element/confirmation.css?652239b"><link rel="stylesheet" href="https://code.historyit.com/css/Element/PublicSites/search_form.css?652239b">            <link rel="stylesheet" href="https://code.historyit.com/css/PublicSites/PublicSites/standard.css?652239b">            <script type="importmap">{
+    "imports": {
+        "idb": "https://cdn.jsdelivr.net/npm/idb@8/+esm"
+    }
+}</script><style type="text/css">
+/* <![CDATA[ */
+        :root {
+        --lgc-card-title-row-height: inherit;
+        --lgc-cell-width: calc(33% - 12px);
+        --lgc-cell-min-height: 320px;
+        --lgc-card-height: 320px;
+    }
+    /* ]]> */
+</style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:wght@400;500|Material+Icons|PT+Sans:400|Open+Sans:600|Open+Sans:400|Raleway:400&display=swap" />
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-106802857-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-106802857-1');
+</script></head>
+
+<body data-slug="newspapers" data-layout="interior"
+        data-access-token="f927ab20cef009c393188d7db6354ab69c33d150"
+        data-oauth-login-error=""
+         data-show-default-thumbnails="show" data-account-date-time-format="m/d/Y H:i:s" data-account-date-format="m/d/Y">
+
+    
+    
+    <data id="BackpackState"
+        data-backpacks-enabled="0"
+        data-user-logged-in="0"
+        data-public-user="">
+    </data>
+
+    <form method="post" accept-charset="utf-8" action="/search-interfaces/search/newspapers/0/2/1/0/0/list"><div style="display:none;"><input type="hidden" name="_csrfToken" value="iqDuHyRAvVMizRZNWgR9a+hi13pDC0EO0GokMm/CmOX35bxO/VbQLLDCyIhDsinkyMcfGaamQpGaTZ0L0nNNxNPooPICemw43QCyT3o+JDjkWxULW6Ss0sPciyycNbJN0vLw6yGLH4Cppiwqn8MmoA=="></div>    <div style="display:none;"><input type="hidden" name="_Token[fields]" value="dc5b4f14f741ba469f79ecd5f70391da688f5de7%3A"><input type="hidden" name="_Token[unlocked]" value=""></div></form>
+    <!-- Main Navigation -->
+<div class="nav-outer">
+    <div class="nav-inner">
+        <a href="/public-sites/home/newspapers" class='nav-logo-container'>
+                        <img class="nav-logo" src="https://cdn2.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/6081835862bb42.75217884.jpg/full/!150,159/0/default.jpg"
+                alt="Floyd County Library Newspaper Index" />
+                    </a>
+        <nav class="ms-3">
+            <span class='closetoggle'>&#10005;</span>
+            <ul class="nav-root ">
+                                                <li class="nav-root-item">
+                                    <a href="/public-sites/section/newspapers/publications">Browse Newspapers</a>
+                                </li>
+                                            </ul>
+        </nav>
+        <div class='opentoggle' alt='Menu'>
+            &#9776;
+        </div>
+    </div>
+</div>
+
+    
+<!-- PAGE BODY -->
+<div class="page-content">
+
+    <!-- Page Header -->
+    <div class="page-title">
+        <h1>Advanced Search</h1>
+        <ul class="breadcrumbs">
+            <li><a href="/public-sites/home/newspapers">Home</a></li>
+                        <li><a href="/search-interfaces/search/newspapers/0/2/1/0/0/list/0?resultsMode=search">Advanced Search</a></li>
+                    </ul>
+        <div class="introtext">
+                    </div>
+    </div>
+
+    <data id="search-form-specification"
+        data-search-interface-id="2"
+        data-defer-loading="0"
+        data-slug="newspapers"
+        data-title-attribute="title"
+        data-subtitle-attribute="subtitle"
+        data-date-attribute="date"
+        data-show-collection="1"
+        data-transform-title="1"
+        data-item-description-trim="78"
+        data-is-single-text-search="0"
+        data-variant="search"
+        data-full-query-params="W10="
+        data-page-size="9"
+        data-page-start="0"
+        data-show-default-facets="0"
+        data-collection-item-type-id="34"
+        data-results-collapse-input="0"
+        data-present-backpack="0"
+        data-suppress-search-form="0"
+        data-view-mode="list"
+        data-list-view-render-description="1"
+        data-column-mapping="[&quot;score&quot;,&quot;thumbnail&quot;,&quot;title&quot;,&quot;date&quot;,&quot;subjects&quot;,&quot;people_mentioned&quot;,&quot;actions&quot;]"
+        data-public-user-id=""
+        data-results-mode="search"
+        data-parent-item="null"
+        data-tag=""
+        data-search-input-title=""
+        data-url-template=""
+        data-default-order-attribute="score"
+        data-default-order-direction="desc"
+        data-include-shared="0"
+        data-facet-state=""
+        data-suppressed-field-ids="W10=">
+                <data class="search-facet"
+                data-id="17"
+                data-target="attribute"
+                data-target-id="11"
+                data-standard-identifier="date"                                data-target-display="Date/Date Range">
+            </data>
+                            <data class="search-facet"
+                data-id="19"
+                data-target="attribute"
+                data-target-id="39"
+                data-standard-identifier="publisher"                                data-target-display="Newspaper">
+            </data>
+                    </data>
+
+<section class='container'>
+        <!-- Search Results Main Body -->
+    <div id="search-form-controls-container" class="asearchcont"
+        >
+
+        <form method="post" accept-charset="utf-8" id="SearchForm" action="/search-interfaces/search/newspapers/0/2/1/0/0/list"><div style="display:none;"><input type="hidden" name="_csrfToken" value="iqDuHyRAvVMizRZNWgR9a+hi13pDC0EO0GokMm/CmOX35bxO/VbQLLDCyIhDsinkyMcfGaamQpGaTZ0L0nNNxNPooPICemw43QCyT3o+JDjkWxULW6Ss0sPciyycNbJN0vLw6yGLH4Cppiwqn8MmoA=="></div>                        <div class="fieldblock">
+                    <div class="mb-1 text"><label class="form-label" for="q-sf2">Title</label><div class="input-group"><input type="text" name="q[sf2]" id="q-sf2" class="rounded-0 search-form-text-input form-control" placeholder="Enter any text to search."><div class="select"><select name="term-handling-sf2" class="form-select term-handling" data-field-key="sf2" data-search-field-id="2"  id="term-handling-sf2"><option value="AND">And</option><option value="OR" selected="selected">Or</option><option value="EXCLUDE">Exclude</option><option value="NOVALUE">No value</option></select></div><div class="select"><select name="text-field-operator-sf2" class="form-select text-field-operator" data-field-key="sf2" data-search-field-id="2"  id="text-field-operator-sf2"><option value="=">Exactly match the text</option><option value="~1" selected="selected">Stem within 1 letter</option><option value="~2">Stem within 2 letters</option></select></div></div></div>                    <input type="hidden" name="ra[sf2]" id="ra-sf2" value="0">                    <input type="hidden" name="nu[sf2]" id="nu-sf2" value="0">                    <input type="hidden" name="not[sf2]" id="not-sf2" value="0">                    <input type="hidden" name="st[sf2]" id="st-sf2" value="0">                    <input type="hidden" name="op[sf2]" id="op-sf2" value="~1">                </div>
+                                <div class="fieldblock DateField mb-3">
+                <label class='form-label'>Date</label>
+                <div class='input-group'>
+                    <div class='input-group-text'>
+                        <select name="q[sf3][operator]" id="q-sf3-operator" class="advanced-sort-drop form-select"><option value="">Select an option</option><option value="before">Earlier Than</option><option value="after">Later Than</option><option value="within">Between</option><option value="intersecting">Intersecting</option></select>                    </div>
+                    <input type="date" name="q-sf3-start-raw" placeholder="Date" class="StartDateField form-control" container="mb-0" spacing="mb-0" value="">                    <input type="hidden"
+                        id="q-sf3-start"
+                        name="q[sf3][start]"
+                        class="DateTransmission" />
+                    <div class='input-group-text dateOperator align-content-center'>and</div>
+                    <input type="date" name="q-sf3-end-raw" placeholder="End Date" class="EndDateField form-control" container="mb-0" spacing="mb-0" value="">                    <input type="hidden"
+                        id="q-sf3-end"
+                        name="q[sf3][end]"
+                        class="DateTransmission"
+                        value="" />
+                </div>
+
+            </div>
+                                <div class="fieldblock">
+                    <div class="mb-1 text"><label class="form-label" for="q-sf6">Person</label><div class="input-group"><input type="text" name="q[sf6]" id="q-sf6" class="rounded-0 search-form-text-input form-control" placeholder="Enter any text to search."><div class="select"><select name="term-handling-sf6" class="form-select term-handling" data-field-key="sf6" data-search-field-id="6"  id="term-handling-sf6"><option value="AND">And</option><option value="OR" selected="selected">Or</option><option value="EXCLUDE">Exclude</option><option value="NOVALUE">No value</option></select></div><div class="select"><select name="text-field-operator-sf6" class="form-select text-field-operator" data-field-key="sf6" data-search-field-id="6"  id="text-field-operator-sf6"><option value="=">Exactly match the text</option><option value="~1" selected="selected">Stem within 1 letter</option><option value="~2">Stem within 2 letters</option></select></div></div></div>                    <input type="hidden" name="ra[sf6]" id="ra-sf6" value="0">                    <input type="hidden" name="nu[sf6]" id="nu-sf6" value="0">                    <input type="hidden" name="not[sf6]" id="not-sf6" value="0">                    <input type="hidden" name="st[sf6]" id="st-sf6" value="0">                    <input type="hidden" name="op[sf6]" id="op-sf6" value="~1">                </div>
+                                    <div class="fieldblock">
+                    <div class="mb-1 text"><label class="form-label" for="q-sf4">Description</label><div class="input-group"><input type="text" name="q[sf4]" id="q-sf4" class="rounded-0 search-form-text-input form-control" placeholder="Enter any text to search."><div class="select"><select name="term-handling-sf4" class="form-select term-handling" data-field-key="sf4" data-search-field-id="4"  id="term-handling-sf4"><option value="AND">And</option><option value="OR" selected="selected">Or</option><option value="EXCLUDE">Exclude</option><option value="NOVALUE">No value</option></select></div><div class="select"><select name="text-field-operator-sf4" class="form-select text-field-operator" data-field-key="sf4" data-search-field-id="4"  id="text-field-operator-sf4"><option value="=">Exactly match the text</option><option value="~1" selected="selected">Stem within 1 letter</option><option value="~2">Stem within 2 letters</option></select></div></div></div>                    <input type="hidden" name="ra[sf4]" id="ra-sf4" value="0">                    <input type="hidden" name="nu[sf4]" id="nu-sf4" value="0">                    <input type="hidden" name="not[sf4]" id="not-sf4" value="0">                    <input type="hidden" name="st[sf4]" id="st-sf4" value="0">                    <input type="hidden" name="op[sf4]" id="op-sf4" value="~1">                </div>
+                                    <div class="fieldblock">
+                    <div class="mb-1 text"><label class="form-label" for="q-sf5">Keyword/Subject</label><div class="input-group"><input type="text" name="q[sf5]" id="q-sf5" class="rounded-0 search-form-text-input form-control" placeholder="Enter any text to search."><div class="select"><select name="term-handling-sf5" class="form-select term-handling" data-field-key="sf5" data-search-field-id="5"  id="term-handling-sf5"><option value="AND">And</option><option value="OR" selected="selected">Or</option><option value="EXCLUDE">Exclude</option><option value="NOVALUE">No value</option></select></div><div class="select"><select name="text-field-operator-sf5" class="form-select text-field-operator" data-field-key="sf5" data-search-field-id="5"  id="text-field-operator-sf5"><option value="=">Exactly match the text</option><option value="~1" selected="selected">Stem within 1 letter</option><option value="~2">Stem within 2 letters</option></select></div></div></div>                    <input type="hidden" name="ra[sf5]" id="ra-sf5" value="0">                    <input type="hidden" name="nu[sf5]" id="nu-sf5" value="0">                    <input type="hidden" name="not[sf5]" id="not-sf5" value="0">                    <input type="hidden" name="st[sf5]" id="st-sf5" value="0">                    <input type="hidden" name="op[sf5]" id="op-sf5" value="~1">                </div>
+                            <div class="fieldblock">
+            <p>With respect to the search criteria above...</p>
+            <div class="custom-control custom-radio">
+                <input type="radio" id="op-q-and" name="op[q]" class="custom-control-input"
+                    value="and"
+                     checked="checked" />
+                <label class="custom-control-label" for="op-q-and">
+                    Return results that match ALL the criteria ("AND")                </label>
+            </div>
+            <div class="custom-control custom-radio">
+                <input type="radio" id="op-q-or" name="op[q]" class="custom-control-input"
+                    value="or"
+                     />
+                <label class="custom-control-label" for="op-q-or">
+                    Return results that match ANY criterion ("OR")                </label>
+            </div>
+        </div>
+        <input id="search-page" type="hidden" name="pg" value="0" />
+        <input id="SearchSubmitButton" type="submit"value="Search" />
+                <div style="display:none;"><input type="hidden" name="_Token[fields]" value="aa61fd700c42c3ce3bcf29410997bdb9bdc2f321%3A"><input type="hidden" name="_Token[unlocked]" value=""></div></form>    </div>
+    <hr />
+</section>
+    
+<div class="search-results-outer column-gap-4 row-gap-2 mt-3">
+    <div class="search-results-headings">
+        <div class='d-flex flex-column gap-3'>
+            <h3 id="search-input-title" class='m-0'></h3>
+            <div id="search-summary">
+                            </div>
+        </div>
+        <div id="sort-controls-container" class="column-gap-3">
+
+        
+        
+            <a id="ResultViewSwitcher" title="View as grid"
+                    data-view-mode="list">
+                <img src="/img/tkxel/svg/grid.svg" alt="View as grid" />
+            </a>
+
+            <select name="sortby" id="SortSelect" class="sort-dropdown form-select-sm rounded-0 form-select"><option value="score desc" selected="selected">Relevance</option><option value="title asc">Title A-Z</option><option value="title desc">Title Z-A</option><option value="date desc">Newest to Oldest</option><option value="date asc">Oldest to Newest</option></select>
+        </div>
+    </div>
+    <div id="facets-overall-container" class="search-results-filters mobile">
+        <div class="closeclear-mobile">
+            <div id="facet-close-filters-control">close</div>
+            <div id="facet-clear-filters-control">clear</div>
+        </div>
+        <div class="sticky-container">
+            <h3>Search Filters</h3>
+
+            <label id="FacetGroupTemplate" class="container-c">
+                <input type="checkbox"
+                    class="filter_category"
+                    name="filter_category"
+                    value="" />
+                <span class="filter_title"></span>
+                <span class="filter_category_checkmark"></span>
+                <span class="filter_category_checkmark_checked">-</span>
+            </label>
+
+            <label id="facet-template" class="container-c">
+                <input type="checkbox"
+                    class="filter_category IndFacetFilterCheckbox"
+                    name=""
+                    value="" />
+                <span class="filter_title">1</span>
+                <span class="filter_category_checkmark"></span>
+                <span class="filter_category_checkmark_checked">-</span>
+            </label>
+
+            <!-- Filter Category group -->
+            <div id="FacetContainer" class="form-group-checkbox">
+
+            </div>
+        </div>
+        <div id="mobile-show-all-results-control" class="mobile-showresults">
+            Show <span>all</span> results        </div>
+    </div>
+
+    <div id="search-results" class="search-results-results">
+        <div id="search-results-list-container">
+            
+<data id="ListGridComboSpecification"
+    data-parent-id=""
+    data-ajax-url="/search-interfaces/results/newspapers/0/2"
+    data-ajax-method="GET"
+    data-response-items-property="results"
+    data-actions="[&quot;view&quot;]",
+    data-initial-tab="data"
+    data-defer-loading="0"
+    data-hide-tabs="0"
+    data-order-active="0"
+    data-refresh-on-tab-change="0"
+    data-data-active="1"
+    data-pagination="1"
+    data-dom="itpi"
+    data-paging-type="input"
+    data-page-length="10"
+    data-order-pagination="1"
+    data-page-start="0"
+    data-hover-actions-template=""
+                    data-order-page-size="9"
+                data-order-select="0"
+    data-data-select="0"
+    data-order-read-only="1"
+        data-initial-selections="[]"
+    data-order-grid-order-by="score"
+    data-order-grid-order-direction="desc"
+    data-save-state="0"
+    data-has-details="0"
+    data-zoom-thumbnail="0"
+    data-app-domain="odyssey.historyit.com"
+    data-grid-config="{&quot;rowLength&quot;:3,&quot;thumbnailFullWidth&quot;:true}"
+    data-controls-enabled="1"
+    data-suppress-item-type-link="0">
+        </data>
+
+
+<!-- Tab panes -->
+<div class="tab-content ListGridComboTabContainer mt-2">
+
+    <div class="tab-pane active"
+            id="DataTabPane"
+            role="tabpanel"
+            aria-labelledby="DataTab">
+
+        <div id="ListGridComboContainer">
+            <div id="data-select-template">
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input">
+                    <label class="custom-control-label"></label>
+                </div>
+            </div>
+            <table id="ListGridComboTable" class="clickable display wrap">
+                <thead>
+                    <tr>
+                                                <th data-title="Relevance" data-object-property="score" data-order-property="score" data-is-orderable="1" data-initial-order="desc" data-visible="0">
+                            Relevance                                                    </th>
+                                                <th data-title="Preview" data-is-thumbnail="1" data-thumbnail-size=",50" data-object-property="thumbnail" data-is-orderable="0" data-visible="1">
+                            Preview                                                    </th>
+                                                <th data-title="Title" data-is-object-name="1" data-object-property="title" data-order-property="title" data-is-orderable="1" data-initial-order="" data-visible="1">
+                            Title                                                    </th>
+                                                <th data-title="Date" data-object-property="metadata.date" data-order-property="date" data-is-orderable="1" data-initial-order="" data-visible="1">
+                            Date                                                    </th>
+                                                <th data-title="Subjects" data-object-property="metadata.subjects" data-order-property="subjects" data-is-orderable="0" data-initial-order="" data-visible="1">
+                            Subjects                                                    </th>
+                                                <th data-title="People Mentioned" data-object-property="metadata.people_mentioned" data-order-property="people_mentioned" data-is-orderable="0" data-initial-order="" data-visible="1">
+                            People Mentioned                                                    </th>
+                                                <th data-title="Actions" data-is-actions="1" data-is-orderable="0" data-visible="1">
+                            Actions                                                    </th>
+                                                                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    
+    <div class="tab-pane  "
+            id="OrderTabPane"
+            role="tabpanel"
+            aria-labelledby="OrderTab">
+
+            
+<data id="paginator-specification"
+    data-hide-pages="1"
+    data-hide-page-input="1"
+    data-hide-on-load="0"
+    data-total-results = ""
+    data-page-size=""
+    data-current-page=""
+    data-current-page-results-count=""
+    data-max-pages=""
+    data-page-link-template=""></data>
+<div id="PaginatorContainer">
+    <div class='paging-content'>
+        <div class="paging_info text-muted mr-2">
+            Showing <span class="this-page-first">0</span> to <span class="this-page-last">0</span> of <span class="total-records-indicator">0</span> entries        </div>
+        <div class="paginator text-center" hidden>
+            <a role="button"
+                class="btn btn-link first"
+                data-bs-toggle="tooltip"
+                title="First">
+                &lt;&lt;
+            </a>
+            <a role="button"
+                class="btn btn-link previous"
+                disabled="disabled"
+                data-bs-toggle="tooltip"
+                title="Previous">
+                &lt;
+            </a>
+            <span class="btn btn-link page-control active">
+                <span class="page-number-container">
+                    <a role="button" class="page-number">1</a>
+                </span>
+            </span>
+            <span class="btn btn-link page-control">
+                <span class="page-number-container">
+                    <a role="button" class="page-number">2</a>
+                </span>
+            </span>
+            <a role="button"
+                class="btn btn-link next"
+                disabled="disabled"
+                data-bs-toggle="tooltip"
+                title="Next">
+                &gt;
+            </a>
+            <a role="button"
+                class="btn btn-link last"
+                data-bs-toggle="tooltip"
+                title="Last">
+                &gt;&gt;
+            </a>
+        </div>
+        <div class="input_holder text-muted ml-2" hidden>
+            Enter a page:            <input class="paginate_input"
+                type="number"
+                step="1"
+                min="1"
+                aria-label="Enter a page:" />
+        </div>
+    </div>
+</div>
+
+    
+    <div class="grid"></div>
+
+            
+<data id="paginator-specification"
+    data-hide-pages="0"
+    data-hide-page-input="0"
+    data-hide-on-load="0"
+    data-total-results = ""
+    data-page-size=""
+    data-current-page=""
+    data-current-page-results-count=""
+    data-max-pages=""
+    data-page-link-template=""></data>
+<div id="PaginatorContainer">
+    <div class='paging-content'>
+        <div class="paging_info text-muted mr-2">
+            Showing <span class="this-page-first">0</span> to <span class="this-page-last">0</span> of <span class="total-records-indicator">0</span> entries        </div>
+        <div class="paginator text-center">
+            <a role="button"
+                class="btn btn-link first"
+                data-bs-toggle="tooltip"
+                title="First">
+                &lt;&lt;
+            </a>
+            <a role="button"
+                class="btn btn-link previous"
+                disabled="disabled"
+                data-bs-toggle="tooltip"
+                title="Previous">
+                &lt;
+            </a>
+            <span class="btn btn-link page-control active">
+                <span class="page-number-container">
+                    <a role="button" class="page-number">1</a>
+                </span>
+            </span>
+            <span class="btn btn-link page-control">
+                <span class="page-number-container">
+                    <a role="button" class="page-number">2</a>
+                </span>
+            </span>
+            <a role="button"
+                class="btn btn-link next"
+                disabled="disabled"
+                data-bs-toggle="tooltip"
+                title="Next">
+                &gt;
+            </a>
+            <a role="button"
+                class="btn btn-link last"
+                data-bs-toggle="tooltip"
+                title="Last">
+                &gt;&gt;
+            </a>
+        </div>
+        <div class="input_holder text-muted ml-2">
+            Enter a page:            <input class="paginate_input"
+                type="number"
+                step="1"
+                min="1"
+                aria-label="Enter a page:" />
+        </div>
+    </div>
+</div>
+
+    
+            <div id='ElementOrderingTemplate'
+            class='item OrderGridType1 '>
+            <div class='item-content'>
+                <input type='checkbox' role='button' class='itemSelectionCheckbox'>
+                <div class='card c-grid-collections'>
+                                        <div class="card-text result-im">
+                        <div class="background-image-container"></div>
+                        <a href="#"><img class="card-image" alt="" /></a>
+                    </div>
+                                        <div class='card-title mb-0'>
+                        <div class='row'>
+                            <div class='col-lg-12 text-center pt-2 pb-2'>
+                                <div class='ZoomThumbnail d-none'
+                                        title='Preview'
+                                        role='button'>
+                                    <i class='fas fa-search'></i>
+                                </div>
+                                <a class='ElementName'></a><br />
+                                <span class='ElementType'></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+        </div>
+
+        </div>
+</div>
+<div class="clearfix">&nbsp;</div>
+
+
+
+
+
+        </div>
+    </div>
+
+    <div id="mobile-search-filters-toggle" class="mobile-search-filters slide-top">
+        Filter Results    </div>
+</div>
+</div>
+
+    <!-- Footer -->
+    <div class="footer-outer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                                         <a href="/public-sites/contact/newspapers">Contact Us</a> with Questions or Comments<br />
+                                    <span class="copyright">Copyright &copy; 2026 New Albany Floyd County Public Library. Copyright 2021 New Albany-Floyd County Public Library | All Rights Reserved</span>
+            </div>
+            <div class="footerlogs mb-4">
+                                <a href="http://floydlibrary.org/"
+                        target="_blank">
+                    <img class="footer-hitlogo" src="https://cdn2.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/6081835862bb42.75217884.jpg/full/full/0/default.jpg" alt='Newspaper Index' />
+                </a>
+                <a href="https://historyit.com" target="_blank">
+                    <img class="footer-hitlogo"
+                        alt='HistoryIT'
+                        src="/img/standard-site-assets/HITlogo_gray.png" />
+                </a>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="Lightbox modal fade"
+        id="ThumbnailPreviewModal"
+        tabindex="-1"
+        role="dialog"
+        aria-labelledby="ThumbnailPreviewModal-Label"
+        aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="ThumbnailPreviewModal-Label"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div id="ThumbnailPreviewModal-Body" class="modal-body">
+                <div id="ThumbnailPreviewer"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="ConfirmationModal modal fade"
+        id="confirm-backpack-add"
+        tabindex="-1"
+        role="dialog"
+        aria-labelledby="confirm-backpack-add-Label"
+        aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="confirm-backpack-add-Label">
+                    Added items to collections                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div id="confirm-backpack-add-Body" class="modal-body">
+                The items you selected are now in your collections. To manage your collections, including categorizing and removing items, please click &quot;Collections&quot; in the main menu.            </div>
+            <div class="modal-footer">
+                                    <button type="button"
+                            class="ConfirmationButton btn btn-primary"
+                                                        data-id="go-there"
+                            data-order="0"
+                            data-confirm="">
+                        <span class="ButtonText">Go there now</span>
+                        <img src="/img/ajax-loader-ball.gif" alt="Loading..." />
+                    </button>
+                                    <button type="button"
+                            class="ConfirmationButton btn btn-light"
+                             data-bs-dismiss="modal"                            data-id="dismiss"
+                            data-order="1"
+                            data-confirm="">
+                        <span class="ButtonText">Dismiss</span>
+                        <img src="/img/ajax-loader-ball.gif" alt="Loading..." />
+                    </button>
+                            </div>
+        </div>
+    </div>
+</div>
+
+        
+	<script src="https://code.historyit.com/js/jquery-3.6.0.min.js?652239b"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="https://code.historyit.com/js/bb5592ec24.js?652239b"></script>
+	<script src="https://code.historyit.com/js/moment.min.js?652239b"></script>
+	<script src="https://code.historyit.com/js/simplekey.js?652239b"></script>
+	<script src="https://code.historyit.com/js/loadingoverlay.min.js?652239b"></script>
+	<script src="https://code.historyit.com/js/jquery.cookie.min.js?652239b"></script>
+	<script src="https://code.historyit.com/js/global.min.js?652239b"></script>
+	<script src="https://code.historyit.com/js/PublicSites/PublicSites/standard.min.js?652239b"></script>
+<script src="https://code.historyit.com/js/Element/PublicSites/search_form.min.js?652239b"></script><script src="https://code.historyit.com/js/Element/pagination.min.js?652239b"></script><script src="https://code.historyit.com/DataTables-1.11.3/js/jquery.dataTables.min.js?652239b"></script><script src="https://code.historyit.com/DataTables-1.11.3/js/dataTables.bootstrap5.min.js?652239b"></script><script src="https://code.historyit.com/js/plugins/input_pagination.min.js?652239b"></script><script src="https://cdn.jsdelivr.net/npm/muuri@0.9.5/dist/muuri.min.js"></script><script src="https://code.historyit.com/js/index_db.js?652239b" type="module"></script><script src="https://code.historyit.com/openseadragon/openseadragon.min.js?652239b"></script><script src="https://code.historyit.com/js/Element/list_grid_combo.min.js?652239b"></script><script src="https://code.historyit.com/js/Element/confirmation.min.js?652239b"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.0.4/pako.min.js"></script></body>

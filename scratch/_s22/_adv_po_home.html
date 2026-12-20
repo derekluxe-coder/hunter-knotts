@@ -1,0 +1,332 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+
+<!-- #BeginTemplate "master.dwt" -->
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- #BeginEditable "doctitle" -->
+<title>Notification Service | Post Offices</title>
+<style type="text/css">
+.style4 {
+	font-family: Arial, sans-serif;
+}
+.style14 {
+	color: #393939;
+}
+.style15 {
+	color: #393939;
+	font-family: Arial, sans-serif;
+}
+.style19 {
+	font-family: Arial;
+}
+.style20 {
+	font-size: xx-large;
+}
+.style21 {
+	color: #660000;
+}
+.style24 {
+	font-size: large;
+	font-family: Arial;
+	color: #800000;
+}
+.style25 {
+	text-align: justify;
+}
+.style26 {
+	font-family: Arial;
+	font-size: large;
+}
+</style>
+<!-- #EndEditable -->
+<link href="styles/style2.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style4 {
+	font-family: Arial, sans-serif;
+}
+.style9 {
+	font-size: xx-small;
+}
+.style13 {
+	font-size: medium;
+}
+.style14 {
+	text-decoration: none;
+	font-size: xx-small;
+}
+.style15 {
+	color: #393939;
+	text-decoration: underline;
+}
+.style16 {
+	text-align: center;
+	font-size: xx-small;
+}
+</style>
+<SCRIPT LANGUAGE="JavaScript"><!-- Hide from old browsers
+	window.name='jimforte';
+// Stop hiding from old browsers -->
+</SCRIPT>
+<SCRIPT LANGUAGE="JavaScript"><!-- Hide from old browsers
+	var timeout=1200000; // 20 minutes * 60 seconds * 1000 milliseconds
+	var warning=120000; // 2 minute warning
+	var dt=new Date();
+	var start=dt.getTime();
+	var warned=false;
+
+function checkTime() {
+	var d=new Date();
+	var now=d.getTime();
+	var timeSpent=(now-start);
+
+	var secondsLeft=((timeout-timeSpent)/1000);
+	var minutesLeft=Math.floor(secondsLeft/60);
+	secondsLeft=Math.floor(secondsLeft-(minutesLeft*60));
+	var refresh;
+	if (timeSpent > timeout) {
+		document.location='sessionexpired.asp';
+	}
+	if (timeSpent > (timeout-warning)) {
+		if (warned==false) {
+			refresh=confirm('Your session is about to expire.\nTo avoid this, refresh this page.\nYou have in '+minutesLeft+' minutes: '+secondsLeft+' seconds remaining.\n\nClick OK to refresh your session or click Cancel to ignore.');
+			warned=true;
+		}
+		if (refresh)
+			document.location.href="javascript:history.go(0)";
+		}
+			document.getElementById('sessionStatus').innerHTML='SESSION TIME: '+minutesLeft+':'+secondsLeft;
+			setTimeout('checkTime()',1000); 
+		}
+// Stop hiding from old browsers -->
+</SCRIPT>
+<SCRIPT LANGUAGE="JavaScript"><!-- Hide from old browsers
+	function openWin(openurl) {
+	aWindow=window.open("", "lmpopup","width=400,height=400,scrollbars=no,location=no,directories=no,toolbar=no,status=no,resize=no,menubar=no");
+	aWindow.location.href=openurl;
+	}
+// Stop hiding from old browsers -->
+</SCRIPT>
+<script type="text/javascript" src="javascript/jquery-3.7.1.min.js"></script>
+<script language="javascript" type="text/javascript">
+	$(function(){
+		$('#submitorder').click(function(){
+			if (!($('#submitorder').hasClass('disabled'))){
+				$('#submitorder').addClass('disabled');
+				$('#leavepage').val('0');
+				$('#mainform').submit();
+			}
+		});
+
+		$('.leaveok').click(function(){
+			$('#leavepage').val('0');
+		});
+
+		$(window).bind('beforeunload', function(){
+			if ($('#leavepage').val()=='1'){
+				return "Your items/bids have not been processed, are you sure you want to leave this page?"
+			}
+		});
+	});
+</script>
+<style type="text/css">
+.clickable{cursor:pointer;}
+</style>
+<meta name="google-translate-customization" content="ee12c4880575dbc4-293a8201737b9b80-g75d68bfdfa2b2f95-16"></meta>
+</head>
+
+<body>
+
+<!-- Begin Container -->
+<div id="container">
+	<!-- Begin Masthead -->
+	<div id="masthead">
+		<img alt="Jim Forte Postal History" src="images/Banner.jpg" width="577" height="143" />
+		<p>(800) 594-3837 or (702) 791-6828 Fax (702) 369-9139<br />
+		P.O. Box 371541 Las Vegas, NV 89137<br>
+		<A HREF="/cdn-cgi/l/email-protection#b8d2d1d5ded7caccddf8c8d7cbccd9d4d0d1cbccd7cac196dbd7d5"><span class="__cf_email__" data-cfemail="33595a5e555c41475673435c4047525f5b5a40475c414a1d505c5e">[email&#160;protected]</span></A></p>
+		<div id="google_translate_element"></div><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+function googleTranslateElementInit() {
+ new google.translate.TranslateElement({pageLanguage: 'en', layout:
+google.translate.TranslateElement.InlineLayout.HORIZONTAL},
+'google_translate_element');
+}
+</script><script type="text/javascript"
+src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit
+"></script>
+
+	<DIV ALIGN="RIGHT"><FONT FACE="Arial" SIZE="1"><span id="sessionStatus"></span></FONT>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</DIV>
+	</div>
+	<!-- End Masthead -->
+	<!-- Begin Page Content -->
+	<div id="page_content" style="visibility: visible; left: 0px; top: 0px">
+		<!-- Begin Sidebar -->
+		<div id="sidebar" style="left: 0px; top: 0px; width: 140px; visibility: visible; height: 543px;">
+			<ul>
+				<li><NOBR><A href="https://www.postalhistory.com/index.htm">Home</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Worldwide/index.htm">Worldwide</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/United_States/index.htm">United States</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/State/index.htm">U.S. By State</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Military/index.htm">Military</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Airmail/index.htm">Airmail</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/auction.asp">Auction</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Post_Offices/index.htm">U.S. Post Offices</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Search_for_covers.htm">Search</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Shipping.htm">Shipping</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Payment.htm">Payment</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Terms.htm">Terms</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/Help.htm">Help</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/cart.asp">Shopping Cart</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/cartsave.asp">Save Cart</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/cartload.asp">Retrieve Cart</A></NOBR></li>
+				<li><NOBR><A href="https://www.postalhistory.com/gotocheckout.asp">Checkout</A></NOBR></li>
+			</ul>
+		</div>
+		<span class="style13">
+		<!-- End Sidebar -->
+		<!-- Begin Content -->
+		</span>
+		<div id="content">
+			<!-- #BeginEditable "content" -->
+
+
+<FORM ACTION="postoffices.asp">
+	<INPUT TYPE="HIDDEN" NAME="task" VALUE="display">
+
+<CENTER><P><FONT FACE="Trebuchet MS, Arial, Helvetica" SIZE="6" COLOR="#660000"><B>Post Offices</B></FONT></P></CENTER>
+
+
+
+	<CENTER><P><FONT FACE="Times New Roman, Times, serif" SIZE="3">Please click below to select a state to search in, or type a name into<BR>
+		the search box to see listings from all states that contain the term.</FONT></P></CENTER>
+
+<CENTER><P><FONT FACE="Times New Roman, Times, serif" SIZE="3">Post Office Search:</FONT> <INPUT TYPE="TEXT" NAME="searchtext" VALUE="" SIZE="14"><BR><INPUT TYPE="HIDDEN" NAME="state" VALUE=""><INPUT TYPE="HIDDEN" NAME="county" VALUE=""><INPUT TYPE="RADIO" NAME="searchtype" VALUE="word" CHECKED><FONT FACE="Times New Roman, Times, serif" SIZE="3">Word Search</FONT> <INPUT TYPE="RADIO" NAME="searchtype" VALUE="string"><FONT FACE="Times New Roman, Times, serif" SIZE="3">String Search <A HREF="javascript:openWin('desc_posearchtype.asp')">what's this?</A></FONT><BR><INPUT TYPE="SUBMIT" VALUE="begin search"></P></CENTER>
+
+	<CENTER><P><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR VALIGN="TOP" ALIGN="LEFT">
+			<TD><FONT FACE="Times New Roman, Times, serif" SIZE="3"><A HREF="postoffices.asp?state=AL">Alabama</A><BR>
+				<A HREF="postoffices.asp?state=AK">Alaska</A><BR>
+				<A HREF="postoffices.asp?state=AZ">Arizona</A><BR>
+				<A HREF="postoffices.asp?state=AR">Arkansas</A><BR>
+				<A HREF="postoffices.asp?state=CA">California</A><BR>
+				<A HREF="postoffices.asp?state=CO">Colorado</A><BR>
+				<A HREF="postoffices.asp?state=CT">Connecticut</A><BR>
+				<A HREF="postoffices.asp?state=DE">Delaware</A><BR>
+				<A HREF="postoffices.asp?state=DC">District of Columbia</A><BR>
+				<A HREF="postoffices.asp?state=FL">Florida</A><BR>
+				<A HREF="postoffices.asp?state=GA">Georgia</A><BR>
+				<A HREF="postoffices.asp?state=HI">Hawaii</A><BR>
+				<A HREF="postoffices.asp?state=ID">Idaho</A></FONT></TD>
+			<TD><IMG SRC="art/pixeltrans.gif" WIDTH="18" HEIGHT="1" BORDER="0"></TD>
+			<TD><FONT FACE="Times New Roman, Times, serif" SIZE="3"><A HREF="postoffices.asp?state=IL">Illinois</A><BR>
+				<A HREF="postoffices.asp?state=IN">Indiana</A><BR>
+				<A HREF="postoffices.asp?state=IA">Iowa</A><BR>
+				<A HREF="postoffices.asp?state=KS">Kansas</A><BR>
+				<A HREF="postoffices.asp?state=KY">Kentucky</A><BR>
+				<A HREF="postoffices.asp?state=LA">Louisiana</A><BR>
+				<A HREF="postoffices.asp?state=ME">Maine</A><BR>
+				<A HREF="postoffices.asp?state=MD">Maryland</A><BR>
+				<A HREF="postoffices.asp?state=MA">Massachusetts</A><BR>
+				<A HREF="postoffices.asp?state=MI">Michigan</A><BR>
+				<A HREF="postoffices.asp?state=MN">Minnesota</A><BR>
+				<A HREF="postoffices.asp?state=MS">Mississippi</A><BR>
+				<A HREF="postoffices.asp?state=MO">Missouri</A></FONT></TD>
+			<TD><IMG SRC="art/pixeltrans.gif" WIDTH="18" HEIGHT="1" BORDER="0"></TD>
+			<TD><FONT FACE="Times New Roman, Times, serif" SIZE="3"><A HREF="postoffices.asp?state=MT">Montana</A><BR>
+				<A HREF="postoffices.asp?state=NE">Nebraska</A><BR>
+				<A HREF="postoffices.asp?state=NV">Nevada</A><BR>
+				<A HREF="postoffices.asp?state=NH">New Hampshire</A><BR>
+				<A HREF="postoffices.asp?state=NJ">New Jersey</A><BR>
+				<A HREF="postoffices.asp?state=NM">New Mexico</A><BR>
+				<A HREF="postoffices.asp?state=NY">New York</A><BR>
+				<A HREF="postoffices.asp?state=NC">North Carolina</A><BR>
+				<A HREF="postoffices.asp?state=ND">North Dakota</A><BR>
+				<A HREF="postoffices.asp?state=OH">Ohio</A><BR>
+				<A HREF="postoffices.asp?state=OK">Oklahoma</A><BR>
+				<A HREF="postoffices.asp?state=OR">Oregon</A><BR>
+				<A HREF="postoffices.asp?state=PA">Pennsylvania</A></FONT></TD>
+			<TD><IMG SRC="art/pixeltrans.gif" WIDTH="18" HEIGHT="1" BORDER="0"></TD>
+			<TD><FONT FACE="Times New Roman, Times, serif" SIZE="3"><A HREF="postoffices.asp?state=RI">Rhode Island</A><BR>
+				<A HREF="postoffices.asp?state=SC">South Carolina</A><BR>
+				<A HREF="postoffices.asp?state=SD">South Dakota</A><BR>
+				<A HREF="postoffices.asp?state=TN">Tennessee</A><BR>
+				<A HREF="postoffices.asp?state=TX">Texas</A><BR>
+				<A HREF="postoffices.asp?state=UT">Utah</A><BR>
+				<A HREF="postoffices.asp?state=VT">Vermont</A><BR>
+				<A HREF="postoffices.asp?state=VA">Virginia</A><BR>
+				<A HREF="postoffices.asp?state=WA">Washington</A><BR>
+				<A HREF="postoffices.asp?state=WV">West Virginia</A><BR>
+				<A HREF="postoffices.asp?state=WI">Wisconsin</A><BR>
+				<A HREF="postoffices.asp?state=WY">Wyoming</A></FONT></TD>
+		</TR>
+	</TABLE></P></CENTER>
+
+
+
+</FORM>
+
+			<!-- #EndEditable --></div>
+		<span class="style9">
+		<!-- End Content --></div>
+		</span>
+	<!-- End Footer --></div>
+
+<div style="clear: both">
+
+<span class="style9">
+	<div align="center" id="footer" class="style17">
+		<nobr><a class="style14" href="index.htm">Home</a></nobr> |
+		<nobr><a href="Worldwide/index.htm">Worldwide Covers</a></nobr>&nbsp; |
+		<nobr><a href="United_States/index.htm">United States Covers</a></nobr> |
+		<nobr><a href="State/index.htm">U.S. Covers By State</a></nobr> |
+		<nobr><a href="Airmail/index.htm">Airmail Covers</a></nobr> |
+		<nobr><a href="Military/index.htm">Military Covers</a></nobr> |
+		<nobr><a href="Post_Offices/index.htm">U.S. Post Offices</a></nobr> |
+		<nobr><a href="faq/faq.htm">FAQ</a></nobr> |&nbsp;
+		<nobr><a href="Shipping.htm">Shipping</a></nobr><font size="2">
+		</font>|
+		<nobr><a href="Payment.htm">Payment</a></nobr>
+
+<span class="style9">
+		|
+		<nobr><a href="Terms.htm">Terms</a></nobr>
+		</span>
+		</span>
+		|
+		<nobr><a href="Help.htm">Help</a></nobr> |<span class="style9">
+		<nobr><a href="Search_for_covers.htm">Search For Covers</a></nobr> |<nobr><a href="search_for_information.htm">
+		</a></nobr>
+		<nobr><a href="https://www.postalhistory.com/search_for_information.htm">Search 
+		For Information</a></nobr> |<font face="Times New Roman, Times"><font class="style4">
+		<nobr><a href="US_and_Worldwide_Listings.htm">Understanding The Listings</a></nobr>&nbsp;</font></font>|<font face="Times New Roman, Times"><font class="style4">
+		</font><nobr><a href="https://www.postalhistory.com/cart.asp">
+		<span class="style4">View Shopping Cart</span></a></nobr><span class="style4">&nbsp;</span></font>|<font face="Times New Roman, Times"><span class="style4">&nbsp;<nobr><a href="https://www.postalhistory.com/cartsave.asp">Save 
+		Cart</a></nobr><span class="style18"> | </span>
+		<nobr><a href="https://www.postalhistory.com/cartload.asp">Retrieve Cart</a></nobr> | <nobr><a href="https://www.postalhistory.com/gotocheckout.asp">Proceed 
+		To Checkout</a></nobr></span></font>&nbsp;|<font face="Times New Roman, Times"><font class="style4">
+		</font></font><font face="Times New Roman, Times">
+		<font class="style4">
+		<nobr><a href="https://www.postalhistory.com/changeaccount.asp">Change Your Account</a></nobr></font></font> |<font face="Times New Roman, Times"><font class="style4">
+		<nobr><a href="privacy.htm">Privacy</a></nobr>
+		<span class="style16">|</span>
+		</font></font><font>
+		<nobr><a href="Contact_Information.htm">Contact Jim Forte</a></nobr></font><br />
+		</span>
+
+</div>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-5728058-1");
+pageTracker._trackPageview();
+</script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a3d3e40d0ba8381e',t:'MTc4OTc3MTYyOQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+<!-- #EndTemplate -->
+
+</html>

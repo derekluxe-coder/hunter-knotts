@@ -1,0 +1,948 @@
+
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><link rel="apple-touch-icon" sizes="57x57" href="/favicons/apple-icon-57x57.png" /><link rel="apple-touch-icon" sizes="60x60" href="/favicons/apple-icon-60x60.png" /><link rel="apple-touch-icon" sizes="72x72" href="/favicons/apple-icon-72x72.png" /><link rel="apple-touch-icon" sizes="76x76" href="/favicons/apple-icon-76x76.png" /><link rel="apple-touch-icon" sizes="114x114" href="/favicons/apple-icon-114x114.png" /><link rel="apple-touch-icon" sizes="120x120" href="/favicons/apple-icon-120x120.png" /><link rel="apple-touch-icon" sizes="144x144" href="/favicons/apple-icon-144x144.png" /><link rel="apple-touch-icon" sizes="152x152" href="/favicons/apple-icon-152x152.png" /><link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-icon-180x180.png" /><link rel="icon" type="image/png" sizes="192x192" href="/favicons/android-icon-192x192.png" /><link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="96x96" href="/favicons/favicon-96x96.png" /><link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png" /><link rel="manifest" href="/favicons/manifest.json" /><meta charset="utf-8" /><meta name="msapplication-TileColor" content="#ffffff" /><meta name="msapplication-TileImage" content="/favicons/ms-icon-144x144.png" /><meta name="theme-color" content="#ffffff" /><meta http-equiv="x-ua-compatible" content="ie=edge" /><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" /> 
+	<script src="https://use.fontawesome.com/674dc5ae3b.js"></script>
+    <!-- Google tag (gtag.js) MIS Webmaster -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LMRVTB7YDR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-LMRVTB7YDR');
+    </script>
+	<link rel="stylesheet" href="https://www.in.gov/core/css/header-global.css" /><link rel="stylesheet" href="https://www.in.gov/core/css/header-agency.css" />
+    <script type="text/javascript">
+        //ELECTED OFFICIAL SUB-NAVIGATION
+        //Show the sub-navigation with the official's image and information? yes or no?
+        var showOffical = "no";
+        //Available Officials: treasurer, lt-governor, auditor, secretary-of-state, governor, attorney-general
+        var officialTitle = "governor";
+
+        //MENU STYLE SELECTION
+        //Available Menu Options: left, right, top, show-left
+        var menuStyle = "top";
+        //Available Mobile Menu Options: left, right
+        var mobileMenuStyle = "left";
+    </script>
+
+	<!-- DON'T MOVE THIS, KEEP BELOW VARIABLES DEFINED ABOVE -->
+	<script type="text/javascript" src="https://www.in.gov/core/js/header-agency.js"></script>
+    <script type="text/javascript" src="https://siteimproveanalytics.com/js/siteanalyze_10656.js" async></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" media="all" /><link rel="stylesheet" href="https://code.jquery.com/ui/1.14.0/themes/pepper-grinder/jquery-ui.css" />
+    <link href="https://digital.statelib.lib.in.us/style/instlib.css" rel="Stylesheet" type="text/css" />
+    <link href="https://digital.statelib.lib.in.us/style/accessibility.css" rel="Stylesheet" type="text/css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" type="text/javascript" desync></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js" type="text/javascript" desync></script>
+    <script src="https://digital.statelib.lib.in.us/script/library.js" type="text/javascript"></script>
+    <script src="https://digital.statelib.lib.in.us/script/isl_custom.js" type="text/javascript"></script>
+    <script src="https://digital.statelib.lib.in.us/script/accessibility.js" type="text/javascript"></script>
+    <script src="https://digital.statelib.lib.in.us/script/cookie.js" type="text/javascript"></script>
+
+    <script>
+        const savedTheme = localStorage.getItem('theme');
+		const savedFont = localStorage.getItem('selectedFont');
+		const savedFontScale = parseFloat(localStorage.getItem('fontScale')) || 1;
+		const savedLineHeightScale = parseFloat(localStorage.getItem('lineHeightScale')) || 1;
+		const savedParagraphSpacingScale = parseFloat(localStorage.getItem('paragraphSpacingScale')) || 1;
+		const savedLetterSpacingScale = parseFloat(localStorage.getItem('letterSpacingScale')) || 0;
+		const savedWordSpacingScale = parseFloat(localStorage.getItem('wordSpacingScale')) || 0;
+		const savedCustomColors = JSON.parse(localStorage.getItem('customColors')) || {};
+
+        if (savedTheme === 'light-mode-theme') {
+	        document.documentElement.classList.add('light-mode-enabled');
+        }
+
+        if (savedTheme === 'dark-mode-theme') {
+	        document.documentElement.classList.add('dark-mode-enabled');
+        }
+		if (savedFont) {
+			document.documentElement.classList.add('font-adjust-enabled');
+			document.documentElement.setAttribute('data-font', savedFont);
+			document.documentElement.style.setProperty('--user-font', savedFont);
+		}
+        if (savedFontScale !== 1) {
+            document.documentElement.classList.add('font-scale-enabled');
+            document.documentElement.style.setProperty('--font-scale', savedFontScale.toFixed(2));
+
+            const label = `${Math.round(savedFontScale * 100)}%`;
+            document.documentElement.style.setProperty('--font-scale-slider-text', `"${label}"`);
+
+           document.addEventListener('DOMContentLoaded', () => {
+                document.documentElement.classList.toggle(
+                    'stack',
+                    savedFontScale >= 1.3 &&
+                    document.querySelectorAll(
+                        'ul.parcel-selector-menu > li'
+                    ).length === 4
+                );
+            });
+
+        } else {
+			document.documentElement.style.setProperty('--font-scale-slider-text', '"Default"');
+		}
+		if (savedLineHeightScale !== 1) {		
+			document.documentElement.classList.add('line-height-enabled');
+			document.documentElement.style.setProperty('--line-height-scale', savedLineHeightScale.toFixed(2));
+			
+			const label = `${Math.round(savedLineHeightScale * 100)}%`;
+			document.documentElement.style.setProperty('--line-height-slider-text', `"${label}"`);
+		} else {
+			document.documentElement.style.setProperty('--line-height-slider-text', '"Default"');
+		}
+		if (savedParagraphSpacingScale !== 1) {
+		  document.documentElement.classList.add('paragraph-spacing-enabled');
+		  document.documentElement.style.setProperty('--paragraph-spacing-scale', savedParagraphSpacingScale.toFixed(2));
+
+		  const label = `${Math.round(savedParagraphSpacingScale * 100)}%`;
+		  document.documentElement.style.setProperty('--paragraph-spacing-slider-text', `"${label}"`);
+		} else {
+		  document.documentElement.style.setProperty('--paragraph-spacing-slider-text', '"Default"');
+		}		
+		if (savedLetterSpacingScale !== 0) {
+		  document.documentElement.classList.add('letter-spacing-enabled');
+		  document.documentElement.style.setProperty('--letter-spacing-scale', `${(savedLetterSpacingScale / 100).toFixed(3)}em`);
+		  
+		  const label = `${savedLetterSpacingScale}%`;
+		  document.documentElement.style.setProperty('--letter-spacing-slider-text', `"${label}"`);
+		} else {
+		  document.documentElement.style.setProperty('--letter-spacing-slider-text', '"Default"');
+		}	
+		if (savedWordSpacingScale !== 0) {
+		  document.documentElement.classList.add('word-spacing-enabled');
+		  document.documentElement.style.setProperty('--word-spacing-scale', `${savedWordSpacingScale.toFixed(3)}em`);
+		  
+		  const label = `${Math.round(savedWordSpacingScale * 100)}%`;;
+		  document.documentElement.style.setProperty('--word-spacing-slider-text', `"${label}"`);
+		} else {
+		  document.documentElement.style.setProperty('--word-spacing-slider-text', '"Default"');
+		}
+		if (savedCustomColors.heading?.enabled) {
+			document.documentElement.style.setProperty('--heading-color', savedCustomColors.heading.value);
+			document.documentElement.classList.add('heading-color-enabled');
+		}
+		if (savedCustomColors.link?.enabled) {
+			document.documentElement.style.setProperty('--link-color', savedCustomColors.link.value);
+			document.documentElement.classList.add('link-color-enabled');
+		}	
+		if (savedCustomColors.text?.enabled) {
+			document.documentElement.style.setProperty('--text-color', savedCustomColors.text.value);
+			document.documentElement.classList.add('text-color-enabled');
+		}		
+		if (savedCustomColors.background?.enabled) {
+			document.documentElement.style.setProperty('--background-color', savedCustomColors.background.value);
+			document.documentElement.classList.add('background-color-enabled');
+        }	
+
+        (function () {
+            function setKeyboardMode(value) {
+                var field = document.getElementById('KeyboardFocusMode');
+                if (field) field.value = value ? 'true' : 'false';
+                document.documentElement.classList.toggle('keyboard-user', value);
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab' || e.key === 'Enter' || e.key === ' ') {
+                    setKeyboardMode(true);
+                }
+            }, true);
+
+            ['mousedown', 'pointerdown', 'touchstart'].forEach(function (eventName) {
+                document.addEventListener(eventName, function () {
+                    setKeyboardMode(false);
+                }, true);
+            });
+        })();
+        
+	</script>
+
+    
+    <link href="https://fonts.googleapis.com/css?family=Asap:400" rel="Stylesheet" type="text/css" />
+    <link href="https://digital.statelib.lib.in.us/legacy/style/legacy.css" rel="Stylesheet" type="text/css" />
+    <link href="https://digital.statelib.lib.in.us/legacy/style/accessibility-legacy.css" rel="Stylesheet" type="text/css" />
+
+    <title id="HeadHolder__LegacyPageTitle">Indiana State Library :: Indiana Legacy</title>
+    
+<title>
+
+</title></head>
+<body>
+    <header class="agency-header agency-library"> <!-- Example Agency: agency-ingov -->
+        <a class="sr-only sr-only-focusable" href="#_DivContainer">Skip to content</a>
+        <!-- Desktop Navigation -->
+        <nav class="agency-navigation agency-desktop-navigation">
+            <!-- Left Nav -->
+            <div class="desktop-actions-left nav-left-actions">                
+                <div class="nav-item nav-logo">
+                    <a href="http://www.in.gov/core" target="_blank">
+                    <div class="nav-logo-image logo-ingov"></div>
+                    </a>
+                </div>
+                <div class="nav-item nav-logo">
+                    <div class="nav-logo-image logo-library"></div> <!-- Example: logo-ingov -->
+                    <a style="color: white;" href="http://www.in.gov/library" target="_blank">
+                        <div class="nav-logo-text">Indiana State Library</div> <!-- Example: IN.GOV -->
+                    </a>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="nav-right-actions">
+                
+    <a href="help.aspx" title="Help" class="nav-item small-icon"><div class="nav-item-icon"><i class="fa fa-question"></i></div></a>
+    <a id="INgovTopNavItemHolder_TopNavLoginLink" title="Login" class="nav-item small-icon" href="javascript:__doPostBack(&#39;ctl00$ctl00$INgovTopNavItemHolder$TopNavLoginLink&#39;,&#39;&#39;)"><div class="nav-item-icon"><i class="fa fa-sign-in"></i></div></a>
+    
+    <a href="https://digital.statelib.lib.in.us/legacy/" class="nav-item small-icon">
+        <div class="nav-item-icon"><i class="fa fa-home"></i></div>
+    </a>
+
+                
+                <!--
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-home"></i></div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-question"></i></div>
+                    <div class="nav-item-text">Help</div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-lightbulb-o"></i></div>
+                    <div class="nav-item-text">FAQS</div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-user-plus"></i></div>
+                    <div class="nav-item-text">Register</div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-sign-in"></i></div>
+                    <div class="nav-item-text">Login</div>
+                </a>
+                -->
+
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation -->
+
+        <nav class="agency-navigation agency-mobile-navigation">
+            <!-- Left Nav -->
+            <div class="mobile-actions-left nav-left-actions">
+                <div class="nav-item nav-logo">
+                    <a href="http://www.in.gov/core" target="_blank">
+                        <div class="nav-logo-image logo-ingov"></div>
+                    </a>
+                </div>
+                <div class="nav-item nav-logo">
+                    <a style="color: white;" href="http://www.in.gov/library" target="_blank">
+                        <div class="nav-logo-image logo-library"></div> <!-- Example: logo-ingov -->
+                        <div class="nav-logo-text">Indiana State Library</div>
+                    </a>
+                </div>
+            </div>
+            <!--
+            <div class="mobile-actions-right nav-right-actions" ng-if="!Header.isAuthenticated">
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-sign-in"></i></div>
+                    <div class="nav-item-text">Login</div>
+                </a>
+            </div>
+            -->
+        </nav>
+    </header>
+
+    <!-- Left Menu -->
+    <!-- You have the option of this menu being attached to a menu button and flying out, or being independent and always showing. -->
+    <!-- To show the menu, add the class 'active left-menu' -->
+    <div class="menu-container" class="left-menu" ng-class="{'active': Menu.menuOpen}">
+        <div class="menu-container-wrapper">
+            
+            <!--
+            <div class="menu-container-header">Menu</div>
+            <div class="menu-container-content">
+                <div class="menu-container-items">
+                    <a class="menu-container-item">Item 1</a>
+                    <a class="menu-container-item">Item 2</a>
+                    <a class="menu-container-item">Item 3</a>
+                </div>
+            </div>
+            <div class="menu-container-footer">Close Menu</div>
+            -->
+        </div>
+    </div>
+
+	<!-- YOUR CONTENT -->
+	<!-- Keep this container tag if you are using a show-left or show-right menu style -->
+
+	<div class="content-container">
+        <form method="post" action="./" id="ISLForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTYzNzcwMDU0Ng8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgJmD2QWAmYPZBYCAgMPZBYIAgcPZBYGAgEPZBYCZg8WAh4EVGV4dGVkAgIPFgIeB1Zpc2libGVoZAIED2QWAgIDD2QWAgIBDxYCHwJoZAILDxYCHwJoFgJmDxYCHwFlZAINDxYCHgVjbGFzcwUYYm9keS1jb250YWluZXIgaG9tZS1wYWdlFgICAQ9kFgQCAQ9kFgICAQ9kFgQCBA8QZGQWAWZkAgYPZBYCAgIPZBYMZg8WAh4FVmFsdWUFATRkAgIPFgIfAWVkAgMPDxYCHg9WYWxpZGF0aW9uR3JvdXAFDkludHJvUGFyYWdyYXBoZGQCBA9kFgZmDw8WAh8FBQ5JbnRyb1BhcmFncmFwaGRkAgEPFgIfAQWYBjxwPkluZGlhbmEgTGVnYWN5IGNvbWJpbmVzIGV4aXN0aW5nIEluZGlhbmEgU3RhdGUgTGlicmFyeSBkYXRhYmFzZXMgd2l0aCB0aGUgVml0YWwgSU5mb3JtYXRpb24gRXhjaGFuZ2UgKFZJTkUpLCBhIGNvbGxhYm9yYXRpdmUgc3RhdGV3aWRlIGRhdGFiYXNlIGNvbXBvc2VkIG9mIEluZGlhbmEgbG9jYWwgaGlzdG9yeSBhbmQgdml0YWwgcmVjb3JkcyBmcm9tIEluZGlhbmEgbGlicmFyaWVzLCBoaXN0b3JpY2FsIHNvY2lldGllcywgZ2VuZWFsb2d5IHNvY2lldGllcywgYW5kIHJlbGF0ZWQgb3JnYW5pemF0aW9ucy4gSXQgaXMgZGVzaWduZWQgdG8gYWxsb3cgcGFydGljaXBhbnRzIGFuZCB1c2VycyB0byBvYnRhaW4gYWNjZXNzIHRvIEluZGlhbmEgbG9jYWwgaGlzdG9yeSBhbmQgdml0YWwgcmVjb3JkcyB0aHJvdWdoIHNlYXJjaGluZyBhY3Jvc3MgYWxsIGluZGV4ZXMgb3IgYSBzaW5nbGUgaW5kZXguIFRoZSBkYXRhYmFzZSBpcyBzZWFyY2hhYmxlIGJ5IGNvdW50eSwgZXZlbnQsIG9yIHRocm91Z2ggYSBnZW5lcmFsIHN1cm5hbWUgc2VhcmNoIG9mIGFsbCByZWNvcmRzLiBUaGVzZSByZWNvcmRzIGFyZSBhdmFpbGFibGUgdG8gdGhlIHB1YmxpYyBhdCBubyBjaGFyZ2UgYW5kIGluY2x1ZGUgYSBob3N0IG9mIHJlY29yZHMgc3VjaCBhczogYmlydGgsIG1hcnJpYWdlLCBkZWF0aCwgZGl2b3JjZSwgb2JpdHVhcmllcywgY291cnQgcmVjb3JkcywgbmV3c3BhcGVycywgc2NyYXBib29rcywgeWVhcmJvb2tzLCBtaWxpdGFyeSByZWNvcmRzLCBhbmQgbWFueSBvdGhlciByZWNvcmQgdHlwZXMuPC9wPmQCAg8PFgQfAQWRBkluZGlhbmEgTGVnYWN5IGNvbWJpbmVzIGV4aXN0aW5nIEluZGlhbmEgU3RhdGUgTGlicmFyeSBkYXRhYmFzZXMgd2l0aCB0aGUgVml0YWwgSU5mb3JtYXRpb24gRXhjaGFuZ2UgKFZJTkUpLCBhIGNvbGxhYm9yYXRpdmUgc3RhdGV3aWRlIGRhdGFiYXNlIGNvbXBvc2VkIG9mIEluZGlhbmEgbG9jYWwgaGlzdG9yeSBhbmQgdml0YWwgcmVjb3JkcyBmcm9tIEluZGlhbmEgbGlicmFyaWVzLCBoaXN0b3JpY2FsIHNvY2lldGllcywgZ2VuZWFsb2d5IHNvY2lldGllcywgYW5kIHJlbGF0ZWQgb3JnYW5pemF0aW9ucy4gSXQgaXMgZGVzaWduZWQgdG8gYWxsb3cgcGFydGljaXBhbnRzIGFuZCB1c2VycyB0byBvYnRhaW4gYWNjZXNzIHRvIEluZGlhbmEgbG9jYWwgaGlzdG9yeSBhbmQgdml0YWwgcmVjb3JkcyB0aHJvdWdoIHNlYXJjaGluZyBhY3Jvc3MgYWxsIGluZGV4ZXMgb3IgYSBzaW5nbGUgaW5kZXguIFRoZSBkYXRhYmFzZSBpcyBzZWFyY2hhYmxlIGJ5IGNvdW50eSwgZXZlbnQsIG9yIHRocm91Z2ggYSBnZW5lcmFsIHN1cm5hbWUgc2VhcmNoIG9mIGFsbCByZWNvcmRzLiBUaGVzZSByZWNvcmRzIGFyZSBhdmFpbGFibGUgdG8gdGhlIHB1YmxpYyBhdCBubyBjaGFyZ2UgYW5kIGluY2x1ZGUgYSBob3N0IG9mIHJlY29yZHMgc3VjaCBhczogYmlydGgsIG1hcnJpYWdlLCBkZWF0aCwgZGl2b3JjZSwgb2JpdHVhcmllcywgY291cnQgcmVjb3JkcywgbmV3c3BhcGVycywgc2NyYXBib29rcywgeWVhcmJvb2tzLCBtaWxpdGFyeSByZWNvcmRzLCBhbmQgbWFueSBvdGhlciByZWNvcmQgdHlwZXMuHwJoZGQCBQ8PFgYfAQUERWRpdB4HRW5hYmxlZGgfAmhkZAIGDxYCHwJoZAIDDxYCHwJoZAIRD2QWAgIBD2QWAgIBD2QWAgIBD2QWAmYPZBYCZg9kFgICAQ8PFgIfAmdkZGReXtLpBfcaWtkOPZ650N0eI2e1FnpNlxZ6aeEXRdj2wA==" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="930EA3C9" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdABhvgrsDAAJDFy10OkRXfKzdwQLCf7gNbCVPm+Iennup5vZlcsNlNA4kqGwxHcEHnX8tHtsQ7/Zqg37uHmtDXZ0ExvdZelOgJgBJqBtVDrEnIsSdKYaQDvXUNjSPIkvYuSgKa8aD2BZvTw3Tre2ysgbqWvWt2SzMB1PLIt5wSeFr7W+u5+pVl5nvilboh5KXrFqehDbLGMe9bp8MRJ9DmmhSfiVbrO/rUUJFfFp9BSidpU2wqCrG1KcIQTWeFtkOHLUx/aBryxCSPgQUOa4MYPWCHHxtI/X9YwvBuZSXMeYJScusNoXdM/NTEkktslDZzYuMMQ0qCyo3az9GOoooB7IAnLWgGOvofYVfhGlFgCTe862KQGtLntqhRRTodxfL6BnsrQuG/XAgpqEiX5FGBvw/bapPHI/gJF+JMACDwwWiOxPFccv4mPtUeXF3MNixBLTvfqAo8HIqEpxc1jj/1xRppngtlRBzWnkxSdLoxgKXsIQAClihqziGcdavEI+PpUu36Q+W6dz629X8jvrwYneJswtNytx3iyVQ14376b2FIw==" />
+            <input type="hidden" name="ctl00$ctl00$KeyboardFocusMode" id="KeyboardFocusMode" value="false" />
+            
+            <div class="master-container">
+                
+<ul class="inline top-bar">
+    <li><a href="http://library.in.gov" target="_topbar">Library.IN.gov</a></li>
+    <li><a href="http://inspire.in.gov" target="_topbar">INSPIRE</a></li>
+    <li><a href="http://evergreen.lib.in.us" target="_topbar">Evergreen Indiana</a></li>
+    <li><a href="https://digital.library.in.gov" target="_topbar">Indiana Memory</a></li>
+    <li><a href="https://www.in.gov/library/online-resources/" target="_topbar">ISL Resources</a></li>
+    <li><a href="https://indianastatelibrary.on.worldcat.org/discovery" target="_topbar">ISL WorldCat</a></li>
+</ul>
+                
+    <div class="header">
+        <div class="site-title">
+            <a href="https://digital.statelib.lib.in.us/legacy/">
+                <img alt="Indiana State Library" class="page-header" src="https://digital.statelib.lib.in.us/images/statelibheader.gif" />
+                <h2 class="subheader">Indiana Legacy</h2>
+            </a>
+        </div>
+        <div id="account-name-legacy" class="account-name">
+            
+            
+        </div>
+        <ul class="main-menu">
+            
+            
+            
+        </ul>
+        
+
+<button id="MobileNavToggle" type="button" class="mobile-toggle" aria-controls="MobileMainNavigation" aria-expanded="false" aria-label="Open navigation menu">
+    <span class="bar-one" aria-hidden="true"></span>
+    <span class="bar-two" aria-hidden="true"></span>
+    <span class="bar-three" aria-hidden="true"></span>
+</button>
+
+<div class="hamburger-text">
+    <span>Menu</span>
+</div>
+
+<div id="MobileMainNavigation" class="mobile-main-navigation" role="dialog" aria-modal="true" aria-labelledby="MobileNavTitle" aria-hidden="true" tabindex="-1">
+    <nav aria-label="Mobile site navigation">
+        <ul class="mobile-menu">
+            
+            
+                    <li class="menu-item">
+                        
+		             </li>
+                     <li class="menu-item">
+				        <a class="menu-link menu-header">
+					        <span class="menu-text">Site Menu</span>
+				        </a>
+                        
+                        <a href="indexes.aspx" class="menu-link">
+					        <span class="menu-link-item">List of Indexes</span>
+				        </a>
+                        <a href="advancedsearch.aspx" class="menu-link">
+					        <span class="menu-link-item">Advanced Search</span>
+				        </a>
+                        
+                        <a href="participants.aspx" class="menu-link">
+					        <span class="menu-link-item">Participating Libraries</span>
+				        </a>
+			        </li>
+                
+            
+                    <li class="menu-item">
+				        <a class="menu-link menu-header">
+					        <span class="menu-text">Resources</span>
+				        </a>
+                        
+				        <a href="indexes.aspx" class="menu-link">
+					        <span class="menu-link-item">List of Indexes</span>
+				        </a>
+				        <a href="search.aspx"  class="menu-link">
+					        <span class="menu-link-item">Search Indexes</span>
+				        </a>
+				        <a href="advancedsearch.aspx" class="menu-link">
+					        <span class="menu-link-item">Advanced Search</span>
+				        </a>
+                        
+                            <a href="login.aspx" class="menu-link">
+					            <span class="menu-link-item">Administration</span>
+				            </a>
+                        
+			        </li>
+                
+            
+                    <li class="menu-item">
+		                <a class="menu-link menu-header">
+			                <span class="menu-text">Support</span>
+		                </a>
+                         <a href="help.aspx" class="menu-link">
+			                <span class="menu-link-item">Help</span>
+		                </a>
+		                <a href="contact.aspx" class="menu-link">
+			                <span class="menu-link-item">Contact Us</span>
+		                </a>
+                        <a href="support.aspx" class="menu-link">
+			                <span class="menu-link-item">Helpdesk Support</span>
+		                </a>
+                        
+                    </li>
+                
+
+            <li class="menu-item">
+                <h2 class="menu-link menu-header">
+                    <span class="menu-text">Additional ISL Sites</span>
+                </h2>
+
+                <a href="http://library.in.gov" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">Library.IN.gov</span>
+                </a>
+
+                <a href="http://inspire.in.gov" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">INSPIRE</span>
+                </a>
+
+                <a href="http://evergreen.lib.in.us" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">Evergreen Indiana</span>
+                </a>
+
+                <a href="https://digital.library.in.gov" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">Indiana Memory</span>
+                </a>
+
+                <a href="https://www.in.gov/library/online-resources/" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">ISL Resources</span>
+                </a>
+
+                <a href="https://indianastatelibrary.on.worldcat.org/discovery" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">ISL WorldCat</span>
+                </a>
+            </li>
+
+            <li class="menu-item">
+                <h2 class="menu-link menu-header">
+                    <span class="menu-text">Follow Us</span>
+                </h2>
+
+                <div class="socials">
+                    <a class="fa-brands fa-facebook-f"
+                       href="https://www.facebook.com/IndianaStateLibrary"
+                       aria-label="Indiana State Library on Facebook"></a>
+
+                    <a class="fa-brands fa-twitter"
+                       href="https://twitter.com/state_library"
+                       aria-label="Indiana State Library on X"></a>
+
+                    <a class="fa-brands fa-youtube"
+                       href="http://www.youtube.com/user/INstatelibrary"
+                       aria-label="Indiana State Library on YouTube"></a>
+
+                    <a class="fa-brands fa-instagram"
+                       href="https://instagram.com/state_library/"
+                       aria-label="Indiana State Library on Instagram"></a>
+                </div>
+            </li>
+
+            <li class="menu-item">
+                <address>
+                    <span class="menu-link">140 N Senate Ave</span>
+                    <span class="menu-link">Indianapolis, IN 46204</span>
+                    <span class="menu-link"> Phone: (317) 232-3675</span>
+                    <span class="menu-link"> Toll-free: (866) 683-0008</span>
+                </address>
+            </li>
+        </ul>
+    </nav>
+</div>
+        <fieldset class="clearboth"></fieldset>
+    </div>
+
+                
+                
+                <div id="_DivContainer" class="body-container home-page">
+                    <div class="spacer"></div>
+                    <div class="body">
+                        
+
+     <div class="intro">
+        <h1 class="page-title">Search Indiana Legacy</h1>
+        <div id="search">
+            <input name="ctl00$ctl00$BodyHolder$BodyHolder$HomeSearchBox" type="text" id="BodyHolder_BodyHolder_HomeSearchBox" class="validate home-searchbox" /><input type="submit" name="ctl00$ctl00$BodyHolder$BodyHolder$HomeSearchButton" value="" id="BodyHolder_BodyHolder_HomeSearchButton" class="home-search-button" />
+        </div>
+         <div class="recordtype-filter">
+            <label for="BodyHolder_BodyHolder_RecordTypeDDL">By Record Type</label><select name="ctl00$ctl00$BodyHolder$BodyHolder$RecordTypeDDL" id="BodyHolder_BodyHolder_RecordTypeDDL">
+	<option selected="selected" value="0">All Types</option>
+	<option value="1">Anniversary</option>
+	<option value="2">Biography</option>
+	<option value="3">Birth</option>
+	<option value="4">Cemetery</option>
+	<option value="5">Death</option>
+	<option value="6">Divorce</option>
+	<option value="7">Marriage</option>
+	<option value="8">Military</option>
+	<option value="9">Mortality</option>
+	<option value="10">Newspaper</option>
+	<option value="11">Obituary</option>
+	<option value="12">School</option>
+	<option value="13">Subject</option>
+
+</select>
+        </div>
+        <script type="text/javascript">
+            $(".home-search-button").val("\uD83D\uDD0D");
+            $(".home-search-button").on("click", function (e) {
+                if ($(".home-searchbox").val() != '') {
+                    $("div.intro h1.page-title").text("Searching Indiana Legacy...");
+                } else{
+                    $(".home-searchbox").attr("placeholder", "No search term defined...");
+                    event.preventDefault();
+                }
+            });   
+        </script>
+        <input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$IntroParagraph$_Editing" id="BodyHolder_BodyHolder_IntroParagraph__Editing" value="0" />
+<div class="intro-paragraph">
+    <input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$IntroParagraph$ParagraphSubmission$_Value" id="BodyHolder_BodyHolder_IntroParagraph_ParagraphSubmission__Value" value="4" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$IntroParagraph$ParagraphSubmission$_LongValue" id="BodyHolder_BodyHolder_IntroParagraph_ParagraphSubmission__LongValue" value="0" />
+
+
+<p>Indiana Legacy combines existing Indiana State Library databases with the Vital INformation Exchange (VINE), a collaborative statewide database composed of Indiana local history and vital records from Indiana libraries, historical societies, genealogy societies, and related organizations. It is designed to allow participants and users to obtain access to Indiana local history and vital records through searching across all indexes or a single index. The database is searchable by county, event, or through a general surname search of all records. These records are available to the public at no charge and include a host of records such as: birth, marriage, death, divorce, obituaries, court records, newspapers, scrapbooks, yearbooks, military records, and many other record types.</p>
+<div class="submission-buttons">
+    
+    
+    
+</div>
+<script type="text/javascript">
+    function preventMultipleSubmissions() {
+        $("BodyHolder_BodyHolder_IntroParagraph_ParagraphSubmission__SubmitButton").prop("disabled", true);
+    }
+    window.onbeforeunload = preventMultipleSubmissions;
+</script>
+</div><div style="clear: both;"></div></div>
+    <table id="BodyHolder_BodyHolder_SiteMenu" class="site-menu" cellspacing="8" cellpadding="0">
+	<tr>
+		<th>Site Menu</th>
+	</tr><tr>
+		<td><a href="indexes.aspx">List of Indexes</a></td>
+	</tr><tr>
+		<td><a href="advancedsearch.aspx">Advanced Search</a></td>
+	</tr><tr>
+		<td><a href="participants.aspx">Participating Libraries</a></td>
+	</tr>
+</table>
+    <div style="clear: both;"></div>
+
+
+<input name="ctl00$ctl00$BodyHolder$BotBox" type="text" id="BodyHolder_BotBox" class="honeypot" />
+
+                    </div>
+                    <div style="clear: both"></div>
+                </div>
+                
+                <div class="footer">
+    
+<div class="library-footer">
+    <table id="FooterHolder_LibraryFooter__FooterTable" class="library-footer-table" cellspacing="0" cellpadding="0">
+	<tr>
+		<td id="FooterHolder_LibraryFooter__AdditionalResources" class="library-footer-col"><table id="FooterHolder_LibraryFooter_AdditionalResources" class="resource-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>Indiana Legacy Resources</th>
+			</tr><tr>
+				<td><a title="List of Indexes" href="indexes.aspx">List of Indexes</a></td>
+			</tr><tr>
+				<td><a title="Search Indexes" href="search.aspx">Search Indexes</a></td>
+			</tr><tr>
+				<td><a title="Advanced Search" href="advancedsearch.aspx">Advanced Search</a></td>
+			</tr><tr>
+				<td><a id="FooterHolder_LibraryFooter_LoginButton" href="javascript:__doPostBack(&#39;ctl00$ctl00$FooterHolder$LibraryFooter$LoginButton&#39;,&#39;&#39;)">Administration</a></td>
+			</tr>
+		</table></td>
+	</tr><tr>
+		<td id="FooterHolder_LibraryFooter__ContactUs" class="library-footer-col"><table id="FooterHolder_LibraryFooter__ContactTable" class="contact-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>Contact and Support</th>
+			</tr><tr id="FooterHolder_LibraryFooter__HelpLink">
+				<td><a title="Help" class="help-link" href="help.aspx">Help</a></td>
+			</tr><tr id="FooterHolder_LibraryFooter__ContactUsLink">
+				<td><a title="Contact Us" href="contact.aspx">Contact Us</a></td>
+			</tr><tr>
+				<td><a title="Helpdesk Support" href="support.aspx">Helpdesk Support</a></td>
+			</tr>
+		</table></td>
+	</tr><tr>
+		<td id="FooterHolder_LibraryFooter__AboutUs" class="library-footer-col"><table id="FooterHolder_LibraryFooter__AboutTable" class="aboutus-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>About the Indiana State Library</th>
+			</tr><tr>
+				<td><a title="Library Home Page" href="http://library.in.gov" target="_isl">Library Home Page</a></td>
+			</tr><tr>
+				<td><a title="Hours and Directions" href="http://www.in.gov/library/2348.htm" target="_isl">Hours and Directions</a></td>
+			</tr><tr>
+				<td><a title="Ask-a-Librarian" href="http://www.in.gov/library/collections-and-services/ask-a-librarian" target="_isl">Ask-a-Librarian</a></td>
+			</tr><tr>
+				<td><a title="Databases" href="http://www.in.gov/library/databases.htm" target="_isl">Databases</a></td>
+			</tr><tr>
+				<td><a title="Donate" href="http://www.in.gov/library/2443.htm" target="_isl">Donate</a></td>
+			</tr>
+		</table></td>
+	</tr><tr>
+		<td id="FooterHolder_LibraryFooter__FollowUs" class="library-footer-col"><table class="follow-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>Follow Us</th>
+			</tr><tr>
+				<td><table id="FooterHolder_LibraryFooter__FollowTable_C" class="socmed-table" cellspacing="0" cellpadding="0">
+					<tr>
+						<td><a href="https://www.facebook.com/IndianaStateLibrary" id="FooterHolder_LibraryFooter__FacebookLink" title="Facebook" class="fa-brands fa-facebook-f"></a></td><td><a href="https://twitter.com/state_library" id="FooterHolder_LibraryFooter__TwitterLink" title="Twitter" class="fa-brands fa-twitter"></a></td><td><a href="http://www.youtube.com/user/INstatelibrary" id="FooterHolder_LibraryFooter__YouTubeLink" title="YouTube" class="fa-brands fa-youtube"></a></td><td><a href="https://instagram.com/state_library/" id="FooterHolder_LibraryFooter__InstagramLink" title="Instagram" class="fa-brands fa-instagram"></a></td>
+					</tr>
+				</table></td>
+			</tr>
+		</table></td>
+	</tr>
+</table>
+    
+<div class="footer-tag">
+    <p>140 N Senate Ave.&nbsp</p>
+    <p><span>|&nbsp;</span>Indianapolis, IN  46204&nbsp</p> 
+    <p><span>|&nbsp;</span>Phone: (317) 232-3675&nbsp</p> 
+    <p><span>|&nbsp;</span>Toll-free: (866) 683-0008&nbsp</p> 
+    <p><span>|&nbsp;</span>&copy; 2026 Indiana State Library</p>
+    
+</div>
+</div>
+    
+    <button id="chat-icon" type="button" aria-label="Open chat" aria-haspopup="dialog">
+        <i class="fas fa-comment-alt"></i>
+        <span class="chat-text">CHAT</span>
+    </button>
+	
+	<div id="window">
+		<div class="chat-widget" id="libchat_7e1dffc5d117f849adaec51ca7c56121"></div>
+		<script type="text/javascript" src="https://askisl.libanswers.com/load_chat.php?hash=7e1dffc5d117f849adaec51ca7c56121"></script>
+        <button id="close" type="button" aria-label="Close chat">
+        </button>
+	</div>
+</div>
+            </div>
+
+        </form>
+
+        <script type="text/javascript" src="https://digital.statelib.lib.in.us/script/login-date-functions.js"></script>
+        <script type="text/javascript">
+            // Keep Proper Date and Time
+            $(function () {
+                // Add Date Prototypes
+                PatchDates();
+
+                // Load Momentum library
+                InitializeMomentum();
+
+                if ($("p.current-date").length) {
+                    let startDate = new Date("2026-09-18T18:08:08");
+                    startDate.setMilliseconds(startDate.getMilliseconds() + 1000);
+                    StartTime(startDate);
+                }
+            });
+
+            // Display DatePicker
+            if (!$("input.date").hasClass('hasDatepicker')) {
+                $("input.date").datepicker();
+                $("input.date").datepicker("option", "changeMonth", true);
+                $("input.date").datepicker("option", "changeYear", true);
+            }
+
+            $("input").on('blur', function () {
+                var HTMLRequestValidationPattern = /^((?!<[^\s]+)[\s\S])*$/g;
+                if (!HTMLRequestValidationPattern.test(this.value)) {
+                    this.value = this.value.replace("<", "&lt;");
+                }
+            });
+
+            $("textarea").on('blur', function () {
+                var HTMLRequestValidationPattern = /^((?!<[^\s]+)[\s\S])*$/g;
+                if (!HTMLRequestValidationPattern.test(this.value)) {
+                    this.value = this.value.replace("<", "&lt;");
+                    this.value = this.value.replace(">", "&gt;");
+                }
+            });
+
+            // check for iOS and Safari
+            if (/iP(ad|hone|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent))) {
+                document.body.classList.add('apple');
+            }
+        </script>
+    </div>
+
+    <div class="cursor-overlay"></div>
+    <div class="reading-mask-overlay"></div>
+	<div id="highlight-focus-overlay"></div>
+
+    <div id="ariaStatus" class="offscreen" role="status" aria-atomic="true"></div>
+
+   <button id="accessibility-trigger" type="button" aria-label="Open accessibility settings" aria-controls="accessibilityModal" aria-expanded="false">
+        <i class="fa-solid fa-universal-access"></i>
+    </button>
+
+    
+
+<div id="accessibilityModal" class="accessibilityModal" role="dialog" aria-modal="true" aria-labelledby="accessibility-title" aria-hidden="true" tabindex="-1">
+	
+	<h2 id="accessibility-title" align="center">Accessibility Settings</h2>
+	
+	<div class="accessibility-utilities">	
+		<button type="button" class="accessibility-statement" aria-haspopup="dialog" aria-controls="statementModal" aria-expanded="false">
+			<span class="statement">
+				<i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+				<span>Statement</span>
+			</span>
+		</button>
+
+		<button type="button" class="reset-settings-container">
+			<span class="reset-settings">
+				<i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+				<span>Reset Settings</span>
+			</span>
+		</button>
+	</div>
+
+	<h3 class="block-title">Contrast Adjustments</h3>
+	<div class="contrast-accessible">
+		<button type="button" class="light-mode-container" aria-pressed="false">
+			<span class="light-mode">
+				<i class="fa-solid fa-sun" aria-hidden="true"></i>
+				<span>Light mode</span>
+			</span>
+		</button>
+
+		<button type="button" class="dark-mode-container" aria-pressed="false">
+			<span class="dark-mode">
+				<i class="fa-solid fa-moon" aria-hidden="true"></i>
+				<span>Dark mode</span>
+			</span>
+		</button>
+	</div>
+	
+	<h3 class="block-title">Overlay Adjustments</h3>
+	<div class="assistive-overlay">
+		<button type="button" class="big-cursor-container" aria-pressed="false">
+			<span class="big-cursor">
+				<i class="fa-solid fa-arrow-pointer" aria-hidden="true"></i>
+				<span>Big cursor</span>
+			</span>
+		</button>
+
+		<button type="button" class="highlight-focus-container" aria-pressed="false">
+			<span class="highlight-focus">
+				<i class="fa-solid fa-highlighter" aria-hidden="true"></i>
+				<span>Highlight focus</span>
+			</span>
+		</button>
+
+		<button type="button" class="reading-mask-container" aria-pressed="false">
+			<span class="reading-mask">
+				<i class="fa-solid fa-clone" aria-hidden="true"></i>
+				<span>Reading mask</span>
+			</span>
+		</button>
+
+		<button type="button" class="disable-animation-container" aria-pressed="false">
+			<span class="disable-animation">
+				<i class="fa-solid fa-hand" aria-hidden="true"></i>
+				<span>Disable animation</span>
+			</span>
+		</button>
+	</div>
+	
+	<h3 class="block-title">Content Adjustments</h3>
+	<div class="content-adjustments">
+		<div class="suggested-fonts-container">
+			<div class="suggested-fonts-text">
+				<i class="fa-solid fa-font" aria-hidden="true"></i>
+				<p id="fontSelectDesc">Adjust font style</p>
+			</div>
+			<div class="suggested-fonts-select">
+				<select id="fontSelect" aria-describedby="fontSelectDesc" name="fontSelect">
+					<option value="">- Select Font -</option>
+					<option value="Arial">Arial</option>
+					<option value="Verdana">Verdana</option>
+					<option value="Tahoma">Tahoma</option>
+					<option value="Calibri">Calibri</option>
+					<option value="Century Gothic">Century Gothic</option>
+					<option value="Open Sans">Open Sans</option>
+				</select>
+			</div>
+		</div>
+		<div class="font-resize-container">
+			<div class="font-resize-text">
+				<i class="fa-solid fa-font" aria-hidden="true"></i>
+				<i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i>
+				<p>Adjust font size</p>
+			</div>
+			<div class="font-resize-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease font size"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase font size"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="line-height-container">
+			<div class="line-height-text">
+				<i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i>
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+				<p>Adjust line height</p>
+			</div>
+			<div class="line-height-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease line height"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase line height"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="paragraph-spacing-container">
+			<div class="paragraph-spacing-text">
+				<i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i>
+				<div>
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+				</div>
+				<p>Adjust paragraph spacing</p>
+			</div>
+			<div class="paragraph-spacing-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease paragraph spacing"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase paragraph spacing"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="letter-spacing-container">
+			<div class="letter-spacing-text">
+				<div class="icon-container">
+					<div class="letter-chars">
+						<i class="fa-solid fa-font" aria-hidden="true"></i>
+						<i class="fa-solid fa-font" aria-hidden="true"></i>
+					</div>
+					<i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+				</div>
+				<p>Adjust letter spacing</p>
+			</div>
+			<div class="letter-spacing-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease letter spacing"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase letter spacing"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="word-spacing-container">
+			<div class="word-spacing-text">
+				<div class="icon-container">
+					<span>into</span>
+					<i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+				</div>
+				<p>Adjust word spacing</p>
+			</div>
+			<div class="word-spacing-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease word spacing"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase word spacing"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<h3 class="block-title">Color Adjustments</h3>
+	<div class="color-adjustments">
+		<div class="heading-color-container">
+			<div class="heading-color-text">
+				<p>Adjust heading colors</p>
+			</div>
+			<div class="heading-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set heading color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set heading color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set heading color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set heading color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set heading color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set heading color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom heading color"></button>
+			</div>
+		</div>
+		<div class="link-color-container">
+			<div class="link-color-text">
+				<p>Adjust link colors</p>
+			</div>
+			<div class="link-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set link color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set link color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set link color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set link color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set link color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set link color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom link color"></button>
+			</div>
+		</div>
+		<div class="text-color-container">
+			<div class="text-color-text">
+				<p>Adjust text colors</p>
+			</div>
+			<div class="text-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set text color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set text color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set text color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set text color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set text color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set text color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom text color"></button>
+			</div>
+		</div>
+		<div class="background-color-container">
+			<div class="background-color-text">
+				<p>Adjust background colors</p>
+			</div>
+			<div class="background-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set background color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set background color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set background color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set background color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set background color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set background color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom background color"></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="statementModal" class="statementModal accessibility-content" role="dialog" aria-modal="true" aria-label="Accessibility statement" aria-hidden="true" tabindex="-1">    
+    <button type="button" class="close" aria-label="Close accessibility statement">×</button>
+    <p>
+        The Indiana State Library will make all reasonable modifications to policies and programs to ensure that people with disabilities 
+	    have an equal opportunity to enjoy all of its programs, services, and activities. If you require an auxiliary aid or service for 
+	    effective communication, or a modification of policies or procedures to participate in this program, service, or activity of the 
+	    Indiana State Library, please contact Diana Doore at <a href="/cdn-cgi/l/email-protection#690d0d06061b0c2905000b1b081b10470007470e061f"><span class="__cf_email__" data-cfemail="9ffbfbf0f0edfadff3f6fdedfeede6b1f6f1b1f8f0e9">[email&#160;protected]</span></a> or at 
+	    <a href="tel:+13172326276">317-232-6276</a> in advance of the event. Notice of a needed accommodation should be provided as soon 
+	    as possible to allow time for the State Library to arrange for the accommodation; however, notice of a needed accommodation must be 
+	    provided to one of the above contacts no later than 48 hours in advance.
+    </p>
+</div>
+
+
+
+<div id="customColorModal" class="customColorModal" role="dialog" aria-modal="true" aria-labelledby="customColorLabel" aria-hidden="true" tabindex="-1">
+    <div class="customColorDialog">
+        <div class="customColorHeading">
+            <span id="customColorLabel"></span>
+        </div>
+        <div class="customColorInput">
+            <input type="color" id="customColorInput">
+            <input type="text" id="customColorHex">
+        </div>
+        <div style="text-align:right;margin-top:1em;">
+		    <button type="button" id="applyCustomColor">Apply</button>
+            <button type="button" id="cancelCustomColor">Close</button>
+        </div>
+        <div id="hexError" class="offscreen" role="alert"></div>
+    </div>
+</div>
+<div id="modal-backdrop"></div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

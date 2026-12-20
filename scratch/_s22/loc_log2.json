@@ -1,0 +1,29 @@
+[
+ {
+  "spec": {
+   "q": "Stephens New Albany",
+   "dates": "1888/1888",
+   "fa": "location_state:kentucky",
+   "c": 25
+  },
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "spec": {
+   "q": "Stephens",
+   "dates": "1888/1888",
+   "fa": "location_state:kentucky|location_city:louisville",
+   "c": 40
+  },
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "spec": {
+   "q": "New Albany",
+   "dates": "1888/1888",
+   "fa": "location_state:kentucky|location_city:louisville",
+   "c": 40
+  },
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ }
+]

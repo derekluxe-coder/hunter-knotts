@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+	 <!-- This is a test to see if this file is loaded -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Browse Collections &middot; Digital Collections</title>
+
+    <link rel="alternate" type="application/rss+xml" title="Omeka RSS Feed" href="/items/browse?output=rss2" /><link rel="alternate" type="application/atom+xml" title="Omeka Atom Feed" href="/items/browse?output=atom" />
+    <!-- Plugin Stuff -->
+    
+    <!-- Stylesheets -->
+    <link href="/application/views/scripts/css/public.css?v=3.1.2" media="screen" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/mediaelement/mediaelementplayer.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/css/html5media.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/YouTubeImport/views/public/css/YoutubeImport.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/magnific-popup.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/avantcommon.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Facets/views/public/css/facets.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/normalize.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.positioning.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/style.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" ><style type="text/css" media="all">
+<!--
+.collection {
+display:inline-block;
+position:fixed
+}
+-->
+</style>
+    <!-- JavaScripts -->
+    <script src="https://code.jquery.com/jquery-3.4.1.js" integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery.ui || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery-ui.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript">
+    //<!--
+    jQuery.noConflict();    //-->
+</script>
+<script type="text/javascript" src="/plugins/Html5Media/views/shared/mediaelement/mediaelement-and-player.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/YouTubeImport/views/public/javascripts/YoutubeImport.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/AvantCommon/views/shared/javascripts/jquery.magnific-popup.min.js?v=3.1.2"></script>
+<script type="text/javascript">
+    //<!--
+    facetsLanguage = {language: {"ShowMore":"show more","ShowLess":"show less"}};    //-->
+</script>
+<script type="text/javascript" src="/plugins/Facets/views/public/javascripts/facets.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/jquery.mmenu.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/bigpicture.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/exhibits.js?v=3.1.2"></script>    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Hind+Guntur:400,600&display=swap" rel="stylesheet">
+</head>
+
+<body class="collections browse">
+<div id="wrap">
+    
+    <div>
+
+    </div>
+    <div id="navButtonsHead">
+        <div id="brand-logo" class="flexbox-container">
+            <div id="img-wrap-logo">
+                <a href='https://archives.eku.edu' style="display: inline-block">
+                    <img src="https://digitalcollections.eku.edu/files/theme_uploads/ba2796b7ac9fed9e84c01f39198ce76a.gif" alt="Digital Collections" />                </a>
+            </div>
+        </div>
+
+        <div id="search-container" class="open">
+                        <form id="search-form" name="search-form" role="search" class="open" action="/search" aria-label="Search" method="get"><input type="text" name="query" id="query" value="" title="Search"><a href="#" class="advanced-toggle" aria-label=""></a>
+<div id="advanced-form" class="closed">
+    <fieldset id="query-types">
+        <legend>Search using this query type:</legend>
+        <label><input type="radio" name="query_type" id="query_type-keyword" value="keyword" checked="checked">Keyword</label><br>
+<label><input type="radio" name="query_type" id="query_type-boolean" value="boolean">Boolean</label><br>
+<label><input type="radio" name="query_type" id="query_type-exact_match" value="exact_match">Exact match</label>    </fieldset>
+        <fieldset id="record-types">
+        <legend>Search only these record types:</legend>
+                <input type="checkbox" name="record_types[]" id="record_types-Item" value="Item" checked="checked"> <label for="record_types-Item">Item</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-File" value="File" checked="checked"> <label for="record_types-File">File</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Collection" value="Collection" checked="checked"> <label for="record_types-Collection">Collection</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Exhibit" value="Exhibit" checked="checked"> <label for="record_types-Exhibit">Exhibit</label><br>
+            </fieldset>
+        <p><a href="/items/search?per_page=200">Go to Advanced Items Search Page</a></p>
+</div>
+    <button name="submit_search" id="submit_search" type="submit" value="Submit">Submit</button></form>
+                    </div>
+    </div>
+    <div id="top-nav-menu" class="flex-container">
+        <ul class="navigation">
+    <li>
+        <a href="/items/browse">Browse Items</a>
+    </li>
+    <li>
+        <a href="https://digitalcollections.eku.edu/items/tags?sort_field=name&amp;sort_dir=a">Browse by Tag</a>
+    </li>
+    <li>
+        <a href="/collections/browse?sort_field=Dublin+Core%2CTitle">Browse Collections</a>
+    </li>
+    <li>
+        <a href="/exhibits">Browse Exhibits</a>
+    </li>
+    <li>
+        <a href="/collection-tree">Collection Tree</a>
+    </li>
+    <li>
+        <a href="https://forms.gle/cyN73BbVpo8mPsxi7">Request Copies</a>
+    </li>
+    <li>
+        <a href="/search-tips">Search Tips</a>
+    </li>
+</ul>    </div>
+    <div id="site-header">
+
+        <a href="https://digitalcollections.eku.edu">
+            <div id="logo-container" class="flex-container">
+                <div id="img-wrap-logo">
+                    <img src="https://digitalcollections.eku.edu/files/original/493db468490ed29e76e841f06c3f395f.gif">
+                </div>
+            </div>
+        </a>
+
+            </div>
+
+    <article id="content">
+
+        
+<h3>Browse Digital Collections (220 total collections)</h3>
+
+
+<div class="browse-header" style="position: relative">
+
+        <div id="sort-links">
+        <span class="sort-label">Sort by: </span><ul id="sort-links-list"><li  ><a href="/collections/browse?per_page=200&amp;sort_field=Dublin+Core%2CTitle" aria-label="Sort ascending Title" title="Sort ascending">Title <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/collections/browse?per_page=200&amp;sort_field=Dublin+Core%2CDate" aria-label="Sort ascending Date" title="Sort ascending">Date <span role="presentation" class="sort-icon"></span></a></li></ul>    </div>
+
+    <nav class="pagination-nav" aria-label="Pagination">
+    <div class="pag-btns">
+        
+        <span>
+            <form action="/collections/browse" method="get" accept-charset="utf-8" style="display:inline">
+                <input type="hidden" name="per_page" value="200" id="per_page">Jump to page <input class="page_input" type="text" name="page" title="Current Page" value="1"> of 5 pages            </form>
+        </span>
+
+                <!-- Next page link -->
+        <span style="padding-left:.5em">
+                        <a rel="next" href="/collections/browse?per_page=200&amp;page=2" aria-label="Next Page">
+                <span class="pagination_next"></span>
+            </a>
+        </span>
+            </div>
+</nav>
+
+
+
+</div>
+
+<div class="records">
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/c0bbea419a1c320e113d68090a5af8fb.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=292">Ballads and Poetry Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/d31a8e261ad56589c03b96f5fcdcfe2c.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=291">Mitchell, Sharyn Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/47ca1907199a0c845ef314d633d9ab82.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=290">Natural Areas Slides</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/fef05247d77ba5ba44b88c5973455b56.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=289">Eastern Kentucky State Normal School Photographs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/4279e858a0d29893c96ec3b1d5dc692d.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=286">Collins, Squire Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/792e5c5c96d8956b1104e32a8ecbc162.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=285">Mountz, Edsel Photographs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/cbc4ab0eb3a153061f8284306b89eaf0.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=282">Cosby Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/909af15a45939f3c90b2483432808ab9.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=281">Smith, Charles R. Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/c100ada47fbac5a113cc2fafb59ae131.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=279">Division of Air Quality Photographs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/565958baae02f2ae00c5009d6690e0e7.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=278">Williams Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/225a90d7b1343c9f3b6120811f9214b5.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=277">Wiley, Kathleen Kenney Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/25736750bd1f4c36729552b9a7a46832.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=276">Madison County, Kentucky School Photos</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/375322a2b99d52b56427fc8e0aa689db.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=275">African American Funeral Programs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/d7685200f84864f8fccfa8a1dbe652ca.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=274">Thurman, J.W. &quot;Spider&quot; Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/80ed7ff16ab06dbd1da1f1068aaca3e2.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=273">White Hall Historical Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/ab8f885b3775cd184deed75334ff9eca.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=272">Fredrickson, Ed Photographs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/0105debc337e6e59915e98f7b2765678.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=270">Richmond High School Alumni Reunion Displays</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/d732099f9dd14bc555588356e509681a.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=269">Clay, William Hume and Genevieve Johnston Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/196c8b864c3113fdc2bf5e207f5a8a6a.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=268">Martin, Robert R. Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/e6c20d852b63ec757b6b20e8b110404e.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=267">Vickers, John L. Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/bf6f44d7057fbd413f970db2ff044cdd.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=266">Begley Drug Company Photographs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/9c886e7a3bb295e11f4d2a7883c87cf6.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=263">Woodlawn Architectural Survey</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/1cb642329852562c87a443a5b7b4358b.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=262">McCready/Bolton Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/52639c6424744e4cafc98ec07bcbf452.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=261">Prints and Drawings Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/61cbbc63644be4ed06a3f874f13ba6ef.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=260">Old Cane Spring Baptist Church Records</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/cf60ed3e4dcb59844119310271f9c8a2.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=258">Richards/McKinney Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/e229ba6538420f733410cfea5baab549.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=255">Rice Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/4f295d96203b8dd0d2db63cfec686ce5.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=254">Miller, Alvin E., Sr. Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/79ff69713696ec089caf3f008edbb9e1.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=253">White, Ralph Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/106c799661bece4befd5322f2ce129c2.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=252">Art and Artifacts</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/352bd00720b9015f8f6dde4d4d372d8f.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=236">Taylor Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/e4967f65fdd26cc361bbc8d7ecd03108.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=235">Kunkel/Million Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/3acfbac7787aa2dd20583dca5041f1a8.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=234">President&#039;s Office Records - Powell</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/5fbc360c181007bc663d9639fbcdcc24.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=232">COVID-19 Pandemic Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/85a53e070731594331995c61abb31e1f.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=226">Baccalaureate and Associate Degree Nursing Graduate Photographs</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/7d6e2f0ba06ba89f905765683d3cd462.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=225">Fleck, Theodore Correspondence</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/88e9d8352f263f547c178fccb769ceb2.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=224">National Association of School Psychologists (NASP) Records</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/b76cf55d5aceac6fc45eb8c7a2ac27d2.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=222">Madison&#039;s Heritage Clippings</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/7ff6bfa9aa3d29fadec2e8d611261c75.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=221">Forster, Mary Warham Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/6c4ff6b5226e6e65e1d14bad84575752.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=218">Johnson, Keen Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/72e2bd7e9e1c215c8de24f53067dfcd6.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=216">Sullivan, Jere A. Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/46d71f3ae62655b89c5b36db1d2ec325.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=215">Blue Grass Army Depot Cemeteries</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/625026ebdfa957d3296c3aac3a683d1e.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=214">Townsend Room Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/09fba5b5015bd473a0f7babd45570d38.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=213">Cumberland Chapter of the Sierra Club Records</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/7c0c7e7633b55e6629bd8b029fd80117.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=212">Burnam House Council Scrapbook</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/4579ec27eb0ed4ce6d75a35ba4fb4efd.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=211">Swan, Rea Rocky Mountain Horse Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/e10931a391268c66d88c604922e1538b.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=210">Foster-Eades Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/8dc7a7042bfb86987efa3cf22f91a036.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=209">Eastern Kentucky University Reports</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                <div class="collection record" >
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=208">Stotelmyer, Greg Eastern Kentucky University Play by Play Collection</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+                            <div class="collection record" style="background-image:url(https://digitalcollections.eku.edu/files/fullsize/44a5164880e856c985e0354b9ce01087.jpg)">
+
+        <div class="record-meta">
+            <h2><a href="/items/browse?collection=207">Lester Family Papers</a></h2>
+        </div>
+
+            </div><!-- end class="collection" -->
+        <div id="lowerPagNav">
+        <nav class="pagination-nav" aria-label="Pagination">
+    <div class="pag-btns">
+        
+        <span>
+            <form action="/collections/browse" method="get" accept-charset="utf-8" style="display:inline">
+                <input type="hidden" name="per_page" value="200" id="per_page">Jump to page <input class="page_input" type="text" name="page" title="Current Page" value="1"> of 5 pages            </form>
+        </span>
+
+                <!-- Next page link -->
+        <span style="padding-left:.5em">
+                        <a rel="next" href="/collections/browse?per_page=200&amp;page=2" aria-label="Next Page">
+                <span class="pagination_next"></span>
+            </a>
+        </span>
+            </div>
+</nav>
+
+    </div>
+</div>
+
+
+        </article>
+
+        <footer role="contentinfo">
+
+            <div id="footer-text" style="text-align: center;">
+                <div id="footer-bar">
+                    <a href="https://archives.eku.edu/">Special Collection & Archives</a> | <a href="tel:859-622-1790">859-622-1792</a> | <a href="https://www.google.com/maps/place/Eastern+Kentucky+University+Libraries/@37.74123,-84.300923,15z/data=!4m2!3m1!1s0x0:0x5c8b3d032fc4b782">126 Libraries Complex Crabbe Library Richmond, KY 40475</a> | <a href="https://archives.eku.edu/contact-us">Contact Us</a> | <a href="https://archives.eku.edu/about-us">About Us</a> | <a href="https://digitalcollections.eku.edu/admin/users/login">Staff Login</a>
+                </div>
+            </div>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLL31VC0WS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HLL31VC0WS');
+</script>
+            
+        </footer>
+
+    </div><!-- end wrap -->
+</body>
+</html>

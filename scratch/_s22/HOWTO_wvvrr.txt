@@ -1,0 +1,43 @@
+WV VRR (archive.wvculture.org/vrr/) - how to drive it programmatically
+MEASURED 18 Sep 2026. No login. Free.
+
+www.wvculture.org/vrr/ 301-redirects to archive.wvculture.org/vrr/ . Use the archive host.
+
+GET with query params -> HTTP 404 ("Server Error 404 - File or directory not found").
+POST with the ASP.NET hidden fields -> HTTP 200 with results. POST IS THE ONLY WAY.
+
+Recipe (see wv2.py):
+  1. GET  https://archive.wvculture.org/vrr/va_bcsearch.aspx   (or va_dcsearch / va_mcsearch)
+  2. Scrape __VIEWSTATE, __VIEWSTATEGENERATOR, __EVENTVALIDATION from that response.
+  3. POST back to the SAME url with those three plus the field values.
+
+Field names:
+  births (va_bcsearch.aspx) and deaths (va_dcsearch.aspx):
+      LastNameTextBox, FirstNameTextBox
+  marriages (va_mcsearch.aspx):
+      GroomsLastNameTextBox, GroomsFirstNameTextBox,
+      BridesLastNameTextBox, BridesFirstNameTextBox
+  all three also take:
+      CountyDropDownList  ('All' or e.g. 'Ohio'; 58 options incl. 'Unavailable/Out of State')
+      YearDropDownList    ('All' or 1790..1947)
+      PlusMinusDropDownList ('Exact','1'..'5')   <- year +/- window
+      SearchType          'ExactMatchRadioButton' | 'SimilarRadioButton'
+      NumRec              'RadioButton1'=25 'RadioButton2'=50 'RadioButton3'=100  (HARD CAP 100)
+      SearchButton        'Search'
+      Gender (births only, optional) 'MaleRadioButton' | 'FemaleRadioButton'
+
+Reading the response:
+  total          -> <span id="RecLbl">N</span>
+  zero hits      -> <span id="ErrorLbl">No records found.  Please try another search.</span>
+  result rows    -> <table ... id="VA{Births,Deaths,Marriages}DataGrid">
+  detail link    -> va_bcdetail.aspx?Id=N / va_dcdetail.aspx / va_mcdetail.aspx
+  image viewer   -> va_view.aspx?Id=N&Type={Birth,Death,Marriage}
+                    that page contains the absolute jpg url on images.wvculture.org
+                    (served over http in the html; https works fine - use it)
+
+GOTCHA: there is NO paging control exposed; >100 hits are truncated at 100.
+Narrow with YearDropDownList + PlusMinusDropDownList instead.
+
+GOTCHA: the index's Mother/Father columns are almost always EMPTY for 1850s-60s
+Ohio County. The parents are on the IMAGE (the register has 'Father's Name in full'
+and "Mother's Name in Full" columns). You must read the image.

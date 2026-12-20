@@ -1,0 +1,1240 @@
+
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><link rel="apple-touch-icon" sizes="57x57" href="/favicons/apple-icon-57x57.png" /><link rel="apple-touch-icon" sizes="60x60" href="/favicons/apple-icon-60x60.png" /><link rel="apple-touch-icon" sizes="72x72" href="/favicons/apple-icon-72x72.png" /><link rel="apple-touch-icon" sizes="76x76" href="/favicons/apple-icon-76x76.png" /><link rel="apple-touch-icon" sizes="114x114" href="/favicons/apple-icon-114x114.png" /><link rel="apple-touch-icon" sizes="120x120" href="/favicons/apple-icon-120x120.png" /><link rel="apple-touch-icon" sizes="144x144" href="/favicons/apple-icon-144x144.png" /><link rel="apple-touch-icon" sizes="152x152" href="/favicons/apple-icon-152x152.png" /><link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-icon-180x180.png" /><link rel="icon" type="image/png" sizes="192x192" href="/favicons/android-icon-192x192.png" /><link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="96x96" href="/favicons/favicon-96x96.png" /><link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png" /><link rel="manifest" href="/favicons/manifest.json" /><meta charset="utf-8" /><meta name="msapplication-TileColor" content="#ffffff" /><meta name="msapplication-TileImage" content="/favicons/ms-icon-144x144.png" /><meta name="theme-color" content="#ffffff" /><meta http-equiv="x-ua-compatible" content="ie=edge" /><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" /> 
+	<script src="https://use.fontawesome.com/674dc5ae3b.js"></script>
+    <!-- Google tag (gtag.js) MIS Webmaster -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LMRVTB7YDR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-LMRVTB7YDR');
+    </script>
+	<link rel="stylesheet" href="https://www.in.gov/core/css/header-global.css" /><link rel="stylesheet" href="https://www.in.gov/core/css/header-agency.css" />
+    <script type="text/javascript">
+        //ELECTED OFFICIAL SUB-NAVIGATION
+        //Show the sub-navigation with the official's image and information? yes or no?
+        var showOffical = "no";
+        //Available Officials: treasurer, lt-governor, auditor, secretary-of-state, governor, attorney-general
+        var officialTitle = "governor";
+
+        //MENU STYLE SELECTION
+        //Available Menu Options: left, right, top, show-left
+        var menuStyle = "top";
+        //Available Mobile Menu Options: left, right
+        var mobileMenuStyle = "left";
+    </script>
+
+	<!-- DON'T MOVE THIS, KEEP BELOW VARIABLES DEFINED ABOVE -->
+	<script type="text/javascript" src="https://www.in.gov/core/js/header-agency.js"></script>
+    <script type="text/javascript" src="https://siteimproveanalytics.com/js/siteanalyze_10656.js" async></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" media="all" /><link rel="stylesheet" href="https://code.jquery.com/ui/1.14.0/themes/pepper-grinder/jquery-ui.css" />
+    <link href="https://digital.statelib.lib.in.us/style/instlib.css" rel="Stylesheet" type="text/css" />
+    <link href="https://digital.statelib.lib.in.us/style/accessibility.css" rel="Stylesheet" type="text/css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" type="text/javascript" desync></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js" type="text/javascript" desync></script>
+    <script src="https://digital.statelib.lib.in.us/script/library.js" type="text/javascript"></script>
+    <script src="https://digital.statelib.lib.in.us/script/isl_custom.js" type="text/javascript"></script>
+    <script src="https://digital.statelib.lib.in.us/script/accessibility.js" type="text/javascript"></script>
+    <script src="https://digital.statelib.lib.in.us/script/cookie.js" type="text/javascript"></script>
+
+    <script>
+        const savedTheme = localStorage.getItem('theme');
+		const savedFont = localStorage.getItem('selectedFont');
+		const savedFontScale = parseFloat(localStorage.getItem('fontScale')) || 1;
+		const savedLineHeightScale = parseFloat(localStorage.getItem('lineHeightScale')) || 1;
+		const savedParagraphSpacingScale = parseFloat(localStorage.getItem('paragraphSpacingScale')) || 1;
+		const savedLetterSpacingScale = parseFloat(localStorage.getItem('letterSpacingScale')) || 0;
+		const savedWordSpacingScale = parseFloat(localStorage.getItem('wordSpacingScale')) || 0;
+		const savedCustomColors = JSON.parse(localStorage.getItem('customColors')) || {};
+
+        if (savedTheme === 'light-mode-theme') {
+	        document.documentElement.classList.add('light-mode-enabled');
+        }
+
+        if (savedTheme === 'dark-mode-theme') {
+	        document.documentElement.classList.add('dark-mode-enabled');
+        }
+		if (savedFont) {
+			document.documentElement.classList.add('font-adjust-enabled');
+			document.documentElement.setAttribute('data-font', savedFont);
+			document.documentElement.style.setProperty('--user-font', savedFont);
+		}
+        if (savedFontScale !== 1) {
+            document.documentElement.classList.add('font-scale-enabled');
+            document.documentElement.style.setProperty('--font-scale', savedFontScale.toFixed(2));
+
+            const label = `${Math.round(savedFontScale * 100)}%`;
+            document.documentElement.style.setProperty('--font-scale-slider-text', `"${label}"`);
+
+           document.addEventListener('DOMContentLoaded', () => {
+                document.documentElement.classList.toggle(
+                    'stack',
+                    savedFontScale >= 1.3 &&
+                    document.querySelectorAll(
+                        'ul.parcel-selector-menu > li'
+                    ).length === 4
+                );
+            });
+
+        } else {
+			document.documentElement.style.setProperty('--font-scale-slider-text', '"Default"');
+		}
+		if (savedLineHeightScale !== 1) {		
+			document.documentElement.classList.add('line-height-enabled');
+			document.documentElement.style.setProperty('--line-height-scale', savedLineHeightScale.toFixed(2));
+			
+			const label = `${Math.round(savedLineHeightScale * 100)}%`;
+			document.documentElement.style.setProperty('--line-height-slider-text', `"${label}"`);
+		} else {
+			document.documentElement.style.setProperty('--line-height-slider-text', '"Default"');
+		}
+		if (savedParagraphSpacingScale !== 1) {
+		  document.documentElement.classList.add('paragraph-spacing-enabled');
+		  document.documentElement.style.setProperty('--paragraph-spacing-scale', savedParagraphSpacingScale.toFixed(2));
+
+		  const label = `${Math.round(savedParagraphSpacingScale * 100)}%`;
+		  document.documentElement.style.setProperty('--paragraph-spacing-slider-text', `"${label}"`);
+		} else {
+		  document.documentElement.style.setProperty('--paragraph-spacing-slider-text', '"Default"');
+		}		
+		if (savedLetterSpacingScale !== 0) {
+		  document.documentElement.classList.add('letter-spacing-enabled');
+		  document.documentElement.style.setProperty('--letter-spacing-scale', `${(savedLetterSpacingScale / 100).toFixed(3)}em`);
+		  
+		  const label = `${savedLetterSpacingScale}%`;
+		  document.documentElement.style.setProperty('--letter-spacing-slider-text', `"${label}"`);
+		} else {
+		  document.documentElement.style.setProperty('--letter-spacing-slider-text', '"Default"');
+		}	
+		if (savedWordSpacingScale !== 0) {
+		  document.documentElement.classList.add('word-spacing-enabled');
+		  document.documentElement.style.setProperty('--word-spacing-scale', `${savedWordSpacingScale.toFixed(3)}em`);
+		  
+		  const label = `${Math.round(savedWordSpacingScale * 100)}%`;;
+		  document.documentElement.style.setProperty('--word-spacing-slider-text', `"${label}"`);
+		} else {
+		  document.documentElement.style.setProperty('--word-spacing-slider-text', '"Default"');
+		}
+		if (savedCustomColors.heading?.enabled) {
+			document.documentElement.style.setProperty('--heading-color', savedCustomColors.heading.value);
+			document.documentElement.classList.add('heading-color-enabled');
+		}
+		if (savedCustomColors.link?.enabled) {
+			document.documentElement.style.setProperty('--link-color', savedCustomColors.link.value);
+			document.documentElement.classList.add('link-color-enabled');
+		}	
+		if (savedCustomColors.text?.enabled) {
+			document.documentElement.style.setProperty('--text-color', savedCustomColors.text.value);
+			document.documentElement.classList.add('text-color-enabled');
+		}		
+		if (savedCustomColors.background?.enabled) {
+			document.documentElement.style.setProperty('--background-color', savedCustomColors.background.value);
+			document.documentElement.classList.add('background-color-enabled');
+        }	
+
+        (function () {
+            function setKeyboardMode(value) {
+                var field = document.getElementById('KeyboardFocusMode');
+                if (field) field.value = value ? 'true' : 'false';
+                document.documentElement.classList.toggle('keyboard-user', value);
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab' || e.key === 'Enter' || e.key === ' ') {
+                    setKeyboardMode(true);
+                }
+            }, true);
+
+            ['mousedown', 'pointerdown', 'touchstart'].forEach(function (eventName) {
+                document.addEventListener(eventName, function () {
+                    setKeyboardMode(false);
+                }, true);
+            });
+        })();
+        
+	</script>
+
+    
+    <link href="https://fonts.googleapis.com/css?family=Asap:400" rel="Stylesheet" type="text/css" />
+    <link href="https://digital.statelib.lib.in.us/legacy/style/legacy.css" rel="Stylesheet" type="text/css" />
+    <link href="https://digital.statelib.lib.in.us/legacy/style/accessibility-legacy.css" rel="Stylesheet" type="text/css" />
+
+    <title id="HeadHolder__LegacyPageTitle">Indiana State Library :: Indiana Legacy:: Search :: Moore New Albany</title>
+    
+<title>
+
+</title></head>
+<body>
+    <header class="agency-header agency-library"> <!-- Example Agency: agency-ingov -->
+        <a class="sr-only sr-only-focusable" href="#_DivContainer">Skip to content</a>
+        <!-- Desktop Navigation -->
+        <nav class="agency-navigation agency-desktop-navigation">
+            <!-- Left Nav -->
+            <div class="desktop-actions-left nav-left-actions">                
+                <div class="nav-item nav-logo">
+                    <a href="http://www.in.gov/core" target="_blank">
+                    <div class="nav-logo-image logo-ingov"></div>
+                    </a>
+                </div>
+                <div class="nav-item nav-logo">
+                    <div class="nav-logo-image logo-library"></div> <!-- Example: logo-ingov -->
+                    <a style="color: white;" href="http://www.in.gov/library" target="_blank">
+                        <div class="nav-logo-text">Indiana State Library</div> <!-- Example: IN.GOV -->
+                    </a>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="nav-right-actions">
+                
+    <a href="help.aspx" title="Help" class="nav-item small-icon"><div class="nav-item-icon"><i class="fa fa-question"></i></div></a>
+    <a id="INgovTopNavItemHolder_TopNavLoginLink" title="Login" class="nav-item small-icon" href="javascript:__doPostBack(&#39;ctl00$ctl00$INgovTopNavItemHolder$TopNavLoginLink&#39;,&#39;&#39;)"><div class="nav-item-icon"><i class="fa fa-sign-in"></i></div></a>
+    
+    <a href="https://digital.statelib.lib.in.us/legacy/" class="nav-item small-icon">
+        <div class="nav-item-icon"><i class="fa fa-home"></i></div>
+    </a>
+
+                
+                <!--
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-home"></i></div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-question"></i></div>
+                    <div class="nav-item-text">Help</div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-lightbulb-o"></i></div>
+                    <div class="nav-item-text">FAQS</div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-user-plus"></i></div>
+                    <div class="nav-item-text">Register</div>
+                </a>
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-sign-in"></i></div>
+                    <div class="nav-item-text">Login</div>
+                </a>
+                -->
+
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation -->
+
+        <nav class="agency-navigation agency-mobile-navigation">
+            <!-- Left Nav -->
+            <div class="mobile-actions-left nav-left-actions">
+                <div class="nav-item nav-logo">
+                    <a href="http://www.in.gov/core" target="_blank">
+                        <div class="nav-logo-image logo-ingov"></div>
+                    </a>
+                </div>
+                <div class="nav-item nav-logo">
+                    <a style="color: white;" href="http://www.in.gov/library" target="_blank">
+                        <div class="nav-logo-image logo-library"></div> <!-- Example: logo-ingov -->
+                        <div class="nav-logo-text">Indiana State Library</div>
+                    </a>
+                </div>
+            </div>
+            <!--
+            <div class="mobile-actions-right nav-right-actions" ng-if="!Header.isAuthenticated">
+                <a class="nav-item small-icon">
+                    <div class="nav-item-icon"><i class="fa fa-sign-in"></i></div>
+                    <div class="nav-item-text">Login</div>
+                </a>
+            </div>
+            -->
+        </nav>
+    </header>
+
+    <!-- Left Menu -->
+    <!-- You have the option of this menu being attached to a menu button and flying out, or being independent and always showing. -->
+    <!-- To show the menu, add the class 'active left-menu' -->
+    <div class="menu-container" class="left-menu" ng-class="{'active': Menu.menuOpen}">
+        <div class="menu-container-wrapper">
+            
+            <!--
+            <div class="menu-container-header">Menu</div>
+            <div class="menu-container-content">
+                <div class="menu-container-items">
+                    <a class="menu-container-item">Item 1</a>
+                    <a class="menu-container-item">Item 2</a>
+                    <a class="menu-container-item">Item 3</a>
+                </div>
+            </div>
+            <div class="menu-container-footer">Close Menu</div>
+            -->
+        </div>
+    </div>
+
+	<!-- YOUR CONTENT -->
+	<!-- Keep this container tag if you are using a show-left or show-right menu style -->
+
+	<div class="content-container">
+        <form method="post" action="./search.aspx?index=4&amp;search=Moore+New+Albany&amp;results=1&amp;limit=20&amp;page=1" id="ISLForm">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTI4NTIzMTkwNQ8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgJmD2QWAmYPZBYEZg9kFgICGA9kFgJmDxYCHglpbm5lcmh0bWwFREluZGlhbmEgU3RhdGUgTGlicmFyeSA6OiBJbmRpYW5hIExlZ2FjeTo6IFNlYXJjaCA6OiBNb29yZSBOZXcgQWxiYW55ZAIDD2QWCAIHD2QWBAIBD2QWAmYPFgIeBFRleHRlZAICDxYCHgdWaXNpYmxlaGQCCw8WAh8DaBYCZg8WAh8CZWQCDQ9kFgICAQ9kFgQCAQ9kFipmDxYCHgVWYWx1ZQUBNGQCAQ8WAh8EBQExZAICDxYCHwQFATBkAgMPFgIfBAUBMGQCBA8WAh8EBQEwZAIFDxYCHwQFATBkAgYPFgIfBGVkAgcPFgIfBGVkAggPFgIfBGVkAgkPFgIfBAUCMjBkAgoPFgIfBAUBMWQCCw8WAh8EBQE2ZAIMDxYCHwQFAzExNmQCDg8WAh8CZWQCDw8WAh8BBRlJbmRpYW5hIE5ld3NwYXBlciBJbmRleGVzZAIQDxYCHwIFGVNlYXJjaCBSZXN1bHRzIEZvdW5kOiAxMTZkAhEPZBYGZg8PFgIfAgUQTW9vcmUgTmV3IEFsYmFueWRkAgEPDxYEHg1PbkNsaWVudENsaWNrBQxyZXR1cm4gZmFsc2UeEVVzZVN1Ym1pdEJlaGF2aW9yaGRkAgIPDxYEHwVkHwZoZGQCEg8QDxYCHgdDaGVja2VkaGRkZGQCEw9kFgQCAQ8PFgIfAgUCMjBkZAIDDw8WAh8CBQExZGQCFA8WAh8DaBYCAgEPEGRkFgFmZAIWD2QWBGYPZBYCAgEPFgIfA2cWAmYPFgIfAmVkAgEPZBYCAgMPZBYGZg9kFgICAQ8WAh8CBbUYPHA+VGhlIGRhdGFiYXNlIGlzIGJ5IG5vIG1lYW5zIGEgY29tcGxldGUgaW5kZXggb2YgdGhlc2UgbmV3c3BhcGVycy4gICBUaGUgSW5kaWFuYSBTdGF0ZSBMaWJyYXJ5J3MgTmV3c3BhcGVyIENvbGxlY3Rpb24gaGFzIGFsbCBvZiB0aGUgbmVjZXNzYXJ5IGlzc3VlcyBhdmFpbGFibGUgb24gbWljcm9maWxtIGZvciB1c2Ugd2l0aGluIHRoZSBsaWJyYXJ5LiAgPC9wPjxwPk9idGFpbmluZyBjb3BpZXM6IFlvdSBtYXkgcGxhY2UgYSByZXF1ZXN0IGZvciBzY2FucyB0aHJvdWdoIHRoZSA8YSBocmVmPSJodHRwOi8vaW4uZ292L2xpYnJhcnkvYXNrLmh0bSIgdGFyZ2V0PSJfYmxhbmsiPkFzay1BLUxpYnJhcmlhbiBzZXJ2aWNlPC9hPi4gIE1hbnkgdGl0bGVzIGFyZSBhdmFpbGFibGUgdmlhIGludGVybGlicmFyeSBsb2FuIHRocm91Z2ggeW91ciBsb2NhbCBsaWJyYXJ5LiAgU29tZSBtYXkgYWxzbyBiZSBhdmFpbGFibGUgZnVsbHkgc2VhcmNoYWJsZSB3aXRoaW4gPGEgaHJlZj0iaHR0cHM6Ly9uZXdzcGFwZXJzLmxpYnJhcnkuaW4uZ292IiB0YXJnZXQ9Il9ibGFuayI+SG9vc2llciBTdGF0ZSBDaHJvbmljbGVzPC9hPi48L3A+PHA+QW55IHF1ZXN0aW9ucz8gIFBsZWFzZSBjb250YWN0IHRoZSBJbmRpYW5hIERpdmlzaW9uIFJlZmVyZW5jZSBEZXNrOiAoMzE3KSAyMzItMzY3MC48L3A+PHA+PC9wPjxwPlRoZSBmb2xsb3dpbmcgY2l0aWVzIGFuZCBwYXBlcnMgYXJlIGluY2x1ZGVkIHdpdGhpbiB0aGlzIGluZGV4OjwvcD48cD48c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXdlaWdodDogYm9sZDsiPkluZGlhbmFwb2xpcyAoMTg0OC0xODg4KTwvc3Bhbj4gW05PVEU6IHRoZXJlIGFyZSBubyBlbnRyaWVzIGZvciB0aGUgQ2l2aWwgV2FyLCBkZXNwaXRlIHRoZSBhbG1vc3QgZGFpbHkgY292ZXJhZ2UuIEV4dHJlbWVseSBsaW1pdGVkIGZvciBkZWF0aHM7IG5vIGNvdmVyYWdlIG9mIG1hcnJpYWdlczsgY3JlYXRlZCBieSBXUEEgc3RhZmZdPC9wPiA8c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXN0eWxlOiBpdGFsaWM7Ij5JbmRpYW5hcG9saXMgSGVyYWxkPC9zcGFuPjogYWJicmV2aWF0ZWQgYXMgSDxiciAvPiA8c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXN0eWxlOiBpdGFsaWM7Ij5JbmRpYW5hcG9saXMgSm91cm5hbDwvc3Bhbj46IGFiYnJldmlhdGVkIGFzIEogPGJyIC8+IDxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtc3R5bGU6IGl0YWxpYzsiPkluZGlhbmFwb2xpcyBOZXdzPC9zcGFuPjogYWJicmV2aWF0ZWQgYXMgTjxiciAvPiA8c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXN0eWxlOiBpdGFsaWM7Ij5JbmRpYW5hcG9saXMgU2VudGluZWw8L3NwYW4+OiBhYmJyZXZpYXRlZCBhcyBTPGJyIC8+PHA+PHNwYW4gY2xhc3M9Indpa2lwYXJzaW5nIiBzdHlsZT0iZm9udC13ZWlnaHQ6IGJvbGQ7Ij5JbmRpYW5hcG9saXMgKDE5NzktMTk5MSk8L3NwYW4+IFtOT1RFOiBSZWd1bGFyIHNwb3J0cyBjb3ZlcmFnZSBvZiBoaWdoIHNjaG9vbCwgY29sbGVnZSwgYW5kIHByb2Zlc3Npb25hbCBzcG9ydHMgaXMgbm90IGluY2x1ZGVkLCBub3IgYXJlIGNvbHVtbnMgb3IgZWRpdG9yaWFscy4gT2JpdHVhcmllcyBhbmQgZGVhdGggbm90aWNlcyBhcmUgbm90IGZ1bGx5IGluZGV4ZWRdPC9wPiA8c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXN0eWxlOiBpdGFsaWM7Ij5JbmRpYW5hcG9saXMgU3Rhcjwvc3Bhbj48YnIgLz4gPHNwYW4gY2xhc3M9Indpa2lwYXJzaW5nIiBzdHlsZT0iZm9udC1zdHlsZTogaXRhbGljOyI+SW5kaWFuYXBvbGlzIE5ld3M8L3NwYW4+PGJyIC8+PHA+PHNwYW4gY2xhc3M9Indpa2lwYXJzaW5nIiBzdHlsZT0iZm9udC13ZWlnaHQ6IGJvbGQ7Ij5Mb2dhbnNwb3J0ICgxODQ4LTE4NTUpPC9zcGFuPiBbTk9URTogY3JlYXRlZCBieSBXUEEgc3RhZmYsIGxlc3MgdGhhbiA3NTAgZW50cmllcyBmcm9tIDggeWVhcnMgb2YgbmV3c3BhcGVyc108L3A+IDxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtc3R5bGU6IGl0YWxpYzsiPkxvZ2Fuc3BvcnQgSm91cm5hbDwvc3Bhbj4gPGJyIC8+IDxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtc3R5bGU6IGl0YWxpYzsiPkxvZ2Fuc3BvcnQgV2Vla2x5IEpvdXJuYWw8L3NwYW4+PGJyIC8+IDxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtc3R5bGU6IGl0YWxpYzsiPkxvZ2Fuc3BvcnQgRGVtb2NyYXRpYyBQaGFyb3M8L3NwYW4+PGJyIC8+PHA+PHNwYW4gY2xhc3M9Indpa2lwYXJzaW5nIiBzdHlsZT0iZm9udC13ZWlnaHQ6IGJvbGQ7Ij5NYWRpc29uICgxODQ5LTE4NjcsIDE4ODMpPC9zcGFuPjwvcD4gPHNwYW4gY2xhc3M9Indpa2lwYXJzaW5nIiBzdHlsZT0iZm9udC1zdHlsZTogaXRhbGljOyI+TWFkaXNvbiBEYWlseSBDb3VyaWVyPC9zcGFuPjxiciAvPiA8c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXN0eWxlOiBpdGFsaWM7Ij5NYWRpc29uIEV2ZW5pbmcgQ291cmllcjwvc3Bhbj48YnIgLz48cD48L3A+PHA+PC9wPjxwPjxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtd2VpZ2h0OiBib2xkOyI+TmV3IEFsYmFueSAoMTg0OS0xODg5KTwvc3Bhbj48L3A+IDxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtc3R5bGU6IGl0YWxpYzsiPk5ldyBBbGJhbnkgTGVkZ2VyPC9zcGFuPiBhbmQgPHNwYW4gY2xhc3M9Indpa2lwYXJzaW5nIiBzdHlsZT0iZm9udC1zdHlsZTogaXRhbGljOyI+U3RhbmRhcmQ8L3NwYW4+IHNlcmllczxiciAvPjxwPjxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtd2VpZ2h0OiBib2xkOyI+VmluY2VubmVzICgxODA0IC0gMTgyNyk8L3NwYW4+PC9wPiA8c3BhbiBjbGFzcz0id2lraXBhcnNpbmciIHN0eWxlPSJmb250LXN0eWxlOiBpdGFsaWM7Ij5JbmRpYW5hIEdhemV0dGU8L3NwYW4+ICgxODA0LTE4MDYpPGJyIC8+IDxzcGFuIGNsYXNzPSJ3aWtpcGFyc2luZyIgc3R5bGU9ImZvbnQtc3R5bGU6IGl0YWxpYzsiPldlc3Rlcm4gU3VuPC9zcGFuPiAoMTgwNy0xODI3KSA8YnIgLz5kAgEPZBYOAgEPFgIfAgWDATxhIGhyZWY9Imh0dHBzOi8vZGlnaXRhbC5zdGF0ZWxpYi5saWIuaW4udXMvbGVnYWN5L3NlYXJjaC5hc3B4P2luZGV4PTQmc2VhcmNoPU1vb3JlK05ldytBbGJhbnkmbGltaXQ9MjAmcGFnZT0xIj5BYm91dCB0aGUgSW5kZXg8L2E+ZAIDDxYCHwNoZAIFDxYCHwIFC1BhZ2UgMSBvZiA2ZAIHDxYCHwIFxgFGaXJzdCB8IFByZXZpb3VzIHwgPGEgaHJlZj0ic2VhcmNoLmFzcHg/aW5kZXg9NCZzZWFyY2g9TW9vcmUrTmV3K0FsYmFueSZyZXN1bHRzPTEmbGltaXQ9MjAmcGFnZT0yIj5OZXh0PC9hPiB8IDxhIGhyZWY9InNlYXJjaC5hc3B4P2luZGV4PTQmc2VhcmNoPU1vb3JlK05ldytBbGJhbnkmcmVzdWx0cz0xJmxpbWl0PTIwJnBhZ2U9NiI+TGFzdDwvYT5kAgkPPCsAEQQADxYGHghQYWdlU2l6ZQIUHgtfIURhdGFCb3VuZGceC18hSXRlbUNvdW50AnRkARAWBGYCAQICAgMWBDwrAAUBABYIHgpCdXR0b25UeXBlCyokU3lzdGVtLldlYi5VSS5XZWJDb250cm9scy5CdXR0b25UeXBlAh4OU29ydEV4cHJlc3Npb24FB1N1YmplY3QeCkhlYWRlclRleHQFB1N1YmplY3QeC0NvbW1hbmROYW1lBQZTZWxlY3Q8KwAFAQAWBh4JRGF0YUZpZWxkBQtEZXNjcmlwdGlvbh8MBQtEZXNjcmlwdGlvbh8NBQtEZXNjcmlwdGlvbjwrAAUBABYGHw8FB1NvdXJjZXMfDAUHU291cmNlcx8NBQdTb3VyY2VzPCsABQEAFgYfDwUEQ2l0eR8MBQRDaXR5Hw0FBENpdHkWBAIBZmZmCRYCHgxQYWdlclZpc2libGVoDBQrAAAWAmYPZBYsZg8PFgQeCENzc0NsYXNzBQpoZWFkZXItcm93HgRfIVNCAgJkFgJmDw8WBB8RBQlhc2NlbmRpbmcfEgICZGQCAQ8PFgQfEQUIZGF0YS1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQZCSVJUSFNkZAIBDw8WAh8CBTFNb29yZSwgTXJzLiBFbW1hLCBhIGRhdWdodGVyLjsgTmV3IEFsYmFueSBMZWRnZXIuFgIeBXN0eWxlBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRQxMC0yLTE4ODMuIHAgMiwgYyAyLmRkAgMPDxYCHwIFCk5ldyBBbGJhbnlkZAICDw8WBB8RBRBkYXRhLXJvdyBhbHQtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUGQklSVEhTZGQCAQ8PFgIfAgUyTW9vcmUsIFRob21hcyBhbmQgd2lmZSwgYSBzb24uOyBOZXcgQWxiYW55IExlZGdlci4WAh8TBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRUxMS0yNi0xODgzLiBwIDQsIGMgNC5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCAw8PFgQfEQUIZGF0YS1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQhDSFVSQ0hFU2RkAgEPDxYCHwIFOE1vb3Jlc3ZpbGxlOyBNLiBFLiBDaHVyY2ggZGVkaWNhdGVkLjsgTmV3IEFsYmFueSBMZWRnZXIuFgIfEwUNd2lkdGg6MzAwcHg7O2QCAg8PFgIfAgUUMS0yNy0xODgzLiBwIDEsIGMgNS5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCBA8PFgQfEQUQZGF0YS1yb3cgYWx0LXJvdx8SAgJkFghmD2QWAmYPDxYCHwIFFkNSSU1FICAgICAgICAgICBNdXJkZXJkZAIBDw8WAh8CBUhLb2tvbW87IE1vb3JlLCBKb2huIFcuLCBtdXJkZXJlZCBieSB1bmtub3duIHBlcnNvbnMuOyBOZXcgQWxiYW55IExlZGdlci4WAh8TBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRQ4LTIzLTE4NzguIHAgMSwgYyAxLmRkAgMPDxYCHwIFCk5ldyBBbGJhbnlkZAIFDw8WBB8RBQhkYXRhLXJvdx8SAgJkFghmD2QWAmYPDxYCHwIFFkNSSU1FICAgICAgICAgICBNdXJkZXJkZAIBDw8WAh8CBVROZXcgQWxiYW55OyBNb29yZSwgVGhvbWFzIFAuIGFjY3VzZWQgb2Yga2lsbGluZyBBbGJlcnQgTC4gU2luZXguOyBOZXcgQWxiYW55IExlZGdlci4WAh8TBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRQ3LTI4LTE4NjguIHAgMiwgYyAyLmRkAgMPDxYCHwIFCk5ldyBBbGJhbnlkZAIGDw8WBB8RBRBkYXRhLXJvdyBhbHQtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBTtCWUVSTFksIEphY29iOyBEZWF0aCBvZiwgYXQgTW9vcmVzdmlsbGU7IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFEzItNC0xODg1LiBwIDQsIGMgMi5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCBw8PFgQfEQUIZGF0YS1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFPEJZTEVSLCBXaWxsaWFtOyBEZWF0aCBvZiwgYXQgTW9vcmVzdmlsbGU7IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFFDMtMjItMTg4Ni4gcCA0LCBjIDIuZGQCAw8PFgIfAgUKTmV3IEFsYmFueWRkAggPDxYEHxEFEGRhdGEtcm93IGFsdC1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFPkhBTExFUiwgR2VvcmdlOyBEZWF0aCBvZiwgbmVhciBNb29yZXN2aWxsZTsgTmV3IEFsYmFueSBMZWRnZXIuFgIfEwUNd2lkdGg6MzAwcHg7O2QCAg8PFgIfAgUUOS0xMC0xODg5LiBwIDUsIGMgMi5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCCQ8PFgQfEQUIZGF0YS1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFPUhBTExFUiwgUGV0ZXI7IERlYXRoIG9mLCBuZWFyIE1vb3Jlc3ZpbGxlOyBOZXcgQWxiYW55IExlZGdlci4WAh8TBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRQxMC02LTE4ODguIHAgNCwgYyAyLmRkAgMPDxYCHwIFCk5ldyBBbGJhbnlkZAIKDw8WBB8RBRBkYXRhLXJvdyBhbHQtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBUBIRU1FUkxJTkUsIEphY29iOyBEZWF0aCBvZiwgbmVhciBNb29yZXN2aWxsZTsgTmV3IEFsYmFueSBMZWRnZXIuFgIfEwUNd2lkdGg6MzAwcHg7O2QCAg8PFgIfAgUUNi0yNy0xODg5LiBwIDUsIGMgMi5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCCw8PFgQfEQUIZGF0YS1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFQUpPVVJOQVksIEpyLiBQYXVsOyBEZWF0aCBvZiwgbmVhciBNb29yZXN2aWxsZTsgTmV3IEFsYmFueSBMZWRnZXIuFgIfEwUNd2lkdGg6MzAwcHg7O2QCAg8PFgIfAgUUOS0xMS0xODg4LiBwIDQsIGMgMi5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCDA8PFgQfEQUQZGF0YS1yb3cgYWx0LXJvdx8SAgJkFghmD2QWAmYPDxYCHwIFBURFQVRIZGQCAQ8PFgIfAgVATWNORUZGLCBNcnMuIFBvbGx5OyBEZWF0aCBvZiwgYXQgTW9vcmVzdmlsbGU7IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFFDgtMTUtMTg4OC4gcCA0LCBjIDIuZGQCAw8PFgIfAgUKTmV3IEFsYmFueWRkAg0PDxYEHxEFCGRhdGEtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBUdNRVJSSVdFVEhFUiwgTXJzLiBDeW50aGlhOyBEZWF0aCBvZiwgYXQgTW9vcmVzdmlsbGU7IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFFTExLTE1LTE4ODcuIHAgNCwgYyAzLmRkAgMPDxYCHwIFCk5ldyBBbGJhbnlkZAIODw8WBB8RBRBkYXRhLXJvdyBhbHQtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBS1NT09SRSwgQW5uYSBMLjsgRGVhdGggb2YsOyBOZXcgQWxiYW55IExlZGdlci4WAh8TBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRMzLTEtMTg4Ny4gcCA0LCBjIDMuZGQCAw8PFgIfAgUKTmV3IEFsYmFueWRkAg8PDxYEHxEFCGRhdGEtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBTVNT09SRSwgQ2FwdC4sOyBEZWF0aCBvZiwgMTYgUmVndC47IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFFDQtMjYtMTg2NC4gcCAyLCBjIDIuZGQCAw8PFgIfAgUKTmV3IEFsYmFueWRkAhAPDxYEHxEFEGRhdGEtcm93IGFsdC1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFL01PT1JFLCBDYXJyaWUgQS47IERlYXRoIG9mLDsgTmV3IEFsYmFueSBMZWRnZXIuFgIfEwUNd2lkdGg6MzAwcHg7O2QCAg8PFgIfAgUUNi0zMC0xODg3LiBwIDQsIGMgMy5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCEQ8PFgQfEQUIZGF0YS1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFME1PT1JFLCBDaGFybGVzIFMuOyBEZWF0aCBvZiw7IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFFDExLTgtMTg4MS4gcCA0LCBjIDYuZGQCAw8PFgIfAgUKTmV3IEFsYmFueWRkAhIPDxYEHxEFEGRhdGEtcm93IGFsdC1yb3cfEgICZBYIZg9kFgJmDw8WAh8CBQVERUFUSGRkAgEPDxYCHwIFLU1PT1JFLCBDaGFybGVzOyBEZWF0aCBvZiw7IE5ldyBBbGJhbnkgTGVkZ2VyLhYCHxMFDXdpZHRoOjMwMHB4OztkAgIPDxYCHwIFFDExLTctMTg4MS4gcCA0LCBjIDMuZGQCAw8PFgIfAgUKTmV3IEFsYmFueWRkAhMPDxYEHxEFCGRhdGEtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBT9NT09SRSwgRWxpemFiZXRoIChNcnMuKTsgRGVhdGggb2YsOyBOZXcgQWxiYW55IExlZGdlciBTdGFuZGFyZC4WAh8TBQ13aWR0aDozMDBweDs7ZAICDw8WAh8CBRQ5LTI4LTE4NzguIHAgNCwgYyA0LmRkAgMPDxYCHwIFCk5ldyBBbGJhbnlkZAIUDw8WBB8RBRBkYXRhLXJvdyBhbHQtcm93HxICAmQWCGYPZBYCZg8PFgIfAgUFREVBVEhkZAIBDw8WAh8CBTRNT09SRSwgRW1tYSAoY29sb3JlZCk7IERlYXRoIG9mLDsgTmV3IEFsYmFueSBMZWRnZXIuFgIfEwUNd2lkdGg6MzAwcHg7O2QCAg8PFgIfAgUUMS0zMS0xODg5LiBwIDQsIGMgMy5kZAIDDw8WAh8CBQpOZXcgQWxiYW55ZGQCFQ8PFgIfA2hkFghmDw8WAh8CZWRkAgEPDxYCHwJlZGQCAg8PFgIfAmVkZAIDDw8WAh8CZWRkAgsPPCsAEQEMFCsAAGQCDQ8WAh8CBcYBRmlyc3QgfCBQcmV2aW91cyB8IDxhIGhyZWY9InNlYXJjaC5hc3B4P2luZGV4PTQmc2VhcmNoPU1vb3JlK05ldytBbGJhbnkmcmVzdWx0cz0xJmxpbWl0PTIwJnBhZ2U9MiI+TmV4dDwvYT4gfCA8YSBocmVmPSJzZWFyY2guYXNweD9pbmRleD00JnNlYXJjaD1Nb29yZStOZXcrQWxiYW55JnJlc3VsdHM9MSZsaW1pdD0yMCZwYWdlPTYiPkxhc3Q8L2E+ZAICD2QWAgIBD2QWDmYPFgIfBAUBMGQCAg8WAh8EBQEwZAIIDxYCHwQFATBkAgoPFgIfBAUBMGQCDg8WAh8CZWQCGA9kFggCAg8WAh8CZWQCAw8PFgIeD1ZhbGlkYXRpb25Hcm91cAUKUmVjb3JkRm9ybWRkAgQPZBYCAgwPZBYCAgEPZBYCAgEPEGRkFgBkAgYPZBYEZg8PFgIfA2hkZAICDw8WAh8DaGRkAhwPZBYCZg9kFgICAQ9kFgQCAQ8WAh8BBQxDb25maXJtYXRpb25kAgMPFgIfAQUbUGxlYXNlIGNvbmZpcm0gdGhpcyBhY3Rpb24uZAIDDxYCHwNoZAIRD2QWAgIBD2QWAgIBD2QWAgIBD2QWAmYPZBYCZg9kFgICAQ8PFgIfA2dkZBgFBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WBQUvY3RsMDAkY3RsMDAkQm9keUhvbGRlciRCb2R5SG9sZGVyJEV4YWN0S2V5d29yZHMFJ2N0bDAwJGN0bDAwJEJvZHlIb2xkZXIkQm9keUhvbGRlciRjdGwwMwUnY3RsMDAkY3RsMDAkQm9keUhvbGRlciRCb2R5SG9sZGVyJGN0bDA1BSdjdGwwMCRjdGwwMCRCb2R5SG9sZGVyJEJvZHlIb2xkZXIkY3RsMDcFJ2N0bDAwJGN0bDAwJEJvZHlIb2xkZXIkQm9keUhvbGRlciRjdGwwOQUtY3RsMDAkY3RsMDAkQm9keUhvbGRlciRCb2R5SG9sZGVyJFJlc3VsdHNWaWV3Dw9kAgFkBTdjdGwwMCRjdGwwMCRCb2R5SG9sZGVyJEJvZHlIb2xkZXIkRGVzY3JpcHRpb25Ub2dnbGVWaWV3Dw9kAgFkBTNjdGwwMCRjdGwwMCRCb2R5SG9sZGVyJEJvZHlIb2xkZXIkRXhwb3J0UmVzdWx0c0dyaWQPZ2QFK2N0bDAwJGN0bDAwJEJvZHlIb2xkZXIkQm9keUhvbGRlciRJbmRleEdyaWQPPCsADAMGFQUIUmVjb3JkSUQHU3ViamVjdAtEZXNjcmlwdGlvbgdTb3VyY2VzBENpdHkHFCsAFBQrAAUoKVlTeXN0ZW0uSW50NjQsIG1zY29ybGliLCBWZXJzaW9uPTQuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4OQczNTEzOTI5BQZCSVJUSFMFMU1vb3JlLCBNcnMuIEVtbWEsIGEgZGF1Z2h0ZXIuOyBOZXcgQWxiYW55IExlZGdlci4FFDEwLTItMTg4My4gcCAyLCBjIDIuBQpOZXcgQWxiYW55FCsABSgrBQczNTEzOTMwBQZCSVJUSFMFMk1vb3JlLCBUaG9tYXMgYW5kIHdpZmUsIGEgc29uLjsgTmV3IEFsYmFueSBMZWRnZXIuBRUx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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['ISLForm'];
+if (!theForm) {
+    theForm = document.ISLForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="914E31E5" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdADbT2i3zCIdN/RiXqeox3AupwQLCf7gNbCVPm+Iennup5vZlcsNlNA4kqGwxHcEHnX+lmDf0k2JGmTa3uprlduxtwrt0U/+dxfUZfA6+IxYXAt3cC0EBJZgekXtmr5QCibVITkI0AnGpP6Tj8LQ0iURKES/sD+9TvWXGbaQkjXnEmAmFjnrdKIY9gnvZjtBDc8thqPUruh0IMApv0ESt1SOWrf0Ai+49bYEeflYrze2tE9a1lqMHrccBVs3+768+ZQZh5Pi2po/azFcvVBjRlUCdKzJ87n4M0dhRx1hibkaK5nEagZcqpbz0E8Tzh6+4f4P3MiL8GIC9nUK7YeIUz/SqFnijOUAO8Lwr0D1/cJQoAzz7HdO2xomzF3whhLhD6uyqieKq+FytCJi6Y3VM38cYEGlQ6XrbcorZ+anM0zJJd353ACy0g7s4RqUIjzpUHXSvhgrhM4yyO/ZYNaNG7eSVCQPrPOERj2sxZTYa/nFIhfRfBLiMDcwzFdtSDSJTBDIVcovTdTCqtdmoc71JF6K+HhHETb5vAF22S7NERuIJXKkcL30ra12djpAYli40w6HOxXtrNRoW10WSj+/vZQghL1Cq/xE9TCSfkhrrlA+SeLqVKbgDCtF+EqmHyCatzCg34uQB2rfBowUa9qPkBj3mF0BGDdottEYJFYutashYE+zI5FXuUveA+kzmVHWt0BTVQzajU9kYu7MdAx3QIEu/GeXBe67hr8bSm0mWoUB/m3035Mjz7lbpdLrDovUQHhmvv0AzeJzAW+j+NhgiGt6IrfXBkgw1LrE5vSGOmL/Oe3v2WmiMs5aYTQDTCVibblNPOZHkw0FtmM3SUzFw45cMHd10P7+63oBV5VJBG0P76uKhhcjs7ct+/BGK70haOu2muthZaILdebG3XbWIbFspC8ZUi66fVcT7xhT9G4cUOOxUW1UGTwxMcZ2U1CyOsGKOVx09ihZdSHDL2OQ7bu3ZspB3BaJBWgwzJD5xAOarmSzrqm+yJBd26TlUcr/dMuit6E9bhprrOWsInQCONawKN+vIAOo6xBPL5tApjAi6F0GdLhHVRIf8LkTpCHIm3Gvdk0tGrg8A+4wkF06ziEzFpngtlRBzWnkxSdLoxgKXsIQAClihqziGcdavEI+PpUuYSpL7RIIgX4YD8hX15Pgnrvyskrf2998vi7g/GIYG7A==" />
+</div>
+            <input type="hidden" name="ctl00$ctl00$KeyboardFocusMode" id="KeyboardFocusMode" value="false" />
+            
+            <div class="master-container">
+                
+<ul class="inline top-bar">
+    <li><a href="http://library.in.gov" target="_topbar">Library.IN.gov</a></li>
+    <li><a href="http://inspire.in.gov" target="_topbar">INSPIRE</a></li>
+    <li><a href="http://evergreen.lib.in.us" target="_topbar">Evergreen Indiana</a></li>
+    <li><a href="https://digital.library.in.gov" target="_topbar">Indiana Memory</a></li>
+    <li><a href="https://www.in.gov/library/online-resources/" target="_topbar">ISL Resources</a></li>
+    <li><a href="https://indianastatelibrary.on.worldcat.org/discovery" target="_topbar">ISL WorldCat</a></li>
+</ul>
+                
+    <div class="header">
+        <div class="site-title">
+            <a href="https://digital.statelib.lib.in.us/legacy/">
+                <img alt="Indiana State Library" class="page-header" src="https://digital.statelib.lib.in.us/images/statelibheader.gif" />
+                <h2 class="subheader">Indiana Legacy</h2>
+            </a>
+        </div>
+        <div id="account-name-legacy" class="account-name">
+            
+            
+        </div>
+        <ul class="main-menu">
+            
+            
+            
+        </ul>
+        
+
+<button id="MobileNavToggle" type="button" class="mobile-toggle" aria-controls="MobileMainNavigation" aria-expanded="false" aria-label="Open navigation menu">
+    <span class="bar-one" aria-hidden="true"></span>
+    <span class="bar-two" aria-hidden="true"></span>
+    <span class="bar-three" aria-hidden="true"></span>
+</button>
+
+<div class="hamburger-text">
+    <span>Menu</span>
+</div>
+
+<div id="MobileMainNavigation" class="mobile-main-navigation" role="dialog" aria-modal="true" aria-labelledby="MobileNavTitle" aria-hidden="true" tabindex="-1">
+    <nav aria-label="Mobile site navigation">
+        <ul class="mobile-menu">
+            
+            
+                    <li class="menu-item">
+                        
+                            <div id="search">
+                                <input name="ctl00$ctl00$SecondBarHolder$MobileNav$MobileHomeSearchBox" type="text" id="SecondBarHolder_MobileNav_MobileHomeSearchBox" class="validate mobile-searchbox" /><input type="submit" name="ctl00$ctl00$SecondBarHolder$MobileNav$MobileHomeSearchButton" value="" id="SecondBarHolder_MobileNav_MobileHomeSearchButton" class="mobile-search-button" />
+                            </div>
+                            <script type="text/javascript">
+                                $(".mobile-search-button").val("\uD83D\uDD0D");
+                                $(".mobile-search-button").on("click", function (e) {
+                                    if ($(".mobile-searchbox").val() != '') {
+                                        $("div.intro h1.page-title").text("Searching Indiana Legacy...");
+                                    } else {
+                                        $(".mobile-searchbox").attr("placeholder", "No search term defined...");
+                                        event.preventDefault();
+                                    }
+                                });
+                            </script>
+                        
+		             </li>
+                     <li class="menu-item">
+				        <a class="menu-link menu-header">
+					        <span class="menu-text">Site Menu</span>
+				        </a>
+                        
+                        <a href="indexes.aspx" class="menu-link">
+					        <span class="menu-link-item">List of Indexes</span>
+				        </a>
+                        <a href="advancedsearch.aspx" class="menu-link">
+					        <span class="menu-link-item">Advanced Search</span>
+				        </a>
+                        
+                        <a href="participants.aspx" class="menu-link">
+					        <span class="menu-link-item">Participating Libraries</span>
+				        </a>
+			        </li>
+                
+            
+                    <li class="menu-item">
+				        <a class="menu-link menu-header">
+					        <span class="menu-text">Resources</span>
+				        </a>
+                        
+				        <a href="indexes.aspx" class="menu-link">
+					        <span class="menu-link-item">List of Indexes</span>
+				        </a>
+				        <a href="search.aspx"  class="menu-link">
+					        <span class="menu-link-item">Search Indexes</span>
+				        </a>
+				        <a href="advancedsearch.aspx" class="menu-link">
+					        <span class="menu-link-item">Advanced Search</span>
+				        </a>
+                        
+                            <a href="login.aspx" class="menu-link">
+					            <span class="menu-link-item">Administration</span>
+				            </a>
+                        
+			        </li>
+                
+            
+                    <li class="menu-item">
+		                <a class="menu-link menu-header">
+			                <span class="menu-text">Support</span>
+		                </a>
+                         <a href="help.aspx" class="menu-link">
+			                <span class="menu-link-item">Help</span>
+		                </a>
+		                <a href="contact.aspx" class="menu-link">
+			                <span class="menu-link-item">Contact Us</span>
+		                </a>
+                        <a href="support.aspx" class="menu-link">
+			                <span class="menu-link-item">Helpdesk Support</span>
+		                </a>
+                        
+                    </li>
+                
+
+            <li class="menu-item">
+                <h2 class="menu-link menu-header">
+                    <span class="menu-text">Additional ISL Sites</span>
+                </h2>
+
+                <a href="http://library.in.gov" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">Library.IN.gov</span>
+                </a>
+
+                <a href="http://inspire.in.gov" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">INSPIRE</span>
+                </a>
+
+                <a href="http://evergreen.lib.in.us" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">Evergreen Indiana</span>
+                </a>
+
+                <a href="https://digital.library.in.gov" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">Indiana Memory</span>
+                </a>
+
+                <a href="https://www.in.gov/library/online-resources/" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">ISL Resources</span>
+                </a>
+
+                <a href="https://indianastatelibrary.on.worldcat.org/discovery" target="_topbar" class="menu-link">
+                    <span class="menu-link-item">ISL WorldCat</span>
+                </a>
+            </li>
+
+            <li class="menu-item">
+                <h2 class="menu-link menu-header">
+                    <span class="menu-text">Follow Us</span>
+                </h2>
+
+                <div class="socials">
+                    <a class="fa-brands fa-facebook-f"
+                       href="https://www.facebook.com/IndianaStateLibrary"
+                       aria-label="Indiana State Library on Facebook"></a>
+
+                    <a class="fa-brands fa-twitter"
+                       href="https://twitter.com/state_library"
+                       aria-label="Indiana State Library on X"></a>
+
+                    <a class="fa-brands fa-youtube"
+                       href="http://www.youtube.com/user/INstatelibrary"
+                       aria-label="Indiana State Library on YouTube"></a>
+
+                    <a class="fa-brands fa-instagram"
+                       href="https://instagram.com/state_library/"
+                       aria-label="Indiana State Library on Instagram"></a>
+                </div>
+            </li>
+
+            <li class="menu-item">
+                <address>
+                    <span class="menu-link">140 N Senate Ave</span>
+                    <span class="menu-link">Indianapolis, IN 46204</span>
+                    <span class="menu-link"> Phone: (317) 232-3675</span>
+                    <span class="menu-link"> Toll-free: (866) 683-0008</span>
+                </address>
+            </li>
+        </ul>
+    </nav>
+</div>
+        <fieldset class="clearboth"></fieldset>
+    </div>
+
+                
+                
+                <div id="_DivContainer" class="body-container">
+                    <div class="spacer"></div>
+                    <div class="body">
+                        
+
+<script type="text/javascript">
+    $(function () {
+        var indexNum = document.getElementById("BodyHolder_BodyHolder_IndexID");
+        var searchFieldString = document.getElementById("BodyHolder_BodyHolder_SearchFieldString");
+        var showResultsFlag = document.getElementById("BodyHolder_BodyHolder_ShowResultsFlag");
+        var currentTotalResults = document.getElementById("BodyHolder_BodyHolder_CurrentTotalResults");
+        var downloadButton = document.getElementById("BodyHolder_BodyHolder_DownloadButton");
+        var pageNumBox = $("span.number-boxes input.page");
+        var numberBoxes = $("span.number-boxes input");
+        
+        // Initial setup
+        $("div.limit-search-results").css("display", (indexNum.value > 0 ? "block" : "none"));
+        //$("div.results-view").css("margin-top", (showResultsFlag.value == "1" ? "20px" : "0"));
+        SetLimitSearchFields();
+
+        // Handlers
+        // Search Indexes Breadcrumbs Link
+        $("#search-indexes-link").on("click", function () {
+            $("div.status").remove();
+            if ($("div.search-box input.search").val().length > 0) {
+                $("div.searchpagetitle h1.page-title").text("Searching Indexes...");
+                $("p.info-sub-heading").text("");
+                $("div.limit-search-results").css("display", "none");
+                $("div.results-view").css("visibility", "hidden");
+            }
+        });
+
+        // Search Indexes Choose Index links
+        $("table.total-results tr td a").on("click", function (e) {
+            $("div.status").remove();
+            $("div.searchpagetitle h1.page-title").html($(this).text() + "<br /><br />Loading Results...");
+            $("div.results-view").css("visibility", "hidden");
+        });
+
+        // Click Upper Right Search Box
+        $("div.search-box input.submit-button").on("click", function (e) {
+
+            if ($("div.searchpage-searchbox div.search-box input.search").val() != '') {
+                $("div.status").remove();
+                $("div.results-view").css("visibility", "hidden");
+
+                if (indexNum.value == 0) {
+                    $("div.searchpagetitle h1.page-title").text("Searching Indexes...");
+                }
+                else {
+                    $("div.searchpagetitle h1.page-title").html($("div.searchpagetitle h1.page-title").text() + "<br /><br />Searching...");
+                    $("p.info-sub-heading").text("");
+                }
+
+                const botValue = $.trim($(".honeypot").val() || "");
+                if (botValue === "") {
+                    ProcessSearch();
+                } else {
+                    window.location.href = "/404"; // Trigger 404 by redirecting
+                }
+
+                e.preventDefault();
+                return false;
+
+            } else {
+                $("div.searchpage-searchbox div.search-box input.search").attr("placeholder", "No search term defined...");
+                event.preventDefault();
+            }
+        });
+
+        // Enter Text into Upper Right Search Box (Check for pressing Enter.)
+        $("div.search-box input.search").on("keyup", function (e) {
+            if (e.keyCode == 13) {
+                $("div.status").remove();
+                $("div.results-view").css("visibility", "hidden");
+
+                if (indexNum.value == 0) {
+                    $("div.searchpagetitle h1.page-title").text("Searching Indexes...");
+                }
+                else {
+                    $("div.searchpagetitle h1.page-title").html($("div.searchpagetitle h1.page-title").text() + "<br /><br />Searching...");
+                    $("p.info-sub-heading").text("");
+                }
+
+                const botValue = $.trim($(".honeypot").val() || "");
+                if (botValue === "") {
+                    ProcessSearch();
+                } else {
+                    window.location.href = "/404"; // Trigger 404 by redirecting
+                }
+
+            }
+            if (pageNumBox.length) {
+                $("span.number-boxes input.page").val("1");
+            }
+        });
+
+        // Results Per Page and Page numbers.
+        if (numberBoxes.length) {
+            $("span.number-boxes input").on("keyup", function (e) {
+                
+                if (e.keyCode == 13) {
+                    const botValue = $.trim($(".honeypot").val() || "");
+                    if (botValue === "") {
+                        ProcessSearch();
+                    } else {
+                        window.location.href = "/404"; // Trigger 404 by redirecting
+                    }
+                }
+ 
+            });
+        }
+
+        // Limit Search Fields checkboxes
+        $("span.limit-field-checkbox input").change(function () {
+            $("span.number-boxes input.page").val("1");
+            SetLimitSearchFields();
+        });
+
+        // Record Buttons
+        $("div.record-buttons input").on("click", function () {
+            $("div.status").remove();
+        });
+
+        // Export All Results from Search page
+        $(downloadButton).on("click", function () {
+            var totalResultsNumber = Number(currentTotalResults.value);
+
+            if (totalResultsNumber > 75000) {
+                var newStatus = $("<div>", { "class": "status" });
+                $(newStatus).html("Exported results cannot exceed 75,000 records.  Truncating results, starting with the current page.");
+                $("ul.page-map").after(newStatus);
+            }
+        });
+    });
+
+    function SetLimitSearchFields() {
+        var searchFieldString = document.getElementById("BodyHolder_BodyHolder_SearchFieldString");
+        var fieldCounter = 0;
+
+        $(searchFieldString).val("");
+        $("span.listed-search-fields").text("");
+
+        $("span.limit-field-checkbox input").each(function (index) {
+            if (this.checked) {
+                var fieldID = $(this).closest("tr").find("td.limit-field-id").text();
+                var fieldName = $(this).closest("td").find("span.limit-field-label").text();
+
+                $(searchFieldString).val($(searchFieldString).val() + (fieldCounter > 0 ? "," : "") + fieldID);
+                $("span.listed-search-fields").text($("span.listed-search-fields").text() + (fieldCounter > 0 ? ", " : "") + fieldName);
+                fieldCounter++;
+            }
+        });
+
+        if ($("span.listed-search-fields").text().length == 0) { $("span.listed-search-fields").text("All"); }
+    }
+
+    function ProcessSearch() {
+        var indexNum = document.getElementById("BodyHolder_BodyHolder_IndexID");
+        var searchFieldString = document.getElementById("BodyHolder_BodyHolder_SearchFieldString");
+        var searchText = $("div.search-box input.search").val();
+        var recordTypeDDL = document.getElementById("BodyHolder_BodyHolder_RecordTypeDDL");
+        var recordTypeVal = (recordTypeDDL ? recordTypeDDL.options[recordTypeDDL.selectedIndex].value : '0');
+        var exactKeywordsBox = document.getElementById("BodyHolder_BodyHolder_ExactKeywords");
+        var resultsBox = document.getElementById("BodyHolder_BodyHolder_ResultsBox");
+        var pageBox = document.getElementById("BodyHolder_BodyHolder_PageNumberBox");
+        var currentURL = window.location.href;
+
+        currentURL = ChangeURLParameter(currentURL, 'index', indexNum.value);
+        currentURL = ChangeURLParameter(currentURL, 'search', encodeURIComponent(searchText));
+        currentURL = ChangeURLParameter(currentURL, 'exact', (exactKeywordsBox.checked ? 'true' : ''));
+        currentURL = ChangeURLParameter(currentURL, 'results', (indexNum.value > 0 ? '1' : ''));
+        currentURL = ChangeURLParameter(currentURL, 'searchfields', encodeURIComponent(searchFieldString.value));
+        currentURL = ChangeURLParameter(currentURL, 'type', (parseInt(recordTypeVal) > 0 ? recordTypeVal : ''));
+
+        if (resultsBox) {
+            currentURL = ChangeURLParameter(currentURL, 'limit', resultsBox.value);
+        }
+        if (pageBox) {
+            currentURL = ChangeURLParameter(currentURL, 'page', pageBox.value);
+        }
+
+        $("div.status").remove();
+        $("div.limit-search-results-open").css("display", "none");
+
+        window.location.href = currentURL;
+    }
+
+    function ChangeURLParameter(url, paramName, paramValue) {
+        var paramRegex = new RegExp('(' + paramName + '=).*?(&|$)');
+        var newURL = url.replace(paramRegex, '$1' + paramValue + '$2');
+        var paramStart = (newURL.indexOf('?') < 0 ? newURL.length : newURL.indexOf('?'));
+        var paramIndex = newURL.indexOf(paramName, paramStart);
+
+        if (paramIndex < 0 && paramValue.length > 0) {
+            newURL = newURL + (newURL.indexOf('?') > 0 ? '&' : '?') + paramName + '=' + paramValue;
+        }
+        else if (paramValue.length == 0) {
+            newURL = newURL.replace((newURL.indexOf("&" + paramName + "=") >= paramStart ? "&" : "") + paramName + "=", "");
+        }
+
+        return newURL;
+    }
+
+    function ToggleFields() {
+        $("div.limit-search-results-open").toggle(150);
+    }
+</script>
+
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$IndexID" id="BodyHolder_BodyHolder_IndexID" value="4" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$ShowResultsFlag" id="BodyHolder_BodyHolder_ShowResultsFlag" value="1" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$SortByGroup" id="BodyHolder_BodyHolder_SortByGroup" value="0" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$GroupSortDirection" id="BodyHolder_BodyHolder_GroupSortDirection" value="0" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$SortByField" id="BodyHolder_BodyHolder_SortByField" value="0" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$FieldSortDirection" id="BodyHolder_BodyHolder_FieldSortDirection" value="0" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$SortExpression" id="BodyHolder_BodyHolder_SortExpression" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$IndexString" id="BodyHolder_BodyHolder_IndexString" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$SearchFieldString" id="BodyHolder_BodyHolder_SearchFieldString" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$CurrentResultsPerPage" id="BodyHolder_BodyHolder_CurrentResultsPerPage" value="20" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$CurrentPageNumber" id="BodyHolder_BodyHolder_CurrentPageNumber" value="1" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$CurrentTotalPages" id="BodyHolder_BodyHolder_CurrentTotalPages" value="6" />
+<input type="hidden" name="ctl00$ctl00$BodyHolder$BodyHolder$CurrentTotalResults" id="BodyHolder_BodyHolder_CurrentTotalResults" value="116" />
+
+<ul class="page-map"><li><a href=".">Home</a></li><li class="connector">&gt;</li><li><a id="search-indexes-link" href="search.aspx?index=0&search=Moore+New+Albany" >Search Indexes</a></li><li class="connector">&gt;</li><li>Indiana Newspaper Indexes</li></ul>
+
+<div class="searchindex-container">
+    <div class="searchpage-searchbox">
+        <h1 id="BodyHolder_BodyHolder_PageTitle" class="page-title">Indiana Newspaper Indexes</h1>
+        <p class="info-sub-heading">Search Results Found: 116</p>
+        <div class="search-box"><input name="ctl00$ctl00$BodyHolder$BodyHolder$ctl00" type="text" value="Moore New Albany" class="search validate" /><input type="button" name="ctl00$ctl00$BodyHolder$BodyHolder$ctl01" value="Search" onclick="return false;__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$ctl01&#39;,&#39;&#39;)" class="submit-button" /><input type="button" name="ctl00$ctl00$BodyHolder$BodyHolder$ctl02" value="Clear" onclick="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$ctl02&#39;,&#39;&#39;)" class="clear-button" /></div>
+        <div class="exact-keywords">
+            <span class="exact-check"><input id="BodyHolder_BodyHolder_ExactKeywords" type="checkbox" name="ctl00$ctl00$BodyHolder$BodyHolder$ExactKeywords" /></span>
+            <label class="exact-label">Exact Keywords</label>
+            
+                <span class="number-boxes">
+                    <label class="number-box">Results Per Page</label>
+                    <input name="ctl00$ctl00$BodyHolder$BodyHolder$ResultsBox" type="text" value="20" id="BodyHolder_BodyHolder_ResultsBox" class="number-box results" />
+                    <label class="number-box">Page</label>
+                    <input name="ctl00$ctl00$BodyHolder$BodyHolder$PageNumberBox" type="text" value="1" id="BodyHolder_BodyHolder_PageNumberBox" class="number-box page" />
+                </span>
+            
+            
+        </div>
+        <div class="limit-search-results">
+            <input type="button" class="medium" onclick="ToggleFields()" value="Limit This Search" />
+            <div class="listed-search-fields-container"><span class="listed-search-fields-title">Fields: </span><span class="listed-search-fields"></span></div>
+            <div class="limit-search-results-open">
+                <table id="BodyHolder_BodyHolder_LimitSearchFieldTable" class="grid bordered" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+	<tr>
+		<td class="limit-field-id">35</td><td><span class="limit-field-checkbox"><input id="BodyHolder_BodyHolder_ctl03" type="checkbox" name="ctl00$ctl00$BodyHolder$BodyHolder$ctl03" /></span><span class="limit-field-label">Subject</span></td>
+	</tr><tr>
+		<td class="limit-field-id">36</td><td><span class="limit-field-checkbox"><input id="BodyHolder_BodyHolder_ctl05" type="checkbox" name="ctl00$ctl00$BodyHolder$BodyHolder$ctl05" /></span><span class="limit-field-label">Description</span></td>
+	</tr><tr>
+		<td class="limit-field-id">37</td><td><span class="limit-field-checkbox"><input id="BodyHolder_BodyHolder_ctl07" type="checkbox" name="ctl00$ctl00$BodyHolder$BodyHolder$ctl07" /></span><span class="limit-field-label">Sources</span></td>
+	</tr><tr>
+		<td class="limit-field-id">38</td><td><span class="limit-field-checkbox"><input id="BodyHolder_BodyHolder_ctl09" type="checkbox" name="ctl00$ctl00$BodyHolder$BodyHolder$ctl09" /></span><span class="limit-field-label">City</span></td>
+	</tr>
+</table>
+            </div>
+        </div>
+    </div>
+    <div class="results-view">
+        
+                
+                
+                        <div class="index-about-link"><a href="https://digital.statelib.lib.in.us/legacy/search.aspx?index=4&search=Moore+New+Albany&limit=20&page=1">About the Index</a></div>
+                        
+                        <div class="index-page-total">Page 1 of 6</div>
+                        <div class="index-paging">First | Previous | <a href="search.aspx?index=4&search=Moore+New+Albany&results=1&limit=20&page=2">Next</a> | <a href="search.aspx?index=4&search=Moore+New+Albany&results=1&limit=20&page=6">Last</a></div>
+                        <div class="index-grid">
+                            <div>
+	<table class="grid scroll" cellspacing="0" id="BodyHolder_BodyHolder_IndexGrid" style="border-collapse:collapse;">
+		<tr class="header-row">
+			<th class="ascending" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Sort$Subject&#39;)">Subject</a></th><th scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Sort$Description&#39;)">Description</a></th><th scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Sort$Sources&#39;)">Sources</a></th><th scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Sort$City&#39;)">City</a></th>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$0&#39;)">BIRTHS</a></td><td style="width:300px;;">Moore, Mrs. Emma, a daughter.; New Albany Ledger.</td><td>10-2-1883. p 2, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$1&#39;)">BIRTHS</a></td><td style="width:300px;;">Moore, Thomas and wife, a son.; New Albany Ledger.</td><td>11-26-1883. p 4, c 4.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$2&#39;)">CHURCHES</a></td><td style="width:300px;;">Mooresville; M. E. Church dedicated.; New Albany Ledger.</td><td>1-27-1883. p 1, c 5.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$3&#39;)">CRIME           Murder</a></td><td style="width:300px;;">Kokomo; Moore, John W., murdered by unknown persons.; New Albany Ledger.</td><td>8-23-1878. p 1, c 1.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$4&#39;)">CRIME           Murder</a></td><td style="width:300px;;">New Albany; Moore, Thomas P. accused of killing Albert L. Sinex.; New Albany Ledger.</td><td>7-28-1868. p 2, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$5&#39;)">DEATH</a></td><td style="width:300px;;">BYERLY, Jacob; Death of, at Mooresville; New Albany Ledger.</td><td>2-4-1885. p 4, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$6&#39;)">DEATH</a></td><td style="width:300px;;">BYLER, William; Death of, at Mooresville; New Albany Ledger.</td><td>3-22-1886. p 4, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$7&#39;)">DEATH</a></td><td style="width:300px;;">HALLER, George; Death of, near Mooresville; New Albany Ledger.</td><td>9-10-1889. p 5, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$8&#39;)">DEATH</a></td><td style="width:300px;;">HALLER, Peter; Death of, near Mooresville; New Albany Ledger.</td><td>10-6-1888. p 4, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$9&#39;)">DEATH</a></td><td style="width:300px;;">HEMERLINE, Jacob; Death of, near Mooresville; New Albany Ledger.</td><td>6-27-1889. p 5, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$10&#39;)">DEATH</a></td><td style="width:300px;;">JOURNAY, Jr. Paul; Death of, near Mooresville; New Albany Ledger.</td><td>9-11-1888. p 4, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$11&#39;)">DEATH</a></td><td style="width:300px;;">McNEFF, Mrs. Polly; Death of, at Mooresville; New Albany Ledger.</td><td>8-15-1888. p 4, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$12&#39;)">DEATH</a></td><td style="width:300px;;">MERRIWETHER, Mrs. Cynthia; Death of, at Mooresville; New Albany Ledger.</td><td>11-15-1887. p 4, c 3.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$13&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Anna L.; Death of,; New Albany Ledger.</td><td>3-1-1887. p 4, c 3.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$14&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Capt.,; Death of, 16 Regt.; New Albany Ledger.</td><td>4-26-1864. p 2, c 2.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$15&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Carrie A.; Death of,; New Albany Ledger.</td><td>6-30-1887. p 4, c 3.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$16&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Charles S.; Death of,; New Albany Ledger.</td><td>11-8-1881. p 4, c 6.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$17&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Charles; Death of,; New Albany Ledger.</td><td>11-7-1881. p 4, c 3.</td><td>New Albany</td>
+		</tr><tr class="data-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$18&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Elizabeth (Mrs.); Death of,; New Albany Ledger Standard.</td><td>9-28-1878. p 4, c 4.</td><td>New Albany</td>
+		</tr><tr class="data-row alt-row">
+			<td><a href="javascript:__doPostBack(&#39;ctl00$ctl00$BodyHolder$BodyHolder$IndexGrid&#39;,&#39;Select$19&#39;)">DEATH</a></td><td style="width:300px;;">MOORE, Emma (colored); Death of,; New Albany Ledger.</td><td>1-31-1889. p 4, c 3.</td><td>New Albany</td>
+		</tr>
+	</table>
+</div>
+                            
+                        </div>
+                        <div class="index-paging">First | Previous | <a href="search.aspx?index=4&search=Moore+New+Albany&results=1&limit=20&page=2">Next</a> | <a href="search.aspx?index=4&search=Moore+New+Albany&results=1&limit=20&page=6">Last</a></div>
+                    
+            
+    </div>
+</div>
+
+
+<input name="ctl00$ctl00$BodyHolder$BotBox" type="text" id="BodyHolder_BotBox" class="honeypot" />
+
+                    </div>
+                    <div style="clear: both"></div>
+                </div>
+                
+                <div class="footer">
+    
+<div class="library-footer">
+    <table id="FooterHolder_LibraryFooter__FooterTable" class="library-footer-table" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+	<tr>
+		<td id="FooterHolder_LibraryFooter__AdditionalResources" class="library-footer-col"><table id="FooterHolder_LibraryFooter_AdditionalResources" class="resource-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>Indiana Legacy Resources</th>
+			</tr><tr>
+				<td><a title="List of Indexes" href="indexes.aspx">List of Indexes</a></td>
+			</tr><tr>
+				<td><a title="Search Indexes" href="search.aspx">Search Indexes</a></td>
+			</tr><tr>
+				<td><a title="Advanced Search" href="advancedsearch.aspx">Advanced Search</a></td>
+			</tr><tr>
+				<td><a id="FooterHolder_LibraryFooter_LoginButton" href="javascript:__doPostBack(&#39;ctl00$ctl00$FooterHolder$LibraryFooter$LoginButton&#39;,&#39;&#39;)">Administration</a></td>
+			</tr>
+		</table></td>
+	</tr><tr>
+		<td id="FooterHolder_LibraryFooter__ContactUs" class="library-footer-col"><table id="FooterHolder_LibraryFooter__ContactTable" class="contact-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>Contact and Support</th>
+			</tr><tr id="FooterHolder_LibraryFooter__HelpLink">
+				<td><a title="Help" class="help-link" href="help.aspx">Help</a></td>
+			</tr><tr id="FooterHolder_LibraryFooter__ContactUsLink">
+				<td><a title="Contact Us" href="contact.aspx">Contact Us</a></td>
+			</tr><tr>
+				<td><a title="Helpdesk Support" href="support.aspx">Helpdesk Support</a></td>
+			</tr>
+		</table></td>
+	</tr><tr>
+		<td id="FooterHolder_LibraryFooter__AboutUs" class="library-footer-col"><table id="FooterHolder_LibraryFooter__AboutTable" class="aboutus-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>About the Indiana State Library</th>
+			</tr><tr>
+				<td><a title="Library Home Page" href="http://library.in.gov" target="_isl">Library Home Page</a></td>
+			</tr><tr>
+				<td><a title="Hours and Directions" href="http://www.in.gov/library/2348.htm" target="_isl">Hours and Directions</a></td>
+			</tr><tr>
+				<td><a title="Ask-a-Librarian" href="http://www.in.gov/library/collections-and-services/ask-a-librarian" target="_isl">Ask-a-Librarian</a></td>
+			</tr><tr>
+				<td><a title="Databases" href="http://www.in.gov/library/databases.htm" target="_isl">Databases</a></td>
+			</tr><tr>
+				<td><a title="Donate" href="http://www.in.gov/library/2443.htm" target="_isl">Donate</a></td>
+			</tr>
+		</table></td>
+	</tr><tr>
+		<td id="FooterHolder_LibraryFooter__FollowUs" class="library-footer-col"><table class="follow-table footer-table" cellspacing="3" cellpadding="0">
+			<tr>
+				<th>Follow Us</th>
+			</tr><tr>
+				<td><table id="FooterHolder_LibraryFooter__FollowTable_C" class="socmed-table" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+					<tr>
+						<td><a href="https://www.facebook.com/IndianaStateLibrary" id="FooterHolder_LibraryFooter__FacebookLink" title="Facebook" class="fa-brands fa-facebook-f"></a></td><td><a href="https://twitter.com/state_library" id="FooterHolder_LibraryFooter__TwitterLink" title="Twitter" class="fa-brands fa-twitter"></a></td><td><a href="http://www.youtube.com/user/INstatelibrary" id="FooterHolder_LibraryFooter__YouTubeLink" title="YouTube" class="fa-brands fa-youtube"></a></td><td><a href="https://instagram.com/state_library/" id="FooterHolder_LibraryFooter__InstagramLink" title="Instagram" class="fa-brands fa-instagram"></a></td>
+					</tr>
+				</table></td>
+			</tr>
+		</table></td>
+	</tr>
+</table>
+    
+<div class="footer-tag">
+    <p>140 N Senate Ave.&nbsp</p>
+    <p><span>|&nbsp;</span>Indianapolis, IN  46204&nbsp</p> 
+    <p><span>|&nbsp;</span>Phone: (317) 232-3675&nbsp</p> 
+    <p><span>|&nbsp;</span>Toll-free: (866) 683-0008&nbsp</p> 
+    <p><span>|&nbsp;</span>&copy; 2026 Indiana State Library</p>
+    
+</div>
+</div>
+    
+    <button id="chat-icon" type="button" aria-label="Open chat" aria-haspopup="dialog">
+        <i class="fas fa-comment-alt"></i>
+        <span class="chat-text">CHAT</span>
+    </button>
+	
+	<div id="window">
+		<div class="chat-widget" id="libchat_7e1dffc5d117f849adaec51ca7c56121"></div>
+		<script type="text/javascript" src="https://askisl.libanswers.com/load_chat.php?hash=7e1dffc5d117f849adaec51ca7c56121"></script>
+        <button id="close" type="button" aria-label="Close chat">
+        </button>
+	</div>
+</div>
+            </div>
+
+        </form>
+
+        <script type="text/javascript" src="https://digital.statelib.lib.in.us/script/login-date-functions.js"></script>
+        <script type="text/javascript">
+            // Keep Proper Date and Time
+            $(function () {
+                // Add Date Prototypes
+                PatchDates();
+
+                // Load Momentum library
+                InitializeMomentum();
+
+                if ($("p.current-date").length) {
+                    let startDate = new Date("2026-09-18T17:30:14");
+                    startDate.setMilliseconds(startDate.getMilliseconds() + 1000);
+                    StartTime(startDate);
+                }
+            });
+
+            // Display DatePicker
+            if (!$("input.date").hasClass('hasDatepicker')) {
+                $("input.date").datepicker();
+                $("input.date").datepicker("option", "changeMonth", true);
+                $("input.date").datepicker("option", "changeYear", true);
+            }
+
+            $("input").on('blur', function () {
+                var HTMLRequestValidationPattern = /^((?!<[^\s]+)[\s\S])*$/g;
+                if (!HTMLRequestValidationPattern.test(this.value)) {
+                    this.value = this.value.replace("<", "&lt;");
+                }
+            });
+
+            $("textarea").on('blur', function () {
+                var HTMLRequestValidationPattern = /^((?!<[^\s]+)[\s\S])*$/g;
+                if (!HTMLRequestValidationPattern.test(this.value)) {
+                    this.value = this.value.replace("<", "&lt;");
+                    this.value = this.value.replace(">", "&gt;");
+                }
+            });
+
+            // check for iOS and Safari
+            if (/iP(ad|hone|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent))) {
+                document.body.classList.add('apple');
+            }
+        </script>
+    </div>
+
+    <div class="cursor-overlay"></div>
+    <div class="reading-mask-overlay"></div>
+	<div id="highlight-focus-overlay"></div>
+
+    <div id="ariaStatus" class="offscreen" role="status" aria-atomic="true"></div>
+
+   <button id="accessibility-trigger" type="button" aria-label="Open accessibility settings" aria-controls="accessibilityModal" aria-expanded="false">
+        <i class="fa-solid fa-universal-access"></i>
+    </button>
+
+    
+
+<div id="accessibilityModal" class="accessibilityModal" role="dialog" aria-modal="true" aria-labelledby="accessibility-title" aria-hidden="true" tabindex="-1">
+	
+	<h2 id="accessibility-title" align="center">Accessibility Settings</h2>
+	
+	<div class="accessibility-utilities">	
+		<button type="button" class="accessibility-statement" aria-haspopup="dialog" aria-controls="statementModal" aria-expanded="false">
+			<span class="statement">
+				<i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+				<span>Statement</span>
+			</span>
+		</button>
+
+		<button type="button" class="reset-settings-container">
+			<span class="reset-settings">
+				<i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+				<span>Reset Settings</span>
+			</span>
+		</button>
+	</div>
+
+	<h3 class="block-title">Contrast Adjustments</h3>
+	<div class="contrast-accessible">
+		<button type="button" class="light-mode-container" aria-pressed="false">
+			<span class="light-mode">
+				<i class="fa-solid fa-sun" aria-hidden="true"></i>
+				<span>Light mode</span>
+			</span>
+		</button>
+
+		<button type="button" class="dark-mode-container" aria-pressed="false">
+			<span class="dark-mode">
+				<i class="fa-solid fa-moon" aria-hidden="true"></i>
+				<span>Dark mode</span>
+			</span>
+		</button>
+	</div>
+	
+	<h3 class="block-title">Overlay Adjustments</h3>
+	<div class="assistive-overlay">
+		<button type="button" class="big-cursor-container" aria-pressed="false">
+			<span class="big-cursor">
+				<i class="fa-solid fa-arrow-pointer" aria-hidden="true"></i>
+				<span>Big cursor</span>
+			</span>
+		</button>
+
+		<button type="button" class="highlight-focus-container" aria-pressed="false">
+			<span class="highlight-focus">
+				<i class="fa-solid fa-highlighter" aria-hidden="true"></i>
+				<span>Highlight focus</span>
+			</span>
+		</button>
+
+		<button type="button" class="reading-mask-container" aria-pressed="false">
+			<span class="reading-mask">
+				<i class="fa-solid fa-clone" aria-hidden="true"></i>
+				<span>Reading mask</span>
+			</span>
+		</button>
+
+		<button type="button" class="disable-animation-container" aria-pressed="false">
+			<span class="disable-animation">
+				<i class="fa-solid fa-hand" aria-hidden="true"></i>
+				<span>Disable animation</span>
+			</span>
+		</button>
+	</div>
+	
+	<h3 class="block-title">Content Adjustments</h3>
+	<div class="content-adjustments">
+		<div class="suggested-fonts-container">
+			<div class="suggested-fonts-text">
+				<i class="fa-solid fa-font" aria-hidden="true"></i>
+				<p id="fontSelectDesc">Adjust font style</p>
+			</div>
+			<div class="suggested-fonts-select">
+				<select id="fontSelect" aria-describedby="fontSelectDesc" name="fontSelect">
+					<option value="">- Select Font -</option>
+					<option value="Arial">Arial</option>
+					<option value="Verdana">Verdana</option>
+					<option value="Tahoma">Tahoma</option>
+					<option value="Calibri">Calibri</option>
+					<option value="Century Gothic">Century Gothic</option>
+					<option value="Open Sans">Open Sans</option>
+				</select>
+			</div>
+		</div>
+		<div class="font-resize-container">
+			<div class="font-resize-text">
+				<i class="fa-solid fa-font" aria-hidden="true"></i>
+				<i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i>
+				<p>Adjust font size</p>
+			</div>
+			<div class="font-resize-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease font size"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase font size"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="line-height-container">
+			<div class="line-height-text">
+				<i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i>
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+				<p>Adjust line height</p>
+			</div>
+			<div class="line-height-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease line height"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase line height"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="paragraph-spacing-container">
+			<div class="paragraph-spacing-text">
+				<i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i>
+				<div>
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+				</div>
+				<p>Adjust paragraph spacing</p>
+			</div>
+			<div class="paragraph-spacing-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease paragraph spacing"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase paragraph spacing"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="letter-spacing-container">
+			<div class="letter-spacing-text">
+				<div class="icon-container">
+					<div class="letter-chars">
+						<i class="fa-solid fa-font" aria-hidden="true"></i>
+						<i class="fa-solid fa-font" aria-hidden="true"></i>
+					</div>
+					<i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+				</div>
+				<p>Adjust letter spacing</p>
+			</div>
+			<div class="letter-spacing-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease letter spacing"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase letter spacing"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+		<div class="word-spacing-container">
+			<div class="word-spacing-text">
+				<div class="icon-container">
+					<span>into</span>
+					<i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+				</div>
+				<p>Adjust word spacing</p>
+			</div>
+			<div class="word-spacing-slider">
+				<button type="button" class="arrow-button-decrease" aria-label="Decrease word spacing"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+				<button type="button" class="arrow-button-increase" aria-label="Increase word spacing"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+				<div class="slider-value-container">
+					<span class="slider-value"></span>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<h3 class="block-title">Color Adjustments</h3>
+	<div class="color-adjustments">
+		<div class="heading-color-container">
+			<div class="heading-color-text">
+				<p>Adjust heading colors</p>
+			</div>
+			<div class="heading-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set heading color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set heading color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set heading color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set heading color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set heading color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set heading color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom heading color"></button>
+			</div>
+		</div>
+		<div class="link-color-container">
+			<div class="link-color-text">
+				<p>Adjust link colors</p>
+			</div>
+			<div class="link-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set link color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set link color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set link color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set link color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set link color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set link color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom link color"></button>
+			</div>
+		</div>
+		<div class="text-color-container">
+			<div class="text-color-text">
+				<p>Adjust text colors</p>
+			</div>
+			<div class="text-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set text color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set text color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set text color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set text color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set text color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set text color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom text color"></button>
+			</div>
+		</div>
+		<div class="background-color-container">
+			<div class="background-color-text">
+				<p>Adjust background colors</p>
+			</div>
+			<div class="background-color-picker">
+				<button type="button" style="background-color:#1A1A1A" aria-label="Set background color to black"></button>
+				<button type="button" style="background-color:#FFFFFF" aria-label="Set background color to white"></button>
+				<button type="button" style="background-color:#003366" aria-label="Set background color to dark blue"></button>
+				<button type="button" style="background-color:#D8E2F3" aria-label="Set background color to light blue"></button>
+				<button type="button" style="background-color:#0055A5" aria-label="Set background color to blue"></button>
+				<button type="button" style="background-color:#FFC107" aria-label="Set background color to yellow"></button>
+				<button type="button" style="background: conic-gradient(red, yellow, lime, cyan, blue, magenta, red);" data-custom="true" aria-label="Choose custom background color"></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="statementModal" class="statementModal accessibility-content" role="dialog" aria-modal="true" aria-label="Accessibility statement" aria-hidden="true" tabindex="-1">    
+    <button type="button" class="close" aria-label="Close accessibility statement">×</button>
+    <p>
+        The Indiana State Library will make all reasonable modifications to policies and programs to ensure that people with disabilities 
+	    have an equal opportunity to enjoy all of its programs, services, and activities. If you require an auxiliary aid or service for 
+	    effective communication, or a modification of policies or procedures to participate in this program, service, or activity of the 
+	    Indiana State Library, please contact Diana Doore at <a href="/cdn-cgi/l/email-protection#ddb9b9b2b2afb89db1b4bfafbcafa4f3b4b3f3bab2ab"><span class="__cf_email__" data-cfemail="0266666d6d7067426e6b607063707b2c6b6c2c656d74">[email&#160;protected]</span></a> or at 
+	    <a href="tel:+13172326276">317-232-6276</a> in advance of the event. Notice of a needed accommodation should be provided as soon 
+	    as possible to allow time for the State Library to arrange for the accommodation; however, notice of a needed accommodation must be 
+	    provided to one of the above contacts no later than 48 hours in advance.
+    </p>
+</div>
+
+
+
+<div id="customColorModal" class="customColorModal" role="dialog" aria-modal="true" aria-labelledby="customColorLabel" aria-hidden="true" tabindex="-1">
+    <div class="customColorDialog">
+        <div class="customColorHeading">
+            <span id="customColorLabel"></span>
+        </div>
+        <div class="customColorInput">
+            <input type="color" id="customColorInput">
+            <input type="text" id="customColorHex">
+        </div>
+        <div style="text-align:right;margin-top:1em;">
+		    <button type="button" id="applyCustomColor">Apply</button>
+            <button type="button" id="cancelCustomColor">Close</button>
+        </div>
+        <div id="hexError" class="offscreen" role="alert"></div>
+    </div>
+</div>
+<div id="modal-backdrop"></div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

@@ -1,0 +1,1074 @@
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+	 <!-- This is a test to see if this file is loaded -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Browse Items &middot; Digital Collections</title>
+
+    <link rel="alternate" type="application/rss+xml" title="Omeka RSS Feed" href="/items/browse?collection=280&amp;output=rss2" /><link rel="alternate" type="application/atom+xml" title="Omeka Atom Feed" href="/items/browse?collection=280&amp;output=atom" />
+    <!-- Plugin Stuff -->
+    
+    <!-- Stylesheets -->
+    <link href="/application/views/scripts/css/public.css?v=3.1.2" media="screen" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/mediaelement/mediaelementplayer.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/css/html5media.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/YouTubeImport/views/public/css/YoutubeImport.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/magnific-popup.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/avantcommon.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Facets/views/public/css/facets.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/normalize.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.positioning.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/style.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" ><style type="text/css" media="all">
+<!--
+.collection {
+display:inline-block;
+position:fixed
+}
+-->
+</style>
+    <!-- JavaScripts -->
+    <script src="https://code.jquery.com/jquery-3.4.1.js" integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery.ui || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery-ui.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript">
+    //<!--
+    jQuery.noConflict();    //-->
+</script>
+<script type="text/javascript" src="/plugins/Html5Media/views/shared/mediaelement/mediaelement-and-player.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/YouTubeImport/views/public/javascripts/YoutubeImport.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/AvantCommon/views/shared/javascripts/jquery.magnific-popup.min.js?v=3.1.2"></script>
+<script type="text/javascript">
+    //<!--
+    facetsLanguage = {language: {"ShowMore":"show more","ShowLess":"show less"}};    //-->
+</script>
+<script type="text/javascript" src="/plugins/Facets/views/public/javascripts/facets.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/jquery.mmenu.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/bigpicture.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/exhibits.js?v=3.1.2"></script>    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Hind+Guntur:400,600&display=swap" rel="stylesheet">
+</head>
+
+<body class="items browse">
+<div id="wrap">
+    
+    <div>
+
+    </div>
+    <div id="navButtonsHead">
+        <div id="brand-logo" class="flexbox-container">
+            <div id="img-wrap-logo">
+                <a href='https://archives.eku.edu' style="display: inline-block">
+                    <img src="https://digitalcollections.eku.edu/files/theme_uploads/ba2796b7ac9fed9e84c01f39198ce76a.gif" alt="Digital Collections" />                </a>
+            </div>
+        </div>
+
+        <div id="search-container" class="open">
+                        <form id="search-form" name="search-form" role="search" class="open" action="/search" aria-label="Search" method="get"><input type="text" name="query" id="query" value="" title="Search"><a href="#" class="advanced-toggle" aria-label=""></a>
+<div id="advanced-form" class="closed">
+    <fieldset id="query-types">
+        <legend>Search using this query type:</legend>
+        <label><input type="radio" name="query_type" id="query_type-keyword" value="keyword" checked="checked">Keyword</label><br>
+<label><input type="radio" name="query_type" id="query_type-boolean" value="boolean">Boolean</label><br>
+<label><input type="radio" name="query_type" id="query_type-exact_match" value="exact_match">Exact match</label>    </fieldset>
+        <fieldset id="record-types">
+        <legend>Search only these record types:</legend>
+                <input type="checkbox" name="record_types[]" id="record_types-Item" value="Item" checked="checked"> <label for="record_types-Item">Item</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-File" value="File" checked="checked"> <label for="record_types-File">File</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Collection" value="Collection" checked="checked"> <label for="record_types-Collection">Collection</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Exhibit" value="Exhibit" checked="checked"> <label for="record_types-Exhibit">Exhibit</label><br>
+            </fieldset>
+        <p><a href="/items/search?collection=280">Go to Advanced Items Search Page</a></p>
+</div>
+    <button name="submit_search" id="submit_search" type="submit" value="Submit">Submit</button></form>
+                    </div>
+    </div>
+    <div id="top-nav-menu" class="flex-container">
+        <ul class="navigation">
+    <li class="active">
+        <a href="/items/browse">Browse Items</a>
+    </li>
+    <li>
+        <a href="https://digitalcollections.eku.edu/items/tags?sort_field=name&amp;sort_dir=a">Browse by Tag</a>
+    </li>
+    <li>
+        <a href="/collections/browse?sort_field=Dublin+Core%2CTitle">Browse Collections</a>
+    </li>
+    <li>
+        <a href="/exhibits">Browse Exhibits</a>
+    </li>
+    <li>
+        <a href="/collection-tree">Collection Tree</a>
+    </li>
+    <li>
+        <a href="https://forms.gle/cyN73BbVpo8mPsxi7">Request Copies</a>
+    </li>
+    <li>
+        <a href="/search-tips">Search Tips</a>
+    </li>
+</ul>    </div>
+    <div id="site-header">
+
+        <a href="https://digitalcollections.eku.edu">
+            <div id="logo-container" class="flex-container">
+                <div id="img-wrap-logo">
+                    <img src="https://digitalcollections.eku.edu/files/original/493db468490ed29e76e841f06c3f395f.gif">
+                </div>
+            </div>
+        </a>
+
+            </div>
+
+    <article id="content">
+
+        
+<h3>Browse Items (1025 items total)</h3>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<div class="flex">
+    <div class="collection-meta">
+        <h1>Madison County, KY Miscellaneous Court Records Series</h1>
+        <a href="#" class="mobile-toggle closed">Collection Metadata</a>
+        <div class="closed">
+            <div class="element-set">
+            <div id="dublin-core-title" class="element">
+        <h3>Title</h3>
+                    <div class="element-text">Madison County, KY Miscellaneous Court Records Series</div>
+            </div><!-- end element -->
+        <div id="dublin-core-date" class="element">
+        <h3>Date</h3>
+                    <div class="element-text">1796-1991</div>
+            </div><!-- end element -->
+        <div id="dublin-core-format" class="element">
+        <h3>Format</h3>
+                    <div class="element-text">document</div>
+                    <div class="element-text">financial document</div>
+                    <div class="element-text">contract</div>
+                    <div class="element-text">articles of incorporation</div>
+            </div><!-- end element -->
+        <div id="dublin-core-language" class="element">
+        <h3>Language</h3>
+                    <div class="element-text">eng</div>
+            </div><!-- end element -->
+        <div id="dublin-core-type" class="element">
+        <h3>Type</h3>
+                    <div class="element-text">text</div>
+            </div><!-- end element -->
+        <div id="dublin-core-identifier" class="element">
+        <h3>Identifier</h3>
+                    <div class="element-text">2018a007-s7</div>
+            </div><!-- end element -->
+    </div><!-- end element-set -->
+        </div>
+    </div>
+    <div id="collection-items" class="records">
+
+        <div id="item-filters"><ul><li class="collection">Collection: Madison County, KY Miscellaneous Court Records Series</li></ul></div>
+                <div class="browse-header">
+            
+
+<div id="facets-container" class="facets-layout-vertical">
+	<button id="facets-title" class="facets-collapsed">Refine search</button>
+	<div id="facets-body">
+				
+		<form action="index.html" method="post" class="">
+			<div id="facets-field-40" class="facets-container-vertical">
+<label for="">Date</label>
+<div class="select-arrow"><select id="40" class="facet" name="40"><option value="">Select...</option><option value="1993" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1993&collection=280">1993</option><option value="1992" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1992&collection=280">1992</option><option value="1991" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1991&collection=280">1991</option><option value="1990" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1990&collection=280">1990</option><option value="1989" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1989&collection=280">1989</option><option value="1988" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1988&collection=280">1988</option><option value="1987" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1987&collection=280">1987</option><option value="1982" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1982&collection=280">1982</option><option value="1981" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1981&collection=280">1981</option><option value="1980" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1980&collection=280">1980</option><option value="1979" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1979&collection=280">1979</option><option value="1978" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1978&collection=280">1978</option><option value="1977" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1977&collection=280">1977</option><option value="1976" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1976&collection=280">1976</option><option value="1974" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1974&collection=280">1974</option><option value="1973" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1973&collection=280">1973</option><option value="1972" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1972&collection=280">1972</option><option value="1969" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1969&collection=280">1969</option><option value="1967" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1967&collection=280">1967</option><option value="1966" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1966&collection=280">1966</option><option value="1965" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1965&collection=280">1965</option><option value="1964" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1964&collection=280">1964</option><option value="1963" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1963&collection=280">1963</option><option value="1962" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1962&collection=280">1962</option><option value="1961" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1961&collection=280">1961</option><option value="1957" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1957&collection=280">1957</option><option value="1956" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1956&collection=280">1956</option><option value="1955" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1955&collection=280">1955</option><option value="1954" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1954&collection=280">1954</option><option value="1953" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1953&collection=280">1953</option><option value="1952" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1952&collection=280">1952</option><option value="1951" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1951&collection=280">1951</option><option value="1950" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1950&collection=280">1950</option><option value="1949" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1949&collection=280">1949</option><option value="1948" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1948&collection=280">1948</option><option value="1947" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1947&collection=280">1947</option><option value="1946" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1946&collection=280">1946</option><option value="1945" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1945&collection=280">1945</option><option value="1944" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1944&collection=280">1944</option><option value="1943" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1943&collection=280">1943</option><option value="1942" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1942&collection=280">1942</option><option value="1941" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1941&collection=280">1941</option><option value="1940" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1940&collection=280">1940</option><option value="1939" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1939&collection=280">1939</option><option value="1938" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1938&collection=280">1938</option><option value="1937" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1937&collection=280">1937</option><option value="1936" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1936&collection=280">1936</option><option value="1935" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1935&collection=280">1935</option><option value="1934" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1934&collection=280">1934</option><option value="1933" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1933&collection=280">1933</option><option value="1932" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1932&collection=280">1932</option><option value="1931" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1931&collection=280">1931</option><option value="1930" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1930&collection=280">1930</option><option value="1929" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1929&collection=280">1929</option><option value="1928" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1928&collection=280">1928</option><option value="1927" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1927&collection=280">1927</option><option value="1926" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1926&collection=280">1926</option><option value="1925" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1925&collection=280">1925</option><option value="1924" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1924&collection=280">1924</option><option value="1923" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1923&collection=280">1923</option><option value="1922" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1922&collection=280">1922</option><option value="1921" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1921&collection=280">1921</option><option value="1920" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1920&collection=280">1920</option><option value="1919" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1919&collection=280">1919</option><option value="1918" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1918&collection=280">1918</option><option value="1917" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1917&collection=280">1917</option><option value="1916" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1916&collection=280">1916</option><option value="1915" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1915&collection=280">1915</option><option value="1914" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1914&collection=280">1914</option><option value="1913" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1913&collection=280">1913</option><option value="1912" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1912&collection=280">1912</option><option value="1911" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1911&collection=280">1911</option><option value="1910" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1910&collection=280">1910</option><option value="1908" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1908&collection=280">1908</option><option value="1907" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1907&collection=280">1907</option><option value="1905" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1905&collection=280">1905</option><option value="1904" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1904&collection=280">1904</option><option value="1903" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1903&collection=280">1903</option><option value="1901" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1901&collection=280">1901</option><option value="1900" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1900&collection=280">1900</option><option value="1899" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1899&collection=280">1899</option><option value="1898" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1898&collection=280">1898</option><option value="1896" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1896&collection=280">1896</option><option value="1895" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1895&collection=280">1895</option><option value="1894" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1894&collection=280">1894</option><option value="1893" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1893&collection=280">1893</option><option value="1892" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1892&collection=280">1892</option><option value="1891" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1891&collection=280">1891</option><option value="1890" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1890&collection=280">1890</option><option value="1889" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1889&collection=280">1889</option><option value="1888" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1888&collection=280">1888</option><option value="1887" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1887&collection=280">1887</option><option value="1886" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1886&collection=280">1886</option><option value="1884" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1884&collection=280">1884</option><option value="1882" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1882&collection=280">1882</option><option value="1881" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1881&collection=280">1881</option><option value="1880" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1880&collection=280">1880</option><option value="1879" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1879&collection=280">1879</option><option value="1878" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1878&collection=280">1878</option><option value="1877" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1877&collection=280">1877</option><option value="1876" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1876&collection=280">1876</option><option value="1875" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1875&collection=280">1875</option><option value="1874" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1874&collection=280">1874</option><option value="1871" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1871&collection=280">1871</option><option value="1870" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1870&collection=280">1870</option><option value="1869" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1869&collection=280">1869</option><option value="1868" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1868&collection=280">1868</option><option value="1867" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1867&collection=280">1867</option><option value="1866" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1866&collection=280">1866</option><option value="1865" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1865&collection=280">1865</option><option value="1864" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1864&collection=280">1864</option><option value="1862" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1862&collection=280">1862</option><option value="1861" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1861&collection=280">1861</option><option value="1860" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1860&collection=280">1860</option><option value="1859" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1859&collection=280">1859</option><option value="1856" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1856&collection=280">1856</option><option value="1855" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1855&collection=280">1855</option><option value="1854" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1854&collection=280">1854</option><option value="1853" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1853&collection=280">1853</option><option value="1852" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1852&collection=280">1852</option><option value="1851" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1851&collection=280">1851</option><option value="1849" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1849&collection=280">1849</option><option value="1848" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1848&collection=280">1848</option><option value="1846" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1846&collection=280">1846</option><option value="1845" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1845&collection=280">1845</option><option value="1844" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1844&collection=280">1844</option><option value="1843" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1843&collection=280">1843</option><option value="1842" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1842&collection=280">1842</option><option value="1840" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1840&collection=280">1840</option><option value="1839" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1839&collection=280">1839</option><option value="1838" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1838&collection=280">1838</option><option value="1837" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1837&collection=280">1837</option><option value="1836" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1836&collection=280">1836</option><option value="1835" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1835&collection=280">1835</option><option value="1834" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1834&collection=280">1834</option><option value="1833" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1833&collection=280">1833</option><option value="1832" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1832&collection=280">1832</option><option value="1831" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1831&collection=280">1831</option><option value="1830" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1830&collection=280">1830</option><option value="1829" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1829&collection=280">1829</option><option value="1827" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1827&collection=280">1827</option><option value="1826" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1826&collection=280">1826</option><option value="1825" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1825&collection=280">1825</option><option value="1824" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1824&collection=280">1824</option><option value="1823" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1823&collection=280">1823</option><option value="1822" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1822&collection=280">1822</option><option value="1821" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1821&collection=280">1821</option><option value="1820" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1820&collection=280">1820</option><option value="1819" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1819&collection=280">1819</option><option value="1818" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1818&collection=280">1818</option><option value="1817" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1817&collection=280">1817</option><option value="1816" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1816&collection=280">1816</option><option value="1815" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1815&collection=280">1815</option><option value="1814" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1814&collection=280">1814</option><option value="1813" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1813&collection=280">1813</option><option value="1812" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1812&collection=280">1812</option><option value="1811" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1811&collection=280">1811</option><option value="1809" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1809&collection=280">1809</option><option value="1808" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1808&collection=280">1808</option><option value="1807" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1807&collection=280">1807</option><option value="1806" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1806&collection=280">1806</option><option value="1804" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1804&collection=280">1804</option><option value="1802" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1802&collection=280">1802</option><option value="1801" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1801&collection=280">1801</option><option value="1800" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1800&collection=280">1800</option><option value="1799" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1799&collection=280">1799</option><option value="1798" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1798&collection=280">1798</option><option value="1797" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1797&collection=280">1797</option><option value="1796" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=40&advanced%5B0%5D%5Btype%5D=starts+with&advanced%5B0%5D%5Bterms%5D=1796&collection=280">1796</option></select></div>
+</div>
+<div id="facets-field-42" class="facets-container-vertical">
+<label for="">Format</label>
+<div class="select-arrow"><select id="42" class="facet" name="42"><option value="">Select...</option><option value="affidavit" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=affidavit&collection=280">affidavit</option><option value="apprenticeship" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=apprenticeship&collection=280">apprenticeship</option><option value="articles of incorporation" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=articles+of+incorporation&collection=280">articles of incorporation</option><option value="contract" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=contract&collection=280">contract</option><option value="correspondence" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=correspondence&collection=280">correspondence</option><option value="divorce" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=divorce&collection=280">divorce</option><option value="document" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=document&collection=280">document</option><option value="estate record" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=estate+record&collection=280">estate record</option><option value="financial document" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=financial+document&collection=280">financial document</option><option value="guardianship" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=guardianship&collection=280">guardianship</option><option value="inquest" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=inquest&collection=280">inquest</option><option value="land record" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=land+record&collection=280">land record</option><option value="legal document" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=legal+document&collection=280">legal document</option><option value="marriage record" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=marriage+record&collection=280">marriage record</option><option value="military record" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=military+record&collection=280">military record</option><option value="mortgage" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=mortgage&collection=280">mortgage</option><option value="report" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=report&collection=280">report</option><option value="slave bill of sale" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=slave+bill+of+sale&collection=280">slave bill of sale</option><option value="survey (land)" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=survey+%28land%29&collection=280">survey (land)</option><option value="will" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=42&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=will&collection=280">will</option></select></div>
+</div>
+<div id="facets-field-51" class="facets-container-vertical">
+<label for="">Type</label>
+<div class="select-arrow"><select id="51" class="facet" name="51"><option value="">Select...</option><option value="text" data-url="/items/browse?advanced%5B0%5D%5Belement_id%5D=51&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=text&collection=280">text</option></select></div>
+</div>
+<div id="facets-field-collection" class="facets-container-vertical">
+<label for="">Collection</label>
+<div class="select-cross"><select class="facet-selected" name="collection"><option value="" data-url="/items/browse?"> Remove filter...</option><option selected value="">Madison County, KY Miscellaneous Court Records Series</option></select></div>
+</div>
+<div id="facets-field-tags" class="facets-container-vertical">
+<label for="">Tags</label>
+<div class="select-arrow"><select class="facet" name="tag"><option value="">Select...</option><option value="871" data-url="/items/browse?collection=280&tags=AAD2019">AAD2019</option><option value="191" data-url="/items/browse?collection=280&tags=cemeteries">cemeteries</option><option value="498" data-url="/items/browse?collection=280&tags=Kirksville+KY">Kirksville KY</option><option value="3646" data-url="/items/browse?collection=280&tags=log+brands">log brands</option><option value="3638" data-url="/items/browse?collection=280&tags=Maple+Grove+Cemetery">Maple Grove Cemetery</option><option value="78" data-url="/items/browse?collection=280&tags=moonshine">moonshine</option><option value="1613" data-url="/items/browse?collection=280&tags=murders">murders</option><option value="3647" data-url="/items/browse?collection=280&tags=poor+house">poor house</option><option value="829" data-url="/items/browse?collection=280&tags=slavery">slavery</option></select></div>
+</div>
+		</form>
+	</div>
+</div>
+
+
+				<div id="sort-links">
+                <span class="sort-label">Sort by: </span><ul id="sort-links-list"><li  ><a href="/items/browse?collection=280&amp;sort_field=Dublin+Core%2CTitle" aria-label="Sort ascending Title" title="Sort ascending">Title <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/items/browse?collection=280&amp;sort_field=Dublin+Core%2CCreator" aria-label="Sort ascending Creator" title="Sort ascending">Creator <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/items/browse?collection=280&amp;sort_field=Dublin+Core%2CDate" aria-label="Sort ascending Date Created" title="Sort ascending">Date Created <span role="presentation" class="sort-icon"></span></a></li></ul>            </div>
+
+            <nav class="pagination-nav" aria-label="Pagination">
+    <div class="pag-btns">
+        
+        <span>
+            <form action="/items/browse" method="get" accept-charset="utf-8" style="display:inline">
+                <input type="hidden" name="collection" value="280" id="collection">Jump to page <input class="page_input" type="text" name="page" title="Current Page" value="1"> of 21 pages            </form>
+        </span>
+
+                <!-- Next page link -->
+        <span style="padding-left:.5em">
+                        <a rel="next" href="/items/browse?collection=280&amp;page=2" aria-label="Next Page">
+                <span class="pagination_next"></span>
+            </a>
+        </span>
+            </div>
+</nav>
+
+
+        </div>
+                        <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110149"><img src="https://digitalcollections.eku.edu/files/fullsize/39aa7f41c66484a35c81cb3c98255c0c.jpg" alt="1957-thompson, julias-p01.jpg" title="1957-thompson, julias-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110149" class="permalink">Coroner&#039;s Inquest - Julias Thompson</a></h3>
+
+                        <span class="identifier">1957-thompson, julias.jpg</span>
+                                    <span class="date">1957</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110148"><img src="https://digitalcollections.eku.edu/files/fullsize/8238bf14109142f6fa66596fbae3fc17.jpg" alt="1957-covington, thomas-p01.jpg" title="1957-covington, thomas-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110148" class="permalink">Coroner&#039;s Inquest - Thomas Covington</a></h3>
+
+                        <span class="identifier">1957-covington, thomas.jpg</span>
+                                    <span class="date">1957</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110146"><img src="https://digitalcollections.eku.edu/files/fullsize/2012bca3f00f01cb870e23f23685a0da.jpg" alt="1957-covington, johnetta, p01.jpg" title="1957-covington, johnetta, p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110146" class="permalink">Coroner&#039;s Inquest - Johnetta Covington</a></h3>
+
+                        <span class="identifier">1957-covington, johnetta, p01.jpg</span>
+                                    <span class="date">1957</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110145"><img src="https://digitalcollections.eku.edu/files/fullsize/763387a70c79bf212bba02c73a8c7970.jpg" alt="1956-whaley, arlie elmer-p01.jpg" title="1956-whaley, arlie elmer-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110145" class="permalink">Coroner&#039;s Inquest - Arlie Elmer Whaley</a></h3>
+
+                        <span class="identifier">1956-whaley, arlie elmer.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110144"><img src="https://digitalcollections.eku.edu/files/fullsize/4d459c53007080ecf9e266d12532a548.jpg" alt="1956-renfro, gilbert-p01.jpg" title="1956-renfro, gilbert-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110144" class="permalink">Coroner&#039;s Inquest - Gilbert Renfro</a></h3>
+
+                        <span class="identifier">1956-renfro, gilbert.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110143"><img src="https://digitalcollections.eku.edu/files/fullsize/11ce6bf48d185b50e5bd83336d4c74ee.jpg" alt="1956-osborne, anna clemmons-p01.jpg" title="1956-osborne, anna clemmons-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110143" class="permalink">Coroner&#039;s Inquest - Anna Clemmons Osborne</a></h3>
+
+                        <span class="identifier">1956-osborne, anna clemmons.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110142"><img src="https://digitalcollections.eku.edu/files/fullsize/143ac8a70c7f04657b911efa639098d5.jpg" alt="1956-mccaig, floyd malcom-p01.jpg" title="1956-mccaig, floyd malcom-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110142" class="permalink">Coroner&#039;s Inquest - Floyd Malcom McCaig</a></h3>
+
+                        <span class="identifier">1956-mccaig, floyd malcom.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110141"><img src="https://digitalcollections.eku.edu/files/fullsize/76683abc75a49e6bf175ca68af188e93.jpg" alt="1956-lovett, john-p01.jpg" title="1956-lovett, john-p01.jpg"></a>                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110141" class="permalink">Coroner&#039;s Inquest - John Lovett</a></h3>
+
+                        <span class="identifier">1956-lovett, john.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110140"><img src="https://digitalcollections.eku.edu/files/fullsize/b04480dadb5f187657903d7816f23dac.jpg" alt="1956-leace, william-p01.jpg" title="1956-leace, william-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110140" class="permalink">Coroner&#039;s Inquest - William Leace</a></h3>
+
+                        <span class="identifier">1956-leace, william.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110139"><img src="https://digitalcollections.eku.edu/files/fullsize/a74aaaff9547cb6d25fb4137b066c37c.jpg" alt="1956-himes, robert-p01.jpg" title="1956-himes, robert-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110139" class="permalink">Coroner&#039;s Inquest - Robert Himes</a></h3>
+
+                        <span class="identifier">1956-himes, robert.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110138"><img src="https://digitalcollections.eku.edu/files/fullsize/8fbb72a840406a50094436be6d8940b7.jpg" alt="1956-frye, pollis-p01.jpg" title="1956-frye, pollis-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110138" class="permalink">Coroner&#039;s Inquest - Pollis Frye</a></h3>
+
+                        <span class="identifier">1956-frye, pollis.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110137"><img src="https://digitalcollections.eku.edu/files/fullsize/d3a6c5431e6c0201cb215901cf733156.jpg" alt="1956-douglas, david newton-p01.jpg" title="1956-douglas, david newton-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110137" class="permalink">Coroner&#039;s Inquest - David Newton Douglas</a></h3>
+
+                        <span class="identifier">1956-douglas, david newton.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110135"><img src="https://digitalcollections.eku.edu/files/fullsize/5e378c0332aa1bcbddbdfc2ece386b1d.jpg" alt="1956-adams, bessie blevins-p01.jpg" title="1956-adams, bessie blevins-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110135" class="permalink">Coroner&#039;s Inquest - Bessie Blevins Adams</a></h3>
+
+                        <span class="identifier">1956-adams, bessie blevins.jpg</span>
+                                    <span class="date">1956</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110134"><img src="https://digitalcollections.eku.edu/files/fullsize/cedcfe17e3dc526e873d2d9f4045e27d.jpg" alt="1955-woolery, guy thurman-p01.jpg" title="1955-woolery, guy thurman-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110134" class="permalink">Coroner&#039;s Inquest - Guy Thurman Woolery</a></h3>
+
+                        <span class="identifier">1955-woolery, guy thurman.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110133"><img src="https://digitalcollections.eku.edu/files/fullsize/473bf185f57d9e448b1a6d7e07ea8304.jpg" alt="1955-woods, william-p01.jpg" title="1955-woods, william-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110133" class="permalink">Coroner&#039;s Inquest - William Woods</a></h3>
+
+                        <span class="identifier">1955-woods, william.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110132"><img src="https://digitalcollections.eku.edu/files/fullsize/a6c9726f5c7ea937385225e92a50f982.jpg" alt="1955-willis, william-p01.jpg" title="1955-willis, william-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110132" class="permalink">Coroner&#039;s Inquest - William Willis</a></h3>
+
+                        <span class="identifier">1955-willis, william.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110131"><img src="https://digitalcollections.eku.edu/files/fullsize/436897f0fe4f97f19e14f0fc0cb542db.jpg" alt="1955-tarpley, jess-p01.jpg" title="1955-tarpley, jess-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110131" class="permalink">Coroner&#039;s Inquest - Jess Tarpley</a></h3>
+
+                        <span class="identifier">1955-tarpley, jess.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110130"><img src="https://digitalcollections.eku.edu/files/fullsize/36a26774f5740144a2ac63e10ab56c0e.jpg" alt="1955-steen, lorena-p01.jpg" title="1955-steen, lorena-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110130" class="permalink">Coroner&#039;s Inquest - Lorena Steen</a></h3>
+
+                        <span class="identifier">1955-steen, lorena.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110129"><img src="https://digitalcollections.eku.edu/files/fullsize/60de391d8b6a04ddf36d204c5d148236.jpg" alt="1955-steen, amanuel-p01.jpg" title="1955-steen, amanuel-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110129" class="permalink">Coroner&#039;s Inquest - Amanuel Steen</a></h3>
+
+                        <span class="identifier">1955-steen, amanuel.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110128"><img src="https://digitalcollections.eku.edu/files/fullsize/42bf8f5fedcb415dd23b7e05ec136145.jpg" alt="1955-smith, james henry-p01.jpg" title="1955-smith, james henry-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110128" class="permalink">Coroner&#039;s Inquest - James Henry Smith</a></h3>
+
+                        <span class="identifier">1955-smith, james henry.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110127"><img src="https://digitalcollections.eku.edu/files/fullsize/86f6014e70f349106379f0c6e68c5c38.jpg" alt="1955-roop, carl lee-p01.jpg" title="1955-roop, carl lee-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110127" class="permalink">Coroner&#039;s Inquest - Carl Lee Roop</a></h3>
+
+                        <span class="identifier">1955-roop, carl lee.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110126"><img src="https://digitalcollections.eku.edu/files/fullsize/03e5cbde515e77cb15c160669927c0f8.jpg" alt="1955-roberts, paul-p01.jpg" title="1955-roberts, paul-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110126" class="permalink">Coroner&#039;s Inquest - Paul Roberts</a></h3>
+
+                        <span class="identifier">1955-roberts, paul.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110125"><img src="https://digitalcollections.eku.edu/files/fullsize/4a9bbc9d7ddbd1dca325668853631877.jpg" alt="1955-reynolds, lawson-p01.jpg" title="1955-reynolds, lawson-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110125" class="permalink">Coroner&#039;s Inquest - Lawson Reynolds</a></h3>
+
+                        <span class="identifier">1955-reynolds, lawson.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110124"><img src="https://digitalcollections.eku.edu/files/fullsize/b55b1712c2ff6864be55e37e9f65907b.jpg" alt="1955-ray, william harrison-p01.jpg" title="1955-ray, william harrison-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110124" class="permalink">Coroner&#039;s Inquest - William Harrison Ray</a></h3>
+
+                        <span class="identifier">1955-ray, william harrison.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110123"><img src="https://digitalcollections.eku.edu/files/fullsize/8245a8cb62e6672b21d18b7cb8340f85.jpg" alt="1955-poer, marvin-p01.jpg" title="1955-poer, marvin-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110123" class="permalink">Coroner&#039;s Inquest - Marvin Poer</a></h3>
+
+                        <span class="identifier">1955-poer, marvin.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110122"><img src="https://digitalcollections.eku.edu/files/fullsize/12b01c73dfaa7c3fd281ae036e7c77c2.jpg" alt="1955-palmer, jackie depmsey-p01.jpg" title="1955-palmer, jackie depmsey-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110122" class="permalink">Coroner&#039;s Inquest - Jackie Depmsey Palmer</a></h3>
+
+                        <span class="identifier">1955-palmer, jackie depmsey.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110121"><img src="https://digitalcollections.eku.edu/files/fullsize/5b08ac79b2f1339e80b818df9d3e9779.jpg" alt="1955-morris, elmer-p01.jpg" title="1955-morris, elmer-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110121" class="permalink">Coroner&#039;s Inquest - Elmer Morris</a></h3>
+
+                        <span class="identifier">1955-morris, elmer.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110120"><img src="https://digitalcollections.eku.edu/files/fullsize/b2697194ba7c0f4fef35254afbc8caa8.jpg" alt="1955-mchone, martha lou-p01.jpg" title="1955-mchone, martha lou-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110120" class="permalink">Coroner&#039;s Inquest - Martha Lou McHone</a></h3>
+
+                        <span class="identifier">1955-mchone, martha lou.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110119"><img src="https://digitalcollections.eku.edu/files/fullsize/34c9ff62f9f97da59043c64bdfa384bc.jpg" alt="1955-masters, garnett-p01.jpg" title="1955-masters, garnett-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110119" class="permalink">Coroner&#039;s Inquest - Garnett Masters</a></h3>
+
+                        <span class="identifier">1955-masters, garnett.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110118"><img src="https://digitalcollections.eku.edu/files/fullsize/2ad2a4538299854f83db7dba0d34100a.jpg" alt="1955-lovett, john-p02.jpg" title="1955-lovett, john-p02.jpg"></a>                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110118" class="permalink">Coroner&#039;s Inquest - John Lovett</a></h3>
+
+                        <span class="identifier">1955-lovett, john.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110117"><img src="https://digitalcollections.eku.edu/files/fullsize/88d56e3cc66cc2862525a9749f25e4b6.jpg" alt="1955-kennedy, gwendalyn-p01.jpg" title="1955-kennedy, gwendalyn-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110117" class="permalink">Coroner&#039;s Inquest - Gwendalyn Kennedy</a></h3>
+
+                        <span class="identifier">1955-kennedy, gwendalyn.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110116"><img src="https://digitalcollections.eku.edu/files/fullsize/c313a57b3bf18a2416b1411561df3d53.jpg" alt="1955-jones, pete-p01.jpg" title="1955-jones, pete-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110116" class="permalink">Coroner&#039;s Inquest - Pete Jones</a></h3>
+
+                        <span class="identifier">1955-jones, pete.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110115"><img src="https://digitalcollections.eku.edu/files/fullsize/b618aa45f399cd48e9708a27d54d0a5d.jpg" alt="1955-johnson, charlie-p01.jpg" title="1955-johnson, charlie-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110115" class="permalink">Coroner&#039;s Inquest - Charlie Johnson</a></h3>
+
+                        <span class="identifier">1955-johnson, charlie.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110114"><img src="https://digitalcollections.eku.edu/files/fullsize/17f4896054516330c8ef836533ad92f3.jpg" alt="1955-horn, mary-p01.jpg" title="1955-horn, mary-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110114" class="permalink">Coroner&#039;s Inquest - Mary Horn</a></h3>
+
+                        <span class="identifier">1955-horn, mary.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110113"><img src="https://digitalcollections.eku.edu/files/fullsize/18dbc2540cbf22dbf94218f1f571394b.jpg" alt="1955-hill, henry-p01.jpg" title="1955-hill, henry-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110113" class="permalink">Coroner&#039;s Inquest - Henry Hill</a></h3>
+
+                        <span class="identifier">1955-hill, henry.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110112"><img src="https://digitalcollections.eku.edu/files/fullsize/2bc07931bc940d6049e2cf2688d710e0.jpg" alt="1955-hall, byron brooks-p01.jpg" title="1955-hall, byron brooks-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110112" class="permalink">Coroner&#039;s Inquest - Byron Brooks Hall</a></h3>
+
+                        <span class="identifier">1955-hall, byron brooks.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110111"><img src="https://digitalcollections.eku.edu/files/fullsize/70288616ff81221f6868c047cb707eb1.jpg" alt="1955-fox, george-p01.jpg" title="1955-fox, george-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110111" class="permalink">Coroner&#039;s Inquest - George Fox</a></h3>
+
+                        <span class="identifier">1955-fox, george.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110110"><img src="https://digitalcollections.eku.edu/files/fullsize/c684c844b14e3a4852aff5fab769753a.jpg" alt="1955-ellis, roxie louise-p01.jpg" title="1955-ellis, roxie louise-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110110" class="permalink">Coroner&#039;s Inquest - Roxie Louise Ellis</a></h3>
+
+                        <span class="identifier">1955-ellis, roxie louise.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110109"><img src="https://digitalcollections.eku.edu/files/fullsize/2394a179a03406a8b26d3e6919e74242.jpg" alt="1955-edison, olivia-p01.jpg" title="1955-edison, olivia-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110109" class="permalink">Coroner&#039;s Inquest - Olivia Edison</a></h3>
+
+                        <span class="identifier">1955-edison, olivia.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110108"><img src="https://digitalcollections.eku.edu/files/fullsize/1ae025d6b75fce97b08b19c072bc1821.jpg" alt="1955-collins, nannie-p01.jpg" title="1955-collins, nannie-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110108" class="permalink">Coroner&#039;s Inquest - Nannie Collins</a></h3>
+
+                        <span class="identifier">1955-collins, nannie.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110107"><img src="https://digitalcollections.eku.edu/files/fullsize/c2baed440d97837e3fc58b30cd43470d.jpg" alt="1955-chestnut, robert lee-p01.jpg" title="1955-chestnut, robert lee-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110107" class="permalink">Coroner&#039;s Inquest - Robert Lee Chestnut</a></h3>
+
+                        <span class="identifier">1955-chestnut, robert lee.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110106"><img src="https://digitalcollections.eku.edu/files/fullsize/2d7c9ba879d3651a80b7592756166508.jpg" alt="1955-chandler, sadie-p01.jpg" title="1955-chandler, sadie-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110106" class="permalink">Coroner&#039;s Inquest - Sadie Chandler</a></h3>
+
+                        <span class="identifier">1955-chandler, sadie.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110105"><img src="https://digitalcollections.eku.edu/files/fullsize/2c84726f9aea295e5a0c59ef869f0d10.jpg" alt="1955-carpenter, julia-p01.jpg" title="1955-carpenter, julia-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110105" class="permalink">Coroner&#039;s Inquest - Julia Carpenter</a></h3>
+
+                        <span class="identifier">1955-carpenter, julia.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110104"><img src="https://digitalcollections.eku.edu/files/fullsize/0034222f7af2260b06039ff45d9bf029.jpg" alt="1955-beasley, james-p01.jpg" title="1955-beasley, james-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110104" class="permalink">Coroner&#039;s Inquest - James Beasley</a></h3>
+
+                        <span class="identifier">1955-beasley, james.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110103"><img src="https://digitalcollections.eku.edu/files/fullsize/b6be90922dbf1696f2fa96e66568bf07.jpg" alt="1955-barnett, parolee ballew-p01.jpg" title="1955-barnett, parolee ballew-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110103" class="permalink">Coroner&#039;s Inquest - Parolee Ballew Barnett</a></h3>
+
+                        <span class="identifier">1955-barnett, parolee ballew.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110102"><img src="https://digitalcollections.eku.edu/files/fullsize/acc67461393a3c9dca86db04651bc717.jpg" alt="1955-alexander, etta myree-p01.jpg" title="1955-alexander, etta myree-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110102" class="permalink">Coroner&#039;s Inquest - Etta Myree Alexander</a></h3>
+
+                        <span class="identifier">1955-alexander, etta myree.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110101"><img src="https://digitalcollections.eku.edu/files/fullsize/87f0860af21ecdf02e39c928309cdcf9.jpg" alt="1955-abney, sherman lewis-p01.jpg" title="1955-abney, sherman lewis-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110101" class="permalink">Coroner&#039;s Inquest - Sherman Lewis Abney</a></h3>
+
+                        <span class="identifier">1955-abney, sherman lewis.jpg</span>
+                                    <span class="date">1955</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110100"><img src="https://digitalcollections.eku.edu/files/fullsize/79de67e92f308bb77a53222c4b048a4c.jpg" alt="1954-woods, arch-p01.jpg" title="1954-woods, arch-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110100" class="permalink">Coroner&#039;s Inquest - Arch Woods</a></h3>
+
+                        <span class="identifier">1954-woods, arch.jpg</span>
+                                    <span class="date">1954</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110099"><img src="https://digitalcollections.eku.edu/files/fullsize/531d6a7dc6244f95806421cf0bc2ef87.jpg" alt="1954-white, wallace-p01.jpg" title="1954-white, wallace-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110099" class="permalink">Coroner&#039;s Inquest - Wallace White</a></h3>
+
+                        <span class="identifier">1954-white, wallace.jpg</span>
+                                    <span class="date">1954</span>
+            
+            
+        </div>
+    </div>
+                <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/110098"><img src="https://digitalcollections.eku.edu/files/fullsize/25becb6c76f1b376f908eabaaabc26cd.jpg" alt="1954-webb, levi-p01.jpg" title="1954-webb, levi-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/110098" class="permalink">Coroner&#039;s Inquest - Levi Webb</a></h3>
+
+                        <span class="identifier">1954-webb, levi.jpg</span>
+                                    <span class="date">1954</span>
+            
+            
+        </div>
+    </div>
+                <nav class="pagination-nav" aria-label="Pagination">
+    <div class="pag-btns">
+        
+        <span>
+            <form action="/items/browse" method="get" accept-charset="utf-8" style="display:inline">
+                <input type="hidden" name="collection" value="280" id="collection">Jump to page <input class="page_input" type="text" name="page" title="Current Page" value="1"> of 21 pages            </form>
+        </span>
+
+                <!-- Next page link -->
+        <span style="padding-left:.5em">
+                        <a rel="next" href="/items/browse?collection=280&amp;page=2" aria-label="Next Page">
+                <span class="pagination_next"></span>
+            </a>
+        </span>
+            </div>
+</nav>
+
+    </div>
+</div>
+
+        </article>
+
+        <footer role="contentinfo">
+
+            <div id="footer-text" style="text-align: center;">
+                <div id="footer-bar">
+                    <a href="https://archives.eku.edu/">Special Collection & Archives</a> | <a href="tel:859-622-1790">859-622-1792</a> | <a href="https://www.google.com/maps/place/Eastern+Kentucky+University+Libraries/@37.74123,-84.300923,15z/data=!4m2!3m1!1s0x0:0x5c8b3d032fc4b782">126 Libraries Complex Crabbe Library Richmond, KY 40475</a> | <a href="https://archives.eku.edu/contact-us">Contact Us</a> | <a href="https://archives.eku.edu/about-us">About Us</a> | <a href="https://digitalcollections.eku.edu/admin/users/login">Staff Login</a>
+                </div>
+            </div>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLL31VC0WS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HLL31VC0WS');
+</script>
+            
+        </footer>
+
+    </div><!-- end wrap -->
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!---->
+<!doctype html public "-//W3C//DTD XHTML 1.0 Transitional//EN" 
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd" >
+<html>
+  <!--- AnalyticsEditor: Inserted javascript below //--->
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PWZWDXN');</script>
+<!-- End Google Tag Manager -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-118075789-1">
+</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){
+dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', 'UA-118075789-1');
+</script>
+
+		<title>West Virginia Vital Research Records - Marriage Records Search</title>
+
+		<meta content="False" name="vs_showGrid">
+		<meta content="Microsoft Visual Studio .NET 7.1" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<!-- TemplateBeginEditable name="head" -->
+		<!-- Might have to change href to be relative to location of the file --><link href="../wvculture.css" type="text/css" rel="stylesheet">
+		<link href="../print.css" media="print" type="text/css" rel="stylesheet">
+		<!-- TemplateEndEditable -->
+  </head>
+	<body onLoad="preload();init();" ms_positioning="GridLayout">
+		<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWZWDXN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+		<a accesskey="s" href="#start"><img src="../images/Gif/pixel.gif" width="0" height="0" alt="Skip Navigation" border="0"></a>
+		<!-- TemplateBeginEditable name="EditRegion4" -->
+		<noscript>
+			<div class="center_content"><a href="../../../index.html">Home</a> | <a href="../../../history/index.html">
+					Archives &amp; History</a> | <a href="../../../arts/index.html">Arts</a> | <a href="../../../shpo/index.html">
+					Historic Preservation</a> | <a href="../../../museum/index.html">Museums</a>
+				<hr>
+				<a href="../../../events.aspx">Calendar of Events</a> | <a href="../../../education.html">
+					Education</a> | <a href="../../../exhibits.html">Exhibits</a> | <a href="../../../grants.html">
+					Grants</a> | <a href="../../../p_and_p.html">Products &amp; Publications</a>
+				| <a href="../../../agency/index.html">The Agency</a> | <a href="../../../tech_assist.html">
+					Technical Assistance</a> | <a href="../../../sites/where_we_are.html">Where We 
+					Are</a>
+				<form action="../../../search.aspx" method="get">
+					<input style="Z-INDEX: 102; WIDTH: 135px" type="text" value="Search Here..." name="Terms">
+					&nbsp;&nbsp;&nbsp;&nbsp;<select style="WIDTH: 140px" name="Area"><option selected>Entire 
+							Site</option>
+						<option>Arts</option>
+						<option value="history">Archives &amp; History</option>
+						<option value="goldenseal">Goldenseal</option>
+						<option value="shpo">Historic Preservation</option>
+						<option value="Museum">Museums</option>
+					</select>
+					&nbsp;&nbsp;&nbsp;&nbsp;<input onClick="" type="submit" value="Search"><br>
+					Comments or Questions about our site? <a href="mailto:webmaster@wvculture.org">E-Mail 
+						our Webmaster</a>
+					<hr>
+				</form>
+			</div>
+		</noscript> <!-- TemplateBeginEditable name="EditRegion4" -->
+		<script language="javascript" type="text/javascript" src="../Menu/framework.js"></script>
+		<script language="javascript" type="text/javascript" src="../Menu/rollover.js"></script>
+		<script language="javascript" type="text/javascript" src="../Menu/menu.js"></script>
+		<script language="javascript" type="text/javascript">var _version = 'Pre 1.2';</script>
+		<script language="javascript" type="text/javascript" src="../Menu/layer.js"></script>
+		<!-- TemplateEndEditable -->
+		<form name="Form1" method="post" action="va_mcsearch.aspx" id="Form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTUzNTk0MDM1MQ9kFgICAg9kFgoCCQ8QDxYCHgtfIURhdGFCb3VuZGdkEBU4A0FsbAdCYXJib3VyCEJlcmtlbGV5BUJvb25lB0JyYXh0b24GQnJvb2tlBkNhYmVsbAdDYWxob3VuBENsYXkJRG9kZHJpZGdlB0ZheWV0dGUGR2lsbWVyBUdyYW50CkdyZWVuYnJpZXIJSGFtcHNoaXJlB0hhbmNvY2sFSGFyZHkISGFycmlzb24HSmFja3NvbglKZWZmZXJzb24HS2FuYXdoYQVMZXdpcwdMaW5jb2xuBUxvZ2FuBk1hcmlvbghNYXJzaGFsbAVNYXNvbghNY0Rvd2VsbAZNZXJjZXIHTWluZXJhbAVNaW5nbwpNb25vbmdhbGlhBk1vbnJvZQZNb3JnYW4ITmljaG9sYXMET2hpbwlQZW5kbGV0b24JUGxlYXNhbnRzClBvY2Fob250YXMHUHJlc3RvbgZQdXRuYW0HUmFsZWlnaAhSYW5kb2xwaAdSaXRjaGllBVJvYW5lB1N1bW1lcnMGVGF5bG9yBlR1Y2tlcgVUeWxlcgZVcHNodXIFV2F5bmUHV2Vic3RlcgZXZXR6ZWwEV2lydARXb29kB1d5b21pbmcVOANBbGwHQmFyYm91cghCZXJrZWxleQVCb29uZQdCcmF4dG9uBkJyb29rZQZDYWJlbGwHQ2FsaG91bgRDbGF5CURvZGRyaWRnZQdGYXlldHRlBkdpbG1lcgVHcmFudApHcmVlbmJyaWVyCUhhbXBzaGlyZQdIYW5jb2NrBUhhcmR5CEhhcnJpc29uB0phY2tzb24JSmVmZmVyc29uB0thbmF3aGEFTGV3aXMHTGluY29sbgVMb2dhbgZNYXJpb24ITWFyc2hhbGwFTWFzb24ITWNEb3dlbGwGTWVyY2VyB01pbmVyYWwFTWluZ28KTW9ub25nYWxpYQZNb25yb2UGTW9yZ2FuCE5pY2hvbGFzBE9oaW8JUGVuZGxldG9uCVBsZWFzYW50cwpQb2NhaG9udGFzB1ByZXN0b24GUHV0bmFtB1JhbGVpZ2gIUmFuZG9scGgHUml0Y2hpZQVSb2FuZQdTdW1tZXJzBlRheWxvcgZUdWNrZXIFVHlsZXIGVXBzaHVyBVdheW5lB1dlYnN0ZXIGV2V0emVsBFdpcnQEV29vZAdXeW9taW5nFCsDOGdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZGQCCw8QDxYCHwBnZBAVwQEDQWxsBDE3ODAEMTc4MQQxNzgyBDE3ODMEMTc4NAQxNzg1BDE3ODYEMTc4NwQxNzg4BDE3ODkEMTc5MAQxNzkxBDE3OTIEMTc5MwQxNzk0BDE3OTUEMTc5NgQxNzk3BDE3OTgEMTc5OQQxODAwBDE4MDEEMTgwMgQxODAzBDE4MDQEMTgwNQQxODA2BDE4MDcEMTgwOAQxODA5BDE4MTAEMTgxMQQxODEyBDE4MTMEMTgxNAQxODE1BDE4MTYEMTgxNwQxODE4BDE4MTkEMTgyMAQxODIxBDE4MjIEMTgyMwQxODI0BDE4MjUEMTgyNgQxODI3BDE4MjgEMTgyOQQxODMwBDE4MzEEMTgzMgQxODMzBDE4MzQEMTgzNQQxODM2BDE4MzcEMTgzOAQxODM5BDE4NDAEMTg0MQQxODQyBDE4NDMEMTg0NAQxODQ1BDE4NDYEMTg0NwQxODQ4BDE4NDkEMTg1MAQxODUxBDE4NTIEMTg1MwQxODU0BDE4NTUEMTg1NgQxODU3BDE4NTgEMTg1OQQxODYwBDE4NjEEMTg2MgQxODYzBDE4NjQEMTg2NQQxODY2BDE4NjcEMTg2OAQxODY5BDE4NzAEMTg3MQQxODcyBDE4NzMEMTg3NAQxODc1BDE4NzYEMTg3NwQxODc4BDE4NzkEMTg4MAQxODgxBDE4ODIEMTg4MwQxODg0BDE4ODUEMTg4NgQxODg3BDE4ODgEMTg4OQQxODkwBDE4OTEEMTg5MgQxODkzBDE4OTQEMTg5NQQxODk2BDE4OTcEMTg5OAQxODk5BDE5MDAEMTkwMQQxOTAyBDE5MDMEMTkwNAQxOTA1BDE5MDYEMTkwNwQxOTA4BDE5MDkEMTkxMAQxOTExBDE5MTIEMTkxMwQxOTE0BDE5MTUEMTkxNgQxOTE3BDE5MTgEMTkxOQQxOTIwBDE5MjEEMTkyMgQxOTIzBDE5MjQEMTkyNQQxOTI2BDE5MjcEMTkyOAQxOTI5BDE5MzAEMTkzMQQxOTMyBDE5MzMEMTkzNAQxOTM1BDE5MzYEMTkzNwQxOTM4BDE5MzkEMTk0MAQxOTQxBDE5NDIEMTk0MwQxOTQ0BDE5NDUEMTk0NgQxOTQ3BDE5NDgEMTk0OQQxOTUwBDE5NTEEMTk1MgQxOTUzBDE5NTQEMTk1NQQxOTU2BDE5NTcEMTk1OAQxOTU5BDE5NjAEMTk2MQQxOTYyBDE5NjMEMTk2NAQxOTY1BDE5NjYEMTk2NwQxOTY4BDE5NjkEMTk3MAQxOTcxFcEBA0FsbAQxNzgwBDE3ODEEMTc4MgQxNzgzBDE3ODQEMTc4NQQxNzg2BDE3ODcEMTc4OAQxNzg5BDE3OTAEMTc5MQQxNzkyBDE3OTMEMTc5NAQxNzk1BDE3OTYEMTc5NwQxNzk4BDE3OTkEMTgwMAQxODAxBDE4MDIEMTgwMwQxODA0BDE4MDUEMTgwNgQxODA3BDE4MDgEMTgwOQQxODEwBDE4MTEEMTgxMgQxODEzBDE4MTQEMTgxNQQxODE2BDE4MTcEMTgxOAQxODE5BDE4MjAEMTgyMQQxODIyBDE4MjMEMTgyNAQxODI1BDE4MjYEMTgyNwQxODI4BDE4MjkEMTgzMAQxODMxBDE4MzIEMTgzMwQxODM0BDE4MzUEMTgzNgQxODM3BDE4MzgEMTgzOQQxODQwBDE4NDEEMTg0MgQxODQzBDE4NDQEMTg0NQQxODQ2BDE4NDcEMTg0OAQxODQ5BDE4NTAEMTg1MQQxODUyBDE4NTMEMTg1NAQxODU1BDE4NTYEMTg1NwQxODU4BDE4NTkEMTg2MAQxODYxBDE4NjIEMTg2MwQxODY0BDE4NjUEMTg2NgQxODY3BDE4NjgEMTg2OQQxODcwBDE4NzEEMTg3MgQxODczBDE4NzQEMTg3NQQxODc2BDE4NzcEMTg3OAQxODc5BDE4ODAEMTg4MQQxODgyBDE4ODMEMTg4NAQxODg1BDE4ODYEMTg4NwQxODg4BDE4ODkEMTg5MAQxODkxBDE4OTIEMTg5MwQxODk0BDE4OTUEMTg5NgQxODk3BDE4OTgEMTg5OQQxOTAwBDE5MDEEMTkwMgQxOTAzBDE5MDQEMTkwNQQxOTA2BDE5MDcEMTkwOAQxOTA5BDE5MTAEMTkxMQQxOTEyBDE5MTMEMTkxNAQxOTE1BDE5MTYEMTkxNwQxOTE4BDE5MTkEMTkyMAQxOTIxBDE5MjIEMTkyMwQxOTI0BDE5MjUEMTkyNgQxOTI3BDE5MjgEMTkyOQQxOTMwBDE5MzEEMTkzMgQxOTMzBDE5MzQEMTkzNQQxOTM2BDE5MzcEMTkzOAQxOTM5BDE5NDAEMTk0MQQxOTQyBDE5NDMEMTk0NAQxOTQ1BDE5NDYEMTk0NwQxOTQ4BDE5NDkEMTk1MAQxOTUxBDE5NTIEMTk1MwQxOTU0BDE5NTUEMTk1NgQxOTU3BDE5NTgEMTk1OQQxOTYwBDE5NjEEMTk2MgQxOTYzBDE5NjQEMTk2NQQxOTY2BDE5NjcEMTk2OAQxOTY5BDE5NzAEMTk3MRQrA8EBZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2RkAg0PEGQQFQYFRXhhY3QBMQEyATMBNAE1FQYFRXhhY3QBMQEyATMBNAE1FCsDBmdnZ2dnZ2RkAh0PDxYCHgRUZXh0ZWRkAh8PDxYCHwEF/xA8YnI+PGI+QmFyYm91cjo8L2I+IDE4NDMgLSAxODQ5LCAxODUzIC0gMTk2OSA8YnI+PGI+QmVya2VsZXk6PC9iPiAxNzgwIC0gMTg1NiwgMTg1OCwgMTg2MiAtIDE5NzAgPGJyPjxiPkJvb25lOjwvYj4gMTg2NSAtIDE5NjggPGJyPjxiPkJyYXh0b246PC9iPiAxODM2IC0gMTg0NywgMTg2NSAtIDE5NjcgPGJyPjxiPkJyb29rZTo8L2I+IDE3OTcsIDE3OTkgLSAxODMzLCAxODM1IC0gMTk3MSA8YnI+PGI+Q2FiZWxsOjwvYj4gMTgwOSAtIDE5NjggPGJyPjxiPkNhbGhvdW46PC9iPiAxODU2IC0gMTk2OSA8YnI+PGI+Q2xheTo8L2I+IDE4NTggLSAxOTY5IDxicj48Yj5Eb2RkcmlkZ2U6PC9iPiAxODQ1IC0gMTk3MCA8YnI+PGI+RmF5ZXR0ZTo8L2I+IDE4MzAgLSAxODU0LCAxODU3LCAxODYxLCAxODY0IC0gMTk2OCA8YnI+PGI+R2lsbWVyOjwvYj4gMTg0NSAtIDE4NDcsIDE4NDkgLSAxOTY5IDxicj48Yj5HcmFudDo8L2I+IDE4NjYgLSAxOTY5IDxicj48Yj5HcmVlbmJyaWVyOjwvYj4gMTc4MSAtIDE5NjkgPGJyPjxiPkhhbXBzaGlyZTo8L2I+IDE4MjQgLSAxODI4LCAxODYzLCAxODY1IC0gMTk3MCA8YnI+PGI+SGFuY29jazo8L2I+IDE4NTQgLSAxODczLCAxODgwIC0gMTk3MSA8YnI+PGI+SGFyZHk6PC9iPiAxNzkyLCAxNzk1IC0gMTc5NiwgMTc5OSwgMTgwMSAtIDE4NDIsIDE4NDQgLSAxODQ3LCAxODQ5IC0gMTg1MSwgMTg1MyAtIDE5NzAgPGJyPjxiPkhhcnJpc29uOjwvYj4gMTc4NCAtIDE5NzAgPGJyPjxiPkphY2tzb246PC9iPiAxODMwIC0gMTk2OCA8YnI+PGI+SmVmZmVyc29uOjwvYj4gMTgwMiAtIDE5NzAgPGJyPjxiPkthbmF3aGE6PC9iPiAxNzg5LCAxNzkyIC0gMTc5NywgMTgwMCwgMTgwMiAtIDE5MjksIDE5MzYsIDE5NDAgLSAxOTY3IDxicj48Yj5MZXdpczo8L2I+IDE4MTcgLSAxOTY5IDxicj48Yj5MaW5jb2xuOjwvYj4gMTg4OSwgMTg5NSAtIDE5MjkgPGJyPjxiPkxvZ2FuOjwvYj4gMTg1MyAtIDE4NjAsIDE4NjgsIDE4NzMgLSAxOTY5IDxicj48Yj5NYXJpb246PC9iPiAxODQyIC0gMTk3MCA8YnI+PGI+TWFyc2hhbGw6PC9iPiAxODM1IC0gMTk3MCA8YnI+PGI+TWFzb246PC9iPiAxODA2IC0gMTgxMiwgMTgxNCAtIDE4NTQsIDE4NjEgLSAxOTY5IDxicj48Yj5NY0Rvd2VsbDo8L2I+IDE4NjUgLSAxOTY5IDxicj48Yj5NZXJjZXI6PC9iPiAxODU0IC0gMTk2NyA8YnI+PGI+TWluZXJhbDo8L2I+IDE4NjYgLSAxOTY5IDxicj48Yj5NaW5nbzo8L2I+IDE4OTUgLSAxOTI2IDxicj48Yj5Nb25vbmdhbGlhOjwvYj4gMTc5NCAtIDE5NjEgPGJyPjxiPk1vbnJvZTo8L2I+IDE3OTkgLSAxOTY5IDxicj48Yj5Nb3JnYW46PC9iPiAxODIwIC0gMTk2OSA8YnI+PGI+TmljaG9sYXM6PC9iPiAxODE3IC0gMTgzMywgMTgzNyAtIDE4NDMsIDE4NDcsIDE4NDksIDE4NTMgLSAxODYxLCAxODY0IC0gMTg2OSwgMTg3MyAtIDE5NjkgPGJyPjxiPk9oaW86PC9iPiAxNzkwIC0gMTk3MSA8YnI+PGI+UGVuZGxldG9uOjwvYj4gMTc5OSAtIDE5NzAgPGJyPjxiPlBsZWFzYW50czo8L2I+IDE4NTMgLSAxOTcwIDxicj48Yj5Qb2NhaG9udGFzOjwvYj4gMTgyMiAtIDE5NjkgPGJyPjxiPlByZXN0b246PC9iPiAxODY2LCAxODY5IC0gMTk3MCA8YnI+PGI+UHV0bmFtOjwvYj4gMTg0OCAtIDE5NjggPGJyPjxiPlJhbGVpZ2g6PC9iPiAxODUwIC0gMTg1NCwgMTg5MCAtIDE5NjkgPGJyPjxiPlJhbmRvbHBoOjwvYj4gMTc4NyAtIDE5NjkgPGJyPjxiPlJpdGNoaWU6PC9iPiAxODQzIC0gMTk3MCA8YnI+PGI+Um9hbmU6PC9iPiAxODU2IC0gMTg1NywgMTg1OSAtIDE5NjcgPGJyPjxiPlN1bW1lcnM6PC9iPiAxODcxIC0gMTk2OSA8YnI+PGI+VGF5bG9yOjwvYj4gMTg1MyAtIDE5NzAgPGJyPjxiPlR1Y2tlcjo8L2I+IDE4NTYgLSAxOTY5IDxicj48Yj5UeWxlcjo8L2I+IDE4MTUgLSAxOTcwIDxicj48Yj5VcHNodXI6PC9iPiAxODUzIC0gMTk3MCA8YnI+PGI+V2F5bmU6PC9iPiAxODU0IC0gMTg2MiwgMTg2NSAtIDE5NzAgPGJyPjxiPldlYnN0ZXI6PC9iPiAxODg4IC0gMTk2OSA8YnI+PGI+V2V0emVsOjwvYj4gMTg0OSwgMTg1NCAtIDE5NzAgPGJyPjxiPldpcnQ6PC9iPiAxODQ4IC0gMTg2MSwgMTg2MyAtIDE5NzAgPGJyPjxiPldvb2Q6PC9iPiAxODAxIC0gMTk2OSA8YnI+PGI+V3lvbWluZzo8L2I+IDE4NTAgLSAxODUxLCAxODU0IC0gMTk2OCBkZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WCAUVRXhhY3RNYXRjaFJhZGlvQnV0dG9uBRJTaW1pbGFyUmFkaW9CdXR0b24FElNpbWlsYXJSYWRpb0J1dHRvbgUMUmFkaW9CdXR0b24xBQxSYWRpb0J1dHRvbjIFDFJhZGlvQnV0dG9uMgUMUmFkaW9CdXR0b24zBQxSYWRpb0J1dHRvbjMh6K/Rqm/TpZ1wB331DhcCb0pfqA==" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D9C995A2" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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" />
+			<table cellSpacing="0" cellPadding="0" border="0" style="PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px">
+				<tr>
+					<td class="vrr">Search Marriage Records...
+						<table id="Table1" cellSpacing="0" cellPadding="0" border="0">
+<!--<tr><td><br /><b>Due to network updates, the website and Vital Records databases may occasionally be inaccessible this weekend.</b></td></tr>-->
+							<tr>
+								<td class="vrrlayout">
+									<br>Groom's Last Name<br>
+									<input name="GroomsLastNameTextBox" type="text" id="GroomsLastNameTextBox" tabindex="1" /></td>
+								<td class="vrrlayout">
+									<br>Groom's First Name<br>
+									<input name="GroomsFirstNameTextBox" type="text" id="GroomsFirstNameTextBox" tabindex="2" /></td>
+							</tr>
+							<tr>
+								<td class="vrrlayout">
+									Bride's Last Name<br>
+									<input name="BridesLastNameTextBox" type="text" id="BridesLastNameTextBox" tabindex="3" /></td>
+								<td class="vrrlayout">
+									Bride's First Name<br>
+									<input name="BridesFirstNameTextBox" type="text" id="BridesFirstNameTextBox" tabindex="4" /></td>
+							</tr>
+							<tr>
+								<td class="vrrlayout" colspan="2">
+									County:&nbsp;
+									<select name="CountyDropDownList" id="CountyDropDownList" tabindex="5">
+	<option value="All">All</option>
+	<option value="Barbour">Barbour</option>
+	<option value="Berkeley">Berkeley</option>
+	<option value="Boone">Boone</option>
+	<option value="Braxton">Braxton</option>
+	<option value="Brooke">Brooke</option>
+	<option value="Cabell">Cabell</option>
+	<option value="Calhoun">Calhoun</option>
+	<option value="Clay">Clay</option>
+	<option value="Doddridge">Doddridge</option>
+	<option value="Fayette">Fayette</option>
+	<option value="Gilmer">Gilmer</option>
+	<option value="Grant">Grant</option>
+	<option value="Greenbrier">Greenbrier</option>
+	<option value="Hampshire">Hampshire</option>
+	<option value="Hancock">Hancock</option>
+	<option value="Hardy">Hardy</option>
+	<option value="Harrison">Harrison</option>
+	<option value="Jackson">Jackson</option>
+	<option value="Jefferson">Jefferson</option>
+	<option value="Kanawha">Kanawha</option>
+	<option value="Lewis">Lewis</option>
+	<option value="Lincoln">Lincoln</option>
+	<option value="Logan">Logan</option>
+	<option value="Marion">Marion</option>
+	<option value="Marshall">Marshall</option>
+	<option value="Mason">Mason</option>
+	<option value="McDowell">McDowell</option>
+	<option value="Mercer">Mercer</option>
+	<option value="Mineral">Mineral</option>
+	<option value="Mingo">Mingo</option>
+	<option value="Monongalia">Monongalia</option>
+	<option value="Monroe">Monroe</option>
+	<option value="Morgan">Morgan</option>
+	<option value="Nicholas">Nicholas</option>
+	<option value="Ohio">Ohio</option>
+	<option value="Pendleton">Pendleton</option>
+	<option value="Pleasants">Pleasants</option>
+	<option value="Pocahontas">Pocahontas</option>
+	<option value="Preston">Preston</option>
+	<option value="Putnam">Putnam</option>
+	<option value="Raleigh">Raleigh</option>
+	<option value="Randolph">Randolph</option>
+	<option value="Ritchie">Ritchie</option>
+	<option value="Roane">Roane</option>
+	<option value="Summers">Summers</option>
+	<option value="Taylor">Taylor</option>
+	<option value="Tucker">Tucker</option>
+	<option value="Tyler">Tyler</option>
+	<option value="Upshur">Upshur</option>
+	<option value="Wayne">Wayne</option>
+	<option value="Webster">Webster</option>
+	<option value="Wetzel">Wetzel</option>
+	<option value="Wirt">Wirt</option>
+	<option value="Wood">Wood</option>
+	<option value="Wyoming">Wyoming</option>
+
+</select></td>
+							</tr>
+							<tr>
+								<td class="vrrlayout" colspan="2">
+									 
+									Year of Marriage:&nbsp;
+									<select name="YearDropDownList" id="YearDropDownList" tabindex="6">
+	<option value="All">All</option>
+	<option value="1780">1780</option>
+	<option value="1781">1781</option>
+	<option value="1782">1782</option>
+	<option value="1783">1783</option>
+	<option value="1784">1784</option>
+	<option value="1785">1785</option>
+	<option value="1786">1786</option>
+	<option value="1787">1787</option>
+	<option value="1788">1788</option>
+	<option value="1789">1789</option>
+	<option value="1790">1790</option>
+	<option value="1791">1791</option>
+	<option value="1792">1792</option>
+	<option value="1793">1793</option>
+	<option value="1794">1794</option>
+	<option value="1795">1795</option>
+	<option value="1796">1796</option>
+	<option value="1797">1797</option>
+	<option value="1798">1798</option>
+	<option value="1799">1799</option>
+	<option value="1800">1800</option>
+	<option value="1801">1801</option>
+	<option value="1802">1802</option>
+	<option value="1803">1803</option>
+	<option value="1804">1804</option>
+	<option value="1805">1805</option>
+	<option value="1806">1806</option>
+	<option value="1807">1807</option>
+	<option value="1808">1808</option>
+	<option value="1809">1809</option>
+	<option value="1810">1810</option>
+	<option value="1811">1811</option>
+	<option value="1812">1812</option>
+	<option value="1813">1813</option>
+	<option value="1814">1814</option>
+	<option value="1815">1815</option>
+	<option value="1816">1816</option>
+	<option value="1817">1817</option>
+	<option value="1818">1818</option>
+	<option value="1819">1819</option>
+	<option value="1820">1820</option>
+	<option value="1821">1821</option>
+	<option value="1822">1822</option>
+	<option value="1823">1823</option>
+	<option value="1824">1824</option>
+	<option value="1825">1825</option>
+	<option value="1826">1826</option>
+	<option value="1827">1827</option>
+	<option value="1828">1828</option>
+	<option value="1829">1829</option>
+	<option value="1830">1830</option>
+	<option value="1831">1831</option>
+	<option value="1832">1832</option>
+	<option value="1833">1833</option>
+	<option value="1834">1834</option>
+	<option value="1835">1835</option>
+	<option value="1836">1836</option>
+	<option value="1837">1837</option>
+	<option value="1838">1838</option>
+	<option value="1839">1839</option>
+	<option value="1840">1840</option>
+	<option value="1841">1841</option>
+	<option value="1842">1842</option>
+	<option value="1843">1843</option>
+	<option value="1844">1844</option>
+	<option value="1845">1845</option>
+	<option value="1846">1846</option>
+	<option value="1847">1847</option>
+	<option value="1848">1848</option>
+	<option value="1849">1849</option>
+	<option value="1850">1850</option>
+	<option value="1851">1851</option>
+	<option value="1852">1852</option>
+	<option value="1853">1853</option>
+	<option value="1854">1854</option>
+	<option value="1855">1855</option>
+	<option value="1856">1856</option>
+	<option value="1857">1857</option>
+	<option value="1858">1858</option>
+	<option value="1859">1859</option>
+	<option value="1860">1860</option>
+	<option value="1861">1861</option>
+	<option value="1862">1862</option>
+	<option value="1863">1863</option>
+	<option value="1864">1864</option>
+	<option value="1865">1865</option>
+	<option value="1866">1866</option>
+	<option value="1867">1867</option>
+	<option value="1868">1868</option>
+	<option value="1869">1869</option>
+	<option value="1870">1870</option>
+	<option value="1871">1871</option>
+	<option value="1872">1872</option>
+	<option value="1873">1873</option>
+	<option value="1874">1874</option>
+	<option value="1875">1875</option>
+	<option value="1876">1876</option>
+	<option value="1877">1877</option>
+	<option value="1878">1878</option>
+	<option value="1879">1879</option>
+	<option value="1880">1880</option>
+	<option value="1881">1881</option>
+	<option value="1882">1882</option>
+	<option value="1883">1883</option>
+	<option value="1884">1884</option>
+	<option value="1885">1885</option>
+	<option value="1886">1886</option>
+	<option value="1887">1887</option>
+	<option value="1888">1888</option>
+	<option value="1889">1889</option>
+	<option value="1890">1890</option>
+	<option value="1891">1891</option>
+	<option value="1892">1892</option>
+	<option value="1893">1893</option>
+	<option value="1894">1894</option>
+	<option value="1895">1895</option>
+	<option value="1896">1896</option>
+	<option value="1897">1897</option>
+	<option value="1898">1898</option>
+	<option value="1899">1899</option>
+	<option value="1900">1900</option>
+	<option value="1901">1901</option>
+	<option value="1902">1902</option>
+	<option value="1903">1903</option>
+	<option value="1904">1904</option>
+	<option value="1905">1905</option>
+	<option value="1906">1906</option>
+	<option value="1907">1907</option>
+	<option value="1908">1908</option>
+	<option value="1909">1909</option>
+	<option value="1910">1910</option>
+	<option value="1911">1911</option>
+	<option value="1912">1912</option>
+	<option value="1913">1913</option>
+	<option value="1914">1914</option>
+	<option value="1915">1915</option>
+	<option value="1916">1916</option>
+	<option value="1917">1917</option>
+	<option value="1918">1918</option>
+	<option value="1919">1919</option>
+	<option value="1920">1920</option>
+	<option value="1921">1921</option>
+	<option value="1922">1922</option>
+	<option value="1923">1923</option>
+	<option value="1924">1924</option>
+	<option value="1925">1925</option>
+	<option value="1926">1926</option>
+	<option value="1927">1927</option>
+	<option value="1928">1928</option>
+	<option value="1929">1929</option>
+	<option value="1930">1930</option>
+	<option value="1931">1931</option>
+	<option value="1932">1932</option>
+	<option value="1933">1933</option>
+	<option value="1934">1934</option>
+	<option value="1935">1935</option>
+	<option value="1936">1936</option>
+	<option value="1937">1937</option>
+	<option value="1938">1938</option>
+	<option value="1939">1939</option>
+	<option value="1940">1940</option>
+	<option value="1941">1941</option>
+	<option value="1942">1942</option>
+	<option value="1943">1943</option>
+	<option value="1944">1944</option>
+	<option value="1945">1945</option>
+	<option value="1946">1946</option>
+	<option value="1947">1947</option>
+	<option value="1948">1948</option>
+	<option value="1949">1949</option>
+	<option value="1950">1950</option>
+	<option value="1951">1951</option>
+	<option value="1952">1952</option>
+	<option value="1953">1953</option>
+	<option value="1954">1954</option>
+	<option value="1955">1955</option>
+	<option value="1956">1956</option>
+	<option value="1957">1957</option>
+	<option value="1958">1958</option>
+	<option value="1959">1959</option>
+	<option value="1960">1960</option>
+	<option value="1961">1961</option>
+	<option value="1962">1962</option>
+	<option value="1963">1963</option>
+	<option value="1964">1964</option>
+	<option value="1965">1965</option>
+	<option value="1966">1966</option>
+	<option value="1967">1967</option>
+	<option value="1968">1968</option>
+	<option value="1969">1969</option>
+	<option value="1970">1970</option>
+	<option value="1971">1971</option>
+
+</select>&nbsp;+/-&nbsp;&nbsp;<select name="PlusMinusDropDownList" id="PlusMinusDropDownList" tabindex="7">
+	<option value="Exact">Exact</option>
+	<option value="1">1</option>
+	<option value="2">2</option>
+	<option value="3">3</option>
+	<option value="4">4</option>
+	<option value="5">5</option>
+
+</select></td>
+							</tr>
+							<tr>
+								<td class="vrrlayout" colspan="2">
+									Search Type:
+									<input id="ExactMatchRadioButton" type="radio" name="SearchType" value="ExactMatchRadioButton" checked="checked" tabindex="8" /><label for="ExactMatchRadioButton">Exact/Pattern Match</label>&nbsp;<input id="SimilarRadioButton" type="radio" name="SearchType" value="SimilarRadioButton" tabindex="9" /><label for="SimilarRadioButton">Similar</label></td>
+							</tr>
+							<tr>
+								<td colspan="3" class="vrrlayout">
+									Records per Page:
+									<input id="RadioButton1" type="radio" name="NumRec" value="RadioButton1" checked="checked" /><label for="RadioButton1">25</label>&nbsp;&nbsp;
+									<input id="RadioButton2" type="radio" name="NumRec" value="RadioButton2" /><label for="RadioButton2">50</label>&nbsp;
+									<input id="RadioButton3" type="radio" name="NumRec" value="RadioButton3" /><label for="RadioButton3">100</label>
+								</td>
+							</tr>
+							<tr>
+								<td align="center" class="vrrlayout">
+									<input type="submit" name="SearchButton" value="Search" id="SearchButton" tabindex="10" /></td>
+								<td class="vrrlayout">
+									<input type="submit" name="CancelButton" value="Cancel" id="CancelButton" tabindex="11" /></td>
+							</tr>
+							<tr>
+								<td class="vrrlayout" colspan="2">
+									<P>
+										<span id="ErrorLbl"></span></P>
+                                    <p align="center"><strong>Certified copies of these records are available only from the issuing county or the West Virginia Vital Registration Office.</strong></p>          		     
+                                    <p align="center"><a href="../history/vitalrecordsarticle.pdf">Guide to Vital Research Records Project</a></p>
+									<P><STRONG>Pattern Match Search Guide</STRONG></P>
+									<UL>
+										<LI>
+										Use&nbsp;* to search for zero or more characters before or after the search 
+										term.&nbsp; Examples: Jef* returns Jeff, Jeffrey, Jefferson, etc.&nbsp; Ste*en 
+										returns Steven, Stephen, etc.&nbsp;*alton returns Dalton, Walton, etc.&nbsp; 
+										Using a&nbsp;* before and after a search term will find that term anywhere in 
+										the field.
+										<LI>
+											Use _ to replace a single character with a wildcard character.&nbsp; Examples: J_n 
+											returns Jan, Jen, Jon, etc.&nbsp; _an returns Dan, Ian, Jan, etc.&nbsp; Je_ 
+											returns Jeb, Jed, Jen, etc.  Multiple _ may be used.</LI></UL>
+								</td>
+							</tr>
+						</table>
+					</td>
+					<td>&nbsp;&nbsp;&nbsp;</td>
+					<td><table cellpadding="0" cellspacing="0" border="0">
+							<tr>
+								<td>Currently, marriage records are available for the following counties and 
+									years.&nbsp; Check back often as we continue to add more.
+									<br>
+									<span id="CountyYearLabel"><br><b>Barbour:</b> 1843 - 1849, 1853 - 1969 <br><b>Berkeley:</b> 1780 - 1856, 1858, 1862 - 1970 <br><b>Boone:</b> 1865 - 1968 <br><b>Braxton:</b> 1836 - 1847, 1865 - 1967 <br><b>Brooke:</b> 1797, 1799 - 1833, 1835 - 1971 <br><b>Cabell:</b> 1809 - 1968 <br><b>Calhoun:</b> 1856 - 1969 <br><b>Clay:</b> 1858 - 1969 <br><b>Doddridge:</b> 1845 - 1970 <br><b>Fayette:</b> 1830 - 1854, 1857, 1861, 1864 - 1968 <br><b>Gilmer:</b> 1845 - 1847, 1849 - 1969 <br><b>Grant:</b> 1866 - 1969 <br><b>Greenbrier:</b> 1781 - 1969 <br><b>Hampshire:</b> 1824 - 1828, 1863, 1865 - 1970 <br><b>Hancock:</b> 1854 - 1873, 1880 - 1971 <br><b>Hardy:</b> 1792, 1795 - 1796, 1799, 1801 - 1842, 1844 - 1847, 1849 - 1851, 1853 - 1970 <br><b>Harrison:</b> 1784 - 1970 <br><b>Jackson:</b> 1830 - 1968 <br><b>Jefferson:</b> 1802 - 1970 <br><b>Kanawha:</b> 1789, 1792 - 1797, 1800, 1802 - 1929, 1936, 1940 - 1967 <br><b>Lewis:</b> 1817 - 1969 <br><b>Lincoln:</b> 1889, 1895 - 1929 <br><b>Logan:</b> 1853 - 1860, 1868, 1873 - 1969 <br><b>Marion:</b> 1842 - 1970 <br><b>Marshall:</b> 1835 - 1970 <br><b>Mason:</b> 1806 - 1812, 1814 - 1854, 1861 - 1969 <br><b>McDowell:</b> 1865 - 1969 <br><b>Mercer:</b> 1854 - 1967 <br><b>Mineral:</b> 1866 - 1969 <br><b>Mingo:</b> 1895 - 1926 <br><b>Monongalia:</b> 1794 - 1961 <br><b>Monroe:</b> 1799 - 1969 <br><b>Morgan:</b> 1820 - 1969 <br><b>Nicholas:</b> 1817 - 1833, 1837 - 1843, 1847, 1849, 1853 - 1861, 1864 - 1869, 1873 - 1969 <br><b>Ohio:</b> 1790 - 1971 <br><b>Pendleton:</b> 1799 - 1970 <br><b>Pleasants:</b> 1853 - 1970 <br><b>Pocahontas:</b> 1822 - 1969 <br><b>Preston:</b> 1866, 1869 - 1970 <br><b>Putnam:</b> 1848 - 1968 <br><b>Raleigh:</b> 1850 - 1854, 1890 - 1969 <br><b>Randolph:</b> 1787 - 1969 <br><b>Ritchie:</b> 1843 - 1970 <br><b>Roane:</b> 1856 - 1857, 1859 - 1967 <br><b>Summers:</b> 1871 - 1969 <br><b>Taylor:</b> 1853 - 1970 <br><b>Tucker:</b> 1856 - 1969 <br><b>Tyler:</b> 1815 - 1970 <br><b>Upshur:</b> 1853 - 1970 <br><b>Wayne:</b> 1854 - 1862, 1865 - 1970 <br><b>Webster:</b> 1888 - 1969 <br><b>Wetzel:</b> 1849, 1854 - 1970 <br><b>Wirt:</b> 1848 - 1861, 1863 - 1970 <br><b>Wood:</b> 1801 - 1969 <br><b>Wyoming:</b> 1850 - 1851, 1854 - 1968 </span></td>
+							</tr>
+						</table>
+					</td>
+				</tr><tr>
+								<td class="layout" colspan="3">
+									<div id="cpRight"><!-- InstanceBeginEditable name="EditRegion5" -->
+										<p>Questions or comments about Vital Research
+								Records? <a href="/cdn-cgi/l/email-protection#6e0d1b021a1918181c1c2e191840090118">E-mail here</a>.</p>
+							<p>&nbsp;</p><p>Records maintained by West
+											Virginia <a href="../history/index.html">Archives &amp; History</a></p>
+										<p>For Research Purposes Only</p><br>
+										<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script language="javascript" src="../../Menu/copyright_notice.js" type="text/javascript"></script>
+										<!-- InstanceEndEditable --></div></td></tr>
+			</table>
+		</form>
+	</body>
+</html>

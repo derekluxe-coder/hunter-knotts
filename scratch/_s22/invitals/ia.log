@@ -1,0 +1,108 @@
+### title:("New Albany") AND title:(death)                       numFound=0
+    https://archive.org/advancedsearch.php?q=title%3A%28%22New+Albany%22%29+AND+title%3A%28death%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+
+### "New Albany" AND "death register"                            numFound=0
+    https://archive.org/advancedsearch.php?q=%22New+Albany%22+AND+%22death+register%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+
+### title:("Floyd County") AND (title:(death) OR title:(vital) O numFound=1
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Floyd+County%22%29+AND+%28title%3A%28death%29+OR+title%3A%28vital%29+OR+title%3A%28cemetery%29%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    floyd-county-cemetery-lists              | 1976     | Floyd County Cemetery Lists
+
+### title:("Floyd County, Indiana")                              numFound=13
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Floyd+County%2C+Indiana%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    FloydIN2007                              | 2007     | Soil Survey of Floyd County, Indiana
+    will-bond-record-b-mar-1853-sept-1864-fl | 1973     | Will & Bond Record "B" Mar 1853-Sept 1864 Floyd County Indiana
+    gov.uscourts.insd.48845                  |          | STORMS v. FLOYD COUNTY INDIANA
+    gov.uscourts.insd.69992                  |          | HAMILTON v. FLOYD COUNTY INDIANA
+    gov.uscourts.insd.20064                  |          | United States v. REAL PROPERTY IN FLOYD COUNTY, INDIANA, COMMONLY KNOWN AS 226 KAUFER DRIV
+    undergroundrailr00pete                   | 2001     | The underground railroad in Floyd County, Indiana
+    gov.uscourts.insd.53167                  |          | GENTRY v. FLOYD COUNTY, INDIANA
+    briefhistoryofne00stra                   | 1951     | A brief history of New Albany and Floyd County, Indiana
+    civilwarletters00                        | 1862     | Civil war letters of the Rodman family of Floyd county, Indiana, including John F. Rodman 
+    first-marriage-book-floyd-county-indiana | 1964     | First Marriage Book of Floyd County Indiana 1819-1837
+    gov.uscourts.insd.215324                 |          | HAMILTON v. FLOYD COUNTY, INDIANA
+    gov.uscourts.insd.82275                  |          | ASHBY v. FLOYD COUNTY INDIANA
+    will-book-a-1819-1837-probate-court-reco | 1964     | Will Book A 1819-1837 and Probate Court Records 1830-1837 Floyd County, Indiana
+
+### title:(Indiana) AND title:("death records")                  numFound=18
+    https://archive.org/advancedsearch.php?q=title%3A%28Indiana%29+AND+title%3A%28%22death+records%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    indextodeathreco00unit_1                 | 1942     | Index to death records, Huntington County, Indiana, 1882-1920 inclusive
+    indextodeathreco00daug                   | 1963     | Index to death records of Jay County, Indiana, 1882-1920
+    montpelierindian00indi                   | 2025     | Montpelier, Indiana, death records, 1907-1915
+    blackfordcountyi04bees                   | 1900     | Blackford County, Indiana, death records, 1911-1930
+    deathrecordsofde00unse_2                 |          | Death records of DeKalb County, Indiana : 1981-1993
+    deathrecordsofde00unse_3                 |          | Death Records of DeKalb County, Indiana : 1994-2000, With Parent's Index
+    indextoofficiald0000vari                 | 1978     | INDEX TO OFFICIAL DEATH RECORDS MIAMI COUNTY, INDIANA 1921-1974
+    deathrecordsofde00unse_0                 |          | Death Records of DeKalb County, Indiana : 1920-1965
+    earlybirthmarria01bake                   | 1900     | Early birth, marriage and death records of Miami County, Indiana
+    blackfordcountyi02bees                   | 1900     | Blackford County, Indiana, death records, 1899-1907
+    additionaldeathr00unse                   |          | Additional Death Records of DeKalb County, Indiana, 1899-1920
+    WhitleyIndianaDeathRecordsSelected193919 | 1940     | Whitley County, Indiana Death Records (Transcribed) for Selected Surnames, 1938-1940
+    deathrecordsofde00unse                   |          | Death Records of DeKalb County, Indiana : 1920-1965
+    blackfordcountyi01bees                   | 1900     | Blackford County, Indiana, death records, 1882-1899
+    WhitleyIndianaDeathRecordsSelected1882-1 | 1920     | Whitley County, Indiana Death Records (Transcribed) for Selected Surnames, 1882-1920
+    deathrecordsofde00unse_4                 |          | Death Records of DeKalb County, Indiana : 2001-2006, With Parent's Index
+    deathrecordsofde00unse_1                 |          | Death Records of DeKalb County, Indiana : 1966-1980
+    WhitleyIndianaDeathRecordsSelected1921-1 | 1938     | Whitley County, Indiana Death Records (Transcribed) for Selected Surnames, 1921-1938
+
+### title:("Madison County") AND title:(Indiana) AND title:(deat numFound=0
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Madison+County%22%29+AND+title%3A%28Indiana%29+AND+title%3A%28death%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+
+### title:("Howard County") AND title:(Indiana)                  numFound=9
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Howard+County%22%29+AND+title%3A%28Indiana%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    gov.uscourts.insd.81125                  |          | HOWARD COUNTY, INDIANA v. AMERISOURCEBERGEN DRUG CORPORATION
+    historyofhowardc01morr                   | 1909     | History of Howard County, Indiana
+    shrockcemeteryho00                       | 1993     | Shrock Cemetery, Howard County, Indiana : (listing as of March 12, 1993)
+    gov.uscourts.ohnd.240260                 |          | Howard County, Indiana v. AmerisourceBergen Drug Corporation
+    HowardIN1971                             | 1971     | Soil Survey of Howard County, Indiana
+    20110902NorthUnionCemeteryInHowardCounty | 2011     | North Union Cemetery in Howard County, Indiana
+    platbookofhoward00morr                   | 1952     | Plat book of Howard County, Indiana, 1952
+    gov.uscourts.insd.228809                 |          | BEY v. HOWARD COUNTY, INDIANA
+    historyofhowardc02morr                   | 1909     | History of Howard County, Indiana
+
+### title:("Randolph County") AND title:(Indiana)                numFound=22
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Randolph+County%22%29+AND+title%3A%28Indiana%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    historyrandolphc0000unse                 | 1882     | HISTORY RANDOLPH COUNTY, INDIANA, Illustrations and Biographical Sketches WITH OF SOME OF 
+    usda-soil-survey-of-randolph-county-indi | 1931     | Soil Survey of Randolph County, Indiana (1931)
+    civilwarlettersp00macy                   | 1863     | Civil war letters and papers of John W. Macy of Randolph County, Indiana, sergeant, compan
+    arbamonthlymeeti00heis                   | 1957     | Arba Monthly Meeting, Randolph County, Indiana
+    platbookofrandol00nort                   | 1909     | Plat book of Randolph County, Indiana : compiled from county records and actual surveys
+    landentriestract00rand                   | 1900     | Land entries (tract book) Randolph County, Indiana
+    engineeringsoils9208chen                 | 1992     | Engineering Soils Maps of Randolph County, Indiana : Final Report
+    hoosierpioneerye1926cons                 | 1926     | The Hoosier pioneer : the yearbook of the Consolidated High Schools of Randolph County, In
+    historyofschools00unse                   | 1945     | History of the schools of Greensfork Township, Randolph County, Indiana
+    historyofrandolp00tuck                   | 1882     | History of Randolph County, Indiana with illustrations and biographical sketches of some o
+    cu31924006111326                         | 1914     | Past and present of Randolph County, Indiana : with biographical sketches of representativ
+    cihm_11226                               | 1899     | John Rice Jones : a brief sketch of the life and public career of the first practising law
+    gov.uscourts.insd.82071                  |          | ASHLEY v. RANDOLPH COUNTY, INDIANA
+    RandolphIN1987                           | 1987     | Soil Survey of Randolph County, Indiana
+    lynnasitisrandol00lynn                   | 1900     | Lynn as it is, Randolph County, Indiana : clippings from a supplement to The Lynn herald
+    hoosierpioneerye1927cons                 | 1926     | The Hoosier pioneer : the yearbook of the Consolidated High Schools of Randolph County, In
+    1840assessmentre00fort                   | 2026     | 1840 assessment record Green, Ward, Wayne & Jackson Townships, Randolph County, Indiana
+    listofresidentso00phil                   | 1920     | List of residents of Franklin, Green, Greensfork, Jackson, Monroe, Nettle Creek, Stony Cre
+    headsofhousehold00inunit                 |          | Heads of households index to the 1850 census, Randolph County, Indiana
+    bwb_Y0-BZC-423                           | 1882     | History of Randolph County Indiana
+    randolphcountyin01bate                   |          | Randolph County, Indiana 1st tract book, 1814-1820; the first six years copied from the or
+    jerichofriendsme00brum                   | 1958     | Jericho Friend's meeting and its community : Randolph County, Indiana, 1818 to 1958
+
+### title:("Tipton County") AND title:(Indiana)                  numFound=8
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Tipton+County%22%29+AND+title%3A%28Indiana%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    in-tipton-1914-pershing                  | 1914     | History of Tipton County Indiana
+    usda-soil-survey-of-tipton-county-indian | 1914     | Soil Survey of Tipton County, Indiana (1914)
+    usda-soil-survey-of-tipton-county-indian | 1989     | Soil Survey of Tipton County, Indiana (1989)
+    tiptoncountyindi2410slev                 | 1900     | Tipton County, Indiana, marriages, 1844-1870
+    civilwarletterof00moor                   | 1865     | Civil war letter of Peter L. Moore, 153rd Indiana infantry, company K, to his wife in Tipt
+    inscriptionsonpi00np                     |          | Inscriptions on pioneer gravestones in Tipton County, Indiana : including portions of bord
+    tiptoncountyindi13slev                   | 1900     | Tipton County, Indiana, marriages.
+    tiptonIN1914                             | 1914     | Soil Survey of Tipton County, Indiana
+
+### title:("Rush County") AND title:(Indiana) AND title:(marriag numFound=0
+    https://archive.org/advancedsearch.php?q=title%3A%28%22Rush+County%22%29+AND+title%3A%28Indiana%29+AND+title%3A%28marriage%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+
+### "city health office" AND Indiana                             numFound=1
+    https://archive.org/advancedsearch.php?q=%22city+health+office%22+AND+Indiana&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+    indextobirthreco00unit                   |          | Index to birth records, Elkhart County, Indiana, city of Elkhart, 1882-1920 inclusive
+
+### collection:(indianastatearchives)                            numFound=0
+    https://archive.org/advancedsearch.php?q=collection%3A%28indianastatearchives%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=collection&fl%5B%5D=mediatype&rows=25&page=1&output=json
+

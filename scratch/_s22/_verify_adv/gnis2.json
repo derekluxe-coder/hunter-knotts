@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/apps/gaz-domestic/favicon.ico" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Gaz Web Application" />
+    <link rel="manifest" href="/apps/gaz-domestic/manifest.json" />
+    <title>Geographic Names Information System</title>
+    <script lang="text/javascript" src="/apps/gaz-domestic/env-config.js"></script>
+    <script type="text/javascript">
+      const umami_website_id = window._env_["VITE_UMAMI_WEBSITE_ID"];
+      if (umami_website_id) {
+        const head = document.getElementsByTagName("head")[0];
+        const js = document.createElement("script");
+        js.async = true;
+        js.defer = true;
+        js.setAttribute("data-website-id", umami_website_id);
+        js.src = "https://edits.nationalmap.gov/apps/analytics/script.js";
+        head.append(js);
+      }
+    </script>
+    <script>
+      const ga_id = window._env_["VITE_GOOGLE_ANALYTICS_ID"];
+      if (ga_id) {
+        const head = document.getElementsByTagName("head")[0];
+        const js = document.createElement("script");
+        js.async = true;
+        js.src = `https://www.googletagmanager.com/gtag/js?id=${ga_id}`;
+        head.append(js);
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          if (!("dataLayer" in window)) window.dataLayer = [];
+          dataLayer.push(arguments);
+        }
+        gtag("js", new Date());
+        gtag("config", ga_id, {
+          send_page_view: false,
+        });
+      }
+    </script>
+    <style>
+      body {
+        margin: 0;
+        height: 100%;
+      }
+      .leaflet-control-attribution a {
+        text-decoration: underline !important;
+      }
+    </style>
+    <script type="module" crossorigin src="/apps/gaz-domestic/assets/index-BenEdxQY.js"></script>
+    <link rel="stylesheet" crossorigin href="/apps/gaz-domestic/assets/index-DVkJqTHV.css">
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

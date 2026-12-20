@@ -1,0 +1,1017 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn760105.eu.archive.org",
+    "dir": "/0/items/jessaminecountyk17991826slsn"
+   },
+   {
+    "server": "dn790009.ca.archive.org",
+    "dir": "/0/items/jessaminecountyk17991826slsn"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn760105.eu.archive.org",
+    "dir": "/0/items/jessaminecountyk17991826slsn"
+   },
+   {
+    "server": "dn790009.ca.archive.org",
+    "dir": "/0/items/jessaminecountyk17991826slsn"
+   }
+  ]
+ },
+ "created": 1789766533,
+ "d1": "ia601602.us.archive.org",
+ "d2": "ia801602.us.archive.org",
+ "dir": "/25/items/jessaminecountyk17991826slsn",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1692902471",
+   "size": "6619",
+   "md5": "1c64d5a623dac60e919073a7cac3bd2f",
+   "crc32": "6f93af48",
+   "sha1": "ec5ef25b6dabadc3ef9f6a552c98967f6873efe7",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn.djvu",
+   "source": "derivative",
+   "format": "DjVu",
+   "original": "jessaminecountyk17991826slsn_djvu.xml",
+   "md5": "45810f3566a838d1a47f3a8748eae725",
+   "mtime": "1228161515",
+   "size": "2004807",
+   "crc32": "c08299bc",
+   "sha1": "d0a1f07f99e6a7f6e2a670b546a9e33512888441"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "jessaminecountyk17991826slsn_jp2.zip",
+   "md5": "369578ded6f4f8d7a3951626ab11c063",
+   "mtime": "1228158275",
+   "size": "248769",
+   "crc32": "f5fa9771",
+   "sha1": "17bdd7521e20726a46c4d21fa523229e3fd55f24"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn.pdf",
+   "source": "derivative",
+   "format": "Text PDF",
+   "original": "jessaminecountyk17991826slsn_page_numbers.json",
+   "mtime": "1699907786",
+   "size": "3395486",
+   "md5": "b3b9c1f90b779741111ae00b731eb8bb",
+   "crc32": "68a7272d",
+   "sha1": "5d2da1e99939a8ecebbd409babd821aa88207aff"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_abbyy.gz",
+   "source": "derivative",
+   "format": "Abbyy GZ",
+   "original": "jessaminecountyk17991826slsn_jp2.zip",
+   "md5": "0157a6cbb5c58d50ca65e61fbed31901",
+   "mtime": "1228161221",
+   "size": "1508743",
+   "crc32": "35d03bd4",
+   "sha1": "99e12df74a31b72987485eddd9a795bc9852509b"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_archive.torrent",
+   "source": "metadata",
+   "btih": "2e95950e6dace9698c1bcd767ead97a4651044c8",
+   "mtime": "1735319043",
+   "size": "6817",
+   "md5": "30b94d39d3a27656e8e5b32f3fb05515",
+   "crc32": "63002951",
+   "sha1": "1d6768cc55e36efb9c396860c186bfa34ced1771",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_bw.pdf",
+   "source": "derivative",
+   "format": "Grayscale PDF",
+   "original": "jessaminecountyk17991826slsn_page_numbers.json",
+   "mtime": "1699907786",
+   "size": "2706183",
+   "md5": "6ab75f46dc3c594b700ff6c9041e57fd",
+   "crc32": "a2637268",
+   "sha1": "20f07f0e78e1bc6f1b41ff27fd23f724f7980385"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_chocr.html.gz",
+   "source": "derivative",
+   "ocr_module_version": "0.0.21",
+   "ocr_converted": "abbyy-to-hocr 1.1.37",
+   "format": "chOCR",
+   "original": "jessaminecountyk17991826slsn_abbyy.gz",
+   "mtime": "1699907017",
+   "size": "1162485",
+   "md5": "19e7560d67c24b717f05e05feaab6627",
+   "crc32": "1a30c1ed",
+   "sha1": "96058c487b294702e28f342e706cd84a34453759"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_cloth_detection.log",
+   "source": "derivative",
+   "cloth_cover_detection_module_version": "1.2",
+   "format": "Cloth Cover Detection Log",
+   "original": "jessaminecountyk17991826slsn_scandata.xml",
+   "mtime": "1699907813",
+   "size": "802",
+   "md5": "769b1c17100667d9a485cb2d30889dd7",
+   "crc32": "c8808e94",
+   "sha1": "2fba58de73e06767018a03297cb20ad57c5b565c"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_dc.xml",
+   "source": "original",
+   "format": "Dublin Core",
+   "md5": "bfb9afddf7d037a358b2d23612775e70",
+   "mtime": "1649047402",
+   "size": "552",
+   "crc32": "d99763a8",
+   "sha1": "56497d45bed380b12dc457ced727c53fb4211ce3"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_djvu.txt",
+   "source": "derivative",
+   "format": "DjVuTXT",
+   "original": "jessaminecountyk17991826slsn_djvu.xml",
+   "mtime": "1699907743",
+   "size": "103950",
+   "md5": "52b72c53c49e15ea2035be488073fb39",
+   "crc32": "2a7932da",
+   "sha1": "eaa984527eef5a997a15fd87c531901e0e0a7dec"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_djvu.xml",
+   "source": "derivative",
+   "format": "Djvu XML",
+   "original": "jessaminecountyk17991826slsn_hocr.html",
+   "mtime": "1699907200",
+   "size": "1207035",
+   "md5": "eb928c444b49c92dca17b81c66d2234b",
+   "crc32": "e8cec6c7",
+   "sha1": "dd5bb96198728b830eacf2ea6689f33e694a1b0d"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "3bcdaf1d87e09008e2616624b3748635",
+   "summation": "md5"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_hocr.html",
+   "source": "derivative",
+   "hocr_char_to_word_module_version": "1.2.0",
+   "hocr_char_to_word_hocr_version": "1.1.45",
+   "ocr_module_version": "0.0.21",
+   "ocr_converted": "abbyy-to-hocr 1.1.37",
+   "format": "hOCR",
+   "original": "jessaminecountyk17991826slsn_chocr.html.gz",
+   "mtime": "1699907170",
+   "size": "2208040",
+   "md5": "8dd8858138bcb6d7abd471c38813fc6a",
+   "crc32": "3d0b72bb",
+   "sha1": "5883bdbae0d0b17ad64a7b5bc57feaad32e0deb1"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_hocr_pageindex.json.gz",
+   "source": "derivative",
+   "hocr_pageindex_module_version": "1.0.0",
+   "hocr_pageindex_hocr_version": "1.1.15",
+   "format": "OCR Page Index",
+   "original": "jessaminecountyk17991826slsn_hocr.html",
+   "mtime": "1699907343",
+   "size": "898",
+   "md5": "3ab1bfe01105984d4edc1ce72b430d39",
+   "crc32": "2323a4b1",
+   "sha1": "67d435a97abec1abdab20f8388a4bb41b3219013"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_hocr_searchtext.txt.gz",
+   "source": "derivative",
+   "hocr_fts_text_module_version": "1.1.0",
+   "hocr_fts_text_hocr_version": "1.1.15",
+   "word_conf_0_10": "8876",
+   "word_conf_11_20": "3223",
+   "word_conf_21_30": "1538",
+   "word_conf_31_40": "683",
+   "word_conf_41_50": "445",
+   "word_conf_51_60": "132",
+   "word_conf_61_70": "63",
+   "word_conf_71_80": "13",
+   "word_conf_81_90": "8",
+   "word_conf_91_100": "63",
+   "format": "OCR Search Text",
+   "original": "jessaminecountyk17991826slsn_hocr.html",
+   "mtime": "1699907528",
+   "size": "44931",
+   "md5": "bf35cbff70c35a14df998965012a8270",
+   "crc32": "cb914e05",
+   "sha1": "b21543db360d2ea1f12a80d92046e8973d349abd"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_jp2.zip",
+   "source": "derivative",
+   "format": "Single Page Processed JP2 ZIP",
+   "original": "jessaminecountyk17991826slsn_orig_jp2.tar",
+   "md5": "bc1aa4c6cb44e52f0b9e344918fd9184",
+   "mtime": "1228158252",
+   "size": "20951680",
+   "crc32": "2a1d84fe",
+   "sha1": "22d2ec7c387c5fe82e6053e1808bfbb327133b05",
+   "filecount": "96"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_marc.xml",
+   "source": "original",
+   "format": "MARC",
+   "md5": "ed2d0897279c98b58bb37e69d9fdbd35",
+   "mtime": "1227281396",
+   "size": "2968",
+   "crc32": "e55188cd",
+   "sha1": "567023e49e4a764063c0055ee63415ac6335d573"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_meta.mrc",
+   "source": "original",
+   "format": "MARC Binary",
+   "md5": "b18b46cb71ab57a3db226f51283b5e24",
+   "mtime": "1227281396",
+   "size": "838",
+   "crc32": "ee666c8e",
+   "sha1": "238f7e7993f49936d13f12604306e24472d7cd74"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1735319034",
+   "size": "2270",
+   "md5": "945507b8bab7d38f20ff2d948b067ae1",
+   "crc32": "0a125cff",
+   "sha1": "c8de240af2b296259a4ea3e681a4dc1b4d6a97c7"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_metasource.xml",
+   "source": "original",
+   "format": "MARC Source",
+   "md5": "5b66cd175c18fc733212dfc0cb14f31e",
+   "mtime": "1227281396",
+   "size": "466",
+   "crc32": "d55bcded",
+   "sha1": "ce644645f62aa9bda0c1c469af8e5dbec60481fe"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_orig_jp2.tar",
+   "source": "original",
+   "format": "Single Page Original JP2 Tar",
+   "md5": "f477d09781ff0b9c6f03d398073daf84",
+   "mtime": "1228155495",
+   "size": "52971520",
+   "crc32": "a4628840",
+   "sha1": "8fdf6347a1bbf288d8a06d48d058d5cfd9ce55e3",
+   "filecount": "96"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_page_numbers.json",
+   "source": "derivative",
+   "hocr_pagenumber_module_version": "1.0.3",
+   "hocr_pagenumber_hocr_version": "1.1.54",
+   "hocr_pagenumber_confidence": "12",
+   "format": "Page Numbers JSON",
+   "original": "jessaminecountyk17991826slsn_hocr.html",
+   "mtime": "1699907702",
+   "size": "15368",
+   "md5": "8b6fae661c4b2d4d8367799c1c31835f",
+   "crc32": "c6f708e6",
+   "sha1": "6c1276338734b28a2efa17c97e18c70490d91045"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_scandata.xml",
+   "source": "original",
+   "format": "Scandata",
+   "md5": "64f72baa18192690ffaa80dea3a79ac5",
+   "mtime": "1699907813",
+   "size": "47440",
+   "crc32": "75535172",
+   "sha1": "3c8e2887a2815984d5ecc9d8b212cbfdfc8a5870"
+  },
+  {
+   "name": "jessaminecountyk17991826slsn_scanfactors.xml",
+   "source": "derivative",
+   "format": "Scan Factors",
+   "original": "jessaminecountyk17991826slsn_djvu.xml",
+   "md5": "4949f5c2d80901699804b5f7f8aee112",
+   "mtime": "1228161551",
+   "size": "170",
+   "crc32": "431a6459",
+   "sha1": "1814d6cae41505a5dc280fa6e371525fd98acd2b"
+  }
+ ],
+ "files_count": 25,
+ "item_last_updated": 1735319044,
+ "item_size": 88598837,
+ "metadata": {
+  "title": "Jessamine County, Kentucky wills: Book A - 1799 to June 1813; Book B - 1813 to Mar. 1818; Book C - 1813 (June) to Nov. 1826",
+  "volume": "bk.a-c, yr.1799-1826",
+  "description": "16",
+  "publisher": "[s.l. : s.n.",
+  "date": "1900",
+  "language": "eng",
+  "possible-copyright-status": "NOT_IN_COPYRIGHT",
+  "sponsor": "Internet Archive",
+  "contributor": "Allen County Public Library Genealogy Center",
+  "scanningcenter": "indiana",
+  "mediatype": "texts",
+  "collection": [
+   "allen_county",
+   "americana"
+  ],
+  "call_number": "31833023035519",
+  "updatedate": "2008-11-21 15:29:56",
+  "updater": "CallieLamkin",
+  "identifier": "jessaminecountyk17991826slsn",
+  "uploader": "callie@archive.org",
+  "addeddate": "2008-11-21 15:30:01",
+  "publicdate": "2008-11-21 15:30:06",
+  "ppi": "500",
+  "camera": "Canon 5D",
+  "operator": "scanner-jay-carroll@archive.org",
+  "scanner": "scribe10.indiana.archive.org",
+  "scandate": "20081201180949",
+  "imagecount": "94",
+  "foldoutcount": "0",
+  "identifier-access": "http://www.archive.org/details/jessaminecountyk17991826slsn",
+  "identifier-ark": "ark:/13960/t2b85jc52",
+  "scanfactors": "0",
+  "repub_state": "4",
+  "notes": "Typewritten photocopied book. Some text is faded and may not be legible.",
+  "curation": "[curator]callie@archive.org[/curator][date]20081203162310[/date][state]approved[/state]",
+  "subject": "genealogy",
+  "backup_location": "ia903602_20",
+  "external-identifier": "urn:oclc:record:1047413120",
+  "openlibrary_edition": "OL22883884M",
+  "openlibrary_work": "OL19811098W",
+  "filesxml": [
+   "Thu Dec 24 20:26:04 UTC 2020",
+   "Thu Dec 31 23:32:32 UTC 2020"
+  ],
+  "ocr_module_version": "0.0.21",
+  "ocr_converted": "abbyy-to-hocr 1.1.37",
+  "page_number_confidence": "12",
+  "page_number_module_version": "1.0.3"
+ },
+ "page_numbers": {
+  "identifier": "jessaminecountyk17991826slsn",
+  "format-version": "2",
+  "archive-hocr-tools-version": "1.1.54",
+  "confidence": 12,
+  "pages": [
+   {
+    "leafNum": 1,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 2,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 3,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 4,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 5,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 6,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 7,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 8,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 9,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 10,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 11,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 12,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 13,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 14,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 15,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 16,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 17,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 18,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 19,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 20,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 21,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 22,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 23,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 24,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 25,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 26,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 27,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 28,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 29,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 30,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 31,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 32,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 33,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 34,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 35,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 36,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 37,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 38,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 39,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 40,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 41,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 42,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 43,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 44,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 45,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 46,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 47,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 48,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 49,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 50,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 51,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 52,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 53,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 54,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 55,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 56,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 57,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 58,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 59,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 60,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 61,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 62,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 63,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 64,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 65,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 66,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 67,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 68,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 69,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 70,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 71,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 72,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 73,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 74,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 75,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 76,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 77,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 78,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 79,
+    "confidence": 60,
+    "pageNumber": "18",
+    "pageProb": 50,
+    "wordConf": 57
+   },
+   {
+    "leafNum": 80,
+    "confidence": null,
+    "pageNumber": "19",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 81,
+    "confidence": null,
+    "pageNumber": "20",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 82,
+    "confidence": null,
+    "pageNumber": "21",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 83,
+    "confidence": null,
+    "pageNumber": "22",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 84,
+    "confidence": null,
+    "pageNumber": "23",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 85,
+    "confidence": 65,
+    "pageNumber": "24",
+    "pageProb": 55,
+    "wordConf": 0
+   },
+   {
+    "leafNum": 86,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 87,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 88,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 89,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 90,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   }
+  ]
+ },
+ "server": "ia801602.us.archive.org",
+ "uniq": 1235103297,
+ "workable_servers": [
+  "ia801602.us.archive.org",
+  "ia601602.us.archive.org"
+ ]
+}

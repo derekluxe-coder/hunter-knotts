@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-K5H8V1BVBL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-K5H8V1BVBL');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">  
+    
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="_content/MudBlazor/MudBlazor.min.6x2ajsl5c8.css" />
+    <script type="importmap">{
+  "imports": {
+    "./Components/Account/Shared/PasskeySubmit.razor.js": "./Components/Account/Shared/PasskeySubmit.qtohqmjr2q.razor.js",
+    "./Components/Layout/ReconnectModal.razor.js": "./Components/Layout/ReconnectModal.9qcgs1yvfe.razor.js",
+    "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.lib.module.js": "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.9nuwt6d5tt.lib.module.js",
+    "./_content/MudBlazor/MudBlazor.min.js": "./_content/MudBlazor/MudBlazor.min.xvsyfqkrg0.js",
+    "./_framework/blazor.server.js": "./_framework/blazor.server.iz83ucvm53.js",
+    "./_framework/blazor.web.js": "./_framework/blazor.web.2i0r6wwb69.js",
+    "./js/openfile.js": "./js/openfile.vum70m51gj.js"
+  },
+  "integrity": {
+    "./Components/Account/Shared/PasskeySubmit.qtohqmjr2q.razor.js": "sha256-7vnZ1UmOfDlmcXItFkw/AImOPk8B43Jl6E944T12u/o=",
+    "./Components/Account/Shared/PasskeySubmit.razor.js": "sha256-7vnZ1UmOfDlmcXItFkw/AImOPk8B43Jl6E944T12u/o=",
+    "./Components/Layout/ReconnectModal.9qcgs1yvfe.razor.js": "sha256-jzt7r00ShNvnlgV6wg04NcftjU4UCc4aLcCAsNlwJCI=",
+    "./Components/Layout/ReconnectModal.razor.js": "sha256-jzt7r00ShNvnlgV6wg04NcftjU4UCc4aLcCAsNlwJCI=",
+    "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.9nuwt6d5tt.lib.module.js": "sha256-23e1nMVwWMfdwVOmKjNma5Lt4PA1gwOWbI8DBkZecoo=",
+    "./_content/Extensions.MudBlazor.StaticInput/Extensions.MudBlazor.StaticInput.lib.module.js": "sha256-23e1nMVwWMfdwVOmKjNma5Lt4PA1gwOWbI8DBkZecoo=",
+    "./_content/MudBlazor/MudBlazor.min.js": "sha256-QyJEGOy3HC29Yjv7g69Y47nRmmlWEWPawp/13qmwlbA=",
+    "./_content/MudBlazor/MudBlazor.min.xvsyfqkrg0.js": "sha256-QyJEGOy3HC29Yjv7g69Y47nRmmlWEWPawp/13qmwlbA=",
+    "./_framework/blazor.server.iz83ucvm53.js": "sha256-wrHv5evrfrCvb72QC1LnEb6fI61mOQsc3okGKrNJHzU=",
+    "./_framework/blazor.server.js": "sha256-wrHv5evrfrCvb72QC1LnEb6fI61mOQsc3okGKrNJHzU=",
+    "./_framework/blazor.web.2i0r6wwb69.js": "sha256-tr6FenuttHLAke0P1CkYvfEJEDXMCEoMbGM6BPu3Sk4=",
+    "./_framework/blazor.web.js": "sha256-tr6FenuttHLAke0P1CkYvfEJEDXMCEoMbGM6BPu3Sk4=",
+    "./js/openfile.js": "sha256-dxeFAWCyH4xX5DUZL1xdqv/YxFfw5t2RDWMnu3yescA=",
+    "./js/openfile.vum70m51gj.js": "sha256-dxeFAWCyH4xX5DUZL1xdqv/YxFfw5t2RDWMnu3yescA="
+  }
+}</script>
+    <link rel="icon" type="image/ico" href="icons8-courthouse-32.png">
+    <!--Blazor:{"type":"server","prerenderId":"d269bc04277b4ae5abbb3bd0fe0e52a9","key":{"locationHash":"77D12F14A8105320B1AAED6AE7E689DA0EC4483270A645E84079EAA0FFDF550D:14","formattedComponentKey":""},"sequence":0,"descriptor":"CfDJ8P8dA2vRNi5Ds8Fvh5BLuM5wfKWRcNPaYU2bjvr3S3\u002Bw1ZhvpWkmDh/WXZnp\u002BmrSSYpr4Vn/Griy\u002BO5TnJ95szBxSqZXKKLjV5ugsmEYXVyHCItLyrrc5CLuuoaku1W0Sd\u002BwgKxsoepwpoWw8\u002B0TjGd4qelwaeb5/8XjlbZiO1RDvmh28V8GZsoHrPvIVbWj2Gr\u002BbuZwfD6san9bHcp8mfGpRm0iYXlY9WMGM61n7RyxCOyHjfpnVY1SHzY/o1an5Y6pF84y2cL2ipTLBzh6xWUNT7r/z5f4K7dq4km5et2NdXbTrnm4QLGiZxWR7PX6/GicG6gNwl9Ns7PMqGoUCRhwnWFzRh7Ka01SzTFBNnBfJy70mbp3sQ4C\u002B68oiSiMR0EYaimaxBtfX2vQbFDZq8J/ixFiwDBnNvbRXJ7MaVV7y\u002B7kCzHpXXiM3zxCjVGx36blYvsttBZzZKziJlMzppd3C6ckvaBfIEXeMbevkkTp4a5\u002BVUDXNClVWIicOKvBAPdnLGfvczQLHDgTJm6c0kDjJUaIZmeWzsyEoKO2cO6fOpxt6\u002BzyREH8Hj\u002BNzwW80W4pQ5kb/UlVbnM3MXkBu5M="}--><title>Judicial Indexes</title><!--Blazor:{"prerenderId":"d269bc04277b4ae5abbb3bd0fe0e52a9"}--></head>
+
+<body><!--Blazor:{"type":"server","prerenderId":"7540a4aeee2a41c89eb7d0b60235026d","key":{"locationHash":"C8CC74B3F6964B13D681E2E3E79117CFA1C5F13789BD579713C9CBBA57FB4903:17","formattedComponentKey":""},"sequence":1,"descriptor":"CfDJ8P8dA2vRNi5Ds8Fvh5BLuM6erBN0lyFs4JrMSM2\u002BSHLq7fVCvZaYAP1hVsPJU5tjK1P9WakSvPpIcURi2KuxxBSYOLz2I1yND3vjWRw9Q2lirZ\u002BgmVhCTIcgwoXEz4ZMrXmXyB5DomCG6abq6aQbApYe/3UQjDGIH1LT4f/wp/9l3EAT2OMaseNs1SWrbr9J6Dt5d2h9gv5JrWlLoO0xMrouYedR3rQXPyQgRqu4YGoBI8JujzFE87T8ZuGsKn5//Bu6uLYabK/JyzMy5j2JEmr\u002BXshntpOdQyymYBy\u002BISa8ly9rsE8LXVFpHLxaWhIYYy9uD4CKzp3KNOhxDG8UjQY68BPtR6hEy92ELXW3r6xYdF5cEkHhQvrN3lbvgk2X/b0lRwD03UxuHw9GHhbe3lLsxQ\u002BimETXf0asdCQ4442UWAk9HkMQ92Mih7E6C0\u002BF3giE4\u002B3Km\u002BawSodyrkQSYqX2BGETJOgPrTLmkadPCHvHMkNTGDqq7PpqD2mrO0Ew95ubd31S95b7RkC4AdGF31ZCZxr465SE05X5HuokDAqz"}--><style>
+::-webkit-scrollbar {width: 8px;height: 8px;z-index: 1;}
+::-webkit-scrollbar-track {background: transparent;}
+::-webkit-scrollbar-thumb {background: #c4c4c4;border-radius: 1px;}
+::-webkit-scrollbar-thumb:hover {background: #a6a6a6;}
+html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
+</style>
+<style>
+    .mud-chart-serie:hover {
+        filter: url(#lighten);
+    }
+
+    .mud-chart-serie-hovered 
+    {
+        filter: url(#lighten);
+    }
+</style>
+
+<style class='mud-theme-provider'>
+:root{
+--mud-palette-black: rgba(39,44,52,1);
+--mud-palette-white: rgba(255,255,255,1);
+--mud-palette-primary: rgba(89,74,226,1);
+--mud-palette-primary-rgb: 89,74,226;
+--mud-palette-primary-text: rgba(255,255,255,1);
+--mud-palette-primary-darken: rgb(62,44,221);
+--mud-palette-primary-lighten: rgb(118,106,231);
+--mud-palette-primary-hover: rgba(89,74,226,0.058823529411764705);
+--mud-palette-secondary: rgba(227,31,105,1);
+--mud-palette-secondary-rgb: 227,31,105;
+--mud-palette-secondary-text: rgba(255,255,255,1);
+--mud-palette-secondary-darken: rgb(200,25,92);
+--mud-palette-secondary-lighten: rgb(231,64,128);
+--mud-palette-secondary-hover: rgba(227,31,105,0.058823529411764705);
+--mud-palette-tertiary: rgba(30,200,165,1);
+--mud-palette-tertiary-rgb: 30,200,165;
+--mud-palette-tertiary-text: rgba(255,255,255,1);
+--mud-palette-tertiary-darken: rgb(25,169,140);
+--mud-palette-tertiary-lighten: rgb(42,223,187);
+--mud-palette-tertiary-hover: rgba(30,200,165,0.058823529411764705);
+--mud-palette-info: rgba(24,103,174,1);
+--mud-palette-info-rgb: 24,103,174;
+--mud-palette-info-text: rgba(255,255,255,1);
+--mud-palette-info-darken: rgb(20,86,144);
+--mud-palette-info-lighten: rgb(28,123,206);
+--mud-palette-info-hover: rgba(24,103,174,0.058823529411764705);
+--mud-palette-success: rgba(0,200,83,1);
+--mud-palette-success-rgb: 0,200,83;
+--mud-palette-success-text: rgba(255,255,255,1);
+--mud-palette-success-darken: rgb(0,163,68);
+--mud-palette-success-lighten: rgb(0,235,98);
+--mud-palette-success-hover: rgba(0,200,83,0.058823529411764705);
+--mud-palette-warning: rgba(255,152,0,1);
+--mud-palette-warning-rgb: 255,152,0;
+--mud-palette-warning-text: rgba(255,255,255,1);
+--mud-palette-warning-darken: rgb(214,129,0);
+--mud-palette-warning-lighten: rgb(255,167,36);
+--mud-palette-warning-hover: rgba(255,152,0,0.058823529411764705);
+--mud-palette-error: rgba(244,67,54,1);
+--mud-palette-error-rgb: 244,67,54;
+--mud-palette-error-text: rgba(255,255,255,1);
+--mud-palette-error-darken: rgb(242,28,13);
+--mud-palette-error-lighten: rgb(246,96,85);
+--mud-palette-error-hover: rgba(244,67,54,0.058823529411764705);
+--mud-palette-dark: rgba(66,66,66,1);
+--mud-palette-dark-rgb: 66,66,66;
+--mud-palette-dark-text: rgba(255,255,255,1);
+--mud-palette-dark-darken: rgb(46,46,46);
+--mud-palette-dark-lighten: rgb(87,87,87);
+--mud-palette-dark-hover: rgba(66,66,66,0.058823529411764705);
+--mud-palette-text-primary: rgba(66,66,66,1);
+--mud-palette-text-primary-rgb: 66,66,66;
+--mud-palette-text-secondary: rgba(0,0,0,0.5372549019607843);
+--mud-palette-text-secondary-rgb: 0,0,0;
+--mud-palette-text-disabled: rgba(0,0,0,0.3764705882352941);
+--mud-palette-text-disabled-rgb: 0,0,0;
+--mud-palette-action-default: rgba(0,0,0,0.5372549019607843);
+--mud-palette-action-default-hover: rgba(0,0,0,0.058823529411764705);
+--mud-palette-action-disabled: rgba(139,139,139,1);
+--mud-palette-action-disabled-background: rgba(154,143,143,1);
+--mud-palette-surface: rgba(255,255,255,1);
+--mud-palette-surface-rgb: 255,255,255;
+--mud-palette-background: rgba(255,255,255,1);
+--mud-palette-background-gray: rgba(245,245,245,1);
+--mud-palette-drawer-background: rgba(255,255,255,1);
+--mud-palette-drawer-text: rgba(66,66,66,1);
+--mud-palette-drawer-icon: rgba(97,97,97,1);
+--mud-palette-appbar-background: rgba(89,74,226,1);
+--mud-palette-appbar-text: rgba(255,255,255,1);
+--mud-palette-lines-default: rgba(0,0,0,0.11764705882352941);
+--mud-palette-lines-inputs: rgba(189,189,189,1);
+--mud-palette-table-lines: rgba(224,224,224,1);
+--mud-palette-table-striped: rgba(0,0,0,0.0196078431372549);
+--mud-palette-table-hover: rgba(0,0,0,0.0392156862745098);
+--mud-palette-divider: rgba(224,224,224,1);
+--mud-palette-divider-rgb: 224,224,224;
+--mud-palette-divider-light: rgba(0,0,0,0.8);
+--mud-palette-skeleton: rgba(0,0,0,0.10980392156862745);
+--mud-palette-gray-default: #9E9E9E;
+--mud-palette-gray-light: #BDBDBD;
+--mud-palette-gray-lighter: #E0E0E0;
+--mud-palette-gray-dark: #757575;
+--mud-palette-gray-darker: #616161;
+--mud-palette-overlay-dark: rgba(33,33,33,0.4980392156862745);
+--mud-palette-overlay-light: rgba(255,255,255,0.4980392156862745);
+--mud-palette-border-opacity: 1;
+--mud-ripple-color: var(--mud-palette-text-primary);
+--mud-ripple-opacity: 0.1;
+--mud-ripple-opacity-secondary: 0.2;
+--mud-elevation-0: none;
+--mud-elevation-1: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);
+--mud-elevation-2: 0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);
+--mud-elevation-3: 0px 3px 3px -2px rgba(0,0,0,0.2),0px 3px 4px 0px rgba(0,0,0,0.14),0px 1px 8px 0px rgba(0,0,0,0.12);
+--mud-elevation-4: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);
+--mud-elevation-5: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 5px 8px 0px rgba(0,0,0,0.14),0px 1px 14px 0px rgba(0,0,0,0.12);
+--mud-elevation-6: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);
+--mud-elevation-7: 0px 4px 5px -2px rgba(0,0,0,0.2),0px 7px 10px 1px rgba(0,0,0,0.14),0px 2px 16px 1px rgba(0,0,0,0.12);
+--mud-elevation-8: 0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12);
+--mud-elevation-9: 0px 5px 6px -3px rgba(0,0,0,0.2),0px 9px 12px 1px rgba(0,0,0,0.14),0px 3px 16px 2px rgba(0,0,0,0.12);
+--mud-elevation-10: 0px 6px 6px -3px rgba(0,0,0,0.2),0px 10px 14px 1px rgba(0,0,0,0.14),0px 4px 18px 3px rgba(0,0,0,0.12);
+--mud-elevation-11: 0px 6px 7px -4px rgba(0,0,0,0.2),0px 11px 15px 1px rgba(0,0,0,0.14),0px 4px 20px 3px rgba(0,0,0,0.12);
+--mud-elevation-12: 0px 7px 8px -4px rgba(0,0,0,0.2),0px 12px 17px 2px rgba(0,0,0,0.14),0px 5px 22px 4px rgba(0,0,0,0.12);
+--mud-elevation-13: 0px 7px 8px -4px rgba(0,0,0,0.2),0px 13px 19px 2px rgba(0,0,0,0.14),0px 5px 24px 4px rgba(0,0,0,0.12);
+--mud-elevation-14: 0px 7px 9px -4px rgba(0,0,0,0.2),0px 14px 21px 2px rgba(0,0,0,0.14),0px 5px 26px 4px rgba(0,0,0,0.12);
+--mud-elevation-15: 0px 8px 9px -5px rgba(0,0,0,0.2),0px 15px 22px 2px rgba(0,0,0,0.14),0px 6px 28px 5px rgba(0,0,0,0.12);
+--mud-elevation-16: 0px 8px 10px -5px rgba(0,0,0,0.2),0px 16px 24px 2px rgba(0,0,0,0.14),0px 6px 30px 5px rgba(0,0,0,0.12);
+--mud-elevation-17: 0px 8px 11px -5px rgba(0,0,0,0.2),0px 17px 26px 2px rgba(0,0,0,0.14),0px 6px 32px 5px rgba(0,0,0,0.12);
+--mud-elevation-18: 0px 9px 11px -5px rgba(0,0,0,0.2),0px 18px 28px 2px rgba(0,0,0,0.14),0px 7px 34px 6px rgba(0,0,0,0.12);
+--mud-elevation-19: 0px 9px 12px -6px rgba(0,0,0,0.2),0px 19px 29px 2px rgba(0,0,0,0.14),0px 7px 36px 6px rgba(0,0,0,0.12);
+--mud-elevation-20: 0px 10px 13px -6px rgba(0,0,0,0.2),0px 20px 31px 3px rgba(0,0,0,0.14),0px 8px 38px 7px rgba(0,0,0,0.12);
+--mud-elevation-21: 0px 10px 13px -6px rgba(0,0,0,0.2),0px 21px 33px 3px rgba(0,0,0,0.14),0px 8px 40px 7px rgba(0,0,0,0.12);
+--mud-elevation-22: 0px 10px 14px -6px rgba(0,0,0,0.2),0px 22px 35px 3px rgba(0,0,0,0.14),0px 8px 42px 7px rgba(0,0,0,0.12);
+--mud-elevation-23: 0px 11px 14px -7px rgba(0,0,0,0.2),0px 23px 36px 3px rgba(0,0,0,0.14),0px 9px 44px 8px rgba(0,0,0,0.12);
+--mud-elevation-24: 0px 11px 15px -7px rgba(0,0,0,0.2),0px 24px 38px 3px rgba(0,0,0,0.14),0px 9px 46px 8px rgba(0,0,0,0.12);
+--mud-elevation-25: 0 5px 5px -3px rgba(0,0,0,.06), 0 8px 10px 1px rgba(0,0,0,.042), 0 3px 14px 2px rgba(0,0,0,.036);
+--mud-default-borderradius: 4px;
+--mud-drawer-width-left: 240px;
+--mud-drawer-width-right: 240px;
+--mud-drawer-width-mini-left: 56px;
+--mud-drawer-width-mini-right: 56px;
+--mud-appbar-height: 64px;
+--mud-typography-default-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-default-size: .875rem;
+--mud-typography-default-weight: 400;
+--mud-typography-default-lineheight: 1.43;
+--mud-typography-default-letterspacing: .01071em;
+--mud-typography-default-text-transform: none;
+--mud-typography-h1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h1-size: 6rem;
+--mud-typography-h1-weight: 300;
+--mud-typography-h1-lineheight: 1.167;
+--mud-typography-h1-letterspacing: -.01562em;
+--mud-typography-h1-text-transform: none;
+--mud-typography-h2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h2-size: 3.75rem;
+--mud-typography-h2-weight: 300;
+--mud-typography-h2-lineheight: 1.2;
+--mud-typography-h2-letterspacing: -.00833em;
+--mud-typography-h2-text-transform: none;
+--mud-typography-h3-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h3-size: 3rem;
+--mud-typography-h3-weight: 400;
+--mud-typography-h3-lineheight: 1.167;
+--mud-typography-h3-letterspacing: 0;
+--mud-typography-h3-text-transform: none;
+--mud-typography-h4-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h4-size: 2.125rem;
+--mud-typography-h4-weight: 400;
+--mud-typography-h4-lineheight: 1.235;
+--mud-typography-h4-letterspacing: .00735em;
+--mud-typography-h4-text-transform: none;
+--mud-typography-h5-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h5-size: 1.5rem;
+--mud-typography-h5-weight: 400;
+--mud-typography-h5-lineheight: 1.334;
+--mud-typography-h5-letterspacing: 0;
+--mud-typography-h5-text-transform: none;
+--mud-typography-h6-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h6-size: 1.25rem;
+--mud-typography-h6-weight: 500;
+--mud-typography-h6-lineheight: 1.6;
+--mud-typography-h6-letterspacing: .0075em;
+--mud-typography-h6-text-transform: none;
+--mud-typography-subtitle1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-subtitle1-size: 1rem;
+--mud-typography-subtitle1-weight: 400;
+--mud-typography-subtitle1-lineheight: 1.75;
+--mud-typography-subtitle1-letterspacing: .00938em;
+--mud-typography-subtitle1-text-transform: none;
+--mud-typography-subtitle2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-subtitle2-size: .875rem;
+--mud-typography-subtitle2-weight: 500;
+--mud-typography-subtitle2-lineheight: 1.57;
+--mud-typography-subtitle2-letterspacing: .00714em;
+--mud-typography-subtitle2-text-transform: none;
+--mud-typography-body1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-body1-size: 1rem;
+--mud-typography-body1-weight: 400;
+--mud-typography-body1-lineheight: 1.5;
+--mud-typography-body1-letterspacing: .00938em;
+--mud-typography-body1-text-transform: none;
+--mud-typography-body2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-body2-size: .875rem;
+--mud-typography-body2-weight: 400;
+--mud-typography-body2-lineheight: 1.43;
+--mud-typography-body2-letterspacing: .01071em;
+--mud-typography-body2-text-transform: none;
+--mud-typography-button-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-button-size: .875rem;
+--mud-typography-button-weight: 500;
+--mud-typography-button-lineheight: 1.75;
+--mud-typography-button-letterspacing: .02857em;
+--mud-typography-button-text-transform: uppercase;
+--mud-typography-caption-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-caption-size: .75rem;
+--mud-typography-caption-weight: 400;
+--mud-typography-caption-lineheight: 1.66;
+--mud-typography-caption-letterspacing: .03333em;
+--mud-typography-caption-text-transform: none;
+--mud-typography-overline-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-overline-size: .75rem;
+--mud-typography-overline-weight: 400;
+--mud-typography-overline-lineheight: 2.66;
+--mud-typography-overline-letterspacing: .08333em;
+--mud-typography-overline-text-transform: none;
+--mud-zindex-drawer: 1100;
+--mud-zindex-appbar: 1300;
+--mud-zindex-dialog: 1400;
+--mud-zindex-popover: 1200;
+--mud-zindex-snackbar: 1500;
+--mud-zindex-tooltip: 1600;
+--mud-native-html-color-scheme: light;
+}
+</style>
+
+<div class="mud-popover-provider"></div>
+
+<div id="mud-snackbar-container" class="mud-snackbar-location-top-right"></div>
+
+<div class="mud-layout mud-drawer-open-responsive-md-left mud-drawer-left-clipped-always" style=""><header class="mud-appbar mud-appbar-fixed-top mud-elevation-1" style="height: 60px;"><div role="toolbar" class="mud-toolbar mud-toolbar-gutters mud-toolbar-appbar"><button data-mud-static-type="drawer-toggle" data-mud-static-drawer-toggle="nav-drawer" type="button" class="mud-button-root mud-icon-button mud-inherit-text hover:mud-inherit-hover mud-ripple mud-ripple-icon mud-icon-button-edge-start" __internal_stopPropagation_onclick><span class="mud-icon-button-label"><svg class="mud-icon-root mud-svg-icon mud-icon-size-medium" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></span></button>
+        <h5 class="mud-typography mud-typography-h5 ml-3">Judicial Indexes</h5>
+        <div aria-hidden="true" class="flex-grow-1"></div>
+        <div class="mud-input-control mud-input-control-boolean-input"><div class="mud-input-control-input-container"><label class="mud-switch mud-input-content-placement-end" id="switch9uisw360"><span class="mud-switch-span mud-switch-span-medium"><span class="mud-button-root mud-icon-button mud-switch-base mud-ripple mud-ripple-switch mud-default-text hover:mud-default-hover mud-switch-base-medium"><span class="mud-switch-button"><input tabindex="0" aria-readonly="false" role="switch" aria-checked="false" type="checkbox" class="mud-switch-input" />
+                        <span class="mud-switch-thumb-medium d-flex align-center justify-center"></span></span></span>
+                <span class="mud-switch-track mud-default"></span></span><span class="mud-typography mud-typography-body1 mud-switch mud-input-content-placement-end">Toggle Light/Dark Mode</span></label></div></div></div></header>
+    <aside class="mud-drawer mud-drawer-fixed mud-drawer-pos-left mud-drawer--open mud-drawer--initial mud-drawer-md mud-drawer-clipped-always mud-elevation-2 mud-drawer-responsive" style=""><div class="mud-drawer-content"><nav class="mud-navmenu mud-navmenu-default mud-navmenu-margin-none"><div class="mud-nav-item"><a href="" rel="" tabindex="0" class="mud-nav-link mud-ripple active" aria-current="page"><svg class="mud-icon-root mud-icon-default mud-svg-icon mud-icon-size-medium mud-nav-link-icon mud-nav-link-icon-default" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><div class="mud-nav-link-text">Home</div></a></div>
+    <div class="mud-nav-item"><a href="casebycounty" rel="" tabindex="0" class="mud-nav-link mud-ripple"><svg class="mud-icon-root mud-icon-default mud-svg-icon mud-icon-size-medium mud-nav-link-icon mud-nav-link-icon-default" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><div class="mud-nav-link-text">Case by County</div></a></div>
+    <div class="mud-nav-item"><a href="https://kdla.ky.gov/Archives-and-Reference/Pages/Records-Requests.aspx" target="_blank" rel="noopener noreferrer" tabindex="0" class="mud-nav-link mud-ripple"><svg class="mud-icon-root mud-icon-default mud-svg-icon mud-icon-size-medium mud-nav-link-icon mud-nav-link-icon-default" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><path d="M0 0h24v24H0z" fill="none"/><path d="M18 3v2h-2V3H8v2H6V3H4v18h2v-2h2v2h8v-2h2v2h2V3h-2zM8 17H6v-2h2v2zm0-4H6v-2h2v2zm0-4H6V7h2v2zm10 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V7h2v2z"/></svg><div class="mud-nav-link-text">Request Records</div></a></div>
+     
+
+    
+
+    </nav></div></aside>
+
+    <div class="mud-main-content mt-16 pa-4">
+
+    <div class="mud-grid mud-grid-spacing-xs-1 justify-start mb-5"><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h4 class="mud-typography mud-typography-h4 mud-typography-align-center">Judicial Indexes</h4></div></div><div class="mud-paper mud-elevation-3 pa-8 ma-2" style=""><div class="mud-grid mud-grid-spacing-xs-1 justify-start"><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">About</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">This is a collection of indexes specific to court cases held as part of the collections of the Kentucky State Archives. The indexes were created by Kentucky State Archives staff and volunteers. They do not represent a comprehensive indexing of all judicial cases. Some of the cases listed are available on microfilm and/or Family Search. <br/>
+To access any cases found referenced in this index <a href="https://kdla.ky.gov/Archives-and-Reference/Pages/Visiting-the-Archives.aspx" target="_blank" style="color: royalblue;">plan a visit to the Research Room</a> of the Kentucky Department for Libraries and Archives. If unable to visit in person you can <a href="https://secure.kentucky.gov/formservices/KDLA/RecordsOrdering" target="_blank" style="color: royalblue;">place an order</a> for a scan of the case to be delivered to you.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">For more information</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">To learn more about the Kentucky State Archives’ judicial collections you can refer to the <a href="https://kdla.ky.gov/Archives-and-Reference/Documents/CircuitCourtInventory.pdf " target="_blank" style="color: blue;">Circuit Court Inventory</a> [PDF document]. <br />
+You can also get further context on these materials and the history of the judicial system in Kentucky from the <a href="https://kdla.ky.gov/Archives-and-Reference/Documents/ResearchGuide-Kentucky_Court_Records.pdf" target="_blank" style="color: blue;">Kentucky Court Records Research Guide</a> [PDF document].</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">Navigation</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">Select <a href="casebycounty" style="color: blue;">"Case by County"</a> to begin your search. Identify the County or Court you’d like to search. You can choose more than one County or Court for any search. The search will cross reference plaintiffs and defendants, or you can limit your search to either party. Enter the name and hit enter. You can also retrieve all indexed cases from a given county by leaving the name field empty when conducting your search. Please use the case number when applicable if submitting any requests.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12"><h6 class="mud-typography mud-typography-h6 mud-typography-align-left">Tips</h6>
+                    <p class="mud-typography mud-typography-body1 mud-typography-align-left">Consider checking for alternate spellings of any names you are searching. Most of the indexes were created from handwritten material which often contained multiple spellings for names.
+<br/>
+Please click on the link under "Accession#" column to see any notes for each specific case file. Some indexes contain more than one accession (often notated by a .1 or .2 after the number) or they may not index all of the cases within that time span for that county.
+<br/>
+In most instances, dates for civil cases are the latest date seen in the case while criminal cases are listed by indictment date. Cases are generally filed chronologically unless otherwise noted.</p></div>
+                <div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12 mud-grid-item-lg-12">&#xA0;</div></div></div></div>
+    <div class="mud-paper mud-elevation-0 d-flex justify-space-between flex-grow-1 gap-2 mx-2 mt-10 pr-10" style=""><div class="mud-paper mud-elevation-0" style="">
+        &nbsp;
+    </div>
+    <div class="mud-paper mud-elevation-0" style=""><p class="mud-typography mud-typography-subtitle2 mud-typography-align-left py-2 flex-1">
+            Copyright © 2026
+            <a href="https://kdla.ky.gov/Pages/index.aspx" target="_blank" class="mud-typography mud-link mud-primary-text mud-link-underline-hover mud-typography-subtitle2">
+                Kentucky Department for Libraries and Archives
+            </a></p></div></div></div>
+
+
+<div id="blazor-error-ui">
+    An unhandled error has occurred.
+    <a href class="reload">Reload</a>
+    <a class="dismiss">🗙</a></div>
+        <!--Blazor:{"prerenderId":"7540a4aeee2a41c89eb7d0b60235026d"}-->
+    <script type="module" src="Components/Layout/ReconnectModal.9qcgs1yvfe.razor.js" b-sjqxt7y5tn></script>
+
+<dialog id="components-reconnect-modal" data-nosnippet b-sjqxt7y5tn><div class="components-reconnect-backdrop" b-sjqxt7y5tn><section class="components-reconnect-surface" aria-live="assertive" aria-atomic="true" b-sjqxt7y5tn><header class="components-reconnect-header" b-sjqxt7y5tn><span class="components-reconnect-status-dot" aria-hidden="true" b-sjqxt7y5tn></span>
+                <h2 b-sjqxt7y5tn>Connection Interrupted</h2></header>
+
+            <p class="components-reconnect-supporting" b-sjqxt7y5tn>
+                Your current session is still open. We'll keep trying to restore it.
+            </p>
+
+            <div class="components-rejoin-loader components-reconnect-first-attempt-visible components-reconnect-repeated-attempt-visible" aria-hidden="true" b-sjqxt7y5tn><div b-sjqxt7y5tn></div>
+                <div b-sjqxt7y5tn></div>
+                <div b-sjqxt7y5tn></div></div>
+
+            <p class="components-reconnect-first-attempt-visible components-reconnect-message" b-sjqxt7y5tn>
+                Rejoining the server...
+            </p>
+            <p class="components-reconnect-repeated-attempt-visible components-reconnect-message" b-sjqxt7y5tn>
+                Rejoin failed. Trying again in <span id="components-seconds-to-next-attempt" b-sjqxt7y5tn></span>s.
+            </p>
+            <p class="components-reconnect-failed-visible components-reconnect-message components-reconnect-danger" b-sjqxt7y5tn>
+                Failed to rejoin. Retry now or reload the page.
+            </p>
+
+            <p class="components-pause-visible components-reconnect-message" b-sjqxt7y5tn>
+                The session has been paused by the server.
+            </p>
+            <p class="components-resume-failed-visible components-reconnect-message components-reconnect-danger" b-sjqxt7y5tn>
+                Failed to resume the session. Retry now or reload the page.
+            </p>
+
+            <div class="components-reconnect-actions" b-sjqxt7y5tn><button id="components-reconnect-button" class="components-reconnect-failed-visible" type="button" b-sjqxt7y5tn>
+                    Retry
+                </button>
+                <button id="components-resume-button" class="components-pause-visible components-resume-failed-visible" type="button" b-sjqxt7y5tn>
+                    Resume
+                </button></div></section></div></dialog>
+    <script src="_framework/blazor.web.2i0r6wwb69.js"></script>
+    <script src="_content/MudBlazor/MudBlazor.min.xvsyfqkrg0.js"></script>
+    <script src="Components/Account/Shared/PasskeySubmit.qtohqmjr2q.razor.js" type="module"></script>
+    
+    <script src="js/openfile.js"></script></body></html><!--Blazor-Web-Initializers:Ww0KICAiX2NvbnRlbnQvRXh0ZW5zaW9ucy5NdWRCbGF6b3IuU3RhdGljSW5wdXQvRXh0ZW5zaW9ucy5NdWRCbGF6b3IuU3RhdGljSW5wdXQuOW51d3Q2ZDV0dC5saWIubW9kdWxlLmpzIg0KXQ==--><!--Blazor-Server-Component-State:CfDJ8P8dA2vRNi5Ds8Fvh5BLuM5yBBCZpwaq1wxSv8sY1GozgDHd4/kVcvdHG1AMn2Eo/zqUlvJekqgLhdEmuDfOG3Fxbo5he2xZlU3ZaFp1zyeHPs2f40wv3ySlrZ3iTT6MJw+1bpxSe+dv0U1vP4d02gMXeU0C5DOileLaiEiOyGXoejGLe94FWgbE6ZATdAymgSNG9YzuTbsk8x8iOHKWFu5XiZ+Zx6QJxLrh4ATI7Ef438d/b83bsGHRAqDKbmPfTnFF/lPh0DvVhZjb/cTlwPINlUlRroMa9Ma7CMDyMnly4ObdGNj5wLKyMn3eVA6Iceh6qIUudXh8BCxFw/eOBZ70ZlIvrQVsnHT0No2BpO4Q5XTt/2FrgZr02pGsy0fvCALvrmfyyZ6W0sKyjUJZ1MH8MfaOxeJEBNkggLeHauiekox703KBsfwB61QU4yEJNA5AqzmiuOV/148K2SEa41kxRSb7fJFzvIfHmxJLol8dTiFCVWc3qeI+D2CeDB8QrRf1v5P3Zm95ysRalqrl7oh6UnWSPKasIA4h9Qv0PNTzobaakhJTTm5wwC0IQ3Mo+YqnsFz+FF8MjfF3mfKH1z+PAI+TJh9k6pee/jnna1DaG3/kyJsjMmEmkBS9nFZ3GNVe9f6/Xw5OdvPhQQK5SbXNSXMVnmzsVz/6T7MJDxIjMIdophf409rmdDYdrNyNtMmdDUDF1RI0KPpIkFckWV42P5BYwxGWi0INVCYtC2YemboD6hVwlZ9TqlpAKoceTPApGPB04oL0EqkxFRTB2IECq8z8rvfZ6phtqkNmZODa8hWerQm30RQoX7qp0cD8uGAWhSJkNg6nnEXAe/ojUi+IyNFZZq2cpHFDcyJKBPxXkxd6etBmUslGU0RBFhOChx5ZWivUob1JTonNJA904X+JaHrJcRTTtJf+D6YtYuwXmAtXl+NtJF4LIWDG78vl8MkxmXMKDudjgVJgHidoMeShM2MLHQQhLEX/Aund2o6hpM5sRQA0FFEdWA7Xg9rFq1RInzWWBWYLc9238ggv9fyq7b6sDUKuLbLFxrL56tbLXOX6lTixJlckLPQxOAZxEGPSr2Jw6Fj0nRixLQoPASYS2Ywmb/b827wJMGPJFSVLQrmQe0sUfeYv5J9YYK7jFTajyxN/DPGvgWeC+yXU9GWDXJoBRmOVXNVlLixPn0dF64Cq0jwa98mj6snelGCv5Q==-->

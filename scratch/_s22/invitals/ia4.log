@@ -1,0 +1,44 @@
+### "Works Projects Administration" AND Indiana AND (death OR deat numFound=2
+    https://archive.org/advancedsearch.php?q=%22Works+Projects+Administration%22+AND+Indiana+AND+%28death+OR+deaths%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=description&fl%5B%5D=uploader&rows=40&page=1&output=json
+    index-death-records-1882-1920-combined       | 1940   | Index to Death Records 1882-1920                     | Index to Death Records for Floyd County, Indiana for the years 1882-19
+    indextodeathreco00unit                       | 1942   | Index to death record : Morgan County, Indiana, 1899 | 
+
+### "Works Progress Administration" AND Indiana AND title:(index)  numFound=3
+    https://archive.org/advancedsearch.php?q=%22Works+Progress+Administration%22+AND+Indiana+AND+title%3A%28index%29+AND+%28death+OR+deaths%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=description&fl%5B%5D=uploader&rows=40&page=1&output=json
+    indextodeathreco00unit_1                     | 1942   | Index to death records, Huntington County, Indiana,  | 
+    indextodeathreco00unit_0                     | 1942   | Index to death record : Hamilton County, Indiana, 18 | 
+    indextodeathreco00unit_2                     | 1942   | Index to death record : Jackson County, Indiana, 188 | 
+
+### uploader:(bjdukes422@gmail.com)                                numFound=0
+    https://archive.org/advancedsearch.php?q=uploader%3A%28bjdukes422%40gmail.com%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=description&fl%5B%5D=uploader&rows=60&page=1&output=json
+
+### description:("Floyd County, Indiana")                          numFound=20
+    https://archive.org/advancedsearch.php?q=description%3A%28%22Floyd+County%2C+Indiana%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=description&fl%5B%5D=uploader&rows=40&page=1&output=json
+    ERIC_ED112160                                | 1975   | ERIC ED112160: New Albany-Floyd County Career Educat | To integrate educational efforts with the objectives of career educati
+    ghs-1965-bearcat                             | 1965   | Georgetown High School Yearbook - Bearcat 1965       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    ghs-1959-broadcast                           | 1959   | Georgetown High School Yearbook - Bearcat 1959       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    floyd-county-cemetery-lists                  | 1976   | Floyd County Cemetery Lists                          | A listing of cemeteries located in Floyd County, Indiana with some bur
+    index-death-records-1882-1920-combined       | 1940   | Index to Death Records 1882-1920                     | Index to Death Records for Floyd County, Indiana for the years 1882-19
+    ghs-1955-broadcast                           | 1955   | Georgetown High School Yearbook - Broadcast 1955     | Georgetown High School Broadcast Yearbook published annually by the Se
+    ghs-1964-bearcat                             | 1964   | Georgetown High School Yearbook - Bearcat 1964       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    ghs-1961-bearcat                             | 1961   | Georgetown High School Yearbook - Bearcat 1961       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    index-birth-records-1882-1920-vol-1-combined | 1939   | Index to Birth Records 1882-1920 Vol 1 A-L           | Index to Birth Records Vol 1 for Floyd County, Indiana for the years 1
+    index-birth-records-1882-1920-vol-2-combined | 1939   | Index Birth Records 1882-1920 Vol 2 M-Z              | Index to Birth Records Vol 2 for Floyd County, Indiana for the years 1
+    ghs-1960-broadcast                           | 1960   | Georgetown High School Yearbook - Bearcat 1960       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    ghs-1917-echo                                | 1917   | Georgetown High School Yearbook - Echo 1917          | Georgetown High School Echo Yearbook published by the Senior Class of 
+    ghs-1957-broadcast                           | 1957   | Georgetown High School Yearbook - Broadcast 1957     | Georgetown High School Broadcast Yearbook published annually by the Se
+    ghs-1966-bearcat                             | 1966   | Georgetown High School Yearbook - Bearcat 1966       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    index-marriage-records-1845-1920-vol-2-m-z   | 1939   | Index Marriage Records 1845-1920 Vol 2 M-Z           | Index to Marriage Records Vol 1 for Floyd County, Indiana for the year
+    ghs-1967-bearcat                             | 1967   | Georgetown High School Yearbook - Bearcat 1967       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    marriage-index-1845-1920-vol-1-a-l           | 1939   | Index to Marriage Records 1845-1920 Vol 1 A-L        | Index to Marriage Records Vol 1 for Floyd County, Indiana for the year
+    ghs-1963-bearcat                             | 1963   | Georgetown High School Yearbook - Bearcat 1963       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    ghs-1962-bearcat                             | 1962   | Georgetown High School Yearbook - Bearcat 1962       | Georgetown High School Bearcat Yearbook published annually by the Seni
+    index-supplemental-marriage-records-1880-190 | 1939   | Index to Supplemental Marriage Records 1880-1905     | Supplemental Index to Marriage Records for Floyd County, Indiana for t
+
+### (subject:"death records" OR subject:"Death records") AND subje numFound=4
+    https://archive.org/advancedsearch.php?q=%28subject%3A%22death+records%22+OR+subject%3A%22Death+records%22%29+AND+subject%3AIndiana&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=description&fl%5B%5D=uploader&rows=50&page=1&output=json
+    ly-9g-dx-angsi-x                             |        | Student Fights Security Guard At Morton High School  | N/a
+    index-death-records-1882-1920-combined       | 1940   | Index to Death Records 1882-1920                     | Index to Death Records for Floyd County, Indiana for the years 1882-19
+    indextodeathreco00unit                       | 1942   | Index to death record : Morgan County, Indiana, 1899 | 
+    mortalityrecords00daug                       | 1958   | Mortality records of J.F. Lemen, Funeral Director, B | 
+

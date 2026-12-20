@@ -1,0 +1,220 @@
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+	 <!-- This is a test to see if this file is loaded -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Browse Items &middot; Digital Collections</title>
+
+    <link rel="alternate" type="application/rss+xml" title="Omeka RSS Feed" href="/items/browse?search=Hunter+estate&amp;per_page=100&amp;output=rss2" /><link rel="alternate" type="application/atom+xml" title="Omeka Atom Feed" href="/items/browse?search=Hunter+estate&amp;per_page=100&amp;output=atom" />
+    <!-- Plugin Stuff -->
+    
+    <!-- Stylesheets -->
+    <link href="/application/views/scripts/css/public.css?v=3.1.2" media="screen" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/mediaelement/mediaelementplayer.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Html5Media/views/shared/css/html5media.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/YouTubeImport/views/public/css/YoutubeImport.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/magnific-popup.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/AvantCommon/views/shared/css/avantcommon.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/plugins/Facets/views/public/css/facets.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/normalize.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/jquery.mmenu.positioning.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" >
+<link href="/themes/bigpicture/css/style.css?v=3.1.2" media="all" rel="stylesheet" type="text/css" ><style type="text/css" media="all">
+<!--
+.collection {
+display:inline-block;
+position:fixed
+}
+-->
+</style>
+    <!-- JavaScripts -->
+    <script src="https://code.jquery.com/jquery-3.4.1.js" integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<script type="text/javascript">
+    //<!--
+    window.jQuery.ui || document.write("<script type=\"text\/javascript\" src=\"\/application\/views\/scripts\/javascripts\/vendor\/jquery-ui.js?v=3.1.2\" charset=\"utf-8\"><\/script>")    //-->
+</script>
+<script type="text/javascript" src="/application/views/scripts/javascripts/vendor/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript">
+    //<!--
+    jQuery.noConflict();    //-->
+</script>
+<script type="text/javascript" src="/plugins/Html5Media/views/shared/mediaelement/mediaelement-and-player.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/YouTubeImport/views/public/javascripts/YoutubeImport.js?v=3.1.2"></script>
+<script type="text/javascript" src="/plugins/AvantCommon/views/shared/javascripts/jquery.magnific-popup.min.js?v=3.1.2"></script>
+<script type="text/javascript">
+    //<!--
+    facetsLanguage = {language: {"ShowMore":"show more","ShowLess":"show less"}};    //-->
+</script>
+<script type="text/javascript" src="/plugins/Facets/views/public/javascripts/facets.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/jquery.mmenu.min.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/bigpicture.js?v=3.1.2"></script>
+<script type="text/javascript" src="/themes/bigpicture/js/exhibits.js?v=3.1.2"></script>    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Hind+Guntur:400,600&display=swap" rel="stylesheet">
+</head>
+
+<body class="items browse">
+<div id="wrap">
+    
+    <div>
+
+    </div>
+    <div id="navButtonsHead">
+        <div id="brand-logo" class="flexbox-container">
+            <div id="img-wrap-logo">
+                <a href='https://archives.eku.edu' style="display: inline-block">
+                    <img src="https://digitalcollections.eku.edu/files/theme_uploads/ba2796b7ac9fed9e84c01f39198ce76a.gif" alt="Digital Collections" />                </a>
+            </div>
+        </div>
+
+        <div id="search-container" class="open">
+                        <form id="search-form" name="search-form" role="search" class="open" action="/search" aria-label="Search" method="get"><input type="text" name="query" id="query" value="" title="Search"><a href="#" class="advanced-toggle" aria-label=""></a>
+<div id="advanced-form" class="closed">
+    <fieldset id="query-types">
+        <legend>Search using this query type:</legend>
+        <label><input type="radio" name="query_type" id="query_type-keyword" value="keyword" checked="checked">Keyword</label><br>
+<label><input type="radio" name="query_type" id="query_type-boolean" value="boolean">Boolean</label><br>
+<label><input type="radio" name="query_type" id="query_type-exact_match" value="exact_match">Exact match</label>    </fieldset>
+        <fieldset id="record-types">
+        <legend>Search only these record types:</legend>
+                <input type="checkbox" name="record_types[]" id="record_types-Item" value="Item" checked="checked"> <label for="record_types-Item">Item</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-File" value="File" checked="checked"> <label for="record_types-File">File</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Collection" value="Collection" checked="checked"> <label for="record_types-Collection">Collection</label><br>
+                <input type="checkbox" name="record_types[]" id="record_types-Exhibit" value="Exhibit" checked="checked"> <label for="record_types-Exhibit">Exhibit</label><br>
+            </fieldset>
+        <p><a href="/items/search?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100">Go to Advanced Items Search Page</a></p>
+</div>
+    <button name="submit_search" id="submit_search" type="submit" value="Submit">Submit</button></form>
+                    </div>
+    </div>
+    <div id="top-nav-menu" class="flex-container">
+        <ul class="navigation">
+    <li class="active">
+        <a href="/items/browse">Browse Items</a>
+    </li>
+    <li>
+        <a href="https://digitalcollections.eku.edu/items/tags?sort_field=name&amp;sort_dir=a">Browse by Tag</a>
+    </li>
+    <li>
+        <a href="/collections/browse?sort_field=Dublin+Core%2CTitle">Browse Collections</a>
+    </li>
+    <li>
+        <a href="/exhibits">Browse Exhibits</a>
+    </li>
+    <li>
+        <a href="/collection-tree">Collection Tree</a>
+    </li>
+    <li>
+        <a href="https://forms.gle/cyN73BbVpo8mPsxi7">Request Copies</a>
+    </li>
+    <li>
+        <a href="/search-tips">Search Tips</a>
+    </li>
+</ul>    </div>
+    <div id="site-header">
+
+        <a href="https://digitalcollections.eku.edu">
+            <div id="logo-container" class="flex-container">
+                <div id="img-wrap-logo">
+                    <img src="https://digitalcollections.eku.edu/files/original/493db468490ed29e76e841f06c3f395f.gif">
+                </div>
+            </div>
+        </a>
+
+            </div>
+
+    <article id="content">
+
+        
+<h3>Browse Items (2 items total)</h3>
+<div id="item-filters"><ul><li class="search">Search: Hunter estate</li></ul></div>
+<div class="browse-header">
+    
+
+    <div id="sort-links">
+        <span class="sort-label">Sort by: </span><ul id="sort-links-list"><li  ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=Dublin+Core%2CTitle" aria-label="Sort ascending Title" title="Sort ascending">Title <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=Dublin+Core%2CCreator" aria-label="Sort ascending Creator" title="Sort ascending">Creator <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=Dublin+Core%2CDate" aria-label="Sort ascending Date Created" title="Sort ascending">Date Created <span role="presentation" class="sort-icon"></span></a></li></ul>    </div>
+
+    </div>
+
+<div class="records">
+        <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/109504"><img src="https://digitalcollections.eku.edu/files/fullsize/e3a7cd4647c9084f5ab589c653edb11d.jpg" alt="2018a007-b64-f15-i19-p01.jpg" title="2018a007-b64-f15-i19-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/109504" class="permalink">Receipt for Settlement of Jesse Hunter Estate</a></h3>
+
+                        <span class="identifier">2018a007-b64-f15-i19</span>
+                                    <span class="date">1869</span>
+            
+            
+        </div>
+    </div>
+        <div class="item hentry">
+        <div class="item-meta">
+                        <div class="container" style="position:relative">
+                <div class="item-img">
+                    <a href="/items/show/106585"><img src="https://digitalcollections.eku.edu/files/fullsize/139876ec73d386bcf38c2e3d88ce6eba.jpg" alt="2018a007-b63-f05-i26-p01.jpg" title="2018a007-b63-f05-i26-p01.jpg"></a>                                        <span class="icon material-icons" id="album-indicator">photo_library</span>
+                                    </div>
+            </div>
+            
+            <h3><a href="/items/show/106585" class="permalink">Affidavit of Descent - W.B. Hunter Estate</a></h3>
+
+                        <span class="identifier">2018a007-b63-f05-i26</span>
+                                    <span class="date">1938</span>
+            
+            
+        </div>
+    </div>
+    </div>
+
+<div class="browse-header">
+        <div id="sort-links">
+        <span class="sort-label">Sort by: </span><ul id="sort-links-list"><li  ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=Dublin+Core%2CTitle" aria-label="Sort ascending Title" title="Sort ascending">Title <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=Dublin+Core%2CCreator" aria-label="Sort ascending Creator" title="Sort ascending">Creator <span role="presentation" class="sort-icon"></span></a></li><li  ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=Dublin+Core%2CDate" aria-label="Sort ascending Date Created" title="Sort ascending">Date Created <span role="presentation" class="sort-icon"></span></a></li><li class="sorting desc" ><a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;sort_field=added&amp;sort_dir=a" aria-label="Sorting descending Date Added" title="Sorting descending">Date Added <span role="presentation" class="sort-icon"></span></a></li></ul>    </div>
+
+    </div>
+
+<div id="outputs">
+    <hr>
+    <span class="outputs-label">Output Formats</span>
+                <p id="output-format-list">
+        <a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;output=atom">atom</a>, <a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;output=csv">csv</a>, <a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;output=dcmes-xml">dcmes-xml</a>, <a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;output=json">json</a>, <a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;output=omeka-xml">omeka-xml</a>, <a href="/items/browse?search=Hunter+estate&amp;submit_search=Search&amp;per_page=100&amp;output=rss2">rss2</a>        </p>
+    </div>
+
+
+
+        </article>
+
+        <footer role="contentinfo">
+
+            <div id="footer-text" style="text-align: center;">
+                <div id="footer-bar">
+                    <a href="https://archives.eku.edu/">Special Collection & Archives</a> | <a href="tel:859-622-1790">859-622-1792</a> | <a href="https://www.google.com/maps/place/Eastern+Kentucky+University+Libraries/@37.74123,-84.300923,15z/data=!4m2!3m1!1s0x0:0x5c8b3d032fc4b782">126 Libraries Complex Crabbe Library Richmond, KY 40475</a> | <a href="https://archives.eku.edu/contact-us">Contact Us</a> | <a href="https://archives.eku.edu/about-us">About Us</a> | <a href="https://digitalcollections.eku.edu/admin/users/login">Staff Login</a>
+                </div>
+            </div>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLL31VC0WS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HLL31VC0WS');
+</script>
+            
+        </footer>
+
+    </div><!-- end wrap -->
+</body>
+</html>

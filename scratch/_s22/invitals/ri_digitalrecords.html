@@ -1,0 +1,2054 @@
+<!-- ***** start constants.vm ***** -->
+
+
+
+
+
+
+
+
+<!-- ***** end of constants.vm ***** -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+        <!--
+  Licensed to the Apache Software Foundation (ASF) under one or more
+  contributor license agreements.  See the NOTICE file distributed with
+  this work for additional information regarding copyright ownership.
+  The ASF licenses this file to You under the Apache License, Version 2.0
+  (the "License"); you may not use this file except in compliance with
+  the License.  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+  -->
+
+<title>AXAEM</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P4W697Q');</script>
+<!-- End Google Tag Manager -->
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+  <link rel="stylesheet" type="text/css" href="/solr/DigitalRecords/admin/file?file=/velocity/main.css&contentType=text/css"/>
+  <link rel="stylesheet" href="/solr/DigitalRecords/admin/file?file=/velocity/jquery.autocomplete.css&contentType=text/css" type="text/css" />
+    <script type="text/javascript" src="/solr/DigitalRecords/admin/file?file=/velocity/jquery.autocomplete.js&contentType=text/javascript"></script>
+
+<script>
+
+// SITE IMPROVE CODE
+(function() {
+	var sz = document.createElement('script');
+	sz.type = 'text/javascript';
+	sz.async = true;
+	sz.src = '//siteimproveanalytics.com/js/siteanalyze_10656.js';
+	var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+})();
+
+
+/**/
+/*jquery datepicker is using a newer version of jquery */
+/*other features use code from older verion of jquery */
+/*this code prevents an error that $().browser is undefined*/
+/**/ 
+var matched, browser;
+
+jQuery.uaMatch = function( ua ) {
+    ua = ua.toLowerCase();
+
+    var match = /(chrome)[ \/]([\w.]+)/.exec( ua ) ||
+        /(webkit)[ \/]([\w.]+)/.exec( ua ) ||
+        /(opera)(?:.*version|)[ \/]([\w.]+)/.exec( ua ) ||
+        /(msie) ([\w.]+)/.exec( ua ) ||
+        ua.indexOf("compatible") < 0 && /(mozilla)(?:.*? rv:([\w.]+)|)/.exec( ua ) ||
+        [];
+
+    return {
+        browser: match[ 1 ] || "",
+        version: match[ 2 ] || "0"
+    };
+};
+
+matched = jQuery.uaMatch( navigator.userAgent );
+browser = {};
+
+if ( matched.browser ) {
+    browser[ matched.browser ] = true;
+    browser.version = matched.version;
+}
+
+// Chrome is Webkit, but Webkit is also Safari.
+if ( browser.chrome ) {
+    browser.webkit = true;
+} else if ( browser.webkit ) {
+    browser.safari = true;
+}
+
+jQuery.browser = browser;
+/**/
+    $(document).ready(function(){
+      $("#q").autocomplete('/solr/DigitalRecords/terms', {             extraParams:{
+             'terms.prefix': function() { return $("#q").val();},
+             'terms.sort': 'count',
+             'terms.fl': 'name',
+             'wt': 'velocity',
+             'v.template': 'suggest'
+           }
+         }
+      );
+
+      // http://localhost:8983/solr/terms?terms.fl=name&terms.prefix=i&terms.sort=count
+    });
+
+    </script>
+
+  <script type="text/javascript">
+    function setResultView() {
+      var widget = document.getElementById("result-view-widget");
+      var field  = document.getElementById("result-view");
+      field.value = widget.value;
+      bldQuery();
+      document.forms["query-form"].submit();
+    }
+
+    function setResultSort() {
+      var widget = document.getElementById("result-sort-widget");
+      var field  = document.getElementById("sort");
+      field.value = widget.value;
+      bldQuery();
+      document.forms["query-form"].submit();
+    }
+/*
+    function setStartNo(startNo) {
+      var field  = document.getElementById("start");
+      field.value = startNo;
+      bldQuery();
+      document.forms["query-form"].submit();
+    }
+*/
+    function setStartNo(startNo) {
+      var field  = document.getElementById("start");
+      field.value = startNo;
+      bldQuery(startNo);
+      document.forms["query-form"].submit();
+    }
+
+    function browse_by(field,letter)
+    {
+      var qry    = letter + "*";
+      var elemId = field;
+      var elem   = document.getElementById(elemId);
+      var form   = document.getElementById("query-form");
+      elem.value = qry;
+      bldQuery();
+      form.submit();
+      return true;
+    }
+
+    function addOption(selectbox,text,value )
+    {
+      var optn = document.createElement("OPTION");
+      optn.text = text;
+      optn.value = value;
+      selectbox.options.add(optn);
+    }
+
+    function IsNumeric(num) {
+      var PNum = new String(num);
+      var regex = /[^0-9]/;
+      return !regex.test(PNum);
+    } 
+
+    function buildDaysList(field)
+    {
+      var yearId = "qry-" + field + "_CCYY";
+      var monthId = "qry-" + field + "_MM";
+      var dayId = "qry-" + field + "_DD";
+
+      var yearObj  = document.getElementById(yearId);
+      var monthObj = document.getElementById(monthId);
+      var dayObj   = document.getElementById(dayId);
+
+      var year  = yearObj.options[yearObj.selectedIndex].value;
+      var month = monthObj.options[monthObj.selectedIndex].value;
+
+      if ((year.length < 4) || (!IsNumeric(year))) {
+      } else {
+        dayObj.options.length = 1;
+        for(var i=1;i<daysInMonth(year,month-1)+1;i++) {
+          p=(i < 10)?"0"+i:i;
+          addOption(dayObj, i,p);
+        }
+      }
+      dayObj.selectedIndex = 0; 
+    }
+
+    function daysInMonth($year, $month) {
+      return 32 - new Date($year,$month,32).getDate();
+    }
+/*******************************************utah_facets.vm**functions**********************************/
+
+var trimParen = function(valuesString){
+  var a = valuesString;
+  a = a[0] === "(" ? a.substr(1) : a;
+  a = a[a.length - 1] === ")" ? a.substring(0,a.length - 1) : a;
+  return a;
+};
+
+var trimQuote = function(valuesString){
+  var a = valuesString;
+  a = a[0] === '"' ? a.substr(1) : a;
+  a = a[a.length - 1] === '"' ? a.substring(0,a.length - 1) : a;
+  return a;
+};
+
+var processsValues = function(values){
+  /*	values = values.replace("(","").replace(")","").split("OR");  */
+	values = trimParen(values).split(" OR ");
+	for(i=0; i<values.length -1; i += 1){
+		values[i]=values[i].trim();
+	};
+	if(values.indexOf("") > -1){
+		values.splice(values.indexOf(""), 1);
+	}
+	return values;
+};
+
+function removeMultiFacet(fieldName, fieldValue, facetName){
+  /* remove current fq */
+  $("[name='fq']").remove("[class=" + "fq-" + fieldName + "]");
+
+	/* make an array of facet names without the one removed */
+var valuesArray = processsValues(fieldValue);
+	valuesArray.splice(valuesArray.indexOf(facetName),1);
+	
+	/* if more than one facet left, make the fieldValue string for new fq */
+if(valuesArray.length > 1){
+	var i;
+	fieldValue="(";
+  for(i=0; i<valuesArray.length; i+=1){
+		fieldValue = fieldValue + valuesArray[i]; 
+		if(i<valuesArray.length - 1){fieldValue = fieldValue+" "+"OR"+" ";}
+	}
+	fieldValue = fieldValue + ")";
+} else if(valuesArray.length === 1 ){
+	fieldValue = valuesArray.toString();
+} else {
+  bldQuery();
+  return document.forms["query-form"].submit();
+}
+addMultiFqSubmitForm(fieldName, fieldValue, valuesArray[0]);
+}
+
+
+
+function addMultiFqSubmitForm(fieldName,fieldValue,facetName) {
+  /* remove current fq */
+  $("[name='fq']").remove("[class=" + "fq-" + fieldName + "]");
+
+    var localParam = "{!tag="+fieldName.toUpperCase()+"}";
+    var form = document.forms["query-form"];
+    var el = document.createElement("input");
+    el.type = "hidden";
+    el.name = "fq";
+    $(el).addClass("fq-"+fieldName);
+  
+	if(fieldValue === facetName){
+    el.value = localParam + fieldName + ':"' +facetName + '"';
+    form.appendChild(el);
+    bldQuery();
+    return form.submit();	
+	}
+	
+	var valuesArray = processsValues(fieldValue);
+	if(valuesArray.length > 0 ){
+		var i;
+		fieldValue="(";
+		for(i=0; i<valuesArray.length; i+=1){
+			if(valuesArray[i] !== facetName){fieldValue = fieldValue+ '"' + valuesArray[i] + '" OR '};
+  		};
+		fieldValue = fieldValue + '"' + facetName +'")';
+	} else{
+		fieldValue = '"' + facetName + '"';
+	}
+
+    el.value = localParam + fieldName + ":" + fieldValue;
+    form.appendChild(el);
+    bldQuery();
+    form.submit();
+}
+function removeRangeMultiFacet(fieldName, fieldValue, facetName){
+  /* remove current fq */
+  $("[name='fq']").remove("[class=" + "fq-" + fieldName + "]");
+
+        /* make an array of facet names without the one removed */
+var valuesArray = processsValues(fieldValue);
+        valuesArray.splice(valuesArray.indexOf(facetName),1);
+
+        /* if more than one facet left, make the fieldValue string for new fq */
+if(valuesArray.length > 1){
+        var i;
+        fieldValue="(";
+  for(i=0; i<valuesArray.length; i+=1){
+                fieldValue = fieldValue+valuesArray[i];
+                if(i<valuesArray.length - 1){fieldValue = fieldValue+" "+"OR"+" ";}
+        }
+        fieldValue = fieldValue + ")";
+} else if(valuesArray.length === 1 ){
+        fieldValue = valuesArray.toString();
+} else {
+  bldQuery();
+  return document.forms["query-form"].submit();
+}
+addRangeMultiFqSubmitForm(fieldName, fieldValue, fieldValue);
+}
+
+
+
+function addRangeMultiFqSubmitForm(fieldName,fieldValue,facetName) {
+  /* remove current fq */
+  $("[name='fq']").remove("[class=" + "fq-" + fieldName + "]");
+
+    var localParam = "{!tag="+fieldName.toUpperCase()+"}";
+    var form = document.forms["query-form"];
+    var el = document.createElement("input");
+    el.type = "hidden";
+    el.name = "fq";
+    $(el).addClass("fq-"+fieldName);
+
+        if(fieldValue === facetName){
+    el.value = localParam + fieldName + ':' +facetName + '';
+    form.appendChild(el);
+    bldQuery();
+    return form.submit();
+        }
+
+        var valuesArray = processsValues(fieldValue);
+        if(valuesArray.length > 1 ){
+                fieldValue = fieldValue.replace(")"," OR "+facetName+")");
+        } else if(valuesArray.length === 1 ){
+                fieldValue = "(" + valuesArray[0] + " OR "+facetName+")";
+        } else{
+                fieldValue = facetName;
+        }
+
+    el.value = localParam + fieldName + ":" + fieldValue;
+    form.appendChild(el);
+    bldQuery();
+    form.submit();
+}
+
+function toggleMoreLess(a,c) {
+    document.getElementById(a).className = "hidden";
+    document.getElementById(c).className = "shown";
+	//toggle search controls
+	if(a.indexOf('search') > -1 && document.getElementById("controls-search-short")){
+		var controls = document.getElementById("controls-search-short");
+		controls.className = controls.className.indexOf("hidden") > -1 ? controls.className.replace("hidden","") : controls.className + " hidden";
+	}
+}
+function addFqSubmitForm(fld,val,frm) {
+    var form = document.forms[frm];
+    var el = document.createElement("input");
+    el.type = "hidden";
+    el.name = "fq";
+	//Fixme : Escape the value
+    el.value = fld + ':"' + val + '"';
+    form.appendChild(el);
+    bldQuery();
+    form.submit();
+}
+function delFqSubmitForm(fld,frm) {
+    var form = document.forms[frm];
+    var item = document.getElementById("fq-" + fld);
+    var prnt = document.getElementById("query-form-fqs");
+
+    prnt.removeChild(item);
+
+    bldQuery();
+    form.submit();
+}
+
+
+
+/* id should be unique */
+/* queryForm.vm may create multiple elements with same id */
+/* id is used so many places, fixing this would mean almost starting over */
+/* working around this means delete the right active facet, not by id */
+/* this funtion uses both fieldname and value */
+/* it makes several assumptions, like there is a form to submit, elements named 'fq' have something to do with it */
+/* it uses the jquery */
+/* it does not use any velocity templating syntax */
+function removeFacet(fieldName, fieldValue){
+  var fqValue = fieldName + ":" + fieldValue;
+  $("[name='fq']").remove("[value=" + fqValue + "]");
+  bldQuery();
+  document.forms["query-form"].submit();
+}
+
+function truncateFqsSubmitQuery(gld,frm) {
+    var form = document.forms[frm];
+    var prnt = document.getElementById("query-form-fqs");
+    var found = false;
+
+    $("#query-form").find(':input[id^=fq-]').each(function(index) {
+      if( $(this).val() != "" ) {
+        if( querystring != "" )
+          querystring += " ";
+
+        if( $(this).val().indexOf(' ') == -1 )
+          querystring += $(this).attr("name") + ":" + $(this).val();
+        else
+          querystring += $(this).attr("name") + ":\"" + $(this).val() + "\"";
+      }
+    });
+
+    if( qObj.value == "" )
+      qObj.value = querystring;
+    else
+      qObj.value += querystring;
+
+    return true;
+    };
+/***************************************END**utah_facets.vm**functions**********************************/
+
+var solrFieldPrefixes = {
+  GRSItem: "grsItem",
+  GRS: "grsSched",
+  Series: "series",
+  Entity: "entity",
+  Container: "container"
+};
+
+var buildSearchableSelect = function(params) {
+	/************************************************
+**DOCUMENTATION**
+	
+	make a query, processes reults as option for a select element
+	uses jQuery plugin select2.js 
+	select2 will format the select, suggests inline style for select element
+	select element should have class .select2
+	
+	use:
+		from GRSItem_query.vm
+		
+		$(document).ready(function(){
+		buildSearchableSelect({
+			fieldId: "qry-grsItemEntityLevel1Name",
+			query: "?q=grsItemEntityLevel1Name:*&rows=0&wt=json&facet=on&facet.field=grsItemEntityLevel1Name",
+			requestHandler: "GRSItem",
+			facetName: "GRSItem"
+		});
+	});
+	*****
+	<tr>
+		<td>Level 1 Agency Name:&nbsp; </td>
+		<td>
+			<select class="select2" id="qry-grsItemEntityLevel1Name" name="qry-grsItemEntityLevel1Name" value="" form="query-form" style="width:100%;">
+			</select> 
+		</td>
+		<td>
+		</td>
+	</tr>
+
+	
+/*DOCUMENTATION**
+	************************************************/
+    params = typeof params !== "undefined" ? params : {};
+    //id for the html element in advanced search
+    var fieldId = params.fieldId || (function(){ return document.lastChild.appendChild(document.createElement("input")).id = "no-fieldId-argument";})() ;
+    var query = typeof params.query === "function" ? params.query() : params.query ||  "?q=*:*&wt=json";
+    var requestHandler= params.requestHandler || "select";
+    var facetName = params.facetName || "";
+		var fieldContainerElement = params.fieldContainerElement || document.getElementById(fieldId);
+	var entityNamesFieldName =  params.recordType + "EntityLevelNames";
+		
+    var solrUrl = "/solr/DigitalRecords";
+
+
+    //array for facetResult objects
+    var facetResultsArray = [];
+    var resfunc = function(data) {
+        //namesandcounts is an array with entity level 1 names and the solr result counts, the data is all in an array, even indexes are names; odd indexes are counts
+        var namesandcounts = data.facet_counts.facet_fields[facetName];
+        var field = document.getElementById(fieldId);
+        var i;
+        //create html option elements from dataObject
+        var init = function(name) {
+            var newOption = document.createElement("option");
+            newOption.value = name;
+            newOption.innerText = name;
+            newOption.className = "qry-option";
+            field.appendChild(newOption);
+        };
+        //default object to use
+        var facetResult = {
+            name: "",
+            count: 0,
+						facetName: "",
+            //    initialize : function(){init(this.name);}
+        };
+        var buildFacetDataObject = function(params) {
+            var dataObject = Object.create(facetResult);
+            dataObject.name = params.name || dataObject.name;
+            dataObject.count = params.count || dataObject.count;
+						dataObject.facetName = params.facetName || dataObject.facetName;
+            //	dataObject.initialize = function(){params.intialize || dataObject.initialize};
+            //	dataObject.initialize();
+            if(dataObject.count >= 1){init(dataObject.name);}
+            return dataObject;
+        };
+//Build initial blank value for <select>
+//the above function buildFacetDataObject() checks that params.count is one or greater 
+//to build the blank start option pass name: "", count: 1 in args
+        facetResultsArray.push(buildFacetDataObject({
+            name: "",
+            count: 1 
+        }));
+
+        if(namesandcounts.length > 0){
+        //if(data.response.numFound > 0){
+						for (i = 0; i < namesandcounts.length; i += 1) {
+            //namesandcounts is an array with entity level 1 names and the solr result counts; the data is all in an array; even indexes are names; odd indexes are counts
+            //put the data into usable objects
+            //if checks index is even or odd
+								if (i % 2 === 0) {
+										var level1name = namesandcounts[i];
+										var level1namecount = namesandcounts[i + 1];
+										facetResultsArray.push(buildFacetDataObject({
+												name: level1name,
+												count: level1namecount
+										}));
+								}
+						} 
+                				//activate select2 element
+						$("#" + fieldId).select2();								
+				}else {
+						fieldContainerElement.style = "display:none;";
+				}
+				
+        if(data.response.numFound == 0){
+		document.getElementById(fieldId).disabled = true;
+	}
+    };
+
+    //jQuery.getJSON(solrUrl + "/" + requestHandler + query, function(data) {
+    jQuery.getJSON(solrUrl + "/" + "select" + query, function(data) {
+        resfunc(data);
+    });
+};
+
+var buildEntityLevelsSearch = function(params){
+	params = typeof params !== "undefined" ? params : {};
+// Helper functions- set defaults here:	
+	var defaultRequestHandler =  function(level){
+		if(typeof params["level" + level + "RequestHandler"] !== "undefined"){
+			return params["level" + level + "RequestHandler"];
+		} else {
+			return params.requestHandler || params.level1RequestHandler || params.level2RequestHandler || params.level3RequestHandler || params.level4RecordType || params.level5RequestHandler;
+		}
+	};	
+	var defaultRecordType =  function(level){
+		if(typeof params["level" + level + "RecordType"] !== "undefined"){
+			return params["level" + level + "RecordType"];
+		} else {
+			return solrFieldPrefixes[defaultRequestHandler(level)] || params.recordType || params.level1RecordType || params.level2RecordType || params.level3RecordType || params.level4RecordType || params.level5RecordType;
+		}
+	};
+	var defaultFacetName = function(level){
+		return params["level" + level + "FacetName"] || defaultRecordType(level) + "EntityLevel" + level + "Name";
+	};
+	var defaultFieldId = function(level){
+		return params["level" + level + "fieldId"] || "qry-" + defaultFacetName(level);
+	};
+	var defaultFieldContainerElement = function(level){
+		return params["level" + level + "FieldContainerElement"] || document.getElementById("row-" + defaultFacetName(level));
+	};
+/* This function is currently only used by the query property in the object returned by the paramsLevel() function
+    //define it as a method there inststead of as a function here and calling it there
+    //as a method it has access to the correct values later at invocation
+//
+	var getLevelQuery = function(level){
+		var query = "?q=" + defaultFacetName(level) + ":*&rows=0&wt=json&facet=on&facet.limit=-1&facet.sort=index&facet.field=" + defaultFacetName(level);
+		var i;
+		for(i=1; i < level; i += 1){
+			query = query.concat("&qry-" + defaultFacetName(i) + "=\"" + document.getElementById(defaultFieldId(i)).value + "\"");
+		}
+		return query;
+	};
+//
+*/
+	var paramsLevel = function(level){
+		return {
+			fieldId: defaultFieldId(level),
+			recordType: defaultRecordType(level),
+			requestHandler: defaultRequestHandler(level),
+			//facetName: defaultFacetName(level),
+			facetName: "entityLevel" + level + "Name",
+			fieldContainerElement: defaultFieldContainerElement(level),
+			query: function(){
+			//	var query = "?q=" + defaultFacetName(level) + ":*&rows=0&wt=json&facet=on&facet.limit=-1&facet.field=" + defaultFacetName(level);
+				//var query = "?q=" + defaultFacetName(level) + ":*&rows=0&wt=json&facet=on&facet.limit=-1&facet.field=" + defaultFacetName(level) + "&fq=" + entityNamesFieldName + ":";
+				var query = "?q=" + "entityLevel" + level + "Name:*&rows=0&wt=json&facet=on&facet.limit=-1&facet.sort=index&facet.field=" + "entityLevel" + level + "Name";
+			var entityNamesFieldName = defaultRecordType(level) + "EntityLevelNames";
+			
+				var i;
+				for(i=1; i < level; i += 1){
+					var iLevelValue = document.getElementById(defaultFieldId(i)).value;
+					//query = iLevelValue === "" ? query : query.concat("&fq=" + defaultFacetName(i) + ":\"" + iLevelValue + "\"");
+					query = iLevelValue === "" ? query : query + "&fq=" + "entityLevel" + i + "Name" + ":\"" + iLevelValue + "\"";
+				}
+				return query;
+			},
+		};
+	};
+//select2 library sets up eventlisteners
+//removeElementsDown triggers one of those listeners
+//try change call order of removeElementsDown and removeElementsLateral
+/* 
+	var clearSelectOptions = function(element, callback, callbackParams){
+		var removeElementsLateral = function(element){
+			if(element.nextSibling !== null){
+				element.nextSibling.remove();
+				removeElementsLateral(element);
+			} else {removeElementsDown(element);}
+		};
+		var removeElementsDown = function(element){
+			if(typeof element.children[0] !== "undefined"){
+				element.children[0].remove();
+				removeElementsDown(element);
+			} else {callback(callbackParams);}
+		};
+		removeElementsLateral(element);
+	};	
+*/
+	var clearSelectOptions = function(element, callback, callbackParams){
+		var removeElementsDown = function(element){
+			if(typeof element.children[0] !== "undefined"){
+				element.children[0].parentNode.removeChild(element.children[0]);
+				removeElementsDown(element);
+			} else {removeElementsLateral(element);}
+		};
+		var removeElementsLateral = function(element){
+			if(element.nextSibling !== null){
+				element.nextSibling.parentNode.removeChild(element.nextSibling);
+				removeElementsLateral(element);
+			} else {callback(callbackParams);}
+		};
+		removeElementsDown(element);
+	};	
+
+
+//	var nextEl;
+// End Helper functions.
+//
+// sets eventListener on an element, clears any previous query results and then builds the new options based on current query. 
+/* 
+	var searchableSelectEntityLevel = function(level){
+		buildSearchableSelect(paramsLevel(level));
+		var selectElement = document.getElementById(defaultFieldId(level));
+		selectElement.addEventListener("focus", function(){clearSelectOptions( selectElement, buildSearchableSelect, paramsLevel(level));} );
+	};
+// Call for each of five levels:
+	searchableSelectEntityLevel(1);
+	searchableSelectEntityLevel(2);
+	searchableSelectEntityLevel(3);
+	searchableSelectEntityLevel(4);
+	searchableSelectEntityLevel(5);
+*/
+/* 
+
+	var searchableSelectEntityLevel = function(level){
+		buildSearchableSelect(paramsLevel(level));
+		var selectElement = document.getElementById(defaultFieldId(level));
+		selectElement.parentNode.addEventListener("blur", function(){if(selectElement.value !== ""){nextEl = document.getElementById(defaultFieldId(level + 1)); clearSelectOptions(nextEl, searchableSelectEntityLevel, level+1); nextEl.disabled = false;}}, true );
+		//disable higherlevel selects, wait for input at parent level
+		i = level + 1;
+		for(i; i <= 5; i += 1){ 
+			document.getElementById(defaultFieldId(i)).disabled = true;
+		}
+	};
+*/
+
+	
+	
+var levEl = function(level) {
+    var select_element = {
+        init: function(level) {
+            this.element = document.getElementById(defaultFieldId(level));
+            this.value = function(set) {
+                this.element.value = typeof set === "undefined" ? this.element.value : set;
+                return this.element.value;
+            };
+            this.disabled = function(set) {
+                this.element.disabled = typeof set === "boolean" ? set : this.element.disabled;
+                return this.element.disabled;
+            };
+//            this.parent = level == 1 ? this : levEl(level - 1);
+        }
+    };
+    select_element.init(level);
+    return select_element;
+};
+			
+		var checkLevels = function(){
+			var checkLevel = function(level){
+				if(levEl(level + 1).disabled(levEl(level).disabled() === true || levEl(level).value() === "")){
+//				levEl(level + 1).disabled(levEl(level).disabled() === true || levEl(level).value() === "");
+//			        if (levEl(level).disabled() === true && levEl(level).value() === ""){
+				//mostly works, option selected not cleared// 
+					levEl(level + 1).value("");
+					clearSelectOptions(levEl(level + 1).element, console.log, "");
+	//				clearSelectOptions(levEl(level + 1).element, $(levEl(level + 1).element).select2, ""); 
+					$(levEl(level + 1).element).select2();
+				};
+			};
+			for(var i = 1; i < 5; i += 1){
+				checkLevel(i);	
+			}
+		};
+	
+
+    var searchableSelectEntityLevel = function(level) {
+	//async query; parses response: adds blank option to select, adds an option to select for facet with count > 0, if no facets returned display none, if numfound == 0 disable select, calls select2 on select element; 
+	if(level <= 5){
+        clearSelectOptions(levEl(level).element, buildSearchableSelect, paramsLevel(level));
+	}
+
+        checkLevels();
+
+    };
+		
+		var setEvents = function(){
+			var setEvent = function(level){
+				var j = level + 1;
+				var setEntityNamesInputValue = function() {
+				    var entityNamesFieldName = defaultRecordType(level) + "EntityLevelNames";
+				    //var entityNamesInputId = "qry-" + entityNamesFieldName;
+				    //var entityNamesInputField = document.getElementById(entityNamesInputId);
+				    var entityNamesInputField = document.getElementById("qry-" + entityNamesFieldName) || document.getElementById("fq-" + entityNamesFieldName);
+				    entityNamesInputField.value = document.getElementById(defaultFieldId(1)).value;
+ 				    var next = function(level){
+ 				        var levelValue = document.getElementById(defaultFieldId(level)).value;
+				        entityNamesInputField.value += levelValue !== "" ? " = " + levelValue : "*";
+ 				        if(levelValue !== "" && level < 5){next(level + 1);}
+ 				    };
+				    if(entityNamesInputField.value !== ""){
+					next(2);
+				        entityNamesInputField.value += "*";
+				    }
+				};
+//				levEl(level).element.parentNode.addEventListener("blur", function(){searchableSelectEntityLevel(j);}, true);
+				$(levEl(level).element).on("select2:select", function(e){ setEntityNamesInputValue();searchableSelectEntityLevel(j);} );
+			};
+			for(var i=1; i <= 5; i += 1){
+				setEvent(i);
+			}
+		};	
+	
+	
+	
+	
+	
+/* 
+var searchableSelectEntityLevel = function(level) {
+    buildSearchableSelect(paramsLevel(level));
+    var selectElement = levEl(level);
+    selectElement.disabled(false); 
+    selectElement.element.parentNode.addEventListener("blur", function() {
+        nextEl = levEl(level + 1);
+        if (selectElement.value() !== "") {
+            clearSelectOptions(nextEl.element, searchableSelectEntityLevel, level + 1);
+            nextEl.disabled(false);
+    	    //disable higherlevel selects, wait for input at parent level
+	    i = level + 1 + 1;
+	    for (i; i <= 5; i += 1) {
+		nextEl = levEl(i);
+  	        clearSelectOptions(nextEl.element,function(){nextEl.element.appendChild(document.createElement("option"));});
+		$("#" + nextEl.element.id).select2();
+		nextEl.disabled(true);
+	    }
+        }
+    }, true);
+};
+
+///* 
+var searchableSelectEntityLevel = function(level) {
+    buildSearchableSelect(paramsLevel(level));
+    var selectElement = document.getElementById(defaultFieldId(level));
+    selectElement.parentNode.addEventListener("blur", function() {
+        if (selectElement.value !== "") {
+            nextEl = document.getElementById(defaultFieldId(level + 1));
+            clearSelectOptions(nextEl, searchableSelectEntityLevel, level + 1);
+            nextEl.disabled = false;
+        }
+    }, true);
+    //disable higherlevel selects, wait for input at parent level
+    var i = level + 1;
+    for (i; i <= 5; i += 1) {
+			 nextEl = document.getElementById(defaultFieldId(i));
+			 nextEl.value = "";
+       nextEl.disabled = i !== level + 1 ? true : false;
+    };
+};
+*/
+
+// Call for each of five levels:
+	buildSearchableSelect(paramsLevel(5));
+	buildSearchableSelect(paramsLevel(4));
+	buildSearchableSelect(paramsLevel(3));
+	buildSearchableSelect(paramsLevel(2));
+	buildSearchableSelect(paramsLevel(1));
+//	searchableSelectEntityLevel(1);
+
+		checkLevels();
+		setEvents();
+		
+
+};
+/*****************************************/
+var buildEntityLookupSearch = function(params) {
+  var clearSelectOptions = function(element, callback, callbackParams) {
+    var removeElementsLateral = function(element) {
+      if(element.nextSibling !== null) {
+        //element.nextSibling.remove();
+	element.nextSibling.parentNode.removeChild(element.nextSibling);
+        removeElementsLateral(element);
+      } else {
+        removeElementsDown(element);
+      }
+    };
+    var removeElementsDown = function(element) {
+      if(typeof element.children[0] !== "undefined") {
+        //element.children[0].remove();
+	element.children[0].parentNode.removeChild(element.children[0]);
+		removeElementsDown(element);
+      } else {
+        // callback(callbackParams);
+        return;
+      }
+    };
+    removeElementsLateral(element);
+  };
+  var buttonElement = function() {
+    return $("#view-entity-table-button");
+  };
+  var containerElementId = "view-entity-table-container";
+  var containerElement = document.getElementById(containerElementId);
+  var requestHandler = params.requestHandler;
+  var defaultEntitySearchId = function() {
+    return params.entitySearchId || containerElement.previousSibling.previousSibling.id || "qry-" + solrFieldPrefixes[requestHandler] + "EntityNameSearch";
+  };
+	var rows = 10;
+  var popoutparams = {
+    container: containerElement,
+    entitySearchId: defaultEntitySearchId(),
+		start: 0
+  };
+  var popOutSearchBarId = "popOutSearch-entityOfficialName";
+  var searchBarValue = function() {
+    var element = document.getElementById(popOutSearchBarId);
+    return element !== null ? element.value : "";
+  };
+
+  var updatePopout = function(params) {
+    var parentDiv = params.container;
+    var results = document.createElement("table");
+    results.style = "width: 100%;";
+    var entitySearchId = params.entitySearchId;
+    var start = params.start;
+    var q = searchBarValue() !== "" ? searchBarValue() : "*";
+    var searchPhraseOrTerm = function(params){
+	var fieldName = params.fieldName;
+	var fieldSearchValue = params.fieldSearchValue;
+	var boost = params.boost || 1;
+	return "(" + fieldName + ":(" + fieldSearchValue + ")) OR (" + fieldName +":\"" + fieldSearchValue + "\")^" + boost;
+    }; 
+/*
+    var entityQueryURL = "http://front242.appx.com:8983/solr/axaemNCA/Entity?wt=json&indent=true&fl=entityOfficialName&facet=false&hl=false&rows=" + rows + "&fq=entityOfficialName_NGRAM:" + q;
+		entityQueryURL = start > 0 ? entityQueryURL + "&start=" + start : entityQueryURL;
+*/
+    var solrUrl = "/solr/DigitalRecords";
+    var entityQueryURL = solrUrl + "/Entity?wt=json&indent=true&fl=entityOfficialName&facet=false&hl=false&rows=" + rows + "&q=" + searchPhraseOrTerm({fieldName:"entityOfficialName_NGRAM", fieldSearchValue: q, boost:30});
+		entityQueryURL = start > 0 ? entityQueryURL + "&start=" + start : entityQueryURL;
+    var storedValue = searchBarValue();
+    clearSelectOptions(parentDiv);
+    $(parentDiv).dialog({
+      autoOpen: false
+    });
+    $(parentDiv).dialog("option", "title", "Entities");
+    $(parentDiv).dialog("option", "width", "68%");
+    $(parentDiv).dialog("option", "modal", "true");
+    $(parentDiv).dialog("option", "position", {my: "top", at: "top", of: window});
+    $(parentDiv).dialog("option", "position", "fixed"); 
+    (function buildSearchBar() {
+      var a = document.createElement("input");
+      var b = document.createElement("input");
+      var s = document.createElement("span");
+      a.style = "width: 80%;";
+      a.type = "text";
+      a.id = popOutSearchBarId;
+      a.value = typeof storedValue !== "undefined" ? storedValue : a.value;
+      b.type = "button";
+      b.value = "Search";
+      $(b).click(
+        function() {
+          updatePopout(popoutparams);
+        });
+      s.appendChild(a);
+      s.appendChild(b);
+      containerElement.appendChild(s);
+      return a;
+    })();
+    var entitiesDataToTable = function(data) {
+      //data from ajax solr response
+      var entities = data.response.docs;
+			var numFound = data.response.numFound;
+			//print numFound
+			containerElement.appendChild(
+			  (function(){
+					var p = document.createElement("p");
+					p.textContent= numFound + " Matching Results"; 
+					return p; 
+			})());
+			(function buildEntityResultsNav() {
+				var paginationClass = "popout-entityOfficialName-pagination";
+				var pagination = document.createElement("select");
+				pagination.className = paginationClass;
+				var paginate = function(x, optionText) {
+					var newStart = x * rows;
+					var pageNumber = x + 1;
+					var val = optionText || pageNumber;
+					var newOption = document.createElement("option");
+					newOption.innerText = val;
+					$(newOption).click(function() {
+						var newParams = Object.create(popoutparams);
+						newParams.start = newStart;
+						updatePopout(newParams);
+					});
+					pagination.appendChild(newOption);
+					return newOption;
+				};
+				var pageLinks = function(x, linkText) {
+					var newStart = x;
+					var newLink = document.createElement("a");
+					newLink.href = "#";
+					newLink.className = "page";
+					newLink.innerText = linkText;
+					$(newLink).click(function() {
+						var newParams = Object.create(popoutparams);
+						newParams.start = newStart;
+						updatePopout(newParams);
+					});
+					return newLink;
+				};
+				var prev = pageLinks(start - rows, "Prev");
+				var next = pageLinks(start + rows, "Next");
+				next.style = "float: right";
+				containerElement.appendChild(document.createElement("br"));
+				containerElement.appendChild(
+					(function labelForSelect(){
+						var span = document.createElement("span");
+						span.innerText = "Go to Page: ";
+						return span;
+					})()
+				);
+				containerElement.appendChild(pagination);
+				//first option blank
+				pagination.appendChild(document.createElement("option"));
+				var pages = numFound % rows === 0 ? numFound / rows : Math.floor(numFound / rows) + 1;
+				var i;
+				for(i = 0; i < pages; i += 1) {
+					paginate(i);
+					if(i * rows === start){pagination.firstChild.innerText = i + 1;}
+				}
+				containerElement.appendChild(results);
+				containerElement.appendChild(document.createElement("br"));
+				if(start - rows >= 0) {containerElement.appendChild(prev);}
+				if(start + rows <= numFound){containerElement.appendChild(next);}
+			})();
+
+      //vars
+      var blankCellIndicator = "Not on record";
+      var row;
+      //
+      //functions
+      var buildRow = function() {
+        //create table row element and append it to the parent table element
+        var tr = document.createElement("tr");
+        table.thisElement.appendChild(tr);
+        return tr;
+      };
+      var build = function(fieldValue) {
+        //create table data element and append it to the parent table row
+        var cell = document.createElement("td");
+        var cellValue = document.createElement("span");
+        cellValue.className = "value";
+        cellValue.innerHTML = typeof fieldValue !== "undefined" ? fieldValue : blankCellIndicator;
+        cell.appendChild(cellValue);
+        row.className = "view-entity-table result-document";
+	cell.className = "view-entity-table";
+        row.appendChild(cell);
+      };
+      var buildHeader = function(header) {
+        //create table data element and append it to the parent table row
+        var cell = document.createElement("th");
+        var cellValue = document.createElement("span");
+        cellValue.className = "header";
+        cellValue.innerHTML = typeof header !== "undefined" ? header : blankCellIndicator;
+        cell.appendChild(cellValue);
+        row.appendChild(cell);
+      };
+      //var entitySearchId = "qry-grsItemEntityNameSearch";
+      var selectEntityName = function(fieldValue) {
+        document.getElementById(entitySearchId).value = "\"" + fieldValue + "\"";
+        $(parentDiv).dialog("close");
+      };
+
+      //table object
+      var table = {
+        thisElement: results, //parentDiv.appendChild(document.createElement("table")),
+        columns: [{
+          fieldName: "entityOfficialName",
+          header: "Entity Name",
+          build: function(fieldValue) {
+            build(fieldValue);
+            $(row).click(function() {
+              selectEntityName(fieldValue);
+            });
+          }
+        }, ]
+      };
+
+      var helperFunction = function(n) {
+        var entity = entities[n];
+        row = buildRow();
+
+        var m;
+        for(m = 0; m < table.columns.length; m += 1) {
+          table.columns[m].build(entity[table.columns[m].fieldName]);
+        }
+      };
+      var n;
+      var y;
+      row = buildRow();
+      for(y = 0; y < table.columns.length; y += 1) {
+        buildHeader(table.columns[y].header);
+      }
+      for(n = 0; n < entities.length; n += 1) {
+        helperFunction(n);
+      }
+      $(parentDiv).dialog("open");
+    };
+    jQuery.getJSON(entityQueryURL, entitiesDataToTable);
+  };
+  buttonElement().click(function() {
+    updatePopout(popoutparams);
+  });
+};
+
+var noLess = function(){
+	var f = document.getElementsByClassName("facetItem");
+	var p = f[f.length - 1];
+	if (p.innerHTML.indexOf("Less...") > -1) p.parentElement.removeChild(p);
+	return p;
+};
+var grsInstructions = function(){
+	var target = document.getElementsByClassName("moduletable")[0];
+	var instructions =  document.createElement("div");
+	instructions.innerHTML = '<div style="margin: 1.5em;margin-top: 75px;"><h3 style="font-size: large;font-weight: bold;">Instructions</h3><p style="margin-top: 0.5em;">Use the links to locate the type of retention schedule you need, then scroll through the alphabetical results to find the correct agency</p><br><p>or</p><br><p><a href="/solr/DigitalRecords/GRS?rows=25">Browse All Schedules</a></p></div>';
+	target.appendChild(instructions);
+};
+
+//this is to expand and collapse Detail of agencies
+//only used for DigitalRecords
+ function toggleDetailSlides(entity_no, callerObj){
+			  if(callerObj.textContent.indexOf("\u25B6") > -1){
+ 			     callerObj.textContent = callerObj.textContent.replace("\u25B6", "\u25BC");
+    
+ 			   } else if(callerObj.textContent.indexOf("\u25BC") > -1){
+ 			     callerObj.textContent = callerObj.textContent.replace("\u25BC", "\u25B6");
+ 			   }	
+			//var current = $(callerObj).parents('.each-hit').find('#detailButton'+entity_no);
+			var detailObj = $(callerObj).parents('.each-hit').find('#detailOf'+entity_no);
+			$(detailObj).slideToggle("slow");
+			//current.toggleClass('ed');	
+			//if (current.attr('class') == "detailExpand"){
+				//current.html("&#8595;");
+			//}
+			//else {
+				//current.html("&#8593;");
+			//}
+									
+};
+  </script>
+
+<style>
+@font-face{
+        font-family: free3of9;
+        //src: url(/solrDetailPages/assets/fonts/free3of9.ttf)
+        //src: url('3of9_new-webfont.eot?') format('eot'), url('3of9_new-webfont.woff2') format('woff2'), url('3of9_new-webfont.woff') format('woff'), url('3of9_new-webfont.ttf') format('truetype');
+	src: url('/solr/DigitalRecords/admin/file?file=/velocity/3of9_new-webfont.eot');
+    src: url('/solr/DigitalRecords/admin/file?file=/velocity/3of9_new-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/solr/DigitalRecords/admin/file?file=/velocity/3of9_new-webfont.woff2') format('woff2'),
+         url('/solr/DigitalRecords/admin/file?file=/velocity/3of9_new-webfont.woff') format('woff'),
+         url('/solr/DigitalRecords/admin/file?file=/velocity/3of9_new-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;	
+}
+</style>
+
+  <link href="/solr/DigitalRecords/admin/file?file=/velocity/style-solr.css&contentType=text/css" rel="stylesheet" type="text/css" />
+
+  <link href="//fonts.googleapis.com/css?family=Arimo:400,700" rel="stylesheet" type="text/css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.3/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.3/js/select2.min.js"></script>
+</head>
+<body>
+	<div id="header">
+          </div>
+
+	<div id="wrapper">
+	 
+<div id="breadCrumb">
+	<a href='/solr/DigitalRecords/Search' >Home</a>
+
+ | 			<p class="help-link" >
+		  <a class="help-link" target="_blank" title="Click to learn how the search options can help you find what you're looking for" href="//in.gov/iara/3200.htm">Help</a>
+</p>
+
+
+ | 			<p class="help-link" >
+		  <a class="help-link" target="_blank" title="" href="//in.gov/iara/2346.htm">Contact Us</a>
+</p>
+
+  
+</div>
+
+
+	<!--  <aside id="sidebar" style="width:20%"> --> 
+		<div class="moduletable">
+
+<style>
+.shown { }
+.hidden { display: none; }
+</style>
+
+<script type="text/javascript">
+function toggleMoreLess(a,c) {
+    document.getElementById(a).className = "hidden";
+    document.getElementById(c).className = "shown";
+}
+function addFqSubmitForm(fld,val,frm) {
+    var form = document.forms[frm];
+    var el = document.createElement("input");
+    el.type = "hidden";
+    el.name = "fq";
+    el.value = fld + ":\"" + val + "\"";
+    form.appendChild(el);
+    bldQuery();
+    form.submit();
+}
+function addFqSubmitForm_Pivot(fld,val,fld2,val2,frm) {
+    var form = document.forms[frm];
+    var el = document.createElement("input");
+    el.type = "hidden";
+    el.name = "fq";
+    el.value = fld + ":\"" + val + "\"";
+    form.appendChild(el);
+	var el2 = document.createElement("input");
+	el2.type = "hidden";
+    el2.name = "fq";
+    el2.value = fld2 + ":\"" + val2 + "\"";
+    form.appendChild(el2);
+    bldQuery();
+    form.submit();
+}
+function addFqSubmitForm_Range(fld,begVal,gapVal,frm) {
+    var form = document.forms[frm];
+    var el = document.createElement("input");
+    el.type = "hidden";
+    el.name = "fq";
+    el.value = fld + ":[\"" + begVal + "\" TO \"" + begVal + gapVal + "-1MILLIS\"]";
+    form.appendChild(el);
+    bldQuery();
+    form.submit();
+}
+function delFqSubmitForm(fld,frm) {
+    var form = document.forms[frm];
+    var item = document.getElementById("fq-" + fld);
+    var prnt = document.getElementById("query-form-fqs");
+
+    prnt.removeChild(item);
+
+    bldQuery();
+    form.submit();
+}
+function truncateFqsSubmitQuery(gld,frm) {
+    var form = document.forms[frm];
+    var prnt = document.getElementById("query-form-fqs");
+    var found = false;
+
+    $("#query-form").find(':input[id^=fq-]').each(function(index) {
+      if( $(this).val() != "" ) {
+        if( querystring != "" )
+          querystring += " ";
+
+        if( $(this).val().indexOf(' ') == -1 )
+          querystring += $(this).attr("name") + ":" + $(this).val();
+        else
+          querystring += $(this).attr("name") + ":\"" + $(this).val() + "\"";
+      }
+    });
+
+    if( qObj.value == "" )
+      qObj.value = querystring;
+    else
+      qObj.value += querystring;
+
+    return true;
+    };
+
+</script>
+
+
+
+<style>
+
+div#wrapper div.item-page {
+    display: block;
+    margin: 0 auto;
+}
+</style>
+		</div>
+	<!-- </aside>  -->
+
+		<div class="item-page"> 
+
+	<!-- ******************************************************************* -->
+	<!-- **********  S T A R T   O F   C O N T E N T   B L O C K  ********** -->
+	<!-- ******************************************************************* -->
+
+			<!-- ***** start template.vm ***** -->
+
+ 
+ 
+			
+<!-- ***** start DigitalRecords_query.vm ***** -->
+
+
+<!-- ***** start query_header.vm ***** -->
+<div>
+<!-- ***** start constants.vm ***** -->
+
+
+
+
+
+
+
+
+<!-- ***** end of constants.vm ***** -->
+  <div class="clear">
+</div>
+
+<script>
+  $(document).ready(function() {
+//<!-- ***** end of query_header.vm ***** -->
+
+
+
+//<!-- ***** start query_form_start.vm ***** -->
+});
+</script>
+
+
+<div class="query-box">
+  <form id="query-form" onsubmit="return bldQuery()" action='/solr/DigitalRecords/DigitalRecords' method="GET">
+
+    <div id="query-inputs" class="inputs">
+<!-- ***** end of query_form_start.vm ***** -->
+    
+<style>
+.btntxt:hover {
+  color                 : white;
+  font-weight           : bold;
+}
+
+.btntxt {
+  color                 : black;
+  font-weight           : bold;
+  font-size             : 1.5em;
+}
+
+.btnbkgd {
+  background-repeat     : no-repeat;
+  background-size       : 100% 100%;
+  background-position-y : center;
+}
+
+</style>
+
+
+<!-- General Search Options -->
+       
+      
+        <div >
+		<div style="width:10%; float:right;">
+			<input type="" id="queryReset"  name="queryReset"  value="Clear"  onclick="return clrQuery();" />	
+		</div>
+        	<p id="adv-search-short" style="margin-bottom: 4px; font-size: 16px;" class="show">
+			<a onclick="return toggleMoreLess('adv-search-short','adv-search-long')" href="javascript:void(0)">Alphabetic Browse</a>
+		</p>
+		<div id="adv-search-long" class="hidden" style="max-width:96%; margin:auto" >
+			<p style="margin-bottom: 8px; font-size: 16px;">
+				<a onclick="return switchToKeywordSearch('namelast')" href="javascript:void(0)">Show All</a>
+			</p>
+			<div style="max-width:100%;/* overflow-x: scroll; overflow-y:hidden; white-space: nowrap;*/ padding-bottom: 5px; display: flex; justify-content: space-evenly;" id="alpha-Browse">
+						<!-- Form line: Alpha Browse Browse in old DigitalRecords_query -->
+<input type="hidden" id="qry-nameLastBoostBump" name="qry-nameLastBoostBump" value="">&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','a')" href="javascript:void(0)">A</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','b')" href="javascript:void(0)">B</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','c')" href="javascript:void(0)">C</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','d')" href="javascript:void(0)">D</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','e')" href="javascript:void(0)">E</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','f')" href="javascript:void(0)">F</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','g')" href="javascript:void(0)">G</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','h')" href="javascript:void(0)">H</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','i')" href="javascript:void(0)">I</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','j')" href="javascript:void(0)">J</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','k')" href="javascript:void(0)">K</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','l')" href="javascript:void(0)">L</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','m')" href="javascript:void(0)">M</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','n')" href="javascript:void(0)">N</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','o')" href="javascript:void(0)">O</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','p')" href="javascript:void(0)">P</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','q')" href="javascript:void(0)">Q</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','r')" href="javascript:void(0)">R</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','s')" href="javascript:void(0)">S</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','t')" href="javascript:void(0)">T</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','u')" href="javascript:void(0)">U</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','v')" href="javascript:void(0)">V</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','w')" href="javascript:void(0)">W</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','x')" href="javascript:void(0)">X</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','y')" href="javascript:void(0)">Y</a>&nbsp;<a onclick="return browse_by('qry-nameLastBoostBump','z')" href="javascript:void(0)">Z</a>
+		 	<!--		  <input type="hidden" id="qry-nameLast" name="qry-nameLast" value="">&nbsp;<a onclick="return browse_by('qry-nameLast','a')" href="javascript:void(0)">A</a>&nbsp;<a onclick="return browse_by('qry-nameLast','b')" href="javascript:void(0)">B</a>&nbsp;<a onclick="return browse_by('qry-nameLast','c')" href="javascript:void(0)">C</a>&nbsp;<a onclick="return browse_by('qry-nameLast','d')" href="javascript:void(0)">D</a>&nbsp;<a onclick="return browse_by('qry-nameLast','e')" href="javascript:void(0)">E</a>&nbsp;<a onclick="return browse_by('qry-nameLast','f')" href="javascript:void(0)">F</a>&nbsp;<a onclick="return browse_by('qry-nameLast','g')" href="javascript:void(0)">G</a>&nbsp;<a onclick="return browse_by('qry-nameLast','h')" href="javascript:void(0)">H</a>&nbsp;<a onclick="return browse_by('qry-nameLast','i')" href="javascript:void(0)">I</a>&nbsp;<a onclick="return browse_by('qry-nameLast','j')" href="javascript:void(0)">J</a>&nbsp;<a onclick="return browse_by('qry-nameLast','k')" href="javascript:void(0)">K</a>&nbsp;<a onclick="return browse_by('qry-nameLast','l')" href="javascript:void(0)">L</a>&nbsp;<a onclick="return browse_by('qry-nameLast','m')" href="javascript:void(0)">M</a>&nbsp;<a onclick="return browse_by('qry-nameLast','n')" href="javascript:void(0)">N</a>&nbsp;<a onclick="return browse_by('qry-nameLast','o')" href="javascript:void(0)">O</a>&nbsp;<a onclick="return browse_by('qry-nameLast','p')" href="javascript:void(0)">P</a>&nbsp;<a onclick="return browse_by('qry-nameLast','q')" href="javascript:void(0)">Q</a>&nbsp;<a onclick="return browse_by('qry-nameLast','r')" href="javascript:void(0)">R</a>&nbsp;<a onclick="return browse_by('qry-nameLast','s')" href="javascript:void(0)">S</a>&nbsp;<a onclick="return browse_by('qry-nameLast','t')" href="javascript:void(0)">T</a>&nbsp;<a onclick="return browse_by('qry-nameLast','u')" href="javascript:void(0)">U</a>&nbsp;<a onclick="return browse_by('qry-nameLast','v')" href="javascript:void(0)">V</a>&nbsp;<a onclick="return browse_by('qry-nameLast','w')" href="javascript:void(0)">W</a>&nbsp;<a onclick="return browse_by('qry-nameLast','x')" href="javascript:void(0)">X</a>&nbsp;<a onclick="return browse_by('qry-nameLast','y')" href="javascript:void(0)">Y</a>&nbsp;<a onclick="return browse_by('qry-nameLast','z')" href="javascript:void(0)">Z</a>
+  -->
+			</div>
+			<br/>
+		</div>
+     
+        <tr id="adv-search-long" class="hidden">
+          <td></td>
+          <td colspan="3">
+            <table width="62%">
+              <tr><td colspan="3"></td></tr>
+            </table>
+            <table width="62%">
+              <tr><td width="17%">&nbsp;</td><td>&nbsp;</td><td width="23%">&nbsp;</td></tr>
+<!-- Form Line: entityNo Search -->
+              <tr style="height: 1.8em">
+                <td class="searchLabel" ><p id="findLabel"> Keyword:&nbsp; </p> </td>
+                <td colspan="2"><input size="45" maxlength="60" type="search" id="qry" name="qry" value='' autocomplete="off" class="ac_input"></td>
+<!--
+                <input type="hidden" id="f.county.facet.sort" name="f.county.facet.sort" value='index' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.county.facet.limit" name="f.county.facet.limit" value='847' autocomplete="off" class="ac_input">
+-->
+                <input type="hidden" id="f.county.facet.limit" name="f.county.facet.limit" value='500' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.city.facet.sort" name="f.city.facet.sort" value='index' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.city.facet.limit" name="f.city.facet.limit" value='5000' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.recordType.facet.sort" name="f.recordType.facet.sort" value='index' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.recordType.facet.limit" name="f.recordType.facet.limit" value='5000' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.recordSubType.facet.sort" name="f.recordSubType.facet.sort" value='index' autocomplete="off" class="ac_input">
+                <input type="hidden" id="f.recordSubType.facet.limit" name="f.recordSubType.facet.limit" value='5000' autocomplete="off" class="ac_input">
+                <td>
+		  <input type="submit" id="querySubmit" name="querySubmit" value="Search" style='margin-left:10px; border-bottom-left-radius: 7px; border-top-left-radius: 7px' />
+                </td>
+
+
+              </tr>
+              
+              <tr style="height: 1.8em">
+                <td class="searchLabel" >First Name:</td>
+                <td colspan="2"><input class="searchField" style="border-radius:7px;" type="text" id="qry-nameFirst" name="qry-nameFirst" value="" maxlength="60" size="45" /> </td>
+              </tr>
+              
+	      <tr style="height: 1.8em">
+                <td class="searchLabel" >Last Name: </td>
+		<td colspan="2"><input class="searchField" style="border-radius:7px;" type="text" id="qry-nameLast" name="qry-nameLast" value="" maxlength="60" size="45" /> </td>
+              </tr>
+	      <tr style="height: 1.8em">
+                <td class="searchLabel" >Organization Name: </td>
+		<td colspan="2"><input class="searchField" style="border-radius:7px;" type="text" id="qry-corporation" name="qry-corporation" value="" maxlength="60" size="45" /> </td>
+              </tr>
+
+            </table>
+
+            <div style="width:70%; float:left;">
+<br>
+<div id="counties-div">
+
+	<label for="qry-county" class="searchLabel tst98">Search by County&nbsp;</label>
+		<select id="qry-county" name="qry-county"> 
+			<option value=""></option>
+                    <option value="*Adams*">Adams</option>
+                    <option value="*Allen*">Allen</option>
+                    <option value="*Bartholomew*">Bartholomew</option>
+                    <option value="*Benton*">Benton</option>
+                    <option value="*Blackford*">Blackford</option>
+                    <option value="*Boone*">Boone</option>
+                    <option value="*Brown*">Brown</option>
+                    <option value="*Carroll*">Carroll</option>
+                    <option value="*Cass*">Cass</option>
+                    <option value="*Clark*">Clark</option>
+                    <option value="*Clay*">Clay</option>
+                    <option value="*Clinton*">Clinton</option>
+                    <option value="*Crawford*">Crawford</option>
+                    <option value="*Daviess*">Daviess</option>
+                    <option value="*Dearborn*">Dearborn</option>
+                    <option value="*Decatur*">Decatur</option>
+                    <option value="*DeKalb*">DeKalb</option>
+                    <option value="*Delaware*">Delaware</option>
+                    <option value="*Dubois*">Dubois</option>
+                    <option value="*Elkhart*">Elkhart</option>
+                    <option value="*Fayette*">Fayette</option>
+                    <option value="*Floyd*">Floyd</option>
+                    <option value="*Fountain*">Fountain</option>
+                    <option value="*Franklin*">Franklin</option>
+                    <option value="*Fulton*">Fulton</option>
+                    <option value="*Gibson*">Gibson</option>
+                    <option value="*Grant*">Grant</option>
+                    <option value="*Greene*">Greene</option>
+                    <option value="*Hamilton*">Hamilton</option>
+                    <option value="*Hancock*">Hancock</option>
+                    <option value="*Harrison*">Harrison</option>
+                    <option value="*Hendricks*">Hendricks</option>
+                    <option value="*Henry*">Henry</option>
+                    <option value="*Howard*">Howard</option>
+                    <option value="*Huntington*">Huntington</option>
+                    <option value="*Jackson*">Jackson</option>
+                    <option value="*Jasper*">Jasper</option>
+                    <option value="*Jay*">Jay</option>
+                    <option value="*Jefferson*">Jefferson</option>
+                    <option value="*Jennings*">Jennings</option>
+                    <option value="*Johnson*">Johnson</option>
+                    <option value="*Knox*">Knox</option>
+                    <option value="*Kosciusko*">Kosciusko</option>
+                    <option value="*LaGrange*">LaGrange</option>
+                    <option value="*Lake*">Lake</option>
+                    <option value="*LaPorte*">LaPorte</option>
+                    <option value="*Lawrence*">Lawrence</option>
+                    <option value="*Madison*">Madison</option>
+                    <option value="*Marion*">Marion</option>
+                    <option value="*Marshall*">Marshall</option>
+                    <option value="*Martin*">Martin</option>
+                    <option value="*Miami*">Miami</option>
+                    <option value="*Monroe*">Monroe</option>
+                    <option value="*Montgomery*">Montgomery</option>
+                    <option value="*Morgan*">Morgan</option>
+                    <option value="*Newton*">Newton</option>
+                    <option value="*Noble*">Noble</option>
+                    <option value="*Ohio*">Ohio</option>
+                    <option value="*Orange*">Orange</option>
+                    <option value="*Owen*">Owen</option>
+                    <option value="*Parke*">Parke</option>
+                    <option value="*Perry*">Perry</option>
+                    <option value="*Pike*">Pike</option>
+                    <option value="*Porter*">Porter</option>
+                    <option value="*Posey*">Posey</option>
+                    <option value="*Pulaski*">Pulaski</option>
+                    <option value="*Putnam*">Putnam</option>
+                    <option value="*Randolph*">Randolph</option>
+                    <option value="*Ripley*">Ripley</option>
+                    <option value="*Rush*">Rush</option>
+                    <option value="*St. Joseph*">St. Joseph</option>
+                    <option value="*Scott*">Scott</option>
+                    <option value="*Shelby*">Shelby</option>
+                    <option value="*Spencer*">Spencer</option>
+                    <option value="*Starke*">Starke</option>
+                    <option value="*Steuben*">Steuben</option>
+                    <option value="*Sullivan*">Sullivan</option>
+                    <option value="*Switzerland*">Switzerland</option>
+                    <option value="*Tippecanoe*">Tippecanoe</option>
+                    <option value="*Tipton*">Tipton</option>
+                    <option value="*Union*">Union</option>
+                    <option value="*Vanderburgh*">Vanderburgh</option>
+                    <option value="*Vermillion*">Vermillion</option>
+                    <option value="*Vigo*">Vigo</option>
+                    <option value="*Wabash*">Wabash</option>
+                    <option value="*Warren*">Warren</option>
+                    <option value="*Warrick*">Warrick</option>
+                    <option value="*Washington*">Washington</option>
+                    <option value="*Wayne*">Wayne</option>
+                    <option value="*Wells*">Wells</option>
+                    <option value="*White*">White</option>
+                    <option value="*Whitley*">Whitley</option>
+		</select>
+</div>
+<br>
+            </div> 
+           
+		
+<!-- commented out for now -->
+<!-- Advanced Search Options -->
+
+          
+
+<input id="rows" name="rows" value="25" type="hidden">
+    </div>
+<!-- ***** start queryForm.vm ***** -->
+    <div id="query-form-fqs">
+      <input type="hidden" id="q"    name="q"    value=""/>
+      <input type="hidden" id="sort" name="sort" value="score desc,sortByLastName asc"/>
+ <input type="hidden" id="start" name="start"
+value="0" 
+/>
+    </div>
+    <input type="hidden" id="result-view" name="result-view" value=""/>
+    <script type="text/javascript">
+      function clear_alpha( field )
+      {
+        var wdgt = document.getElementById("qry-" + field);
+        if( wdgt ) wdgt.value = "";
+      }
+      function clear_range( field )
+      {
+        $("#query-form").find(':input[id^=qry-' + field + '_]').each(function(index) { $(this).val("");} );
+      }
+      function toggle_browse(field, name1, name2)
+      {
+        clear_alpha( field );
+        clear_alpha( field + name1 );
+        clear_alpha( field + name2 );
+        toggleMoreLess(field + "-" + name1, field + "-" + name2);
+        document.getElementById("brw-" + field + "-" + name2).checked = document.getElementById("brw-" + field + "-" + name1).checked;
+      }
+      function toggle_range(field, name1, name2)
+      {
+        clear_range( field );
+        toggleMoreLess(field + "-" + name1, field + "-" + name2);
+        document.getElementById("brw-" + field + "-" + name2).checked = document.getElementById("brw-" + field + "-" + name1).checked;
+      }
+
+      function bldSolrLowDate( date_CC, date_YY, date_MM, date_DD, date_hh, date_mm, date_ss, date_th )
+      {
+        var workDate = "";
+        workDate += (date_CC == "" ? "00" : date_CC);
+        workDate += (date_YY == "" ? "00" : date_YY);
+        workDate += "-";
+        workDate += (date_MM == "" ? "01" : date_MM);
+        workDate += "-";
+        workDate += (date_DD == "" ? "01" : date_DD);
+        workDate += "T";
+        workDate += (date_hh == "" ? "00" : date_hh);
+        workDate += ":";
+        workDate += (date_mm == "" ? "00" : date_mm);
+        workDate += ":";
+        workDate += (date_ss == "" ? "00" : date_ss);
+        workDate += ".";
+        workDate += (date_th == "" ? "000" : date_th);
+        workDate += "Z";
+        return workDate;
+      }
+
+      function bldSolrHighDate( date_CC, date_YY, date_MM, date_DD, date_hh, date_mm, date_ss, date_th )
+      {
+        var workDate = "";
+        workDate += (date_CC == "" ? "99" : date_CC);
+        workDate += (date_YY == "" ? "99" : date_YY);
+        workDate += "-";
+        workDate += (date_MM == "" ? "12" : date_MM);
+        workDate += "-";
+        workDate += (date_DD == "" ? "31" : date_DD);
+        workDate += "T";
+        workDate += (date_hh == "" ? "23" : date_hh);
+        workDate += ":";
+        workDate += (date_mm == "" ? "59" : date_mm);
+        workDate += ":";
+        workDate += (date_ss == "" ? "59" : date_ss);
+        workDate += ".";
+        workDate += (date_th == "" ? "999" : date_th);
+        workDate += "Z";
+        return workDate;
+      }
+
+
+      function bldQuery() {
+try{if(arguments[0] >= 0){}else{setStartNo(0);}}catch(e){setStartNo(0);}
+        var querystring = $("#qry").val();
+        var queryPart   = ""; 
+        var qObj        = document.getElementById("q");
+        var fieldFull   = ""; // "entityDateCreated_CCYY"
+        var field       = ""; // "entityDateCreated"
+        var lastField   = ""; // "entityDateCreated"
+        var suffix      = ""; // "CCYY"
+        var ulinePos    = -1;
+        var dotPos      = -1;
+        var dateOcc     = 0;
+        var date_CC     = ["","",""];
+        var date_YY     = ["","",""];
+        var date_MM     = ["","",""];
+        var date_DD     = ["","",""];
+        var date_hh     = ["","",""];
+        var date_mm     = ["","",""];
+        var date_ss     = ["","",""];
+        var date_th     = ["","",""];
+        var range       = ["","",""];
+        var isDate      = [false,false,false];
+        var workDate    = "";
+	qObj.value = ""; //reset q= value before replacing it
+
+        $("#query-form").find(':input[id^=qry-]').each(function(index) {
+          // Break down ID name into field and suffix parts
+
+          fieldFull = $(this).attr("id").substring(4);
+          ulinePos = fieldFull.indexOf('_');
+			//dates have _
+          if( ulinePos >= 0 ) {
+            field = fieldFull.substring(0,ulinePos);
+            suffix = fieldFull.substring(ulinePos+1);
+            dotPos = suffix.indexOf('.');
+			
+            if( dotPos >= 0 )
+            {
+              dateOcc = suffix.substring(dotPos+1);
+              suffix = suffix.substring(0,dotPos);
+            } else if (suffix == "NGRAM" || suffix == "NGRAMs"){
+			//it is not a date
+            field = fieldFull;
+            suffix = "";
+            dateOcc = 0;
+          }
+
+            else
+            {
+              dateOcc = 0;
+            }
+			//it is not a date
+          } else {
+            field = fieldFull;
+            suffix = "";
+            dateOcc = 0;
+          }
+
+          // If a different field name then flush and restart queryPart as needed
+
+          if( field != lastField && (queryPart != "" || isDate[0] || isDate[1] || isDate[2]) ) {
+            if( isDate[0] || isDate[1] || isDate[2] ) {
+              if( isDate[0] ) {
+                range[0] = bldSolrLowDate(  date_CC[0], date_YY[0], date_MM[0], date_DD[0], date_hh[0], date_mm[0], date_ss[0], date_th[0] );
+                range[1] = bldSolrHighDate( date_CC[0], date_YY[0], date_MM[0], date_DD[0], date_hh[0], date_mm[0], date_ss[0], date_th[0] );
+              }
+              if( isDate[1] ) {
+                range[0] =   bldSolrLowDate(  date_CC[1], date_YY[1], date_MM[1], date_DD[1], date_hh[1], date_mm[1], date_ss[1], date_th[1] );
+                if( isDate[2] == false ) {
+                  range[1] = bldSolrHighDate( "", "", "", "", "", "", "", "" );
+                }
+              }
+              if( isDate[2] ) {
+                range[1] =   bldSolrHighDate(  date_CC[2], date_YY[2], date_MM[2], date_DD[2], date_hh[2], date_mm[2], date_ss[2], date_th[2] );
+                if( isDate[1] == false ) {
+                  range[0] = bldSolrLowDate( "", "", "", "", "", "", "", "" );
+                }
+              }
+              queryPart += "[" + range[0] + " TO " + range[1] + "]";
+            }
+
+           // if( querystring == "" )
+           //   querystring += lastField + ":" + queryPart;
+           // else
+           //   querystring += " AND " + lastField + ":" + queryPart;
+            //check if it is not Not, we dont want +-field
+            if(lastField.substring(0,1) != "-")
+		 querystring += " +" + lastField + ":" + queryPart;
+	    else
+	 	 querystring += " " + lastField + ":" + queryPart;
+
+            queryPart = "";
+            date_CC[0] = date_YY[0] = date_MM[0] = date_DD[0] = date_hh[0] = date_mm[0] = date_ss[0] = date_th[0] = "";
+            date_CC[1] = date_YY[1] = date_MM[1] = date_DD[1] = date_hh[1] = date_mm[1] = date_ss[1] = date_th[1] = "";
+            range[0] = range[1] = "";
+            isDate =  [false,false,false];
+          }
+			
+          if( $(this).val() != "" ) {
+          //if( $(this).val().indexOf('*') < 0 ) {
+          //    if( $(this).context.id == 'qry-county' ) {
+          //        $(this).val( '*' + $(this).val() + '*' );
+          //    }
+          //}
+            if( suffix == "" ) {
+try{
+		if(this.value.indexOf("\\(") === -1){
+		  this.value = this.value.replace("(","\\(");
+		}
+		if(this.value.indexOf("\\)") === -1){
+		  this.value = this.value.replace(")","\\)");
+		}
+			//IF we have space in the middle (&& no * wildcard && no OR && field isn't NGRAM) wrap it in quotes
+              if( $(this).val().indexOf(' ') >= 0 && $(this).val().indexOf('*') < 0 && $(this).val().indexOf('OR') < 0 && fieldFull.indexOf("NGRAM") < 0)
+                queryPart += "\"" + $(this).val() + "\"";
+                              else
+                queryPart += $(this).val();
+}catch(e){console.log(e);}
+            }
+	   //Full date, split the date to CC YY MM DD. The default format is MM/DD/CCYY 
+	   else if(suffix.indexOf("MMDDCCYY") == 0 ){ 
+		isDate[dateOcc] = true;
+		date_CC[dateOcc] = $(this).val().substring(6,8);
+		date_YY[dateOcc] = $(this).val().substring(8,10);
+		date_MM[dateOcc] = $(this).val().substring(0,2);
+		date_DD[dateOcc] = $(this).val().substring(3,5);
+	    } 
+            else if( suffix.indexOf("CCYY") == 0 ) { isDate[dateOcc] = true; date_CC[dateOcc] = $(this).val().substring(0,2); date_YY[dateOcc] = $(this).val().substring(2); }
+            else if( suffix.indexOf("CC"  ) == 0 ) { isDate[dateOcc] = true; date_CC[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("YY"  ) == 0 ) { isDate[dateOcc] = true; date_YY[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("MM"  ) == 0 ) { isDate[dateOcc] = true; date_MM[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("DD"  ) == 0 ) { isDate[dateOcc] = true; date_DD[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("hh"  ) == 0 ) { isDate[dateOcc] = true; date_hh[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("mm"  ) == 0 ) { isDate[dateOcc] = true; date_mm[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("ss"  ) == 0 ) { isDate[dateOcc] = true; date_ss[dateOcc] = $(this).val(); }
+            else if( suffix.indexOf("th"  ) == 0 ) { isDate[dateOcc] = true; date_th[dateOcc] = $(this).val(); }
+          }
+
+          lastField = field;
+        });
+
+        if( queryPart != "" || isDate[0] || isDate[1] || isDate[2] ) {
+          if( isDate[0] || isDate[1] || isDate[2] ) { 
+            if( isDate[0] ) {
+              range[0] = bldSolrLowDate(  date_CC[0], date_YY[0], date_MM[0], date_DD[0], date_hh[0], date_mm[0], date_ss[0], date_th[0] );
+              range[1] = bldSolrHighDate( date_CC[0], date_YY[0], date_MM[0], date_DD[0], date_hh[0], date_mm[0], date_ss[0], date_th[0] );
+            } 
+            if( isDate[1] ) {
+              range[0] =   bldSolrLowDate(  date_CC[1], date_YY[1], date_MM[1], date_DD[1], date_hh[1], date_mm[1], date_ss[1], date_th[1] );
+              if( isDate[2] == false ) {
+                range[1] = bldSolrHighDate( "", "", "", "", "", "", "", "" );
+              }
+            }
+            if( isDate[2] ) {
+              range[1] =   bldSolrHighDate(  date_CC[2], date_YY[2], date_MM[2], date_DD[2], date_hh[2], date_mm[2], date_ss[2], date_th[2] );
+              if( isDate[1]  == false) {
+                range[0] = bldSolrLowDate( "", "", "", "", "", "", "", "" );
+              }
+            }
+            queryPart += "[" + range[0] + " TO " + range[1] + "]";
+          }
+
+          //if( querystring == "" )
+              //querystring += field + ":" + queryPart;
+          //else
+              //querystring += " AND " + field + ":" + queryPart;
+	    //check if it is not Not, we dont want +-field
+	    if(field.substring(0,1) != "-")		
+		querystring += " +" + field + ":" + queryPart;
+	    else
+		querystring += " " + field + ":" + queryPart;
+        }
+        if( querystring != "" ) {
+          //if( qObj.value == "" )
+            //qObj.value = querystring;
+          //else
+            //qObj.value += " AND " + querystring;
+	  qObj.value += querystring;
+        }
+        return true;
+      };
+
+      function clrQuery() {
+        $("#qry").val("");
+
+        $("#query-form").find(':input[id^=qry-]').each(function(index) {
+          $(this).val("")
+        });
+        $("#query-form").find(':input[id^=brw-]').each(function(index) {
+          $(this).val("")
+        });
+
+        return true;
+      };
+//DigitalRecords function
+	function switchToKeywordSearch(field){
+	    clear_alpha(field);
+		toggleMoreLess('adv-search-short','adv-search-long');
+		$("#query-form").submit();
+		return true;
+	}
+      
+    </script>
+<!-- ***** end of queryForm.vm ***** -->
+
+  </form>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+	
+				
+				
+		
+			<div>
+				<p>
+				<span class="facetHeader"><b>Category</b></span>
+				</p>
+				<br>
+			</div>	
+			<div>
+				<span>	
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/MILITARY_WWI poster.jpg');" onclick="return addFqSubmitForm('recordType','Military','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Military</div>
+										<span class="facetCount">
+											&nbsp;(491456)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/COURTS_spines2.jpg');" onclick="return addFqSubmitForm('recordType','Courts','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Courts</div>
+										<span class="facetCount">
+											&nbsp;(247216)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/LAND RECORDS_Plat of Broad Ripple Town.jpg');" onclick="return addFqSubmitForm('recordType','Land Office','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Land Office</div>
+										<span class="facetCount">
+											&nbsp;(220928)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/NATURALIZATIONS_frank marolt naturalization papers.jpg');" onclick="return addFqSubmitForm('recordType','Naturalizations','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Naturalizations</div>
+										<span class="facetCount">
+											&nbsp;(167399)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/CORRECTIONS_John_Dillinger_Item1_Front.jpg');" onclick="return addFqSubmitForm('recordType','Department of Correction','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Department of Correction</div>
+										<span class="facetCount">
+											&nbsp;(95205)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/VETERANGRAVES_boxes.jpg');" onclick="return addFqSubmitForm('recordType','Veterans\' Graves','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Veterans' Graves</div>
+										<span class="facetCount">
+											&nbsp;(94502)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/TRADEMARKS_SOS_NationalCandyCoBenHur.jpg');" onclick="return addFqSubmitForm('recordType','Business','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Business</div>
+										<span class="facetCount">
+											&nbsp;(68678)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/CHILDREN_Football team.jpg');" onclick="return addFqSubmitForm('recordType','Children','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Children</div>
+										<span class="facetCount">
+											&nbsp;(46747)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/EDUCATION_deafschoolsmall.jpg');" onclick="return addFqSubmitForm('recordType','Education','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Education</div>
+										<span class="facetCount">
+											&nbsp;(35174)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/PROFESSIONS_Barnett Breedlove card.jpg');" onclick="return addFqSubmitForm('recordType','Professions','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Professions</div>
+										<span class="facetCount">
+											&nbsp;(34337)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/Pardons_and_Paroles.jpg');" onclick="return addFqSubmitForm('recordType','Pardons and Paroles','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Pardons and Paroles</div>
+										<span class="facetCount">
+											&nbsp;(25319)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/CORONER_Elkhart.jpg');" onclick="return addFqSubmitForm('recordType','Coroner','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Coroner</div>
+										<span class="facetCount">
+											&nbsp;(15350)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+                                                         
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/Index Photogrpahs button-Beatles copy.jpg');" onclick="return addFqSubmitForm('recordType','Photo Collections','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Photo Collections</div>
+										<span class="facetCount">
+											&nbsp;(9403)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/ATTORNEY GENERAL_Seal.jpg');" onclick="return addFqSubmitForm('recordType','Attorney General','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Attorney General</div>
+										<span class="facetCount">
+											&nbsp;(5595)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+							
+                                                        
+                                                         
+
+                                                              <button style="background-image: linear-gradient( rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.8)), url('/DigitalRecords/GalleryView-master/Index AAA button - Colonization copy.jpg');" onclick="return addFqSubmitForm('recordType','Antebellum Black History','query-form')" href="javascript:void(0)" class="facetButton btnbkgd"> <div class='btntxt' >Antebellum Black History</div>
+										<span class="facetCount">
+											&nbsp;(472)
+										</span>
+
+
+
+
+								</button>
+						
+
+																																							
+				</span>
+			</div>		
+	
+</div>
+<!-- ***** end of DigitalRecords_query.vm ***** -->
+<div class="sort-row" >
+  <table style="width:100%">
+    <tr>
+      <td style="vertical-align: bottom; width: 20%;">
+</td></tr></table></div>
+<!-- ***** end of template.vm ***** -->
+
+
+	<!-- *************************************************************** -->
+	<!-- **********  E N D   O F   C O N T E N T   B L O C K  ********** -->
+	<!-- *************************************************************** -->
+		</div>
+		   
+	</div>
+
+    <div id="footer">
+         </div>
+
+</body>

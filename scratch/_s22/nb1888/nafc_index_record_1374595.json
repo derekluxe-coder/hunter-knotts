@@ -1,0 +1,134 @@
+{
+ "id": 1374595,
+ "name": "Obituaries",
+ "title": "Obituaries",
+ "order": 4828,
+ "depth": 2,
+ "date": "01/16/1888",
+ "isExhibit": false,
+ "isList": false,
+ "isContainer": false,
+ "visible": 1,
+ "visibility": 2,
+ "cumulativeVisibility": 2,
+ "shared": 0,
+ "cumulativeShared": 0,
+ "membersOnly": false,
+ "cumulativeMembersOnly": false,
+ "groupId": null,
+ "parentItemId": 325359,
+ "groupAccess": 0,
+ "cumulativeGroupAccess": 0,
+ "ancestorHidden": 0,
+ "backpackTags": [],
+ "isPublication": false,
+ "isInPublication": false,
+ "loanNumber": null,
+ "accessionNumber": null,
+ "groupName": "New Albany Floyd County Public Library",
+ "previousSibling": 1374594,
+ "created": "2020-08-18T23:39:07+00:00",
+ "modified": "2021-10-05T18:36:46+00:00",
+ "nextSibling": 1374596,
+ "accessionId": null,
+ "importId": 17,
+ "importStatus": "complete",
+ "metadata": {
+  "publisher": [
+   {
+    "fieldName": "Newspaper",
+    "fieldId": 785,
+    "value": {
+     "id": 1629183,
+     "name": "New Albany Ledger",
+     "relationshipType": "tag"
+    }
+   }
+  ],
+  "title": [
+   {
+    "fieldName": "Article Title",
+    "fieldId": 760,
+    "value": "Obituaries"
+   }
+  ],
+  "date": [
+   {
+    "fieldName": "Date",
+    "fieldId": 761,
+    "value": "Jan 16th, 1888",
+    "dates": {
+     "start": {
+      "year": 1888,
+      "month": 1,
+      "day": 16,
+      "hour": 0,
+      "minute": 0,
+      "second": 0,
+      "circa": false,
+      "utcOffset": null,
+      "compiled": "1888-01-16T00:00:00+00:00",
+      "role": "start",
+      "display": "Jan 16, 1888"
+     }
+    }
+   }
+  ],
+  "people_mentioned": [
+   {
+    "fieldName": "Persons Mentioned",
+    "fieldId": 766,
+    "value": {
+     "id": 852622,
+     "name": "Stephens, Mrs W. H.",
+     "relationshipType": "tag"
+    }
+   }
+  ],
+  "notes": [
+   {
+    "fieldName": "Page",
+    "fieldId": 763,
+    "value": "4"
+   },
+   {
+    "fieldName": "Column",
+    "fieldId": 765,
+    "value": "3"
+   }
+  ],
+  "unique_id": [
+   {
+    "fieldName": "Unique ID",
+    "fieldId": 775,
+    "value": "270158"
+   }
+  ]
+ },
+ "score": 10.73947,
+ "type": "New Albany Newspaper Article",
+ "typeId": 56,
+ "isCollection": false,
+ "group_name": null,
+ "aliases": [],
+ "ancestors": {
+  "0_24": "New Albany Public Library News Collection",
+  "1_325359": "New Albany Ledger"
+ },
+ "childCount": 0,
+ "assets": [],
+ "iiifManifestUrl": "https://odyssey.historyit.com/iiif/5f329a20512532.65070185-1374595/manifest",
+ "iiifManifestRestrictedUrl": "https://odyssey.historyit.com/iiif/5f329a20512532.65070185-1374595/manifest",
+ "thumbnail": "https://cdn1.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/icons8-folder-100.png/full/!150,150/0/default.jpg?no_errors=1",
+ "thumbnailRestrictedUrl": "https://cdn1.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/icons8-folder-100.png/full/!150,150/0/default.jpg",
+ "thumbnailFile": "icons8-folder-100.png",
+ "thumbnailInfoUrl": "https://cdn1.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/icons8-folder-100.png/info.json",
+ "downloadUrl": "https://cdn1.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/icons8-folder-100.png/full/full/0/default.jpg?download=1",
+ "inBackpack": false,
+ "isChapter": 0,
+ "cachedOn": "2026-09-18 21:17:41",
+ "cached": true,
+ "children": [],
+ "indexImage": "https://cdn1.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/icons8-folder-100.png/full/!308,278/0/default.jpg?no_errors=1",
+ "galleryImage": "https://cdn1.historyit.com/iiif/2/5f329a20512532.65070185-newspapers/icons8-folder-100.png/full/!443,443/0/default.jpg?no_errors=1"
+}
